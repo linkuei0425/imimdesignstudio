@@ -3,11 +3,9 @@ name: BINGO Auto Scraper
 on:
   workflow_dispatch: # 保持手動觸發按鈕（供 cron-job.org 外部準時呼叫）
 
-# 🌟 關鍵修復 1：賦予機器人 git push 寫回儲存庫的權限
 permissions:
   contents: write
 
-# 🌟 關鍵修復 2：防止排程塞車時多個任務同時撞在一起
 concurrency:
   group: bingo-scraper-group
   cancel-in-progress: false
@@ -15,7 +13,10 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 5 # 限制單次最長 5 分鐘，防止卡死
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: 你的資料夾名稱
     steps:
       - name: 📥 取得最新程式碼
         uses: actions/checkout@v4
@@ -25,6 +26,7 @@ jobs:
         with:
           python-version: '3.10'
           cache: 'pip'
+          cache-dependency-path: 你的資料夾名稱/requirements.txt
 
       - name: 📦 安裝相依套件與瀏覽器
         run: |
