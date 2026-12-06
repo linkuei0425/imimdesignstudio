@@ -1,23 +1,27 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant-TW" class="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <title>BINGO AI預測大師・精準賓果開獎分析與多重牽引號推薦</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="BINGO AI大師" />
+    <meta name="theme-color" content="#090d16" />
+    <title>BINGO AI預測大師｜精準賓果開獎分析與多重牽引號推薦</title>
 
     <!-- 🌟 SEO / AEO / GEO 核心 Meta 標籤優化 -->
-    <meta name="description" content="免費提供 BINGO BINGO 賓果賓果 AI 智慧預測、開獎數據歷史分析、多重牽引號與強尾智慧過濾，助您輕鬆掌握高勝率號碼組合。">
-    <meta name="keywords" content="BINGO賓果預測, 賓果開獎號碼, AI預測大師, 賓果抓牌技巧, 拖號分析, 樂透預測工具">
-    <meta name="author" content="BINGO AI 預測大師">
-    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://imimdesginstudio.com/bingo/" />
+    <meta name="description" content="免費提供 BINGO BINGO 賓果賓果 AI 智慧預測、開獎數據歷史分析、多重牽引號與強尾智慧過濾，助您輕鬆掌握高勝率號碼組合。" />
+    <meta name="keywords" content="BINGO賓果預測, 賓果開獎號碼, AI預測大師, 賓果抓牌技巧, 拖號分析, 樂透預測工具" />
+    <meta name="author" content="BINGO AI 預測大師" />
+    <meta name="robots" content="index, follow" />
     
     <!-- Open Graph 社交與 AEO/GEO 機器人友善標籤 -->
-    <meta property="og:title" content="BINGO AI預測大師・精準賓果開獎分析">
-    <meta property="og:description" content="免費線上 BINGO AI 智慧預測工具，結合多重牽引與大數據分析，提供最精準的星級推薦。">
-    <meta property="og:image" content="https://kokko-travel.com/binggo/bingo.jpg">
-    <meta property="og:type" content="website">
+    <meta property="og:title" content="BINGO AI預測大師｜精準賓果開獎分析" />
+    <meta property="og:description" content="免費線上 BINGO AI 智慧預測工具，結合多重牽引與大數據分析，提供最精準的星級推薦。" />
+    <meta property="og:image" content="https://imimdesginstudio.com/bingo/bingo.jpg" />
+    <meta property="og:url" content="https://imimdesginstudio.com/bingo/" />
+    <meta property="og:type" content="website" />
 
     <!-- 🌟 JSON-LD 結構化資料 -->
     <script type="application/ld+json">
@@ -26,8 +30,8 @@
       "@type": "WebApplication",
       "name": "BINGO AI預測大師",
       "alternateName": "賓果 AI 智慧預測工具",
-      "url": "https://kokko-travel.com/binggo/", 
-      "image": "https://kokko-travel.com/binggo/bingo.jpg",
+      "url": "https://imimdesginstudio.com/bingo/", 
+      "image": "https://imimdesginstudio.com/bingo/bingo.jpg",
       "applicationCategory": "UtilityApplication",
       "operatingSystem": "All",
       "browserRequirements": "Requires JavaScript. Requires HTML5.",
@@ -79,7 +83,7 @@
         });
     </script>
 
-    <!-- 改用穩定的 cdnjs 來源並鎖定版本 -->
+    <!-- 穩定 CDN 來源 -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
     <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
@@ -88,21 +92,91 @@
     <style>
         body {
             -webkit-tap-highlight-color: transparent;
-            background-color: #f8fafc;
+            background-color: #090d16;
+            background-image:
+                radial-gradient(circle at 12% 8%, rgba(245, 158, 11, 0.09), transparent 34%),
+                radial-gradient(circle at 88% 18%, rgba(56, 189, 248, 0.07), transparent 36%),
+                radial-gradient(circle at 50% 90%, rgba(168, 85, 247, 0.05), transparent 40%);
+            color: #f1f5f9;
             user-select: none;
         }
-        textarea {
-            user-select: text; 
+        textarea, input {
+            user-select: text;
         }
-        .pb-safe { padding-bottom: calc(env(safe-area-inset-bottom) + 0.5rem); }
-        .pt-safe { padding-top: calc(env(safe-area-inset-top) + 1.25rem); }
-        
+        .pb-safe { padding-bottom: calc(env(safe-area-inset-bottom) + 0.4rem); }
+        .pt-safe { padding-top: calc(env(safe-area-inset-top) + 1rem); }
+
+        .glass-card {
+            background: rgba(15, 23, 42, 0.72);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(51, 65, 85, 0.65);
+            box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.6);
+        }
+
+        .font-num {
+            font-variant-numeric: tabular-nums;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        }
+
+        /* 3D 質感立體彩球色系 */
+        .ball-gold {
+            background: radial-gradient(circle at 32% 28%, #fef9c3, #f59e0b 58%, #b45309 100%);
+            color: #0f172a;
+            box-shadow: 0 4px 12px rgba(245, 158, 11, 0.35), inset 0 2px 3px rgba(255, 255, 255, 0.65);
+        }
+        .ball-n1 {
+            background: radial-gradient(circle at 32% 28%, #fca5a5, #ef4444 58%, #991b1b 100%);
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(239, 68, 68, 0.35), inset 0 2px 3px rgba(255, 255, 255, 0.45);
+        }
+        .ball-n2 {
+            background: radial-gradient(circle at 32% 28%, #67e8f9, #06b6d4 58%, #155e75 100%);
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(6, 182, 212, 0.35), inset 0 2px 3px rgba(255, 255, 255, 0.45);
+        }
+        .ball-n3 {
+            background: radial-gradient(circle at 32% 28%, #6ee7b7, #10b981 58%, #065f46 100%);
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35), inset 0 2px 3px rgba(255, 255, 255, 0.45);
+        }
+        .ball-n4 {
+            background: radial-gradient(circle at 32% 28%, #d8b4fe, #9333ea 58%, #581c87 100%);
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(147, 51, 234, 0.35), inset 0 2px 3px rgba(255, 255, 255, 0.45);
+        }
+        .ball-n5 {
+            background: radial-gradient(circle at 32% 28%, #fdba74, #f97316 58%, #9a3412 100%);
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(249, 115, 22, 0.35), inset 0 2px 3px rgba(255, 255, 255, 0.45);
+        }
+        .ball-n6 {
+            background: radial-gradient(circle at 32% 28%, #cbd5e1, #64748b 58%, #1e293b 100%);
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(100, 116, 139, 0.35), inset 0 2px 3px rgba(255, 255, 255, 0.45);
+        }
+        .ball-n7 {
+            background: radial-gradient(circle at 32% 28%, #fda4af, #e11d48 58%, #881337 100%);
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(225, 29, 72, 0.35), inset 0 2px 3px rgba(255, 255, 255, 0.45);
+        }
+        .ball-n8 {
+            background: radial-gradient(circle at 32% 28%, #f0abfc, #c026d3 58%, #701a75 100%);
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(192, 38, 211, 0.35), inset 0 2px 3px rgba(255, 255, 255, 0.45);
+        }
+        .ball-default {
+            background: radial-gradient(circle at 32% 28%, #94a3b8, #334155 60%, #0f172a 100%);
+            color: #f8fafc;
+            box-shadow: 0 4px 10px rgba(15, 23, 42, 0.5), inset 0 1px 2px rgba(255, 255, 255, 0.35);
+        }
+
         @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
+            from { opacity: 0; transform: translateY(8px); }
             to { opacity: 1; transform: translateY(0); }
         }
         .animate-fade-in {
-            animation: fadeIn 0.3s ease-out forwards;
+            animation: fadeIn 0.28s ease-out forwards;
         }
 
         .no-scrollbar::-webkit-scrollbar {
@@ -114,11 +188,11 @@
         }
     </style>
 </head>
-<body>
+<body class="min-h-screen pb-24 md:pb-12 selection:bg-amber-500 selection:text-slate-950 relative">
     <div id="root">
-        <div style="text-align: center; padding: 50px; color: #666; font-family: sans-serif;">
-            <div style="font-size: 24px; font-weight: bold; margin-bottom: 10px;">預測大師載入中...</div>
-            <span style="font-size: 12px; color: #aaa;">若長時間停留此畫面，請確認網路連線或強制重新整理 (Ctrl+F5)</span>
+        <div style="text-align: center; padding: 60px 20px; color: #cbd5e1; font-family: sans-serif;">
+            <div style="font-size: 22px; font-weight: bold; color: #fbbf24; margin-bottom: 10px;">BINGO AI 預測大師載入中...</div>
+            <span style="font-size: 12px; color: #64748b;">若長時間停留此畫面，請確認網路連線或強制重新整理 (Ctrl+F5)</span>
         </div>
     </div>
 
@@ -138,14 +212,7 @@
 115010740 01, 06, 11, 13, 16, 17, 18, 20, 22, 26, 34, 36, 41, 44, 47, 54, 59, 60, 69, 78
 115010739 06, 09, 12, 16, 18, 24, 40, 41, 46, 47, 49, 50, 53, 54, 60, 62, 64, 66, 68, 79`;
 
-        const IconDatabase = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>;
-        const IconActivity = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>;
-        const IconTarget = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>;
-        const IconNetwork = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="16" y="16" width="6" height="6" rx="1"></rect><rect x="2" y="16" width="6" height="6" rx="1"></rect><rect x="9" y="2" width="6" height="6" rx="1"></rect><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path><path d="M12 12V8"></path></svg>;
-        const IconTrendingUp = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>;
-        const IconRefreshCw = () => <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>;
-        const IconCloudDownload = () => <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M8 17l4 4 4-4"/><path d="M12 12v9"/><path d="M20.88 18.09A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.29"/></svg>;
-        const IconBookOpen = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>;
+        const IconDatabase = () => <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>;
         const IconPlus = () => <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>;
 
         class ErrorBoundary extends React.Component {
@@ -159,10 +226,10 @@
             render() {
                 if (this.state.hasError) {
                     return (
-                        <div className="p-5 text-red-600 bg-red-50 min-h-screen">
-                            <h2 className="text-xl font-bold mb-2">⚠️ React 渲染器遭遇錯誤</h2>
-                            <p className="text-sm">系統在顯示畫面時發生例外狀況，請聯絡開發者或重新整理網頁。</p>
-                            <pre className="text-xs bg-white p-3 mt-4 border border-red-200 rounded overflow-auto">
+                        <div className="p-6 text-red-200 bg-slate-950 min-h-screen">
+                            <h2 className="text-xl font-bold text-red-400 mb-2">⚠️ React 渲染器遭遇錯誤</h2>
+                            <p className="text-sm text-slate-300">系統在顯示畫面時發生例外狀況，請聯絡開發者或重新整理網頁。</p>
+                            <pre className="text-xs bg-slate-900 p-4 mt-4 border border-red-500/40 rounded-xl overflow-auto text-red-300">
                                 {this.state.error && this.state.error.toString()}
                             </pre>
                         </div>
@@ -174,57 +241,80 @@
 
         const NumberBadge = ({ num, source, size = "normal" }) => {
             if (!num) return null; 
-            const sizeClass = size === "small" ? "w-7 h-7 text-xs" : "w-10 h-10 text-base";
-            let colorClass = "bg-slate-700 text-white";
-            if (source === 'N1') colorClass = "bg-red-500 shadow-red-200";
-            else if (source === 'N2') colorClass = "bg-cyan-500 shadow-cyan-200";
-            else if (source === 'N3') colorClass = "bg-green-500 shadow-green-200";
-            else if (source === 'N4') colorClass = "bg-purple-500 shadow-purple-200";
-            else if (source === 'N5') colorClass = "bg-orange-500 shadow-orange-200";
-            else if (source === 'N6') colorClass = "bg-slate-400 shadow-slate-200";
-            else if (source === 'N7') colorClass = "bg-rose-600 shadow-rose-200";
-            else if (source === 'N8') colorClass = "bg-fuchsia-600 shadow-fuchsia-200";
+            const sizeClass = size === "tiny"
+                ? "w-7 h-7 text-xs"
+                : size === "small"
+                    ? "w-8 h-8 text-xs"
+                    : "w-10 h-10 sm:w-11 sm:h-11 text-sm sm:text-base";
+
+            let ballClass = "ball-default";
+            if (source === 'GOLD') ballClass = "ball-gold";
+            else if (source === 'N1') ballClass = "ball-n1";
+            else if (source === 'N2') ballClass = "ball-n2";
+            else if (source === 'N3') ballClass = "ball-n3";
+            else if (source === 'N4') ballClass = "ball-n4";
+            else if (source === 'N5') ballClass = "ball-n5";
+            else if (source === 'N6') ballClass = "ball-n6";
+            else if (source === 'N7') ballClass = "ball-n7";
+            else if (source === 'N8') ballClass = "ball-n8";
+
             return (
-                <span className={`inline-flex items-center justify-center rounded-full font-bold shadow-md text-white ${colorClass} ${sizeClass} relative`}>
+                <span className={`inline-flex items-center justify-center rounded-full font-num font-black ${ballClass} ${sizeClass} relative shrink-0 transition-transform hover:scale-105`}>
                     {num.toString().padStart(2, '0')}
-                    {source && size !== "small" && <span className="absolute -top-2 -right-2 text-[8px] bg-white text-gray-800 px-1 rounded-full shadow border">{source}</span>}
+                    {source && source !== 'GOLD' && size === "normal" && (
+                        <span className="absolute -top-2 -right-2 text-[9px] font-bold bg-slate-950/95 text-amber-300 px-1.5 py-0.2 rounded-full shadow border border-slate-700 leading-tight">
+                            {source}
+                        </span>
+                    )}
                 </span>
             );
         };
 
         const StarRow = ({ stars, data, customDesc }) => (
-            <div className="bg-white p-4 rounded-xl shadow-sm border mb-4 animate-fade-in">
-                <div className="mb-3 border-b pb-2">
-                    <h4 className="font-bold text-gray-800 text-lg">{stars} 星精準推薦</h4>
-                    <p className="text-xs text-gray-500 mt-1">{customDesc}</p>
-                </div>
+            <div className="glass-card p-5 rounded-2xl hover:border-amber-500/40 transition animate-fade-in flex flex-col justify-between">
                 <div>
-                    {['set1', 'set2'].map(setKey => {
-                        const set = data[setKey];
-                        if (!set) return null;
-                        return (
-                            <div key={setKey} className={setKey === 'set2' ? "mt-4 pt-4 border-t border-dashed border-gray-200" : ""}>
-                                <div className="flex justify-between items-center mb-2">
-                                    <span className="text-xs font-bold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">
-                                        {data.set2 ? (setKey === 'set1' ? '組合 A' : '組合 B') : '主力組合'}
-                                    </span>
-                                    <div className="flex gap-1 text-[10px] font-medium flex-wrap justify-end">
-                                        {set.breakdown.n1 > 0 && <span className="text-red-500">核心:{set.breakdown.n1}</span>}
-                                        {set.breakdown.n2 > 0 && <span className="text-cyan-500">回歸:{set.breakdown.n2}</span>}
-                                        {set.breakdown.n5 > 0 && <span className="text-orange-500">破冰:{set.breakdown.n5}</span>}
-                                        {set.breakdown.n3 > 0 && <span className="text-green-500">拖號:{set.breakdown.n3}</span>}
-                                        {set.breakdown.n4 > 0 && <span className="text-purple-500">共伴:{set.breakdown.n4}</span>}
-                                        {set.breakdown.n6 > 0 && <span className="text-slate-500">未開小號:{set.breakdown.n6}</span>}
-                                        {set.breakdown.n7 > 0 && <span className="text-rose-500">5熱:{set.breakdown.n7}</span>}
-                                        {set.breakdown.n8 > 0 && <span className="text-fuchsia-600">強尾:{set.breakdown.n8}</span>}
+                    <div className="flex items-start justify-between gap-2 mb-3 pb-3 border-b border-slate-800/80">
+                        <div>
+                            <h4 className="font-black text-amber-300 text-base sm:text-lg flex items-center gap-2">
+                                <span className="px-2 py-0.5 rounded-md bg-amber-500/20 border border-amber-500/40 text-xs font-num text-amber-300">
+                                    {stars} STAR
+                                </span>
+                                <span>{stars} 星精準推薦</span>
+                            </h4>
+                            <p className="text-xs text-slate-400 mt-1.5 leading-relaxed">{customDesc}</p>
+                        </div>
+                    </div>
+
+                    <div className="space-y-4">
+                        {['set1', 'set2'].map(setKey => {
+                            const set = data[setKey];
+                            if (!set) return null;
+                            return (
+                                <div key={setKey} className="p-3.5 rounded-xl bg-slate-950/75 border border-slate-800/90">
+                                    <div className="flex flex-wrap justify-between items-center gap-2 mb-3">
+                                        <span className="text-xs font-black text-amber-300 bg-amber-500/15 border border-amber-500/30 px-2.5 py-0.5 rounded-full">
+                                            {data.set2 ? (setKey === 'set1' ? '⚡ 組合 A' : '🔥 組合 B') : '⚡ 主力精選組合'}
+                                        </span>
+                                        <div className="flex gap-2 text-[11px] font-bold flex-wrap justify-end">
+                                            {set.breakdown.n1 > 0 && <span className="text-red-400">核心:{set.breakdown.n1}</span>}
+                                            {set.breakdown.n2 > 0 && <span className="text-cyan-400">回歸:{set.breakdown.n2}</span>}
+                                            {set.breakdown.n5 > 0 && <span className="text-orange-400">破冰:{set.breakdown.n5}</span>}
+                                            {set.breakdown.n3 > 0 && <span className="text-emerald-400">拖號:{set.breakdown.n3}</span>}
+                                            {set.breakdown.n4 > 0 && <span className="text-purple-400">共伴:{set.breakdown.n4}</span>}
+                                            {set.breakdown.n6 > 0 && <span className="text-slate-300">小號:{set.breakdown.n6}</span>}
+                                            {set.breakdown.n7 > 0 && <span className="text-rose-400">5熱:{set.breakdown.n7}</span>}
+                                            {set.breakdown.n8 > 0 && <span className="text-fuchsia-400">強尾:{set.breakdown.n8}</span>}
+                                        </div>
+                                    </div>
+                                    <div className="flex flex-wrap gap-2.5 sm:gap-3 pt-1">
+                                        {set.numbers.map((n, i) => (
+                                            <NumberBadge key={`${stars}-${setKey}-${n}-${i}`} num={n} source={set.sources[n]} />
+                                        ))}
                                     </div>
                                 </div>
-                                <div className="flex flex-wrap gap-x-2 gap-y-3">
-                                    {set.numbers.map((n, i) => <NumberBadge key={`${stars}-${setKey}-${n}-${i}`} num={n} source={set.sources[n]} />)}
-                                </div>
-                            </div>
-                        );
-                    })}
+                            );
+                        })}
+                    </div>
                 </div>
             </div>
         );
@@ -254,7 +344,7 @@
                 if (!lastShownTime || (now - parseInt(lastShownTime, 10)) > oneHour) {
                     const showTimer = setTimeout(() => {
                         localStorage.setItem('shopee_ad_last_shown', Date.now().toString());
-                        setCountdown(30); // 確保每次開啟都從 30 秒開始
+                        setCountdown(30);
                         setShowAdModal(true);
                     }, 5000);
 
@@ -262,7 +352,7 @@
                 }
             }, [activeTab]);
 
-            // 🌟 2. 獨立控制倒數計時（只要 showAdModal 為 true 就每秒減 1）
+            // 🌟 2. 獨立控制倒數計時
             useEffect(() => {
                 if (!showAdModal) return;
 
@@ -280,7 +370,6 @@
                 return () => clearInterval(countInterval);
             }, [showAdModal]);
 
-            // 🌟 點擊蝦皮按鈕時的安全關閉
             const handleAdClick = () => {
                 setTimeout(() => {
                     setShowAdModal(false);
@@ -462,12 +551,6 @@
                     }
                 }
                 strongTails.sort((a, b) => b.percentage - a.percentage);
-
-                let validTails = strongTails.map(t => t.tail);
-                let n8Candidates = [...Array(80).keys()].map(i => i + 1)
-                    .filter(num => recent5Freqs[num] > 0 && recent5Freqs[num] < 5)
-                    .filter(num => validTails.includes(num % 10))
-                    .sort((a, b) => recent5Freqs[b] - recent5Freqs[a]);
 
                 let trailDetails = latestDraw.map(num => {
                     let sortedTrails = [...Array(80).keys()].map(i => i + 1)
@@ -687,16 +770,6 @@
                     star4: { set1: star4_set1, set2: star4_set2 }, 
                     star5: generateStars(5), star6: generateStars(6), star7: generateStars(7), 
                     star8: generateStars(8), star9: generateStars(9), star10: generateStars(10), 
-                    individualTraits: (() => {
-                        let traits = {};
-                        generateStars(2).set1.numbers.forEach(num => {
-                            if(!num) return;
-                            let topTrails = [...Array(80).keys()].map(i => i + 1).filter(i => i !== num).sort((a, b) => trail[num][b] - trail[num][a]).slice(0, 3);
-                            let topCovs = [...Array(80).keys()].map(i => i + 1).filter(i => i !== num).sort((a, b) => cov[num][b] - cov[num][a]).slice(0, 3);
-                            traits[num] = { trails: topTrails, covs: topCovs };
-                        });
-                        return traits;
-                    })(),
                     hot15, cold15, topPairs,
                     hot20_top3, cold_top3, jump2_top3, jump3_top3, trailDetails, multiPulled,
                     hot5_top5, strongTails
@@ -734,7 +807,6 @@
                                              .replace(/(\d{40})/g, (match) => match.match(/.{2}/g).join(' ')); 
 
                 let newDetails = [];
-
                 let parts = cleanText.split(/\b(\d{8,10})\b/);
                 
                 if (parts[0]) {
@@ -811,7 +883,6 @@
                 try {
                     const extractedId = "1kiWuUzH231Jta_njGD7Immue_LcoVrbsGu_hPclduCY";
                     const timestamp = new Date().getTime();
-
                     const directExportUrl = `https://docs.google.com/spreadsheets/d/${extractedId}/export?format=csv&t=${timestamp}`;
                     
                     const fetchWithTimeout = (url, options, timeout = 8000) => {
@@ -828,7 +899,6 @@
                     
                     let bestParsedLength = 0;
                     let bestText = null;
-                    let lastError = null;
 
                     for (const source of fetchSources) {
                         try {
@@ -859,7 +929,6 @@
                                 }
                             }
                         } catch (e) { 
-                            lastError = e;
                             console.warn(`[${source.type}] 連線失敗:`, source.url, e.message); 
                         }
                     }
@@ -875,7 +944,7 @@
                     
                     if (parsed.array.length > 0) {
                         setStats(calculateStats(parsed.array));
-                        alert(`✅ 雲端資料同步完成！\n本次為您找回並載入了 ${parsed.array.length} 期開獎記錄。${startPeriod ? `\n(已過濾自 ${startPeriod} 起的資料)` : ''}\n\n⚠️ 如果數量仍不如預期，請務必進入 Google 試算表，把「歷史紀錄」這張活頁【拖曳到最左邊的第一個位置】。`);
+                        alert(`✅ 雲端資料同步完成！\n本次為您找回並載入了 ${parsed.array.length} 期開獎記錄。${startPeriod ? `\n(已過濾自 ${startPeriod} 起的資料)` : ''}`);
                         setActiveTab('picks');
                     } else {
                         alert(`⚠️ 雲端資料已載入，但未解析到任何期數。${startPeriod ? `\n請確認期數 [${startPeriod}] 是否正確，或該期數後是否已有開獎資料。` : '\n請檢查試算表格式。'}`);
@@ -894,51 +963,66 @@
                 } catch(e) {}
             }, []);
 
+            // 最新一期戰情摘要計算
+            const latestRecord = parsedDetails.length > 0 ? parsedDetails[parsedDetails.length - 1] : null;
+            const latestSmallCount = latestRecord ? latestRecord.numbers.filter(n => n <= 40).length : 0;
+            const latestBigCount = latestRecord ? 20 - latestSmallCount : 0;
+            const latestOddCount = latestRecord ? latestRecord.numbers.filter(n => n % 2 === 1).length : 0;
+            const latestEvenCount = latestRecord ? 20 - latestOddCount : 0;
+            const strongTailSummary = stats && stats.strongTails && stats.strongTails.length > 0
+                ? stats.strongTails.map(t => `${t.tail}尾`).join(' / ')
+                : '均衡無偏';
+
+            // 「資料庫」已移至最前面
+            const navItems = [
+                { id: 'input', icon: '🗄️', label: '資料庫', mobileLabel: '資料庫' },
+                { id: 'picks', icon: '⚡', label: '精準推薦', mobileLabel: '推薦' },
+                { id: 'trends', icon: '📊', label: '趨勢數據', mobileLabel: '趨勢' },
+                { id: 'details', icon: '🧲', label: '牽引分析', mobileLabel: '牽引' },
+                { id: 'logic', icon: '📖', label: '星級邏輯', mobileLabel: '邏輯' },
+            ];
+
             return (
-                <div className="min-h-screen pb-20 bg-slate-50 relative">
-                    {/* 🌟 90% 螢幕大尺寸蓋板廣告 (倒數歸零前「關閉廣告」按鈕為停用狀態) */}
+                <div className="min-h-screen relative">
+                    {/* 🌟 蓋板廣告彈窗 */}
                     {showAdModal && (
-                        <div className="fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4 animate-fade-in">
-                            <div className="bg-white rounded-3xl w-[90%] max-w-md p-7 shadow-2xl border border-indigo-100 relative text-center">
-                                <div className="absolute -top-10 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-orange-500 to-amber-500 text-white w-20 h-20 rounded-full flex items-center justify-center shadow-lg text-3xl">
+                        <div className="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 flex items-center justify-center p-4 animate-fade-in">
+                            <div className="bg-white rounded-3xl w-[92%] max-w-md p-7 shadow-2xl border border-amber-200 relative text-center">
+                                <div className="absolute -top-10 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-amber-500 to-red-600 text-white w-20 h-20 rounded-full flex items-center justify-center shadow-lg text-3xl">
                                     🎁
                                 </div>
                                 <div className="mt-8">
-                                    <span className="bg-orange-50 text-orange-600 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">限時好康推薦</span>
-                                    <h3 className="text-2xl font-bold text-gray-900 mt-3">蝦皮限時特賣專區</h3>
+                                    <span className="bg-amber-50 text-amber-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">限時好康推薦</span>
+                                    <h3 className="text-2xl font-black text-gray-900 mt-3">蝦皮限時特賣專區</h3>
                                     
-                                    <p className="text-xs text-gray-600 mt-3 leading-relaxed bg-amber-50 p-3 rounded-xl border border-amber-200/60">
+                                    <p className="text-xs text-gray-600 mt-3 leading-relaxed bg-amber-50 p-3 rounded-xl border border-amber-200/70">
                                         💡 本網站為免費提供，目前以廣告點擊與分潤微薄收入維持網站營運。如果您喜歡這套預測工具，請各位朋友幫忙點擊下方按鈕支持，感激不盡！✨
                                     </p>
                                 </div>
                                 <div className="mt-6 space-y-3">
-                                    {/* 點擊前往蝦皮（隨時可點，點擊後會自動解鎖關閉） */}
                                     <a 
                                         href="https://s.shopee.tw/9fMZYiyApZ" 
                                         target="_blank" 
                                         rel="noopener noreferrer"
                                         onClick={handleAdClick}
-                                        className="block w-full bg-gradient-to-r from-orange-500 to-amber-500 text-white font-bold py-3.5 rounded-2xl text-base shadow-md active:scale-95 transition-transform text-center"
+                                        className="block w-full bg-gradient-to-r from-red-600 to-amber-500 hover:from-red-500 hover:to-amber-400 text-white font-black py-3.5 rounded-2xl text-base shadow-md active:scale-95 transition-transform text-center"
                                     >
                                         前往蝦皮搶好康 🛒
                                     </a>
                                     
-                                    {/* 關閉按鈕：倒數未歸零前為 disabled (灰階不可按)，歸零後才能手動關閉 */}
                                     <button 
                                         disabled={countdown > 0}
                                         onClick={() => {
-                                            if (countdown <= 0) {
-                                                setShowAdModal(false);
-                                            }
+                                            if (countdown <= 0) setShowAdModal(false);
                                         }}
-                                        className={`w-full font-medium py-2.5 rounded-2xl text-sm transition-colors flex justify-center items-center gap-2 ${
+                                        className={`w-full font-bold py-2.5 rounded-2xl text-sm transition-colors flex justify-center items-center gap-2 ${
                                             countdown > 0 
                                                 ? 'bg-gray-100 text-gray-400 cursor-not-allowed' 
                                                 : 'bg-gray-200 text-gray-700 hover:bg-gray-300 cursor-pointer'
                                         }`}
                                     >
                                         <span>{countdown > 0 ? '請觀看廣告或等候倒數' : '關閉廣告'}</span>
-                                        <span className={`text-xs px-2 py-0.5 rounded-full font-bold ${countdown > 0 ? 'bg-orange-100 text-orange-600' : 'bg-gray-300 text-gray-700'}`}>
+                                        <span className={`text-xs px-2 py-0.5 rounded-full font-bold ${countdown > 0 ? 'bg-amber-100 text-amber-700' : 'bg-gray-300 text-gray-700'}`}>
                                             {countdown > 0 ? `${countdown}s` : '0s'}
                                         </span>
                                     </button>
@@ -947,290 +1031,699 @@
                         </div>
                     )}
 
-                    <div className="bg-slate-900 text-white p-5 rounded-b-3xl sticky top-0 z-40 shadow-md">
-                        <div className="flex justify-between items-center">
-                            <h1 className="text-xl font-bold flex items-center gap-2"><IconActivity /> 預測大師・精準版</h1>
-                            <span className="text-[10px] bg-white text-slate-800 px-2 py-1 rounded-full shadow-sm">載入: {parsedCount}期</span>
-                        </div>
-                        <div className="flex gap-2 mt-3 text-[9px] opacity-60 overflow-x-auto whitespace-nowrap no-scrollbar">
-                            <span>N1:溫熱</span>|<span>N3:拖號</span>|<span>N4:共伴</span>|<span>N5:破冰</span>|<span>N6:未開小號(1-10)</span>|<span>N7:5熱</span>|<span>N8:強尾</span>
-                        </div>
-                    </div>
+                    {/* 頂部品牌導覽列 */}
+                    <header className="sticky top-0 z-30 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
+                        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-2">
+                            <button onClick={() => setActiveTab('input')} className="flex items-center gap-2.5 text-left group shrink-0">
+                                <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-amber-400 to-red-600 flex items-center justify-center font-num font-black text-slate-950 text-base sm:text-lg shadow-lg shadow-amber-500/20 group-hover:scale-105 transition">
+                                    80
+                                </div>
+                                <div>
+                                    <h1 className="text-base sm:text-lg font-black tracking-wide bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-500 bg-clip-text text-transparent">
+                                        BINGO AI 預測大師
+                                    </h1>
+                                    <p className="text-xs text-slate-400 hidden xl:block">多重牽引演算法 × 強尾智慧過濾 × 雲端大數據</p>
+                                </div>
+                            </button>
 
-                    <div className="max-w-md mx-auto p-4">
-                        {activeTab === 'input' && (
-                            <div className="animate-fade-in">
-                                <div className="bg-white p-4 rounded-xl border mb-4 shadow-sm border-indigo-100">
-                                    <h3 className="font-bold text-indigo-700 mb-2 text-sm flex items-center gap-2">
-                                        <IconPlus /> 手動寫入最新開獎
-                                    </h3>
-                                    <p className="text-[10px] text-gray-500 mb-3">直接貼上網站複製的內容，支援一次貼入多期，期數若無會自動遞增。</p>
-                                    <div className="mb-3">
-                                        <textarea 
-                                            className="w-full h-24 p-2 border rounded-lg text-xs bg-slate-50 focus:outline-blue-500 font-mono resize-none border-indigo-200" 
-                                            placeholder="請直接貼上內容 (支援同時貼上多期開獎)..." 
-                                            value={singleNumbers} 
-                                            onChange={(e) => setSingleNumbers(e.target.value)} 
-                                        />
+                            {/* 電腦與平板專用頂部分頁導覽 */}
+                            <nav aria-label="桌面版功能分頁" className="hidden md:flex items-center gap-1 bg-slate-900/90 p-1 rounded-xl border border-slate-800">
+                                {navItems.map(item => (
+                                    <button
+                                        key={item.id}
+                                        onClick={() => setActiveTab(item.id)}
+                                        className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition ${
+                                            activeTab === item.id
+                                                ? 'text-amber-300 bg-amber-500/20 border border-amber-500/30'
+                                                : 'text-slate-400 hover:text-slate-200'
+                                        }`}
+                                    >
+                                        <span>{item.icon}</span>
+                                        <span>{item.label}</span>
+                                    </button>
+                                ))}
+                                <a
+                                    href="https://imimdesginstudio.com/bingo/money.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-bold text-amber-400 hover:bg-amber-500/15 transition"
+                                >
+                                    <span>💰</span>
+                                    <span>招財指南</span>
+                                </a>
+                            </nav>
+
+                            <div className="flex items-center gap-2 text-xs shrink-0">
+                                <span className="px-2.5 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-slate-300 font-num">
+                                    載入 {parsedCount} 期
+                                </span>
+                                <button
+                                    onClick={handleAutoUpdate}
+                                    disabled={isUpdating}
+                                    aria-label="重新同步雲端開獎資料"
+                                    className="px-3 py-1.5 rounded-full bg-slate-800 hover:bg-slate-700 disabled:opacity-50 text-amber-300 font-bold border border-slate-700 transition active:scale-95"
+                                >
+                                    {isUpdating ? '⏳ 同步中' : '🔄 同步'}
+                                </button>
+                            </div>
+                        </div>
+                    </header>
+
+                    {/* 主內容容器 */}
+                    <main className="max-w-6xl mx-auto px-4 sm:px-6 mt-5 sm:mt-6 space-y-6">
+
+                        {/* 最新官方開獎情報橫幅 */}
+                        {latestRecord && (
+                            <article className="glass-card rounded-2xl p-5 sm:p-6 relative overflow-hidden">
+                                <div className="absolute -right-12 -top-12 w-48 h-48 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                                <div className="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-5">
+                                    <div className="space-y-3">
+                                        <div className="flex flex-wrap items-center gap-2">
+                                            <span className="px-2.5 py-0.5 rounded-md bg-amber-500/20 border border-amber-500/40 text-amber-300 text-xs font-bold">
+                                                最新官方開獎
+                                            </span>
+                                            <span className="text-sm sm:text-base font-black text-slate-100 font-num">
+                                                第 {latestRecord.period} 期
+                                            </span>
+                                            <span className="text-xs text-slate-400">20 碼獎號分布</span>
+                                        </div>
+
+                                        <div className="grid grid-cols-5 sm:grid-cols-10 gap-2 sm:gap-2.5 max-w-xl">
+                                            {latestRecord.numbers.map(n => (
+                                                <NumberBadge key={`latest-${n}`} num={n} source="GOLD" size="small" />
+                                            ))}
+                                        </div>
                                     </div>
-                                    <button onClick={handleAddSingleDraw} className="w-full bg-indigo-600 text-white font-bold py-2.5 rounded-lg text-sm shadow-md flex justify-center items-center gap-2 transition-colors active:bg-indigo-700">
-                                        <IconPlus /> 寫入並重新分析
+
+                                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 bg-slate-950/75 p-3.5 sm:p-4 rounded-xl border border-slate-800/80 xl:min-w-[380px]">
+                                        <div className="text-center px-2">
+                                            <div className="text-xs text-slate-400">大小比 (小:大)</div>
+                                            <div className="font-num text-base sm:text-lg font-extrabold text-amber-400 mt-0.5">
+                                                {latestSmallCount}:{latestBigCount}
+                                            </div>
+                                        </div>
+                                        <div className="text-center px-2 border-l border-slate-800">
+                                            <div className="text-xs text-slate-400">單雙比 (單:雙)</div>
+                                            <div className="font-num text-base sm:text-lg font-extrabold text-sky-400 mt-0.5">
+                                                {latestOddCount}:{latestEvenCount}
+                                            </div>
+                                        </div>
+                                        <div className="text-center px-2 sm:border-l border-slate-800">
+                                            <div className="text-xs text-slate-400">強勢尾數</div>
+                                            <div className="font-num text-sm sm:text-base font-extrabold text-fuchsia-400 mt-1 truncate">
+                                                {strongTailSummary}
+                                            </div>
+                                        </div>
+                                        <div className="text-center px-2 border-l border-slate-800">
+                                            <div className="text-xs text-slate-400">雲端期數</div>
+                                            <div className="font-num text-base sm:text-lg font-extrabold text-emerald-400 mt-0.5">
+                                                {parsedCount} 期
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                {/* 指標代號速查列 */}
+                                <div className="mt-4 pt-3 border-t border-slate-800/70 flex flex-wrap items-center gap-2 text-[11px] text-slate-300">
+                                    <span className="text-slate-400 font-bold">選號基因圖例：</span>
+                                    <span className="px-2 py-0.5 rounded bg-red-500/15 border border-red-500/30 text-red-300 font-bold">N1 溫熱</span>
+                                    <span className="px-2 py-0.5 rounded bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 font-bold">N2 回歸</span>
+                                    <span className="px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 font-bold">N3 拖號</span>
+                                    <span className="px-2 py-0.5 rounded bg-purple-500/15 border border-purple-500/30 text-purple-300 font-bold">N4 共伴</span>
+                                    <span className="px-2 py-0.5 rounded bg-orange-500/15 border border-orange-500/30 text-orange-300 font-bold">N5 破冰</span>
+                                    <span className="px-2 py-0.5 rounded bg-slate-700/40 border border-slate-600/50 text-slate-300 font-bold">N6 未開小號(1-10)</span>
+                                    <span className="px-2 py-0.5 rounded bg-rose-500/15 border border-rose-500/30 text-rose-300 font-bold">N7 5熱</span>
+                                    <span className="px-2 py-0.5 rounded bg-fuchsia-500/15 border border-fuchsia-500/30 text-fuchsia-300 font-bold">N8 強尾</span>
+                                </div>
+                            </article>
+                        )}
+
+                        {/* ===================================================================== */}
+                        {/* 第一順位：資料庫管理與手動匯入                                           */}
+                        {/* ===================================================================== */}
+                        {activeTab === 'input' && (
+                            <section className="animate-fade-in space-y-5">
+                                <div className="flex flex-wrap items-center justify-between gap-2">
+                                    <div>
+                                        <h2 className="text-xl sm:text-2xl font-black text-sky-300 flex items-center gap-2">
+                                            🗄️ 雲端資料庫同步與開獎數據管理
+                                        </h2>
+                                        <p className="text-xs sm:text-sm text-slate-400 mt-0.5">支援一鍵同步 Google 試算表雲端開獎紀錄，或手動貼上多期數據即時演算</p>
+                                    </div>
+                                    <button onClick={() => setActiveTab('picks')} className="text-xs sm:text-sm px-3 py-1.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/30 font-bold transition">
+                                        ⚡ 前往精準推薦 →
                                     </button>
                                 </div>
 
-                                <div className="bg-white p-4 rounded-xl border mb-4 shadow-sm">
-                                    <h2 className="font-bold text-gray-800 mb-3 flex items-center gap-2"><IconDatabase /> 資料庫管理</h2>
+                                <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                                    <div className="lg:col-span-6 space-y-5">
+                                        {/* 雲端同步控制卡 */}
+                                        <div className="glass-card p-5 rounded-2xl space-y-4">
+                                            <h3 className="font-extrabold text-emerald-300 text-base flex items-center gap-2">
+                                                <IconDatabase /> 雲端開獎資料庫同步
+                                            </h3>
 
-                                    <div className="mb-3">
-                                        <label className="text-[10px] text-gray-500 font-bold mb-1 block">自訂雲端同步起點 (選填)</label>
-                                        <input 
-                                            type="text" 
-                                            className="w-full p-2 border rounded-lg text-xs bg-slate-50 focus:outline-blue-500 font-mono border-indigo-200" 
-                                            placeholder="例如: 115010740 (留空則抓取全部)" 
-                                            value={startPeriod} 
-                                            onChange={(e) => setStartPeriod(e.target.value)} 
-                                        />
-                                    </div>
-
-                                    <div className="flex gap-2">
-                                        <button onClick={handleAutoUpdate} disabled={isUpdating} className={`flex-1 ${isUpdating ? 'bg-gray-400' : 'bg-emerald-600'} text-white font-bold py-3 rounded-lg text-sm shadow-md`}>{isUpdating ? '努力同步中...' : '雲端同步'}</button>
-                                        <button onClick={handleProcessData} className="flex-1 bg-blue-600 text-white font-bold py-3 rounded-lg text-sm shadow-md">解析手動數據</button>
-                                    </div>
-                                    <div className="mt-4">
-                                         <textarea className="w-full h-20 p-2 border rounded-lg text-xs bg-slate-50 font-mono text-gray-400" value={rawText} onChange={(e) => setRawText(e.target.value)} placeholder="可直接貼上多期開獎數據（支援直式/橫式/各大網站複製格式）..." />
-                                    </div>
-                                </div>
-
-                                {parsedCount > 0 && (
-                                    <div className="p-4 bg-white border rounded-xl shadow-sm">
-                                        <h3 className="text-xs font-bold text-gray-400 mb-3 uppercase flex justify-between items-center">
-                                            <span>🔍 最新解析預覽</span>
-                                            <span className="text-[9px] font-normal text-indigo-500 bg-indigo-50 px-2 py-0.5 rounded">請核對是否為最新期數</span>
-                                        </h3>
-                                        {[...parsedDetails].reverse().slice(0, 2).map((record, idx) => (
-                                            <div key={idx} className="border-b last:border-0 py-2">
-                                                <div className="text-[10px] font-bold text-blue-600 mb-1">期別: {record.period} {idx === 0 ? '(最新)' : '(次新)'}</div>
-                                                <div className="flex flex-wrap gap-1">
-                                                    {record.numbers.map(n => <span key={n} className="w-5 h-5 text-[9px] bg-slate-700 text-white rounded-full flex items-center justify-center font-bold">{n.toString().padStart(2, '0')}</span>)}
-                                                </div>
+                                            <div>
+                                                <label className="text-xs text-slate-400 font-bold mb-1.5 block">自訂雲端同步起點期數（選填）</label>
+                                                <input 
+                                                    type="text" 
+                                                    className="w-full p-2.5 border rounded-xl text-xs sm:text-sm bg-slate-950/90 text-amber-300 focus:outline-none focus:border-amber-400 font-num border-slate-700" 
+                                                    placeholder="例如: 115010740（留空則抓取全部最新期數）" 
+                                                    value={startPeriod} 
+                                                    onChange={(e) => setStartPeriod(e.target.value)} 
+                                                />
                                             </div>
-                                        ))}
-                                    </div>
-                                )}
-                            </div>
-                        )}
 
-                        {activeTab === 'logic' && (
-                            <div className="animate-fade-in space-y-4">
-                                <div className="bg-white p-4 rounded-xl border shadow-sm">
-                                    <h2 className="font-bold text-gray-800 mb-3 flex items-center gap-2"><IconBookOpen /> 星級邏輯詳解</h2>
-                                    <div className="space-y-4 text-sm text-gray-600">
-                                        <div className="bg-slate-50 p-3 rounded-lg border border-slate-100">
-                                            <h3 className="font-bold text-slate-800 mb-2">代號與選號指標</h3>
-                                            <ul className="space-y-1 text-xs">
-                                                <li><strong className="text-red-500">N1 溫熱:</strong> 近20期高機率(出現3~4次)的號碼。</li>
-                                                <li><strong className="text-cyan-500">N2 回歸:</strong> 近10期出現2次且近期未開，具備回歸潛力。</li>
-                                                <li><strong className="text-green-500">N3 拖號 (次高頻):</strong> 根據最新一期開出20個號碼，追蹤歷史中下一期「次高頻」出現的號碼。</li>
-                                                <li><strong className="text-purple-500">N4 共伴:</strong> 與當下已選核心號碼有極高共伴率的組合。</li>
-                                                <li><strong className="text-orange-500">N5 破冰:</strong> 遺漏期數最長(連續最久未開)的極冷號。</li>
-                                                <li><strong className="text-slate-500">N6 未開小號:</strong> 近2期皆未開出，且範圍鎖定在 1~10 之間的號碼。</li>
-                                                <li><strong className="text-rose-500">N7 5熱:</strong> 近 10 期內出現頻率極高，短線極度強勢的號碼 (已排除近2期皆連續開出的號碼)。</li>
-                                                <li><strong className="text-fuchsia-600">N8 強尾:</strong> 近5期高頻(小於5次)且符合尾數強勢(佔比25%~30%)的號碼。若強尾與已選號碼同尾數，則從其他強尾中不限條件遞補。</li>
-                                            </ul>
+                                            <div className="grid grid-cols-2 gap-3">
+                                                <button
+                                                    onClick={handleAutoUpdate}
+                                                    disabled={isUpdating}
+                                                    className={`py-3 px-4 rounded-xl font-black text-xs sm:text-sm shadow-lg transition active:scale-95 ${
+                                                        isUpdating
+                                                            ? 'bg-slate-700 text-slate-400 cursor-not-allowed'
+                                                            : 'bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 shadow-emerald-500/20'
+                                                    }`}
+                                                >
+                                                    {isUpdating ? '⏳ 努力同步中...' : '🔄 一鍵雲端同步'}
+                                                </button>
+                                                <button
+                                                    onClick={handleProcessData}
+                                                    className="py-3 px-4 rounded-xl bg-gradient-to-r from-amber-500 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-slate-950 font-black text-xs sm:text-sm shadow-lg shadow-amber-500/20 transition active:scale-95"
+                                                >
+                                                    ⚡ 解析下方數據
+                                                </button>
+                                            </div>
+
+                                            <div>
+                                                <label className="text-xs text-slate-400 font-bold mb-1.5 block">目前載入的原始開獎文本（可直接貼上多期格式）</label>
+                                                <textarea
+                                                    className="w-full h-28 p-3 border rounded-xl text-xs bg-slate-950/90 font-num text-slate-300 border-slate-700 focus:border-amber-400 focus:outline-none leading-relaxed"
+                                                    value={rawText}
+                                                    onChange={(e) => setRawText(e.target.value)}
+                                                    placeholder="可直接貼上多期開獎數據（支援直式/橫式/各大網站複製格式）..."
+                                                />
+                                            </div>
                                         </div>
-                                        <div className="bg-slate-50 p-3 rounded-lg border border-slate-100">
-                                            <h3 className="font-bold text-slate-800 mb-2">各星級配號公式</h3>
-                                            <ul className="space-y-2 text-xs">
-                                                <li className="border-b border-slate-200 pb-1"><strong>2星:</strong> 核心(2)</li>
-                                                <li className="border-b border-slate-200 pb-1">
-                                                    <strong>3星:</strong> <br/>
-                                                    <span className="pl-2 text-gray-500">組合A: 破冰(1) + 5熱(2)</span><br/>
-                                                    <span className="pl-2 text-gray-500">組合B: 拖號(2) + 多重牽引號(1)</span>
-                                                </li>
-                                                <li className="border-b border-slate-200 pb-1">
-                                                    <strong>4星:</strong> <br/>
-                                                    <span className="pl-2 text-gray-500">組合A: 核心(2) + 5熱(1) + 破冰(1)</span><br/>
-                                                    <span className="pl-2 text-gray-500">組合B: 多重牽引號(1) + 拖號(2) + 核心(1)</span>
-                                                </li>
-                                                <li className="border-b border-slate-200 pb-1"><strong>5星:</strong> 5熱(2) + 強尾(1) + 拖號(2)</li>
-                                                <li className="border-b border-slate-200 pb-1"><strong>6星:</strong> 5熱(2) + 拖號(1) + 強尾(1) + 共伴(1) + 破冰(1)</li>
-                                                <li className="border-b border-slate-200 pb-1"><strong>7星:</strong> 拖號(2) + 破冰(2) + 共伴(2) + 近2期未開小號(1)</li>
-                                                <li className="border-b border-slate-200 pb-1"><strong>8星:</strong> 拖號(2) + 破冰(2) + 共伴(1) + 近2期未開小號(1) + 5熱(1) + 核心(1)</li>
-                                                <li className="border-b border-slate-200 pb-1"><strong>9星:</strong> 拖號(2) + 破冰(2) + 共伴(1) + 近2期未開小號(2) + 5熱(2)</li>
-                                                <li className=""><strong>10星:</strong> 核心(2) + 回歸(1) + 破冰(1) + 共伴(2) + 拖號(2) + 未開小號(1) + 5熱(1)</li>
-                                            </ul>
+
+                                        {/* 手動追加最新開獎 */}
+                                        <div className="glass-card p-5 rounded-2xl space-y-3 border-indigo-500/30">
+                                            <h3 className="font-extrabold text-indigo-300 text-base flex items-center gap-2">
+                                                <IconPlus /> 手動追加最新開獎期數
+                                            </h3>
+                                            <p className="text-xs text-slate-400">直接貼上開獎網站複製的號碼文字，支援一次貼入多期，若無期號會自動遞增。</p>
+                                            <textarea 
+                                                className="w-full h-24 p-3 border rounded-xl text-xs bg-slate-950/90 text-slate-200 focus:outline-none focus:border-indigo-400 font-num resize-none border-slate-700" 
+                                                placeholder="請直接貼上開獎號碼內容（每期需包含 20 個不重複號碼）..." 
+                                                value={singleNumbers} 
+                                                onChange={(e) => setSingleNumbers(e.target.value)} 
+                                            />
+                                            <button
+                                                onClick={handleAddSingleDraw}
+                                                className="w-full bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-black py-3 rounded-xl text-xs sm:text-sm shadow-lg shadow-indigo-500/20 flex justify-center items-center gap-2 transition active:scale-95"
+                                            >
+                                                <IconPlus /> 寫入並重新分析
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    {/* 右側：最新解析預覽 */}
+                                    <div className="lg:col-span-6 glass-card p-5 rounded-2xl flex flex-col justify-between">
+                                        <div>
+                                            <div className="flex items-center justify-between mb-4 pb-2.5 border-b border-slate-800">
+                                                <h3 className="text-base font-extrabold text-slate-100 flex items-center gap-2">
+                                                    <span>🔍</span> 雲端最新解析開獎預覽
+                                                </h3>
+                                                <span className="text-xs font-bold text-amber-300 bg-amber-500/15 border border-amber-500/30 px-2.5 py-0.5 rounded-full">
+                                                    顯示最新 4 期
+                                                </span>
+                                            </div>
+
+                                            {parsedCount > 0 ? (
+                                                <div className="space-y-3.5">
+                                                    {[...parsedDetails].reverse().slice(0, 4).map((record, idx) => (
+                                                        <div key={idx} className="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800/90">
+                                                            <div className="flex items-center justify-between mb-2.5">
+                                                                <span className="text-xs font-black text-amber-300 font-num">
+                                                                    期別：{record.period}
+                                                                </span>
+                                                                <span className={`text-[11px] font-bold px-2 py-0.5 rounded-full ${idx === 0 ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30' : 'bg-slate-800 text-slate-400'}`}>
+                                                                    {idx === 0 ? '最新一期' : `前 ${idx} 期`}
+                                                                </span>
+                                                            </div>
+                                                            <div className="grid grid-cols-10 gap-1.5">
+                                                                {record.numbers.map(n => (
+                                                                    <NumberBadge key={`${record.period}-${n}`} num={n} size="tiny" source={idx === 0 ? 'GOLD' : null} />
+                                                                ))}
+                                                            </div>
+                                                        </div>
+                                                    ))}
+                                                </div>
+                                            ) : (
+                                                <div className="h-60 flex items-center justify-center text-slate-500 text-sm">
+                                                    尚未解析到開獎資料，請點擊左側「一鍵雲端同步」
+                                                </div>
+                                            )}
                                         </div>
                                     </div>
                                 </div>
-                            </div>
+                            </section>
                         )}
 
+                        {/* ===================================================================== */}
+                        {/* 第二順位：精準推薦 (2星 ~ 10星)                                          */}
+                        {/* ===================================================================== */}
                         {activeTab === 'picks' && stats && (
-                            <div className="animate-fade-in">
-                                <StarRow stars={2} data={stats.star2} customDesc="2星推薦核心號(2)。" />
-                                <StarRow stars={3} data={stats.star3} customDesc="組合A: 破冰(1) + 5熱(2) | 組合B: 拖號(2) + 多重牽引號(1)。" />
-                                <StarRow stars={4} data={stats.star4} customDesc="組合A: 核心(2) + 5熱(1) + 破冰(1) | 組合B: 多重牽引號(1) + 拖號(2) + 核心(1)。" />
-                                <StarRow stars={5} data={stats.star5} customDesc="5期熱門(2) + 破冰(1) + 次高頻拖號(2)。" />
-                                <StarRow stars={6} data={stats.star6} customDesc="5期熱門(2) + 次高頻拖號(1) + 尾數強勢號(1) + 共伴(1) + 破冰(1)。" />
-                                <StarRow stars={7} data={stats.star7} customDesc="次高頻拖號(2) + 破冰(2) + 共伴(2) + 近2期未開小號(1)。" />
-                                <StarRow stars={8} data={stats.star8} customDesc="次高頻拖號(2) + 破冰(2) + 共伴(1) + 近2期未開小號(1) + 5期熱門(1) + 核心(1)。" />
-                                <StarRow stars={9} data={stats.star9} customDesc="次高頻拖號(2) + 破冰(2) + 共伴(1) + 近2期未開小號(2) + 5期熱門(2)。" />
-                                <StarRow stars={10} data={stats.star10} customDesc="核心(2) + 回歸(1) + 破冰(1) + 共伴(2) + 次高頻拖號(2) + 未開小號(1) + 5熱(1)。" />
-                            </div>
+                            <section className="animate-fade-in space-y-5">
+                                <div className="flex flex-wrap items-center justify-between gap-2">
+                                    <div>
+                                        <h2 className="text-xl sm:text-2xl font-black text-amber-300 flex items-center gap-2">
+                                            ⚡ AI 跨指標星級精準推薦（2 星 ～ 10 星）
+                                        </h2>
+                                        <p className="text-xs sm:text-sm text-slate-400 mt-0.5">
+                                            結合溫熱核心、次高頻拖號、多重牽引與強尾智慧過濾，自動產出各星級高勝率組合
+                                        </p>
+                                    </div>
+                                    <div className="flex gap-2">
+                                        <button onClick={() => setActiveTab('trends')} className="text-xs sm:text-sm px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 font-bold transition">
+                                            📊 查看趨勢數據 →
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
+                                    <StarRow stars={2} data={stats.star2} customDesc="2星推薦核心號(2)。" />
+                                    <StarRow stars={3} data={stats.star3} customDesc="組合A: 破冰(1) + 5熱(2) ｜ 組合B: 拖號(2) + 多重牽引號(1)。" />
+                                    <StarRow stars={4} data={stats.star4} customDesc="組合A: 核心(2) + 5熱(1) + 破冰(1) ｜ 組合B: 多重牽引號(1) + 拖號(2) + 核心(1)。" />
+                                    <StarRow stars={5} data={stats.star5} customDesc="5期熱門(2) + 尾數強勢號(1) + 次高頻拖號(2)。" />
+                                    <StarRow stars={6} data={stats.star6} customDesc="5期熱門(2) + 次高頻拖號(1) + 尾數強勢號(1) + 共伴(1) + 破冰(1)。" />
+                                    <StarRow stars={7} data={stats.star7} customDesc="次高頻拖號(2) + 破冰(2) + 共伴(2) + 近2期未開小號(1)。" />
+                                    <StarRow stars={8} data={stats.star8} customDesc="次高頻拖號(2) + 破冰(2) + 共伴(1) + 近2期未開小號(1) + 5期熱門(1) + 核心(1)。" />
+                                    <StarRow stars={9} data={stats.star9} customDesc="次高頻拖號(2) + 破冰(2) + 共伴(1) + 近2期未開小號(2) + 5期熱門(2)。" />
+                                    <div className="lg:col-span-2">
+                                        <StarRow stars={10} data={stats.star10} customDesc="核心(2) + 回歸(1) + 破冰(1) + 共伴(2) + 次高頻拖號(2) + 未開小號(1) + 5熱(1)。" />
+                                    </div>
+                                </div>
+                            </section>
                         )}
 
+                        {/* ===================================================================== */}
+                        {/* 第三順位：趨勢數據                                                    */}
+                        {/* ===================================================================== */}
                         {activeTab === 'trends' && stats && (
-                            <div className="animate-fade-in space-y-4">
-                                <div className="bg-white p-4 rounded-xl border shadow-sm">
-                                    <h3 className="font-bold text-rose-600 mb-3 border-b pb-2">🔥 近 5 期高頻號 (小於5次, Top 5)</h3>
-                                    <div className="flex flex-wrap gap-3">
-                                        {stats.hot5_top5.map(item => (
-                                            <div key={item.num} className="flex flex-col items-center">
-                                                <NumberBadge num={item.num} size="small" source="N7" />
-                                                <span className="text-[10px] text-gray-500 mt-1">{item.count}次</span>
-                                            </div>
-                                        ))}
+                            <section className="animate-fade-in space-y-5">
+                                <div className="flex flex-wrap items-center justify-between gap-2">
+                                    <div>
+                                        <h2 className="text-xl sm:text-2xl font-black text-emerald-300 flex items-center gap-2">
+                                            📊 賓果大數據冷熱與週期趨勢儀表板
+                                        </h2>
+                                        <p className="text-xs sm:text-sm text-slate-400 mt-0.5">點擊各卡片內的「💡 分析原理」可展開查看統計判讀規則</p>
                                     </div>
+                                    <button onClick={() => setActiveTab('picks')} className="text-xs sm:text-sm px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300">
+                                        ← 返回推薦
+                                    </button>
                                 </div>
-                                <div className="bg-white p-4 rounded-xl border shadow-sm">
-                                    <h3 className="font-bold text-teal-600 mb-3 border-b pb-2">🧲 多重牽引號 (Top1+Top2 重疊指向)</h3>
-                                    {stats.multiPulled && stats.multiPulled.length > 0 ? (
-                                        <div className="flex flex-wrap gap-3">
-                                            {stats.multiPulled.map(item => (
-                                                <div key={item.num} className="flex flex-col items-center">
-                                                    <NumberBadge num={item.num} size="small" source="N3" />
-                                                    <span className="text-[10px] text-gray-500 mt-1">被指向 {item.count} 次</span>
-                                                </div>
-                                            ))}
-                                        </div>
-                                    ) : (
-                                        <div className="text-xs text-gray-400 py-2">本期無明顯重疊的多重牽引號碼</div>
-                                    )}
-                                </div>
-                                <div className="bg-white p-4 rounded-xl border shadow-sm">
-                                    <h3 className="font-bold text-amber-600 mb-3 border-b pb-2">🎯 尾數強勢號 (10局佔比 25%~30%)</h3>
-                                    {stats.strongTails.length > 0 ? (
-                                        <div className="flex flex-wrap gap-3">
-                                            {stats.strongTails.map(item => (
-                                                <div key={item.tail} className="flex flex-col items-center justify-center bg-amber-50 w-14 h-14 rounded-lg border border-amber-200 shadow-sm">
-                                                    <span className="text-lg font-bold text-amber-600">{item.tail}尾</span>
-                                                    <span className="text-[9px] text-amber-800/70">{item.percentage}%</span>
-                                                </div>
-                                            ))}
-                                        </div>
-                                    ) : (
-                                        <div className="text-xs text-gray-400 py-2">近期無符合區間的強勢尾數</div>
-                                    )}
-                                </div>
-                                <div className="bg-white p-4 rounded-xl border shadow-sm">
-                                    <h3 className="font-bold text-red-600 mb-3 border-b pb-2">🔥 近 20 期高頻號 (Top 3)</h3>
-                                    <div className="flex flex-wrap gap-3">
-                                        {stats.hot20_top3.map(item => (
-                                            <div key={item.num} className="flex flex-col items-center">
-                                                <NumberBadge num={item.num} size="small" />
-                                                <span className="text-[10px] text-gray-500 mt-1">{item.count}次</span>
-                                            </div>
-                                        ))}
-                                    </div>
-                                </div>
-                                <div className="bg-white p-4 rounded-xl border shadow-sm">
-                                    <h3 className="font-bold text-blue-600 mb-3 border-b pb-2">❄️ 最長遺漏極冷號 (Top 3)</h3>
-                                    <div className="flex flex-wrap gap-3">
-                                        {stats.cold_top3.map(item => (
-                                            <div key={item.num} className="flex flex-col items-center">
-                                                <NumberBadge num={item.num} size="small" />
-                                                <span className="text-[10px] text-gray-500 mt-1">漏{item.gap}期</span>
-                                            </div>
-                                        ))}
-                                    </div>
-                                </div>
-                                <div className="bg-white p-4 rounded-xl border shadow-sm">
-                                    <h3 className="font-bold text-purple-600 mb-3 border-b pb-2">🦘 近 100 期高頻跳期號</h3>
-                                    <div className="space-y-4">
+
+                                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                                    {/* 卡片 1：近 5 期高頻號 */}
+                                    <div className="glass-card p-5 rounded-2xl flex flex-col justify-between space-y-3">
                                         <div>
-                                            <div className="text-xs font-bold text-gray-600 mb-2">2期跳 (間隔1期)</div>
-                                            <div className="flex flex-wrap gap-3">
-                                                {stats.jump2_top3.map(item => (
-                                                    <div key={item.num} className="flex flex-col items-center">
-                                                        <NumberBadge num={item.num} size="small" />
-                                                        <span className="text-[10px] text-gray-500 mt-1">{item.count}次</span>
-                                                    </div>
-                                                ))}
+                                            <div className="flex items-center justify-between mb-2">
+                                                <h3 className="font-extrabold text-base text-rose-400 flex items-center gap-1.5">
+                                                    <span>🔥</span> 近 5 期高頻號 (Top 5)
+                                                </h3>
+                                                <span className="text-xs text-slate-400">N7 指標</span>
                                             </div>
-                                        </div>
-                                        <div>
-                                            <div className="text-xs font-bold text-gray-600 mb-2">3期跳 (間隔2期)</div>
-                                            <div className="flex flex-wrap gap-3">
-                                                {stats.jump3_top3.map(item => (
-                                                    <div key={item.num} className="flex flex-col items-center">
-                                                        <NumberBadge num={item.num} size="small" />
-                                                        <span className="text-[10px] text-gray-500 mt-1">{item.count}次</span>
+                                            <details className="mb-3 bg-slate-950/70 border border-slate-800 rounded-xl p-2.5 text-xs">
+                                                <summary className="font-bold text-amber-300 cursor-pointer flex items-center justify-between list-none">
+                                                    <span>💡 分析原理：短線爆發動能</span>
+                                                    <span>展開 ▼</span>
+                                                </summary>
+                                                <p className="text-slate-300 mt-2 leading-relaxed">
+                                                    統計最近 5 期內出現次數最高（小於 5 次）的強勢號碼，並自動過濾近 2 期已連莊過熱的球號，捕捉短線正處於上升波段的強勢主支。
+                                                </p>
+                                            </details>
+                                            <div className="flex flex-wrap gap-3 pt-1">
+                                                {stats.hot5_top5.map(item => (
+                                                    <div key={item.num} className="flex flex-col items-center bg-slate-950/75 px-3 py-2 rounded-xl border border-slate-800">
+                                                        <NumberBadge num={item.num} size="small" source="N7" />
+                                                        <span className="text-[11px] font-num font-bold text-rose-300 mt-1.5">{item.count} 次</span>
                                                     </div>
                                                 ))}
                                             </div>
                                         </div>
                                     </div>
+
+                                    {/* 卡片 2：多重牽引號 */}
+                                    <div className="glass-card p-5 rounded-2xl flex flex-col justify-between space-y-3">
+                                        <div>
+                                            <div className="flex items-center justify-between mb-2">
+                                                <h3 className="font-extrabold text-base text-emerald-400 flex items-center gap-1.5">
+                                                    <span>🧲</span> 多重牽引號 (重疊指向)
+                                                </h3>
+                                                <span className="text-xs text-slate-400">N3 核心</span>
+                                            </div>
+                                            <details className="mb-3 bg-slate-950/70 border border-slate-800 rounded-xl p-2.5 text-xs">
+                                                <summary className="font-bold text-emerald-300 cursor-pointer flex items-center justify-between list-none">
+                                                    <span>💡 分析原理：交叉拖牌共識</span>
+                                                    <span>展開 ▼</span>
+                                                </summary>
+                                                <p className="text-slate-300 mt-2 leading-relaxed">
+                                                    將最新一期開出的 20 顆號碼各自推算出的「最高頻」與「次高頻」拖號進行交叉比對，篩選出同時被 2 顆以上獎號共同指向的焦點球。
+                                                </p>
+                                            </details>
+                                            {stats.multiPulled && stats.multiPulled.length > 0 ? (
+                                                <div className="flex flex-wrap gap-3 pt-1">
+                                                    {stats.multiPulled.map(item => (
+                                                        <div key={item.num} className="flex flex-col items-center bg-slate-950/75 px-3 py-2 rounded-xl border border-slate-800">
+                                                            <NumberBadge num={item.num} size="small" source="N3" />
+                                                            <span className="text-[11px] font-num font-bold text-emerald-300 mt-1.5">指向 {item.count} 次</span>
+                                                        </div>
+                                                    ))}
+                                                </div>
+                                            ) : (
+                                                <div className="text-xs text-slate-500 py-4 text-center bg-slate-950/50 rounded-xl border border-slate-800">本期無明顯重疊的多重牽引號碼</div>
+                                            )}
+                                        </div>
+                                    </div>
+
+                                    {/* 卡片 3：尾數強勢號 */}
+                                    <div className="glass-card p-5 rounded-2xl flex flex-col justify-between space-y-3">
+                                        <div>
+                                            <div className="flex items-center justify-between mb-2">
+                                                <h3 className="font-extrabold text-base text-fuchsia-400 flex items-center gap-1.5">
+                                                    <span>🎯</span> 尾數強勢號 (25%~30%)
+                                                </h3>
+                                                <span className="text-xs text-slate-400">N8 濾網</span>
+                                            </div>
+                                            <details className="mb-3 bg-slate-950/70 border border-slate-800 rounded-xl p-2.5 text-xs">
+                                                <summary className="font-bold text-fuchsia-300 cursor-pointer flex items-center justify-between list-none">
+                                                    <span>💡 分析原理：同尾群聚甜蜜點</span>
+                                                    <span>展開 ▼</span>
+                                                </summary>
+                                                <p className="text-slate-300 mt-2 leading-relaxed">
+                                                    賓果 01～80 每個尾數共有 8 顆球，近 10 局理論開出率為 25%。鎖定佔比落在 25%～30% 的健康強勢尾數，避開過度透支的極端熱尾。
+                                                </p>
+                                            </details>
+                                            {stats.strongTails.length > 0 ? (
+                                                <div className="flex flex-wrap gap-3 pt-1">
+                                                    {stats.strongTails.map(item => (
+                                                        <div key={item.tail} className="flex flex-col items-center justify-center bg-fuchsia-950/40 w-16 h-16 rounded-xl border border-fuchsia-500/40 shadow-sm">
+                                                            <span className="text-base font-black text-fuchsia-300 font-num">{item.tail} 尾</span>
+                                                            <span className="text-[11px] font-num text-amber-300 mt-0.5">{item.percentage}%</span>
+                                                        </div>
+                                                    ))}
+                                                </div>
+                                            ) : (
+                                                <div className="text-xs text-slate-500 py-4 text-center bg-slate-950/50 rounded-xl border border-slate-800">近期無符合區間的強勢尾數</div>
+                                            )}
+                                        </div>
+                                    </div>
+
+                                    {/* 卡片 4：近 20 期高頻號 */}
+                                    <div className="glass-card p-5 rounded-2xl flex flex-col justify-between space-y-3">
+                                        <div>
+                                            <div className="flex items-center justify-between mb-2">
+                                                <h3 className="font-extrabold text-base text-amber-300 flex items-center gap-1.5">
+                                                    <span>🏆</span> 近 20 期高頻號 (Top 3)
+                                                </h3>
+                                                <span className="text-xs text-slate-400">波段熱球</span>
+                                            </div>
+                                            <details className="mb-3 bg-slate-950/70 border border-slate-800 rounded-xl p-2.5 text-xs">
+                                                <summary className="font-bold text-amber-300 cursor-pointer flex items-center justify-between list-none">
+                                                    <span>💡 分析原理：中期波段主軸</span>
+                                                    <span>展開 ▼</span>
+                                                </summary>
+                                                <p className="text-slate-300 mt-2 leading-relaxed">
+                                                    理論上每顆球在 20 期內平均開出 5 次，統計近期出現頻率最高的 Top 3 號碼，適合作為多星包牌的穩定底膽。
+                                                </p>
+                                            </details>
+                                            <div className="flex flex-wrap gap-3 pt-1">
+                                                {stats.hot20_top3.map(item => (
+                                                    <div key={item.num} className="flex flex-col items-center bg-slate-950/75 px-3.5 py-2 rounded-xl border border-slate-800">
+                                                        <NumberBadge num={item.num} size="small" source="GOLD" />
+                                                        <span className="text-[11px] font-num font-bold text-amber-300 mt-1.5">{item.count} 次</span>
+                                                    </div>
+                                                ))}
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    {/* 卡片 5：最長遺漏極冷號 */}
+                                    <div className="glass-card p-5 rounded-2xl flex flex-col justify-between space-y-3">
+                                        <div>
+                                            <div className="flex items-center justify-between mb-2">
+                                                <h3 className="font-extrabold text-base text-sky-400 flex items-center gap-1.5">
+                                                    <span>❄️</span> 最長遺漏極冷號 (Top 3)
+                                                </h3>
+                                                <span className="text-xs text-slate-400">N5 破冰</span>
+                                            </div>
+                                            <details className="mb-3 bg-slate-950/70 border border-slate-800 rounded-xl p-2.5 text-xs">
+                                                <summary className="font-bold text-sky-300 cursor-pointer flex items-center justify-between list-none">
+                                                    <span>💡 分析原理：極冷反轉破冰</span>
+                                                    <span>展開 ▼</span>
+                                                </summary>
+                                                <p className="text-slate-300 mt-2 leading-relaxed">
+                                                    掃描目前連續未開期數最久的 Top 3 極冷號。當遺漏期數拉長至極限時，具備高度均值回歸與破冰補開動能。
+                                                </p>
+                                            </details>
+                                            <div className="flex flex-wrap gap-3 pt-1">
+                                                {stats.cold_top3.map(item => (
+                                                    <div key={item.num} className="flex flex-col items-center bg-slate-950/75 px-3.5 py-2 rounded-xl border border-slate-800">
+                                                        <NumberBadge num={item.num} size="small" source="N5" />
+                                                        <span className="text-[11px] font-num font-bold text-sky-300 mt-1.5">漏 {item.gap} 期</span>
+                                                    </div>
+                                                ))}
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    {/* 卡片 6：近 100 期高頻跳期號 */}
+                                    <div className="glass-card p-5 rounded-2xl flex flex-col justify-between space-y-3">
+                                        <div>
+                                            <div className="flex items-center justify-between mb-2">
+                                                <h3 className="font-extrabold text-base text-purple-400 flex items-center gap-1.5">
+                                                    <span>🦘</span> 近 100 期高頻跳期號
+                                                </h3>
+                                                <span className="text-xs text-slate-400">節奏週期</span>
+                                            </div>
+                                            <details className="mb-3 bg-slate-950/70 border border-slate-800 rounded-xl p-2.5 text-xs">
+                                                <summary className="font-bold text-purple-300 cursor-pointer flex items-center justify-between list-none">
+                                                    <span>💡 分析原理：2期跳與3期跳節奏</span>
+                                                    <span>展開 ▼</span>
+                                                </summary>
+                                                <p className="text-slate-300 mt-2 leading-relaxed">
+                                                    統計近 100 期中「開出後間隔 1 期再開（2期跳）」與「間隔 2 期再開（3期跳）」次數最多的號碼，掌握特定球號的開獎節奏。
+                                                </p>
+                                            </details>
+                                            <div className="grid grid-cols-2 gap-3 pt-1">
+                                                <div className="bg-slate-950/75 p-2.5 rounded-xl border border-slate-800">
+                                                    <div className="text-[11px] font-bold text-purple-300 mb-2 text-center">2期跳 (隔1期)</div>
+                                                    <div className="flex justify-center gap-2">
+                                                        {stats.jump2_top3.map(item => (
+                                                            <div key={item.num} className="flex flex-col items-center">
+                                                                <NumberBadge num={item.num} size="tiny" source="N4" />
+                                                                <span className="text-[10px] font-num text-slate-400 mt-1">{item.count}次</span>
+                                                            </div>
+                                                        ))}
+                                                    </div>
+                                                </div>
+                                                <div className="bg-slate-950/75 p-2.5 rounded-xl border border-slate-800">
+                                                    <div className="text-[11px] font-bold text-sky-300 mb-2 text-center">3期跳 (隔2期)</div>
+                                                    <div className="flex justify-center gap-2">
+                                                        {stats.jump3_top3.map(item => (
+                                                            <div key={item.num} className="flex flex-col items-center">
+                                                                <NumberBadge num={item.num} size="tiny" source="N2" />
+                                                                <span className="text-[10px] font-num text-slate-400 mt-1">{item.count}次</span>
+                                                            </div>
+                                                        ))}
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
                                 </div>
-                            </div>
+                            </section>
                         )}
 
+                        {/* ===================================================================== */}
+                        {/* 第四順位：牽引分析                                                    */}
+                        {/* ===================================================================== */}
                         {activeTab === 'details' && stats && (
-                            <div className="animate-fade-in space-y-3">
-                                <div className="bg-indigo-50 p-3 rounded-lg border border-indigo-100 mb-2">
-                                    <h3 className="text-sm font-bold text-indigo-800">最新期號碼牽引預測</h3>
-                                    <p className="text-[10px] text-indigo-600 mt-1">取最新一期開出的20個號碼，分別列出歷史資料中，該號碼開出後下一期「最高頻」與「次高頻」的拖號。</p>
+                            <section className="animate-fade-in space-y-5">
+                                <div className="glass-card p-5 rounded-2xl border-emerald-500/30 flex flex-wrap items-center justify-between gap-3">
+                                    <div>
+                                        <h2 className="text-lg sm:text-xl font-black text-emerald-300 flex items-center gap-2">
+                                            🧲 最新一期 20 碼歷史牽引矩陣
+                                        </h2>
+                                        <p className="text-xs sm:text-sm text-slate-300 mt-1">
+                                            追蹤最新一期開出的 20 個號碼，分別列出歷史資料庫中該號碼開出後下一期「🥇 最高頻」與「🥈 次高頻」的連動拖號。
+                                        </p>
+                                    </div>
+                                    <button onClick={() => setActiveTab('picks')} className="text-xs sm:text-sm px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 shrink-0">
+                                        ← 返回推薦
+                                    </button>
                                 </div>
-                                <div className="grid grid-cols-1 gap-3">
+
+                                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                                     {stats.trailDetails.map((item) => (
-                                        <div key={item.source} className="bg-white p-3 rounded-xl border-l-4 border-l-teal-500 shadow-sm flex items-center justify-between">
-                                            <div className="flex flex-col items-center border-r border-gray-100 pr-4 mr-2">
-                                                <span className="text-[10px] text-gray-400 font-bold mb-1">本期號碼</span>
-                                                <NumberBadge num={item.source} size="normal" />
+                                        <div key={item.source} className="glass-card p-4 rounded-2xl border-l-4 border-l-emerald-500 flex items-center justify-between gap-3 hover:border-emerald-400 transition">
+                                            <div className="flex flex-col items-center border-r border-slate-800 pr-3 shrink-0">
+                                                <span className="text-[10px] text-amber-300 font-bold mb-1.5">上期開出</span>
+                                                <NumberBadge num={item.source} size="normal" source="GOLD" />
                                             </div>
-                                            <div className="flex-1 flex flex-col gap-1.5">
-                                                <div className="flex justify-between items-center bg-gray-50 px-2 py-1.5 rounded">
-                                                    <span className="text-[10px] text-teal-700 font-bold flex items-center gap-1">🥇 最高頻</span>
-                                                    <div className="flex items-center gap-2">
-                                                        <NumberBadge num={item.top1} size="small" source="N3" />
-                                                        <span className="text-[10px] text-gray-400 w-7 text-right">{item.top1Count}次</span>
+                                            <div className="flex-1 flex flex-col gap-2">
+                                                <div className="flex justify-between items-center bg-slate-950/80 px-2.5 py-1.5 rounded-xl border border-slate-800/80">
+                                                    <span className="text-[11px] text-amber-300 font-bold">🥇 最高頻</span>
+                                                    <div className="flex items-center gap-1.5">
+                                                        <NumberBadge num={item.top1} size="tiny" source="N3" />
+                                                        <span className="text-[11px] font-num text-slate-400 w-8 text-right">{item.top1Count}次</span>
                                                     </div>
                                                 </div>
-                                                <div className="flex justify-between items-center bg-gray-50 px-2 py-1.5 rounded">
-                                                    <span className="text-[10px] text-teal-600 font-semibold flex items-center gap-1">🥈 次高頻</span>
-                                                    <div className="flex items-center gap-2">
-                                                        <NumberBadge num={item.top2} size="small" source="N3" />
-                                                        <span className="text-[10px] text-gray-400 w-7 text-right">{item.top2Count}次</span>
+                                                <div className="flex justify-between items-center bg-slate-950/80 px-2.5 py-1.5 rounded-xl border border-slate-800/80">
+                                                    <span className="text-[11px] text-emerald-300 font-semibold">🥈 次高頻</span>
+                                                    <div className="flex items-center gap-1.5">
+                                                        <NumberBadge num={item.top2} size="tiny" source="N3" />
+                                                        <span className="text-[11px] font-num text-slate-400 w-8 text-right">{item.top2Count}次</span>
                                                     </div>
                                                 </div>
                                             </div>
                                         </div>
                                     ))}
                                 </div>
-                            </div>
+                            </section>
                         )}
-                    </div>
 
-                    <div className="fixed bottom-0 w-full bg-white border-t flex justify-around p-1 pb-safe shadow-[0_-10px_20px_-10px_rgba(0,0,0,0.1)] z-50">
-                        <button onClick={() => setActiveTab('input')} className={`flex flex-col items-center gap-1 w-1/5 py-2 ${activeTab === 'input' ? 'text-blue-600 font-bold' : 'text-gray-400'}`}>
-                            <IconDatabase /><span className="text-[10px] whitespace-nowrap">資料庫</span>
-                        </button>
-                        <button onClick={() => setActiveTab('picks')} className={`flex flex-col items-center gap-1 w-1/5 py-2 ${activeTab === 'picks' ? 'text-blue-600 font-bold' : 'text-gray-400'}`}>
-                            <IconTarget /><span className="text-[10px] whitespace-nowrap">推薦</span>
-                        </button>
-                        <button onClick={() => setActiveTab('logic')} className={`flex flex-col items-center gap-1 w-1/5 py-2 ${activeTab === 'logic' ? 'text-blue-600 font-bold' : 'text-gray-400'}`}>
-                            <IconBookOpen /><span className="text-[10px] whitespace-nowrap">邏輯</span>
-                        </button>
-                        <button onClick={() => setActiveTab('trends')} className={`flex flex-col items-center gap-1 w-1/5 py-2 ${activeTab === 'trends' ? 'text-indigo-600 font-bold' : 'text-gray-400'}`}>
-                            <IconTrendingUp /><span className="text-[10px] whitespace-nowrap">趨勢</span>
-                        </button>
-                        <button onClick={() => setActiveTab('details')} className={`flex flex-col items-center gap-1 w-1/5 py-2 ${activeTab === 'details' ? 'text-teal-600 font-bold' : 'text-gray-400'}`}>
-                            <IconNetwork /><span className="text-[10px] whitespace-nowrap">牽引</span>
-                        </button>
-                        <a href="https://kokko-travel.com/binggo/money.html" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center gap-1 w-1/5 py-2 text-amber-500 hover:text-amber-600 font-bold">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 18V6"></path><path d="M9 14.5c0 1.5 1.5 2.5 3 2.5s3-1 3-2.5-1.5-2.5-3-2.5-3-1-3-2.5 1.5-2.5 3-2.5 3 1 3 2.5"></path></svg>
-                            <span className="text-[10px] whitespace-nowrap">招財指南</span>
-                        </a>
-                    </div>
+                        {/* ===================================================================== */}
+                        {/* 第五順位：星級邏輯詳解                                                   */}
+                        {/* ===================================================================== */}
+                        {activeTab === 'logic' && (
+                            <section className="animate-fade-in space-y-5">
+                                <div className="flex flex-wrap items-center justify-between gap-2">
+                                    <div>
+                                        <h2 className="text-xl sm:text-2xl font-black text-amber-300 flex items-center gap-2">
+                                            📖 BINGO AI 演算法與星級配號邏輯詳解
+                                        </h2>
+                                        <p className="text-xs sm:text-sm text-slate-400 mt-0.5">公開透明的 8 大選號基因指標與 2 星至 10 星組合配比結構</p>
+                                    </div>
+                                    <button onClick={() => setActiveTab('picks')} className="text-xs sm:text-sm px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300">
+                                        ← 返回推薦
+                                    </button>
+                                </div>
+
+                                <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                                    <div className="lg:col-span-5 glass-card p-5 rounded-2xl space-y-3">
+                                        <h3 className="font-extrabold text-amber-300 text-base border-b border-slate-800 pb-2.5">
+                                            🧬 8 大選號基因代號說明
+                                        </h3>
+                                        <ul className="space-y-2.5 text-xs sm:text-sm text-slate-300">
+                                            <li className="p-2.5 rounded-xl bg-slate-950/75 border border-slate-800/80"><strong className="text-red-400">N1 溫熱核心：</strong>近 10 期出現 2～3 次且牽引總分最高的核心穩定球。</li>
+                                            <li className="p-2.5 rounded-xl bg-slate-950/75 border border-slate-800/80"><strong className="text-cyan-400">N2 回歸潛力：</strong>近 10 期出現 2 次且近期輪空，具備週期回歸動能。</li>
+                                            <li className="p-2.5 rounded-xl bg-slate-950/75 border border-slate-800/80"><strong className="text-emerald-400">N3 次高頻拖號：</strong>根據最新一期 20 顆獎號，追蹤歷史下一期「次高頻」與「多重牽引」號碼。</li>
+                                            <li className="p-2.5 rounded-xl bg-slate-950/75 border border-slate-800/80"><strong className="text-purple-400">N4 強勢共伴：</strong>與當下已選核心號碼在歷史上同台共現率最高的伴侶球。</li>
+                                            <li className="p-2.5 rounded-xl bg-slate-950/75 border border-slate-800/80"><strong className="text-orange-400">N5 極冷破冰：</strong>遺漏期數最長（連續最久未開）的極冷反轉號碼。</li>
+                                            <li className="p-2.5 rounded-xl bg-slate-950/75 border border-slate-800/80"><strong className="text-slate-300">N6 未開小號：</strong>近 2 期皆未開出，且範圍鎖定在 01～10 之間的補位小號。</li>
+                                            <li className="p-2.5 rounded-xl bg-slate-950/75 border border-slate-800/80"><strong className="text-rose-400">N7 近 5 期熱球：</strong>近 5 期內出現頻率極高、短線極度強勢的號碼（已排除近 2 期連莊過熱球）。</li>
+                                            <li className="p-2.5 rounded-xl bg-slate-950/75 border border-slate-800/80"><strong className="text-fuchsia-400">N8 強尾過濾：</strong>符合近 10 局尾數佔比 25%～30% 的強勢尾數，並自動避免同尾重複。</li>
+                                        </ul>
+                                    </div>
+
+                                    <div className="lg:col-span-7 glass-card p-5 rounded-2xl space-y-3">
+                                        <h3 className="font-extrabold text-emerald-300 text-base border-b border-slate-800 pb-2.5">
+                                            🎯 各星級黃金配號公式（2 星 ～ 10 星）
+                                        </h3>
+                                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-slate-300">
+                                            <div className="p-3 rounded-xl bg-slate-950/75 border border-slate-800">
+                                                <strong className="text-amber-300 block mb-1">2 星推薦</strong>
+                                                核心(2)
+                                            </div>
+                                            <div className="p-3 rounded-xl bg-slate-950/75 border border-slate-800">
+                                                <strong className="text-amber-300 block mb-1">3 星雙組合</strong>
+                                                組合A：破冰(1) + 5熱(2)<br/>
+                                                組合B：拖號(2) + 多重牽引號(1)
+                                            </div>
+                                            <div className="p-3 rounded-xl bg-slate-950/75 border border-slate-800">
+                                                <strong className="text-amber-300 block mb-1">4 星雙組合</strong>
+                                                組合A：核心(2) + 5熱(1) + 破冰(1)<br/>
+                                                組合B：多重牽引(1) + 拖號(2) + 核心(1)
+                                            </div>
+                                            <div className="p-3 rounded-xl bg-slate-950/75 border border-slate-800">
+                                                <strong className="text-amber-300 block mb-1">5 星推薦</strong>
+                                                5熱(2) + 強尾(1) + 拖號(2)
+                                            </div>
+                                            <div className="p-3 rounded-xl bg-slate-950/75 border border-slate-800">
+                                                <strong className="text-amber-300 block mb-1">6 星推薦</strong>
+                                                5熱(2) + 拖號(1) + 強尾(1) + 共伴(1) + 破冰(1)
+                                            </div>
+                                            <div className="p-3 rounded-xl bg-slate-950/75 border border-slate-800">
+                                                <strong className="text-amber-300 block mb-1">7 星推薦</strong>
+                                                拖號(2) + 破冰(2) + 共伴(2) + 近2期未開小號(1)
+                                            </div>
+                                            <div className="p-3 rounded-xl bg-slate-950/75 border border-slate-800">
+                                                <strong className="text-amber-300 block mb-1">8 星推薦</strong>
+                                                拖號(2) + 破冰(2) + 共伴(1) + 未開小號(1) + 5熱(1) + 核心(1)
+                                            </div>
+                                            <div className="p-3 rounded-xl bg-slate-950/75 border border-slate-800">
+                                                <strong className="text-amber-300 block mb-1">9 星推薦</strong>
+                                                拖號(2) + 破冰(2) + 共伴(1) + 未開小號(2) + 5熱(2)
+                                            </div>
+                                            <div className="sm:col-span-2 p-3 rounded-xl bg-slate-950/75 border border-amber-500/30">
+                                                <strong className="text-amber-300 block mb-1">10 星全維度配置</strong>
+                                                核心(2) + 回歸(1) + 破冰(1) + 共伴(2) + 拖號(2) + 未開小號(1) + 5熱(1)
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                        )}
+
+                        {/* 頁尾與社群捷徑 */}
+                        <footer className="text-center text-xs sm:text-sm text-slate-500 pt-8 pb-4 space-y-3 border-t border-slate-800/60">
+                            <div className="flex flex-wrap justify-center items-center gap-3 text-xs">
+                                <a href="https://line.me/ti/g2/OEat3DZXqNSXAY5_SzvDuDUqaCrqFkb7etKY8Q?utm_source=invitation&utm_medium=link_copy&utm_campaign=default" target="_blank" rel="noopener noreferrer" className="px-3.5 py-1.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/25 font-bold transition">
+                                    💚 加入 LINE 彩迷社團
+                                </a>
+                                <a href="https://www.threads.com/@lin.lin0425?igshid=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener noreferrer" className="px-3.5 py-1.5 rounded-full bg-slate-800/90 text-slate-200 border border-slate-700 hover:border-slate-500 font-bold transition">
+                                    @ Threads
+                                </a>
+                                <a href="https://www.instagram.com/lin.lin0425?avpt=MWVpbnJ6dDQzbXdrMQ%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" className="px-3.5 py-1.5 rounded-full bg-pink-500/15 text-pink-300 border border-pink-500/30 hover:bg-pink-500/25 font-bold transition">
+                                    📸 Instagram
+                                </a>
+                                <a href="https://imimdesginstudio.com/bingo/money.html" target="_blank" rel="noopener noreferrer" className="px-3.5 py-1.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 hover:bg-amber-500/25 font-bold transition">
+                                    💰 招財指南
+                                </a>
+                            </div>
+                            <p>資料由雲端資料庫自動同步台灣彩券賓果賓果開獎紀錄，僅供大數據統計研究與娛樂參考，請理性投注。</p>
+                        </footer>
+                    </main>
+
+                    {/* 手機版底部導覽列 */}
+                    <nav aria-label="手機版功能分頁導覽" className="md:hidden fixed bottom-0 inset-x-0 z-40 pb-safe bg-slate-950/95 backdrop-blur-xl border-t border-slate-800 px-1 py-1.5">
+                        <div className="grid grid-cols-6 gap-1">
+                            {navItems.map(item => (
+                                <button
+                                    key={item.id}
+                                    onClick={() => setActiveTab(item.id)}
+                                    className={`flex flex-col items-center justify-center gap-1 py-1.5 px-0.5 rounded-xl font-bold transition ${
+                                        activeTab === item.id
+                                            ? 'text-amber-400 bg-amber-500/15'
+                                            : 'text-slate-400 hover:text-slate-200'
+                                    }`}
+                                >
+                                    <span className="text-base leading-none">{item.icon}</span>
+                                    <span className="text-[10px] whitespace-nowrap">{item.mobileLabel}</span>
+                                </button>
+                            ))}
+                            <a
+                                href="https://imimdesginstudio.com/bingo/money.html"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="flex flex-col items-center justify-center gap-1 py-1.5 px-0.5 rounded-xl text-amber-400 hover:bg-amber-500/10 font-bold transition"
+                            >
+                                <span className="text-base leading-none">💰</span>
+                                <span className="text-[10px] whitespace-nowrap">招財</span>
+                            </a>
+                        </div>
+                    </nav>
                 </div>
             );
         }
