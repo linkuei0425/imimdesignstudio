@@ -53,11 +53,7 @@
   }
   .cover-sub {
     font-family: var(--serif); font-size: clamp(13px, 3.4vw, 15px);
-    letter-spacing: 0.14em; color: var(--gold);
-  }
-  .cover-artist {
-    font-family: var(--serif); font-size: 13px; letter-spacing: 0.18em;
-    color: var(--muted); margin-top: 10px;
+    letter-spacing: 0.12em; color: var(--gold); line-height: 1.65;
   }
   .cover-actions {
     display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 32px;
@@ -123,9 +119,9 @@
   .card-2d .art-box {
     width: 100%; max-width: 204px; aspect-ratio: 1 / 1;
     box-shadow: 0 12px 26px rgba(0, 0, 0, 0.42);
-    background: #3d3731;
+    background: #3d3731; overflow: hidden;
   }
-  .card-2d .art-box.circle { border-radius: 50%; overflow: hidden; }
+  .card-2d .art-box.circle { border-radius: 50%; }
   .card-2d img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .card-2d .plaque { margin-top: 14px; text-align: center; width: 100%; }
   .card-2d .p-num { font-size: 10px; letter-spacing: 0.18em; color: var(--gold); }
@@ -158,16 +154,57 @@
     appearance: none; font-size: 11.5px; padding: 4px 9px; border-radius: 999px;
     background: transparent; border: 1px solid transparent;
     color: var(--ink); cursor: pointer; white-space: nowrap; font-family: var(--sans);
+    display: inline-flex; align-items: center; gap: 4px;
     transition: background 0.15s, border-color 0.15s, color 0.15s;
   }
   .tb-btn:hover { background: rgba(201, 174, 130, 0.14); }
   .tb-btn.active { background: var(--gold); color: #231e19; font-weight: 500; }
-  .tb-btn.sound-on { border-color: rgba(201, 174, 130, 0.5); color: var(--gold); }
-  @media (max-width: 600px) {
+  .tb-btn.sound-on { border-color: rgba(201, 174, 130, 0.55); color: var(--gold); background: rgba(201, 174, 130, 0.08); }
+  .eq-bars {
+    display: inline-flex; align-items: flex-end; gap: 1.5px; height: 10px; width: 10px;
+  }
+  .eq-bars i {
+    display: block; width: 2px; height: 4px; border-radius: 1px; background: currentColor;
+  }
+  .sound-on .eq-bars i:nth-child(1) { animation: eqPulse 0.9s ease-in-out infinite; }
+  .sound-on .eq-bars i:nth-child(2) { animation: eqPulse 0.7s ease-in-out 0.2s infinite; }
+  .sound-on .eq-bars i:nth-child(3) { animation: eqPulse 1.05s ease-in-out 0.4s infinite; }
+  @keyframes eqPulse {
+    0%, 100% { height: 3px; opacity: 0.55; }
+    50% { height: 10px; opacity: 1; }
+  }
+  @media (max-width: 620px) {
     .tb-brand { font-size: 12px; letter-spacing: 0.06em; }
     .tb-btn { font-size: 10.5px; padding: 4px 6px; }
     .status-pill { font-size: 10px; padding: 2px 6px; }
   }
+
+  /* ================= 頂部音景浮動控制面板 (Sound Popover) ================= */
+  #sound-popover {
+    position: fixed; top: 50px; right: 10px; z-index: 80;
+    width: min(304px, 92vw);
+    background: rgba(28, 24, 20, 0.95);
+    border: 1px solid rgba(201, 174, 130, 0.36);
+    border-radius: 12px; padding: 12px 13px 13px;
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.52);
+  }
+  .sp-head {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 8px;
+  }
+  .sp-title { font-family: var(--serif); font-size: 12.5px; letter-spacing: 0.14em; color: var(--gold); }
+  .sp-status {
+    font-size: 11px; color: #e2d9ca; line-height: 1.5;
+    padding: 7px 9px; border-radius: 7px; margin-bottom: 10px;
+    background: rgba(201, 174, 130, 0.08);
+    border: 1px solid rgba(201, 174, 130, 0.20);
+  }
+  .sp-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin-bottom: 10px;
+  }
+  .sp-grid .chip.span-2 { grid-column: span 2; }
+  .sp-note { font-size: 10px; color: var(--muted); line-height: 1.45; margin-top: 6px; }
 
   /* ================= 左上角可收合線框平面小地圖 (僅 3D 顯示) ================= */
   #minimap-wrap {
@@ -222,9 +259,9 @@
   #bottom-bar button:hover { background: rgba(201, 174, 130, 0.14); }
   #bottom-bar button.active { background: var(--gold); color: #231e19; font-weight: 500; }
   #bottom-bar .sep { width: 1px; height: 14px; background: rgba(201, 174, 130, 0.28); flex-shrink: 0; }
-  @media (max-width: 440px) {
-    #bottom-bar { gap: 1px; padding-left: 4px; padding-right: 4px; }
-    #bottom-bar button { font-size: 10.5px; padding: 6px 6px; }
+  @media (max-width: 480px) {
+    #bottom-bar { gap: 1px; padding-left: 3px; padding-right: 3px; }
+    #bottom-bar button { font-size: 10.5px; padding: 6px 5.5px; }
     #bottom-bar .sep { height: 12px; }
   }
 
@@ -392,7 +429,6 @@
   }
   #hs-card .hs-t { font-family: var(--serif); font-size: 13px; color: var(--gold); }
   #hs-card .hs-d { font-size: 11.8px; color: var(--ink); margin-top: 2px; line-height: 1.5; }
-  /* 空間試掛 */
   #preview-wrap { width: 100%; display: flex; flex-direction: column; gap: 10px; }
   #preview-canvas {
     width: 100%; height: auto; aspect-ratio: 16 / 10; display: block;
@@ -442,9 +478,9 @@
   }
   .fc-art {
     width: 156px; height: 156px; margin: 14px auto 12px;
-    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45); background: #3a342e;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45); background: #3a342e; overflow: hidden;
   }
-  .fc-art.circle { border-radius: 50%; overflow: hidden; }
+  .fc-art.circle { border-radius: 50%; }
   .fc-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .fc-num { font-size: 10.5px; letter-spacing: 0.2em; color: var(--gold); }
   .fc-title { font-family: var(--serif); font-size: 20px; color: #f6efe3; margin-top: 4px; letter-spacing: 0.12em; }
@@ -480,8 +516,7 @@
   <div class="cover-card">
     <h1 class="cover-title">如是・無住</h1>
     <div class="cover-line"></div>
-    <div class="cover-sub">金剛經當代書藝 3D 線上展廳｜13 件典藏</div>
-    <div class="cover-artist">創作者｜林貞佑</div>
+    <div class="cover-sub">金剛經當代書藝 3D 線上展廳｜林貞佑 創作・13 件典藏</div>
     <div class="cover-actions">
       <button id="btn-enter-3d" class="btn-primary" onclick="window.__enterGallery && window.__enterGallery('3d')">進入 3D 展廳</button>
       <button id="btn-enter-2d" class="btn-ghost" onclick="window.__enterGallery && window.__enterGallery('2d')">2D 畫廊瀏覽</button>
@@ -509,10 +544,34 @@
     <button class="tb-btn active" data-theme="walnut-taupe">溫灰陶泥</button>
     <button class="tb-btn" data-theme="celadon-ink">青黛石韻</button>
     <button class="tb-btn" data-theme="charcoal-arch">沉墨岩廊</button>
-    <button id="tb-sound" class="tb-btn" title="切換展廳音景">靜音</button>
+    <button id="tb-sound" class="tb-btn" title="音景設定">
+      <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span id="tb-sound-label">靜音</span>
+    </button>
     <button id="tb-settings" class="tb-btn">設定</button>
   </div>
 </header>
+
+<!-- 頂部音景浮動面板 (Sound Popover) -->
+<div id="sound-popover" class="hidden">
+  <div class="sp-head">
+    <span class="sp-title">展廳音景（連續播放）</span>
+    <button id="sp-close" class="btn-sm">收合</button>
+  </div>
+  <div class="sp-status" id="sp-status">目前位置：前廳｜目前為靜音狀態</div>
+  <div class="sp-grid">
+    <button class="chip span-2" data-sound="auto">隨展間自動切換（推薦）</button>
+    <button class="chip active" data-sound="mute">靜音</button>
+    <button class="chip" data-sound="bowl">頌缽・連續</button>
+    <button class="chip" data-sound="rain">微雨・連續</button>
+    <button class="chip" data-sound="chime">風鈴・連續</button>
+  </div>
+  <div class="tune-row" style="margin-bottom:0">
+    <label><span>音景音量</span><span id="sp-v-vol">65%</span></label>
+    <input id="sp-r-vol" type="range" min="0" max="100" value="65">
+  </div>
+  <div class="sp-note">穿過月洞門／拱門時，會自動以 1.6 秒平滑交叉淡入淡出並伴隨一聲過門磬音。</div>
+</div>
 
 <!-- 左上角可收合線框平面小地圖（預設收合，僅 3D 模式顯示） -->
 <div id="minimap-wrap" class="hidden">
@@ -565,17 +624,21 @@
   </div>
   <div class="drawer-body">
     <div class="sec">
-      <div class="sec-t">展廳音景（預設靜音・無外部音檔）</div>
+      <div class="sec-t">展廳音景（連續播放・無外部音檔）</div>
+      <div class="seg" style="margin-bottom:6px">
+        <button class="chip" data-sound="auto" style="flex:1 1 100%">隨展間自動切換（推薦）</button>
+      </div>
       <div class="seg" style="margin-bottom:8px">
-        <button class="chip active" data-sound="off">靜音</button>
+        <button class="chip active" data-sound="mute">靜音</button>
         <button class="chip" data-sound="bowl">頌缽</button>
         <button class="chip" data-sound="rain">微雨</button>
         <button class="chip" data-sound="chime">風鈴</button>
       </div>
-      <div class="tune-row" style="margin-bottom:0">
-        <label><span>音景音量</span><span id="v-vol">45%</span></label>
-        <input id="r-vol" type="range" min="0" max="100" value="45">
+      <div class="tune-row" style="margin-bottom:4px">
+        <label><span>音景音量</span><span id="v-vol">65%</span></label>
+        <input id="r-vol" type="range" min="0" max="100" value="65">
       </div>
+      <div class="diag" id="dr-sound-status">目前位置：前廳｜目前為靜音狀態</div>
     </div>
 
     <div class="sec">
@@ -588,13 +651,18 @@
     </div>
 
     <div class="sec">
-      <div class="sec-t">原照裁切與空間</div>
+      <div class="sec-t">全館去白邊對齊與空間</div>
       <div class="seg" style="margin-bottom:8px">
         <button class="chip active" data-crop="fit">精準貼邊</button>
         <button class="chip" data-crop="full">完整原照</button>
       </div>
-      <div class="seg">
+      <div class="seg" style="margin-bottom:10px">
+        <button id="tog-auto-edge" class="chip active">智慧去白邊：開</button>
         <button id="tog-bench" class="chip active">顯示長椅：開</button>
+      </div>
+      <div class="tune-row" style="margin-bottom:0">
+        <label><span>全域去白邊縮放</span><span id="v-global-trim">102%</span></label>
+        <input id="r-global-trim" type="range" min="96" max="112" value="102">
       </div>
     </div>
 
@@ -620,7 +688,10 @@
         <label><span>Y 偏移</span><span id="v-oy">0%</span></label>
         <input id="r-oy" type="range" min="-20" max="20" value="0">
       </div>
-      <button id="btn-reset-tune" class="btn-sm" style="width:100%;margin-top:4px">重置此件微調</button>
+      <div class="seg" style="margin-top:6px">
+        <button id="btn-reset-tune" class="chip">重置此件</button>
+        <button id="btn-reset-all-tunes" class="chip">重置全部微調</button>
+      </div>
       <label class="file-btn">
         <span>替換此幅作品圖片</span>
         <input id="inp-file" type="file" accept="image/*">
@@ -635,7 +706,7 @@
   </div>
 </aside>
 
-<!-- 全螢幕燈箱（鑑賞暗房聚光 + 肌理熱點 + 空間試掛） -->
+<!-- 全螢幕燈箱（暗房聚光 + 肌理熱點 + 空間試掛） -->
 <div id="modal" class="hidden">
   <div class="modal-card">
     <div class="modal-top">
@@ -645,8 +716,8 @@
         <button class="btn-sm" data-mtab="preview">空間試掛</button>
       </div>
       <div class="modal-tools" id="m-view-tools">
-        <button id="m-tog-spot" class="btn-sm">聚光</button>
-        <button id="m-tog-hs" class="btn-sm solid">熱點</button>
+        <button id="m-tog-spot" class="btn-sm">暗房聚光</button>
+        <button id="m-tog-hs" class="btn-sm solid">肌理熱點</button>
         <span><b id="m-zval">1.0x</b></span>
         <input id="m-zrng" type="range" min="1" max="2.8" step="0.1" value="1">
         <button id="m-close" class="btn-sm">關閉</button>
@@ -772,7 +843,7 @@
   var Z_N = -6.5, Z_S = 9.8, LEN = Z_S - Z_N; // 16.3m
   var ROOM_H = 5.2;
   var PART_Z = 2.78, PART_T = 0.56; // 隔間牆佔 Z: +2.50 .. +3.06
-  var BOARD_THICK = 0.07;
+  var BOARD_THICK = 0.022; // 2.2cm 美術館薄型背板
 
   /* ==================== 3 款深邃礦物主題色盤（嚴格保留） ==================== */
   var THEMES = {
@@ -796,120 +867,120 @@
     }
   };
 
-  /* ==================== 13 件對稱典藏清單（數值完全不更動，擴充文案與熱點） ==================== */
+  /* ==================== 13 件對稱典藏清單（含精準裁切與 fullBleed） ==================== */
   var ARTWORKS = [
-    { id: 1,  file: 'IMG_0910.jpeg', title: '一切法無我',       text: '一切法無我 得成於忍 ～金剛經',                                                               zone: '內廳主牆（中）', shape: 'circle', size: 2.05, pos: [0,     2.00, -6.5], rotY: 0,            nx: 0,  nz: 1,  crop: { cx: 0.52,  cy: 0.51,  sizeBy: 'h', s: 0.68 }, edge: '#b7bcc0', base: '#cfd3d6', ink: '#1e2c44', fb: ['一切法無我', '得成於忍'],
+    { id: 1,  file: 'IMG_0910.jpeg', title: '一切法無我',       text: '一切法無我 得成於忍 ～金剛經',                                                               zone: '內廳主牆（中）', shape: 'circle', size: 2.05, pos: [0,     2.00, -6.5], rotY: 0,            nx: 0,  nz: 1,  crop: { cx: 0.52,  cy: 0.51,  sizeBy: 'h', s: 0.68 },  edge: '#b7bcc0', base: '#cfd3d6', ink: '#1e2c44', fb: ['一切法無我', '得成於忍'],
       plain: '當我們不再死守「我一定是對的」這份執念，內心便多出寬闊的餘裕，能安然承受世事的變化與不同。',
       bless: '今日願你少一分防備，多一分容納的自在。',
-      medium: '複合媒材・當代書藝｜圓形畫布｜創作者 林貞佑\n淡冷銀灰礦物層疊肌理，襯托沉穩靛藍直書，呈現澄靜無礙的空間氣度。',
+      medium: '複合媒材・礦物灰泥書藝｜圓形畫布｜創作者 林貞佑\n淡冷銀灰礦物層疊肌理，襯托沉穩靛藍直書，呈現澄靜無礙的空間氣度。',
       hotspots: [
         { x: 50, y: 46, title: '主句結構', desc: '中軸直書「一切法無我 得成於忍」，筆勢舒朗穩健，如置身月洞門正中的定心之柱。' },
         { x: 26, y: 66, title: '銀灰底層肌理', desc: '柔和的冷灰礦物層次，隨視角產生細微明暗過渡，象徵萬法不滯於單一相貌。' }
       ]
     },
-    { id: 2,  file: 'IMG_0919.jpeg', title: '如是',             text: '如是',                                                                                         zone: '內廳主牆（左）', shape: 'square', size: 1.55, pos: [-4.2,  1.95, -6.5], rotY: 0,            nx: 0,  nz: 1,  crop: { x: 0.24, y: 0.23, w: 0.52, h: 0.53 },         edge: '#9b9c96', base: '#b6b7b1', ink: '#1f1e1c', fb: ['如是'], goldDot: true,
+    { id: 2,  file: 'IMG_0919.jpeg', title: '如是',             text: '如是',                                                                                         zone: '內廳主牆（左）', shape: 'square', size: 1.55, pos: [-4.2,  1.95, -6.5], rotY: 0,            nx: 0,  nz: 1,  crop: { x: 0.24,  y: 0.23,  w: 0.52,  h: 0.53 },          edge: '#9b9c96', base: '#b6b7b1', ink: '#1f1e1c', fb: ['如是'], goldDot: true,
       plain: '「就是這樣，原本如此。」放下急於評判與改寫的衝動，單純而溫柔地如實看見當下每一刻。',
       bless: '此刻的你，本自具足，一切皆如是安好。',
-      medium: '複合媒材・當代書藝｜方形畫布｜創作者 林貞佑\n質樸水泥灰泥基底配點睛暖金，極簡二字留白深遠，如靜觀一念初生。',
+      medium: '複合媒材・礦物灰泥書藝｜方形畫布｜創作者 林貞佑\n質樸水泥灰泥基底配點睛暖金，極簡二字留白深遠，如靜觀一念初生。',
       hotspots: [
         { x: 50, y: 24, title: '畫龍點睛之金', desc: '灰泥上方綴以一抹內斂暖金圓點，在沉靜單色調裡點出明覺與微光。' },
         { x: 50, y: 54, title: '厚重沉墨「如是」', desc: '大字穩居畫面中央，起落簡淨俐落，保留大量礦物留白供觀者靜默呼吸。' }
       ]
     },
-    { id: 3,  file: 'IMG_0918.jpeg', title: '不取於相 如如不動', text: '不取於相 如如不動 ～金剛經',                                                                 zone: '內廳主牆（右）', shape: 'square', size: 1.55, pos: [4.2,   1.95, -6.5], rotY: 0,            nx: 0,  nz: 1,  crop: { x: 0.22, y: 0.20, w: 0.58, h: 0.59 },         edge: '#8d8f8b', base: '#a6a8a3', ink: '#1a1b1d', fb: ['不取於相', '如如不動'],
+    { id: 3,  file: 'IMG_0918.jpeg', title: '不取於相 如如不動', text: '不取於相 如如不動 ～金剛經',                                                                 zone: '內廳主牆（右）', shape: 'square', size: 1.55, pos: [4.2,   1.95, -6.5], rotY: 0,            nx: 0,  nz: 1,  crop: { x: 0.22,  y: 0.20,  w: 0.58,  h: 0.59 },          edge: '#8d8f8b', base: '#a6a8a3', ink: '#1a1b1d', fb: ['不取於相', '如如不動'],
       plain: '外在的讚譽或風浪只是暫時的表象，不被它們牽著走，內心就能像磐石一樣保持澄明與平靜。',
       bless: '風起雲湧之間，願你心有定錨、安然如如。',
-      medium: '複合媒材・當代書藝｜方形畫布｜創作者 林貞佑\n冷潤灰石質地與深濃墨色相融，展現經文「不動」的厚實與莊重。',
+      medium: '複合媒材・礦物灰泥書藝｜方形畫布｜創作者 林貞佑\n冷潤灰石質地與深濃墨色相融，展現經文「不動」的厚實與莊重。',
       hotspots: [
         { x: 58, y: 44, title: '沉著行筆', desc: '墨色濃重而內斂，線條轉折果斷不滯，呼應「不取於相」的清醒力道。' },
         { x: 30, y: 74, title: '石質刮痕', desc: '灰暗基底隱約可見自然堆疊的灰泥質感，如歷經風雨卻依舊靜默的山岩。' }
       ]
     },
-    { id: 4,  file: 'IMG_0907.jpeg', title: '降伏其心',         text: '降伏其心 ～金剛經',                                                                           zone: '內廳西牆',       shape: 'square', size: 1.48, pos: [-7.5,  1.92, -4.1], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { x: 0.21, y: 0.18, w: 0.59, h: 0.63 },         edge: '#9d9483', base: '#b4a996', ink: '#1e1b17', fb: ['降伏其心'],
+    { id: 4,  file: 'IMG_0907.jpeg', title: '降伏其心',         text: '降伏其心 ～金剛經',                                                                           zone: '內廳西牆',       shape: 'square', size: 1.48, pos: [-7.5,  1.92, -4.1], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { x: 0.216, y: 0.186, w: 0.577, h: 0.623 },         edge: '#9d9483', base: '#b4a996', ink: '#1e1b17', fb: ['降伏其心'],
       plain: '真正的力量不是強行壓抑念頭，而是溫柔地看見心裡的躁動與焦慮，陪著它慢慢沉澱下來。',
       bless: '慢下來，深呼吸，讓喧鬧的心輕輕落地。',
-      medium: '複合媒材・當代書藝｜方形畫布｜創作者 林貞佑\n剝落層疊的土灰礦物灰泥肌理，搭配沉黑飛白墨韻，如古城牆上歷久彌新的箴言。',
+      medium: '複合媒材・礦物灰泥書藝｜方形畫布｜創作者 林貞佑\n剝落層疊的土灰礦物灰泥肌理，搭配沉黑飛白墨韻，如古城牆上歷久彌新的箴言。',
       hotspots: [
         { x: 28, y: 34, title: '剝落土灰層疊', desc: '宛如歲月斑駁的牆面層次，裸露出底層溫潤土色與灰泥的對比張力。' },
         { x: 56, y: 50, title: '沉黑飛白筆觸', desc: '「降伏其心」墨跡蒼勁而帶自然飛白，像是在喧囂裡劃開一道安靜的空間。' }
       ]
     },
-    { id: 5,  file: 'IMG_0916.jpeg', title: '無諍三昧',         text: '無諍三昧 ～金剛經',                                                                           zone: '內廳西牆',       shape: 'square', size: 1.48, pos: [-7.5,  1.92, -1.6], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { x: 0.19, y: 0.15, w: 0.63, h: 0.70 },         edge: '#b3a487', base: '#cdc4b3', ink: '#21354f', fb: ['無諍三昧'], goldFoil: true,
+    { id: 5,  file: 'IMG_0916.jpeg', title: '無諍三昧',         text: '無諍三昧 ～金剛經',                                                                           zone: '內廳西牆',       shape: 'square', size: 1.48, pos: [-7.5,  1.92, -1.6], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { x: 0.19,  y: 0.15,  w: 0.63,  h: 0.70 },          edge: '#b3a487', base: '#cdc4b3', ink: '#21354f', fb: ['無諍三昧'], goldFoil: true,
       plain: '停止無謂的比較與爭辯，把力氣收回來照顧自己的清淨，和諧便會自然而然地顯現。',
       bless: '今日不必贏過誰，安然做個溫柔的傾聽者。',
-      medium: '複合媒材・當代書藝｜方形畫布｜創作者 林貞佑\n淺暖礦物底上點綴金箔斑駁肌理，配以深藍書寫，流露典雅從容的和氣。',
+      medium: '複合媒材・礦物灰泥書藝｜方形畫布｜創作者 林貞佑\n淺暖礦物底上點綴金箔斑駁肌理，配以深藍書寫，流露典雅從容的和氣。',
       hotspots: [
         { x: 34, y: 30, title: '金箔斑駁肌理', desc: '細碎而不張揚的金箔錯落其中，在低照度光線下呈現溫潤而不刺眼的古樸光澤。' },
         { x: 52, y: 54, title: '靛藍靜氣書藝', desc: '深藍色字跡落於暖金灰底上，冷暖相濟，傳遞「無諍」的安定與寬和。' }
       ]
     },
-    { id: 6,  file: 'IMG_0913.jpeg', title: '諸菩薩摩訶薩',     text: '諸菩薩摩訶薩 應如是生清淨心 不應住色生心 不應住聲香味觸法生心 應無所住而生其心 ～金剛經', zone: '內廳西牆',       shape: 'square', size: 1.48, pos: [-7.5,  1.92,  0.9], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { x: 0.19, y: 0.14, w: 0.65, h: 0.65 },         edge: '#9eab98', base: '#b7c2b2', ink: '#1f261f', fb: ['諸菩薩摩訶薩', '應如是生清淨心'],
+    { id: 6,  file: 'IMG_0913.jpeg', title: '諸菩薩摩訶薩',     text: '諸菩薩摩訶薩 應如是生清淨心 不應住色生心 不應住聲香味觸法生心 應無所住而生其心 ～金剛經', zone: '內廳西牆',       shape: 'square', size: 1.48, pos: [-7.5,  1.92,  0.9], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { x: 0.19,  y: 0.14,  w: 0.65,  h: 0.65 },          edge: '#9eab98', base: '#b7c2b2', ink: '#1f261f', fb: ['諸菩薩摩訶薩', '應如是生清淨心'],
       plain: '感官不斷接收外面的聲音與畫面，若能欣賞卻不黏著，就能在日常喧鬧裡保有清淨的初心。',
       bless: '經歷一切風景，同時保有最初的澄澈。',
-      medium: '複合媒材・當代書藝｜方形畫布｜創作者 林貞佑\n柔和苔灰青綠底色，多行細密直書如微風拂過竹林，展現清淨生機。',
+      medium: '複合媒材・礦物灰泥書藝｜方形畫布｜創作者 林貞佑\n柔和苔灰青綠底色，多行細密直書如微風拂過竹林，展現清淨生機。',
       hotspots: [
         { x: 48, y: 44, title: '多行章法韻律', desc: '長句經文以疏密有致的直行排開，讓視線順著字間呼吸起伏，如同輕聲誦讀。' },
         { x: 74, y: 70, title: '苔青礦物微粒', desc: '柔和的青灰底色帶有自然沉澱的植物感，舒緩而富有生機。' }
       ]
     },
-    { id: 7,  file: 'IMG_0914.jpeg', title: '若菩薩不住相布施', text: '若菩薩不住相布施 其福德不可思量 ～金剛經',                                                   zone: '內廳東牆',       shape: 'square', size: 1.48, pos: [7.5,   1.92, -4.1], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { x: 0.29, y: 0.22, w: 0.41, h: 0.51 },         edge: '#8ca098', base: '#d0d2c9', ink: '#1f303a', fb: ['不住相布施', '福德不可思量'],
+    { id: 7,  file: 'IMG_0914.jpeg', title: '若菩薩不住相布施', text: '若菩薩不住相布施 其福德不可思量 ～金剛經',                                                   zone: '內廳東牆',       shape: 'square', size: 1.48, pos: [7.5,   1.92, -4.1], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { x: 0.29,  y: 0.22,  w: 0.41,  h: 0.51 },          edge: '#8ca098', base: '#d0d2c9', ink: '#1f303a', fb: ['不住相布施', '福德不可思量'],
       plain: '真誠的善意一旦不求回報、不記功勞，那份溫暖就能無限延展，比計算得失更加豐盛。',
       bless: '送出一份不求回音的善意，讓心變得更寬。',
-      medium: '複合媒材・當代書藝｜方形畫布｜創作者 林貞佑\n清雅霧灰青白基底，字跡收放自然，傳達不執著於形式與回報的寬廣。',
+      medium: '複合媒材・礦物灰泥書藝｜方形畫布｜創作者 林貞佑\n清雅霧灰青白基底，字跡收放自然，傳達不執著於形式與回報的寬廣。',
       hotspots: [
         { x: 48, y: 42, title: '簡淨行氣', desc: '筆畫輕重相間，像無聲流動的清風，體現「不住相」的輕盈無礙。' },
         { x: 72, y: 28, title: '霧青留白', desc: '畫布四周保有柔和的青白空間，襯托內斂的深墨色澤與寧靜氣質。' }
       ]
     },
-    { id: 8,  file: 'IMG_0915.jpeg', title: '應無所住而生其心', text: '應無所住而生其心 ～金剛經',                                                                   zone: '內廳東牆',       shape: 'square', size: 1.48, pos: [7.5,   1.92, -1.6], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { x: 0,    y: 0,    w: 1.0,  h: 1.0 },          edge: '#9ab8cf', base: '#b8cfe0', ink: '#192c46', fb: ['應無所住', '而生其心'],
+    { id: 8,  file: 'IMG_0915.jpeg', title: '應無所住而生其心', text: '應無所住而生其心 ～金剛經',                                                                   zone: '內廳東牆',       shape: 'square', size: 1.48, pos: [7.5,   1.92, -1.6], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { x: 0,     y: 0,     w: 1.0,   h: 1.0 }, fullBleed: true, edge: '#9ab8cf', base: '#b8cfe0', ink: '#192c46', fb: ['應無所住', '而生其心'],
       plain: '不把過去的遺憾或未來的擔憂緊抓在手，正是那份「不卡住」的空間，讓新的靈感與慈悲自然長出來。',
       bless: '放開緊握的雙手，生命自會贈與新的可能。',
-      medium: '複合媒材・當代書藝｜方形滿版畫布｜創作者 林貞佑\n澄明晴空藍灰漸層與深藍筆墨交融，滿版呈現天空般無邊無際的心量。',
+      medium: '複合媒材・礦物灰泥書藝｜方形滿版畫布｜創作者 林貞佑\n澄明晴空藍灰漸層與深藍筆墨交融，滿版呈現天空般無邊無際的心量。',
       hotspots: [
         { x: 52, y: 48, title: '核心經句', desc: '「應無所住而生其心」是金剛經最動人的眼目，深藍筆勢清澈而有力度。' },
         { x: 24, y: 26, title: '滿版天藍渲染', desc: '全幅無邊界的淡藍灰暈染，讓人彷彿抬頭望向雨後清朗的天空。' }
       ]
     },
-    { id: 9,  file: 'IMG_0912.jpeg', title: '菩薩於法',         text: '菩薩於法 應無所住行於布施 所謂不住色布施 不住聲香味觸法布施 ～金剛經',                       zone: '內廳東牆',       shape: 'square', size: 1.48, pos: [7.5,   1.92,  0.9], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { x: 0.21, y: 0.18, w: 0.55, h: 0.64 },         edge: '#a5bed0', base: '#bccfdf', ink: '#1d2f42', fb: ['菩薩於法', '不住色布施'],
+    { id: 9,  file: 'IMG_0912.jpeg', title: '菩薩於法',         text: '菩薩於法 應無所住行於布施 所謂不住色布施 不住聲香味觸法布施 ～金剛經',                       zone: '內廳東牆',       shape: 'square', size: 1.48, pos: [7.5,   1.92,  0.9], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { x: 0.21,  y: 0.18,  w: 0.55,  h: 0.64 },          edge: '#a5bed0', base: '#bccfdf', ink: '#1d2f42', fb: ['菩薩於法', '不住色布施'],
       plain: '行善與分享不只是給出物質，更是把溫暖與安定的品質，自然地帶入每一次遇見與互動裡。',
       bless: '一個溫柔的微笑與專注的聆聽，就是最好的贈予。',
-      medium: '複合媒材・當代書藝｜方形畫布｜創作者 林貞佑\n清透粉藍礦物肌理搭配細緻行草直書，如水波般輕緩展開。',
+      medium: '複合媒材・礦物灰泥書藝｜方形畫布｜創作者 林貞佑\n清透粉藍礦物肌理搭配細緻行草直書，如水波般輕緩展開。',
       hotspots: [
         { x: 48, y: 42, title: '連貫直書節奏', desc: '筆意流暢不中斷，字與字之間彼此呼應，恰似涓涓流水不留痕跡。' },
         { x: 30, y: 74, title: '柔藍暈色層', desc: '淡雅的藍灰基底與東牆其餘兩幅相互串聯，形成澄淨的冷色視覺走廊。' }
       ]
     },
-    { id: 10, file: 'IMG_0906.jpeg', title: '一切有為法',       text: '一切有為法 如夢幻泡影 如露亦如電 應作如是觀 ～金剛經',                                       zone: '前廳西牆',       shape: 'circle', size: 1.56, pos: [-7.5,  1.92,  5.0], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { cx: 0.52,  cy: 0.53,  sizeBy: 'h', s: 0.82 }, edge: '#b3b8be', base: '#c6cbd0', ink: '#1c3149', fb: ['一切有為法', '如夢幻泡影'],
+    { id: 10, file: 'IMG_0906.jpeg', title: '一切有為法',       text: '一切有為法 如夢幻泡影 如露亦如電 應作如是觀 ～金剛經',                                       zone: '前廳西牆',       shape: 'circle', size: 1.56, pos: [-7.5,  1.92,  5.0], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { cx: 0.508, cy: 0.540, sizeBy: 'h', s: 0.803 }, edge: '#b3b8be', base: '#c6cbd0', ink: '#1c3149', fb: ['一切有為法', '如夢幻泡影'],
       plain: '世間一切的美好與困境都像露水、晨夢般短暫；正因如此，更值得不執著、卻深深地珍惜當下。',
       bless: '如夢如露的今日，願你輕盈走過、溫柔品味。',
-      medium: '複合媒材・當代書藝｜圓形畫布｜創作者 林貞佑\n銀灰橫向刮擦筆觸構築時間痕跡，中央以藍黑四行直書收攝經典四句偈。',
+      medium: '複合媒材・礦物灰泥書藝｜圓形畫布｜創作者 林貞佑\n銀灰橫向刮擦筆觸構築時間痕跡，中央以藍黑四行直書收攝經典四句偈。',
       hotspots: [
         { x: 50, y: 46, title: '藍黑四行直書', desc: '經典四句偈穩聚圓心，字形清秀內斂，在流動的銀灰底色中顯得格外靜定。' },
         { x: 76, y: 66, title: '銀灰橫向刮擦筆觸', desc: '水平推抹的礦物肌理宛如微風吹過的水面或散開的晨霧，呼應「如夢幻泡影」。' }
       ]
     },
-    { id: 11, file: 'IMG_0911.jpeg', title: '若心有住 則為非住', text: '若心有住 則為非住 ～金剛經',                                                                 zone: '前廳西牆',       shape: 'circle', size: 1.56, pos: [-7.5,  1.92,  7.8], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { cx: 0.485, cy: 0.47,  sizeBy: 'h', s: 0.56 }, edge: '#b9c3cf', base: '#cfd6df', ink: '#223d5c', fb: ['若心有住', '則為非住'],
+    { id: 11, file: 'IMG_0911.jpeg', title: '若心有住 則為非住', text: '若心有住 則為非住 ～金剛經',                                                                 zone: '前廳西牆',       shape: 'circle', size: 1.56, pos: [-7.5,  1.92,  7.8], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { cx: 0.485, cy: 0.47,  sizeBy: 'h', s: 0.56 },  edge: '#b9c3cf', base: '#cfd6df', ink: '#223d5c', fb: ['若心有住', '則為非住'],
       plain: '心若緊緊攀附在某個結果上，反而容易失去真正的安住；只有輕輕放下，才能隨處都自在。',
       bless: '不急著抓住答案，心反而能安穩地停泊。',
-      medium: '複合媒材・當代書藝｜圓形畫布｜創作者 林貞佑\n淡冷雲藍灰圓盤，筆意空靈舒朗，呈現「無住」的輕盈圓滿。',
+      medium: '複合媒材・礦物灰泥書藝｜圓形畫布｜創作者 林貞佑\n淡冷雲藍灰圓盤，筆意空靈舒朗，呈現「無住」的輕盈圓滿。',
       hotspots: [
         { x: 50, y: 44, title: '圓心留白呼應', desc: '圓形畫布放大了四周的留白比例，讓「若心有住 則為非住」宛如懸於晴空。' },
         { x: 28, y: 64, title: '雲霧淡藍灰底', desc: '細膩的藍灰層次自然過渡，視覺上清涼而安定。' }
       ]
     },
-    { id: 12, file: 'IMG_0908.jpeg', title: '信心清淨 即生實相', text: '信心清淨 即生實相 ～金剛經',                                                                 zone: '前廳東牆',       shape: 'circle', size: 1.56, pos: [7.5,   1.92,  5.0], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { cx: 0.52,  cy: 0.48,  sizeBy: 'h', s: 0.68 }, edge: '#cfcba3', base: '#dad7b6', ink: '#203c56', fb: ['信心清淨', '即生實相'],
+    { id: 12, file: 'IMG_0908.jpeg', title: '信心清淨 即生實相', text: '信心清淨 即生實相 ～金剛經',                                                                 zone: '前廳東牆',       shape: 'circle', size: 1.56, pos: [7.5,   1.92,  5.0], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { cx: 0.500, cy: 0.488, sizeBy: 'h', s: 0.642 }, edge: '#cfcba3', base: '#dad7b6', ink: '#203c56', fb: ['信心清淨', '即生實相'],
       plain: '當雜念與懷疑慢慢退去，那份純淨而篤定的信任，會帶你看見事物最真實、最清明的模樣。',
       bless: '把心擦亮一分，前方的路就清晰一分。',
-      medium: '複合媒材・當代書藝｜圓形畫布｜創作者 林貞佑\n溫潤淡黃青釉暈染如春日晨光，配以靛藍細楷直書，清澈而富有暖意。',
+      medium: '複合媒材・礦物灰泥書藝｜圓形畫布｜創作者 林貞佑\n溫潤淡黃青釉暈染如春日晨光，配以靛藍細楷直書，清澈而富有暖意。',
       hotspots: [
         { x: 50, y: 46, title: '靛藍細楷', desc: '字跡精緻清瘦、筆畫乾淨，與柔潤的底色形成溫柔對比。' },
         { x: 74, y: 42, title: '淡黃青釉暈染', desc: '柔和的嫩黃與淺青綠自然交融，如同晨光穿過薄霧灑落水面。' }
       ]
     },
-    { id: 13, file: 'IMG_0909.jpeg', title: '還至本處',         text: '還至本處 ～金剛經',                                                                           zone: '前廳東牆',       shape: 'circle', size: 1.56, pos: [7.5,   1.92,  7.8], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { cx: 0.52,  cy: 0.465, sizeBy: 'h', s: 0.61 }, edge: '#c4b5ab', base: '#d9cfc7', ink: '#1a314c', fb: ['還至本處'], rimTint: true,
+    { id: 13, file: 'IMG_0909.jpeg', title: '還至本處',         text: '還至本處 ～金剛經',                                                                           zone: '前廳東牆',       shape: 'circle', size: 1.56, pos: [7.5,   1.92,  7.8], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { cx: 0.495, cy: 0.462, sizeBy: 'h', s: 0.603 }, edge: '#c4b5ab', base: '#d9cfc7', ink: '#1a314c', fb: ['還至本處'], rimTint: true,
       plain: '走過千山萬水，最終都要回到自己最原本、最安靜的起點；在忙碌過後，記得回來照顧自己。',
       bless: '無論今天走得多遠，隨時都可以安心回到本處。',
-      medium: '複合媒材・當代書藝｜圓形畫布｜創作者 林貞佑\n溫白厚塗中心外環藕紫金邊，搭配深藍行草大字，收束整場展覽的回歸意象。',
+      medium: '複合媒材・礦物灰泥書藝｜圓形畫布｜創作者 林貞佑\n溫白厚塗中心外環藕紫金邊，搭配深藍行草大字，收束整場展覽的回歸意象。',
       hotspots: [
         { x: 48, y: 44, title: '深藍行草', desc: '瀟灑而厚實的深藍筆墨落於溫白厚塗中央，帶著圓滿歸返的從容氣勢。' },
         { x: 50, y: 84, title: '藕紫金邊外環', desc: '外緣柔和的藕紫與金褐筆觸包覆圓盤，宛如暮色輕輕擁抱歸人。' }
@@ -917,28 +988,35 @@
     }
   ];
 
-  /* ==================== 集章護照（localStorage 持久化） ==================== */
+  /* ==================== localStorage 持久化 ==================== */
+  var STORAGE_PREFS_KEY = 'rushi_wuzhu_prefs_v3';
   var STAMP_KEY = 'rushi_wuzhu_stamps_v1';
-  function loadStamps() {
+
+  function loadJson(key, fallback) {
     try {
-      var raw = localStorage.getItem(STAMP_KEY);
-      if (!raw) return {};
-      var obj = JSON.parse(raw);
-      return (obj && typeof obj === 'object') ? obj : {};
-    } catch (e) { return {}; }
+      var raw = localStorage.getItem(key);
+      if (!raw) return fallback;
+      var parsed = JSON.parse(raw);
+      return (parsed && typeof parsed === 'object') ? parsed : fallback;
+    } catch (e) { return fallback; }
   }
-  function saveStamps(obj) {
-    try { localStorage.setItem(STAMP_KEY, JSON.stringify(obj)); } catch (e) {}
+  function saveJson(key, obj) {
+    try { localStorage.setItem(key, JSON.stringify(obj)); } catch (e) {}
   }
+
+  var savedPrefs = loadJson(STORAGE_PREFS_KEY, {});
+  var defTune = function() { return { scale: 100, ox: 0, oy: 0 }; };
 
   /* ==================== 全域狀態 ==================== */
   var state = {
     theme: 'walnut-taupe',
     mode: '3d',
     cur: 0,
-    cropMode: 'fit',   // 'fit' | 'full'
+    cropMode: 'fit',
+    autoEdge: (typeof savedPrefs.autoEdge === 'boolean') ? savedPrefs.autoEdge : true,
+    globalTrim: (typeof savedPrefs.globalTrim === 'number') ? savedPrefs.globalTrim : 102,
     benchOn: true,
-    globalBr: 0.93,    // 畫面亮度 (0.65 - 1.05)
+    globalBr: (typeof savedPrefs.globalBr === 'number') ? savedPrefs.globalBr : 0.93,
     touring: false,
     closeup: false,
     loaded: 0,
@@ -953,17 +1031,38 @@
     pvWall: '#665d54',
     pvSize: 1.0,
     pvFrame: 'none',
-    soundMode: 'off',  // 'off' | 'bowl' | 'rain' | 'chime'
-    soundVol: 0.45,
+    soundMode: 'mute', // 'mute' | 'auto' | 'bowl' | 'rain' | 'chime'
+    soundVol: (typeof savedPrefs.soundVol === 'number') ? savedPrefs.soundVol : 0.65,
+    currentHall: 'front', // 'front' | 'inner'
+    activeProfile: null,
+    soundPopoverOpen: false,
     mapOpen: false,
-    stamps: loadStamps(),
+    stamps: loadJson(STAMP_KEY, {}),
     lastFortuneIdx: -1,
     fortuneIdx: 0,
     shareUrl: '',
     completeUrl: ''
   };
-  var defTune = function() { return { scale: 100, ox: 0, oy: 0 }; };
-  var tunes = ARTWORKS.map(defTune);
+
+  var tunes = ARTWORKS.map(function(_, i) {
+    var sv = savedPrefs.tunes && savedPrefs.tunes[i];
+    if (sv && typeof sv.scale === 'number' && typeof sv.ox === 'number' && typeof sv.oy === 'number') {
+      return { scale: sv.scale, ox: sv.ox, oy: sv.oy };
+    }
+    return defTune();
+  });
+  var autoCrops = new Array(ARTWORKS.length).fill(null);
+
+  function persistPrefs() {
+    saveJson(STORAGE_PREFS_KEY, {
+      tunes: tunes,
+      globalTrim: state.globalTrim,
+      autoEdge: state.autoEdge,
+      globalBr: state.globalBr,
+      soundVol: state.soundVol
+    });
+  }
+
   var imgs = new Array(ARTWORKS.length).fill(null);
   var fileState = ARTWORKS.map(function() { return 'pending'; });
   var canvases = new Array(ARTWORKS.length).fill(null);
@@ -976,7 +1075,7 @@
   function toast(msg) {
     var el = document.getElementById('toast');
     el.textContent = msg; el.classList.add('show');
-    clearTimeout(el._t); el._t = setTimeout(function() { el.classList.remove('show'); }, 2400);
+    clearTimeout(el._t); el._t = setTimeout(function() { el.classList.remove('show'); }, 2600);
   }
   function getStampCount() {
     var n = 0;
@@ -984,17 +1083,435 @@
     return n;
   }
 
+  /* ==================== 連續、無縫、分展廳交叉淡入淡出 Web Audio 音景引擎 ==================== */
+  var PROFILE_NAMES = {
+    'rain': '微雨細庭',
+    'bowl': '深殿頌缽',
+    'chime': '簷下風鈴',
+    'rain-bowl': '雨中頌缽',
+    'bronze-chime': '古銅風鈴',
+    'deep-bowl': '幽谷深缽'
+  };
+
+  function getHallProfile(themeKey, hall) {
+    if (themeKey === 'celadon-ink') return hall === 'front' ? 'chime' : 'rain-bowl';
+    if (themeKey === 'charcoal-arch') return hall === 'front' ? 'bronze-chime' : 'deep-bowl';
+    return hall === 'front' ? 'rain' : 'bowl';
+  }
+
+  function getDesiredProfile() {
+    if (state.soundMode === 'mute') return null;
+    if (state.soundMode === 'auto') return getHallProfile(state.theme, state.currentHall);
+    return state.soundMode;
+  }
+
+  var audioCtx = null, masterGain = null, activeBus = null, retiringBuses = [];
+  var bowlPitchIdx = 0;
+  var BOWL_NOTES = [174, 196, 220, 261.6, 293.7];
+  var DEEP_BOWL_NOTES = [130.8, 146.8, 164.8, 196.0, 220.0];
+  var CHIME_NOTES = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5];
+  var BRONZE_NOTES = [392.0, 440.0, 523.25, 587.33, 659.25];
+
+  function ensureAudio() {
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return false;
+    if (!audioCtx) {
+      try {
+        audioCtx = new AC();
+        masterGain = audioCtx.createGain();
+        masterGain.gain.value = state.soundVol;
+        masterGain.connect(audioCtx.destination);
+      } catch (e) { return false; }
+    }
+    if (audioCtx.state === 'suspended') {
+      try { audioCtx.resume(); } catch (e) {}
+    }
+    return true;
+  }
+
+  function createNoiseBuffer(seconds) {
+    var len = Math.floor(audioCtx.sampleRate * seconds);
+    var buf = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+    var out = buf.getChannelData(0);
+    var b0 = 0, b1 = 0, b2 = 0, b3 = 0, b4 = 0, b5 = 0, b6 = 0;
+    for (var i = 0; i < len; i++) {
+      var w = Math.random() * 2 - 1;
+      b0 = 0.99886 * b0 + w * 0.0555179;
+      b1 = 0.99332 * b1 + w * 0.0750759;
+      b2 = 0.96900 * b2 + w * 0.1538520;
+      b3 = 0.86650 * b3 + w * 0.3104856;
+      b4 = 0.55000 * b4 + w * 0.5329522;
+      b5 = -0.7616 * b5 - w * 0.0168980;
+      out[i] = (b0 + b1 + b2 + b3 + b4 + b5 + b6 + w * 0.5362) * 0.045;
+      b6 = w * 0.115926;
+    }
+    // 頭尾微幅平滑淡接，確保 4 秒循環完全無接縫爆音
+    var fadeN = Math.floor(audioCtx.sampleRate * 0.08);
+    for (var j = 0; j < fadeN; j++) {
+      var k = j / fadeN;
+      out[j] *= k;
+      out[len - 1 - j] *= k;
+    }
+    return buf;
+  }
+
+  function makePanner(val) {
+    if (audioCtx.createStereoPanner) {
+      var p = audioCtx.createStereoPanner();
+      p.pan.value = val;
+      return p;
+    }
+    return null;
+  }
+
+  function triggerBowlStrike(bus, baseFreq, decayScale) {
+    if (!bus.alive || !audioCtx) return;
+    try {
+      var t = audioCtx.currentTime;
+      var dur = decayScale || 5.2;
+      var ratios = [1, 2.756, 5.404];
+      var amps = [0.22, 0.075, 0.025];
+      var durs = [dur, dur * 0.62, dur * 0.35];
+      ratios.forEach(function(r, idx) {
+        var osc = audioCtx.createOscillator();
+        var g = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(baseFreq * r, t);
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.exponentialRampToValueAtTime(amps[idx], t + 0.05);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + durs[idx]);
+        osc.connect(g); g.connect(bus.gain);
+        osc.start(t); osc.stop(t + durs[idx] + 0.15);
+      });
+    } catch (e) {}
+  }
+
+  function triggerRainDrop(bus) {
+    if (!bus.alive || !audioCtx) return;
+    try {
+      var t = audioCtx.currentTime;
+      var f = 780 + Math.random() * 1450;
+      var osc = audioCtx.createOscillator();
+      var g = audioCtx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(f, t);
+      osc.frequency.exponentialRampToValueAtTime(f * 0.56, t + 0.16);
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.028 + Math.random() * 0.018, t + 0.012);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + 0.22);
+      var pan = makePanner((Math.random() - 0.5) * 1.4);
+      osc.connect(g);
+      if (pan) { g.connect(pan); pan.connect(bus.gain); }
+      else { g.connect(bus.gain); }
+      osc.start(t); osc.stop(t + 0.26);
+    } catch (e) {}
+  }
+
+  function triggerChimeCluster(bus, notes, metallic) {
+    if (!bus.alive || !audioCtx) return;
+    var count = 2 + (Math.random() > 0.55 ? 1 : 0);
+    for (var i = 0; i < count; i++) {
+      (function(delayMs) {
+        var tid = setTimeout(function() {
+          if (!bus.alive || !audioCtx) return;
+          try {
+            var t = audioCtx.currentTime;
+            var f = notes[Math.floor(Math.random() * notes.length)];
+            var ratios = metallic ? [1, 2.01, 2.98] : [1, 2.41];
+            var amps = metallic ? [0.095, 0.032, 0.014] : [0.085, 0.024];
+            var pan = makePanner((Math.random() - 0.5) * 1.5);
+            ratios.forEach(function(r, idx) {
+              var osc = audioCtx.createOscillator();
+              var g = audioCtx.createGain();
+              osc.type = 'sine';
+              osc.frequency.setValueAtTime(f * r, t);
+              g.gain.setValueAtTime(0.0001, t);
+              g.gain.exponentialRampToValueAtTime(amps[idx], t + 0.018);
+              g.gain.exponentialRampToValueAtTime(0.0001, t + (metallic ? 3.2 : 2.6) / (idx + 1));
+              osc.connect(g);
+              if (pan) { g.connect(pan); pan.connect(bus.gain); }
+              else { g.connect(bus.gain); }
+              osc.start(t); osc.stop(t + 3.4);
+            });
+          } catch (e) {}
+        }, delayMs);
+        bus.timers.push(tid);
+      })(i * (190 + Math.floor(Math.random() * 240)));
+    }
+  }
+
+  function buildBus(profile) {
+    var bus = { profile: profile, gain: audioCtx.createGain(), nodes: [], timers: [], alive: true };
+    bus.gain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+    bus.gain.connect(masterGain);
+
+    var addNoise = function(lpFreq, bpFreq, baseGain, lfoFreq, lfoDepth) {
+      var src = audioCtx.createBufferSource();
+      src.buffer = createNoiseBuffer(4.0);
+      src.loop = true;
+      var lp = audioCtx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = lpFreq;
+      var bp = audioCtx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = bpFreq; bp.Q.value = 0.65;
+      var ng = audioCtx.createGain(); ng.gain.value = baseGain;
+      var lfo = audioCtx.createOscillator(); lfo.type = 'sine'; lfo.frequency.value = lfoFreq;
+      var lg = audioCtx.createGain(); lg.gain.value = lfoDepth;
+      lfo.connect(lg); lg.connect(ng.gain);
+      src.connect(lp); lp.connect(bp); bp.connect(ng); ng.connect(bus.gain);
+      src.start(); lfo.start();
+      bus.nodes.push(src, lfo);
+    };
+
+    var addDrone = function(f1, f2, amp) {
+      var o1 = audioCtx.createOscillator(); o1.type = 'sine'; o1.frequency.value = f1;
+      var o2 = audioCtx.createOscillator(); o2.type = 'sine'; o2.frequency.value = f2;
+      var dg = audioCtx.createGain(); dg.gain.value = amp;
+      var lfo = audioCtx.createOscillator(); lfo.type = 'sine'; lfo.frequency.value = 0.11;
+      var lg = audioCtx.createGain(); lg.gain.value = amp * 0.35;
+      lfo.connect(lg); lg.connect(dg.gain);
+      o1.connect(dg); o2.connect(dg); dg.connect(bus.gain);
+      o1.start(); o2.start(); lfo.start();
+      bus.nodes.push(o1, o2, lfo);
+    };
+
+    var scheduleBowl = function(notes, decayScale) {
+      var run = function(immediate) {
+        if (!bus.alive) return;
+        var f = notes[bowlPitchIdx % notes.length];
+        bowlPitchIdx++;
+        if (immediate) triggerBowlStrike(bus, f, decayScale);
+        var wait = 5000 + Math.random() * 3500;
+        var tid = setTimeout(function() {
+          if (!bus.alive) return;
+          triggerBowlStrike(bus, notes[bowlPitchIdx % notes.length], decayScale);
+          bowlPitchIdx++;
+          run(false);
+        }, wait);
+        bus.timers.push(tid);
+      };
+      run(true);
+    };
+
+    var scheduleDrops = function() {
+      var run = function() {
+        if (!bus.alive) return;
+        var wait = 800 + Math.random() * 1800;
+        var tid = setTimeout(function() {
+          if (!bus.alive) return;
+          triggerRainDrop(bus);
+          run();
+        }, wait);
+        bus.timers.push(tid);
+      };
+      run();
+    };
+
+    var scheduleChimes = function(notes, metallic) {
+      var run = function(immediate) {
+        if (!bus.alive) return;
+        if (immediate) triggerChimeCluster(bus, notes, metallic);
+        var wait = 2800 + Math.random() * 3000;
+        var tid = setTimeout(function() {
+          if (!bus.alive) return;
+          triggerChimeCluster(bus, notes, metallic);
+          run(false);
+        }, wait);
+        bus.timers.push(tid);
+      };
+      run(true);
+    };
+
+    if (profile === 'rain') {
+      addNoise(850, 420, 0.72, 0.14, 0.16);
+      addNoise(1450, 920, 0.24, 0.09, 0.08);
+      scheduleDrops();
+    } else if (profile === 'bowl') {
+      addDrone(110, 164.8, 0.085);
+      scheduleBowl(BOWL_NOTES, 5.4);
+    } else if (profile === 'deep-bowl') {
+      addDrone(87.3, 130.8, 0.095);
+      scheduleBowl(DEEP_BOWL_NOTES, 6.2);
+    } else if (profile === 'rain-bowl') {
+      addNoise(760, 380, 0.50, 0.12, 0.12);
+      addDrone(110, 164.8, 0.068);
+      scheduleDrops();
+      scheduleBowl(BOWL_NOTES, 5.6);
+    } else if (profile === 'chime') {
+      addNoise(1200, 650, 0.16, 0.10, 0.07);
+      scheduleChimes(CHIME_NOTES, false);
+    } else if (profile === 'bronze-chime') {
+      addNoise(950, 520, 0.18, 0.08, 0.06);
+      scheduleChimes(BRONZE_NOTES, true);
+    }
+
+    return bus;
+  }
+
+  function retireBus(bus, fadeSec) {
+    if (!bus) return;
+    bus.alive = false;
+    bus.timers.forEach(function(tid) { clearTimeout(tid); });
+    bus.timers = [];
+    try {
+      var t = audioCtx.currentTime;
+      bus.gain.gain.cancelScheduledValues(t);
+      bus.gain.gain.setValueAtTime(Math.max(0.0001, bus.gain.gain.value), t);
+      bus.gain.gain.linearRampToValueAtTime(0.0001, t + fadeSec);
+    } catch (e) {}
+    retiringBuses.push(bus);
+    setTimeout(function() {
+      bus.nodes.forEach(function(n) { try { n.stop(); n.disconnect(); } catch (e) {} });
+      try { bus.gain.disconnect(); } catch (e) {}
+      var idx = retiringBuses.indexOf(bus);
+      if (idx >= 0) retiringBuses.splice(idx, 1);
+    }, Math.ceil((fadeSec + 0.25) * 1000));
+  }
+
+  function playTransitionChime() {
+    if (state.soundMode === 'mute' || !audioCtx) return;
+    try {
+      var t = audioCtx.currentTime;
+      var f = 329.63;
+      [1, 2.75].forEach(function(r, idx) {
+        var osc = audioCtx.createOscillator();
+        var g = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(f * r, t);
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.exponentialRampToValueAtTime(idx === 0 ? 0.14 : 0.04, t + 0.03);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + (idx === 0 ? 2.8 : 1.4));
+        osc.connect(g); g.connect(masterGain);
+        osc.start(t); osc.stop(t + 3.0);
+      });
+    } catch (e) {}
+  }
+
+  function playAccentPing(freq) {
+    if (state.soundMode === 'mute' || !audioCtx) return;
+    if (!ensureAudio()) return;
+    try {
+      var t = audioCtx.currentTime;
+      var f = freq || 392.0;
+      var osc = audioCtx.createOscillator();
+      var g = audioCtx.createGain();
+      osc.type = 'sine'; osc.frequency.setValueAtTime(f, t);
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.10, t + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + 2.0);
+      osc.connect(g); g.connect(masterGain);
+      osc.start(t); osc.stop(t + 2.1);
+    } catch (e) {}
+  }
+
+  function crossfadeToProfile(profile, fadeSec) {
+    if (state.activeProfile === profile) return;
+    if (!profile) {
+      if (activeBus) { retireBus(activeBus, fadeSec || 0.6); activeBus = null; }
+      state.activeProfile = null;
+      updateSoundUI();
+      return;
+    }
+    if (!ensureAudio()) { updateSoundUI(); return; }
+    var oldBus = activeBus;
+    var newBus = buildBus(profile);
+    activeBus = newBus;
+    state.activeProfile = profile;
+    try {
+      var t = audioCtx.currentTime;
+      newBus.gain.gain.setValueAtTime(0.0001, t);
+      newBus.gain.gain.linearRampToValueAtTime(1.0, t + (fadeSec || 1.6));
+    } catch (e) {}
+    if (oldBus) retireBus(oldBus, fadeSec || 1.6);
+    updateSoundUI();
+  }
+
+  function updateSoundUI() {
+    var hallTxt = state.currentHall === 'front' ? '前廳' : '內廳';
+    var tb = document.getElementById('tb-sound');
+    var tbLbl = document.getElementById('tb-sound-label');
+    var pName = state.activeProfile ? (PROFILE_NAMES[state.activeProfile] || state.activeProfile) : '靜音';
+
+    if (state.soundMode === 'mute') {
+      tb.classList.remove('sound-on');
+      tbLbl.textContent = '靜音';
+    } else if (state.soundMode === 'auto') {
+      tb.classList.add('sound-on');
+      tbLbl.textContent = hallTxt + '・' + pName.slice(0, 2);
+    } else {
+      tb.classList.add('sound-on');
+      tbLbl.textContent = pName.slice(0, 2);
+    }
+
+    var statusText = state.soundMode === 'mute'
+      ? ('目前位置：' + hallTxt + '｜目前為靜音狀態')
+      : ('目前位置：' + hallTxt + '｜播放中：' + pName + (state.soundMode === 'auto' ? '（隨展間自動切換）' : '（單一音景連續播放）'));
+    document.getElementById('sp-status').textContent = statusText;
+    document.getElementById('dr-sound-status').textContent = statusText;
+
+    document.querySelectorAll('[data-sound]').forEach(function(b) {
+      b.classList.toggle('active', b.dataset.sound === state.soundMode);
+    });
+    var pct = Math.round(state.soundVol * 100);
+    document.getElementById('r-vol').value = pct;
+    document.getElementById('v-vol').textContent = pct + '%';
+    document.getElementById('sp-r-vol').value = pct;
+    document.getElementById('sp-v-vol').textContent = pct + '%';
+  }
+
+  function setSoundMode(m) {
+    state.soundMode = m;
+    if (m === 'mute') {
+      crossfadeToProfile(null, 0.6);
+      return;
+    }
+    if (!ensureAudio()) { toast('此裝置不支援 Web Audio'); updateSoundUI(); return; }
+    var target = getDesiredProfile();
+    crossfadeToProfile(target, 1.2);
+    var pName = PROFILE_NAMES[target] || target;
+    if (m === 'auto') {
+      toast('已開啟隨展間自動音景｜目前：' + pName);
+    } else {
+      toast('音景連續播放：' + pName);
+    }
+  }
+
+  function setHall(hall, withNotice) {
+    if (state.currentHall === hall) return;
+    state.currentHall = hall;
+    if (state.soundMode === 'auto') {
+      var target = getHallProfile(state.theme, hall);
+      playTransitionChime();
+      crossfadeToProfile(target, 1.6);
+      if (withNotice) {
+        toast((hall === 'inner' ? '進入內廳' : '進入前廳') + '｜音景已切換：' + (PROFILE_NAMES[target] || target));
+      }
+    } else {
+      updateSoundUI();
+    }
+  }
+
+  // 手機／iOS 互動與背景切換復原保護
+  window.addEventListener('pointerdown', function() {
+    if (audioCtx && audioCtx.state === 'suspended' && state.soundMode !== 'mute') {
+      try { audioCtx.resume(); } catch (e) {}
+    }
+  }, { passive: true });
+  document.addEventListener('visibilitychange', function() {
+    if (!document.hidden && audioCtx && audioCtx.state === 'suspended' && state.soundMode !== 'mute') {
+      try { audioCtx.resume(); } catch (e) {}
+    }
+  });
+
   /* ==================== 集章邏輯 ==================== */
   function collectStamp(idx) {
     var a = ARTWORKS[idx];
     if (!a || state.stamps[a.id]) return;
     var prev = getStampCount();
     state.stamps[a.id] = Date.now();
-    saveStamps(state.stamps);
+    saveJson(STAMP_KEY, state.stamps);
     var nowCount = getStampCount();
     renderStampGrid();
     renderCatalog();
     if (state.mode === '2d') render2D();
+    playAccentPing(523.25);
     toast('已拾得第 ' + pad2(a.id) + ' 枚無住印記（' + nowCount + '/13）');
     if (prev < ARTWORKS.length && nowCount === ARTWORKS.length) {
       setTimeout(function() { openCompleteModal(); }, 950);
@@ -1017,129 +1534,186 @@
       };
       grid.appendChild(cell);
     });
-    var btnC = document.getElementById('btn-complete-card');
-    btnC.classList.toggle('active', cnt === ARTWORKS.length);
+    document.getElementById('btn-complete-card').classList.toggle('active', cnt === ARTWORKS.length);
   }
 
-  /* ==================== Web Audio 頌缽輕敲與微環境音（預設靜音・零外部音檔） ==================== */
-  var audioCtx = null, masterGain = null, rainNode = null, rainGain = null, chimeTimer = null, lastBowlTime = 0;
-
-  function ensureAudio() {
-    var AC = window.AudioContext || window.webkitAudioContext;
-    if (!AC) return false;
-    if (!audioCtx) {
-      try {
-        audioCtx = new AC();
-        masterGain = audioCtx.createGain();
-        masterGain.gain.value = state.soundVol;
-        masterGain.connect(audioCtx.destination);
-      } catch (e) { return false; }
-    }
-    if (audioCtx.state === 'suspended') {
-      try { audioCtx.resume(); } catch (e) {}
-    }
-    return true;
+  /* ==================== autoRefineCrop: 自動偵測並貼齊全部 13 幅作品邊緣 ==================== */
+  function rgbDist(a, b) {
+    var dr = a[0] - b[0], dg = a[1] - b[1], db = a[2] - b[2];
+    return Math.sqrt(dr * dr + dg * dg + db * db);
   }
-
-  function playBowl(freq) {
-    if (state.soundMode === 'off' || !audioCtx) return;
-    var nowMs = Date.now();
-    if (nowMs - lastBowlTime < 900) return; // 防連續連敲
-    lastBowlTime = nowMs;
-    try {
-      var t = audioCtx.currentTime;
-      var base = freq || 220;
-      var ratios = [1, 2.756, 5.404];
-      var gains = [0.22, 0.08, 0.03];
-      ratios.forEach(function(r, idx) {
-        var osc = audioCtx.createOscillator();
-        var g = audioCtx.createGain();
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(base * r, t);
-        g.gain.setValueAtTime(0.0001, t);
-        g.gain.exponentialRampToValueAtTime(gains[idx], t + 0.045);
-        g.gain.exponentialRampToValueAtTime(0.0001, t + (idx === 0 ? 3.8 : (idx === 1 ? 2.4 : 1.3)));
-        osc.connect(g); g.connect(masterGain);
-        osc.start(t); osc.stop(t + 4.0);
-      });
-    } catch (e) {}
+  function median(arr) {
+    if (!arr.length) return 0;
+    var s = arr.slice().sort(function(x, y) { return x - y; });
+    var m = Math.floor(s.length / 2);
+    return (s.length % 2) ? s[m] : (s[m - 1] + s[m]) / 2;
   }
-
-  function stopAmbient() {
-    if (rainNode) { try { rainNode.stop(); rainNode.disconnect(); } catch (e) {} rainNode = null; }
-    if (rainGain) { try { rainGain.disconnect(); } catch (e) {} rainGain = null; }
-    if (chimeTimer) { clearInterval(chimeTimer); chimeTimer = null; }
-  }
-
-  function startRain() {
-    if (!ensureAudio()) return;
-    stopAmbient();
-    try {
-      var bufSize = audioCtx.sampleRate * 2;
-      var buf = audioCtx.createBuffer(1, bufSize, audioCtx.sampleRate);
-      var out = buf.getChannelData(0);
-      var b0 = 0, b1 = 0, b2 = 0, b3 = 0, b4 = 0, b5 = 0, b6 = 0;
-      for (var i = 0; i < bufSize; i++) {
-        var white = Math.random() * 2 - 1;
-        b0 = 0.99886 * b0 + white * 0.0555179;
-        b1 = 0.99332 * b1 + white * 0.0750759;
-        b2 = 0.96900 * b2 + white * 0.1538520;
-        b3 = 0.86650 * b3 + white * 0.3104856;
-        b4 = 0.55000 * b4 + white * 0.5329522;
-        b5 = -0.7616 * b5 - white * 0.0168980;
-        out[i] = (b0 + b1 + b2 + b3 + b4 + b5 + b6 + white * 0.5362) * 0.05;
-        b6 = white * 0.115926;
+  function solve3x3(M, b) {
+    var A = [
+      [M[0][0], M[0][1], M[0][2], b[0]],
+      [M[1][0], M[1][1], M[1][2], b[1]],
+      [M[2][0], M[2][1], M[2][2], b[2]]
+    ];
+    for (var col = 0; col < 3; col++) {
+      var piv = col;
+      for (var r = col + 1; r < 3; r++) {
+        if (Math.abs(A[r][col]) > Math.abs(A[piv][col])) piv = r;
       }
-      var src = audioCtx.createBufferSource();
-      src.buffer = buf; src.loop = true;
-      var flt = audioCtx.createBiquadFilter();
-      flt.type = 'lowpass'; flt.frequency.value = 680;
-      var g = audioCtx.createGain(); g.gain.value = 0.42;
-      src.connect(flt); flt.connect(g); g.connect(masterGain);
-      src.start();
-      rainNode = src; rainGain = g;
-    } catch (e) {}
+      if (Math.abs(A[piv][col]) < 1e-8) return null;
+      var tmp = A[col]; A[col] = A[piv]; A[piv] = tmp;
+      var div = A[col][col];
+      for (var j = col; j < 4; j++) A[col][j] /= div;
+      for (var r2 = 0; r2 < 3; r2++) {
+        if (r2 === col) continue;
+        var f = A[r2][col];
+        for (var j2 = col; j2 < 4; j2++) A[r2][j2] -= f * A[col][j2];
+      }
+    }
+    return [A[0][3], A[1][3], A[2][3]];
+  }
+  function fitCircleLS(pts) {
+    if (pts.length < 6) return null;
+    var M = [[0,0,0],[0,0,0],[0,0,0]], b = [0,0,0];
+    for (var i = 0; i < pts.length; i++) {
+      var x = pts[i][0], y = pts[i][1], z = x * x + y * y;
+      var v = [x, y, 1];
+      for (var r = 0; r < 3; r++) {
+        b[r] += v[r] * z;
+        for (var c = 0; c < 3; c++) M[r][c] += v[r] * v[c];
+      }
+    }
+    var sol = solve3x3(M, b);
+    if (!sol) return null;
+    var cx = sol[0] / 2, cy = sol[1] / 2;
+    var rSq = sol[2] + cx * cx + cy * cy;
+    if (rSq <= 1) return null;
+    return { cx: cx, cy: cy, r: Math.sqrt(rSq) };
   }
 
-  function playOneChime() {
-    if (state.soundMode !== 'chime' || !audioCtx) return;
-    var notes = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5];
-    var f = notes[Math.floor(Math.random() * notes.length)];
+  function autoRefineCrop(i, im) {
+    var a = ARTWORKS[i];
+    if (!a || a.fullBleed || !im) return a.crop;
+    var nw = im.naturalWidth || im.width, nh = im.naturalHeight || im.height;
+    if (!nw || !nh) return a.crop;
+
     try {
-      var t = audioCtx.currentTime;
-      var osc = audioCtx.createOscillator();
-      var g = audioCtx.createGain();
-      osc.type = 'sine'; osc.frequency.setValueAtTime(f, t);
-      g.gain.setValueAtTime(0.0001, t);
-      g.gain.exponentialRampToValueAtTime(0.11, t + 0.02);
-      g.gain.exponentialRampToValueAtTime(0.0001, t + 2.8);
-      osc.connect(g); g.connect(masterGain);
-      osc.start(t); osc.stop(t + 3.0);
-    } catch (e) {}
-  }
+      var maxSide = 512;
+      var scale = Math.min(1, maxSide / Math.max(nw, nh));
+      var aw = Math.max(32, Math.round(nw * scale));
+      var ah = Math.max(32, Math.round(nh * scale));
+      var ac = document.createElement('canvas'); ac.width = aw; ac.height = ah;
+      var actx = ac.getContext('2d');
+      actx.drawImage(im, 0, 0, aw, ah);
+      var data = actx.getImageData(0, 0, aw, ah).data;
 
-  function setSoundMode(m) {
-    state.soundMode = m;
-    var labels = { off: '靜音', bowl: '頌缽', rain: '微雨', chime: '風鈴' };
-    var tb = document.getElementById('tb-sound');
-    tb.textContent = labels[m] || '靜音';
-    tb.classList.toggle('sound-on', m !== 'off');
-    document.querySelectorAll('[data-sound]').forEach(function(b) {
-      b.classList.toggle('active', b.dataset.sound === m);
-    });
-    stopAmbient();
-    if (m === 'off') return;
-    if (!ensureAudio()) { toast('此裝置不支援 Web Audio'); return; }
-    if (m === 'bowl') { playBowl(256); toast('音景：頌缽（點畫或穿門輕鳴）'); }
-    else if (m === 'rain') { startRain(); toast('音景：微雨'); }
-    else if (m === 'chime') {
-      playOneChime();
-      chimeTimer = setInterval(function() { if (Math.random() > 0.25) playOneChime(); }, 2800);
-      toast('音景：風鈴');
+      function pxAt(x, y) {
+        var ix = Math.max(0, Math.min(aw - 1, Math.round(x)));
+        var iy = Math.max(0, Math.min(ah - 1, Math.round(y)));
+        var o = (iy * aw + ix) * 4;
+        return [data[o], data[o + 1], data[o + 2]];
+      }
+
+      if (a.shape === 'circle') {
+        var oldCx = a.crop.cx * aw;
+        var oldCy = a.crop.cy * ah;
+        var oldR = ((a.crop.sizeBy === 'h' ? ah : aw) * a.crop.s) / 2;
+        var pts = [];
+        for (var deg = 0; deg < 360; deg += 10) {
+          var rad = (deg * Math.PI) / 180;
+          var cosA = Math.cos(rad), sinA = Math.sin(rad);
+          var wr = [], wg = [], wb = [];
+          [1.05, 1.09, 1.13].forEach(function(mul) {
+            var p = pxAt(oldCx + cosA * oldR * mul, oldCy + sinA * oldR * mul);
+            wr.push(p[0]); wg.push(p[1]); wb.push(p[2]);
+          });
+          var wall = [median(wr), median(wg), median(wb)];
+          var found = null;
+          for (var step = 0; step < 56; step++) {
+            var f = 1.06 - (step / 55) * (1.06 - 0.78);
+            var rx = oldCx + cosA * oldR * f;
+            var ry = oldCy + sinA * oldR * f;
+            if (rx < 1 || rx >= aw - 1 || ry < 1 || ry >= ah - 1) continue;
+            if (rgbDist(pxAt(rx, ry), wall) > 18) { found = [rx, ry]; break; }
+          }
+          if (found) pts.push(found);
+        }
+        var fit1 = fitCircleLS(pts);
+        if (!fit1) return a.crop;
+        var withErr = pts.map(function(p) {
+          return { p: p, err: Math.abs(Math.hypot(p[0] - fit1.cx, p[1] - fit1.cy) - fit1.r) };
+        }).sort(function(u, v) { return u.err - v.err; });
+        var keepN = Math.max(10, Math.floor(withErr.length * 0.75));
+        var inliers = withErr.slice(0, Math.min(keepN, withErr.length)).map(function(o) { return o.p; });
+        var fit2 = (inliers.length >= 10) ? (fitCircleLS(inliers) || fit1) : fit1;
+
+        var nr = fit2.r * 0.968;
+        if (
+          Math.abs(fit2.cx - oldCx) <= 0.06 * aw &&
+          Math.abs(fit2.cy - oldCy) <= 0.06 * ah &&
+          nr >= 0.78 * oldR && nr <= 1.06 * oldR
+        ) {
+          return { cx: fit2.cx / aw, cy: fit2.cy / ah, sizeBy: a.crop.sizeBy, s: (nr * 2) / (a.crop.sizeBy === 'h' ? ah : aw) };
+        }
+        return a.crop;
+      } else {
+        var x0 = a.crop.x * aw, y0 = a.crop.y * ah;
+        var bw = a.crop.w * aw, bh = a.crop.h * ah;
+        var x1 = x0 + bw, y1 = y0 + bh;
+        var outerPad = 0.05, innerPad = 0.06;
+
+        function scanSide(side) {
+          var coords = [];
+          for (var s = 0; s < 12; s++) {
+            var frac = 0.20 + (s / 11) * 0.60;
+            var hit = null;
+            if (side === 'left' || side === 'right') {
+              var py = y0 + bh * frac;
+              var startX = side === 'left' ? x0 - bw * outerPad : x1 + bw * outerPad;
+              var endX = side === 'left' ? x0 + bw * innerPad : x1 - bw * innerPad;
+              var dir = side === 'left' ? 1 : -1;
+              var ref = pxAt(startX, py);
+              for (var k = 0; k < 44; k++) {
+                var px = startX + (endX - startX) * (k / 43);
+                if (rgbDist(pxAt(px, py), ref) > 25 && rgbDist(pxAt(px, py), pxAt(px + dir * 2, py)) > 12) { hit = px; break; }
+              }
+            } else {
+              var px2 = x0 + bw * frac;
+              var startY = side === 'top' ? y0 - bh * outerPad : y1 + bh * outerPad;
+              var endY = side === 'top' ? y0 + bh * innerPad : y1 - bh * innerPad;
+              var dirY = side === 'top' ? 1 : -1;
+              var refY = pxAt(px2, startY);
+              for (var k2 = 0; k2 < 44; k2++) {
+                var py2 = startY + (endY - startY) * (k2 / 43);
+                if (rgbDist(pxAt(px2, py2), refY) > 25 && rgbDist(pxAt(px2, py2), pxAt(px2, py2 + dirY * 2)) > 12) { hit = py2; break; }
+              }
+            }
+            if (hit !== null) coords.push(hit);
+          }
+          return coords.length >= 4 ? median(coords) : null;
+        }
+
+        var nl = scanSide('left');   if (nl === null) nl = x0;
+        var nr2 = scanSide('right'); if (nr2 === null) nr2 = x1;
+        var nt = scanSide('top');    if (nt === null) nt = y0;
+        var nb = scanSide('bottom'); if (nb === null) nb = y1;
+        var insetX = (nr2 - nl) * 0.012, insetY = (nb - nt) * 0.012;
+        nl += insetX; nr2 -= insetX; nt += insetY; nb -= insetY;
+        var nwBox = nr2 - nl, nhBox = nb - nt;
+        if (
+          Math.abs(nl - x0) <= 0.06 * aw && Math.abs(nr2 - x1) <= 0.06 * aw &&
+          Math.abs(nt - y0) <= 0.06 * ah && Math.abs(nb - y1) <= 0.06 * ah &&
+          nwBox >= 0.82 * bw && nhBox >= 0.82 * bh
+        ) {
+          return { x: nl / aw, y: nt / ah, w: nwBox / aw, h: nhBox / ah };
+        }
+        return a.crop;
+      }
+    } catch (e) {
+      return a.crop;
     }
   }
 
-  /* ==================== 繪製具質感與落款的占位畫（零純白、零 ctx.filter） ==================== */
+  /* ==================== 繪製具質感與落款的占位畫（零純白、零 ctx.filter、滿版半徑 S*0.50） ==================== */
   function buildFallbackCanvas(i) {
     var a = ARTWORKS[i], S = 1024;
     var c = document.createElement('canvas'); c.width = S; c.height = S;
@@ -1147,7 +1721,7 @@
     ctx.clearRect(0, 0, S, S);
     ctx.save();
     if (a.shape === 'circle') {
-      ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.495, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
+      ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.50, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
     }
     ctx.fillStyle = a.base; ctx.fillRect(0, 0, S, S);
     for (var k = 0; k < 56; k++) {
@@ -1219,6 +1793,7 @@
     var nw = im.naturalWidth || im.width, nh = im.naturalHeight || im.height;
     if (!nw || !nh || nw < 10 || nh < 10) return false;
 
+    var activeCrop = (state.autoEdge && autoCrops[i] && !a.fullBleed) ? autoCrops[i] : a.crop;
     var c = document.createElement('canvas'); c.width = S; c.height = S;
     var ctx = c.getContext('2d');
     ctx.clearRect(0, 0, S, S);
@@ -1227,26 +1802,30 @@
     try {
       ctx.save();
       if (a.shape === 'circle') {
-        ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.496, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
+        ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.50, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
       }
-      var zf = 100 / Math.max(50, tn.scale);
-      if (state.cropMode === 'full' || (isUserUpload && a.id === 8)) {
+      var effScale = (state.cropMode === 'full' || a.fullBleed)
+        ? Math.max(50, tn.scale)
+        : Math.max(50, tn.scale * (state.globalTrim / 100));
+      var zf = 100 / effScale;
+
+      if (state.cropMode === 'full' || (isUserUpload && a.fullBleed)) {
         var side = Math.min(nw, nh) * zf;
         var sx = Math.max(0, Math.min(nw - side, (nw - side) / 2 + nw * (tn.ox / 100)));
         var sy = Math.max(0, Math.min(nh - side, (nh - side) / 2 + nh * (tn.oy / 100)));
         ctx.drawImage(im, sx, sy, side, side, 0, 0, S, S);
       } else if (a.shape === 'circle') {
-        var baseSize = (a.crop.sizeBy === 'h' ? nh : nw) * a.crop.s * zf;
+        var baseSize = (activeCrop.sizeBy === 'h' ? nh : nw) * activeCrop.s * zf;
         var dSide = Math.min(baseSize, nw, nh);
-        var cx = nw * (a.crop.cx + tn.ox / 100);
-        var cy = nh * (a.crop.cy + tn.oy / 100);
+        var cx = nw * (activeCrop.cx + tn.ox / 100);
+        var cy = nh * (activeCrop.cy + tn.oy / 100);
         var rx = Math.max(0, Math.min(nw - dSide, cx - dSide / 2));
         var ry = Math.max(0, Math.min(nh - dSide, cy - dSide / 2));
         ctx.drawImage(im, rx, ry, dSide, dSide, 0, 0, S, S);
       } else {
-        var sw = nw * a.crop.w * zf, sh = nh * a.crop.h * zf;
-        var scx = nw * (a.crop.x + a.crop.w / 2 + tn.ox / 100);
-        var scy = nh * (a.crop.y + a.crop.h / 2 + tn.oy / 100);
+        var sw = nw * activeCrop.w * zf, sh = nh * activeCrop.h * zf;
+        var scx = nw * (activeCrop.x + activeCrop.w / 2 + tn.ox / 100);
+        var scy = nh * (activeCrop.y + activeCrop.h / 2 + tn.oy / 100);
         var sx2 = Math.max(0, Math.min(nw - sw, scx - sw / 2));
         var sy2 = Math.max(0, Math.min(nh - sh, scy - sh / 2));
         ctx.drawImage(im, sx2, sy2, sw, sh, 0, 0, S, S);
@@ -1257,11 +1836,8 @@
 
     var useDirectImg = false;
     if (croppedOk) {
-      try {
-        if (isCanvasBlankOrPureWhite(ctx, S)) return false;
-      } catch (secErr) {
-        useDirectImg = true;
-      }
+      try { if (isCanvasBlankOrPureWhite(ctx, S)) return false; }
+      catch (secErr) { useDirectImg = true; }
     } else {
       useDirectImg = true;
     }
@@ -1319,6 +1895,7 @@
     im.onload = function() {
       if (im.complete && im.naturalWidth >= 10 && im.naturalHeight >= 10) {
         imgs[i] = im;
+        autoCrops[i] = ARTWORKS[i].fullBleed ? ARTWORKS[i].crop : autoRefineCrop(i, im);
         var applied = applyImageToArtwork(i, im, false);
         fileState[i] = applied ? 'ok' : 'fail';
         updateLoadStatusUI(); renderCatalog();
@@ -1434,48 +2011,29 @@
   function makePrefaceTex(th) {
     var c = document.createElement('canvas'); c.width = 1600; c.height = 820;
     var ctx = c.getContext('2d');
-    ctx.fillStyle = th.bg;
-    ctx.globalAlpha = 0.28;
-    ctx.fillRect(0, 0, 1600, 820);
+    ctx.fillStyle = th.bg; ctx.globalAlpha = 0.28; ctx.fillRect(0, 0, 1600, 820);
     ctx.globalAlpha = 1.0;
 
-    // 內外雙細金線框
-    ctx.strokeStyle = 'rgba(201,174,130,0.46)'; ctx.lineWidth = 2;
-    ctx.strokeRect(54, 48, 1492, 724);
-    ctx.strokeStyle = 'rgba(201,174,130,0.22)'; ctx.lineWidth = 1;
-    ctx.strokeRect(70, 64, 1460, 692);
+    ctx.strokeStyle = 'rgba(201,174,130,0.46)'; ctx.lineWidth = 2; ctx.strokeRect(54, 48, 1492, 724);
+    ctx.strokeStyle = 'rgba(201,174,130,0.22)'; ctx.lineWidth = 1; ctx.strokeRect(70, 64, 1460, 692);
 
     ctx.textAlign = 'center';
-    ctx.fillStyle = '#f3ede2';
-    ctx.font = '500 94px "Noto Serif TC", "Songti TC", serif';
+    ctx.fillStyle = '#f3ede2'; ctx.font = '500 94px "Noto Serif TC", "Songti TC", serif';
     ctx.fillText('如 是 ・ 無 住', 800, 210);
-
-    ctx.fillStyle = '#c9ae82';
-    ctx.font = '400 34px "Noto Serif TC", "Songti TC", serif';
-    ctx.fillText('金 剛 經 當 代 書 藝 線 上 展', 800, 286);
-
-    // 分隔金線
-    ctx.fillStyle = 'rgba(201,174,130,0.65)';
-    ctx.fillRect(720, 326, 160, 2);
-
-    ctx.fillStyle = '#efe9df';
-    ctx.font = '400 32px "Noto Serif TC", "Songti TC", serif';
+    ctx.fillStyle = '#c9ae82'; ctx.font = '400 34px "Noto Serif TC", "Songti TC", serif';
+    ctx.fillText('金 剛 經 當 代 書 藝 線 上 展 廳', 800, 286);
+    ctx.fillStyle = 'rgba(201,174,130,0.65)'; ctx.fillRect(720, 326, 160, 2);
+    ctx.fillStyle = '#efe9df'; ctx.font = '400 32px "Noto Serif TC", "Songti TC", serif';
     ctx.fillText('創 作 者 ｜ 林 貞 佑', 800, 392);
-
-    // 三行策展短序
-    ctx.fillStyle = 'rgba(239,233,223,0.88)';
-    ctx.font = '300 30px "Noto Serif TC", "Songti TC", serif';
+    ctx.fillStyle = 'rgba(239,233,223,0.88)'; ctx.font = '300 30px "Noto Serif TC", "Songti TC", serif';
     ctx.fillText('以當代礦物灰泥肌理與留白，靜觀《金剛經》「應無所住而生其心」的微光。', 800, 490);
     ctx.fillText('穿行於前廳圓相與內廳方正之間，藉月洞門的框景節奏，', 800, 548);
     ctx.fillText('在沉靜光影裡放下喧囂，與此刻澄明的自己溫柔相遇。', 800, 606);
-
-    ctx.fillStyle = '#c9ae82';
-    ctx.font = '400 24px "Noto Sans TC", sans-serif';
-    ctx.fillText('典藏十三件 ｜ 八幅方形・五幅圓形', 800, 696);
+    ctx.fillStyle = '#c9ae82'; ctx.font = '400 24px "Noto Sans TC", sans-serif';
+    ctx.fillText('13 件當代書藝典藏 ｜ 八幅方形・五幅圓形', 800, 696);
 
     var t = new THREE.CanvasTexture(c);
-    t.encoding = THREE.sRGBEncoding;
-    t.minFilter = THREE.LinearFilter; t.magFilter = THREE.LinearFilter;
+    t.encoding = THREE.sRGBEncoding; t.minFilter = THREE.LinearFilter; t.magFilter = THREE.LinearFilter;
     return t;
   }
 
@@ -1531,7 +2089,7 @@
   var dustPoints, dustBasePos = [], dustPhases = [];
   var rippleGroup, rippleRing1, rippleRing2, rippleActive = false, rippleAge = 0;
   var yaw = 0, pitch = 0.02, targetYaw = 0, targetPitch = 0.02, isMove = false;
-  var isDragging = false, moved = false, lx = 0, ly = 0, prevCamZ = 8.6;
+  var isDragging = false, moved = false, lx = 0, ly = 0;
 
   function calcFov() { return (window.innerWidth / window.innerHeight < 0.85) ? 64 : 50; }
 
@@ -1539,12 +2097,9 @@
     if (!rippleGroup) return;
     rippleGroup.position.set(x, 0.014, z);
     rippleGroup.visible = true;
-    rippleActive = true;
-    rippleAge = 0;
-    rippleRing1.scale.set(0.25, 0.25, 1);
-    rippleRing2.scale.set(0.15, 0.15, 1);
-    rippleRing1.material.opacity = 0.72;
-    rippleRing2.material.opacity = 0.52;
+    rippleActive = true; rippleAge = 0;
+    rippleRing1.scale.set(0.25, 0.25, 1); rippleRing2.scale.set(0.15, 0.15, 1);
+    rippleRing1.material.opacity = 0.72; rippleRing2.material.opacity = 0.52;
   }
 
   function init3D() {
@@ -1557,14 +2112,13 @@
 
       camera = new THREE.PerspectiveCamera(calcFov(), window.innerWidth / window.innerHeight, 0.25, 80);
       camera.position.set(0, 1.66, 8.6);
-      prevCamZ = 8.6;
       camTarget = new THREE.Vector3(0, 1.66, 8.6);
 
       renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
       renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, window.innerWidth < 768 ? 1.5 : 2));
       renderer.setSize(window.innerWidth, window.innerHeight);
       renderer.outputEncoding = THREE.sRGBEncoding;
-      renderer.toneMapping = THREE.NoToneMapping; // 嚴格關閉 ACES 防止淺色作品過曝泛白
+      renderer.toneMapping = THREE.NoToneMapping;
       maxAniso = renderer.capabilities.getMaxAnisotropy ? renderer.capabilities.getMaxAnisotropy() : 4;
       wrap.innerHTML = ''; wrap.appendChild(renderer.domElement);
 
@@ -1572,13 +2126,11 @@
         e.preventDefault(); toast('WebGL 中斷，已自動切換 2D 畫廊'); switchMode('2d');
       });
 
-      /* ----- 節制柔和燈光（牆面保持深邃礦物感） ----- */
       scene.add(new THREE.HemisphereLight(0xf3ece0, 0x26201a, 0.55));
       scene.add(new THREE.AmbientLight(0xf0e8dc, 0.32));
       var d1 = new THREE.DirectionalLight(0xfff1dc, 0.45); d1.position.set(-6, 12, 8); scene.add(d1);
       var d2 = new THREE.DirectionalLight(0xc9d2dc, 0.20); d2.position.set(7, 8, -7); scene.add(d2);
 
-      /* ----- 共用材質 ----- */
       wallMat  = new THREE.MeshStandardMaterial({ map: makeWallTex(th.wall, th.aoAlpha), roughness: 0.92, metalness: 0.0 });
       partMat  = new THREE.MeshStandardMaterial({ map: makeWallTex(th.partition, th.aoAlpha), roughness: 0.92, metalness: 0.0 });
       floorMat = new THREE.MeshStandardMaterial({ map: makeFloorTex(th.floor, th.arch), roughness: 0.82, metalness: 0.04 });
@@ -1588,12 +2140,10 @@
       skyMat   = new THREE.MeshBasicMaterial({ color: th.sky });
       var aoStripMat = new THREE.MeshBasicMaterial({ map: makeAoStripTex(), transparent: true, depthWrite: false });
 
-      /* ----- 連續地板 ----- */
       floorMesh = new THREE.Mesh(new THREE.PlaneGeometry(W, LEN), floorMat);
       floorMesh.rotation.x = -Math.PI / 2; floorMesh.position.set(0, 0, (Z_N + Z_S) / 2);
       scene.add(floorMesh);
 
-      /* ----- 地面點擊雙圈細金波紋 ----- */
       rippleGroup = new THREE.Group();
       rippleGroup.rotation.x = -Math.PI / 2;
       rippleGroup.visible = false;
@@ -1608,7 +2158,6 @@
       rippleGroup.add(rippleRing1); rippleGroup.add(rippleRing2);
       scene.add(rippleGroup);
 
-      /* ----- 四面外牆 + 深色踢腳板 + AO 接觸陰影條 ----- */
       function addOuterWall(len, x, z, ry) {
         var g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = ry;
         var w = new THREE.Mesh(new THREE.PlaneGeometry(len, ROOM_H), wallMat);
@@ -1624,7 +2173,7 @@
       addOuterWall(LEN, -HALF_W, (Z_N + Z_S) / 2, Math.PI / 2);
       addOuterWall(LEN, HALF_W,  (Z_N + Z_S) / 2, -Math.PI / 2);
 
-      /* ----- 南牆策展序言 (Z = 9.765, y = 2.22, rotY = PI) ----- */
+      /* ----- 南牆策展序言 (Z = 9.765, facing -Z) ----- */
       prefaceMat = new THREE.MeshBasicMaterial({
         map: makePrefaceTex(th), transparent: true, depthWrite: false
       });
@@ -1640,12 +2189,9 @@
       var aLeft = Math.PI + Math.asin(CY_MOON / R_MOON);
       var aRight = -Math.asin(CY_MOON / R_MOON);
       var mShape = new THREE.Shape();
-      mShape.moveTo(-HALF_W, 0);
-      mShape.lineTo(-dxM, 0);
+      mShape.moveTo(-HALF_W, 0); mShape.lineTo(-dxM, 0);
       mShape.absarc(0, CY_MOON, R_MOON, aLeft, aRight, true);
-      mShape.lineTo(HALF_W, 0);
-      mShape.lineTo(HALF_W, ROOM_H);
-      mShape.lineTo(-HALF_W, ROOM_H);
+      mShape.lineTo(HALF_W, 0); mShape.lineTo(HALF_W, ROOM_H); mShape.lineTo(-HALF_W, ROOM_H);
       mShape.closePath();
       var mGeo = new THREE.ExtrudeGeometry(mShape, { depth: PART_T, bevelEnabled: false, curveSegments: 64 });
       normalizeExtrudeUV(mGeo, -HALF_W, HALF_W, 0, ROOM_H);
@@ -1678,14 +2224,9 @@
       /* ----- 隔間牆 B：沉墨岩廊古典半圓拱門 ----- */
       archGroup = new THREE.Group(); archGroup.visible = false;
       var aShape = new THREE.Shape();
-      aShape.moveTo(-HALF_W, 0);
-      aShape.lineTo(-1.85, 0);
-      aShape.lineTo(-1.85, 2.45);
+      aShape.moveTo(-HALF_W, 0); aShape.lineTo(-1.85, 0); aShape.lineTo(-1.85, 2.45);
       aShape.absarc(0, 2.45, 1.85, Math.PI, 0, true);
-      aShape.lineTo(1.85, 0);
-      aShape.lineTo(HALF_W, 0);
-      aShape.lineTo(HALF_W, ROOM_H);
-      aShape.lineTo(-HALF_W, ROOM_H);
+      aShape.lineTo(1.85, 0); aShape.lineTo(HALF_W, 0); aShape.lineTo(HALF_W, ROOM_H); aShape.lineTo(-HALF_W, ROOM_H);
       aShape.closePath();
       var aGeo = new THREE.ExtrudeGeometry(aShape, { depth: PART_T, bevelEnabled: false, curveSegments: 48 });
       normalizeExtrudeUV(aGeo, -HALF_W, HALF_W, 0, ROOM_H);
@@ -1702,7 +2243,7 @@
       corn.position.set(0, ROOM_H - 0.07, PART_Z); archGroup.add(corn);
       scene.add(archGroup);
 
-      /* ----- 天花 A：霧暗灰泥 + 柔暖天窗擴散板 + 木樑 ----- */
+      /* ----- 天花 A / B ----- */
       moonCeil = new THREE.Group();
       var cZen = new THREE.Mesh(new THREE.PlaneGeometry(W, LEN), ceilMat);
       cZen.rotation.x = Math.PI / 2; cZen.position.set(0, ROOM_H, (Z_N + Z_S) / 2); moonCeil.add(cZen);
@@ -1718,7 +2259,6 @@
       });
       scene.add(moonCeil);
 
-      /* ----- 天花 B：深色藻井格柵 + 暖金燈帶 ----- */
       archCeil = new THREE.Group(); archCeil.visible = false;
       var cArch = new THREE.Mesh(new THREE.PlaneGeometry(W, LEN), ceilMat);
       cArch.rotation.x = Math.PI / 2; cArch.position.set(0, ROOM_H, (Z_N + Z_S) / 2); archCeil.add(cArch);
@@ -1731,8 +2271,8 @@
       }
       scene.add(archCeil);
 
-      /* ----- 天窗光塵微動（95 顆暖金色漂浮微塵） ----- */
-      var dCount = 95;
+      /* ----- 天窗光塵微動（90 顆暖金色漂浮微塵） ----- */
+      var dCount = 90;
       var dPos = new Float32Array(dCount * 3);
       dustBasePos = []; dustPhases = [];
       for (var p = 0; p < dCount; p++) {
@@ -1752,7 +2292,7 @@
       dustPoints = new THREE.Points(dGeo, dMat);
       scene.add(dustPoints);
 
-      /* ----- 低矮極簡煙燻胡桃木長椅 (高 0.34m, 位於 z = -1.2) ----- */
+      /* ----- 低矮極簡煙燻胡桃木長椅 ----- */
       benchGroup = new THREE.Group();
       var seat = new THREE.Mesh(new THREE.BoxGeometry(2.3, 0.07, 0.56), trimMat);
       seat.position.set(0, 0.305, -1.2); benchGroup.add(seat);
@@ -1767,7 +2307,7 @@
       bSh.rotation.x = -Math.PI / 2; bSh.position.set(0, 0.004, -1.2); benchGroup.add(bSh);
       scene.add(benchGroup);
 
-      /* ----- 13 件 3D 浮雕作品（正面 MeshBasicMaterial 零反白 + 側邊實體厚度） ----- */
+      /* ----- 13 件 3D 浮雕作品（2.2cm 超薄無白邊背板 + 壓暗側邊 + 緊貼正面） ----- */
       var sqShadowTex = makeArtShadowTex(false);
       var ciShadowTex = makeArtShadowTex(true);
       artMeshes = [];
@@ -1780,15 +2320,25 @@
           new THREE.PlaneGeometry(a.size * 1.18, a.size * 1.18),
           new THREE.MeshBasicMaterial({ map: a.shape === 'circle' ? ciShadowTex : sqShadowTex, transparent: true, depthWrite: false })
         );
-        sh.position.set(0, a.pos[1] - 0.03, 0.008); ag.add(sh);
+        sh.position.set(0, a.pos[1] - 0.03, 0.006); ag.add(sh);
 
-        var edgeMat = new THREE.MeshStandardMaterial({ color: a.edge, roughness: 0.85, metalness: 0.02 });
+        var edgeCol = new THREE.Color(a.edge).multiplyScalar(0.36);
+        var edgeMat = new THREE.MeshBasicMaterial({ color: edgeCol });
         if (a.shape === 'circle') {
-          var cyl = new THREE.Mesh(new THREE.CylinderGeometry(a.size / 2, a.size / 2, BOARD_THICK, 64), edgeMat);
-          cyl.rotation.x = Math.PI / 2; cyl.position.set(0, a.pos[1], BOARD_THICK / 2); ag.add(cyl);
+          var cyl = new THREE.Mesh(
+            new THREE.CylinderGeometry(a.size / 2 - 0.012, a.size / 2 - 0.012, BOARD_THICK, 64, 1, true),
+            edgeMat
+          );
+          cyl.rotation.x = Math.PI / 2;
+          cyl.position.set(0, a.pos[1], BOARD_THICK / 2);
+          ag.add(cyl);
         } else {
-          var box = new THREE.Mesh(new THREE.BoxGeometry(a.size, a.size, BOARD_THICK), edgeMat);
-          box.position.set(0, a.pos[1], BOARD_THICK / 2); ag.add(box);
+          var box = new THREE.Mesh(
+            new THREE.BoxGeometry(a.size - 0.024, a.size - 0.024, BOARD_THICK),
+            edgeMat
+          );
+          box.position.set(0, a.pos[1], BOARD_THICK / 2);
+          ag.add(box);
         }
 
         var t = new THREE.CanvasTexture(canvases[i]);
@@ -1800,13 +2350,14 @@
           map: t,
           color: new THREE.Color(br, br * 0.99, br * 0.97),
           transparent: (a.shape === 'circle'),
+          alphaTest: (a.shape === 'circle') ? 0.08 : 0.0,
           polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1
         });
         frontMats[i] = fMat;
 
         var fGeo = (a.shape === 'circle') ? new THREE.CircleGeometry(a.size / 2, 64) : new THREE.PlaneGeometry(a.size, a.size);
         var fMesh = new THREE.Mesh(fGeo, fMat);
-        fMesh.position.set(0, a.pos[1], 0.072);
+        fMesh.position.set(0, a.pos[1], BOARD_THICK + 0.001);
         fMesh.userData = { idx: i }; ag.add(fMesh); artMeshes.push(fMesh);
 
         var plaque = new THREE.Mesh(
@@ -1870,6 +2421,8 @@
           document.getElementById('fortune-modal').classList.add('hidden');
           document.getElementById('complete-modal').classList.add('hidden');
           document.getElementById('info-card').classList.add('hidden');
+          document.getElementById('sound-popover').classList.add('hidden');
+          state.soundPopoverOpen = false;
         } else if (e.key === 'ArrowRight') { focusArtwork(state.cur + 1, true); }
         else if (e.key === 'ArrowLeft') { focusArtwork(state.cur - 1, true); }
       });
@@ -1904,17 +2457,17 @@
           if (camera.position.distanceTo(camTarget) < 0.04) isMove = false;
         }
 
-        // 穿越隔間門洞 (PART_Z=2.78) 時頌缽輕敲
-        if ((prevCamZ > PART_Z && camera.position.z <= PART_Z) || (prevCamZ <= PART_Z && camera.position.z > PART_Z)) {
-          if (state.soundMode === 'bowl') playBowl(220);
+        // 過門音景自動切換（±0.25m 遲滯區防抖動）
+        if (state.currentHall === 'front' && camera.position.z < PART_Z - 0.25) {
+          setHall('inner', true);
+        } else if (state.currentHall === 'inner' && camera.position.z > PART_Z + 0.25) {
+          setHall('front', true);
         }
-        prevCamZ = camera.position.z;
 
         yaw += (targetYaw - yaw) * 0.11;
         pitch += (targetPitch - pitch) * 0.11;
         camera.rotation.order = 'YXZ'; camera.rotation.y = yaw; camera.rotation.x = pitch;
 
-        // 天窗光塵緩慢飄浮
         if (dustPoints) {
           var posAttr = dustPoints.geometry.attributes.position;
           for (var i = 0; i < dustBasePos.length; i++) {
@@ -1929,7 +2482,6 @@
           posAttr.needsUpdate = true;
         }
 
-        // 地面點擊雙圈細金波紋動畫 (1秒內淡出回收)
         if (rippleActive) {
           rippleAge += dt;
           var pr = Math.min(1, rippleAge / 1.0);
@@ -1941,15 +2493,12 @@
           if (pr >= 1) { rippleActive = false; rippleGroup.visible = false; }
         }
 
-        // 自動導覽 5.2s 倒數進度條
         if (state.touring) {
           var tp = Math.min(100, ((Date.now() - tourStartMs) / TOUR_MS) * 100);
           document.getElementById('tour-progress').style.width = tp + '%';
         }
 
-        // 平面小地圖即時更新
         if (state.mapOpen) drawMinimap();
-
         renderer.render(scene, camera);
       })();
     } catch (err) {
@@ -1958,12 +2507,13 @@
     }
   }
 
-  /* ==================== 線框平面小地圖（156×176 CSS / 312×352 2x） ==================== */
+  /* ==================== 線框平面小地圖 ==================== */
   function mapToCanvas(wx, wz, cw, ch) {
     var pad = 18;
-    var x = pad + ((wx - (-HALF_W)) / W) * (cw - pad * 2);
-    var y = pad + ((wz - Z_N) / LEN) * (ch - pad * 2);
-    return [x, y];
+    return [
+      pad + ((wx - (-HALF_W)) / W) * (cw - pad * 2),
+      pad + ((wz - Z_N) / LEN) * (ch - pad * 2)
+    ];
   }
   function canvasToWorld(cx, cy, cw, ch) {
     var pad = 18;
@@ -1972,19 +2522,15 @@
     return [-HALF_W + nx * W, Z_N + ny * LEN];
   }
   function drawMinimap() {
-    var cv = document.getElementById('minimap-canvas');
-    if (!cv) return;
+    var cv = document.getElementById('minimap-canvas'); if (!cv) return;
     var ctx = cv.getContext('2d'), cw = cv.width, ch = cv.height;
     ctx.clearRect(0, 0, cw, ch);
-    ctx.fillStyle = 'rgba(20, 17, 14, 0.86)';
-    ctx.fillRect(0, 0, cw, ch);
+    ctx.fillStyle = 'rgba(20, 17, 14, 0.86)'; ctx.fillRect(0, 0, cw, ch);
 
-    var tl = mapToCanvas(-HALF_W, Z_N, cw, ch);
-    var br = mapToCanvas(HALF_W, Z_S, cw, ch);
+    var tl = mapToCanvas(-HALF_W, Z_N, cw, ch), br = mapToCanvas(HALF_W, Z_S, cw, ch);
     ctx.strokeStyle = 'rgba(201, 174, 130, 0.55)'; ctx.lineWidth = 3;
     ctx.strokeRect(tl[0], tl[1], br[0] - tl[0], br[1] - tl[1]);
 
-    // 隔間牆 Z=2.78 與中央門洞
     var py = mapToCanvas(0, PART_Z, cw, ch)[1];
     var doorHalf = THEMES[state.theme].arch ? 1.85 : 2.40;
     var dl = mapToCanvas(-doorHalf, PART_Z, cw, ch)[0];
@@ -1996,13 +2542,10 @@
     ctx.beginPath(); ctx.moveTo(dl, py); ctx.lineTo(dr, py); ctx.stroke();
     ctx.setLineDash([]);
 
-    // 南牆序言標示線
-    var sl = mapToCanvas(-3.4, Z_S, cw, ch);
-    var sr = mapToCanvas(3.4, Z_S, cw, ch);
+    var sl = mapToCanvas(-3.4, Z_S, cw, ch), sr = mapToCanvas(3.4, Z_S, cw, ch);
     ctx.strokeStyle = '#c9ae82'; ctx.lineWidth = 4;
     ctx.beginPath(); ctx.moveTo(sl[0], sl[1] - 3); ctx.lineTo(sr[0], sr[1] - 3); ctx.stroke();
 
-    // 13 幅作品點位
     ARTWORKS.forEach(function(a, i) {
       var pt = mapToCanvas(a.pos[0], a.pos[2], cw, ch);
       var got = !!state.stamps[a.id];
@@ -2017,19 +2560,12 @@
       ctx.beginPath(); ctx.arc(pt[0], pt[1], 5.5, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
     });
 
-    // 觀眾位置與視線扇形
     if (camera) {
       var cp = mapToCanvas(camera.position.x, camera.position.z, cw, ch);
-      var fx = -Math.sin(yaw), fz = -Math.cos(yaw);
-      var ang = Math.atan2(fz, fx);
+      var ang = Math.atan2(-Math.cos(yaw), -Math.sin(yaw));
       ctx.fillStyle = 'rgba(201, 174, 130, 0.24)';
-      ctx.beginPath();
-      ctx.moveTo(cp[0], cp[1]);
-      ctx.arc(cp[0], cp[1], 44, ang - 0.52, ang + 0.52);
-      ctx.closePath(); ctx.fill();
-
-      ctx.fillStyle = '#f7efe0';
-      ctx.strokeStyle = '#231e19'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(cp[0], cp[1]); ctx.arc(cp[0], cp[1], 44, ang - 0.52, ang + 0.52); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#f7efe0'; ctx.strokeStyle = '#231e19'; ctx.lineWidth = 2;
       ctx.beginPath(); ctx.arc(cp[0], cp[1], 7, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
     }
   }
@@ -2043,14 +2579,10 @@
   document.getElementById('minimap-canvas').onclick = function(e) {
     if (!state.threeReady) return;
     var r = this.getBoundingClientRect();
-    var cx = ((e.clientX - r.left) / r.width) * this.width;
-    var cy = ((e.clientY - r.top) / r.height) * this.height;
-    var w = canvasToWorld(cx, cy, this.width, this.height);
+    var w = canvasToWorld(((e.clientX - r.left) / r.width) * this.width, ((e.clientY - r.top) / r.height) * this.height, this.width, this.height);
     var tx = Math.max(-HALF_W + 0.9, Math.min(HALF_W - 0.9, w[0]));
     var tz = Math.max(Z_N + 1.1, Math.min(Z_S - 1.0, w[1]));
-    stopTour();
-    triggerRipple(tx, tz);
-    planPath(tx, 1.66, tz);
+    stopTour(); triggerRipple(tx, tz); planPath(tx, 1.66, tz);
   };
 
   /* ==================== 智慧穿門導覽與視角 ==================== */
@@ -2077,13 +2609,14 @@
     var a = ARTWORKS[state.cur];
     state.closeup = true; syncTourBtn(); syncTuneUI(); renderCatalog();
     collectStamp(state.cur);
-    if (state.soundMode === 'bowl') playBowl(256);
     if (showCard) {
       document.getElementById('ic-num').textContent = pad2(a.id) + ' / 13';
       document.getElementById('ic-title').textContent = a.title;
       renderInfoCardBody();
       document.getElementById('info-card').classList.remove('hidden');
     }
+    var dstHall = (a.pos[2] > PART_Z) ? 'front' : 'inner';
+    if (state.mode === '2d') setHall(dstHall, true);
     if (!state.threeReady || !camTarget) return;
     var portrait = (window.innerWidth / window.innerHeight < 0.85);
     var dist = portrait ? (a.size * 2.0 + 0.9) : (a.size * 1.45 + 0.65);
@@ -2100,20 +2633,25 @@
   }
 
   function syncTourBtn() {
-    var b = document.getElementById('bb-tour');
-    var bar = document.getElementById('tour-progress');
+    var b = document.getElementById('bb-tour'), bar = document.getElementById('tour-progress');
     if (state.touring) { b.textContent = '停止'; b.classList.add('active'); bar.classList.add('active'); }
     else if (state.closeup) { b.textContent = '離開'; b.classList.remove('active'); bar.classList.remove('active'); bar.style.width = '0%'; }
     else { b.textContent = '導覽'; b.classList.remove('active'); bar.classList.remove('active'); bar.style.width = '0%'; }
   }
   function stopTour() { state.touring = false; clearInterval(tourTimer); tourTimer = null; syncTourBtn(); }
 
-  /* ==================== 主題切換（免重載，同步重繪南牆策展序言） ==================== */
+  /* ==================== 主題切換（免重載，同步重繪南牆序言與自動音景） ==================== */
   function applyTheme(key) {
     var th = THEMES[key]; if (!th) return;
     state.theme = key;
     document.querySelectorAll('[data-theme]').forEach(function(b) { b.classList.toggle('active', b.dataset.theme === key); });
     document.getElementById('gallery-2d').className = (state.mode === '2d' ? '' : 'hidden') + ' theme-' + key;
+    if (state.soundMode === 'auto') {
+      var target = getHallProfile(state.theme, state.currentHall);
+      crossfadeToProfile(target, 1.4);
+    } else {
+      updateSoundUI();
+    }
     if (!state.threeReady) return;
     scene.background.set(th.bg); scene.fog.color.set(th.fog);
     wallMat.map = makeWallTex(th.wall, th.aoAlpha); wallMat.needsUpdate = true;
@@ -2124,15 +2662,22 @@
     moonGroup.visible = !th.arch; moonCeil.visible = !th.arch;
     archGroup.visible = th.arch; archCeil.visible = th.arch;
     if (prefaceMat) {
-      var oldP = prefaceMat.map;
-      prefaceMat.map = makePrefaceTex(th);
-      prefaceMat.needsUpdate = true;
+      var oldP = prefaceMat.map; prefaceMat.map = makePrefaceTex(th); prefaceMat.needsUpdate = true;
       if (oldP && oldP.dispose) oldP.dispose();
     }
     if (state.mapOpen) drawMinimap();
   }
 
   /* ==================== 2D 畫廊 / 索引 / 微調 ==================== */
+  function reRenderAllArtworks() {
+    ARTWORKS.forEach(function(_, i) { if (imgs[i]) applyImageToArtwork(i, imgs[i], false); });
+    if (state.mode === '2d') render2D();
+    if (!document.getElementById('modal').classList.contains('hidden')) {
+      document.getElementById('m-img').src = dataUrls[state.cur];
+      if (state.mTab === 'preview') drawPreviewCanvas();
+    }
+  }
+
   function render2D() {
     var g = document.getElementById('grid-2d'); g.innerHTML = '';
     ARTWORKS.forEach(function(a, i) {
@@ -2171,21 +2716,51 @@
       document.getElementById('r-' + k).value = tn[k];
       document.getElementById('v-' + k).textContent = tn[k] + '%';
     });
+    document.getElementById('r-global-trim').value = state.globalTrim;
+    document.getElementById('v-global-trim').textContent = state.globalTrim + '%';
+    document.getElementById('r-global-br').value = Math.round(state.globalBr * 100);
+    document.getElementById('v-global-br').textContent = Math.round(state.globalBr * 100) + '%';
+    var aeBtn = document.getElementById('tog-auto-edge');
+    aeBtn.textContent = state.autoEdge ? '智慧去白邊：開' : '智慧去白邊：關';
+    aeBtn.classList.toggle('active', state.autoEdge);
   }
+
   ['scale', 'ox', 'oy'].forEach(function(k) {
     document.getElementById('r-' + k).addEventListener('input', function() {
       tunes[state.cur][k] = Number(this.value);
       document.getElementById('v-' + k).textContent = this.value + '%';
+      persistPrefs();
       if (imgs[state.cur]) { applyImageToArtwork(state.cur, imgs[state.cur], false); if (state.mode === '2d') render2D(); }
     });
   });
+  document.getElementById('r-global-trim').addEventListener('input', function() {
+    state.globalTrim = Number(this.value);
+    document.getElementById('v-global-trim').textContent = this.value + '%';
+    persistPrefs();
+    reRenderAllArtworks();
+  });
+  document.getElementById('tog-auto-edge').onclick = function() {
+    state.autoEdge = !state.autoEdge;
+    this.textContent = state.autoEdge ? '智慧去白邊：開' : '智慧去白邊：關';
+    this.classList.toggle('active', state.autoEdge);
+    persistPrefs();
+    reRenderAllArtworks();
+    toast(state.autoEdge ? '已開啟智慧去白邊偵測' : '已關閉智慧去白邊（使用預設裁切）');
+  };
   document.getElementById('btn-reset-tune').onclick = function() {
-    tunes[state.cur] = defTune(); syncTuneUI();
+    tunes[state.cur] = defTune(); persistPrefs(); syncTuneUI();
     if (imgs[state.cur]) { applyImageToArtwork(state.cur, imgs[state.cur], false); if (state.mode === '2d') render2D(); }
+  };
+  document.getElementById('btn-reset-all-tunes').onclick = function() {
+    tunes = ARTWORKS.map(defTune);
+    state.globalTrim = 102;
+    persistPrefs(); syncTuneUI(); reRenderAllArtworks();
+    toast('已重置全部微調與全域縮放 (102%)');
   };
   document.getElementById('r-global-br').addEventListener('input', function() {
     var v = Number(this.value); state.globalBr = v / 100;
     document.getElementById('v-global-br').textContent = v + '%';
+    persistPrefs();
     frontMats.forEach(function(m) {
       if (m && window.THREE) m.color.setRGB(state.globalBr, state.globalBr * 0.99, state.globalBr * 0.97);
     });
@@ -2198,6 +2773,7 @@
       var im = new Image();
       im.onload = function() {
         imgs[state.cur] = im; fileState[state.cur] = 'ok';
+        autoCrops[state.cur] = ARTWORKS[state.cur].fullBleed ? ARTWORKS[state.cur].crop : autoRefineCrop(state.cur, im);
         applyImageToArtwork(state.cur, im, true);
         updateLoadStatusUI(); renderCatalog(); if (state.mode === '2d') render2D();
         toast('已替換第 ' + pad2(ARTWORKS[state.cur].id) + ' 件作品');
@@ -2207,7 +2783,7 @@
     r.readAsDataURL(f); e.target.value = '';
   };
 
-  /* ==================== 全螢幕燈箱 #modal（聚光 / 熱點 / 空間試掛） ==================== */
+  /* ==================== 全螢幕燈箱 #modal ==================== */
   var mZoom = 1, mPx = 0, mPy = 0, mDrag = false, mlx = 0, mly = 0;
   function applyM() {
     document.getElementById('m-inner').style.transform = 'translate(' + mPx + 'px,' + mPy + 'px) scale(' + mZoom + ')';
@@ -2226,9 +2802,7 @@
     a.hotspots.forEach(function(h, idx) {
       var b = document.createElement('button');
       b.className = 'hs-dot';
-      b.style.left = h.x + '%';
-      b.style.top = h.y + '%';
-      b.title = h.title;
+      b.style.left = h.x + '%'; b.style.top = h.y + '%'; b.title = h.title;
       b.onclick = function(ev) {
         ev.stopPropagation();
         state.activeHs = idx;
@@ -2244,9 +2818,7 @@
   function setModalTab(tab) {
     state.mTab = tab;
     var isView = (tab === 'view');
-    document.querySelectorAll('[data-mtab]').forEach(function(b) {
-      b.classList.toggle('solid', b.dataset.mtab === tab);
-    });
+    document.querySelectorAll('[data-mtab]').forEach(function(b) { b.classList.toggle('solid', b.dataset.mtab === tab); });
     document.getElementById('m-view-wrap').classList.toggle('hidden', !isView);
     document.getElementById('m-view-tools').classList.toggle('hidden', !isView);
     document.getElementById('preview-wrap').classList.toggle('hidden', isView);
@@ -2260,14 +2832,11 @@
     var a = ARTWORKS[state.cur];
     ctx.clearRect(0, 0, cw, ch);
 
-    // 1. 牆色基底 + 柔光漸層
     ctx.fillStyle = state.pvWall; ctx.fillRect(0, 0, cw, ch);
     var wl = ctx.createRadialGradient(cw * 0.5, ch * 0.30, 40, cw * 0.5, ch * 0.36, cw * 0.65);
-    wl.addColorStop(0, 'rgba(255,246,228,0.16)');
-    wl.addColorStop(1, 'rgba(10,8,6,0.34)');
+    wl.addColorStop(0, 'rgba(255,246,228,0.16)'); wl.addColorStop(1, 'rgba(10,8,6,0.34)');
     ctx.fillStyle = wl; ctx.fillRect(0, 0, cw, ch);
 
-    // 2. 地板與情境家具剪影
     var floorY = ch * 0.78;
     ctx.fillStyle = '#2d241d'; ctx.fillRect(0, floorY, cw, ch - floorY);
     var ao = ctx.createLinearGradient(0, floorY - 22, 0, floorY + 26);
@@ -2275,56 +2844,35 @@
     ctx.fillStyle = ao; ctx.fillRect(0, floorY - 22, cw, 48);
 
     if (state.pvScene === 'living') {
-      // 侘寂客廳：低矮亞麻沙發 + 胡桃木茶几
-      ctx.fillStyle = '#9c9284';
-      ctx.fillRect(cw * 0.19, floorY - 78, cw * 0.62, 66);
-      ctx.fillStyle = '#8a8072';
-      ctx.fillRect(cw * 0.17, floorY - 102, cw * 0.66, 36);
-      ctx.fillStyle = '#3b2b20';
-      ctx.fillRect(cw * 0.31, floorY - 22, cw * 0.38, 16);
-      ctx.fillRect(cw * 0.34, floorY - 6, 12, 28);
-      ctx.fillRect(cw * 0.64, floorY - 6, 12, 28);
+      ctx.fillStyle = '#9c9284'; ctx.fillRect(cw * 0.19, floorY - 78, cw * 0.62, 66);
+      ctx.fillStyle = '#8a8072'; ctx.fillRect(cw * 0.17, floorY - 102, cw * 0.66, 36);
+      ctx.fillStyle = '#3b2b20'; ctx.fillRect(cw * 0.31, floorY - 22, cw * 0.38, 16);
+      ctx.fillRect(cw * 0.34, floorY - 6, 12, 28); ctx.fillRect(cw * 0.64, floorY - 6, 12, 28);
     } else if (state.pvScene === 'tea') {
-      // 茶室木牆：直柵木條背景 + 低矮茶桌與茶具剪影
       ctx.fillStyle = 'rgba(42, 29, 20, 0.28)';
       for (var x = 0; x < cw; x += 44) { ctx.fillRect(x, 0, 12, floorY); }
-      ctx.fillStyle = '#332419';
-      ctx.fillRect(cw * 0.22, floorY - 38, cw * 0.56, 16);
-      ctx.fillRect(cw * 0.26, floorY - 22, 18, 28);
-      ctx.fillRect(cw * 0.72, floorY - 22, 18, 28);
-      // 茶壺與茶杯剪影
-      ctx.fillStyle = '#1f1814';
-      ctx.beginPath(); ctx.arc(cw * 0.42, floorY - 52, 14, 0, Math.PI * 2); ctx.fill();
-      ctx.fillRect(cw * 0.52, floorY - 48, 12, 10);
-      ctx.fillRect(cw * 0.56, floorY - 48, 12, 10);
+      ctx.fillStyle = '#332419'; ctx.fillRect(cw * 0.22, floorY - 38, cw * 0.56, 16);
+      ctx.fillRect(cw * 0.26, floorY - 22, 18, 28); ctx.fillRect(cw * 0.72, floorY - 22, 18, 28);
+      ctx.fillStyle = '#1f1814'; ctx.beginPath(); ctx.arc(cw * 0.42, floorY - 52, 14, 0, Math.PI * 2); ctx.fill();
+      ctx.fillRect(cw * 0.52, floorY - 48, 12, 10); ctx.fillRect(cw * 0.56, floorY - 48, 12, 10);
     } else {
-      // 書房玄關：懸浮層架 + 極簡陶瓶
-      ctx.fillStyle = '#2f231b';
-      ctx.fillRect(cw * 0.16, floorY - 56, cw * 0.68, 16);
-      ctx.fillStyle = 'rgba(0,0,0,0.28)';
-      ctx.fillRect(cw * 0.16, floorY - 40, cw * 0.68, 10);
-      ctx.fillStyle = '#75685d';
-      ctx.beginPath(); ctx.ellipse(cw * 0.25, floorY - 82, 18, 28, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#2f231b'; ctx.fillRect(cw * 0.16, floorY - 56, cw * 0.68, 16);
+      ctx.fillStyle = 'rgba(0,0,0,0.28)'; ctx.fillRect(cw * 0.16, floorY - 40, cw * 0.68, 10);
+      ctx.fillStyle = '#75685d'; ctx.beginPath(); ctx.ellipse(cw * 0.25, floorY - 82, 18, 28, 0, 0, Math.PI * 2); ctx.fill();
       ctx.fillRect(cw * 0.24, floorY - 122, 12, 20);
       ctx.strokeStyle = 'rgba(42, 34, 28, 0.7)'; ctx.lineWidth = 3;
       ctx.beginPath(); ctx.moveTo(cw * 0.25, floorY - 122); ctx.quadraticCurveTo(cw * 0.28, floorY - 170, cw * 0.31, floorY - 190); ctx.stroke();
     }
 
-    // 3. 合成作品圖
     var artSide = 212 * state.pvSize;
-    var ax = (cw - artSide) / 2;
-    var ay = ch * 0.34 - artSide / 2;
+    var ax = (cw - artSide) / 2, ay = ch * 0.34 - artSide / 2;
     ctx.save();
-    ctx.shadowColor = 'rgba(0,0,0,0.48)';
-    ctx.shadowBlur = 24; ctx.shadowOffsetX = 0; ctx.shadowOffsetY = 12;
-
+    ctx.shadowColor = 'rgba(0,0,0,0.48)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 12;
     if (state.pvFrame === 'walnut') {
       ctx.fillStyle = '#362519';
       if (a.shape === 'circle') {
         ctx.beginPath(); ctx.arc(cw / 2, ay + artSide / 2, artSide / 2 + 8, 0, Math.PI * 2); ctx.fill();
-      } else {
-        ctx.fillRect(ax - 8, ay - 8, artSide + 16, artSide + 16);
-      }
+      } else { ctx.fillRect(ax - 8, ay - 8, artSide + 16, artSide + 16); }
     }
     if (a.shape === 'circle') {
       ctx.beginPath(); ctx.arc(cw / 2, ay + artSide / 2, artSide / 2, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
@@ -2335,8 +2883,10 @@
 
   function openModal(i) {
     state.cur = (i + ARTWORKS.length) % ARTWORKS.length;
+    var a = ARTWORKS[state.cur];
+    setHall(a.pos[2] > PART_Z ? 'front' : 'inner', true);
     collectStamp(state.cur);
-    var a = ARTWORKS[state.cur], im = document.getElementById('m-img');
+    var im = document.getElementById('m-img');
     document.getElementById('m-num').textContent = pad2(a.id) + ' / 13';
     document.getElementById('m-title').textContent = a.title;
     document.getElementById('m-sub').textContent = a.text + '（' + a.zone + '）';
@@ -2366,20 +2916,16 @@
   window.addEventListener('pointerup', function() { mDrag = false; });
 
   document.getElementById('m-tog-spot').onclick = function() {
-    state.spotOn = !state.spotOn;
-    this.classList.toggle('solid', state.spotOn);
+    state.spotOn = !state.spotOn; this.classList.toggle('solid', state.spotOn);
     document.getElementById('spotlight-ov').classList.toggle('hidden', !state.spotOn);
   };
   document.getElementById('m-tog-hs').onclick = function() {
-    state.hsOn = !state.hsOn;
-    this.classList.toggle('solid', state.hsOn);
+    state.hsOn = !state.hsOn; this.classList.toggle('solid', state.hsOn);
     document.getElementById('m-hs-layer').classList.toggle('hidden', !state.hsOn);
     if (!state.hsOn) document.getElementById('hs-card').classList.add('hidden');
   };
   document.getElementById('hs-close').onclick = function() { document.getElementById('hs-card').classList.add('hidden'); };
-  document.querySelectorAll('[data-mtab]').forEach(function(b) {
-    b.onclick = function() { setModalTab(this.dataset.mtab); };
-  });
+  document.querySelectorAll('[data-mtab]').forEach(function(b) { b.onclick = function() { setModalTab(this.dataset.mtab); }; });
   document.querySelectorAll('[data-scene]').forEach(function(b) {
     b.onclick = function() {
       state.pvScene = this.dataset.scene;
@@ -2428,16 +2974,15 @@
     document.getElementById('fc-shake-view').classList.remove('hidden');
     document.getElementById('fc-result-view').classList.add('hidden');
     document.getElementById('fc-share-view').classList.add('hidden');
+    playAccentPing(329.63);
 
     var idx = Math.floor(Math.random() * ARTWORKS.length);
     if (ARTWORKS.length > 1 && idx === state.lastFortuneIdx) idx = (idx + 1) % ARTWORKS.length;
-    state.lastFortuneIdx = idx;
-    state.fortuneIdx = idx;
+    state.lastFortuneIdx = idx; state.fortuneIdx = idx;
 
     setTimeout(function() {
       var a = ARTWORKS[idx];
-      var artBox = document.getElementById('fc-art');
-      artBox.className = 'fc-art' + (a.shape === 'circle' ? ' circle' : '');
+      document.getElementById('fc-art').className = 'fc-art' + (a.shape === 'circle' ? ' circle' : '');
       document.getElementById('fc-img').src = dataUrls[idx];
       document.getElementById('fc-num').textContent = '第 ' + pad2(a.id) + ' 偈 ｜ ' + a.zone;
       document.getElementById('fc-title').textContent = a.title;
@@ -2446,6 +2991,7 @@
       document.getElementById('fc-bless').textContent = '「' + a.bless + '」';
       document.getElementById('fc-shake-view').classList.add('hidden');
       document.getElementById('fc-result-view').classList.remove('hidden');
+      playAccentPing(440.0);
     }, 820);
   }
 
@@ -2457,7 +3003,6 @@
     bg.addColorStop(0, '#3a332c'); bg.addColorStop(0.5, '#26211d'); bg.addColorStop(1, '#191613');
     ctx.fillStyle = bg; ctx.fillRect(0, 0, 1080, 1920);
 
-    // 雙細金線框
     ctx.strokeStyle = 'rgba(201,174,130,0.48)'; ctx.lineWidth = 3; ctx.strokeRect(56, 56, 968, 1808);
     ctx.strokeStyle = 'rgba(201,174,130,0.22)'; ctx.lineWidth = 1.5; ctx.strokeRect(76, 76, 928, 1768);
 
@@ -2465,7 +3010,6 @@
     ctx.fillStyle = '#c9ae82'; ctx.font = '400 32px "Noto Serif TC", serif';
     ctx.fillText('如 是 ・ 無 住  ｜  今 日 一 偈', 540, 168);
 
-    // 置中作品圖
     var artSize = 580, ax = 250, ay = 250;
     ctx.save();
     ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 20;
@@ -2477,17 +3021,13 @@
 
     ctx.fillStyle = '#c9ae82'; ctx.font = '400 28px "Noto Serif TC", serif';
     ctx.fillText('第 ' + pad2(a.id) + ' 偈  /  13', 540, 916);
-
     ctx.fillStyle = '#f5efe4'; ctx.font = '500 62px "Noto Serif TC", serif';
     ctx.fillText(a.title, 540, 1006);
-
     ctx.fillStyle = '#c9ae82'; ctx.font = '400 32px "Noto Serif TC", serif';
     var y = wrapText(ctx, a.text, 540, 1094, 820, 52);
-
     ctx.fillStyle = '#e0d7c9'; ctx.font = '300 30px "Noto Sans TC", sans-serif';
     y = wrapText(ctx, a.plain, 540, Math.max(y + 82, 1220), 820, 52);
 
-    // 今日靜心小語框
     var boxY = Math.max(y + 72, 1410);
     ctx.fillStyle = 'rgba(201,174,130,0.09)'; ctx.fillRect(130, boxY, 820, 124);
     ctx.strokeStyle = 'rgba(201,174,130,0.34)'; ctx.lineWidth = 2; ctx.strokeRect(130, boxY, 820, 124);
@@ -2503,18 +3043,15 @@
     document.getElementById('fc-share-img').src = state.shareUrl;
     document.getElementById('fc-result-view').classList.add('hidden');
     document.getElementById('fc-share-view').classList.remove('hidden');
-
-    var shareBtn = document.getElementById('fc-native-share');
-    shareBtn.classList.toggle('hidden', !(navigator.share && navigator.canShare));
+    document.getElementById('fc-native-share').classList.toggle('hidden', !(navigator.share && navigator.canShare));
   }
 
   function downloadDataUrl(url, filename) {
-    var a = document.createElement('a');
-    a.href = url; a.download = filename;
+    var a = document.createElement('a'); a.href = url; a.download = filename;
     document.body.appendChild(a); a.click(); document.body.removeChild(a);
   }
 
-  /* ==================== 十三枚無住印記圓滿紀念卡 (1080×1350 PNG) ==================== */
+  /* ==================== 十三枚無住印記圓滿紀念卡 ==================== */
   function openCompleteModal() {
     var c = document.createElement('canvas'); c.width = 1080; c.height = 1350;
     var ctx = c.getContext('2d');
@@ -2529,18 +3066,15 @@
     ctx.fillStyle = '#c9ae82'; ctx.font = '400 28px "Noto Serif TC", serif';
     ctx.fillText('典 藏 紀 念 卡', 540, 160);
 
-    // 圓相環繞 13 枚朱金印記
     ctx.strokeStyle = 'rgba(201,174,130,0.36)'; ctx.lineWidth = 2;
     ctx.beginPath(); ctx.arc(540, 540, 290, 0, Math.PI * 2); ctx.stroke();
     var cnt = getStampCount();
     ARTWORKS.forEach(function(a, i) {
       var ang = -Math.PI / 2 + (i / ARTWORKS.length) * Math.PI * 2;
-      var sx = 540 + Math.cos(ang) * 290;
-      var sy = 540 + Math.sin(ang) * 290;
+      var sx = 540 + Math.cos(ang) * 290, sy = 540 + Math.sin(ang) * 290;
       var got = !!state.stamps[a.id];
       ctx.fillStyle = got ? '#9e473c' : 'rgba(30,26,22,0.85)';
-      ctx.strokeStyle = got ? '#e2c590' : 'rgba(201,174,130,0.32)';
-      ctx.lineWidth = 2.5;
+      ctx.strokeStyle = got ? '#e2c590' : 'rgba(201,174,130,0.32)'; ctx.lineWidth = 2.5;
       ctx.beginPath();
       if (a.shape === 'circle') ctx.arc(sx, sy, 32, 0, Math.PI * 2);
       else ctx.rect(sx - 28, sy - 28, 56, 56);
@@ -2587,27 +3121,48 @@
     cv.style.display = 'none'; cv.classList.add('hidden');
     document.getElementById('topbar').classList.remove('hidden');
     document.getElementById('bottom-bar').classList.remove('hidden');
-    renderCatalog(); renderStampGrid(); syncTuneUI(); render2D();
+    renderCatalog(); renderStampGrid(); syncTuneUI(); updateSoundUI(); render2D();
     switchMode(mode || '3d');
   };
 
   document.getElementById('btn-enter-3d').addEventListener('click', function() { window.__enterGallery('3d'); });
   document.getElementById('btn-enter-2d').addEventListener('click', function() { window.__enterGallery('2d'); });
-  document.querySelectorAll('[data-theme]').forEach(function(b) {
-    b.onclick = function() { applyTheme(this.dataset.theme); };
-  });
-  document.getElementById('tb-sound').onclick = function() {
-    var order = ['off', 'bowl', 'rain', 'chime'];
-    var next = order[(order.indexOf(state.soundMode) + 1) % order.length];
-    setSoundMode(next);
+  document.querySelectorAll('[data-theme]').forEach(function(b) { b.onclick = function() { applyTheme(this.dataset.theme); }; });
+
+  // 音景按鈕與浮動面板
+  document.getElementById('tb-sound').onclick = function(e) {
+    e.stopPropagation();
+    if (state.soundMode === 'mute' && !state.soundPopoverOpen) {
+      setSoundMode('auto');
+    }
+    state.soundPopoverOpen = !state.soundPopoverOpen;
+    document.getElementById('sound-popover').classList.toggle('hidden', !state.soundPopoverOpen);
+  };
+  document.getElementById('sp-close').onclick = function() {
+    state.soundPopoverOpen = false;
+    document.getElementById('sound-popover').classList.add('hidden');
   };
   document.querySelectorAll('[data-sound]').forEach(function(b) {
     b.onclick = function() { setSoundMode(this.dataset.sound); };
   });
-  document.getElementById('r-vol').addEventListener('input', function() {
-    state.soundVol = Number(this.value) / 100;
-    document.getElementById('v-vol').textContent = this.value + '%';
-    if (masterGain) masterGain.gain.value = state.soundVol;
+  function onVolInput(val) {
+    state.soundVol = Number(val) / 100;
+    persistPrefs();
+    if (masterGain && audioCtx) {
+      try { masterGain.gain.setTargetAtTime(state.soundVol, audioCtx.currentTime, 0.06); } catch (e) { masterGain.gain.value = state.soundVol; }
+    }
+    updateSoundUI();
+  }
+  document.getElementById('r-vol').addEventListener('input', function() { onVolInput(this.value); });
+  document.getElementById('sp-r-vol').addEventListener('input', function() { onVolInput(this.value); });
+
+  document.addEventListener('click', function(e) {
+    if (!state.soundPopoverOpen) return;
+    var pop = document.getElementById('sound-popover');
+    var btn = document.getElementById('tb-sound');
+    if (!pop.contains(e.target) && !btn.contains(e.target)) {
+      state.soundPopoverOpen = false; pop.classList.add('hidden');
+    }
   });
 
   document.getElementById('tb-settings').onclick = function() { document.getElementById('drawer').classList.add('open'); };
@@ -2625,21 +3180,17 @@
       state.touring = true; tourStartMs = Date.now(); syncTourBtn();
       focusArtwork(state.cur, true);
       tourTimer = setInterval(function() {
-        tourStartMs = Date.now();
-        document.getElementById('tour-progress').style.width = '0%';
+        tourStartMs = Date.now(); document.getElementById('tour-progress').style.width = '0%';
         focusArtwork(state.cur + 1, true);
       }, TOUR_MS);
     }
   };
-  document.querySelectorAll('.ic-tab').forEach(function(b) {
-    b.onclick = function() { state.icTab = this.dataset.ictab; renderInfoCardBody(); };
-  });
+  document.querySelectorAll('.ic-tab').forEach(function(b) { b.onclick = function() { state.icTab = this.dataset.ictab; renderInfoCardBody(); }; });
   document.querySelectorAll('[data-crop]').forEach(function(b) {
     b.onclick = function() {
       state.cropMode = this.dataset.crop;
       document.querySelectorAll('[data-crop]').forEach(function(x) { x.classList.toggle('active', x.dataset.crop === state.cropMode); });
-      ARTWORKS.forEach(function(_, i) { if (imgs[i]) applyImageToArtwork(i, imgs[i], false); });
-      if (state.mode === '2d') render2D();
+      reRenderAllArtworks();
     };
   });
   document.getElementById('tog-bench').onclick = function() {
@@ -2650,7 +3201,7 @@
   };
   document.getElementById('btn-complete-card').onclick = openCompleteModal;
   document.getElementById('btn-reset-stamps').onclick = function() {
-    state.stamps = {}; saveStamps(state.stamps);
+    state.stamps = {}; saveJson(STAMP_KEY, state.stamps);
     renderStampGrid(); renderCatalog(); if (state.mode === '2d') render2D();
     toast('已重設無住印記');
   };
@@ -2661,7 +3212,6 @@
   document.getElementById('m-prev').onclick = function() { openModal(state.cur - 1); };
   document.getElementById('m-next').onclick = function() { openModal(state.cur + 1); };
 
-  // 今日一偈與紀念卡按鈕
   document.getElementById('fc-go').onclick = function() {
     document.getElementById('fortune-modal').classList.add('hidden');
     if (state.mode === '3d') focusArtwork(state.fortuneIdx, true); else openModal(state.fortuneIdx);
