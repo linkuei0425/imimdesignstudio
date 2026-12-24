@@ -3854,6 +3854,27 @@
       prefaceMesh.rotation.y = Math.PI;
       scene.add(prefaceMesh);
 
+      /* ----- 隔間牆 A：月洞門 + 荷塘山水極簡外框光窗 ----- */
+      moonGroup = new THREE.Group();
+      var R_MOON = 2.40, CY_MOON = 1.92;
+      var dxM = Math.sqrt(R_MOON * R_MOON - CY_MOON * CY_MOON);
+      var aLeft = Math.PI + Math.asin(CY_MOON / R_MOON);
+      var aRight = -Math.asin(CY_MOON / R_MOON);
+      var mShape = new THREE.Shape();
+      mShape.moveTo(-HALF_W, 0); mShape.lineTo(-dxM, 0);
+      mShape.absarc(0, CY_MOON, R_MOON, aLeft, aRight, true);
+      mShape.lineTo(HALF_W, 0); mShape.lineTo(HALF_W, ROOM_H); mShape.lineTo(-HALF_W, ROOM_H);
+      mShape.closePath();
+      var mGeo = new THREE.ExtrudeGeometry(mShape, { depth: PART_T, bevelEnabled: false, curveSegments: 64 });
+      normalizeExtrudeUV(mGeo, -HALF_W, HALF_W, 0, ROOM_H);
+      var mWall = new THREE.Mesh(mGeo, partMat);
+      mWall.position.set(0, 0, PART_Z - PART_T / 2); moonGroup.add(mWall);
+
+      var mRing = new THREE.Mesh(new THREE.TorusGeometry(R_MOON, 0.075, 14, 72, Math.PI + 2 * Math.asin(CY_MOON / R_MOON)), trimMat);
+      mRing.rotation.z = -Math.asin(CY_MOON / R_MOON);
+      mRing.position.set(0, CY_MOON, PART_Z + PART_T / 2); moonGroup.add(mRing);
+      var mRingB = mRing.clone(); mRingB.position.z = PART_Z - PART_T / 2; moonGroup.add(mRingB);
+
       windowMeshes = [];
       [-5.75, 5.75].forEach(function(wx) {
         // 荷塘山水光窗：保留極簡齊平外框（無窗內格柵線條、無凸出端頭）
@@ -4192,7 +4213,8 @@
       })();
       applyTimeOfDay(state.timeOfDay, false);
     } catch (err) {
-      toast('此裝置不支援 WebGL，已切換 2D 畫廊');
+      console.error('3D init error:', err);
+      toast('3D 展廳啟動失敗，已切換 2D 畫廊');
       switchMode('2d');
     }
   }
