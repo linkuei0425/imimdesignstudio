@@ -3,89 +3,77 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<title>如是・無住｜金剛經當代書藝 3D 線上畫展（典藏 14 件・立體建築修復版）</title>
+<title>如是・無住｜金剛經當代書藝 3D 線上畫展</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #181a1e;
-    --wall-ui: #24262b;
-    --panel: rgba(14, 15, 19, 0.84);
-    --panel-solid: #111318;
-    --gold: #d2b274;
-    --gold-bright: #ebd29b;
-    --gold-dim: rgba(210, 178, 116, 0.30);
-    --text: #f3eee5;
-    --sub: #b8ae9c;
+    --bg: #eceae5;
+    --walnut: #5d4838;
+    --walnut-deep: #3f3126;
+    --ink: #2c2621;
+    --muted: #6e655d;
+    --line: rgba(93, 72, 56, 0.22);
+    --glass: rgba(244, 242, 237, 0.78);
+    --glass-border: rgba(93, 72, 56, 0.16);
     --serif: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
     --sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
   html, body {
     width: 100%; height: 100%; overflow: hidden;
-    background: var(--bg); color: var(--text); font-family: var(--sans);
+    background: var(--bg); color: var(--ink); font-family: var(--sans);
     user-select: none;
   }
   .hidden { display: none !important; }
 
-  /* ================= 封面遮罩 (#cover) ================= */
+  /* ================= 淺灰米白開場封面 ================= */
   #cover {
     position: fixed; inset: 0; z-index: 1000;
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    padding: 28px 20px; text-align: center;
-    background:
-      radial-gradient(ellipse at 50% 24%, rgba(210, 178, 116, 0.14) 0%, transparent 55%),
-      radial-gradient(circle at 50% 45%, #262930 0%, #15171b 60%, #0b0c0f 100%);
+    display: flex; align-items: center; justify-content: center; padding: 24px;
+    background: radial-gradient(ellipse at 50% 35%, #f5f4f0 0%, #eceae5 62%, #e0ddd6 100%);
   }
-  #cover .frame-ring {
-    width: min(560px, 92vw);
-    padding: 40px 28px;
-    border: 1px solid var(--gold-dim);
-    border-radius: 20px;
-    background: rgba(14, 16, 20, 0.62);
-    backdrop-filter: blur(16px);
-    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  .cover-card {
+    width: min(460px, 92vw); padding: 48px 28px 42px; text-align: center;
+    background: rgba(249, 248, 245, 0.84);
+    border: 1px solid rgba(93, 72, 56, 0.18);
+    box-shadow: 0 22px 56px rgba(44, 38, 33, 0.09);
+    backdrop-filter: blur(10px);
   }
-  #cover .eyebrow {
-    font-size: 11px; letter-spacing: 0.36em; color: var(--gold); margin-bottom: 14px;
-    text-transform: uppercase;
+  .cover-title {
+    font-family: var(--serif); font-size: clamp(32px, 8vw, 50px);
+    font-weight: 500; letter-spacing: 0.28em; text-indent: 0.28em;
+    color: var(--walnut-deep);
   }
-  #cover h1 {
-    font-family: var(--serif); font-size: clamp(34px, 8.5vw, 58px);
-    font-weight: 500; letter-spacing: 0.24em; text-indent: 0.24em;
-    color: var(--text); text-shadow: 0 10px 32px rgba(0, 0, 0, 0.65);
+  .cover-line {
+    width: 44px; height: 1px; background: var(--walnut); opacity: 0.5;
+    margin: 22px auto 18px;
   }
-  #cover .subtitle {
-    font-family: var(--serif); font-size: clamp(14px, 3.6vw, 17px);
-    letter-spacing: 0.16em; color: var(--sub); margin-top: 12px;
+  .cover-sub {
+    font-family: var(--serif); font-size: clamp(13px, 3.4vw, 15px);
+    letter-spacing: 0.14em; color: var(--muted);
   }
-  #cover .edition {
-    display: inline-block; margin-top: 16px;
-    font-size: 11px; letter-spacing: 0.12em; color: var(--gold-bright);
-    padding: 5px 14px; border-radius: 999px;
-    border: 1px solid var(--gold-dim); background: rgba(210, 178, 116, 0.08);
+  .cover-actions {
+    display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 32px;
   }
-  #cover-actions {
-    display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 28px;
-  }
-  .btn {
-    appearance: none; border: 1px solid var(--gold-dim);
-    background: rgba(22, 24, 30, 0.85); color: var(--text);
-    padding: 10px 18px; border-radius: 999px; font-size: 13px;
-    letter-spacing: 0.08em; cursor: pointer; font-family: var(--sans);
-    transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease;
-  }
-  .btn:hover { border-color: var(--gold); background: rgba(34, 37, 45, 0.92); }
-  .btn:active { transform: scale(0.96); }
   .btn-primary {
-    background: linear-gradient(135deg, #e2c88f 0%, #b58d4b 100%);
-    color: #121316; border-color: #e2c88f; font-weight: 600;
-    padding: 13px 28px; font-size: 14px;
-    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+    appearance: none; border: 1px solid var(--walnut);
+    background: var(--walnut); color: #f7f5f2;
+    padding: 12px 28px; border-radius: 999px; font-size: 13.5px;
+    letter-spacing: 0.14em; cursor: pointer; font-family: var(--serif);
+    transition: background 0.18s ease, transform 0.12s ease;
   }
-  .btn-primary:hover { background: linear-gradient(135deg, #edd7a6 0%, #c39a55 100%); }
-  .btn-secondary { padding: 13px 24px; font-size: 14px; border-color: rgba(210, 178, 116, 0.55); }
-  #cover .hint {
-    font-size: 11px; color: rgba(184, 174, 156, 0.78); margin-top: 22px; line-height: 1.75;
+  .btn-primary:hover { background: var(--walnut-deep); }
+  .btn-primary:active { transform: scale(0.97); }
+  .btn-ghost {
+    appearance: none; border: 1px solid rgba(93, 72, 56, 0.34);
+    background: transparent; color: var(--walnut-deep);
+    padding: 12px 24px; border-radius: 999px; font-size: 13.5px;
+    letter-spacing: 0.12em; cursor: pointer; font-family: var(--serif);
+    transition: background 0.18s ease;
   }
+  .btn-ghost:hover { background: rgba(93, 72, 56, 0.06); }
 
   /* ================= 3D 畫布與 2D 畫廊 ================= */
   #canvas-wrap { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 1; touch-action: none; }
@@ -93,389 +81,353 @@
   #canvas-wrap canvas:active { cursor: grabbing; }
 
   #gallery-2d {
-    position: fixed; inset: 0; z-index: 5;
-    overflow-y: auto; -webkit-overflow-scrolling: touch;
-    padding: 68px 18px 80px;
-    background: var(--wall-ui); transition: background 0.35s ease;
+    position: fixed; inset: 0; z-index: 5; overflow-y: auto; -webkit-overflow-scrolling: touch;
+    padding: 62px 18px 80px; background: #eceae5;
   }
+  #gallery-2d.arch { background: #efece7; }
   .grid-2d {
-    max-width: 1280px; margin: 0 auto;
-    display: grid; grid-template-columns: repeat(auto-fill, minmax(248px, 1fr));
-    gap: 32px 24px;
+    max-width: 1120px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(236px, 1fr));
+    gap: 26px 22px;
   }
   .card-2d {
-    position: relative; display: flex; flex-direction: column; align-items: center;
-    padding: 26px 18px 20px; border-radius: 16px; cursor: pointer;
-    background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(0,0,0,0.16));
-    border: 1px solid rgba(255, 255, 255, 0.05);
-    transition: transform 0.22s ease, border-color 0.22s ease;
+    background: #f5f3ef; border: 1px solid rgba(93, 72, 56, 0.12);
+    border-radius: 8px; padding: 24px 18px 18px;
+    display: flex; flex-direction: column; align-items: center; cursor: pointer;
+    box-shadow: 0 8px 20px rgba(44, 38, 33, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
-  .card-2d:hover { transform: translateY(-4px); border-color: var(--gold-dim); }
-  .card-2d .halo {
-    position: absolute; top: 0; left: 50%; transform: translateX(-50%);
-    width: 260px; height: 240px; pointer-events: none;
-    background: radial-gradient(circle, rgba(255, 214, 152, 0.22) 0%, rgba(255, 200, 128, 0.06) 46%, transparent 72%);
-  }
+  .card-2d:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(44, 38, 33, 0.09); }
   .card-2d .art-box {
-    position: relative; z-index: 1; width: 100%; max-width: 224px; aspect-ratio: 1 / 1;
-    box-shadow: 0 18px 34px rgba(0, 0, 0, 0.55), 0 4px 10px rgba(0, 0, 0, 0.35);
-    border: 2px solid rgba(255, 255, 255, 0.06);
+    width: 100%; max-width: 204px; aspect-ratio: 1 / 1;
+    box-shadow: 0 8px 18px rgba(34, 30, 26, 0.16);
+    background: #dcd8d0;
   }
   .card-2d .art-box.circle { border-radius: 50%; overflow: hidden; }
   .card-2d img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .card-2d .plaque {
-    margin-top: 16px; width: 88%; padding-top: 10px; text-align: center;
-    border-top: 1px solid var(--gold-dim);
-  }
-  .card-2d .p-num { font-size: 10px; letter-spacing: 0.2em; color: var(--gold); }
-  .card-2d .p-title { font-family: var(--serif); font-size: 14px; letter-spacing: 0.06em; margin-top: 4px; color: var(--text); }
-  .card-2d .p-sub { font-size: 11px; color: var(--sub); margin-top: 3px; }
+  .card-2d .plaque { margin-top: 14px; text-align: center; width: 100%; }
+  .card-2d .p-num { font-size: 10px; letter-spacing: 0.18em; color: var(--muted); }
+  .card-2d .p-title { font-family: var(--serif); font-size: 14px; color: var(--walnut-deep); margin-top: 3px; line-height: 1.4; }
+  .card-2d .p-sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
 
-  /* ================= 頂部超薄工具列 (48px) ================= */
+  /* ================= 頂部極細暖白磨砂窄條 (44px) ================= */
   #topbar {
-    position: fixed; top: 0; left: 0; right: 0; z-index: 40; height: 48px;
-    display: flex; align-items: center; justify-content: space-between; gap: 8px;
-    padding: 0 12px;
-    background: rgba(12, 13, 17, 0.80);
-    border-bottom: 1px solid var(--gold-dim);
+    position: fixed; top: 0; left: 0; right: 0; z-index: 40; height: 44px;
+    display: flex; align-items: center; justify-content: space-between; gap: 6px;
+    padding: 0 10px;
+    background: var(--glass);
+    border-bottom: 1px solid var(--glass-border);
     backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    color: var(--ink);
   }
-  .brand { display: flex; align-items: center; gap: 8px; min-width: 0; }
-  .brand .mark {
-    font-family: var(--serif); font-size: 15px; letter-spacing: 0.14em;
-    color: var(--text); white-space: nowrap;
+  .tb-left { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .tb-brand { font-family: var(--serif); font-size: 13.5px; letter-spacing: 0.12em; white-space: nowrap; color: var(--walnut-deep); }
+  .tb-count {
+    font-size: 10.5px; letter-spacing: 0.08em; color: var(--walnut);
+    padding: 1px 7px; border-radius: 999px; border: 1px solid rgba(93, 72, 56, 0.25);
   }
-  #status-pill {
-    display: inline-flex; align-items: center; gap: 5px;
-    font-size: 11px; color: var(--gold-bright);
-    padding: 2px 9px; border-radius: 999px;
-    border: 1px solid var(--gold-dim); background: rgba(210, 178, 116, 0.08);
-    white-space: nowrap;
+  .tb-right { display: flex; align-items: center; gap: 4px; }
+  .tb-btn {
+    appearance: none; font-size: 11.5px; padding: 4px 9px; border-radius: 999px;
+    background: transparent; border: 1px solid transparent;
+    color: var(--ink); cursor: pointer; white-space: nowrap; font-family: var(--sans);
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
   }
-  #status-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 8px var(--gold); }
-  .top-tools { display: flex; align-items: center; gap: 6px; }
-  .pill {
-    appearance: none; font-size: 12px; padding: 5px 11px; border-radius: 999px;
-    background: rgba(20, 22, 27, 0.82); border: 1px solid var(--gold-dim);
-    color: var(--text); cursor: pointer; white-space: nowrap; font-family: var(--sans);
-    transition: background 0.18s, border-color 0.18s, color 0.18s;
+  .tb-btn:hover { background: rgba(93, 72, 56, 0.08); }
+  .tb-btn.active { background: var(--walnut); color: #f7f5f2; }
+  @media (max-width: 480px) {
+    .tb-brand { font-size: 12.5px; letter-spacing: 0.06em; }
+    .tb-btn { font-size: 11px; padding: 4px 7px; }
   }
-  .pill:hover { border-color: var(--gold); }
-  .pill.active { background: rgba(210, 178, 116, 0.24); border-color: var(--gold); color: var(--gold-bright); }
-  @media (max-width: 600px) {
-    .brand .mark { font-size: 13px; letter-spacing: 0.1em; }
-    .pill { font-size: 11px; padding: 5px 9px; }
-    .hide-xs { display: none; }
+
+  /* ================= 底部極細磨砂窄條 (50px) ================= */
+  #bottom-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 42;
+    min-height: 50px; padding: 6px 10px calc(6px + env(safe-area-inset-bottom));
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    background: var(--glass);
+    border-top: 1px solid var(--glass-border);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+  #bottom-bar button {
+    appearance: none; border: 1px solid transparent; background: transparent;
+    color: var(--walnut-deep); font-size: 12px; padding: 6px 12px; border-radius: 999px;
+    cursor: pointer; white-space: nowrap; font-family: var(--sans);
+    transition: background 0.15s;
+  }
+  #bottom-bar button:hover { background: rgba(93, 72, 56, 0.09); }
+  #bottom-bar button.active { background: var(--walnut); color: #f7f5f2; }
+  #bottom-bar .sep { width: 1px; height: 14px; background: rgba(93, 72, 56, 0.22); flex-shrink: 0; }
+  @media (max-width: 440px) {
+    #bottom-bar { gap: 2px; padding-left: 6px; padding-right: 6px; }
+    #bottom-bar button { font-size: 11.5px; padding: 6px 8px; }
   }
 
   /* 純粹看畫模式 */
   body.pure-mode #topbar,
-  body.pure-mode #minimap-wrap,
-  body.pure-mode #detail-card,
-  body.pure-mode #nav-hint { display: none !important; }
+  body.pure-mode #bottom-bar,
+  body.pure-mode #info-card { display: none !important; }
   #btn-exit-pure {
-    position: fixed; top: max(12px, env(safe-area-inset-top)); right: 12px; z-index: 90;
-    display: none; background: rgba(12, 13, 17, 0.84); border: 1px solid var(--gold);
-    color: var(--gold-bright); padding: 7px 14px; border-radius: 999px; font-size: 12px;
-    cursor: pointer; backdrop-filter: blur(10px);
+    position: fixed; top: max(12px, env(safe-area-inset-top)); right: 12px; z-index: 95;
+    display: none; appearance: none; padding: 6px 14px; border-radius: 999px;
+    background: var(--glass); border: 1px solid var(--walnut); color: var(--walnut-deep);
+    font-size: 12px; cursor: pointer; backdrop-filter: blur(10px);
   }
   body.pure-mode #btn-exit-pure { display: inline-flex; }
 
-  /* 輕量操作提示 */
-  #nav-hint {
-    position: fixed; top: 58px; left: 50%; transform: translateX(-50%); z-index: 30;
-    font-size: 11px; color: rgba(235, 224, 204, 0.82);
-    padding: 4px 12px; border-radius: 999px;
-    background: rgba(12, 13, 17, 0.56); border: 1px solid rgba(255, 255, 255, 0.08);
-    pointer-events: none; white-space: nowrap; transition: opacity 0.6s ease;
+  /* ================= 作品賞析浮動小卡 ================= */
+  #info-card {
+    position: fixed; left: 50%; bottom: calc(62px + env(safe-area-inset-bottom));
+    transform: translateX(-50%); z-index: 50; width: min(460px, 92vw);
+    background: rgba(248, 247, 244, 0.92);
+    border: 1px solid rgba(93, 72, 56, 0.18);
+    border-radius: 12px; padding: 12px 15px;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 12px 30px rgba(44, 38, 33, 0.12);
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
   }
+  .ic-main { min-width: 0; }
+  .ic-num { font-size: 10px; letter-spacing: 0.16em; color: var(--muted); }
+  .ic-title { font-family: var(--serif); font-size: 15px; color: var(--walnut-deep); margin-top: 2px; line-height: 1.35; }
+  .ic-sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .ic-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+  .btn-sm {
+    appearance: none; padding: 6px 12px; border-radius: 999px; font-size: 11.5px;
+    border: 1px solid rgba(93, 72, 56, 0.28); background: transparent; color: var(--walnut-deep);
+    cursor: pointer; white-space: nowrap;
+  }
+  .btn-sm.solid { background: var(--walnut); color: #f7f5f2; border-color: var(--walnut); }
 
-  /* ================= 左下角可收合互動小地圖 ================= */
-  #minimap-wrap {
-    position: fixed; left: 12px; bottom: max(12px, env(safe-area-inset-bottom)); z-index: 38;
-    background: var(--panel); border: 1px solid var(--gold-dim); border-radius: 12px;
-    overflow: hidden; backdrop-filter: blur(12px);
-    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  /* ================= 預設收合的設定抽屜 ================= */
+  #drawer {
+    position: fixed; top: 0; right: 0; bottom: 0; width: min(330px, 90vw); z-index: 120;
+    background: rgba(246, 244, 240, 0.97); color: var(--ink);
+    border-left: 1px solid rgba(93, 72, 56, 0.16);
+    backdrop-filter: blur(18px);
+    display: flex; flex-direction: column;
+    transform: translateX(100%); transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: -10px 0 32px rgba(44, 38, 33, 0.12);
   }
-  #minimap-head {
-    display: flex; align-items: center; justify-content: space-between; gap: 10px;
-    padding: 6px 10px; font-size: 11px; color: var(--gold-bright); cursor: pointer;
-    letter-spacing: 0.08em;
-  }
-  #minimap-canvas { display: block; width: 156px; height: 128px; cursor: pointer; }
-  #minimap-wrap.collapsed #minimap-canvas { display: none; }
-
-  /* ================= 底部精簡不擋畫賞析卡 ================= */
-  #detail-card {
-    position: fixed; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%);
-    z-index: 55; width: min(640px, 92vw);
-    background: rgba(13, 15, 19, 0.90); border: 1px solid var(--gold-dim);
-    border-radius: 16px; padding: 14px 16px;
-    backdrop-filter: blur(16px); box-shadow: 0 20px 46px rgba(0, 0, 0, 0.62);
-  }
-  .dc-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
-  .dc-title { font-family: var(--serif); font-size: 17px; letter-spacing: 0.08em; color: var(--text); }
-  .dc-num { font-size: 11px; color: var(--gold); letter-spacing: 0.14em; white-space: nowrap; }
-  .dc-sub { font-size: 11px; color: var(--gold-bright); margin-top: 2px; opacity: 0.88; }
-  .dc-note { font-size: 12.5px; line-height: 1.65; color: #dcd4c6; margin-top: 8px; }
-  .dc-actions {
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 6px; margin-top: 12px; flex-wrap: wrap;
-  }
-  .dc-group { display: flex; gap: 6px; align-items: center; }
-
-  /* ================= 右側滑出「選單」抽屜 ================= */
-  #drawer-menu {
-    position: fixed; top: 0; right: 0; bottom: 0; width: min(350px, 92vw); z-index: 120;
-    background: rgba(12, 14, 18, 0.96); border-left: 1px solid var(--gold-dim);
-    backdrop-filter: blur(18px); display: flex; flex-direction: column;
-    transform: translateX(100%); transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
-    box-shadow: -16px 0 40px rgba(0, 0, 0, 0.55);
-  }
-  #drawer-menu.open { transform: translateX(0); }
+  #drawer.open { transform: translateX(0); }
   .drawer-head {
     display: flex; align-items: center; justify-content: space-between;
-    padding: 13px 16px; border-bottom: 1px solid var(--gold-dim);
+    padding: 12px 16px; border-bottom: 1px solid rgba(93, 72, 56, 0.12);
   }
-  .drawer-head h2 { font-family: var(--serif); font-size: 15px; letter-spacing: 0.16em; color: var(--gold-bright); }
-  .drawer-body { flex: 1; overflow-y: auto; padding: 12px 16px 32px; -webkit-overflow-scrolling: touch; }
-  .menu-sec { padding: 12px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
-  .menu-sec:last-child { border-bottom: none; }
-  .sec-title { font-size: 11px; letter-spacing: 0.14em; color: var(--gold); margin-bottom: 9px; }
-  .seg-row { display: flex; gap: 6px; flex-wrap: wrap; }
-  .toggle-row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
-
-  .tune-grid { display: grid; grid-template-columns: 1fr; gap: 9px; }
-  .tune-item label { display: flex; justify-content: space-between; font-size: 11px; color: var(--sub); margin-bottom: 3px; }
-  .tune-item input[type=range] { width: 100%; accent-color: var(--gold); cursor: pointer; }
-
-  /* 原生覆蓋透明 <input type="file"> 確保全平台點擊必觸發 */
-  .file-overlay-btn {
-    position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center;
-    width: 100%; padding: 9px 12px; border-radius: 10px; margin-top: 8px;
-    border: 1px dashed rgba(210, 178, 116, 0.55); background: rgba(210, 178, 116, 0.08);
-    color: var(--gold-bright); font-size: 12px; cursor: pointer;
+  .drawer-head h2 { font-family: var(--serif); font-size: 14.5px; letter-spacing: 0.14em; color: var(--walnut-deep); }
+  .drawer-body { flex: 1; overflow-y: auto; padding: 10px 16px 32px; -webkit-overflow-scrolling: touch; }
+  .sec { padding: 12px 0; border-bottom: 1px solid rgba(93, 72, 56, 0.11); }
+  .sec:last-child { border-bottom: none; }
+  .sec-t { font-size: 11px; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 8px; }
+  .seg { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip {
+    appearance: none; flex: 1; min-width: 84px; padding: 7px 9px; border-radius: 7px;
+    border: 1px solid rgba(93, 72, 56, 0.22); background: rgba(255, 255, 255, 0.55);
+    color: var(--walnut-deep); font-size: 11.5px; cursor: pointer; font-family: var(--sans);
   }
-  .file-overlay-btn input[type=file] {
-    position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer;
+  .chip.active { background: var(--walnut); color: #f7f5f2; border-color: var(--walnut); }
+  .tune-row { margin-bottom: 7px; }
+  .tune-row label { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-bottom: 2px; }
+  .tune-row input[type=range] { width: 100%; accent-color: var(--walnut); }
+  .file-btn {
+    position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center;
+    width: 100%; padding: 8px 12px; border-radius: 7px; margin-top: 8px;
+    border: 1px dashed rgba(93, 72, 56, 0.42); background: rgba(93, 72, 56, 0.04);
+    color: var(--walnut-deep); font-size: 11.5px; cursor: pointer;
   }
-
-  .cat-list { display: flex; flex-direction: column; gap: 4px; max-height: 290px; overflow-y: auto; padding-right: 4px; }
+  .file-btn input[type=file] { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+  .cat-list { display: flex; flex-direction: column; gap: 3px; max-height: 250px; overflow-y: auto; }
   .cat-item {
-    display: flex; align-items: center; gap: 10px; padding: 8px 10px;
-    border-radius: 9px; cursor: pointer; border: 1px solid transparent;
-    transition: background 0.16s, border-color 0.16s;
+    display: flex; align-items: center; gap: 7px; padding: 6px 8px; border-radius: 6px;
+    cursor: pointer; font-size: 11.5px; border: 1px solid transparent;
   }
-  .cat-item:hover, .cat-item.current { background: rgba(210, 178, 116, 0.14); border-color: var(--gold-dim); }
-  .cat-shape { width: 12px; height: 12px; border: 1.5px solid var(--gold); flex-shrink: 0; }
-  .cat-shape.circle { border-radius: 50%; }
-  .cat-num { font-family: var(--serif); font-size: 12px; color: var(--gold); width: 20px; flex-shrink: 0; }
-  .cat-info { min-width: 0; flex: 1; }
-  .cat-info .t { font-family: var(--serif); font-size: 12.5px; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .cat-info .s { font-size: 10.5px; color: var(--sub); }
+  .cat-item:hover, .cat-item.current { background: rgba(93, 72, 56, 0.07); border-color: rgba(93, 72, 56, 0.18); }
+  .cat-dot { width: 9px; height: 9px; border: 1.5px solid var(--walnut); flex-shrink: 0; }
+  .cat-dot.circle { border-radius: 50%; }
+  .cat-item .n { font-family: var(--serif); color: var(--muted); font-size: 10.5px; width: 18px; }
+  .cat-item .t { font-family: var(--serif); color: var(--walnut-deep); flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cat-item .st { font-size: 10px; color: var(--muted); flex-shrink: 0; }
+  .cat-item .st.ok { color: #52734d; font-weight: 500; }
 
-  /* ================= 放大燈箱檢視 ================= */
+  /* ================= 全螢幕燈箱 (Lightbox) ================= */
   #modal {
     position: fixed; inset: 0; z-index: 200;
-    background: rgba(7, 8, 11, 0.94); backdrop-filter: blur(16px);
+    background: rgba(30, 26, 22, 0.90); backdrop-filter: blur(12px);
     display: flex; align-items: center; justify-content: center; padding: 14px;
   }
   .modal-card {
-    width: 100%; max-width: 820px; max-height: 92vh; overflow-y: auto;
-    background: #13151a; border: 1px solid var(--gold-dim); border-radius: 18px; padding: 16px;
-    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72);
+    width: 100%; max-width: 800px; max-height: 92vh; overflow-y: auto;
+    background: #f5f3ef; color: var(--ink); border-radius: 12px; padding: 16px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
   }
-  .modal-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
-  .modal-num { font-size: 12px; letter-spacing: 0.16em; color: var(--gold); }
-  .modal-zoom-bar { display: flex; align-items: center; gap: 8px; font-size: 11px; color: var(--sub); }
-  .modal-zoom-bar input[type=range] { width: 110px; accent-color: var(--gold); }
-  .modal-img-wrap {
-    width: 100%; height: min(56vh, 480px);
-    background: radial-gradient(circle at center, #20232a 0%, #0d0e11 100%);
-    border-radius: 12px; display: flex; align-items: center; justify-content: center;
+  .modal-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .modal-num { font-size: 11.5px; color: var(--muted); letter-spacing: 0.14em; }
+  .modal-zoom { display: flex; align-items: center; gap: 8px; font-size: 11px; color: var(--muted); }
+  .modal-zoom input[type=range] { width: 90px; accent-color: var(--walnut); }
+  .modal-stage {
+    width: 100%; height: min(58vh, 490px);
+    background: #e4e1db; border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
     overflow: hidden; position: relative; cursor: grab;
   }
-  .modal-img-wrap img {
+  .modal-stage img {
     max-width: 90%; max-height: 90%; object-fit: contain;
-    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.65);
+    box-shadow: 0 14px 32px rgba(34, 30, 26, 0.22);
     transform-origin: center center; transition: transform 0.12s ease-out;
     pointer-events: none;
   }
-  .modal-img-wrap img.circle { border-radius: 50%; }
-  .modal-title { font-family: var(--serif); font-size: clamp(18px, 4.8vw, 24px); letter-spacing: 0.1em; margin-top: 14px; text-align: center; }
-  .modal-sub { font-size: 12px; color: var(--gold-bright); text-align: center; margin-top: 4px; }
-  .modal-note {
-    font-size: 13px; line-height: 1.75; color: #dfd7c8; margin-top: 12px;
-    padding: 10px 14px; background: rgba(255, 255, 255, 0.035);
-    border-left: 2px solid var(--gold); border-radius: 6px;
-  }
-  .modal-actions { display: flex; justify-content: space-between; gap: 8px; margin-top: 14px; }
+  .modal-stage img.circle { border-radius: 50%; }
+  .modal-title { font-family: var(--serif); font-size: clamp(17px, 4.2vw, 22px); text-align: center; margin-top: 12px; color: var(--walnut-deep); letter-spacing: 0.08em; }
+  .modal-sub { font-size: 12px; text-align: center; color: var(--muted); margin-top: 4px; }
+  .modal-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; }
 
   #toast {
-    position: fixed; bottom: 24px; right: 16px; z-index: 300;
-    background: rgba(16, 18, 23, 0.94); border: 1px solid var(--gold);
-    color: var(--gold-bright); font-size: 12px; padding: 8px 14px; border-radius: 999px;
-    pointer-events: none; opacity: 0; transition: opacity 0.25s ease;
+    position: fixed; bottom: calc(64px + env(safe-area-inset-bottom)); right: 14px; z-index: 300;
+    background: rgba(63, 49, 38, 0.88); color: #f7f5f2;
+    font-size: 11.5px; padding: 7px 14px; border-radius: 999px;
+    pointer-events: none; opacity: 0; transition: opacity 0.22s ease;
   }
   #toast.show { opacity: 1; }
 </style>
 </head>
 <body>
 
-<!-- ================= 封面遮罩 (#cover) ================= -->
+<!-- ================= 開場封面 ================= -->
 <div id="cover">
-  <div class="frame-ring">
-    <div class="eyebrow">2026 CONTEMPORARY CALLIGRAPHY</div>
-    <h1>如是・無住</h1>
-    <div class="subtitle">金剛經當代書藝 · 3D 線上畫展</div>
-    <div class="edition" id="cover-status">典藏 14 件・立體建築修復版（實景載入 0/13）</div>
-    <div id="cover-actions">
-      <button id="btn-enter-3d" class="btn btn-primary" onclick="window.__enterGallery && window.__enterGallery('3d')">進入 3D 展廳</button>
-      <button id="btn-enter-2d" class="btn btn-secondary" onclick="window.__enterGallery && window.__enterGallery('2d')">2D 快速瀏覽</button>
-    </div>
-    <div class="hint">
-      滑鼠拖曳／單指環顧 · 點擊地面移動 · WASD / 方向鍵漫步 · ESC 返回全景<br>
-      點擊畫作平滑正視賞析 · 若裝置不支援 3D 將自動切換至 2D 畫廊
+  <div class="cover-card">
+    <h1 class="cover-title">如是・無住</h1>
+    <div class="cover-line"></div>
+    <div class="cover-sub">金剛經當代書藝 3D 線上展廳｜13 件典藏</div>
+    <div class="cover-actions">
+      <button id="btn-enter-3d" class="btn-primary" onclick="window.__enterGallery && window.__enterGallery('3d')">進入 3D 展廳</button>
+      <button id="btn-enter-2d" class="btn-ghost" onclick="window.__enterGallery && window.__enterGallery('2d')">2D 畫廊瀏覽</button>
     </div>
   </div>
 </div>
 
-<!-- 3D / 2D 視窗 -->
+<!-- 3D / 2D 主視窗 -->
 <div id="canvas-wrap"></div>
 <div id="gallery-2d" class="hidden"><div class="grid-2d" id="grid-2d"></div></div>
 
-<!-- 頂部超薄工具列 (48px) -->
+<!-- 頂部極細暖白磨砂窄條 (44px) -->
 <header id="topbar" class="hidden">
-  <div class="brand">
-    <span class="mark">如是・無住</span>
-    <span id="status-pill"><span id="status-dot"></span><span id="live-count">實景載入 0/13</span></span>
+  <div class="tb-left">
+    <span class="tb-brand">如是・無住</span>
+    <span class="tb-count">13</span>
   </div>
-  <div class="top-tools">
-    <button id="btn-tour" class="pill hide-xs">自動導覽</button>
-    <button id="btn-pure" class="pill">純粹看畫</button>
-    <button id="btn-mode-toggle" class="pill">2D 切換</button>
-    <button id="btn-menu" class="pill">選單</button>
+  <div class="tb-right">
+    <button id="tb-zen" class="tb-btn active">禪意</button>
+    <button id="tb-arch" class="tb-btn">拱廊</button>
+    <button id="tb-view" class="tb-btn">視角</button>
+    <button id="tb-mode" class="tb-btn">2D</button>
+    <button id="tb-settings" class="tb-btn">設定</button>
   </div>
 </header>
 
+<!-- 底部極細磨砂窄條 (50px) -->
+<nav id="bottom-bar" class="hidden">
+  <button id="bb-entry">展廳入口</button>
+  <span class="sep"></span>
+  <button id="bb-prev">‹ 上一幅</button>
+  <button id="bb-tour">自動導覽</button>
+  <button id="bb-next">下一幅 ›</button>
+</nav>
+
 <button id="btn-exit-pure">顯示介面</button>
-<div id="nav-hint" class="hidden">拖曳環顧 · 點地面移動 · 點畫賞析 · ESC 全景</div>
 
-<!-- 左下角可收合互動小地圖 -->
-<div id="minimap-wrap" class="hidden">
-  <div id="minimap-head"><span>展廳平面圖</span><span id="minimap-toggle">▾</span></div>
-  <canvas id="minimap-canvas" width="312" height="256"></canvas>
-</div>
-
-<!-- 底部精簡不擋畫賞析卡 -->
-<section id="detail-card" class="hidden">
-  <div class="dc-top">
-    <div class="dc-title" id="dc-title">如是</div>
-    <div class="dc-num" id="dc-num">01 / 14</div>
+<!-- 作品賞析浮動小卡（僅選中作品時顯示） -->
+<section id="info-card" class="hidden">
+  <div class="ic-main">
+    <div class="ic-num" id="ic-num">01 / 13</div>
+    <div class="ic-title" id="ic-title">一切法無我 得成於忍</div>
+    <div class="ic-sub" id="ic-sub">金剛經｜溫潤珠白圓相</div>
   </div>
-  <div class="dc-sub" id="dc-sub"></div>
-  <div class="dc-note" id="dc-note"></div>
-  <div class="dc-actions">
-    <div class="dc-group">
-      <button id="dc-prev" class="pill">上一件</button>
-      <button id="dc-next" class="pill">下一件</button>
-    </div>
-    <div class="dc-group">
-      <button id="dc-fav" class="pill">♡ 收藏</button>
-      <button id="dc-tune" class="pill">微調</button>
-      <button id="dc-zoom" class="pill">放大檢視</button>
-      <button id="dc-close" class="pill">關閉</button>
-    </div>
+  <div class="ic-actions">
+    <button id="ic-zoom" class="btn-sm solid">放大檢視</button>
+    <button id="ic-close" class="btn-sm">收合</button>
   </div>
 </section>
 
-<!-- 右側滑出選單抽屜 -->
-<aside id="drawer-menu">
+<!-- 預設收合的設定抽屜 -->
+<aside id="drawer">
   <div class="drawer-head">
-    <h2>展廳選單</h2>
-    <button id="btn-menu-close" class="pill">關閉</button>
+    <h2>展廳設定</h2>
+    <button id="btn-drawer-close" class="btn-sm">關閉</button>
   </div>
   <div class="drawer-body">
-    <div class="menu-sec">
-      <div class="sec-title">牆面高對比主題</div>
-      <div class="seg-row" id="theme-btns">
-        <button class="pill active" data-theme="0">沉墨岩牆</button>
-        <button class="pill" data-theme="1">青嵐黛牆</button>
-        <button class="pill" data-theme="2">侘寂暖泥</button>
+    <div class="sec">
+      <div class="sec-t">顯示切換</div>
+      <div class="seg">
+        <button id="tog-blend" class="chip active">柔和融合光感：開</button>
+        <button id="tog-bench" class="chip active">顯示長凳：開</button>
+        <button id="tog-pure" class="chip">純粹看畫</button>
       </div>
     </div>
 
-    <div class="menu-sec">
-      <div class="sec-title">空間與氛圍控制</div>
-      <div class="toggle-row">
-        <button id="tog-bench" class="pill">長椅：關</button>
-        <button id="tog-dust" class="pill active">浮塵光影：開</button>
-        <button id="tog-audio" class="pill">禪意音效：關</button>
-        <button id="tog-tour" class="pill">自動導覽：關</button>
+    <div class="sec">
+      <div class="sec-t">圖片裁切模式</div>
+      <div class="seg">
+        <button class="chip active" data-crop="tight">精準貼邊</button>
+        <button class="chip" data-crop="full">原照完整不裁</button>
       </div>
     </div>
 
-    <div class="menu-sec">
-      <div class="sec-title">目前作品微調（<span id="tune-art-label">01 如是</span>）</div>
-      <div class="tune-grid">
-        <div class="tune-item">
-          <label><span>邊框縮放裁切</span><span id="val-scale">100%</span></label>
-          <input id="rng-scale" type="range" min="80" max="135" value="100">
-        </div>
-        <div class="tune-item">
-          <label><span>X 水平偏移</span><span id="val-ox">0%</span></label>
-          <input id="rng-ox" type="range" min="-20" max="20" value="0">
-        </div>
-        <div class="tune-item">
-          <label><span>Y 垂直偏移</span><span id="val-oy">0%</span></label>
-          <input id="rng-oy" type="range" min="-20" max="20" value="0">
-        </div>
-        <div class="tune-item">
-          <label><span>亮度</span><span id="val-br">100%</span></label>
-          <input id="rng-br" type="range" min="70" max="140" value="100">
-        </div>
-        <div class="tune-item">
-          <label><span>對比</span><span id="val-ct">100%</span></label>
-          <input id="rng-ct" type="range" min="75" max="145" value="100">
-        </div>
+    <div class="sec">
+      <div class="sec-t">作品微調（<span id="tune-label">01 一切法無我</span>）</div>
+      <div class="tune-row">
+        <label><span>縮放裁切</span><span id="v-scale">100%</span></label>
+        <input id="r-scale" type="range" min="80" max="135" value="100">
       </div>
-      <div style="display:flex;gap:8px;margin-top:10px">
-        <button id="btn-reset-tune" class="pill" style="flex:1">重置此件</button>
+      <div class="tune-row">
+        <label><span>X 偏移</span><span id="v-ox">0%</span></label>
+        <input id="r-ox" type="range" min="-20" max="20" value="0">
       </div>
-      <label class="file-overlay-btn">
-        <span>選取圖片替換此展位（可置入第 14 件）</span>
-        <input id="inp-replace" type="file" accept="image/*">
+      <div class="tune-row">
+        <label><span>Y 偏移</span><span id="v-oy">0%</span></label>
+        <input id="r-oy" type="range" min="-20" max="20" value="0">
+      </div>
+      <div class="tune-row">
+        <label><span>亮度</span><span id="v-br">100%</span></label>
+        <input id="r-br" type="range" min="75" max="125" value="100">
+      </div>
+      <div class="tune-row">
+        <label><span>對比</span><span id="v-ct">100%</span></label>
+        <input id="r-ct" type="range" min="80" max="130" value="100">
+      </div>
+      <button id="btn-reset-tune" class="btn-sm" style="width:100%;margin-top:4px">重置此件微調</button>
+      <label class="file-btn">
+        <span>替換此幅作品圖片</span>
+        <input id="inp-file" type="file" accept="image/*">
       </label>
     </div>
 
-    <div class="menu-sec">
-      <div class="sec-title">14 件典藏展位快速跳轉</div>
-      <div class="cat-list" id="catalog-list"></div>
+    <div class="sec">
+      <div class="sec-t">13 件典藏索引（實景載入 <span id="cat-loaded">0</span>/13）</div>
+      <div class="cat-list" id="cat-list"></div>
     </div>
   </div>
 </aside>
 
-<!-- 放大燈箱檢視 -->
+<!-- 全螢幕燈箱 -->
 <div id="modal" class="hidden">
   <div class="modal-card">
     <div class="modal-top">
-      <span class="modal-num" id="modal-num">01 / 14</span>
-      <div class="modal-zoom-bar">
-        <span>縮放 <b id="modal-zoom-val">1.0x</b></span>
-        <input id="modal-zoom-rng" type="range" min="1" max="2.8" step="0.1" value="1">
-        <button id="btn-modal-close" class="pill">關閉</button>
+      <span class="modal-num" id="m-num">01 / 13</span>
+      <div class="modal-zoom">
+        <span><b id="m-zval">1.0x</b></span>
+        <input id="m-zrng" type="range" min="1" max="2.8" step="0.1" value="1">
+        <button id="m-close" class="btn-sm">關閉</button>
       </div>
     </div>
-    <div class="modal-img-wrap" id="modal-img-wrap">
-      <img id="modal-img" alt="">
+    <div class="modal-stage" id="m-stage">
+      <img id="m-img" alt="">
     </div>
-    <div class="modal-title" id="modal-title"></div>
-    <div class="modal-sub" id="modal-sub"></div>
-    <div class="modal-note" id="modal-note"></div>
-    <div class="modal-actions">
-      <button id="btn-modal-prev" class="pill">← 上一件</button>
-      <button id="btn-modal-fav" class="pill">♡ 收藏</button>
-      <button id="btn-modal-next" class="pill">下一件 →</button>
+    <div class="modal-title" id="m-title"></div>
+    <div class="modal-sub" id="m-sub"></div>
+    <div class="modal-foot">
+      <button id="m-prev" class="btn-sm">‹ 上一幅</button>
+      <button id="m-next" class="btn-sm">下一幅 ›</button>
     </div>
   </div>
 </div>
@@ -486,101 +438,63 @@
 (function() {
   'use strict';
 
-  /* ==================== 展廳尺寸與主題 ==================== */
-  var ROOM_W = 22, ROOM_D = 18, ROOM_H = 5.8, ART_Y = 2.38, ART_SIZE = 1.92;
+  /* ==================== 空間尺寸常量 ==================== */
+  var W = 15.4, HALF_W = 7.7;
+  var Z_N = -7.6, Z_S = 9.8, LEN = Z_S - Z_N; // 17.4m
+  var ROOM_H = 5.0;
+  var PART_Z = 2.6, PART_T = 0.44;
+  var BOARD_THICK = 0.048;
 
-  var THEMES = [
-    {
-      id: 'ink', name: '沉墨岩牆',
-      wall: '#24262b', wallBg: '#1c1e23',
-      floor: '#2b2017', floorLine: '#16100b',
-      ceil: '#14161a', coffer: '#1d2026', beam: '#181a1f',
-      lightWarm: 0xffd296, wallLight: 0xffcf8f,
-      halo: 'rgba(255, 208, 140, 0.44)', floorSpot: 'rgba(255, 206, 136, 0.24)',
-      fog: '#181a1f'
-    },
-    {
-      id: 'teal', name: '青嵐黛牆',
-      wall: '#1b2d34', wallBg: '#152329',
-      floor: '#1f2224', floorLine: '#111314',
-      ceil: '#111d22', coffer: '#182930', beam: '#142228',
-      lightWarm: 0xffe8cc, wallLight: 0xffe6c4,
-      halo: 'rgba(255, 240, 214, 0.40)', floorSpot: 'rgba(255, 238, 208, 0.21)',
-      fog: '#132026'
-    },
-    {
-      id: 'clay', name: '侘寂暖泥',
-      wall: '#332a24', wallBg: '#27201b',
-      floor: '#322519', floorLine: '#1b140d',
-      ceil: '#1d1814', coffer: '#2b231d', beam: '#221c17',
-      lightWarm: 0xffc67d, wallLight: 0xffc275,
-      halo: 'rgba(255, 204, 128, 0.42)', floorSpot: 'rgba(255, 198, 120, 0.24)',
-      fog: '#231c18'
-    }
-  ];
-
-  /* ==================== 14 件展位完整正確清單 ==================== */
+  /* ==================== 13 件對稱策展清單 (8 方 + 5 圓，零空框) ==================== */
   var ARTWORKS = [
-    // 北牆 North (z = -9, 面向 +Z)
-    { id: 1, file: 'IMG_0919.jpeg', shape: 'square', title: '如是', sub: '當代書藝・灰泥與金石肌理', base: '#b8b6af', wall: 'N', x: -7.5, z: -9, rotY: 0, crop: { l: 0.24, t: 0.23, r: 0.24, b: 0.23 }, fb: '如是', note: '厚疊灰泥如歲月剝落，上方點綴琥珀金石，墨書「如是」直指當下實相。' },
-    { id: 2, file: 'IMG_0918.jpeg', shape: 'square', title: '不取於相 如如不動', sub: '～金剛經', base: '#a8a8a3', wall: 'N', x: -2.5, z: -9, rotY: 0, crop: { l: 0.22, t: 0.20, r: 0.20, b: 0.21 }, fb: '不取於相\n如如不動', note: '厚重水泥肌理承載剛柔並濟墨跡，於外境流轉中守住不動本心。' },
-    { id: 3, file: 'IMG_0907.jpeg', shape: 'square', title: '降伏其心', sub: '～金剛經', base: '#aba498', wall: 'N', x: 2.5, z: -9, rotY: 0, crop: { l: 0.21, t: 0.18, r: 0.20, b: 0.20 }, fb: '降伏其心', note: '層層裂剝灰泥宛如塵勞，聚光燈映照中心四字「降伏其心」，收斂而安定。' },
-    { id: 4, file: 'IMG_0916.jpeg', shape: 'square', title: '無諍三昧', sub: '～金剛經', base: '#c8c4bc', wall: 'N', x: 7.5, z: -9, rotY: 0, crop: { l: 0.19, t: 0.15, r: 0.18, b: 0.16 }, fb: '無諍三昧', note: '米白肌理鋪陳斑駁金箔，蒼藍墨韻書寫「無諍三昧」，展現澄明寬容。' },
-
-    // 東牆 East (x = +11, 面向 -X)
-    { id: 5, file: 'IMG_0915.jpeg', shape: 'square', title: '應無所住而生其心', sub: '～金剛經', base: '#b6cedd', wall: 'E', x: 11, z: -5.4, rotY: -Math.PI / 2, crop: { l: 0, t: 0, r: 0, b: 0 }, fb: '應無所住\n而生其心', note: '霧藍留白如遼闊水天，錯落筆勢如流水蜿蜒而下，詮釋無所執著的生機。' },
-    { id: 6, file: 'IMG_0914.jpeg', shape: 'square', title: '若菩薩不住相布施 其福德不可思量', sub: '～金剛經', base: '#d8d6cc', wall: 'E', x: 11, z: 0, rotY: -Math.PI / 2, crop: { l: 0.29, t: 0.22, r: 0.31, b: 0.27 }, fb: '不住相布施\n福德不可思量', note: '溫潤米白畫布邊角綴以松石藍綠，細膩行草輕盈吐露布施不住相的清淨。' },
-    { id: 7, file: 'IMG_0913.jpeg', shape: 'square', title: '諸菩薩摩訶薩 應如是生清淨心', sub: '～金剛經（不應住色生心 不應住聲香味觸法生心 應無所住而生其心）', base: '#b6bfa9', wall: 'E', x: 11, z: 5.4, rotY: -Math.PI / 2, crop: { l: 0.19, t: 0.14, r: 0.19, b: 0.21 }, fb: '應如是生\n清淨心', note: '鼠尾草青灰底層細膩平靜，四行秀逸筆意遞進鋪陳，令人心生沉靜。' },
-
-    // 南牆 South (z = +9, 面向 -Z)
-    { id: 8, file: 'IMG_0912.jpeg', shape: 'square', title: '菩薩於法 應無所住行於布施', sub: '～金剛經（所謂不住色布施 不住聲香味觸法布施）', base: '#c1d4df', wall: 'S', x: 7.5, z: 9, rotY: Math.PI, crop: { l: 0.21, t: 0.18, r: 0.24, b: 0.19 }, fb: '菩薩於法\n應無所住', note: '天青雲霧層次分明，書藝疏朗如風，凝練「不住六塵」的自在精神。' },
-    { id: 9, file: 'IMG_0911.jpeg', shape: 'circle', title: '若心有住 則為非住', sub: '～金剛經', base: '#d0d5df', wall: 'S', x: 2.5, z: 9, rotY: Math.PI, circleCrop: { cx: 0.488, cy: 0.470, rH: 0.278 }, fb: '若心有住\n則為非住', note: '淡藍雲靄圓相之內，清透藍色墨韻提醒觀者鬆開執念、迴歸無住。' },
-    { id: 10, file: 'IMG_0910.jpeg', shape: 'circle', title: '一切法無我 得成於忍', sub: '～金剛經', base: '#d2d0ca', wall: 'S', x: -2.5, z: 9, rotY: Math.PI, circleCrop: { cx: 0.490, cy: 0.502, rH: 0.332 }, fb: '一切法無我\n得成於忍', note: '溫潤銀灰暈染邊緣如古陶圓鏡，勁挺濃墨立於正中，氣韻沉穩。' },
-    { id: 11, file: 'IMG_0909.jpeg', shape: 'circle', title: '還至本處', sub: '～金剛經', base: '#e3dcd3', wall: 'S', x: -7.5, z: 9, rotY: Math.PI, circleCrop: { cx: 0.495, cy: 0.463, rH: 0.298 }, fb: '還至本處', note: '象牙白圓心外緣掃過藕紫與淺金肌理，大字落筆瀟灑，照見還歸本源。' },
-
-    // 西牆 West (x = -11, 面向 +X)
-    { id: 12, file: 'IMG_0908.jpeg', shape: 'circle', title: '信心清淨 即生實相', sub: '～金剛經', base: '#d9dec5', wall: 'W', x: -11, z: 5.4, rotY: Math.PI / 2, circleCrop: { cx: 0.490, cy: 0.485, rH: 0.320 }, fb: '信心清淨\n即生實相', note: '嫩青淡黃如晨露清光暈染圓盤，青墨清雅垂直落筆，呈現初醒般的純淨。' },
-    { id: 13, file: 'IMG_0906.jpeg', shape: 'circle', title: '一切有為法 如夢幻泡影', sub: '～金剛經（如露亦如電 應作如是觀）', base: '#c3c6c9', wall: 'W', x: -11, z: 0, rotY: Math.PI / 2, circleCrop: { cx: 0.515, cy: 0.540, rH: 0.398 }, fb: '一切有為法\n如夢幻泡影', note: '銀灰橫紋雲霧如水墨長天，四行經句並立居中，定格經典結偈意境。' },
-    { id: 14, file: null, shape: 'circle', title: '典藏預留 XIV', sub: '靜待新作置入', base: '#25272d', wall: 'W', x: -11, z: -5.4, rotY: Math.PI / 2, reserved: true, fb: '典藏預留 · XIV', note: '香檳金雙環圓相預留展位，隨時可透過管理面板置入第 14 件新作。' }
+    { id: 1,  file: 'IMG_0910.jpeg', title: '一切法無我 得成於忍',           subtitle: '金剛經｜溫潤珠白圓相',   zone: '內廳主牆（中）', shape: 'circle', size: 1.88, pos: [0,     1.86, -7.58], rotY: 0,            nx: 0,  nz: 1,  crop: { cx: 0.504, cy: 0.504, dMin: 0.675 },           edgeColor: '#d9d5cc', base: '#dcd8d0', ink: '#1e2c40', fb: ['一切法無我', '得成於忍'] },
+    { id: 2,  file: 'IMG_0919.jpeg', title: '如是',                           subtitle: '金剛經｜灰泥肌理與原石', zone: '內廳主牆（左）', shape: 'square', size: 1.62, pos: [-4.05, 1.82, -7.58], rotY: 0,            nx: 0,  nz: 1,  crop: { x: 0.248, y: 0.242, w: 0.514, h: 0.522 },      edgeColor: '#bdbbb4', base: '#bdbbb4', ink: '#1f1d1b', fb: ['如是'], goldDot: true },
+    { id: 3,  file: 'IMG_0918.jpeg', title: '不取於相 如如不動',             subtitle: '金剛經｜水泥灰泥肌理',   zone: '內廳主牆（右）', shape: 'square', size: 1.62, pos: [4.05,  1.82, -7.58], rotY: 0,            nx: 0,  nz: 1,  crop: { x: 0.229, y: 0.203, w: 0.567, h: 0.580 },      edgeColor: '#a8a79f', base: '#a8a79f', ink: '#1b1c1e', fb: ['不取於相', '如如不動'] },
+    { id: 4,  file: 'IMG_0907.jpeg', title: '降伏其心',                       subtitle: '金剛經｜赭灰泥層肌理',   zone: '內廳東牆',       shape: 'square', size: 1.54, pos: [7.68,  1.80, -5.30], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { x: 0.218, y: 0.180, w: 0.576, h: 0.620 },      edgeColor: '#9e9788', base: '#a69d8e', ink: '#1f1c18', fb: ['降伏其心'] },
+    { id: 5,  file: 'IMG_0916.jpeg', title: '無諍三昧',                       subtitle: '金剛經｜白灰與金箔肌理', zone: '內廳東牆',       shape: 'square', size: 1.54, pos: [7.68,  1.80, -2.50], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { x: 0.192, y: 0.156, w: 0.624, h: 0.684 },      edgeColor: '#ccc7bd', base: '#dcd8cf', ink: '#223850', fb: ['無諍三昧'], goldFoil: true },
+    { id: 6,  file: 'IMG_0913.jpeg', title: '諸菩薩摩訶薩 應如是生清淨心',   subtitle: '金剛經｜淡青釉色肌理',   zone: '內廳東牆',       shape: 'square', size: 1.54, pos: [7.68,  1.80,  0.30], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { x: 0.194, y: 0.146, w: 0.640, h: 0.638 },      edgeColor: '#b5bca8', base: '#c1c8b6', ink: '#202620', fb: ['應如是生', '清淨心'] },
+    { id: 7,  file: 'IMG_0914.jpeg', title: '若菩薩不住相布施 其福德不可思量', subtitle: '金剛經｜留白與青綠邊緣', zone: '內廳西牆',       shape: 'square', size: 1.54, pos: [-7.68, 1.80, -5.30], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { x: 0.293, y: 0.226, w: 0.398, h: 0.478 },      edgeColor: '#d0d1c9', base: '#e2e1da', ink: '#22323c', fb: ['不住相布施', '福德不可思量'] },
+    { id: 8,  file: 'IMG_0912.jpeg', title: '菩薩於法 應無所住行於布施',     subtitle: '金剛經｜晴空藍霧肌理',   zone: '內廳西牆',       shape: 'square', size: 1.54, pos: [-7.68, 1.80, -2.50], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { x: 0.220, y: 0.184, w: 0.538, h: 0.630 },      edgeColor: '#bdd0de', base: '#c2d5e3', ink: '#1e3042', fb: ['不住色布施'] },
+    { id: 9,  file: 'IMG_0915.jpeg', title: '應無所住而生其心',               subtitle: '金剛經｜靜謐雲藍滿版',   zone: '內廳西牆',       shape: 'square', size: 1.54, pos: [-7.68, 1.80,  0.30], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { x: 0,     y: 0,     w: 1,     h: 1 },          edgeColor: '#c3d9ea', base: '#c3d9ea', ink: '#1a2d45', fb: ['應無所住', '而生其心'] },
+    { id: 10, file: 'IMG_0906.jpeg', title: '一切有為法 如夢幻泡影',         subtitle: '金剛經｜銀灰雲嵐圓相',   zone: '前廳西牆',       shape: 'circle', size: 1.56, pos: [-7.68, 1.78,  4.75], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { cx: 0.510, cy: 0.535, dMin: 0.815 },           edgeColor: '#c8cdd1', base: '#c8cdd1', ink: '#1d324a', fb: ['一切有為法', '如夢幻泡影'] },
+    { id: 11, file: 'IMG_0911.jpeg', title: '若心有住 則為非住',             subtitle: '金剛經｜淡藍灰霧圓相',   zone: '前廳西牆',       shape: 'circle', size: 1.56, pos: [-7.68, 1.78,  7.60], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { cx: 0.490, cy: 0.471, dMin: 0.618 },           edgeColor: '#d7dbe3', base: '#d7dbe3', ink: '#253f5e', fb: ['若心有住', '則為非住'] },
+    { id: 12, file: 'IMG_0908.jpeg', title: '信心清淨 即生實相',             subtitle: '金剛經｜素白微青圓相',   zone: '前廳東牆',       shape: 'circle', size: 1.56, pos: [7.68,  1.78,  4.75], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { cx: 0.510, cy: 0.490, dMin: 0.640 },           edgeColor: '#dfdfd0', base: '#e2e4cf', ink: '#223d58', fb: ['信心清淨', '即生實相'] },
+    { id: 13, file: 'IMG_0909.jpeg', title: '還至本處',                       subtitle: '金剛經｜暖白藕邊圓相',   zone: '前廳東牆',       shape: 'circle', size: 1.56, pos: [7.68,  1.78,  7.60], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { cx: 0.522, cy: 0.468, dMin: 0.595 },           edgeColor: '#cfc4bf', base: '#e6dfd9', ink: '#1a314c', fb: ['還至本處'], rimTint: true }
   ];
 
-  /* ==================== 狀態與本地儲存 ==================== */
-  var STORAGE_KEY = 'rushi_wuzhu_gallery_v3';
-  var defaultTune = function() { return { scale: 100, ox: 0, oy: 0, br: 100, ct: 100 }; };
-  var tunes = ARTWORKS.map(defaultTune);
-  var favs = {};
-  try {
-    var saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
-    if (saved.tunes && saved.tunes.length === ARTWORKS.length) tunes = saved.tunes;
-    if (saved.favs) favs = saved.favs;
-  } catch (e) {}
-
-  function saveState() {
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ tunes: tunes, favs: favs })); } catch (e) {}
-  }
-
+  /* ==================== 全域狀態 ==================== */
   var state = {
-    entered: false, mode: '3d', themeIdx: 0, cur: 0,
-    benchesOn: false, dustOn: true, audioOn: false, tour: false, tourTimer: null,
-    loadedCount: 0, threeReady: false, threeLoading: false
+    style: 'zen',      // 'zen' | 'arch'
+    mode: '3d',        // '3d' | '2d'
+    viewIdx: 0,        // 0 入口全景, 1 內廳主牆, 2 側廊
+    cur: 0,
+    blendOn: true,     // 柔和融合光感（預設開）
+    benchOn: true,
+    cropMode: 'tight', // 'tight' | 'full'
+    touring: false,
+    closeup: false,
+    loaded: 0,
+    threeReady: false,
+    threeLoading: false
   };
-
+  var defTune = function() { return { scale: 100, ox: 0, oy: 0, br: 100, ct: 100 }; };
+  var tunes = ARTWORKS.map(defTune);
   var imgs = new Array(ARTWORKS.length).fill(null);
   var canvases = new Array(ARTWORKS.length).fill(null);
   var dataUrls = new Array(ARTWORKS.length).fill('');
   var tex3d = new Array(ARTWORKS.length).fill(null);
+  var tourTimer = null;
 
   function pad2(n) { return n < 10 ? '0' + n : '' + n; }
-  function showToast(msg) {
-    var t = document.getElementById('toast');
-    if (!t) return;
-    t.textContent = msg; t.classList.add('show');
-    clearTimeout(t._tm); t._tm = setTimeout(function() { t.classList.remove('show'); }, 2200);
+  function toast(msg) {
+    var el = document.getElementById('toast');
+    el.textContent = msg; el.classList.add('show');
+    clearTimeout(el._t); el._t = setTimeout(function() { el.classList.remove('show'); }, 2200);
   }
 
-  /* ==================== 離線 1024x1024 精準裁切與佔位畫 ==================== */
+  /* ==================== 離線 1024x1024 精準裁切與柔和融合光感 ==================== */
   function buildArtCanvas(i) {
-    var a = ARTWORKS[i], tn = tunes[i] || defaultTune(), S = 1024;
+    var a = ARTWORKS[i], tn = tunes[i], S = 1024;
     var c = document.createElement('canvas'); c.width = S; c.height = S;
     var ctx = c.getContext('2d'), im = imgs[i];
     ctx.clearRect(0, 0, S, S);
@@ -588,138 +502,251 @@
     if (im) {
       ctx.save();
       if (a.shape === 'circle') {
-        ctx.beginPath();
-        ctx.arc(S / 2, S / 2, S * 0.497, 0, Math.PI * 2);
-        ctx.closePath(); ctx.clip();
+        ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.496, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
       }
-      ctx.filter = 'brightness(' + tn.br + '%) contrast(' + tn.ct + '%)';
+      var br = (tn.br / 100) * (state.blendOn ? 0.99 : 1.0);
+      var ct = (tn.ct / 100) * (state.blendOn ? 0.95 : 1.0);
+      var sat = state.blendOn ? 0.94 : 1.0;
+      ctx.filter = 'brightness(' + br.toFixed(3) + ') contrast(' + ct.toFixed(3) + ') saturate(' + sat.toFixed(3) + ')';
+
       var nw = im.naturalWidth || im.width, nh = im.naturalHeight || im.height;
       var zf = 100 / Math.max(50, tn.scale);
 
-      if (a.shape === 'circle' && a.circleCrop) {
-        // 嚴格像素正方形取樣，杜絕任何比例變成橢圓
-        var side = nh * a.circleCrop.rH * 2 * zf;
-        var cx = nw * (a.circleCrop.cx + tn.ox / 100);
-        var cy = nh * (a.circleCrop.cy + tn.oy / 100);
-        ctx.drawImage(im, cx - side / 2, cy - side / 2, side, side, 0, 0, S, S);
-      } else if (a.crop) {
-        var x0 = nw * a.crop.l, y0 = nh * a.crop.t;
-        var cw = nw * (1 - a.crop.l - a.crop.r);
-        var ch = nh * (1 - a.crop.t - a.crop.b);
-        var sSize = Math.min(cw, ch) * zf;
-        var sx = x0 + cw / 2 - sSize / 2 + cw * (tn.ox / 100);
-        var sy = y0 + ch / 2 - sSize / 2 + ch * (tn.oy / 100);
-        ctx.drawImage(im, sx, sy, sSize, sSize, 0, 0, S, S);
+      if (state.cropMode === 'full') {
+        var side = Math.min(nw, nh) * zf;
+        var sx = (nw - side) / 2 + nw * (tn.ox / 100);
+        var sy = (nh - side) / 2 + nh * (tn.oy / 100);
+        ctx.drawImage(im, sx, sy, side, side, 0, 0, S, S);
+      } else if (a.shape === 'circle') {
+        // 像素級正圓裁切（dMin 為 min(nw,nh) 比例），1:1 絕不變形
+        var dSide = Math.min(nw, nh) * a.crop.dMin * zf;
+        var cx = nw * (a.crop.cx + tn.ox / 100);
+        var cy = nh * (a.crop.cy + tn.oy / 100);
+        ctx.drawImage(im, cx - dSide / 2, cy - dSide / 2, dSide, dSide, 0, 0, S, S);
       } else {
-        var m = Math.min(nw, nh) * zf;
-        var ox = (nw - m) / 2 + nw * (tn.ox / 100);
-        var oy = (nh - m) / 2 + nh * (tn.oy / 100);
-        ctx.drawImage(im, ox, oy, m, m, 0, 0, S, S);
+        var sw = nw * a.crop.w * zf, sh = nh * a.crop.h * zf;
+        var scx = nw * (a.crop.x + a.crop.w / 2 + tn.ox / 100);
+        var scy = nh * (a.crop.y + a.crop.h / 2 + tn.oy / 100);
+        ctx.drawImage(im, scx - sw / 2, scy - sh / 2, sw, sh, 0, 0, S, S);
       }
       ctx.restore();
-    } else if (a.reserved) {
-      // 第 14 件香檳金雙環圓相預留展位
-      ctx.save();
-      ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.497, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
-      var gr = ctx.createRadialGradient(S / 2, S * 0.4, 40, S / 2, S / 2, S * 0.56);
-      gr.addColorStop(0, '#2e3038'); gr.addColorStop(1, '#15171b');
-      ctx.fillStyle = gr; ctx.fillRect(0, 0, S, S);
-      ctx.strokeStyle = '#d2b274'; ctx.lineWidth = 5;
-      ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.43, 0, Math.PI * 2); ctx.stroke();
-      ctx.strokeStyle = 'rgba(210,178,116,0.42)'; ctx.lineWidth = 2;
-      ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.39, 0, Math.PI * 2); ctx.stroke();
-      ctx.fillStyle = 'rgba(210,178,116,0.22)'; ctx.font = '500 156px "Noto Serif TC", Georgia, serif';
-      ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('XIV', S / 2, S * 0.43);
-      ctx.fillStyle = '#ebd29b'; ctx.font = '500 40px "Noto Serif TC", serif';
-      ctx.fillText('典藏預留 XIV', S / 2, S * 0.62);
-      ctx.fillStyle = 'rgba(210,178,116,0.65)'; ctx.font = '400 24px "Noto Sans TC", sans-serif';
-      ctx.fillText('靜待新作置入', S / 2, S * 0.70);
-      ctx.restore();
+
+      // 柔和融合光感：溫和壓制原照頂部過強燈斑，極淡邊緣提亮融入灰泥牆面
+      if (state.blendOn) {
+        ctx.save();
+        if (a.shape === 'circle') {
+          ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.496, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
+        }
+        var topSoft = ctx.createRadialGradient(S * 0.5, S * 0.08, 20, S * 0.5, S * 0.14, S * 0.55);
+        topSoft.addColorStop(0, 'rgba(218, 214, 206, 0.11)');
+        topSoft.addColorStop(1, 'rgba(218, 214, 206, 0)');
+        ctx.fillStyle = topSoft; ctx.fillRect(0, 0, S, S);
+
+        var edgeLift = ctx.createRadialGradient(S / 2, S / 2, S * 0.34, S / 2, S / 2, S * 0.72);
+        edgeLift.addColorStop(0, 'rgba(236, 234, 229, 0)');
+        edgeLift.addColorStop(1, 'rgba(236, 234, 229, 0.10)');
+        ctx.fillStyle = edgeLift; ctx.fillRect(0, 0, S, S);
+        ctx.restore();
+      }
     } else {
-      // 高品質程序化 Canvas 佔位畫（還原灰泥、金箔、雲霧肌理與中文書法題字）
+      // 精緻程序化書藝占位畫（色調與題字精準對應）
       ctx.save();
       if (a.shape === 'circle') {
-        ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.497, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
+        ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.496, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
       }
       ctx.fillStyle = a.base; ctx.fillRect(0, 0, S, S);
-      // 抹刀肌理層次
-      for (var k = 0; k < 42; k++) {
-        ctx.fillStyle = k % 2 ? 'rgba(255,255,255,0.09)' : 'rgba(40,35,28,0.05)';
+      for (var k = 0; k < 38; k++) {
+        ctx.fillStyle = k % 2 ? 'rgba(255,255,255,0.12)' : 'rgba(60,54,48,0.045)';
         ctx.beginPath();
-        ctx.ellipse(((k * 197 + i * 73) % S), ((k * 131 + i * 51) % S), 90 + (k % 5) * 35, 32 + (k % 4) * 18, (k % 7) * 0.4, 0, Math.PI * 2);
+        ctx.ellipse((k * 173 + i * 71) % S, (k * 139 + i * 59) % S, 96 + (k % 5) * 32, 26 + (k % 4) * 14, (k % 6) * 0.3, 0, Math.PI * 2);
         ctx.fill();
       }
-      // 琥珀金石或金箔點綴（01, 04）
-      if (a.id === 1 || a.id === 4) {
-        ctx.fillStyle = 'rgba(196, 152, 72, 0.35)';
-        for (var g = 0; g < 12; g++) {
-          ctx.fillRect(((g * 173) % (S - 160)) + 80, ((g * 227) % (S - 160)) + 80, 48 + (g % 3) * 26, 22 + (g % 4) * 12);
-        }
+      if (a.goldDot) {
+        ctx.fillStyle = 'rgba(176,144,82,0.48)';
+        ctx.beginPath(); ctx.arc(S * 0.50, S * 0.25, 26, 0, Math.PI * 2); ctx.fill();
       }
-      // 聚光柔暈
-      var rg = ctx.createRadialGradient(S / 2, S * 0.38, 30, S / 2, S / 2, S * 0.6);
-      rg.addColorStop(0, 'rgba(255, 250, 236, 0.48)');
-      rg.addColorStop(1, 'rgba(20, 18, 16, 0.18)');
-      ctx.fillStyle = rg; ctx.fillRect(0, 0, S, S);
-
-      // 直書題字
-      ctx.fillStyle = (a.id === 4 || a.id === 5 || a.id === 9 || a.id === 11 || a.id === 12) ? '#1c334a' : '#1b1d20';
-      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      var lines = a.fb.split('\n');
-      ctx.font = '600 ' + (lines.length > 1 ? 82 : 142) + 'px "Noto Serif TC", "Songti TC", serif';
-      lines.forEach(function(ln, idx) {
-        ctx.fillText(ln, S / 2, S * 0.46 + (idx - (lines.length - 1) / 2) * 126);
+      if (a.goldFoil) {
+        ctx.fillStyle = 'rgba(186,152,88,0.26)';
+        for (var g = 0; g < 12; g++) ctx.fillRect((g * 197) % (S - 180) + 90, (g * 233) % (S - 180) + 90, 52, 20);
+      }
+      if (a.rimTint) {
+        ctx.strokeStyle = 'rgba(148,124,136,0.26)'; ctx.lineWidth = 42;
+        ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.45, 0, Math.PI * 2); ctx.stroke();
+      }
+      // 直書右至左題字 + ～金剛經落款
+      ctx.fillStyle = a.ink; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      var cols = a.fb;
+      var colW = cols.length > 1 ? 128 : 0;
+      var fs = cols.length === 1 && cols[0].length <= 2 ? 154 : (cols.length > 1 ? 76 : 98);
+      ctx.font = '500 ' + fs + 'px "Noto Serif TC", "Songti TC", serif';
+      cols.forEach(function(colStr, cIdx) {
+        var cx = S / 2 + (cols.length === 1 ? 0 : (cIdx === 0 ? colW / 2 : -colW / 2));
+        var chars = colStr.split('');
+        var step = fs * 1.18;
+        var sy = S * 0.46 - ((chars.length - 1) * step) / 2;
+        chars.forEach(function(ch, rIdx) { ctx.fillText(ch, cx, sy + rIdx * step); });
       });
-      ctx.fillStyle = 'rgba(27, 29, 32, 0.62)';
-      ctx.font = '400 28px "Noto Serif TC", serif';
-      ctx.fillText('～金剛經', S / 2, S * 0.78);
+      if (a.id !== 2) {
+        ctx.fillStyle = 'rgba(42,38,34,0.52)';
+        ctx.font = '400 28px "Noto Serif TC", serif';
+        var sigX = cols.length > 1 ? S / 2 - colW - 26 : S * 0.34;
+        '～金剛經'.split('').forEach(function(ch, sIdx) {
+          ctx.fillText(ch, sigX, S * 0.56 + sIdx * 34);
+        });
+      }
       ctx.restore();
     }
-
     canvases[i] = c;
     try { dataUrls[i] = c.toDataURL(a.shape === 'circle' ? 'image/png' : 'image/jpeg', 0.88); } catch (e) {}
     if (tex3d[i]) { tex3d[i].image = c; tex3d[i].needsUpdate = true; }
   }
 
-  function updateStatus() {
-    var txt = '實景載入 ' + state.loadedCount + '/13';
-    var el1 = document.getElementById('live-count');
-    var el2 = document.getElementById('cover-status');
-    if (el1) el1.textContent = txt;
-    if (el2) el2.textContent = '典藏 14 件・立體建築修復版（' + txt + '）';
-  }
-
   function loadAllPhotos() {
     ARTWORKS.forEach(function(a, i) {
       buildArtCanvas(i);
-      if (!a.file) return;
       var im = new Image();
       im.onload = function() {
-        imgs[i] = im;
-        state.loadedCount++;
+        imgs[i] = im; state.loaded++;
         buildArtCanvas(i);
-        updateStatus();
+        document.getElementById('cat-loaded').textContent = state.loaded;
+        renderCatalog();
         if (state.mode === '2d') render2D();
         if (!document.getElementById('modal').classList.contains('hidden') && state.cur === i) openModal(i);
       };
-      im.onerror = function() { /* 靜默保留離線佔位畫，不彈出錯誤視窗 */ };
+      im.onerror = function() {};
       im.src = './' + a.file;
     });
-    updateStatus();
+  }
+
+  /* ==================== CanvasTexture 中性灰泥 AO / 地板 / 陰影 / 字牌 ==================== */
+  function makeWallTex(baseHex, aoAlpha) {
+    var c = document.createElement('canvas'); c.width = 512; c.height = 512;
+    var ctx = c.getContext('2d');
+    ctx.fillStyle = baseHex; ctx.fillRect(0, 0, 512, 512);
+    // 細緻低彩度礦物微肌理
+    for (var i = 0; i < 480; i++) {
+      var x = (i * 97) % 512, y = (i * 151) % 512;
+      ctx.fillStyle = i % 2 ? 'rgba(255,255,255,0.03)' : 'rgba(60,55,48,0.022)';
+      ctx.beginPath(); ctx.ellipse(x, y, 20 + (i % 5) * 9, 10 + (i % 3) * 5, (i % 5) * 0.35, 0, Math.PI * 2); ctx.fill();
+    }
+    var gTop = ctx.createLinearGradient(0, 0, 0, 88);
+    gTop.addColorStop(0, 'rgba(48,44,39,' + aoAlpha + ')'); gTop.addColorStop(1, 'rgba(48,44,39,0)');
+    ctx.fillStyle = gTop; ctx.fillRect(0, 0, 512, 88);
+    var gBot = ctx.createLinearGradient(0, 512, 0, 424);
+    gBot.addColorStop(0, 'rgba(48,44,39,' + (aoAlpha * 0.85) + ')'); gBot.addColorStop(1, 'rgba(48,44,39,0)');
+    ctx.fillStyle = gBot; ctx.fillRect(0, 424, 512, 88);
+    var gL = ctx.createLinearGradient(0, 0, 56, 0);
+    gL.addColorStop(0, 'rgba(48,44,39,' + (aoAlpha * 0.65) + ')'); gL.addColorStop(1, 'rgba(48,44,39,0)');
+    ctx.fillStyle = gL; ctx.fillRect(0, 0, 56, 512);
+    var gR = ctx.createLinearGradient(512, 0, 456, 0);
+    gR.addColorStop(0, 'rgba(48,44,39,' + (aoAlpha * 0.65) + ')'); gR.addColorStop(1, 'rgba(48,44,39,0)');
+    ctx.fillStyle = gR; ctx.fillRect(456, 0, 56, 512);
+    return new THREE.CanvasTexture(c);
+  }
+
+  function makeFloorTex(isArch) {
+    var c = document.createElement('canvas'); c.width = 512; c.height = 512;
+    var ctx = c.getContext('2d');
+    if (isArch) {
+      // 大尺幅淡洞石地磚 #dad6cf
+      ctx.fillStyle = '#dad6cf'; ctx.fillRect(0, 0, 512, 512);
+      for (var y = 0; y < 512; y += 256) {
+        for (var x = 0; x < 512; x += 256) {
+          ctx.fillStyle = ((x + y) % 512 === 0) ? 'rgba(255,255,255,0.04)' : 'rgba(60,55,48,0.02)';
+          ctx.fillRect(x, y, 256, 256);
+          ctx.strokeStyle = 'rgba(130,124,116,0.18)'; ctx.lineWidth = 2; ctx.strokeRect(x, y, 256, 256);
+        }
+      }
+    } else {
+      // 冷暖平衡白橡木拼條 / 淺灰岩 #d3cec6
+      ctx.fillStyle = '#d3cec6'; ctx.fillRect(0, 0, 512, 512);
+      for (var r = 0; r < 8; r++) {
+        ctx.fillStyle = r % 2 ? 'rgba(255,255,255,0.028)' : 'rgba(70,64,56,0.022)';
+        ctx.fillRect(0, r * 64, 512, 64);
+        ctx.strokeStyle = 'rgba(110,104,95,0.14)'; ctx.lineWidth = 1.5;
+        ctx.beginPath(); ctx.moveTo(0, r * 64); ctx.lineTo(512, r * 64); ctx.stroke();
+      }
+    }
+    var t = new THREE.CanvasTexture(c);
+    t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(5, 6);
+    return t;
+  }
+
+  function makeAoStripTex() {
+    var c = document.createElement('canvas'); c.width = 64; c.height = 64;
+    var ctx = c.getContext('2d');
+    var g = ctx.createLinearGradient(0, 0, 0, 64);
+    g.addColorStop(0, 'rgba(34,30,26,0.20)'); g.addColorStop(1, 'rgba(34,30,26,0)');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, 64, 64);
+    return new THREE.CanvasTexture(c);
+  }
+
+  function makeArtShadowTex(isCircle) {
+    var c = document.createElement('canvas'); c.width = 256; c.height = 256;
+    var ctx = c.getContext('2d');
+    if (isCircle) {
+      var g = ctx.createRadialGradient(128, 128, 60, 128, 128, 124);
+      g.addColorStop(0, 'rgba(34,30,26,0.22)');
+      g.addColorStop(0.7, 'rgba(34,30,26,0.10)');
+      g.addColorStop(1, 'rgba(34,30,26,0)');
+      ctx.fillStyle = g; ctx.fillRect(0, 0, 256, 256);
+    } else {
+      ctx.fillStyle = 'rgba(34,30,26,0.19)';
+      ctx.filter = 'blur(12px)';
+      ctx.fillRect(32, 32, 192, 192);
+    }
+    return new THREE.CanvasTexture(c);
+  }
+
+  function makePlaqueTex(a) {
+    var c = document.createElement('canvas'); c.width = 512; c.height = 112;
+    var ctx = c.getContext('2d');
+    ctx.fillStyle = '#f4f2ed'; ctx.fillRect(0, 0, 512, 112);
+    ctx.strokeStyle = 'rgba(93,72,56,0.18)'; ctx.lineWidth = 2; ctx.strokeRect(1, 1, 510, 110);
+    ctx.fillStyle = '#7c7268'; ctx.font = '400 22px "Noto Serif TC", serif';
+    ctx.fillText(pad2(a.id), 24, 48);
+    ctx.fillStyle = '#3f3126'; ctx.font = '500 26px "Noto Serif TC", serif';
+    var t = a.title.length > 12 ? a.title.slice(0, 12) + '…' : a.title;
+    ctx.fillText(t, 68, 48);
+    ctx.fillStyle = '#7a7066'; ctx.font = '400 18px "Noto Sans TC", sans-serif';
+    ctx.fillText(a.subtitle, 24, 84);
+    return new THREE.CanvasTexture(c);
+  }
+
+  function makeSouthTitleTex() {
+    var c = document.createElement('canvas'); c.width = 1024; c.height = 384;
+    var ctx = c.getContext('2d');
+    ctx.fillStyle = '#eceae5'; ctx.fillRect(0, 0, 1024, 384);
+    ctx.strokeStyle = 'rgba(93,72,56,0.28)'; ctx.lineWidth = 3; ctx.strokeRect(24, 24, 976, 336);
+    ctx.fillStyle = '#3f3126'; ctx.font = '500 84px "Noto Serif TC", serif';
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('如 是 ・ 無 住', 512, 148);
+    ctx.fillStyle = '#6e655d'; ctx.font = '400 30px "Noto Serif TC", serif';
+    ctx.fillText('金剛經當代書藝特展', 512, 232);
+    ctx.fillStyle = '#8b8177'; ctx.font = '400 18px "Noto Sans TC", sans-serif';
+    ctx.fillText('DIAMOND SUTRA CONTEMPORARY CALLIGRAPHY', 512, 286);
+    return new THREE.CanvasTexture(c);
+  }
+
+  function normalizeExtrudeUV(geo, minX, maxX, minY, maxY) {
+    var pos = geo.attributes.position, uv = geo.attributes.uv;
+    for (var i = 0; i < pos.count; i++) {
+      uv.setXY(i, (pos.getX(i) - minX) / (maxX - minX), (pos.getY(i) - minY) / (maxY - minY));
+    }
+    uv.needsUpdate = true;
   }
 
   /* ==================== 動態載入 Three.js r128 ==================== */
-  function loadScript(url, timeoutMs) {
+  function loadScript(url, ms) {
     return new Promise(function(resolve, reject) {
       var s = document.createElement('script'), done = false;
-      var tm = setTimeout(function() { if (!done) { done = true; reject(new Error('timeout')); } }, timeoutMs || 6000);
+      var tm = setTimeout(function() { if (!done) { done = true; reject(); } }, ms || 6000);
       s.src = url; s.async = true;
       s.onload = function() { if (!done) { done = true; clearTimeout(tm); resolve(); } };
-      s.onerror = function() { if (!done) { done = true; clearTimeout(tm); reject(new Error('load error')); } };
+      s.onerror = function() { if (!done) { done = true; clearTimeout(tm); reject(); } };
       document.head.appendChild(s);
     });
   }
-
   function ensureThree() {
     if (state.threeReady) return;
     if (window.THREE) { init3D(); return; }
@@ -728,405 +755,280 @@
     loadScript('https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js', 6000)
       .catch(function() { return loadScript('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js', 6000); })
       .then(function() { state.threeLoading = false; init3D(); })
-      .catch(function() {
-        state.threeLoading = false;
-        showToast('3D 引擎載入失敗，已自動切換 2D 畫廊');
-        switchMode('2d');
-      });
+      .catch(function() { state.threeLoading = false; toast('已切換至 2D 畫廊'); switchMode('2d'); });
   }
 
-  /* ==================== 程序化高解析 Albedo + Bump 材質 ==================== */
-  function makePlasterMaps(hex, isBump) {
-    var c = document.createElement('canvas'); c.width = 512; c.height = 512;
-    var ctx = c.getContext('2d');
-    ctx.fillStyle = isBump ? '#808080' : hex;
-    ctx.fillRect(0, 0, 512, 512);
-    for (var i = 0; i < 160; i++) {
-      var x = (i * 97) % 512, y = (i * 149) % 512;
-      var rx = 28 + (i % 7) * 18, ry = 14 + (i % 5) * 9;
-      ctx.fillStyle = isBump
-        ? (i % 2 ? 'rgba(255,255,255,0.14)' : 'rgba(0,0,0,0.14)')
-        : (i % 2 ? 'rgba(255,255,255,0.032)' : 'rgba(0,0,0,0.048)');
-      ctx.beginPath(); ctx.ellipse(x, y, rx, ry, (i % 6) * 0.5, 0, Math.PI * 2); ctx.fill();
-    }
-    var t = new THREE.CanvasTexture(c);
-    t.wrapS = t.wrapT = THREE.RepeatWrapping;
-    t.repeat.set(3.5, 1.4);
-    return t;
-  }
+  /* ==================== 3D 雙進式空間建置 ==================== */
+  var renderer, scene, camera, camTarget, waypoints = [];
+  var wallMat, floorMat, trimMat, ceilMat, benchGroup, floorMesh, artMeshes = [];
+  var zenGroup, archGroup, zenCeilGroup, archCeilGroup;
+  var yaw = 0, pitch = 0.015, targetYaw = 0, targetPitch = 0.015, isMove = false;
+  var isDragging = false, moved = false, lx = 0, ly = 0;
 
-  function makeWoodMaps(hex, lineHex, isBump) {
-    var c = document.createElement('canvas'); c.width = 512; c.height = 512;
-    var ctx = c.getContext('2d');
-    ctx.fillStyle = isBump ? '#808080' : hex;
-    ctx.fillRect(0, 0, 512, 512);
-    var rows = 8, rh = 512 / rows;
-    for (var r = 0; r < rows; r++) {
-      var off = (r % 2) * 128;
-      for (var k = -1; k < 3; k++) {
-        var px = k * 256 + off;
-        if (!isBump) {
-          ctx.fillStyle = ((r + k) % 2) ? 'rgba(255,255,255,0.025)' : 'rgba(0,0,0,0.05)';
-          ctx.fillRect(px, r * rh, 256, rh);
-        }
-        ctx.strokeStyle = isBump ? 'rgba(0,0,0,0.45)' : lineHex;
-        ctx.lineWidth = 2; ctx.strokeRect(px, r * rh, 256, rh);
-        // 木紋細絲
-        ctx.strokeStyle = isBump ? 'rgba(255,255,255,0.08)' : 'rgba(255,220,180,0.03)';
-        ctx.lineWidth = 1;
-        for (var s = 1; s < 4; s++) {
-          ctx.beginPath(); ctx.moveTo(px, r * rh + s * (rh / 4));
-          ctx.lineTo(px + 256, r * rh + s * (rh / 4) + ((s % 2) ? 2 : -2)); ctx.stroke();
-        }
-      }
-    }
-    var t = new THREE.CanvasTexture(c);
-    t.wrapS = t.wrapT = THREE.RepeatWrapping;
-    t.repeat.set(5, 4);
-    return t;
+  function calcFov() {
+    return (window.innerWidth / window.innerHeight < 0.85) ? 64 : 52;
   }
-
-  function makeRadialTex(innerColor, midColor, centerYRatio) {
-    var c = document.createElement('canvas'); c.width = 256; c.height = 256;
-    var ctx = c.getContext('2d');
-    var g = ctx.createRadialGradient(128, 256 * (centerYRatio || 0.44), 6, 128, 128, 126);
-    g.addColorStop(0, innerColor);
-    g.addColorStop(0.45, midColor);
-    g.addColorStop(1, 'rgba(0,0,0,0)');
-    ctx.fillStyle = g; ctx.fillRect(0, 0, 256, 256);
-    return new THREE.CanvasTexture(c);
-  }
-
-  function makePlaqueTex(a) {
-    var c = document.createElement('canvas'); c.width = 512; c.height = 152;
-    var ctx = c.getContext('2d');
-    var g = ctx.createLinearGradient(0, 0, 512, 152);
-    g.addColorStop(0, '#c8a665'); g.addColorStop(0.5, '#e2c891'); g.addColorStop(1, '#a98546');
-    ctx.fillStyle = g; ctx.fillRect(0, 0, 512, 152);
-    ctx.fillStyle = '#141519'; ctx.fillRect(6, 6, 500, 140);
-    ctx.strokeStyle = 'rgba(210,178,116,0.55)'; ctx.lineWidth = 2; ctx.strokeRect(14, 14, 484, 124);
-    ctx.fillStyle = '#ebd29b'; ctx.font = '600 32px "Noto Serif TC", serif';
-    ctx.fillText(pad2(a.id), 32, 64);
-    ctx.fillStyle = '#f3eee5'; ctx.font = '500 30px "Noto Serif TC", serif';
-    ctx.fillText(a.title.slice(0, 13), 90, 64);
-    ctx.fillStyle = '#c5b89e'; ctx.font = '400 22px "Noto Sans TC", sans-serif';
-    ctx.fillText(a.sub.slice(0, 20), 32, 108);
-    return new THREE.CanvasTexture(c);
-  }
-
-  /* ==================== Three.js 3D 立體建築初始化 ==================== */
-  var renderer, scene, camera, camTarget;
-  var wallMat, floorMat, ceilMat, cofferMat, beamMat;
-  var wallLights = [], haloMats = [], floorSpotMats = [], artMeshes = [];
-  var benchGroup, dustPoints, floorMesh, rippleRing;
-  var yaw = 0, pitch = 0.03, targetYaw = 0, targetPitch = 0.03, isMove = false;
-  var rippleLife = 0;
 
   function init3D() {
     var wrap = document.getElementById('canvas-wrap');
     try {
-      var th = THEMES[state.themeIdx];
       scene = new THREE.Scene();
-      scene.background = new THREE.Color(th.fog);
-      scene.fog = new THREE.Fog(th.fog, 16, 40);
+      scene.background = new THREE.Color('#eceae5');
+      scene.fog = new THREE.FogExp2('#eceae5', 0.008);
 
-      camera = new THREE.PerspectiveCamera(52, window.innerWidth / window.innerHeight, 0.3, 85);
-      camera.position.set(0, 1.72, 6.2);
-      camTarget = new THREE.Vector3(0, 1.72, 6.2);
+      camera = new THREE.PerspectiveCamera(calcFov(), window.innerWidth / window.innerHeight, 0.25, 80);
+      camera.position.set(0, 1.65, 8.2);
+      camTarget = new THREE.Vector3(0, 1.65, 8.2);
 
-      var isMobile = window.innerWidth < 768;
       renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, isMobile ? 1.5 : 2));
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, window.innerWidth < 768 ? 1.5 : 2));
       renderer.setSize(window.innerWidth, window.innerHeight);
       renderer.outputEncoding = THREE.sRGBEncoding;
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
-      renderer.toneMappingExposure = 1.12;
+      renderer.toneMappingExposure = 1.02;
       wrap.innerHTML = ''; wrap.appendChild(renderer.domElement);
 
       renderer.domElement.addEventListener('webglcontextlost', function(e) {
-        e.preventDefault();
-        showToast('WebGL 暫時中斷，已自動切換 2D 畫廊');
-        switchMode('2d');
+        e.preventDefault(); toast('WebGL 中斷，已自動切換 2D 畫廊'); switchMode('2d');
       });
 
-      /* ----- 手機安全但戲劇感十足的燈光系統（無 14 盞硬體 SpotLight） ----- */
-      scene.add(new THREE.HemisphereLight(0xfff1dc, 0x1a1510, 0.85));
-      scene.add(new THREE.AmbientLight(0xffffff, 0.24));
-
-      // 斜向暖色主光（強化 9cm 畫板側面、壁柱與橫樑明暗面）
-      var keyLight = new THREE.DirectionalLight(0xffd7a0, 0.92);
-      keyLight.position.set(9, 10, 7); scene.add(keyLight);
-      // 對角冷灰藍補光（勾勒圓盤邊緣與古銅高光）
-      var fillLight = new THREE.DirectionalLight(0x9fb8d4, 0.48);
-      fillLight.position.set(-9, 8, -7); scene.add(fillLight);
-
-      // 4 盞牆面分組暖色 PointLight（適中衰減照亮地板反光與金屬光澤）
-      wallLights = [];
-      [[0, 3.6, -5.8], [7.8, 3.6, 0], [0, 3.6, 5.8], [-7.8, 3.6, 0]].forEach(function(p) {
-        var pl = new THREE.PointLight(th.wallLight, 0.72, 16, 1.6);
-        pl.position.set(p[0], p[1], p[2]);
-        scene.add(pl);
-        wallLights.push(pl);
-      });
+      /* ----- 極致柔和均勻光線（零 SpotLight / ShadowMap） ----- */
+      scene.add(new THREE.HemisphereLight(0xfaf8f5, 0xcbc5bc, 0.92));
+      scene.add(new THREE.AmbientLight(0xffffff, 0.42));
+      var d1 = new THREE.DirectionalLight(0xfdfbf7, 0.44); d1.position.set(6, 12, 8); scene.add(d1);
+      var d2 = new THREE.DirectionalLight(0xf3f5f8, 0.28); d2.position.set(-7, 9, -6); scene.add(d2);
 
       /* ----- 共用材質 ----- */
-      wallMat = new THREE.MeshStandardMaterial({
-        map: makePlasterMaps(th.wall, false),
-        bumpMap: makePlasterMaps(th.wall, true), bumpScale: 0.03,
-        roughness: 0.86, metalness: 0.05
-      });
-      floorMat = new THREE.MeshStandardMaterial({
-        map: makeWoodMaps(th.floor, th.floorLine, false),
-        bumpMap: makeWoodMaps(th.floor, th.floorLine, true), bumpScale: 0.018,
-        roughness: 0.44, metalness: 0.08
-      });
-      ceilMat = new THREE.MeshStandardMaterial({ color: th.ceil, roughness: 0.94 });
-      cofferMat = new THREE.MeshStandardMaterial({ color: th.coffer, roughness: 0.9 });
-      beamMat = new THREE.MeshStandardMaterial({ color: th.beam, roughness: 0.82, metalness: 0.08 });
-      var brassMat = new THREE.MeshStandardMaterial({ color: 0xc8a464, roughness: 0.28, metalness: 0.88 });
-      var bronzeMat = new THREE.MeshStandardMaterial({ color: 0x26201a, roughness: 0.45, metalness: 0.75 });
-      var obsidianMat = new THREE.MeshStandardMaterial({ color: 0x111214, roughness: 0.65, metalness: 0.15 });
-      var ledMat = new THREE.MeshStandardMaterial({ color: 0xffdfa2, emissive: 0xf0be74, emissiveIntensity: 1.5, roughness: 0.3 });
-      var skylightMat = new THREE.MeshStandardMaterial({ color: 0xfff3dc, emissive: 0xe6cfa4, emissiveIntensity: 0.38, roughness: 0.9 });
+      wallMat = new THREE.MeshStandardMaterial({ map: makeWallTex('#eceae5', 0.16), roughness: 0.93, metalness: 0.0 });
+      floorMat = new THREE.MeshStandardMaterial({ map: makeFloorTex(false), roughness: 0.85, metalness: 0.02 });
+      trimMat = new THREE.MeshStandardMaterial({ color: 0x5d4838, roughness: 0.62, metalness: 0.04 });
+      ceilMat = new THREE.MeshStandardMaterial({ color: 0xe7e4de, roughness: 0.95 });
+      var aoStripMat = new THREE.MeshBasicMaterial({ map: makeAoStripTex(), transparent: true, depthWrite: false });
+      var washiMat = new THREE.MeshBasicMaterial({ color: 0xf3f1ec });
+      var archTrimMat = new THREE.MeshStandardMaterial({ color: 0xe6e2db, roughness: 0.88 });
 
-      /* ----- 地板 + 極細古銅嵌線（中央完全淨空） ----- */
-      floorMesh = new THREE.Mesh(new THREE.PlaneGeometry(ROOM_W, ROOM_D), floorMat);
-      floorMesh.rotation.x = -Math.PI / 2; scene.add(floorMesh);
+      /* ----- 單一連續地板 ----- */
+      floorMesh = new THREE.Mesh(new THREE.PlaneGeometry(W, LEN), floorMat);
+      floorMesh.rotation.x = -Math.PI / 2;
+      floorMesh.position.set(0, 0, (Z_N + Z_S) / 2);
+      scene.add(floorMesh);
 
-      var inlayPts = [
-        new THREE.Vector3(-4.2, 0.002, -3.2), new THREE.Vector3(4.2, 0.002, -3.2),
-        new THREE.Vector3(4.2, 0.002, 3.2), new THREE.Vector3(-4.2, 0.002, 3.2),
-        new THREE.Vector3(-4.2, 0.002, -3.2)
-      ];
-      scene.add(new THREE.Line(
-        new THREE.BufferGeometry().setFromPoints(inlayPts),
-        new THREE.LineBasicMaterial({ color: 0xd2b274, transparent: true, opacity: 0.38 })
-      ));
+      /* ----- 四面外牆 + 纖細踢腳板 (0.11m) + AO 接觸陰影條 ----- */
+      function addOuterWall(len, x, z, ry) {
+        var g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = ry;
+        var w = new THREE.Mesh(new THREE.PlaneGeometry(len, ROOM_H), wallMat);
+        w.position.set(0, ROOM_H / 2, 0); g.add(w);
+        var sk = new THREE.Mesh(new THREE.BoxGeometry(len, 0.11, 0.03), trimMat);
+        sk.position.set(0, 0.055, 0.015); g.add(sk);
+        var ao = new THREE.Mesh(new THREE.PlaneGeometry(len, 0.56), aoStripMat);
+        ao.rotation.x = -Math.PI / 2; ao.position.set(0, 0.003, 0.29); g.add(ao);
+        scene.add(g);
+      }
+      addOuterWall(W,   0,       Z_N, 0);
+      addOuterWall(W,   0,       Z_S, Math.PI);
+      addOuterWall(LEN, -HALF_W, (Z_N + Z_S) / 2, Math.PI / 2);
+      addOuterWall(LEN, HALF_W,  (Z_N + Z_S) / 2, -Math.PI / 2);
 
-      // 點擊地面擴散圓環指示
-      rippleRing = new THREE.Mesh(
-        new THREE.RingGeometry(0.18, 0.26, 32),
-        new THREE.MeshBasicMaterial({ color: 0xd2b274, transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false })
+      // 南入口牆展覽主標（轉身 180° 可見）
+      var southSign = new THREE.Mesh(
+        new THREE.PlaneGeometry(3.8, 1.42),
+        new THREE.MeshBasicMaterial({ map: makeSouthTitleTex() })
       );
-      rippleRing.rotation.x = -Math.PI / 2; rippleRing.position.y = 0.005;
-      scene.add(rippleRing);
+      southSign.position.set(0, 2.15, Z_S - 0.04);
+      southSign.rotation.y = Math.PI;
+      scene.add(southSign);
 
-      // 兩座極簡煙燻胡桃木低矮長椅 (高 0.34m，預設隱藏)
-      benchGroup = new THREE.Group();
-      benchGroup.visible = state.benchesOn;
-      var benchMat = new THREE.MeshStandardMaterial({ color: 0x332419, roughness: 0.48, metalness: 0.08 });
-      [-2.1, 2.1].forEach(function(bz) {
-        var bTop = new THREE.Mesh(new THREE.BoxGeometry(2.6, 0.12, 0.62), benchMat);
-        bTop.position.set(0, 0.28, bz); benchGroup.add(bTop);
-        [-1.05, 1.05].forEach(function(lx) {
-          var leg = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.22, 0.50), bronzeMat);
-          leg.position.set(lx, 0.11, bz); benchGroup.add(leg);
-        });
+      /* ----- 隔間牆 A：月洞門禪意廳 (單一連續外框 THREE.Shape，絕無負 Y hole) ----- */
+      zenGroup = new THREE.Group();
+      var R_MOON = 2.32, CY_MOON = 1.82;
+      var dxM = Math.sqrt(R_MOON * R_MOON - CY_MOON * CY_MOON);
+      var aLeft = Math.PI + Math.asin(CY_MOON / R_MOON);
+      var aRight = -Math.asin(CY_MOON / R_MOON);
+      var mShape = new THREE.Shape();
+      mShape.moveTo(-HALF_W, 0);
+      mShape.lineTo(-dxM, 0);
+      mShape.absarc(0, CY_MOON, R_MOON, aLeft, aRight, true);
+      mShape.lineTo(HALF_W, 0);
+      mShape.lineTo(HALF_W, ROOM_H);
+      mShape.lineTo(-HALF_W, ROOM_H);
+      mShape.closePath();
+      var mGeo = new THREE.ExtrudeGeometry(mShape, { depth: PART_T, bevelEnabled: false, curveSegments: 64 });
+      normalizeExtrudeUV(mGeo, -HALF_W, HALF_W, 0, ROOM_H);
+      var mWall = new THREE.Mesh(mGeo, wallMat);
+      mWall.position.set(0, 0, PART_Z - PART_T / 2); zenGroup.add(mWall);
+
+      // 纖細胡桃木月洞門滾邊 (0.065m)
+      var arcSpan = (aLeft - aRight);
+      var mRing = new THREE.Mesh(new THREE.TorusGeometry(R_MOON, 0.065, 14, 72, Math.PI + 2 * Math.asin(CY_MOON / R_MOON)), trimMat);
+      mRing.rotation.z = -Math.asin(CY_MOON / R_MOON);
+      mRing.position.set(0, CY_MOON, PART_Z + PART_T / 2); zenGroup.add(mRing);
+      var mRingB = mRing.clone(); mRingB.position.z = PART_Z - PART_T / 2; zenGroup.add(mRingB);
+
+      // 兩側對稱透光和紙格柵窗 (x = ±5.85, 寬 2.4m, y = 0.65..3.95)
+      [-5.85, 5.85].forEach(function(wx) {
+        var pan = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 3.3), washiMat);
+        pan.position.set(wx, 2.30, PART_Z + PART_T / 2 + 0.008); zenGroup.add(pan);
+        var panB = pan.clone(); panB.rotation.y = Math.PI; panB.position.z = PART_Z - PART_T / 2 - 0.008; zenGroup.add(panB);
+        // 極細胡桃木窗 mullions (0.028m)
+        for (var s = -4; s <= 4; s++) {
+          var vBar = new THREE.Mesh(new THREE.BoxGeometry(0.028, 3.3, PART_T + 0.04), trimMat);
+          vBar.position.set(wx + s * 0.30, 2.30, PART_Z); zenGroup.add(vBar);
+        }
+        for (var h = 0; h <= 4; h++) {
+          var hBar = new THREE.Mesh(new THREE.BoxGeometry(2.44, 0.032, PART_T + 0.04), trimMat);
+          hBar.position.set(wx, 0.65 + h * 0.825, PART_Z); zenGroup.add(hBar);
+        }
       });
+      var zAo1 = new THREE.Mesh(new THREE.PlaneGeometry(W, 0.6), aoStripMat);
+      zAo1.rotation.x = -Math.PI / 2; zAo1.position.set(0, 0.003, PART_Z + PART_T / 2 + 0.3); zenGroup.add(zAo1);
+      var zAo2 = zAo1.clone(); zAo2.rotation.z = Math.PI; zAo2.position.z = PART_Z - PART_T / 2 - 0.3; zenGroup.add(zAo2);
+      scene.add(zenGroup);
+
+      /* ----- 隔間牆 B：採光拱廊白盒廳 (半圓拱門寬 3.40m / 墩高 2.40m / 半徑 1.70m) ----- */
+      archGroup = new THREE.Group(); archGroup.visible = false;
+      var aShape = new THREE.Shape();
+      aShape.moveTo(-HALF_W, 0);
+      aShape.lineTo(-1.70, 0);
+      aShape.lineTo(-1.70, 2.40);
+      aShape.absarc(0, 2.40, 1.70, Math.PI, 0, true);
+      aShape.lineTo(1.70, 0);
+      aShape.lineTo(HALF_W, 0);
+      aShape.lineTo(HALF_W, ROOM_H);
+      aShape.lineTo(-HALF_W, ROOM_H);
+      aShape.closePath();
+      var aGeo = new THREE.ExtrudeGeometry(aShape, { depth: PART_T, bevelEnabled: false, curveSegments: 48 });
+      normalizeExtrudeUV(aGeo, -HALF_W, HALF_W, 0, ROOM_H);
+      var aWall = new THREE.Mesh(aGeo, wallMat);
+      aWall.position.set(0, 0, PART_Z - PART_T / 2); archGroup.add(aWall);
+      var archRim = new THREE.Mesh(new THREE.TorusGeometry(1.70, 0.06, 12, 48, Math.PI), archTrimMat);
+      archRim.position.set(0, 2.40, PART_Z + PART_T / 2 + 0.01); archGroup.add(archRim);
+      var archRimB = archRim.clone(); archRimB.position.z = PART_Z - PART_T / 2 - 0.01; archGroup.add(archRimB);
+      [-1.92, 1.92].forEach(function(px) {
+        var pil = new THREE.Mesh(new THREE.BoxGeometry(0.28, 2.44, PART_T + 0.06), archTrimMat);
+        pil.position.set(px, 1.22, PART_Z); archGroup.add(pil);
+      });
+      // 簡潔頂部線腳
+      var corn = new THREE.Mesh(new THREE.BoxGeometry(W, 0.12, PART_T + 0.08), archTrimMat);
+      corn.position.set(0, ROOM_H - 0.06, PART_Z); archGroup.add(corn);
+      scene.add(archGroup);
+
+      /* ----- 天花 A：霧白 #e7e4de + 纖細胡桃木格樑 (0.08m) ----- */
+      zenCeilGroup = new THREE.Group();
+      var cZen = new THREE.Mesh(new THREE.PlaneGeometry(W, LEN), ceilMat);
+      cZen.rotation.x = Math.PI / 2; cZen.position.set(0, ROOM_H, (Z_N + Z_S) / 2); zenCeilGroup.add(cZen);
+      for (var bz = -5.2; bz <= 7.8; bz += 3.25) {
+        var bm = new THREE.Mesh(new THREE.BoxGeometry(W, 0.12, 0.08), trimMat);
+        bm.position.set(0, ROOM_H - 0.06, bz); zenCeilGroup.add(bm);
+      }
+      [-3.8, 0, 3.8].forEach(function(bx) {
+        var bm = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.12, LEN), trimMat);
+        bm.position.set(bx, ROOM_H - 0.06, (Z_N + Z_S) / 2); zenCeilGroup.add(bm);
+      });
+      scene.add(zenCeilGroup);
+
+      /* ----- 天花 B：明亮發光採光天窗井 (#faf9f6 + #8f8478 纖細格子樑) ----- */
+      archCeilGroup = new THREE.Group(); archCeilGroup.visible = false;
+      var skyMat = new THREE.MeshBasicMaterial({ color: 0xfaf9f6 });
+      var cArch = new THREE.Mesh(new THREE.PlaneGeometry(W, LEN), skyMat);
+      cArch.rotation.x = Math.PI / 2; cArch.position.set(0, ROOM_H, (Z_N + Z_S) / 2); archCeilGroup.add(cArch);
+      var mulMat = new THREE.MeshStandardMaterial({ color: 0x8f8478, roughness: 0.72 });
+      for (var mx = -6; mx <= 6; mx += 3) {
+        var m1 = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.10, LEN), mulMat);
+        m1.position.set(mx, ROOM_H - 0.05, (Z_N + Z_S) / 2); archCeilGroup.add(m1);
+      }
+      for (var mz = -5; mz <= 8; mz += 2.6) {
+        var m2 = new THREE.Mesh(new THREE.BoxGeometry(W, 0.10, 0.06), mulMat);
+        m2.position.set(0, ROOM_H - 0.05, mz); archCeilGroup.add(m2);
+      }
+      scene.add(archCeilGroup);
+
+      /* ----- 尺度矮長凳：內廳正中 (0, 0, -2.5), 寬 2.2m 深 0.58m 高 0.42m ----- */
+      benchGroup = new THREE.Group();
+      var linenMat = new THREE.MeshStandardMaterial({ color: 0xcbc4ba, roughness: 0.94 });
+      var seat = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.08, 0.58), linenMat);
+      seat.position.set(0, 0.38, -2.5); benchGroup.add(seat);
+      var apron = new THREE.Mesh(new THREE.BoxGeometry(2.12, 0.05, 0.52), trimMat);
+      apron.position.set(0, 0.315, -2.5); benchGroup.add(apron);
+      [-0.86, 0.86].forEach(function(lx) {
+        var leg = new THREE.Mesh(new THREE.BoxGeometry(0.07, 0.31, 0.46), trimMat);
+        leg.position.set(lx, 0.155, -2.5); benchGroup.add(leg);
+      });
+      var bSh = new THREE.Mesh(
+        new THREE.PlaneGeometry(2.65, 0.96),
+        new THREE.MeshBasicMaterial({ map: makeArtShadowTex(false), transparent: true, depthWrite: false })
+      );
+      bSh.rotation.x = -Math.PI / 2; bSh.position.set(0, 0.004, -2.5); benchGroup.add(bSh);
       scene.add(benchGroup);
 
-      /* ----- 深格柵建築天花板 (Coffered Ceiling, y = 5.44..5.8m) ----- */
-      var ceilTop = new THREE.Mesh(new THREE.PlaneGeometry(ROOM_W, ROOM_D), ceilMat);
-      ceilTop.rotation.x = Math.PI / 2; ceilTop.position.y = ROOM_H; scene.add(ceilTop);
-
-      // 縱橫交錯結構橫樑（突出 0.36m）
-      [-11, -5.5, 0, 5.5, 11].forEach(function(bx) {
-        var beam = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.36, ROOM_D), beamMat);
-        beam.position.set(bx, ROOM_H - 0.18, 0); scene.add(beam);
-      });
-      [-9, -4.5, 0, 4.5, 9].forEach(function(bz) {
-        var beam = new THREE.Mesh(new THREE.BoxGeometry(ROOM_W, 0.36, 0.36), beamMat);
-        beam.position.set(0, ROOM_H - 0.18, bz); scene.add(beam);
-      });
-      // 內凹柔光採光井面板
-      [-2.75, 2.75].forEach(function(sx) {
-        [-2.25, 2.25].forEach(function(sz) {
-          var well = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 3.4), skylightMat);
-          well.rotation.x = Math.PI / 2; well.position.set(sx, ROOM_H - 0.03, sz);
-          scene.add(well);
-        });
-      });
-
-      /* ----- 四面牆體 + 護牆踢腳 LED + 深層天花收邊簷口 ----- */
-      function buildWallShell(len, x, z, ry, pilasterPositions) {
-        var wg = new THREE.Group();
-        wg.position.set(x, 0, z); wg.rotation.y = ry;
-
-        // 主牆面
-        var wall = new THREE.Mesh(new THREE.PlaneGeometry(len, ROOM_H), wallMat);
-        wall.position.set(0, ROOM_H / 2, 0); wg.add(wall);
-
-        // 下方 0.48m 高、突出 0.10m 的低矮護牆踢腳
-        var dado = new THREE.Mesh(new THREE.BoxGeometry(len, 0.48, 0.10), wallMat);
-        dado.position.set(0, 0.24, 0.05); wg.add(dado);
-        // 暗古銅壓條
-        var cap = new THREE.Mesh(new THREE.BoxGeometry(len, 0.035, 0.115), bronzeMat);
-        cap.position.set(0, 0.49, 0.055); wg.add(cap);
-        // 極細暖色洗地 LED 燈帶
-        var ledFloor = new THREE.Mesh(new THREE.BoxGeometry(len - 0.4, 0.02, 0.02), ledMat);
-        ledFloor.position.set(0, 0.46, 0.105); wg.add(ledFloor);
-
-        // 上方 y = 4.65..5.8m、突出 0.38m 的深層天花收邊簷口 (Cornice soffit)
-        var cornice = new THREE.Mesh(new THREE.BoxGeometry(len, 1.15, 0.38), beamMat);
-        cornice.position.set(0, 5.225, 0.19); wg.add(cornice);
-        // 簷口內側藏暖色洗牆 LED 燈帶
-        var ledTop = new THREE.Mesh(new THREE.BoxGeometry(len - 0.6, 0.025, 0.03), ledMat);
-        ledTop.position.set(0, 4.65, 0.28); wg.add(ledTop);
-
-        // 相鄰兩幅畫正中央突出 0.26m 的立體結構壁柱 (Pilasters)
-        pilasterPositions.forEach(function(px) {
-          var pil = new THREE.Mesh(new THREE.BoxGeometry(0.42, 4.18, 0.26), wallMat);
-          pil.position.set(px, 2.57, 0.13); wg.add(pil);
-          var pilTrim = new THREE.Mesh(new THREE.BoxGeometry(0.44, 0.03, 0.28), brassMat);
-          pilTrim.position.set(px, 0.50, 0.14); wg.add(pilTrim);
-        });
-
-        // 懸掛於高處 y = 4.95m 的拉絲古銅軌道燈架
-        var track = new THREE.Mesh(new THREE.BoxGeometry(len - 2.2, 0.06, 0.07), brassMat);
-        track.position.set(0, 4.95, 1.85); wg.add(track);
-
-        scene.add(wg);
-      }
-
-      buildWallShell(ROOM_W, 0, -ROOM_D / 2, 0, [-10.0, -5.0, 0, 5.0, 10.0]);
-      buildWallShell(ROOM_D, ROOM_W / 2, 0, -Math.PI / 2, [-8.1, -2.7, 2.7, 8.1]);
-      buildWallShell(ROOM_W, 0, ROOM_D / 2, Math.PI, [-10.0, -5.0, 0, 5.0, 10.0]);
-      buildWallShell(ROOM_D, -ROOM_W / 2, 0, Math.PI / 2, [-8.1, -2.7, 2.7, 8.1]);
-
-      /* ----- 14 件真實 3D 實體浮雕畫作 ----- */
-      var haloTex = makeRadialTex(th.halo, 'rgba(255, 200, 130, 0.12)', 0.42);
-      var shadowTex = makeRadialTex('rgba(0,0,0,0.58)', 'rgba(0,0,0,0.24)', 0.5);
-      var floorSpotTex = makeRadialTex(th.floorSpot, 'rgba(255,204,136,0.06)', 0.5);
-      haloMats = []; floorSpotMats = []; artMeshes = [];
+      /* ----- 13 件典藏作品（零假光暈、柔和擴散投影、側邊匹配 edgeColor） ----- */
+      var sqShadowTex = makeArtShadowTex(false);
+      var ciShadowTex = makeArtShadowTex(true);
+      artMeshes = [];
 
       ARTWORKS.forEach(function(a, i) {
         var ag = new THREE.Group();
-        ag.position.set(a.x, 0, a.z);
-        ag.rotation.y = a.rotY;
+        ag.position.set(a.pos[0], 0, a.pos[2]); ag.rotation.y = a.rotY;
 
-        // 1. z = 0.012: 柔和 3000K 牆面放射狀洗牆聚光暈
-        var hMat = new THREE.MeshBasicMaterial({ map: haloTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending });
-        var hPlane = new THREE.Mesh(new THREE.PlaneGeometry(ART_SIZE * 2.15, ART_SIZE * 2.35), hMat);
-        hPlane.position.set(0, ART_Y + 0.14, 0.012); hPlane.renderOrder = 1;
-        ag.add(hPlane); haloMats.push(hMat);
+        // 柔和擴散真實投影貼片 (z=0.008, 微向下偏 0.03m)
+        var sh = new THREE.Mesh(
+          new THREE.PlaneGeometry(a.size * 1.18, a.size * 1.18),
+          new THREE.MeshBasicMaterial({ map: a.shape === 'circle' ? ciShadowTex : sqShadowTex, transparent: true, depthWrite: false })
+        );
+        sh.position.set(0, a.pos[1] - 0.03, 0.008); ag.add(sh);
 
-        // 2. z = 0.022: 向下偏移的柔和懸掛牆面投射陰影
-        var shMat = new THREE.MeshBasicMaterial({ map: shadowTex, transparent: true, depthWrite: false });
-        var shPlane = new THREE.Mesh(new THREE.PlaneGeometry(ART_SIZE * 1.18, ART_SIZE * 1.18), shMat);
-        shPlane.position.set(0, ART_Y - 0.07, 0.022); shPlane.renderOrder = 2;
-        ag.add(shPlane);
-
-        // 3. z = 0.026..0.072: 0.78× 內縮啞光黑曜石懸浮背架
+        // 實體畫板側邊厚度 (0.048m, 顏色依每幅 edgeColor 匹配)
+        var edgeMat = new THREE.MeshStandardMaterial({ color: a.edgeColor, roughness: 0.86, metalness: 0.01 });
         if (a.shape === 'circle') {
-          var subCyl = new THREE.Mesh(new THREE.CylinderGeometry(0.96 * 0.78, 0.96 * 0.78, 0.046, 48), obsidianMat);
-          subCyl.rotation.x = Math.PI / 2; subCyl.position.set(0, ART_Y, 0.049); ag.add(subCyl);
+          var cyl = new THREE.Mesh(new THREE.CylinderGeometry(a.size / 2, a.size / 2, BOARD_THICK, 64), edgeMat);
+          cyl.rotation.x = Math.PI / 2; cyl.position.set(0, a.pos[1], 0.012 + BOARD_THICK / 2); ag.add(cyl);
         } else {
-          var subBox = new THREE.Mesh(new THREE.BoxGeometry(ART_SIZE * 0.78, ART_SIZE * 0.78, 0.046), obsidianMat);
-          subBox.position.set(0, ART_Y, 0.049); ag.add(subBox);
+          var box = new THREE.Mesh(new THREE.BoxGeometry(a.size, a.size, BOARD_THICK), edgeMat);
+          box.position.set(0, a.pos[1], 0.012 + BOARD_THICK / 2); ag.add(box);
         }
 
-        // 4. z = 0.072..0.162: 厚達 9.0 公分的 3D 實體畫板
-        var sideMat = new THREE.MeshStandardMaterial({
-          color: a.base, roughness: 0.78, metalness: 0.04,
-          bumpMap: makePlasterMaps(a.base, true), bumpScale: 0.02
-        });
-        if (a.shape === 'circle') {
-          var bodyCyl = new THREE.Mesh(new THREE.CylinderGeometry(0.96, 0.96, 0.09, 64), sideMat);
-          bodyCyl.rotation.x = Math.PI / 2; bodyCyl.position.set(0, ART_Y, 0.117); ag.add(bodyCyl);
-        } else {
-          var bodyBox = new THREE.Mesh(new THREE.BoxGeometry(ART_SIZE, ART_SIZE, 0.09), sideMat);
-          bodyBox.position.set(0, ART_Y, 0.117); ag.add(bodyBox);
-        }
-
-        // 5. z = 0.166: 正面獨立 PlaneGeometry / CircleGeometry（杜絕圓柱頂蓋 UV 扭曲與 Z-fighting）
+        // 正面圖面 (獨立 CircleGeometry / PlaneGeometry + polygonOffset 防閃爍)
         var t = new THREE.CanvasTexture(canvases[i]);
         t.minFilter = THREE.LinearFilter; t.magFilter = THREE.LinearFilter; t.anisotropy = 4;
         tex3d[i] = t;
-        var frontMat = new THREE.MeshStandardMaterial({
-          map: t, roughness: 0.62, metalness: 0.04,
+        var fMat = new THREE.MeshStandardMaterial({
+          map: t, roughness: 0.72, metalness: 0.01,
           transparent: (a.shape === 'circle'),
           polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1
         });
-        var frontGeo = (a.shape === 'circle')
-          ? new THREE.CircleGeometry(0.96, 64)
-          : new THREE.PlaneGeometry(ART_SIZE, ART_SIZE);
-        var frontMesh = new THREE.Mesh(frontGeo, frontMat);
-        frontMesh.position.set(0, ART_Y, 0.166);
-        frontMesh.renderOrder = 3;
-        frontMesh.userData = { idx: i };
-        ag.add(frontMesh);
-        artMeshes.push(frontMesh);
+        var fGeo = (a.shape === 'circle') ? new THREE.CircleGeometry(a.size / 2, 64) : new THREE.PlaneGeometry(a.size, a.size);
+        var fMesh = new THREE.Mesh(fGeo, fMat);
+        fMesh.position.set(0, a.pos[1], 0.064);
+        fMesh.userData = { idx: i }; ag.add(fMesh); artMeshes.push(fMesh);
 
-        // 6. 立體古銅黃銅銘牌 (y = ART_Y - 1.24m)
-        var py = ART_Y - 1.24;
-        var plaqueBase = new THREE.Mesh(new THREE.BoxGeometry(0.70, 0.22, 0.015), obsidianMat);
-        plaqueBase.position.set(0, py, 0.0325); ag.add(plaqueBase);
-        var plaquePlate = new THREE.Mesh(
-          new THREE.BoxGeometry(0.68, 0.20, 0.018),
-          [brassMat, brassMat, brassMat, brassMat, new THREE.MeshBasicMaterial({ map: makePlaqueTex(a) }), brassMat]
+        // 下方極簡霧白小銘牌 (位於畫緣下方 0.26m)
+        var plaque = new THREE.Mesh(
+          new THREE.PlaneGeometry(0.56, 0.122),
+          new THREE.MeshBasicMaterial({ map: makePlaqueTex(a) })
         );
-        plaquePlate.position.set(0, py, 0.049);
-        plaquePlate.userData = { idx: i };
-        ag.add(plaquePlate);
-        artMeshes.push(plaquePlate);
-
-        // 7. 軌道獨立 3D 圓柱形聚光燈頭（含微發光燈杯，精準對準畫作中心）
-        var fixture = new THREE.Group();
-        fixture.position.set(0, 4.90, 1.85);
-        var stem = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.09, 8), bronzeMat);
-        stem.position.set(0, 0.045, 0); fixture.add(stem);
-        var lampBody = new THREE.Group();
-        lampBody.lookAt(0, ART_Y - 4.90, 0.166 - 1.85);
-        var can = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.062, 0.22, 14), bronzeMat);
-        can.rotation.x = Math.PI / 2; lampBody.add(can);
-        var lens = new THREE.Mesh(new THREE.CircleGeometry(0.052, 14), ledMat);
-        lens.position.set(0, 0, 0.112); lampBody.add(lens);
-        fixture.add(lampBody);
-        ag.add(fixture);
-
-        // 8. 地面柔和 3000K 暖色聚光地面光斑貼花 (y = 0.003)
-        var fsMat = new THREE.MeshBasicMaterial({ map: floorSpotTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending });
-        var fsMesh = new THREE.Mesh(new THREE.PlaneGeometry(2.8, 2.2), fsMat);
-        fsMesh.rotation.x = -Math.PI / 2; fsMesh.position.set(0, 0.003, 1.55);
-        ag.add(fsMesh); floorSpotMats.push(fsMat);
+        plaque.position.set(0, a.pos[1] - a.size / 2 - 0.26, 0.014);
+        plaque.userData = { idx: i }; ag.add(plaque); artMeshes.push(plaque);
 
         scene.add(ag);
       });
 
-      /* ----- 極輕量暖金色浮塵微粒 (110 顆, y = 2.0..5.2m) ----- */
-      var pCount = 110, pPos = new Float32Array(pCount * 3);
-      for (var d = 0; d < pCount; d++) {
-        pPos[d * 3] = (Math.random() - 0.5) * 18;
-        pPos[d * 3 + 1] = 2.0 + Math.random() * 3.2;
-        pPos[d * 3 + 2] = (Math.random() - 0.5) * 14;
-      }
-      var pGeo = new THREE.BufferGeometry();
-      pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
-      dustPoints = new THREE.Points(pGeo, new THREE.PointsMaterial({
-        color: 0xf2cf8a, size: 0.055, transparent: true, opacity: 0.28, depthWrite: false, blending: THREE.AdditiveBlending
-      }));
-      dustPoints.visible = state.dustOn;
-      scene.add(dustPoints);
-
-      /* ----- 互動控制 ----- */
-      var ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
-      var isDown = false, moved = false, lx = 0, ly = 0, keys = {};
+      /* ----- 操控：單指拖曳環顧 / 點地面移動 / 點畫特寫 / 鍵盤漫步 ----- */
+      var ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), keys = {};
       var dom = renderer.domElement;
 
-      dom.addEventListener('pointerdown', function(e) { isDown = true; moved = false; lx = e.clientX; ly = e.clientY; });
+      dom.addEventListener('pointerdown', function(e) { isDragging = true; moved = false; lx = e.clientX; ly = e.clientY; });
       window.addEventListener('pointermove', function(e) {
-        if (!isDown || state.mode !== '3d') return;
+        if (!isDragging || state.mode !== '3d') return;
         var dx = e.clientX - lx, dy = e.clientY - ly;
         if (Math.abs(dx) + Math.abs(dy) > 2) {
-          moved = true; stopTour();
-          targetYaw -= dx * 0.0042;
-          targetPitch = Math.max(-0.42, Math.min(0.46, targetPitch - dy * 0.0032));
+          moved = true; stopTour(); waypoints = [];
+          targetYaw -= dx * 0.004;
+          targetPitch = Math.max(-0.35, Math.min(0.38, targetPitch - dy * 0.003));
         }
         lx = e.clientX; ly = e.clientY;
       });
       window.addEventListener('pointerup', function(e) {
-        if (!isDown || state.mode !== '3d') return;
-        isDown = false; if (moved) return;
+        if (!isDragging || state.mode !== '3d') return;
+        isDragging = false; if (moved) return;
         var r = dom.getBoundingClientRect();
         ndc.x = ((e.clientX - r.left) / r.width) * 2 - 1;
         ndc.y = -((e.clientY - r.top) / r.height) * 2 + 1;
@@ -1136,26 +1038,22 @@
           focusArtwork(hitArt[0].object.userData.idx, true);
           return;
         }
-        var hitFloor = ray.intersectObject(floorMesh);
-        if (hitFloor.length) {
+        var hitFl = ray.intersectObject(floorMesh, false);
+        if (hitFl.length) {
           stopTour();
-          var fx = Math.max(-9.2, Math.min(9.2, hitFloor[0].point.x));
-          var fz = Math.max(-7.2, Math.min(7.2, hitFloor[0].point.z));
-          camTarget.set(fx, 1.72, fz); isMove = true;
-          rippleRing.position.set(fx, 0.005, fz);
-          rippleRing.scale.set(0.6, 0.6, 1);
-          rippleLife = 1.0;
+          var pt = hitFl[0].point;
+          var fx = Math.max(-HALF_W + 0.9, Math.min(HALF_W - 0.9, pt.x));
+          var fz = Math.max(Z_N + 1.0, Math.min(Z_S - 1.0, pt.z));
+          planPath(fx, 1.65, fz);
         }
       });
 
       dom.addEventListener('wheel', function(e) {
         if (state.mode !== '3d') return;
-        e.preventDefault();
-        var step = e.deltaY * 0.008;
-        camTarget.x += Math.sin(yaw) * step;
-        camTarget.z += Math.cos(yaw) * step;
-        camTarget.x = Math.max(-9.2, Math.min(9.2, camTarget.x));
-        camTarget.z = Math.max(-7.2, Math.min(7.2, camTarget.z));
+        e.preventDefault(); stopTour();
+        var step = e.deltaY * 0.006;
+        camTarget.x = Math.max(-HALF_W + 0.9, Math.min(HALF_W - 0.9, camTarget.x + Math.sin(yaw) * step));
+        camTarget.z = Math.max(Z_N + 1.0, Math.min(Z_S - 1.0, camTarget.z + Math.cos(yaw) * step));
         isMove = true;
       }, { passive: false });
 
@@ -1163,15 +1061,15 @@
         keys[e.key.toLowerCase()] = true;
         if (e.key === 'Escape') {
           document.getElementById('modal').classList.add('hidden');
-          document.getElementById('detail-card').classList.add('hidden');
-          stopTour();
-          camTarget.set(0, 1.72, 6.2); targetYaw = 0; targetPitch = 0.03; isMove = true;
-        }
+          document.getElementById('info-card').classList.add('hidden');
+        } else if (e.key === 'ArrowRight') { focusArtwork(state.cur + 1, true); }
+        else if (e.key === 'ArrowLeft') { focusArtwork(state.cur - 1, true); }
       });
       window.addEventListener('keyup', function(e) { keys[e.key.toLowerCase()] = false; });
 
       window.addEventListener('resize', function() {
         if (!renderer || !camera) return;
+        camera.fov = calcFov();
         camera.aspect = window.innerWidth / window.innerHeight;
         camera.updateProjectionMatrix();
         renderer.setSize(window.innerWidth, window.innerHeight);
@@ -1183,368 +1081,264 @@
         requestAnimationFrame(animate);
         if (state.mode !== '3d') return;
         var dt = Math.min(clock.getDelta(), 0.05);
-        var sp = 4.4 * dt;
-        if (keys.w || keys.arrowup) { camTarget.x -= Math.sin(yaw) * sp; camTarget.z -= Math.cos(yaw) * sp; isMove = true; }
-        if (keys.s || keys.arrowdown) { camTarget.x += Math.sin(yaw) * sp; camTarget.z += Math.cos(yaw) * sp; isMove = true; }
-        if (keys.a || keys.arrowleft) { camTarget.x -= Math.cos(yaw) * sp; camTarget.z += Math.sin(yaw) * sp; isMove = true; }
-        if (keys.d || keys.arrowright) { camTarget.x += Math.cos(yaw) * sp; camTarget.z -= Math.sin(yaw) * sp; isMove = true; }
-        if (isMove) {
-          camTarget.x = Math.max(-9.2, Math.min(9.2, camTarget.x));
-          camTarget.z = Math.max(-7.2, Math.min(7.2, camTarget.z));
-          camera.position.lerp(camTarget, 0.085);
-          if (camera.position.distanceTo(camTarget) < 0.03) isMove = false;
-        }
-        yaw += (targetYaw - yaw) * 0.1;
-        pitch += (targetPitch - pitch) * 0.1;
-        camera.rotation.order = 'YXZ'; camera.rotation.y = yaw; camera.rotation.x = pitch;
+        var sp = 4.0 * dt;
+        if (keys.w || keys.arrowup) { stopTour(); camTarget.x -= Math.sin(yaw) * sp; camTarget.z -= Math.cos(yaw) * sp; isMove = true; }
+        if (keys.s || keys.arrowdown) { stopTour(); camTarget.x += Math.sin(yaw) * sp; camTarget.z += Math.cos(yaw) * sp; isMove = true; }
+        if (keys.a) { stopTour(); camTarget.x -= Math.cos(yaw) * sp; camTarget.z += Math.sin(yaw) * sp; isMove = true; }
+        if (keys.d) { stopTour(); camTarget.x += Math.cos(yaw) * sp; camTarget.z -= Math.sin(yaw) * sp; isMove = true; }
 
-        if (rippleLife > 0) {
-          rippleLife = Math.max(0, rippleLife - dt * 1.4);
-          var sc = 0.6 + (1 - rippleLife) * 2.4;
-          rippleRing.scale.set(sc, sc, 1);
-          rippleRing.material.opacity = rippleLife * 0.72;
+        if (waypoints.length) {
+          var wp = waypoints[0];
+          camera.position.lerp(wp, 0.085);
+          if (camera.position.distanceTo(wp) < 0.22) {
+            waypoints.shift();
+            if (!waypoints.length) isMove = true;
+          }
+        } else if (isMove) {
+          camera.position.lerp(camTarget, 0.085);
+          if (camera.position.distanceTo(camTarget) < 0.04) isMove = false;
         }
-        if (dustPoints && dustPoints.visible) {
-          dustPoints.rotation.y += dt * 0.012;
-        }
+        yaw += (targetYaw - yaw) * 0.10;
+        pitch += (targetPitch - pitch) * 0.10;
+        camera.rotation.order = 'YXZ'; camera.rotation.y = yaw; camera.rotation.x = pitch;
         renderer.render(scene, camera);
-        drawMinimap();
       })();
     } catch (err) {
-      showToast('此裝置不支援 WebGL 3D，已自動切換 2D 畫廊');
+      toast('此裝置不支援 WebGL，已切換 2D 畫廊');
       switchMode('2d');
     }
   }
 
-  /* ==================== 互動小地圖 ==================== */
-  function drawMinimap() {
-    var wrap = document.getElementById('minimap-wrap');
-    if (!wrap || wrap.classList.contains('hidden') || wrap.classList.contains('collapsed')) return;
-    var c = document.getElementById('minimap-canvas'); if (!c) return;
-    var ctx = c.getContext('2d'), w = c.width, h = c.height;
-    ctx.clearRect(0, 0, w, h);
-    ctx.fillStyle = '#111317'; ctx.fillRect(0, 0, w, h);
-    ctx.strokeStyle = 'rgba(210,178,116,0.48)'; ctx.lineWidth = 2; ctx.strokeRect(14, 14, w - 28, h - 28);
-    function mx(x) { return 14 + ((x + ROOM_W / 2) / ROOM_W) * (w - 28); }
-    function mz(z) { return 14 + ((z + ROOM_D / 2) / ROOM_D) * (h - 28); }
-
-    ARTWORKS.forEach(function(a, i) {
-      var px = mx(a.x), py = mz(a.z);
-      ctx.fillStyle = (i === state.cur) ? '#f0cf88' : (a.reserved ? 'rgba(210,178,116,0.35)' : '#c8a86a');
-      ctx.beginPath();
-      if (a.shape === 'circle') { ctx.arc(px, py, i === state.cur ? 7 : 5, 0, Math.PI * 2); ctx.fill(); }
-      else { var s = i === state.cur ? 12 : 9; ctx.fillRect(px - s / 2, py - s / 2, s, s); }
-    });
-
-    if (camera) {
-      var cx = mx(camera.position.x), cy = mz(camera.position.z);
-      ctx.fillStyle = 'rgba(255,255,255,0.16)';
-      ctx.beginPath(); ctx.moveTo(cx, cy);
-      ctx.arc(cx, cy, 26, -yaw - Math.PI / 2 - 0.45, -yaw - Math.PI / 2 + 0.45);
-      ctx.closePath(); ctx.fill();
-      ctx.fillStyle = '#ffffff';
-      ctx.beginPath(); ctx.arc(cx, cy, 5, 0, Math.PI * 2); ctx.fill();
+  /* ==================== 智慧穿門路徑 (前廳 z>2.6 ⇄ 內廳 z<2.6 必經 (0,1.65,2.6)) ==================== */
+  function planPath(tx, ty, tz) {
+    var curFront = camera.position.z > PART_Z;
+    var dstFront = tz > PART_Z;
+    if (curFront !== dstFront) {
+      waypoints = [new THREE.Vector3(0, 1.65, PART_Z)];
+    } else {
+      waypoints = [];
     }
-  }
-
-  document.getElementById('minimap-canvas').addEventListener('click', function(e) {
-    var r = this.getBoundingClientRect();
-    var px = (e.clientX - r.left) * (this.width / r.width);
-    var py = (e.clientY - r.top) * (this.height / r.height);
-    var best = -1, bestD = 26;
-    ARTWORKS.forEach(function(a, i) {
-      var ax = 14 + ((a.x + ROOM_W / 2) / ROOM_W) * (284);
-      var ay = 14 + ((a.z + ROOM_D / 2) / ROOM_D) * (228);
-      var d = Math.hypot(px - ax, py - ay);
-      if (d < bestD) { bestD = d; best = i; }
-    });
-    if (best >= 0) focusArtwork(best, true);
-  });
-
-  /* ==================== 導覽與 UI 控制 ==================== */
-  function focusArtwork(i, showCard) {
-    state.cur = (i + ARTWORKS.length) % ARTWORKS.length;
-    var a = ARTWORKS[state.cur];
-    syncTuneUI(); renderCatalog();
-    if (showCard) openDetailCard(state.cur);
-    if (!state.threeReady || !camTarget) return;
-    var nx = 0, nz = 0;
-    if (a.wall === 'N') nz = 1;
-    else if (a.wall === 'E') nx = -1;
-    else if (a.wall === 'S') nz = -1;
-    else nx = 1;
-    var cx = a.x + nx * 3.6, cz = a.z + nz * 3.6;
-    camTarget.set(cx, 2.02, cz);
-    targetYaw = Math.atan2(-(a.x - cx), -(a.z - cz));
-    targetPitch = 0.09;
+    camTarget.set(tx, ty, tz);
     isMove = true;
   }
 
-  function openDetailCard(i) {
+  function focusArtwork(i, showCard) {
     state.cur = (i + ARTWORKS.length) % ARTWORKS.length;
     var a = ARTWORKS[state.cur];
-    document.getElementById('dc-num').textContent = pad2(a.id) + ' / 14';
-    document.getElementById('dc-title').textContent = a.title;
-    document.getElementById('dc-sub').textContent = (a.shape === 'circle' ? '圓形浮雕圓盤' : '方形浮雕畫板') + ' ｜ ' + a.sub;
-    document.getElementById('dc-note').textContent = a.note;
-    document.getElementById('dc-fav').textContent = favs[a.id] ? '♥ 已收藏' : '♡ 收藏';
-    document.getElementById('detail-card').classList.remove('hidden');
+    state.closeup = true;
+    syncTourBtn();
+    syncTuneUI(); renderCatalog();
+    if (showCard) {
+      document.getElementById('ic-num').textContent = pad2(a.id) + ' / 13';
+      document.getElementById('ic-title').textContent = a.title;
+      document.getElementById('ic-sub').textContent = a.subtitle;
+      document.getElementById('info-card').classList.remove('hidden');
+    }
+    if (!state.threeReady || !camTarget) return;
+    // 直向手機自動微拉遠確保整幅不切邊
+    var dist = (window.innerWidth / window.innerHeight < 0.85) ? 3.55 : 2.85;
+    var tx = a.pos[0] + a.nx * dist;
+    var tz = a.pos[2] + a.nz * dist;
+    planPath(tx, a.pos[1], tz);
+    targetYaw = Math.atan2(-(a.pos[0] - tx), -(a.pos[2] - tz));
+    targetPitch = 0;
   }
 
+  function goEntry() {
+    stopTour(); state.closeup = false; syncTourBtn();
+    document.getElementById('info-card').classList.add('hidden');
+    if (state.threeReady) { planPath(0, 1.65, 8.2); targetYaw = 0; targetPitch = 0.015; }
+  }
+
+  /* ==================== 自動導覽 / 風格即時切換 ==================== */
+  function syncTourBtn() {
+    var btn = document.getElementById('bb-tour');
+    if (state.touring) { btn.textContent = '停止導覽'; btn.classList.add('active'); }
+    else if (state.closeup) { btn.textContent = '離開特寫'; btn.classList.remove('active'); }
+    else { btn.textContent = '自動導覽'; btn.classList.remove('active'); }
+  }
+  function stopTour() {
+    state.touring = false; clearInterval(tourTimer); tourTimer = null; syncTourBtn();
+  }
+
+  function applyStyle(st) {
+    state.style = st;
+    var isZen = (st === 'zen');
+    document.getElementById('tb-zen').classList.toggle('active', isZen);
+    document.getElementById('tb-arch').classList.toggle('active', !isZen);
+    document.getElementById('gallery-2d').classList.toggle('arch', !isZen);
+    if (!state.threeReady) return;
+    zenGroup.visible = isZen; zenCeilGroup.visible = isZen;
+    archGroup.visible = !isZen; archCeilGroup.visible = !isZen;
+    var bgHex = isZen ? '#eceae5' : '#efece7';
+    scene.background.set(bgHex); scene.fog.color.set(bgHex);
+    wallMat.map = makeWallTex(bgHex, isZen ? 0.16 : 0.13); wallMat.needsUpdate = true;
+    floorMat.map = makeFloorTex(!isZen); floorMat.needsUpdate = true;
+    trimMat.color.set(isZen ? 0x5d4838 : 0x8f8478);
+  }
+
+  /* ==================== 2D 畫廊 / 索引 / 微調 / 燈箱 ==================== */
   function render2D() {
-    var g = document.getElementById('grid-2d'); if (!g) return; g.innerHTML = '';
+    var g = document.getElementById('grid-2d'); g.innerHTML = '';
     ARTWORKS.forEach(function(a, i) {
-      var card = document.createElement('div'); card.className = 'card-2d';
-      card.innerHTML =
-        '<div class="halo"></div>' +
-        '<div class="art-box ' + (a.shape === 'circle' ? 'circle' : '') + '"><img alt="' + a.title + '" src="' + dataUrls[i] + '"></div>' +
-        '<div class="plaque"><div class="p-num">' + pad2(a.id) + ' / 14' + (a.shape === 'circle' ? '・圓相' : '・方幅') + '</div>' +
-        '<div class="p-title">' + a.title + '</div><div class="p-sub">' + a.sub.slice(0, 18) + '</div></div>';
-      card.onclick = function() { state.cur = i; openModal(i); };
-      g.appendChild(card);
+      var d = document.createElement('div'); d.className = 'card-2d';
+      d.innerHTML = '<div class="art-box ' + (a.shape === 'circle' ? 'circle' : '') + '"><img alt="' + a.title + '" src="' + dataUrls[i] + '"></div>' +
+        '<div class="plaque"><div class="p-num">' + pad2(a.id) + ' / 13</div><div class="p-title">' + a.title + '</div><div class="p-sub">' + a.subtitle + '</div></div>';
+      d.onclick = function() { state.cur = i; openModal(i); };
+      g.appendChild(d);
     });
   }
 
   function renderCatalog() {
-    var list = document.getElementById('catalog-list'); if (!list) return; list.innerHTML = '';
+    var l = document.getElementById('cat-list'); l.innerHTML = '';
     ARTWORKS.forEach(function(a, i) {
-      var el = document.createElement('div');
-      el.className = 'cat-item' + (i === state.cur ? ' current' : '');
-      el.innerHTML =
-        '<div class="cat-shape ' + (a.shape === 'circle' ? 'circle' : '') + '"></div>' +
-        '<div class="cat-num">' + pad2(a.id) + '</div>' +
-        '<div class="cat-info"><div class="t">' + a.title + '</div><div class="s">' + a.sub.slice(0, 16) + '</div></div>';
+      var el = document.createElement('div'); el.className = 'cat-item' + (i === state.cur ? ' current' : '');
+      var ok = !!imgs[i];
+      el.innerHTML = '<div class="cat-dot ' + (a.shape === 'circle' ? 'circle' : '') + '"></div>' +
+        '<span class="n">' + pad2(a.id) + '</span>' +
+        '<span class="t">' + a.title + '</span>' +
+        '<span class="st ' + (ok ? 'ok' : '') + '">' + (ok ? '實景' : '占位') + '</span>';
       el.onclick = function() {
-        document.getElementById('drawer-menu').classList.remove('open');
+        document.getElementById('drawer').classList.remove('open');
         if (state.mode === '3d') focusArtwork(i, true); else openModal(i);
       };
-      list.appendChild(el);
+      l.appendChild(el);
     });
   }
 
   function syncTuneUI() {
-    var a = ARTWORKS[state.cur], tn = tunes[state.cur] || defaultTune();
-    document.getElementById('tune-art-label').textContent = pad2(a.id) + ' ' + a.title.slice(0, 8);
-    document.getElementById('rng-scale').value = tn.scale; document.getElementById('val-scale').textContent = tn.scale + '%';
-    document.getElementById('rng-ox').value = tn.ox; document.getElementById('val-ox').textContent = tn.ox + '%';
-    document.getElementById('rng-oy').value = tn.oy; document.getElementById('val-oy').textContent = tn.oy + '%';
-    document.getElementById('rng-br').value = tn.br; document.getElementById('val-br').textContent = tn.br + '%';
-    document.getElementById('rng-ct').value = tn.ct; document.getElementById('val-ct').textContent = tn.ct + '%';
-  }
-
-  function bindTuneSlider(id, key, valId) {
-    document.getElementById(id).addEventListener('input', function() {
-      tunes[state.cur][key] = Number(this.value);
-      document.getElementById(valId).textContent = this.value + '%';
-      buildArtCanvas(state.cur); saveState();
-      if (state.mode === '2d') render2D();
+    var a = ARTWORKS[state.cur], tn = tunes[state.cur];
+    document.getElementById('tune-label').textContent = pad2(a.id) + ' ' + a.title;
+    ['scale', 'ox', 'oy', 'br', 'ct'].forEach(function(k) {
+      document.getElementById('r-' + k).value = tn[k];
+      document.getElementById('v-' + k).textContent = tn[k] + '%';
     });
   }
-  bindTuneSlider('rng-scale', 'scale', 'val-scale');
-  bindTuneSlider('rng-ox', 'ox', 'val-ox');
-  bindTuneSlider('rng-oy', 'oy', 'val-oy');
-  bindTuneSlider('rng-br', 'br', 'val-br');
-  bindTuneSlider('rng-ct', 'ct', 'val-ct');
-
-  document.getElementById('btn-reset-tune').addEventListener('click', function() {
-    tunes[state.cur] = defaultTune(); syncTuneUI(); buildArtCanvas(state.cur); saveState();
-    if (state.mode === '2d') render2D(); showToast('已重置此件微調');
+  ['scale', 'ox', 'oy', 'br', 'ct'].forEach(function(k) {
+    document.getElementById('r-' + k).addEventListener('input', function() {
+      tunes[state.cur][k] = Number(this.value);
+      document.getElementById('v-' + k).textContent = this.value + '%';
+      buildArtCanvas(state.cur); if (state.mode === '2d') render2D();
+    });
   });
-
-  document.getElementById('inp-replace').addEventListener('change', function(e) {
+  document.getElementById('btn-reset-tune').onclick = function() {
+    tunes[state.cur] = defTune(); syncTuneUI(); buildArtCanvas(state.cur); if (state.mode === '2d') render2D();
+  };
+  document.getElementById('inp-file').onchange = function(e) {
     var f = e.target.files && e.target.files[0]; if (!f) return;
     var r = new FileReader();
     r.onload = function(ev) {
       var im = new Image();
       im.onload = function() {
-        var idx = state.cur;
-        imgs[idx] = im;
-        buildArtCanvas(idx); render2D();
-        if (state.mode === '3d') focusArtwork(idx, true);
-        showToast('已更新展位 ' + pad2(ARTWORKS[idx].id));
+        imgs[state.cur] = im; buildArtCanvas(state.cur); renderCatalog(); if (state.mode === '2d') render2D();
+        toast('已替換第 ' + pad2(ARTWORKS[state.cur].id) + ' 件作品');
       };
       im.src = ev.target.result;
     };
-    r.readAsDataURL(f);
-    e.target.value = '';
-  });
+    r.readAsDataURL(f); e.target.value = '';
+  };
 
-  /* ==================== 燈箱放大檢視 (至 2.8x) ==================== */
-  var modalZoom = 1, mPanX = 0, mPanY = 0, mDrag = false, mLx = 0, mLy = 0;
-  function applyModalTransform() {
-    var im = document.getElementById('modal-img');
-    im.style.transform = 'translate(' + mPanX + 'px,' + mPanY + 'px) scale(' + modalZoom + ')';
-    document.getElementById('modal-zoom-val').textContent = modalZoom.toFixed(1) + 'x';
-    document.getElementById('modal-zoom-rng').value = modalZoom;
+  var mZoom = 1, mPx = 0, mPy = 0, mDrag = false, mlx = 0, mly = 0;
+  function applyM() {
+    document.getElementById('m-img').style.transform = 'translate(' + mPx + 'px,' + mPy + 'px) scale(' + mZoom + ')';
+    document.getElementById('m-zval').textContent = mZoom.toFixed(1) + 'x';
+    document.getElementById('m-zrng').value = mZoom;
   }
   function openModal(i) {
     state.cur = (i + ARTWORKS.length) % ARTWORKS.length;
-    var a = ARTWORKS[state.cur], im = document.getElementById('modal-img');
-    document.getElementById('modal-num').textContent = pad2(a.id) + ' / 14';
-    document.getElementById('modal-title').textContent = a.title;
-    document.getElementById('modal-sub').textContent = (a.shape === 'circle' ? '圓形浮雕圓盤' : '方形浮雕畫板') + ' ｜ ' + a.sub;
-    document.getElementById('modal-note').textContent = a.note;
-    document.getElementById('btn-modal-fav').textContent = favs[a.id] ? '♥ 已收藏' : '♡ 收藏';
-    im.src = dataUrls[state.cur];
-    im.className = (a.shape === 'circle' ? 'circle' : '');
-    modalZoom = 1; mPanX = 0; mPanY = 0; applyModalTransform();
+    var a = ARTWORKS[state.cur], im = document.getElementById('m-img');
+    document.getElementById('m-num').textContent = pad2(a.id) + ' / 13';
+    document.getElementById('m-title').textContent = a.title;
+    document.getElementById('m-sub').textContent = a.subtitle + '｜' + a.zone;
+    im.src = dataUrls[state.cur]; im.className = a.shape === 'circle' ? 'circle' : '';
+    mZoom = 1; mPx = 0; mPy = 0; applyM();
     document.getElementById('modal').classList.remove('hidden');
   }
-  document.getElementById('modal-zoom-rng').addEventListener('input', function() {
-    modalZoom = Number(this.value); if (modalZoom === 1) { mPanX = 0; mPanY = 0; } applyModalTransform();
-  });
-  var mWrap = document.getElementById('modal-img-wrap');
-  mWrap.addEventListener('wheel', function(e) {
-    e.preventDefault();
-    modalZoom = Math.max(1, Math.min(2.8, modalZoom - e.deltaY * 0.002));
-    if (modalZoom === 1) { mPanX = 0; mPanY = 0; }
-    applyModalTransform();
-  }, { passive: false });
-  mWrap.addEventListener('pointerdown', function(e) { if (modalZoom > 1) { mDrag = true; mLx = e.clientX; mLy = e.clientY; } });
-  window.addEventListener('pointermove', function(e) {
-    if (!mDrag) return;
-    mPanX += e.clientX - mLx; mPanY += e.clientY - mLy;
-    mLx = e.clientX; mLy = e.clientY; applyModalTransform();
-  });
+  document.getElementById('m-zrng').oninput = function() { mZoom = Number(this.value); if (mZoom === 1) { mPx = 0; mPy = 0; } applyM(); };
+  document.getElementById('m-stage').ondblclick = function() { mZoom = mZoom > 1.2 ? 1 : 2.0; mPx = 0; mPy = 0; applyM(); };
+  document.getElementById('m-stage').onpointerdown = function(e) { if (mZoom > 1) { mDrag = true; mlx = e.clientX; mly = e.clientY; } };
+  window.addEventListener('pointermove', function(e) { if (mDrag) { mPx += e.clientX - mlx; mPy += e.clientY - mly; mlx = e.clientX; mly = e.clientY; applyM(); } });
   window.addEventListener('pointerup', function() { mDrag = false; });
 
-  /* ==================== 主題切換 / 導覽 / 禪意音效 ==================== */
-  function applyTheme(idx) {
-    state.themeIdx = idx % THEMES.length;
-    var th = THEMES[state.themeIdx];
-    document.documentElement.style.setProperty('--wall-ui', th.wallBg);
-    document.querySelectorAll('#theme-btns .pill').forEach(function(b) {
-      b.classList.toggle('active', Number(b.dataset.theme) === state.themeIdx);
-    });
-    if (state.threeReady && scene) {
-      scene.background.set(th.fog); scene.fog.color.set(th.fog);
-      wallMat.map = makePlasterMaps(th.wall, false); wallMat.needsUpdate = true;
-      floorMat.map = makeWoodMaps(th.floor, th.floorLine, false); floorMat.needsUpdate = true;
-      ceilMat.color.set(th.ceil); cofferMat.color.set(th.coffer); beamMat.color.set(th.beam);
-      wallLights.forEach(function(pl) { pl.color.set(th.wallLight); });
-      var ht = makeRadialTex(th.halo, 'rgba(255,200,130,0.12)', 0.42);
-      haloMats.forEach(function(hm) { hm.map = ht; hm.needsUpdate = true; });
-      var ft = makeRadialTex(th.floorSpot, 'rgba(255,204,136,0.06)', 0.5);
-      floorSpotMats.forEach(function(fm) { fm.map = ft; fm.needsUpdate = true; });
-    }
-  }
-
-  function stopTour() {
-    state.tour = false;
-    if (state.tourTimer) { clearInterval(state.tourTimer); state.tourTimer = null; }
-    document.getElementById('btn-tour').classList.remove('active');
-    document.getElementById('tog-tour').textContent = '自動導覽：關';
-    document.getElementById('tog-tour').classList.remove('active');
-  }
-  function toggleTour() {
-    if (state.tour) { stopTour(); return; }
-    state.tour = true;
-    document.getElementById('btn-tour').classList.add('active');
-    document.getElementById('tog-tour').textContent = '自動導覽：開';
-    document.getElementById('tog-tour').classList.add('active');
-    focusArtwork(state.cur + 1, false);
-    state.tourTimer = setInterval(function() { focusArtwork(state.cur + 1, false); }, 5200);
-  }
-
-  var audioCtx = null, audioGain = null;
-  function toggleAudio() {
-    state.audioOn = !state.audioOn;
-    var btn = document.getElementById('tog-audio');
-    btn.textContent = state.audioOn ? '禪意音效：開' : '禪意音效：關';
-    btn.classList.toggle('active', state.audioOn);
-    try {
-      if (state.audioOn) {
-        if (!audioCtx) {
-          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-          audioGain = audioCtx.createGain(); audioGain.gain.value = 0.035;
-          audioGain.connect(audioCtx.destination);
-          [110, 164.81, 220].forEach(function(freq) {
-            var osc = audioCtx.createOscillator(); osc.type = 'sine'; osc.frequency.value = freq;
-            osc.connect(audioGain); osc.start();
-          });
-        }
-        if (audioCtx.state === 'suspended') audioCtx.resume();
-        audioGain.gain.setTargetAtTime(0.035, audioCtx.currentTime, 0.4);
-      } else if (audioGain && audioCtx) {
-        audioGain.gain.setTargetAtTime(0, audioCtx.currentTime, 0.3);
-      }
-    } catch (e) {}
-  }
-
+  /* ==================== UI 事件綁定 ==================== */
   function switchMode(m) {
     state.mode = m; var is3d = (m === '3d');
     document.getElementById('canvas-wrap').classList.toggle('hidden', !is3d);
     document.getElementById('gallery-2d').classList.toggle('hidden', is3d);
-    document.getElementById('minimap-wrap').classList.toggle('hidden', !is3d);
-    document.getElementById('nav-hint').classList.toggle('hidden', !is3d);
-    document.getElementById('btn-mode-toggle').textContent = is3d ? '2D 切換' : '3D 切換';
-    if (is3d) ensureThree(); else { stopTour(); render2D(); }
+    document.getElementById('tb-mode').textContent = is3d ? '2D' : '3D';
+    if (is3d) ensureThree(); else render2D();
   }
 
-  /* ==================== 封面立即進入（inline + addEventListener） ==================== */
   window.__enterGallery = function(mode) {
-    var cover = document.getElementById('cover');
-    if (cover) { cover.style.display = 'none'; cover.style.pointerEvents = 'none'; cover.classList.add('hidden'); }
+    var cv = document.getElementById('cover');
+    cv.style.display = 'none'; cv.classList.add('hidden');
     document.getElementById('topbar').classList.remove('hidden');
-    state.entered = true;
-    var mm = document.getElementById('minimap-wrap');
-    if (window.innerWidth < 768) {
-      mm.classList.add('collapsed');
-      document.getElementById('minimap-toggle').textContent = '▸';
-    }
+    document.getElementById('bottom-bar').classList.remove('hidden');
     renderCatalog(); syncTuneUI(); render2D();
     switchMode(mode || '3d');
-    setTimeout(function() { var h = document.getElementById('nav-hint'); if (h) h.style.opacity = '0'; }, 5500);
   };
 
   document.getElementById('btn-enter-3d').addEventListener('click', function() { window.__enterGallery('3d'); });
   document.getElementById('btn-enter-2d').addEventListener('click', function() { window.__enterGallery('2d'); });
-  document.getElementById('btn-mode-toggle').addEventListener('click', function() { switchMode(state.mode === '3d' ? '2d' : '3d'); });
-  document.getElementById('btn-pure').addEventListener('click', function() { document.body.classList.add('pure-mode'); });
-  document.getElementById('btn-exit-pure').addEventListener('click', function() { document.body.classList.remove('pure-mode'); });
-  document.getElementById('btn-menu').addEventListener('click', function() { document.getElementById('drawer-menu').classList.add('open'); });
-  document.getElementById('btn-menu-close').addEventListener('click', function() { document.getElementById('drawer-menu').classList.remove('open'); });
-  document.getElementById('btn-tour').addEventListener('click', toggleTour);
-  document.getElementById('tog-tour').addEventListener('click', toggleTour);
-  document.getElementById('tog-audio').addEventListener('click', toggleAudio);
-  document.getElementById('tog-bench').addEventListener('click', function() {
-    state.benchesOn = !state.benchesOn;
-    this.textContent = state.benchesOn ? '長椅：開' : '長椅：關';
-    this.classList.toggle('active', state.benchesOn);
-    if (benchGroup) benchGroup.visible = state.benchesOn;
-  });
-  document.getElementById('tog-dust').addEventListener('click', function() {
-    state.dustOn = !state.dustOn;
-    this.textContent = state.dustOn ? '浮塵光影：開' : '浮塵光影：關';
-    this.classList.toggle('active', state.dustOn);
-    if (dustPoints) dustPoints.visible = state.dustOn;
-  });
-  document.querySelectorAll('#theme-btns .pill').forEach(function(b) {
-    b.addEventListener('click', function() { applyTheme(Number(this.dataset.theme)); });
-  });
-  document.getElementById('minimap-head').addEventListener('click', function() {
-    var w = document.getElementById('minimap-wrap');
-    w.classList.toggle('collapsed');
-    document.getElementById('minimap-toggle').textContent = w.classList.contains('collapsed') ? '▸' : '▾';
+  document.getElementById('tb-zen').onclick = function() { applyStyle('zen'); };
+  document.getElementById('tb-arch').onclick = function() { applyStyle('arch'); };
+  document.getElementById('tb-mode').onclick = function() { switchMode(state.mode === '3d' ? '2d' : '3d'); };
+  document.getElementById('tb-settings').onclick = function() { document.getElementById('drawer').classList.add('open'); };
+  document.getElementById('btn-drawer-close').onclick = function() { document.getElementById('drawer').classList.remove('open'); };
+
+  document.getElementById('tb-view').onclick = function() {
+    if (!state.threeReady) return;
+    stopTour(); state.viewIdx = (state.viewIdx + 1) % 3;
+    if (state.viewIdx === 0) { goEntry(); toast('入口全景'); }
+    else if (state.viewIdx === 1) { planPath(0, 1.72, -1.8); targetYaw = 0; targetPitch = 0.01; toast('內廳主牆'); }
+    else { planPath(-3.2, 1.65, -2.5); targetYaw = -Math.PI / 2; targetPitch = 0; toast('側廊視角'); }
+  };
+
+  document.getElementById('bb-entry').onclick = goEntry;
+  document.getElementById('bb-prev').onclick = function() { stopTour(); focusArtwork(state.cur - 1, true); };
+  document.getElementById('bb-next').onclick = function() { stopTour(); focusArtwork(state.cur + 1, true); };
+  document.getElementById('bb-tour').onclick = function() {
+    if (state.touring) { stopTour(); }
+    else if (state.closeup) { goEntry(); }
+    else {
+      state.touring = true; syncTourBtn(); focusArtwork(state.cur, true);
+      tourTimer = setInterval(function() { focusArtwork(state.cur + 1, true); }, 5200);
+    }
+  };
+
+  document.getElementById('tog-blend').onclick = function() {
+    state.blendOn = !state.blendOn;
+    this.textContent = state.blendOn ? '柔和融合光感：開' : '柔和融合光感：關';
+    this.classList.toggle('active', state.blendOn);
+    ARTWORKS.forEach(function(_, i) { buildArtCanvas(i); });
+    if (state.mode === '2d') render2D();
+  };
+  document.getElementById('tog-bench').onclick = function() {
+    state.benchOn = !state.benchOn;
+    this.textContent = state.benchOn ? '顯示長凳：開' : '顯示長凳：關';
+    this.classList.toggle('active', state.benchOn);
+    if (benchGroup) benchGroup.visible = state.benchOn;
+  };
+  document.getElementById('tog-pure').onclick = function() {
+    document.getElementById('drawer').classList.remove('open');
+    document.body.classList.add('pure-mode');
+  };
+  document.getElementById('btn-exit-pure').onclick = function() { document.body.classList.remove('pure-mode'); };
+
+  document.querySelectorAll('[data-crop]').forEach(function(b) {
+    b.onclick = function() {
+      state.cropMode = this.dataset.crop;
+      document.querySelectorAll('[data-crop]').forEach(function(x) { x.classList.toggle('active', x.dataset.crop === state.cropMode); });
+      ARTWORKS.forEach(function(_, i) { buildArtCanvas(i); });
+      if (state.mode === '2d') render2D();
+    };
   });
 
-  document.getElementById('dc-prev').addEventListener('click', function() { stopTour(); focusArtwork(state.cur - 1, true); });
-  document.getElementById('dc-next').addEventListener('click', function() { stopTour(); focusArtwork(state.cur + 1, true); });
-  document.getElementById('dc-close').addEventListener('click', function() { document.getElementById('detail-card').classList.add('hidden'); });
-  document.getElementById('dc-zoom').addEventListener('click', function() { openModal(state.cur); });
-  document.getElementById('dc-tune').addEventListener('click', function() { syncTuneUI(); document.getElementById('drawer-menu').classList.add('open'); });
-  document.getElementById('dc-fav').addEventListener('click', function() {
-    var id = ARTWORKS[state.cur].id; favs[id] = !favs[id]; saveState();
-    this.textContent = favs[id] ? '♥ 已收藏' : '♡ 收藏';
-  });
-
-  document.getElementById('btn-modal-close').addEventListener('click', function() { document.getElementById('modal').classList.add('hidden'); });
-  document.getElementById('btn-modal-prev').addEventListener('click', function() { openModal(state.cur - 1); if (state.mode === '3d') focusArtwork(state.cur, false); });
-  document.getElementById('btn-modal-next').addEventListener('click', function() { openModal(state.cur + 1); if (state.mode === '3d') focusArtwork(state.cur, false); });
-  document.getElementById('btn-modal-fav').addEventListener('click', function() {
-    var id = ARTWORKS[state.cur].id; favs[id] = !favs[id]; saveState();
-    this.textContent = favs[id] ? '♥ 已收藏' : '♡ 收藏';
-  });
+  document.getElementById('ic-close').onclick = function() { document.getElementById('info-card').classList.add('hidden'); };
+  document.getElementById('ic-zoom').onclick = function() { openModal(state.cur); };
+  document.getElementById('m-close').onclick = function() { document.getElementById('modal').classList.add('hidden'); };
+  document.getElementById('m-prev').onclick = function() { openModal(state.cur - 1); };
+  document.getElementById('m-next').onclick = function() { openModal(state.cur + 1); };
 
   loadAllPhotos();
 })();
