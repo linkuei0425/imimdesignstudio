@@ -1,1 +1,1727 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>如是・無住｜金剛經當代書藝 3D 線上畫展（典藏 14 件・13 幅自動對應版）</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 
+  <style>
+    :root {
+      --font-serif: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+      --font-kaiti: "Kaiti TC", "BiauKai", "DFKai-SB", "STKaiti", "Noto Serif TC", serif;
+      --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      --obsidian: rgba(13, 15, 17, 0.84);
+      --brass: #d4b886;
+      --brass-dim: rgba(212, 184, 134, 0.34);
+      --ivory: #f4eee2;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #171a1e;
+      color: var(--ivory);
+      font-family: var(--font-sans);
+    }
+
+    .font-serif-tc { font-family: var(--font-serif); }
+    .font-kaiti-tc { font-family: var(--font-kaiti); }
+
+    #canvas-container {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      touch-action: none;
+    }
+    #canvas-container canvas { display: block; width: 100%; height: 100%; }
+
+    .glass-obsidian {
+      background: var(--obsidian);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--brass-dim);
+      color: var(--ivory);
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.58);
+    }
+
+    .gold-btn { transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1); }
+    .gold-btn:hover { transform: translateY(-1px); }
+    .gold-btn:active { transform: translateY(0); }
+
+    /* 原生覆蓋法檔案輸入框（避免 display:none + click() 被沙盒/Safari 攔截） */
+    .native-file-wrap {
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .native-file-input {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      cursor: pointer;
+      z-index: 20;
+      font-size: 16px;
+    }
+
+    .drawer-panel {
+      z-index: 50;
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.24s ease;
+    }
+    .drawer-panel.closed {
+      transform: translateX(108%);
+      opacity: 0;
+      pointer-events: none;
+    }
+    @media (max-width: 767px) {
+      .drawer-panel.closed { transform: translateY(108%); }
+    }
+
+    .custom-scroll::-webkit-scrollbar { width: 5px; height: 5px; }
+    .custom-scroll::-webkit-scrollbar-track { background: transparent; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: rgba(212, 184, 134, 0.4); border-radius: 999px; }
+
+    input[type="range"].gold-range {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 4px;
+      border-radius: 999px;
+      background: rgba(212, 184, 134, 0.3);
+      outline: none;
+    }
+    input[type="range"].gold-range::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 14px;
+      height: 14px;
+      border-radius: 999px;
+      background: #d4b886;
+      border: 2px solid #0d0f11;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background: rgba(212, 184, 134, 0.24);
+      color: #fff6e6;
+      border-color: rgba(212, 184, 134, 0.8);
+    }
+
+    .field-input {
+      width: 100%;
+      background: rgba(0, 0, 0, 0.44);
+      border: 1px solid rgba(212, 184, 134, 0.28);
+      border-radius: 8px;
+      padding: 6px 9px;
+      font-size: 11px;
+      color: #f4eee2;
+      outline: none;
+      user-select: text;
+    }
+    .field-input:focus { border-color: rgba(212, 184, 134, 0.85); }
+
+    body.viewer-only .manage-only { display: none !important; }
+  </style>
+</head>
+<body>
+
+  <!-- 匯出含圖單一 HTML 或設定版時，所有圖片資料與微調設定寫入此處 -->
+  <script id="embedded-gallery-data" type="application/json">{}</script>
+
+  <!-- Three.js 3D 展廳畫布 -->
+  <div id="canvas-container" aria-label="如是・無住 金剛經當代書藝 3D 線上畫展"></div>
+
+  <!-- 開場封面遮罩 -->
+  <div id="welcome-overlay" class="fixed inset-0 flex flex-col items-center justify-center px-6 text-center transition-opacity duration-500" style="z-index: 40; background: radial-gradient(circle at center, rgba(16,18,22,0.46) 0%, rgba(9,10,13,0.92) 100%); backdrop-filter: blur(4px);">
+    <div class="max-w-xl w-full">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#d4b886]/50 bg-black/45 text-[#d4b886] text-[11px] tracking-[0.2em] mb-6">
+        <span>2026</span>
+        <span class="opacity-40">•</span>
+        <span>金剛經當代書藝 3D 線上畫展｜典藏 14 件</span>
+      </div>
+      <h1 class="font-serif-tc text-4xl sm:text-5xl md:text-6xl font-semibold text-[#f4eee2] tracking-[0.18em] drop-shadow-lg">
+        如是・無住
+      </h1>
+      <p class="mt-3 font-serif-tc text-sm sm:text-base tracking-[0.14em] text-[#d4b886]">
+        「應無所住而生其心・一切有為法，如夢幻泡影」
+      </p>
+      <p class="mt-4 text-xs sm:text-sm text-[#e8e0d2]/75 leading-relaxed max-w-md mx-auto">
+        拖曳環顧視角・點擊地面漫步・點畫賞析細節。已預先綁定 13 幅作品原照路徑（IMG_0906–IMG_0919，含 5 幅圓形無框），並保留展位 14 供新增新作。
+      </p>
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <button id="enter-gallery-btn" class="gold-btn px-9 py-3.5 rounded-full bg-[#d4b886] text-[#111216] font-semibold tracking-[0.14em] text-sm shadow-2xl hover:bg-[#e1c48b]">
+          進入展廳
+        </button>
+        <button id="intro-tour-btn" class="gold-btn px-7 py-3.5 rounded-full border border-[#d4b886]/65 bg-black/45 text-[#f4eee2] text-xs sm:text-sm tracking-[0.08em] hover:bg-[#d4b886]/15">
+          自動導覽
+        </button>
+      </div>
+      <div class="mt-6 inline-flex items-center gap-1 glass-obsidian rounded-full px-1.5 py-1">
+        <button class="theme-btn active text-[11px] px-3 py-1 rounded-full border border-transparent" data-theme="ink">沉墨岩牆</button>
+        <button class="theme-btn text-[11px] px-3 py-1 rounded-full border border-transparent" data-theme="teal">青嵐黛牆</button>
+        <button class="theme-btn text-[11px] px-3 py-1 rounded-full border border-transparent" data-theme="clay">侘寂暖泥</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 頂部工具列 / HUD -->
+  <header class="fixed top-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 pointer-events-none" style="z-index: 15;">
+    <div class="pointer-events-auto glass-obsidian rounded-full px-3.5 py-2 flex items-center gap-2 max-w-[62vw] sm:max-w-md">
+      <span class="w-2 h-2 rounded-full bg-[#d4b886] shrink-0"></span>
+      <span class="font-serif-tc text-xs sm:text-sm font-semibold tracking-[0.12em] text-[#f4eee2] truncate">如是・無住</span>
+      <span id="load-status-badge" class="text-[10px] px-2 py-0.5 rounded-full bg-[#d4b886]/20 text-[#d4b886] font-medium whitespace-nowrap truncate">預覽模式｜待讀取原照</span>
+    </div>
+
+    <div class="pointer-events-auto flex flex-wrap items-center justify-end gap-1.5">
+      <div class="hidden md:flex items-center gap-1 glass-obsidian rounded-full px-1.5 py-1">
+        <button class="theme-btn active text-[11px] px-2.5 py-1 rounded-full border border-transparent hover:border-[#d4b886]/40 whitespace-nowrap" data-theme="ink">沉墨岩牆</button>
+        <button class="theme-btn text-[11px] px-2.5 py-1 rounded-full border border-transparent hover:border-[#d4b886]/40 whitespace-nowrap" data-theme="teal">青嵐黛牆</button>
+        <button class="theme-btn text-[11px] px-2.5 py-1 rounded-full border border-transparent hover:border-[#d4b886]/40 whitespace-nowrap" data-theme="clay">侘寂暖泥</button>
+      </div>
+
+      <button id="top-tour-btn" class="glass-obsidian gold-btn rounded-full px-3 py-2 text-xs flex items-center gap-1.5 whitespace-nowrap hover:border-[#d4b886]/75">
+        <span id="tour-icon" class="text-[#d4b886]">▶</span>
+        <span id="tour-label" class="hidden sm:inline">自動導覽</span>
+      </button>
+
+      <button id="top-audio-btn" class="glass-obsidian gold-btn rounded-full px-3 py-2 text-xs flex items-center gap-1 whitespace-nowrap hover:border-[#d4b886]/75" title="頌缽環境音效">
+        <span id="audio-icon">🔇</span>
+        <span class="hidden sm:inline">音效開關</span>
+      </button>
+
+      <button id="open-manage-btn" class="manage-only glass-obsidian gold-btn rounded-full px-3.5 py-2 text-xs font-medium flex items-center gap-1.5 border-[#d4b886]/65 hover:bg-[#d4b886]/20 whitespace-nowrap">
+        <svg class="w-3.5 h-3.5 text-[#d4b886]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/>
+        </svg>
+        <span class="hidden sm:inline">匯入 / 展品管理</span>
+        <span class="sm:hidden">管理</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 手機版主題切換列 -->
+  <div class="fixed top-16 left-3 md:hidden glass-obsidian rounded-full px-1 py-1 flex items-center gap-1" style="z-index: 10;">
+    <button class="theme-btn active text-[10px] px-2 py-1 rounded-full border border-transparent" data-theme="ink">沉墨</button>
+    <button class="theme-btn text-[10px] px-2 py-1 rounded-full border border-transparent" data-theme="teal">青嵐</button>
+    <button class="theme-btn text-[10px] px-2 py-1 rounded-full border border-transparent" data-theme="clay">暖泥</button>
+  </div>
+
+  <!-- Toast 通知 -->
+  <div id="toast" class="fixed top-20 left-1/2 -translate-x-1/2 pointer-events-none opacity-0 transition-opacity duration-300" style="z-index: 100;">
+    <div id="toast-inner" class="glass-obsidian rounded-full px-4 py-1.5 text-xs tracking-wide text-[#f4eee2] max-w-[92vw] text-center">訊息</div>
+  </div>
+
+  <!-- 左下角可收合展廳平面圖 -->
+  <div id="minimap-panel" class="fixed bottom-4 left-4 glass-obsidian rounded-2xl p-2.5 hidden sm:block" style="z-index: 15;">
+    <div class="flex items-center justify-between gap-2 mb-1 px-1">
+      <span class="text-[10px] tracking-[0.14em] text-[#d4b886] font-medium">展廳平面圖（點選跳轉）</span>
+      <button id="toggle-minimap-size" class="text-[10px] text-[#e8e0d2]/60 hover:text-[#f4eee2]">收合</button>
+    </div>
+    <svg id="floorplan-svg" viewBox="-12.8 -10.8 25.6 21.6" class="w-48 h-40">
+      <rect x="-11" y="-9" width="22" height="18" rx="0.4" fill="#d4b886" fill-opacity="0.04" stroke="#d4b886" stroke-opacity="0.45" stroke-width="0.22"/>
+      <circle cx="0" cy="0" r="0.95" fill="#d4b886" fill-opacity="0.22" stroke="#d4b886" stroke-opacity="0.55" stroke-width="0.14"/>
+      <rect x="-4.4" y="-0.35" width="1.7" height="1.05" rx="0.15" fill="#d4b886" fill-opacity="0.16"/>
+      <rect x="2.7" y="-0.35" width="1.7" height="1.05" rx="0.15" fill="#d4b886" fill-opacity="0.16"/>
+      <text x="0" y="-9.6" text-anchor="middle" font-size="0.9" fill="#d4b886" opacity="0.65">北牆</text>
+      <text x="0" y="10.25" text-anchor="middle" font-size="0.9" fill="#d4b886" opacity="0.65">南牆</text>
+      <g id="minimap-artworks"></g>
+      <g id="minimap-visitor" transform="translate(0, 5.8)">
+        <path d="M 0 0 L -1.6 -3.8 A 4.0 4.0 0 0 1 1.6 -3.8 Z" fill="#d4b886" fill-opacity="0.34"/>
+        <circle r="0.55" fill="#d4b886" stroke="#0d0f11" stroke-width="0.18"/>
+      </g>
+    </svg>
+    <div class="flex items-center justify-center gap-2.5 text-[9px] text-[#e8e0d2]/75 mt-1">
+      <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-[#d4b886]"></span>實景原照</span>
+      <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-[#b8bcc4]"></span>程式示意</span>
+      <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full border border-dashed border-[#d4b886]"></span>預留</span>
+    </div>
+  </div>
+
+  <!-- 底部操作列（含上一件 / 下一件 / 平面圖開關） -->
+  <div id="bottom-bar" class="fixed bottom-4 left-1/2 -translate-x-1/2 glass-obsidian rounded-full px-2.5 py-1.5 flex items-center gap-2 text-[11px] text-[#e8e0d2]/85 max-w-[94vw]" style="z-index: 15;">
+    <button id="bar-prev-btn" class="px-2.5 py-1 rounded-full hover:bg-[#d4b886]/20 text-[#d4b886] font-medium whitespace-nowrap" title="上一件">←</button>
+    <button id="bar-minimap-btn" class="px-2.5 py-1 rounded-full hover:bg-[#d4b886]/20 text-[#d4b886] font-medium whitespace-nowrap">平面圖</button>
+    <span class="hidden sm:inline text-[#e8e0d2]/70 whitespace-nowrap">拖曳環顧 · 點地面漫步 · 點畫賞析 · WASD</span>
+    <button id="bar-next-btn" class="px-2.5 py-1 rounded-full hover:bg-[#d4b886]/20 text-[#d4b886] font-medium whitespace-nowrap" title="下一件">→</button>
+  </div>
+
+  <!-- 策展賞析側欄 / Modal -->
+  <aside id="artwork-drawer" class="drawer-panel closed fixed bottom-0 left-0 right-0 md:left-auto md:top-16 md:bottom-4 md:right-4 md:w-[380px] glass-obsidian rounded-t-3xl md:rounded-3xl flex flex-col max-h-[82vh] md:max-h-none overflow-hidden">
+    <div class="flex justify-center pt-2.5 md:hidden"><div class="w-10 h-1 rounded-full bg-[#d4b886]/40"></div></div>
+    <div class="flex items-center justify-between px-5 pt-3.5 pb-3 border-b border-[#d4b886]/20">
+      <div class="flex items-center gap-2 min-w-0">
+        <span id="card-code" class="text-[11px] font-semibold tracking-[0.14em] text-[#111216] bg-[#d4b886] px-2.5 py-0.5 rounded-full">01 / 14</span>
+        <span id="card-source-badge" class="text-[10px] px-2 py-0.5 rounded-full bg-white/10 text-[#e8e0d2]/85 truncate">程式示意</span>
+      </div>
+      <button id="close-artwork-drawer" class="w-8 h-8 rounded-full flex items-center justify-center text-[#e8e0d2]/75 hover:bg-[#d4b886]/15 shrink-0">✕</button>
+    </div>
+    <div class="custom-scroll overflow-y-auto px-5 py-4 flex-1">
+      <div class="flex justify-center mb-4">
+        <div id="card-thumb-wrap" class="w-52 h-52 overflow-hidden shadow-2xl cursor-pointer relative group rounded-sm ring-1 ring-[#d4b886]/35 flex items-center justify-center bg-black/35">
+          <img id="card-thumb" src="" alt="作品預覽" class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105" />
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition flex items-center justify-center">
+            <span class="opacity-0 group-hover:opacity-100 text-[#f4eee2] text-[11px] bg-black/75 border border-[#d4b886]/40 px-3 py-1 rounded-full">放大檢視細節</span>
+          </div>
+        </div>
+      </div>
+      <h2 id="card-title" class="font-serif-tc text-2xl font-semibold text-[#f4eee2] text-center leading-snug">如是</h2>
+      <p id="card-meta" class="text-[11px] text-[#d4b886]/80 text-center mt-1"></p>
+      <div class="mt-4 p-3.5 rounded-2xl bg-black/35 border border-[#d4b886]/25 text-center">
+        <div class="text-[10px] tracking-[0.22em] text-[#d4b886]/75 mb-1">經文題字</div>
+        <div id="card-verse" class="font-kaiti-tc text-sm text-[#f4eee2] leading-relaxed tracking-wider"></div>
+      </div>
+      <div class="mt-4">
+        <div class="text-[10px] tracking-[0.2em] text-[#d4b886]/75 mb-1">賞析短文</div>
+        <p id="card-desc" class="text-xs sm:text-sm text-[#e8e0d2]/90 leading-relaxed"></p>
+      </div>
+      <div id="card-file-info" class="mt-3 text-[10px] text-[#e8e0d2]/50 font-mono text-center"></div>
+    </div>
+    <div class="px-5 py-3.5 border-t border-[#d4b886]/20 space-y-2 bg-black/25">
+      <div class="flex gap-2">
+        <button id="card-zoom-btn" class="flex-1 gold-btn rounded-xl py-2.5 text-xs font-semibold bg-[#d4b886] text-[#111216] hover:bg-[#e1c48b]">Zoom 放大細節</button>
+        <button id="card-fav-btn" class="gold-btn rounded-xl px-4 py-2.5 text-xs font-medium border border-[#d4b886]/40 hover:bg-[#d4b886]/15 flex items-center gap-1">
+          <span id="card-fav-heart" class="text-base leading-none">♡</span>
+          <span id="card-fav-label">收藏</span>
+        </button>
+      </div>
+      <div class="flex gap-2">
+        <button id="card-prev-btn" class="flex-1 gold-btn rounded-xl py-2 text-xs border border-[#d4b886]/30 hover:bg-[#d4b886]/10">← 上一件</button>
+        <button id="card-next-btn" class="flex-1 gold-btn rounded-xl py-2 text-xs border border-[#d4b886]/30 hover:bg-[#d4b886]/10">下一件 →</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 全螢幕放大檢視燈箱 -->
+  <div id="zoom-modal" class="fixed inset-0 bg-black/95 backdrop-blur-md hidden flex-col" style="z-index: 80;">
+    <div class="flex items-center justify-between px-5 py-3.5 border-b border-[#d4b886]/25">
+      <div class="min-w-0">
+        <h3 id="zoom-title" class="font-serif-tc text-base sm:text-lg text-[#f4eee2] truncate">作品細節</h3>
+        <p class="text-[11px] text-[#d4b886]/70">滾輪縮放・拖曳移動・雙擊重設・支援手機雙指</p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="zoom-out-btn" class="w-8 h-8 rounded-full bg-white/10 hover:bg-[#d4b886]/30 text-[#f4eee2]">−</button>
+        <span id="zoom-scale-label" class="text-xs w-11 text-center text-[#d4b886]">100%</span>
+        <button id="zoom-in-btn" class="w-8 h-8 rounded-full bg-white/10 hover:bg-[#d4b886]/30 text-[#f4eee2]">+</button>
+        <button id="zoom-reset-btn" class="px-3 h-8 rounded-full bg-white/10 hover:bg-[#d4b886]/30 text-[#f4eee2] text-xs">重設</button>
+        <button id="close-zoom-btn" class="w-8 h-8 rounded-full bg-white/15 hover:bg-[#d4b886]/35 text-[#f4eee2] ml-1">✕</button>
+      </div>
+    </div>
+    <div id="zoom-viewport" class="flex-1 relative overflow-hidden flex items-center justify-center cursor-grab active:cursor-grabbing touch-none">
+      <img id="zoom-image" src="" alt="細節放大" class="max-w-[90vw] max-h-[82vh] select-none pointer-events-none shadow-2xl" draggable="false" />
+    </div>
+  </div>
+
+  <!-- 管理與匯出抽屜 -->
+  <aside id="manage-drawer" class="manage-only drawer-panel closed fixed bottom-0 left-0 right-0 md:left-auto md:top-16 md:bottom-4 md:right-4 md:w-[490px] glass-obsidian rounded-t-3xl md:rounded-3xl flex flex-col max-h-[88vh] md:max-h-none overflow-hidden">
+    <div class="flex justify-center pt-2.5 md:hidden"><div class="w-10 h-1 rounded-full bg-[#d4b886]/40"></div></div>
+
+    <div class="flex items-center justify-between px-5 pt-3 pb-2.5 border-b border-[#d4b886]/20">
+      <div>
+        <h3 class="font-serif-tc text-lg font-semibold text-[#f4eee2]">匯入 / 展品管理 (14件)</h3>
+        <p class="text-[11px] text-[#d4b886]/80">13 幅 GitHub Pages 自動對應・精準貼邊 / 智慧去白牆 / 原照</p>
+      </div>
+      <button id="close-manage-drawer" class="w-8 h-8 rounded-full flex items-center justify-center text-[#e8e0d2]/75 hover:bg-[#d4b886]/15 shrink-0">✕</button>
+    </div>
+
+    <div class="custom-scroll overflow-y-auto px-5 py-3.5 flex-1 space-y-3 text-xs">
+      <!-- 沙盒提醒 -->
+      <div class="p-2.5 rounded-xl border border-[#d4b886]/45 bg-[#d4b886]/10 text-[11px] text-[#f4eee2]/90 leading-relaxed">
+        提醒：若目前在 Gemini 內建預覽框開啟，瀏覽器沙盒可能會封鎖本機選檔視窗；部署至 GitHub Pages 或存檔後用 Chrome / Edge 開啟即可完整使用匯入與匯出功能。
+      </div>
+
+      <!-- 即時除錯／狀態列 -->
+      <div id="import-status-bar" class="px-3 py-2 rounded-xl bg-black/50 border border-[#d4b886]/30 text-[11px] text-[#e8e0d2] leading-snug">
+        狀態：就緒。已綁定 13 個同資料夾原照檔名（IMG_0906–IMG_0919）。
+      </div>
+
+      <!-- 全域裁切模式切換 -->
+      <div class="p-2.5 rounded-xl bg-black/35 border border-[#d4b886]/22 flex items-center justify-between gap-2">
+        <span class="text-[11px] text-[#d4b886] font-medium shrink-0">全域裁切模式</span>
+        <select id="global-crop-mode" class="field-input !w-auto">
+          <option value="calibrated" selected>精準貼邊（calibrated 預設）</option>
+          <option value="auto">智慧偵測去白牆（auto）</option>
+          <option value="raw">原照完整顯示 0%（raw）</option>
+        </select>
+      </div>
+
+      <!-- 原生覆蓋法批次匯入 -->
+      <div class="native-file-wrap rounded-2xl border border-[#d4b886]/70 bg-[#d4b886] text-[#111216] py-3 px-4 text-center shadow-lg hover:bg-[#e1c48b] transition">
+        <input id="batch-file-input" type="file" multiple accept="image/*" class="native-file-input" />
+        <div class="text-sm font-semibold">批次選取照片（自動配對 IMG_0906–0919）</div>
+        <div class="text-[10px] opacity-80 mt-0.5">支援透明去背 PNG/WebP，未匹配照片會自動補入展位 14</div>
+      </div>
+
+      <!-- 拖曳與貼上區 -->
+      <div id="batch-dropzone" class="p-2.5 rounded-2xl border-2 border-dashed border-[#d4b886]/40 bg-[#d4b886]/[0.05] text-center transition">
+        <div class="text-[11px] text-[#d4b886]">桌機可拖曳圖片至此，或按 <span class="font-mono bg-black/40 px-1.5 py-0.5 rounded">Ctrl+V</span> / <span class="font-mono bg-black/40 px-1.5 py-0.5 rounded">Cmd+V</span> 貼上圖片</div>
+      </div>
+
+      <!-- 網址 / 相對路徑載入 -->
+      <div class="p-2.5 rounded-xl bg-black/35 border border-[#d4b886]/22 flex gap-1.5">
+        <select id="url-target-slot" class="field-input !w-24 shrink-0"></select>
+        <input id="url-import-input" type="text" class="field-input flex-1" placeholder="https://... 或 ./IMG_0919.jpeg" />
+        <button id="url-import-btn" class="px-3 py-1.5 rounded-lg bg-[#d4b886]/25 border border-[#d4b886]/60 text-[#f4eee2] hover:bg-[#d4b886]/40 whitespace-nowrap shrink-0">載入</button>
+      </div>
+
+      <!-- 14 件展位列表 -->
+      <div id="manage-slots-list" class="space-y-2"></div>
+    </div>
+
+    <!-- 匯出面板 -->
+    <div class="px-5 py-3 border-t border-[#d4b886]/20 space-y-2 bg-black/45">
+      <div class="flex items-center justify-between text-[11px]">
+        <span id="export-status-text" class="text-[#d4b886] font-medium">實景原照 0 / 13 件</span>
+        <span id="export-est-size" class="text-[#e8e0d2]/60">單檔內嵌預估：約 0.1 MB</span>
+      </div>
+      <label class="flex items-center gap-2 cursor-pointer text-[11px] text-[#e8e0d2]/90">
+        <input id="export-viewer-only" type="checkbox" class="accent-[#d4b886] w-3.5 h-3.5" />
+        <span>匯出為純觀展版（隱藏管理按鈕）</span>
+      </label>
+      <div class="grid grid-cols-2 gap-2">
+        <button id="export-settings-btn" class="gold-btn rounded-xl py-2 border border-[#d4b886]/60 bg-black/40 text-[#d4b886] text-[11px] font-medium hover:bg-[#d4b886]/15 whitespace-nowrap">
+          匯出設定版 index.html
+        </button>
+        <select id="export-quality" class="field-input !py-2">
+          <option value="standard">標準畫質 (1536px)</option>
+          <option value="high">高畫質 (2048px)</option>
+        </select>
+      </div>
+      <button id="export-embedded-btn" class="w-full gold-btn rounded-xl py-2.5 bg-[#d4b886] text-[#111216] text-xs font-semibold hover:bg-[#e1c48b] shadow-lg whitespace-nowrap">
+        匯出含圖單一 HTML 檔（如是無住_14件_3D線上畫展.html）
+      </button>
+    </div>
+  </aside>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // 若網址含 ?view=public 則隱藏管理介面
+      if (new URLSearchParams(window.location.search).get('view') === 'public') {
+        document.body.classList.add('viewer-only');
+      }
+
+      // ============================================================
+      // 1. 空間尺寸 (22 × 18 × 5.4 m) 與 3 種深色高對比美術館主題
+      // ============================================================
+      const ROOM_W = 22, ROOM_D = 18, ROOM_H = 5.4, EYE_Y = 1.68;
+
+      const THEMES = {
+        ink: {
+          name: '沉墨岩牆',
+          wallBase: '#1d2125', wallAlt: '#2a2f35', ceil: 0x121518, fog: 0x16191d,
+          floorBase: '#271c14', floorAlt: '#36271c', floorLine: 'rgba(0,0,0,0.5)',
+          spotColor: 0xffd59c, spotIntensity: 1.65, haloOpacity: 0.56,
+          ambient: 0.36, hemiTop: 0x454b54, hemiBot: 0x140e0a,
+          coveColor: 0xd4a45c, skylightGlow: 0x2c3440
+        },
+        teal: {
+          name: '青嵐黛牆',
+          wallBase: '#1d2d31', wallAlt: '#283c42', ceil: 0x101c20, fog: 0x142226,
+          floorBase: '#261b13', floorAlt: '#35261b', floorLine: 'rgba(0,0,0,0.52)',
+          spotColor: 0xf7e7cb, spotIntensity: 1.6, haloOpacity: 0.48,
+          ambient: 0.39, hemiTop: 0x3b5861, hemiBot: 0x110c09,
+          coveColor: 0xcab07b, skylightGlow: 0x274048
+        },
+        clay: {
+          name: '侘寂暖泥',
+          wallBase: '#352c26', wallAlt: '#463a31', ceil: 0x211914, fog: 0x28211c,
+          floorBase: '#231912', floorAlt: '#312319', floorLine: 'rgba(0,0,0,0.46)',
+          spotColor: 0xffdfb2, spotIntensity: 1.54, haloOpacity: 0.46,
+          ambient: 0.44, hemiTop: 0x615246, hemiBot: 0x1a130d,
+          coveColor: 0xdcb476, skylightGlow: 0x463a31
+        }
+      };
+      let currentThemeKey = 'ink';
+
+      // ============================================================
+      // 2. 14 件精準策展資料與 calibrated 裁切座標
+      // ============================================================
+      const BASE_ARTWORKS = [
+        // 北牆 (Z = -8.9, 面南)
+        {
+          id: '0919', code: '01', slotNum: 1, wallName: '北牆', filename: 'IMG_0919.jpeg', isReserved: false,
+          pos: [-7.2, 2.15, -8.9], rotY: 0, shape: 'square', edgeHex: 0x3a3833,
+          cropCfg: { rect: { l: 0.246, t: 0.238, r: 0.752, b: 0.760 } },
+          title: '如是', verse: '如是', material: '複合媒材・灰泥肌理・金箔點綴', sizeText: '60 × 60 cm', year: '2025',
+          desc: '剝落灰泥與微光交織出溫潤的水泥灰層次，上方一點金色石斑如破曉微光，直指當下實相之「如是」。'
+        },
+        {
+          id: '0907', code: '02', slotNum: 2, wallName: '北牆', filename: 'IMG_0907.jpeg', isReserved: false,
+          pos: [-2.4, 2.15, -8.9], rotY: 0, shape: 'square', edgeHex: 0x3b3127,
+          cropCfg: { rect: { l: 0.214, t: 0.180, r: 0.794, b: 0.798 } },
+          title: '降伏其心', verse: '降伏其心 ～金剛經', material: '複合媒材・礦物灰泥・暖赭肌理', sizeText: '60 × 60 cm', year: '2025',
+          desc: '厚重岩褐與暖赭層疊肌理如歲月風霜，托起剛柔並濟的濃墨筆勢，定心於無住之境。'
+        },
+        {
+          id: '0918', code: '03', slotNum: 3, wallName: '北牆', filename: 'IMG_0918.jpeg', isReserved: false,
+          pos: [2.4, 2.15, -8.9], rotY: 0, shape: 'square', edgeHex: 0x343634,
+          cropCfg: { rect: { l: 0.226, t: 0.205, r: 0.792, b: 0.785 } },
+          title: '不取於相 如如不動', verse: '不取於相 如如不動 ～金剛經', material: '複合媒材・冷灰水泥肌理', sizeText: '60 × 60 cm', year: '2025',
+          desc: '冷灰粗礪水泥鏝抹痕跡清晰可見，留白與裂痕間展現厚重時間感與內在不動的定力。'
+        },
+        {
+          id: '0909', code: '04', slotNum: 4, wallName: '北牆', filename: 'IMG_0909.jpeg', isReserved: false,
+          pos: [7.2, 2.15, -8.9], rotY: 0, shape: 'circular', edgeHex: 0x4b4246,
+          cropCfg: { circle: { cx: 0.495, cy: 0.465, hFrac: 0.595 } },
+          title: '還至本處', verse: '還至本處 ～金剛經', material: '複合媒材・圓形畫布・礦物顏料', sizeText: '直徑 60 cm', year: '2025',
+          desc: '溫潤米白中心環繞淡紫灰、藕粉與沙金筆觸，深靛墨書「還至本處」，呈現回歸本心的圓融靜謐。'
+        },
+        // 東牆 (X = 10.9, 面西)
+        {
+          id: '0916', code: '05', slotNum: 5, wallName: '東牆', filename: 'IMG_0916.jpeg', isReserved: false,
+          pos: [10.9, 2.15, -5.0], rotY: -Math.PI / 2, shape: 'square', edgeHex: 0x433b2d,
+          cropCfg: { rect: { l: 0.190, t: 0.156, r: 0.818, b: 0.844 } },
+          title: '無諍三昧', verse: '無諍三昧 ～金剛經', material: '複合媒材・象牙灰泥・金箔斑痕', sizeText: '60 × 60 cm', year: '2025',
+          desc: '象牙白灰泥左下與底緣綴以金屬金箔斑駁光澤，深靛行草落筆沉靜，演繹無諍之境的微光。'
+        },
+        {
+          id: '0915', code: '06', slotNum: 6, wallName: '東牆', filename: 'IMG_0915.jpeg', isReserved: false,
+          pos: [10.9, 2.15, 0], rotY: -Math.PI / 2, shape: 'square', edgeHex: 0x2a3b4a,
+          cropCfg: { fullBleed: true },
+          title: '應無所住而生其心', verse: '應無所住而生其心 ～金剛經', material: '壓克力・油彩・棉布', sizeText: '80 × 80 cm', year: '2025',
+          desc: '雲霧天藍漸層畫布上，靛青行草隨勢斜落如流水穿空，自由灑脫。（此作滿版保留 0% 裁切）'
+        },
+        {
+          id: '0911', code: '07', slotNum: 7, wallName: '東牆', filename: 'IMG_0911.jpeg', isReserved: false,
+          pos: [10.9, 2.15, 5.0], rotY: -Math.PI / 2, shape: 'circular', edgeHex: 0x3b414c,
+          cropCfg: { circle: { cx: 0.490, cy: 0.470, hFrac: 0.545 } },
+          title: '若心有住 則為非住', verse: '若心有住 則為非住 ～金剛經', material: '複合媒材・圓形畫布・肌理顏料', sizeText: '直徑 60 cm', year: '2025',
+          desc: '圓形無框淡灰藍雲氣肌理，揉合柔和靛藍細筆直書，傳達心無掛礙、流動澄明的狀態。'
+        },
+        // 南牆 (Z = 8.9, 面北)
+        {
+          id: '0914', code: '08', slotNum: 8, wallName: '南牆', filename: 'IMG_0914.jpeg', isReserved: false,
+          pos: [7.2, 2.15, 8.9], rotY: Math.PI, shape: 'square', edgeHex: 0x3d4039,
+          cropCfg: { rect: { l: 0.292, t: 0.226, r: 0.690, b: 0.718 } },
+          title: '若菩薩不住相布施', verse: '若菩薩不住相布施 其福德不可思量 ～金剛經', material: '壓克力・礦物肌理・木板', sizeText: '60 × 60 cm', year: '2025',
+          desc: '溫潤米白厚塗肌理，右上與底緣點綴斑駁青瓷綠意，細筆墨韻清逸綿長。'
+        },
+        {
+          id: '0912', code: '09', slotNum: 9, wallName: '南牆', filename: 'IMG_0912.jpeg', isReserved: false,
+          pos: [2.4, 2.15, 8.9], rotY: Math.PI, shape: 'square', edgeHex: 0x33404b,
+          cropCfg: { rect: { l: 0.215, t: 0.182, r: 0.760, b: 0.814 } },
+          title: '菩薩於法', verse: '菩薩於法 應無所住行於布施 所謂不住色布施 不住聲香味觸法布施 ～金剛經', material: '壓克力肌理・畫布', sizeText: '70 × 70 cm', year: '2025',
+          desc: '寧靜天藍與白雲厚刷肌理交疊出遼闊空間，精緻行書如微風拂過晴空。'
+        },
+        {
+          id: '0908', code: '10', slotNum: 10, wallName: '南牆', filename: 'IMG_0908.jpeg', isReserved: false,
+          pos: [-2.4, 2.15, 8.9], rotY: Math.PI, shape: 'circular', edgeHex: 0x45463a,
+          cropCfg: { circle: { cx: 0.500, cy: 0.490, hFrac: 0.620 } },
+          title: '信心清淨 即生實相', verse: '信心清淨 即生實相 ～金剛經', material: '複合媒材・圓形畫布・肌理顏料', sizeText: '直徑 60 cm', year: '2025',
+          desc: '柔光淡米底色漾開嫩黃與鼠尾草綠雲氣，青碧墨色書寫清淨信心之澄澈感。'
+        },
+        {
+          id: '0913', code: '11', slotNum: 11, wallName: '南牆', filename: 'IMG_0913.jpeg', isReserved: false,
+          pos: [-7.2, 2.15, 8.9], rotY: Math.PI, shape: 'square', edgeHex: 0x373c32,
+          cropCfg: { rect: { l: 0.194, t: 0.150, r: 0.832, b: 0.785 } },
+          title: '諸菩薩摩訶薩', verse: '諸菩薩摩訶薩 應如是生清淨心 不應住色生心 不應住聲香味觸法生心 應無所住而生其心 ～金剛經', material: '壓克力肌理・青瓷鼠尾草綠・畫布', sizeText: '70 × 70 cm', year: '2025',
+          desc: '青瓷苔綠釉面質感溫潤內斂，中央微光襯托清朗優雅的五列行書。'
+        },
+        // 西牆 (X = -10.9, 面東)
+        {
+          id: '0910', code: '12', slotNum: 12, wallName: '西牆', filename: 'IMG_0910.jpeg', isReserved: false,
+          pos: [-10.9, 2.15, 5.0], rotY: Math.PI / 2, shape: 'circular', edgeHex: 0x423e36,
+          cropCfg: { circle: { cx: 0.495, cy: 0.505, hFrac: 0.670 } },
+          title: '一切法無我 得成於忍', verse: '一切法無我 得成於忍 ～金剛經', material: '複合媒材・圓形畫布・礦物肌理', sizeText: '直徑 60 cm', year: '2025',
+          desc: '暖象牙灰斑駁包漿帶淡藍與赭石邊暈，深靛墨韻厚實而具包容力。'
+        },
+        {
+          id: '0906', code: '13', slotNum: 13, wallName: '西牆', filename: 'IMG_0906.jpeg', isReserved: false,
+          pos: [-10.9, 2.15, 0], rotY: Math.PI / 2, shape: 'circular', edgeHex: 0x3b3d40,
+          cropCfg: { circle: { cx: 0.505, cy: 0.540, hFrac: 0.785 } },
+          title: '一切有為法 如夢幻泡影', verse: '一切有為法 如夢幻泡影 如露亦如電 應作如是觀 ～金剛經', material: '複合媒材・圓形畫布・銀灰灰泥', sizeText: '直徑 60 cm', year: '2025',
+          desc: '冷銀灰橫向鏝抹灰泥圓盤，深靛藍四列偈語如霧露電光映照諸法如夢。'
+        },
+        {
+          id: 'slot_14', code: '14', slotNum: 14, wallName: '西牆', filename: null, isReserved: true,
+          pos: [-10.9, 2.15, -5.0], rotY: Math.PI / 2, shape: 'auto', edgeHex: 0x26231e,
+          cropCfg: { fullBleed: true },
+          title: '待置入第 14 件', verse: '預留展位・歡迎新增新作', material: '自訂媒材', sizeText: '自適應比例', year: '2026',
+          desc: '此為第 14 號預留展位，可透過「匯入 / 展品管理」上傳新作，將自動依真實比例呈現。'
+        }
+      ];
+
+      let globalCropMode = 'calibrated';
+
+      const artworks = BASE_ARTWORKS.map(item => ({
+        ...item,
+        hasRealPhoto: false,
+        hasAlpha: false,
+        rawImg: null,
+        rawDataUrl: null,
+        cropMode: 'inherit', // 'inherit' | 'calibrated' | 'auto' | 'raw'
+        zoom: 1.0,
+        offsetX: 0, // -25..25
+        offsetY: 0, // -25..25
+        brightness: 1.0,
+        contrast: 1.0,
+        aspect: 1.0,
+        displayUrl: ''
+      }));
+
+      // 收藏紀錄
+      const FAV_KEY = 'rushi_wuzhu_14_v3_favs';
+      let favSet = new Set();
+      try { favSet = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || '[]')); } catch (e) {}
+      const saveFavs = () => { try { localStorage.setItem(FAV_KEY, JSON.stringify([...favSet])); } catch (e) {} };
+
+      let toastT = null;
+      function showToast(msg) {
+        const inner = document.getElementById('toast-inner');
+        const el = document.getElementById('toast');
+        if (!inner || !el) return;
+        inner.textContent = msg;
+        el.style.opacity = '1';
+        clearTimeout(toastT);
+        toastT = setTimeout(() => { el.style.opacity = '0'; }, 3000);
+      }
+
+      function setStatus(msg, level = 'info') {
+        const bar = document.getElementById('import-status-bar');
+        if (!bar) return;
+        bar.textContent = msg;
+        if (level === 'error') bar.className = 'px-3 py-2 rounded-xl bg-red-950/60 border border-red-400/50 text-[11px] text-red-200 leading-snug';
+        else if (level === 'ok') bar.className = 'px-3 py-2 rounded-xl bg-emerald-950/55 border border-emerald-400/45 text-[11px] text-emerald-200 leading-snug';
+        else bar.className = 'px-3 py-2 rounded-xl bg-black/50 border border-[#d4b886]/35 text-[11px] text-[#e8e0d2] leading-snug';
+      }
+
+      // ============================================================
+      // 3. 1024×1024 高解析度程序化替代畫（13 幅專屬肌理與題字 + 1 預留）
+      // ============================================================
+      function rngSeed(seed) {
+        let s = seed % 2147483647; if (s <= 0) s += 2147483646;
+        return () => ((s = (s * 16807) % 2147483647) - 1) / 2147483646;
+      }
+
+      function paintPlaster(ctx, S, rng, count = 2400, alpha = 0.055) {
+        for (let i = 0; i < count; i++) {
+          ctx.fillStyle = rng() > 0.5 ? `rgba(255,255,255,${alpha})` : `rgba(20,16,12,${alpha * 1.15})`;
+          ctx.fillRect(rng() * S, rng() * S, 8 + rng() * 44, 2 + rng() * 16);
+        }
+      }
+
+      function drawVert(ctx, text, x, y0, step, fs, col, rng, w = '600') {
+        ctx.save();
+        ctx.fillStyle = col;
+        ctx.font = `${w} ${fs}px "Kaiti TC", "BiauKai", "DFKai-SB", "STKaiti", "Noto Serif TC", serif`;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        for (let i = 0; i < text.length; i++) {
+          ctx.fillText(text[i], x + (rng() - 0.5) * 4, y0 + i * step + (rng() - 0.5) * 3);
+        }
+        ctx.restore();
+      }
+
+      function generateFallbackCanvas(art) {
+        const S = 1024;
+        const c = document.createElement('canvas'); c.width = S; c.height = S;
+        const ctx = c.getContext('2d');
+        const rng = rngSeed(art.slotNum * 173 + 29);
+
+        if (art.isReserved) {
+          ctx.fillStyle = '#181a1e'; ctx.fillRect(0, 0, S, S);
+          ctx.strokeStyle = 'rgba(212,184,134,0.6)'; ctx.lineWidth = 5; ctx.strokeRect(56, 56, S - 112, S - 112);
+          ctx.strokeStyle = 'rgba(212,184,134,0.32)'; ctx.lineWidth = 2; ctx.strokeRect(76, 76, S - 152, S - 152);
+          ctx.fillStyle = 'rgba(212,184,134,0.16)'; ctx.font = '600 176px "Noto Serif TC", serif';
+          ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('XIV', S / 2, S * 0.42);
+          ctx.fillStyle = '#d4b886'; ctx.font = '600 44px "Noto Serif TC", serif';
+          ctx.fillText('展位 14｜待置入新作', S / 2, S * 0.59);
+          ctx.fillStyle = 'rgba(244,238,226,0.58)'; ctx.font = '400 26px "Noto Sans TC", sans-serif';
+          ctx.fillText('可於展品管理匯入橫／直／圓形原照', S / 2, S * 0.67);
+          return c;
+        }
+
+        if (art.id === '0919') {
+          ctx.fillStyle = '#ebe6dc'; ctx.fillRect(0, 0, S, S);
+          ctx.fillStyle = '#8e8a80';
+          for (let i = 0; i < 65; i++) { ctx.globalAlpha = 0.3 + rng() * 0.4; ctx.beginPath(); ctx.arc(rng() * S, rng() * S, 45 + rng() * 140, 0, Math.PI * 2); ctx.fill(); }
+          ctx.globalAlpha = 1; paintPlaster(ctx, S, rng, 2200, 0.055);
+          const g = ctx.createRadialGradient(S * 0.5, S * 0.48, 30, S * 0.5, S * 0.5, S * 0.44);
+          g.addColorStop(0, 'rgba(255,244,218,0.92)'); g.addColorStop(1, 'rgba(130,126,118,0)');
+          ctx.fillStyle = g; ctx.fillRect(0, 0, S, S);
+          const ag = ctx.createRadialGradient(S * 0.5, S * 0.27, 4, S * 0.5, S * 0.27, 36);
+          ag.addColorStop(0, '#deb665'); ag.addColorStop(1, '#6f5126');
+          ctx.fillStyle = ag; ctx.beginPath(); ctx.ellipse(S * 0.5, S * 0.275, 29, 34, 0.12, 0, Math.PI * 2); ctx.fill();
+          drawVert(ctx, '如是', S * 0.5, S * 0.46, 215, 225, '#121211', rng, '700');
+        } else if (art.id === '0907') {
+          ctx.fillStyle = '#c49d82'; ctx.fillRect(0, 0, S, S);
+          ctx.fillStyle = '#7e7d78'; ctx.fillRect(S * 0.16, 0, S * 0.84, S * 0.92);
+          paintPlaster(ctx, S, rng, 2800, 0.06);
+          const g = ctx.createRadialGradient(S * 0.55, S * 0.42, 40, S * 0.55, S * 0.48, S * 0.46);
+          g.addColorStop(0, 'rgba(250,232,198,0.62)'); g.addColorStop(1, 'rgba(90,82,74,0)');
+          ctx.fillStyle = g; ctx.fillRect(0, 0, S, S);
+          drawVert(ctx, '降伏', S * 0.62, S * 0.36, 210, 185, '#11100f', rng, '700');
+          drawVert(ctx, '其心', S * 0.41, S * 0.45, 210, 185, '#11100f', rng, '700');
+          drawVert(ctx, '～金剛經', S * 0.23, S * 0.56, 46, 36, '#1f1e1c', rng);
+        } else if (art.id === '0918') {
+          ctx.fillStyle = '#929591'; ctx.fillRect(0, 0, S, S);
+          paintPlaster(ctx, S, rng, 3400, 0.068);
+          ctx.fillStyle = '#efece6'; ctx.beginPath(); ctx.ellipse(S * 0.34, S * 0.16, 48, 28, -0.25, 0, Math.PI * 2); ctx.fill();
+          drawVert(ctx, '不取於相', S * 0.61, S * 0.28, 152, 134, '#111110', rng, '700');
+          drawVert(ctx, '如如不動', S * 0.40, S * 0.28, 152, 134, '#111110', rng, '700');
+          drawVert(ctx, '～金剛經', S * 0.22, S * 0.58, 46, 36, '#232321', rng);
+        } else if (art.id === '0909') {
+          ctx.fillStyle = '#f3ede3'; ctx.fillRect(0, 0, S, S);
+          // 邊緣淡紫灰與沙金環暈
+          for (let i = 0; i < 160; i++) {
+            const ang = rng() * Math.PI * 2, rad = S * (0.37 + rng() * 0.12);
+            ctx.fillStyle = i % 3 === 0 ? 'rgba(138,112,138,0.45)' : i % 3 === 1 ? 'rgba(196,174,132,0.42)' : 'rgba(165,148,168,0.38)';
+            ctx.beginPath(); ctx.ellipse(S / 2 + Math.cos(ang) * rad, S / 2 + Math.sin(ang) * rad, 34 + rng() * 70, 14 + rng() * 28, ang + Math.PI / 2, 0, Math.PI * 2); ctx.fill();
+          }
+          paintPlaster(ctx, S, rng, 1800, 0.045);
+          drawVert(ctx, '還至', S * 0.58, S * 0.34, 195, 165, '#10243f', rng, '700');
+          drawVert(ctx, '本處', S * 0.42, S * 0.42, 195, 165, '#10243f', rng, '700');
+          drawVert(ctx, '～金剛經', S * 0.28, S * 0.54, 42, 34, '#1d2d45', rng);
+        } else if (art.id === '0916') {
+          ctx.fillStyle = '#e7dfd0'; ctx.fillRect(0, 0, S, S);
+          paintPlaster(ctx, S, rng, 2000, 0.05);
+          for (let i = 0; i < 52; i++) {
+            const y = i < 36 ? S * (0.56 + rng() * 0.44) : S * rng() * 0.3;
+            ctx.fillStyle = rng() > 0.35 ? 'rgba(196,148,58,0.74)' : 'rgba(130,90,34,0.6)';
+            ctx.fillRect(rng() * S - 30, y, 28 + rng() * 94, 14 + rng() * 44);
+          }
+          drawVert(ctx, '無諍', S * 0.62, S * 0.34, 195, 174, '#10203a', rng, '700');
+          drawVert(ctx, '三昧', S * 0.41, S * 0.40, 195, 174, '#10203a', rng, '700');
+          drawVert(ctx, '～金剛經', S * 0.24, S * 0.48, 46, 36, '#1a2c47', rng);
+        } else if (art.id === '0915') {
+          const bg = ctx.createLinearGradient(0, 0, 0, S);
+          bg.addColorStop(0, '#adcce3'); bg.addColorStop(0.35, '#dfedf6'); bg.addColorStop(0.75, '#7da8ca'); bg.addColorStop(1, '#5885a9');
+          ctx.fillStyle = bg; ctx.fillRect(0, 0, S, S);
+          for (let i = 0; i < 65; i++) {
+            ctx.fillStyle = rng() > 0.42 ? 'rgba(255,255,255,0.22)' : 'rgba(72,115,152,0.18)';
+            ctx.fillRect(rng() * S * 0.3 - 40, rng() * S, S * (0.4 + rng() * 0.7), 16 + rng() * 44);
+          }
+          ctx.fillStyle = 'rgba(22,36,52,0.62)'; ctx.fillRect(0, S * 0.92, S, S * 0.08);
+          const chars = '應無所住而生其心';
+          const pts = [[0.60,0.24],[0.55,0.35],[0.50,0.43],[0.43,0.50],[0.49,0.58],[0.55,0.65],[0.61,0.73],[0.68,0.81]];
+          ctx.fillStyle = '#0e1d30'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+          chars.split('').forEach((ch, i) => {
+            ctx.font = `700 ${i === 0 || i === 7 ? 114 : 92}px "Kaiti TC", "BiauKai", "DFKai-SB", "Noto Serif TC", serif`;
+            ctx.fillText(ch, pts[i][0] * S, pts[i][1] * S);
+          });
+          drawVert(ctx, '～金剛經', S * 0.33, S * 0.58, 42, 34, '#16283c', rng);
+        } else if (art.id === '0911') {
+          const bg = ctx.createRadialGradient(S * 0.5, S * 0.42, 40, S * 0.5, S * 0.5, S * 0.52);
+          bg.addColorStop(0, '#eef2f9'); bg.addColorStop(0.55, '#bac5da'); bg.addColorStop(1, '#8c99b3');
+          ctx.fillStyle = bg; ctx.fillRect(0, 0, S, S);
+          for (let i = 0; i < 100; i++) {
+            ctx.fillStyle = rng() > 0.5 ? 'rgba(255,255,255,0.25)' : 'rgba(92,106,138,0.2)';
+            ctx.fillRect(rng() * S, rng() * S, 80 + rng() * 180, 12 + rng() * 28);
+          }
+          drawVert(ctx, '若心有住', S * 0.58, S * 0.34, 96, 84, '#243c5c', rng, '700');
+          drawVert(ctx, '則為非住', S * 0.45, S * 0.34, 96, 84, '#243c5c', rng, '700');
+          drawVert(ctx, '～金剛經', S * 0.32, S * 0.45, 38, 30, '#364e6c', rng);
+        } else if (art.id === '0914') {
+          ctx.fillStyle = '#eae4d8'; ctx.fillRect(0, 0, S, S);
+          paintPlaster(ctx, S, rng, 2100, 0.048);
+          ctx.fillStyle = 'rgba(78,122,102,0.52)';
+          ctx.fillRect(S * 0.52, 0, S * 0.48, S * 0.14);
+          ctx.fillRect(S * 0.7, S * 0.76, S * 0.3, S * 0.24);
+          drawVert(ctx, '若菩薩不住相布施', S * 0.57, S * 0.24, 72, 60, '#141715', rng);
+          drawVert(ctx, '其福德不可思量', S * 0.43, S * 0.28, 72, 60, '#141715', rng);
+          drawVert(ctx, '～金剛經', S * 0.30, S * 0.54, 40, 32, '#222624', rng);
+        } else if (art.id === '0912') {
+          const bg = ctx.createLinearGradient(0, 0, 0, S);
+          bg.addColorStop(0, '#b9d5e8'); bg.addColorStop(0.5, '#e2eef6'); bg.addColorStop(1, '#9abbd3');
+          ctx.fillStyle = bg; ctx.fillRect(0, 0, S, S);
+          paintPlaster(ctx, S, rng, 1800, 0.045);
+          drawVert(ctx, '菩薩於法', S * 0.66, S * 0.30, 58, 48, '#14202b', rng);
+          drawVert(ctx, '應無所住行於布施', S * 0.56, S * 0.25, 58, 46, '#14202b', rng);
+          drawVert(ctx, '所謂不住色布施', S * 0.46, S * 0.28, 58, 46, '#14202b', rng);
+          drawVert(ctx, '不住聲香味觸法布施', S * 0.36, S * 0.22, 56, 44, '#14202b', rng);
+          drawVert(ctx, '～金剛經', S * 0.24, S * 0.56, 36, 30, '#21303f', rng);
+        } else if (art.id === '0908') {
+          ctx.fillStyle = '#f6f2e2'; ctx.fillRect(0, 0, S, S);
+          for (let i = 0; i < 120; i++) {
+            ctx.fillStyle = i % 2 === 0 ? 'rgba(218,224,132,0.28)' : 'rgba(176,204,142,0.26)';
+            ctx.beginPath(); ctx.ellipse(rng() * S, rng() * S, 90 + rng() * 140, 38 + rng() * 70, rng() * Math.PI, 0, Math.PI * 2); ctx.fill();
+          }
+          paintPlaster(ctx, S, rng, 1800, 0.04);
+          drawVert(ctx, '信心清淨', S * 0.55, S * 0.34, 96, 80, '#1e4b5f', rng, '700');
+          drawVert(ctx, '即生實相', S * 0.43, S * 0.34, 96, 80, '#1e4b5f', rng, '700');
+          drawVert(ctx, '～金剛經', S * 0.32, S * 0.52, 38, 30, '#2c5463', rng);
+        } else if (art.id === '0913') {
+          const bg = ctx.createLinearGradient(0, 0, S, S);
+          bg.addColorStop(0, '#a6b38f'); bg.addColorStop(0.5, '#c4cfb0'); bg.addColorStop(1, '#96a380');
+          ctx.fillStyle = bg; ctx.fillRect(0, 0, S, S);
+          paintPlaster(ctx, S, rng, 2400, 0.055);
+          drawVert(ctx, '諸菩薩摩訶薩', S * 0.69, S * 0.25, 62, 48, '#141912', rng);
+          drawVert(ctx, '應如是生清淨心', S * 0.59, S * 0.24, 60, 48, '#141912', rng);
+          drawVert(ctx, '不應住色生心', S * 0.49, S * 0.27, 60, 48, '#141912', rng);
+          drawVert(ctx, '不應住聲香味觸法生心', S * 0.39, S * 0.20, 56, 44, '#141912', rng);
+          drawVert(ctx, '應無所住而生其心', S * 0.29, S * 0.24, 58, 46, '#141912', rng);
+          drawVert(ctx, '～金剛經', S * 0.19, S * 0.56, 38, 30, '#20261d', rng);
+        } else if (art.id === '0910') {
+          const bg = ctx.createRadialGradient(S * 0.5, S * 0.5, 60, S * 0.5, S * 0.5, S * 0.52);
+          bg.addColorStop(0, '#f0ece4'); bg.addColorStop(0.68, '#d4cdc0'); bg.addColorStop(1, '#9c8c75');
+          ctx.fillStyle = bg; ctx.fillRect(0, 0, S, S);
+          paintPlaster(ctx, S, rng, 2000, 0.05);
+          drawVert(ctx, '一切法無我', S * 0.60, S * 0.24, 128, 110, '#10203e', rng, '700');
+          drawVert(ctx, '得成於忍', S * 0.43, S * 0.29, 134, 112, '#10203e', rng, '700');
+          drawVert(ctx, '～金剛經', S * 0.28, S * 0.52, 42, 34, '#1d2d4a', rng);
+        } else if (art.id === '0906') {
+          ctx.fillStyle = '#bcc2c7'; ctx.fillRect(0, 0, S, S);
+          for (let i = 0; i < 190; i++) {
+            ctx.fillStyle = rng() > 0.5 ? 'rgba(242,245,248,0.28)' : 'rgba(130,138,146,0.22)';
+            ctx.fillRect(0, rng() * S, S, 3 + rng() * 14);
+          }
+          paintPlaster(ctx, S, rng, 1800, 0.042);
+          drawVert(ctx, '一切有為法', S * 0.62, S * 0.28, 92, 74, '#172333', rng, '700');
+          drawVert(ctx, '如夢幻泡影', S * 0.52, S * 0.28, 92, 74, '#172333', rng, '700');
+          drawVert(ctx, '如露亦如電', S * 0.42, S * 0.28, 92, 74, '#172333', rng, '700');
+          drawVert(ctx, '應作如是觀', S * 0.32, S * 0.28, 92, 74, '#172333', rng, '700');
+          drawVert(ctx, '～金剛經', S * 0.22, S * 0.56, 36, 28, '#283647', rng);
+        }
+        return c;
+      }
+
+      // ============================================================
+      // 4. 智慧裁切引擎（精準 calibrated / 邊緣偵測 auto / raw / 透明偵測）
+      // ============================================================
+      function detectTransparency(img) {
+        try {
+          const S = 64, c = document.createElement('canvas'); c.width = S; c.height = S;
+          const ctx = c.getContext('2d'); ctx.drawImage(img, 0, 0, S, S);
+          const d = ctx.getImageData(0, 0, S, S).data;
+          let count = 0;
+          for (let i = 3; i < d.length; i += 4) if (d[i] < 20) count++;
+          return count > 12;
+        } catch (e) { return false; }
+      }
+
+      function detectAutoBounds(img) {
+        try {
+          const W = 128, H = Math.round(128 * ((img.naturalHeight || 1) / (img.naturalWidth || 1)));
+          const c = document.createElement('canvas'); c.width = W; c.height = H;
+          const ctx = c.getContext('2d'); ctx.drawImage(img, 0, 0, W, H);
+          const d = ctx.getImageData(0, 0, W, H).data;
+          const px = (x, y) => { const i = (y * W + x) * 4; return [d[i], d[i + 1], d[i + 2]]; };
+          const corners = [px(2, 2), px(W - 3, 2), px(2, H - 3), px(W - 3, H - 3)];
+          const bg = [0, 1, 2].map(ch => corners.reduce((s, p) => s + p[ch], 0) / 4);
+          const dist = (x, y) => { const p = px(x, y); return Math.hypot(p[0] - bg[0], p[1] - bg[1], p[2] - bg[2]); };
+          let l = 0, r = W - 1, t = 0, b = H - 1;
+          for (let x = 0; x < W * 0.42; x++) { let hit = 0; for (let y = Math.floor(H * 0.15); y < H * 0.85; y++) if (dist(x, y) > 28) hit++; if (hit > H * 0.18) { l = x; break; } }
+          for (let x = W - 1; x > W * 0.58; x--) { let hit = 0; for (let y = Math.floor(H * 0.15); y < H * 0.85; y++) if (dist(x, y) > 28) hit++; if (hit > H * 0.18) { r = x; break; } }
+          for (let y = 0; y < H * 0.42; y++) { let hit = 0; for (let x = Math.floor(W * 0.15); x < W * 0.85; x++) if (dist(x, y) > 28) hit++; if (hit > W * 0.18) { t = y; break; } }
+          for (let y = H - 1; y > H * 0.58; y--) { let hit = 0; for (let x = Math.floor(W * 0.15); x < W * 0.85; x++) if (dist(x, y) > 28) hit++; if (hit > W * 0.18) { b = y; break; } }
+          if (r - l < W * 0.25 || b - t < H * 0.25) return null;
+          return { l: l / W, t: t / H, r: r / W, b: b / H };
+        } catch (e) { return null; }
+      }
+
+      function renderArtworkCanvas(img, art, maxSide = 1536) {
+        const iw = img.naturalWidth || img.width || 1024;
+        const ih = img.naturalHeight || img.height || 1024;
+        const mode = art.cropMode === 'inherit' ? globalCropMode : art.cropMode;
+        const zoom = Math.max(0.5, Math.min(1.8, art.zoom || 1.0));
+        const ox = ((art.offsetX || 0) / 100) * iw;
+        const oy = ((art.offsetY || 0) / 100) * ih;
+
+        let sx = 0, sy = 0, sw = iw, sh = ih;
+
+        if (!art.hasAlpha && mode !== 'raw' && !(art.cropCfg && art.cropCfg.fullBleed && mode === 'calibrated')) {
+          if (art.shape === 'circular' && mode === 'calibrated' && art.cropCfg && art.cropCfg.circle) {
+            // 1:1 像素正方形裁切，確保圓形永遠不變成橢圓
+            const cfg = art.cropCfg.circle;
+            const boxPx = Math.min(iw, ih, Math.max(120, Math.round(ih * cfg.hFrac / zoom)));
+            const cx = iw * cfg.cx + ox, cy = ih * cfg.cy + oy;
+            sx = Math.max(0, Math.min(iw - boxPx, cx - boxPx / 2));
+            sy = Math.max(0, Math.min(ih - boxPx, cy - boxPx / 2));
+            sw = boxPx; sh = boxPx;
+          } else if (mode === 'calibrated' && art.cropCfg && art.cropCfg.rect) {
+            const rc = art.cropCfg.rect;
+            let rw = (rc.r - rc.l) * iw / zoom, rh = (rc.b - rc.t) * ih / zoom;
+            const cx = ((rc.l + rc.r) / 2) * iw + ox, cy = ((rc.t + rc.b) / 2) * ih + oy;
+            if (art.shape === 'square') { const m = Math.min(rw, rh, iw, ih); rw = m; rh = m; }
+            sw = Math.min(iw, Math.max(64, rw)); sh = Math.min(ih, Math.max(64, rh));
+            sx = Math.max(0, Math.min(iw - sw, cx - sw / 2));
+            sy = Math.max(0, Math.min(ih - sh, cy - sh / 2));
+          } else if (mode === 'auto' && !(art.cropCfg && art.cropCfg.fullBleed)) {
+            const b = detectAutoBounds(img);
+            if (b) {
+              let rw = (b.r - b.l) * iw / zoom, rh = (b.b - b.t) * ih / zoom;
+              const cx = ((b.l + b.r) / 2) * iw + ox, cy = ((b.t + b.b) / 2) * ih + oy;
+              if (art.shape === 'circular' || art.shape === 'square') { const m = Math.min(rw, rh, iw, ih); rw = m; rh = m; }
+              sw = Math.min(iw, Math.max(64, rw)); sh = Math.min(ih, Math.max(64, rh));
+              sx = Math.max(0, Math.min(iw - sw, cx - sw / 2));
+              sy = Math.max(0, Math.min(ih - sh, cy - sh / 2));
+            }
+          }
+        } else if (art.shape === 'circular' && mode === 'raw') {
+          const m = Math.min(iw, ih);
+          sx = (iw - m) / 2; sy = (ih - m) / 2; sw = m; sh = m;
+        }
+
+        const asp = sw / sh;
+        art.aspect = asp;
+        let outW, outH;
+        if (asp >= 1) { outW = Math.min(maxSide, Math.round(sw)); if (outW < 512) outW = maxSide; outH = Math.round(outW / asp); }
+        else { outH = Math.min(maxSide, Math.round(sh)); if (outH < 512) outH = maxSide; outW = Math.round(outH * asp); }
+
+        const c = document.createElement('canvas'); c.width = outW; c.height = outH;
+        const ctx = c.getContext('2d');
+        ctx.clearRect(0, 0, outW, outH);
+        const br = Math.round((art.brightness || 1) * 100);
+        const ct = Math.round((art.contrast || 1) * 100);
+        ctx.filter = `brightness(${br}%) contrast(${ct}%)`;
+        ctx.drawImage(img, sx, sy, sw, sh, 0, 0, outW, outH);
+        ctx.filter = 'none';
+        return c;
+      }
+
+      // ============================================================
+      // 5. 建築紋理（威尼斯灰泥 / bumpMap / 煙燻胡桃木 / 黃銅銘牌 / 暈光）
+      // ============================================================
+      function createVenetianWallMaps(baseHex, altHex) {
+        const c = document.createElement('canvas'); c.width = 512; c.height = 512;
+        const ctx = c.getContext('2d'); const rng = rngSeed(771);
+        ctx.fillStyle = baseHex; ctx.fillRect(0, 0, 512, 512);
+        for (let i = 0; i < 110; i++) {
+          ctx.fillStyle = altHex; ctx.globalAlpha = 0.08 + rng() * 0.16;
+          ctx.beginPath(); ctx.ellipse(rng() * 512, rng() * 512, 35 + rng() * 110, 18 + rng() * 55, rng() * Math.PI, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+        for (let i = 0; i < 4200; i++) {
+          ctx.fillStyle = rng() > 0.5 ? 'rgba(255,255,255,0.025)' : 'rgba(0,0,0,0.05)';
+          ctx.fillRect(rng() * 512, rng() * 512, 1 + rng() * 4, 1 + rng() * 3);
+        }
+        const map = new THREE.CanvasTexture(c);
+        map.wrapS = map.wrapT = THREE.RepeatWrapping; map.repeat.set(3.5, 1.5); map.encoding = THREE.sRGBEncoding;
+
+        const bc = document.createElement('canvas'); bc.width = 256; bc.height = 256;
+        const bctx = bc.getContext('2d');
+        bctx.fillStyle = '#808080'; bctx.fillRect(0, 0, 256, 256);
+        for (let i = 0; i < 1800; i++) {
+          const v = Math.floor(110 + rng() * 36);
+          bctx.fillStyle = `rgb(${v},${v},${v})`;
+          bctx.fillRect(rng() * 256, rng() * 256, 2 + rng() * 8, 1 + rng() * 4);
+        }
+        const bumpMap = new THREE.CanvasTexture(bc);
+        bumpMap.wrapS = bumpMap.wrapT = THREE.RepeatWrapping; bumpMap.repeat.set(3.5, 1.5);
+        return { map, bumpMap };
+      }
+
+      function createSmokedWoodTex(baseHex, altHex, lineCol) {
+        const c = document.createElement('canvas'); c.width = 512; c.height = 512;
+        const ctx = c.getContext('2d'); const rng = rngSeed(992);
+        ctx.fillStyle = baseHex; ctx.fillRect(0, 0, 512, 512);
+        const h = 64;
+        for (let r = 0; r < 8; r++) {
+          const off = (r % 2) * 128;
+          for (let col = -1; col <= 2; col++) {
+            ctx.fillStyle = rng() > 0.45 ? altHex : baseHex; ctx.globalAlpha = 0.42 + rng() * 0.38;
+            ctx.fillRect(col * 256 + off, r * h, 256, h); ctx.globalAlpha = 1;
+            ctx.strokeStyle = lineCol; ctx.lineWidth = 1.6; ctx.strokeRect(col * 256 + off, r * h, 256, h);
+          }
+        }
+        const tex = new THREE.CanvasTexture(c);
+        tex.wrapS = tex.wrapT = THREE.RepeatWrapping; tex.repeat.set(5.5, 5.5); tex.encoding = THREE.sRGBEncoding;
+        return tex;
+      }
+
+      function createWarmHaloTex() {
+        const c = document.createElement('canvas'); c.width = 256; c.height = 256;
+        const ctx = c.getContext('2d');
+        const g = ctx.createRadialGradient(128, 84, 8, 128, 126, 126);
+        g.addColorStop(0, 'rgba(255, 224, 168, 0.88)');
+        g.addColorStop(0.45, 'rgba(255, 200, 125, 0.30)');
+        g.addColorStop(1, 'rgba(255, 190, 110, 0)');
+        ctx.fillStyle = g; ctx.fillRect(0, 0, 256, 256);
+        const tex = new THREE.CanvasTexture(c); tex.encoding = THREE.sRGBEncoding;
+        return tex;
+      }
+
+      function createBrassPlaqueTex(art) {
+        const c = document.createElement('canvas'); c.width = 380; c.height = 104;
+        const ctx = c.getContext('2d');
+        ctx.fillStyle = '#171513'; ctx.fillRect(0, 0, 380, 104);
+        ctx.strokeStyle = '#c4a265'; ctx.lineWidth = 4; ctx.strokeRect(3, 3, 374, 98);
+        ctx.fillStyle = '#d4b886'; ctx.font = '600 22px "Noto Sans TC", sans-serif';
+        ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.fillText(art.code, 18, 40);
+        ctx.fillStyle = '#f4eee2'; ctx.font = '600 24px "Noto Serif TC", serif';
+        ctx.fillText(art.title.slice(0, 11), 58, 40);
+        ctx.fillStyle = 'rgba(212,184,134,0.75)'; ctx.font = '400 15px "Noto Sans TC", sans-serif';
+        ctx.fillText(`${art.sizeText} · ${art.material.slice(0, 12)}`, 18, 76);
+        const tex = new THREE.CanvasTexture(c); tex.encoding = THREE.sRGBEncoding;
+        return tex;
+      }
+
+      // ============================================================
+      // 6. Three.js r128 場景建置
+      // ============================================================
+      const container = document.getElementById('canvas-container');
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color(THEMES.ink.fog);
+      scene.fog = new THREE.Fog(THEMES.ink.fog, 15, 38);
+
+      const camera = new THREE.PerspectiveCamera(56, window.innerWidth / window.innerHeight, 0.1, 80);
+      camera.position.set(0, EYE_Y, 5.8);
+
+      const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.outputEncoding = THREE.sRGBEncoding;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.05;
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      container.appendChild(renderer.domElement);
+
+      const maxAniso = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+
+      const ambientLight = new THREE.AmbientLight(0xfff1dc, THEMES.ink.ambient); scene.add(ambientLight);
+      const hemiLight = new THREE.HemisphereLight(THEMES.ink.hemiTop, THEMES.ink.hemiBot, 0.5); scene.add(hemiLight);
+
+      const initWallMaps = createVenetianWallMaps(THEMES.ink.wallBase, THEMES.ink.wallAlt);
+      const wallMat = new THREE.MeshStandardMaterial({ map: initWallMaps.map, bumpMap: initWallMaps.bumpMap, bumpScale: 0.018, roughness: 0.9, metalness: 0.04 });
+      const floorMat = new THREE.MeshStandardMaterial({ map: createSmokedWoodTex(THEMES.ink.floorBase, THEMES.ink.floorAlt, THEMES.ink.floorLine), roughness: 0.44, metalness: 0.12 });
+      const ceilingMat = new THREE.MeshStandardMaterial({ color: THEMES.ink.ceil, roughness: 0.96 });
+      const bronzeMat = new THREE.MeshStandardMaterial({ color: 0x26211b, roughness: 0.48, metalness: 0.65 });
+      const brassMat = new THREE.MeshStandardMaterial({ color: 0xb59256, roughness: 0.3, metalness: 0.85 });
+      const coveMat = new THREE.MeshBasicMaterial({ color: THEMES.ink.coveColor, transparent: true, opacity: 0.5 });
+      const skylightMat = new THREE.MeshBasicMaterial({ color: THEMES.ink.skylightGlow, transparent: true, opacity: 0.65 });
+
+      const floorMesh = new THREE.Mesh(new THREE.PlaneGeometry(ROOM_W, ROOM_D), floorMat);
+      floorMesh.rotation.x = -Math.PI / 2; floorMesh.receiveShadow = true; scene.add(floorMesh);
+
+      const ceilingMesh = new THREE.Mesh(new THREE.PlaneGeometry(ROOM_W, ROOM_D), ceilingMat);
+      ceilingMesh.rotation.x = Math.PI / 2; ceilingMesh.position.y = ROOM_H; scene.add(ceilingMesh);
+
+      const skylight = new THREE.Mesh(new THREE.PlaneGeometry(10.6, 6.2), skylightMat);
+      skylight.rotation.x = Math.PI / 2; skylight.position.y = ROOM_H - 0.04; scene.add(skylight);
+
+      function buildWall(w, x, z, rotY) {
+        const m = new THREE.Mesh(new THREE.PlaneGeometry(w, ROOM_H), wallMat);
+        m.position.set(x, ROOM_H / 2, z); m.rotation.y = rotY; m.receiveShadow = true; scene.add(m);
+        const base = new THREE.Mesh(new THREE.BoxGeometry(w, 0.16, 0.08), bronzeMat);
+        base.position.set(x, 0.08, z); base.rotation.y = rotY; scene.add(base);
+        const n = new THREE.Vector3(0, 0, 1).applyAxisAngle(new THREE.Vector3(0, 1, 0), rotY);
+        const cove = new THREE.Mesh(new THREE.PlaneGeometry(w - 0.5, 0.045), coveMat);
+        cove.position.set(x + n.x * 0.05, 0.18, z + n.z * 0.05); cove.rotation.y = rotY; scene.add(cove);
+      }
+      buildWall(ROOM_W, 0, -ROOM_D / 2, 0);
+      buildWall(ROOM_W, 0, ROOM_D / 2, Math.PI);
+      buildWall(ROOM_D, -ROOM_W / 2, 0, Math.PI / 2);
+      buildWall(ROOM_D, ROOM_W / 2, 0, -Math.PI / 2);
+
+      // 古銅軌道燈軌
+      [-7.6, 7.6].forEach(rx => { const r = new THREE.Mesh(new THREE.BoxGeometry(0.11, 0.09, 13.6), brassMat); r.position.set(rx, ROOM_H - 0.24, 0); scene.add(r); });
+      [-5.8, 5.8].forEach(rz => { const r = new THREE.Mesh(new THREE.BoxGeometry(15.4, 0.09, 0.11), brassMat); r.position.set(0, ROOM_H - 0.24, rz); scene.add(r); });
+
+      // 中央深玄武岩直紋圓柱台座與古銅圓相 (Enso) 雕塑
+      const pedMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.8, 0.88, 1.08, 32), new THREE.MeshStandardMaterial({ color: 0x1e2125, roughness: 0.78, metalness: 0.18 }));
+      pedMesh.position.y = 0.54; pedMesh.castShadow = true; pedMesh.receiveShadow = true; scene.add(pedMesh);
+
+      const enso = new THREE.Mesh(new THREE.TorusGeometry(0.4, 0.058, 22, 64, Math.PI * 1.82), new THREE.MeshStandardMaterial({ color: 0xc29c5e, roughness: 0.32, metalness: 0.88 }));
+      enso.position.y = 1.66; enso.rotation.z = 0.42; enso.castShadow = true; scene.add(enso);
+
+      const pedSpot = new THREE.SpotLight(0xffdca8, 1.8, 10, Math.PI / 5, 0.6, 1.2);
+      pedSpot.position.set(0, ROOM_H - 0.2, 0.2); pedSpot.target = enso; scene.add(pedSpot);
+
+      // 兩座煙燻胡桃木長椅
+      [-3.55, 3.55].forEach(bx => {
+        const bg = new THREE.Group(); bg.position.set(bx, 0, 0.2);
+        const seat = new THREE.Mesh(new THREE.BoxGeometry(1.65, 0.1, 0.72), new THREE.MeshStandardMaterial({ color: 0x38281c, roughness: 0.48 }));
+        seat.position.y = 0.42; seat.castShadow = true; seat.receiveShadow = true; bg.add(seat);
+        [-0.6, 0.6].forEach(lx => { const leg = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.4, 0.56), bronzeMat); leg.position.set(lx, 0.2, 0); bg.add(leg); });
+        scene.add(bg);
+      });
+
+      const rippleMesh = new THREE.Mesh(new THREE.RingGeometry(0.18, 0.28, 40), new THREE.MeshBasicMaterial({ color: 0xd4b886, side: THREE.DoubleSide, transparent: true, opacity: 0.85 }));
+      rippleMesh.rotation.x = -Math.PI / 2; rippleMesh.position.y = 0.018; rippleMesh.visible = false; scene.add(rippleMesh);
+
+      // ============================================================
+      // 7. 建置 14 件無框 3D 畫布（圓形獨立 CircleGeometry +0.002 防 UV 變形）
+      // ============================================================
+      const haloTex = createWarmHaloTex();
+      const clickableObjects = [];
+      const artRefs = [];
+
+      function getFrameDims(art) {
+        if (art.shape === 'circular') return { w: 2.28, h: 2.28, d: 0.065, isCircle: true };
+        if (art.shape === 'square') return { w: 2.24, h: 2.24, d: 0.075, isCircle: false };
+        const asp = art.aspect || 1;
+        return asp >= 1 ? { w: 2.34, h: Math.max(0.95, 2.34 / asp), d: 0.075, isCircle: false } : { w: Math.max(0.95, 2.34 * asp), h: 2.34, d: 0.075, isCircle: false };
+      }
+
+      function rebuildArtGeometry(idx, canvas) {
+        const art = artworks[idx], ref = artRefs[idx];
+        const tex = new THREE.CanvasTexture(canvas);
+        tex.encoding = THREE.sRGBEncoding;
+        tex.anisotropy = maxAniso;
+        tex.minFilter = THREE.LinearMipmapLinearFilter;
+        tex.magFilter = THREE.LinearFilter;
+        if (ref.texture) ref.texture.dispose();
+        ref.texture = tex;
+
+        if (ref.canvasGroup) {
+          ref.group.remove(ref.canvasGroup);
+          const ci = clickableObjects.indexOf(ref.frontMesh);
+          if (ci !== -1) clickableObjects.splice(ci, 1);
+        }
+
+        const dims = getFrameDims(art);
+        const cg = new THREE.Group();
+        const sideMat = new THREE.MeshStandardMaterial({ color: art.edgeHex || 0x2a2d32, roughness: 0.88 });
+        const frontMat = new THREE.MeshStandardMaterial({
+          map: tex, roughness: 0.72, metalness: 0.03,
+          transparent: !!art.hasAlpha, alphaTest: art.hasAlpha ? 0.08 : 0
+        });
+
+        let frontMesh;
+        if (dims.isCircle) {
+          // 圓形主體使用 CylinderGeometry，正面獨立使用 CircleGeometry 偏移 +0.002 沿 +Z，確保 UV 絕對正向無旋轉無鏡像
+          const cyl = new THREE.Mesh(new THREE.CylinderGeometry(dims.w / 2, dims.w / 2, dims.d, 64), sideMat);
+          cyl.rotation.x = Math.PI / 2;
+          cg.add(cyl);
+          frontMesh = new THREE.Mesh(new THREE.CircleGeometry(dims.w / 2, 64), frontMat);
+          frontMesh.position.z = dims.d / 2 + 0.002;
+          cg.add(frontMesh);
+        } else if (art.hasAlpha) {
+          frontMesh = new THREE.Mesh(new THREE.PlaneGeometry(dims.w, dims.h), frontMat);
+          frontMesh.position.z = 0.04;
+          cg.add(frontMesh);
+        } else {
+          frontMesh = new THREE.Mesh(new THREE.BoxGeometry(dims.w, dims.h, dims.d), [sideMat, sideMat, sideMat, sideMat, frontMat, sideMat]);
+          cg.add(frontMesh);
+        }
+
+        if (!art.hasAlpha) {
+          const shadow = new THREE.Mesh(
+            dims.isCircle ? new THREE.CircleGeometry(dims.w * 0.535, 48) : new THREE.PlaneGeometry(dims.w * 1.055, dims.h * 1.055),
+            new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.48 })
+          );
+          shadow.position.set(0, -0.04, -0.048);
+          cg.add(shadow);
+        }
+
+        frontMesh.userData = { artworkIndex: idx };
+        clickableObjects.push(frontMesh);
+        ref.group.add(cg);
+        ref.canvasGroup = cg;
+        ref.frontMesh = frontMesh;
+        ref.spot.target = frontMesh;
+        ref.plaque.position.set(0, -dims.h / 2 - 0.25, 0.01);
+        ref.halo.scale.set(dims.w * 2.0, dims.h * 2.2, 1);
+        art.displayUrl = art.hasAlpha ? canvas.toDataURL('image/png') : canvas.toDataURL('image/jpeg', 0.9);
+      }
+
+      function refreshPlaque(idx) {
+        const ref = artRefs[idx];
+        const tex = createBrassPlaqueTex(artworks[idx]);
+        if (ref.plaqueMat.map) ref.plaqueMat.map.dispose();
+        ref.plaqueMat.map = tex; ref.plaqueMat.needsUpdate = true;
+      }
+
+      artworks.forEach((art, idx) => {
+        const group = new THREE.Group();
+        group.position.set(art.pos[0], art.pos[1], art.pos[2]); group.rotation.y = art.rotY;
+
+        const haloMat = new THREE.MeshBasicMaterial({ map: haloTex, transparent: true, opacity: THEMES.ink.haloOpacity, depthWrite: false });
+        const halo = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), haloMat);
+        halo.position.set(0, 0.14, -0.06); group.add(halo);
+
+        const plaqueMat = new THREE.MeshBasicMaterial({ map: createBrassPlaqueTex(art) });
+        const plaque = new THREE.Mesh(new THREE.PlaneGeometry(0.72, 0.195), plaqueMat);
+        plaque.userData = { artworkIndex: idx }; clickableObjects.push(plaque); group.add(plaque);
+
+        const n = new THREE.Vector3(0, 0, 1).applyAxisAngle(new THREE.Vector3(0, 1, 0), art.rotY);
+        const spotX = art.pos[0] + n.x * 2.6, spotZ = art.pos[2] + n.z * 2.6;
+        const fixture = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.078, 0.25, 16), bronzeMat);
+        fixture.position.set(spotX, ROOM_H - 0.34, spotZ); fixture.lookAt(art.pos[0], art.pos[1], art.pos[2]); scene.add(fixture);
+
+        const spot = new THREE.SpotLight(THEMES.ink.spotColor, THEMES.ink.spotIntensity, 11.5, Math.PI / 4, 0.65, 1.3);
+        spot.position.set(spotX, ROOM_H - 0.42, spotZ); scene.add(spot);
+
+        scene.add(group);
+        artRefs.push({ group, halo, haloMat, plaque, plaqueMat, spot, canvasGroup: null, frontMesh: null, texture: null });
+        rebuildArtGeometry(idx, generateFallbackCanvas(art));
+      });
+
+      function applyTheme(key) {
+        const th = THEMES[key]; if (!th) return;
+        currentThemeKey = key;
+        scene.background.setHex(th.fog); scene.fog.color.setHex(th.fog);
+        if (wallMat.map) wallMat.map.dispose(); if (wallMat.bumpMap) wallMat.bumpMap.dispose();
+        const wm = createVenetianWallMaps(th.wallBase, th.wallAlt);
+        wallMat.map = wm.map; wallMat.bumpMap = wm.bumpMap; wallMat.needsUpdate = true;
+        if (floorMat.map) floorMat.map.dispose();
+        floorMat.map = createSmokedWoodTex(th.floorBase, th.floorAlt, th.floorLine); floorMat.needsUpdate = true;
+        ceilingMat.color.setHex(th.ceil); ambientLight.intensity = th.ambient;
+        hemiLight.color.setHex(th.hemiTop); hemiLight.groundColor.setHex(th.hemiBot);
+        coveMat.color.setHex(th.coveColor); skylightMat.color.setHex(th.skylightGlow);
+        artRefs.forEach(r => { r.spot.color.setHex(th.spotColor); r.spot.intensity = th.spotIntensity; r.haloMat.opacity = th.haloOpacity; });
+        document.querySelectorAll('.theme-btn').forEach(b => b.classList.toggle('active', b.dataset.theme === key));
+        showToast(`已切換牆面主題：${th.name}`);
+      }
+      document.querySelectorAll('.theme-btn').forEach(btn => btn.addEventListener('click', () => applyTheme(btn.dataset.theme)));
+
+      // ============================================================
+      // 8. 平面小地圖
+      // ============================================================
+      const minimapPanel = document.getElementById('minimap-panel');
+      const minimapArtLayer = document.getElementById('minimap-artworks');
+      const minimapVisitor = document.getElementById('minimap-visitor');
+
+      function updateMinimapNodes() {
+        minimapArtLayer.innerHTML = '';
+        artworks.forEach((art, idx) => {
+          const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+          g.setAttribute('transform', `translate(${art.pos[0]}, ${art.pos[2]})`); g.style.cursor = 'pointer';
+          const isActive = idx === activeIdx, isReal = art.hasRealPhoto, isEmpty = art.isReserved && !isReal;
+          let el;
+          if (art.shape === 'circular') { el = document.createElementNS('http://www.w3.org/2000/svg', 'circle'); el.setAttribute('r', '0.9'); }
+          else { el = document.createElementNS('http://www.w3.org/2000/svg', 'rect'); el.setAttribute('x', '-0.85'); el.setAttribute('y', '-0.85'); el.setAttribute('width', '1.7'); el.setAttribute('height', '1.7'); el.setAttribute('rx', '0.24'); }
+          if (isReal) { el.setAttribute('fill', '#d4b886'); el.setAttribute('stroke', isActive ? '#ffffff' : '#0d0f11'); }
+          else if (isEmpty) { el.setAttribute('fill', 'transparent'); el.setAttribute('stroke', isActive ? '#ffffff' : '#d4b886'); el.setAttribute('stroke-dasharray', '0.32 0.22'); }
+          else { el.setAttribute('fill', '#b8bcc4'); el.setAttribute('fill-opacity', '0.52'); el.setAttribute('stroke', isActive ? '#ffffff' : '#b8bcc4'); }
+          el.setAttribute('stroke-width', isActive ? '0.28' : '0.16');
+          const txt = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+          txt.setAttribute('y', '0.33'); txt.setAttribute('text-anchor', 'middle'); txt.setAttribute('font-size', '0.84');
+          txt.setAttribute('fill', isReal ? '#111216' : '#f4eee2'); txt.setAttribute('font-weight', '700'); txt.textContent = art.code;
+          g.appendChild(el); g.appendChild(txt);
+          g.addEventListener('click', e => { e.stopPropagation(); stopTour(); focusArtwork(idx); });
+          minimapArtLayer.appendChild(g);
+        });
+      }
+      updateMinimapNodes();
+
+      document.getElementById('toggle-minimap-size').addEventListener('click', () => {
+        minimapPanel.classList.add('hidden'); minimapPanel.classList.remove('sm:block');
+      });
+      document.getElementById('bar-minimap-btn').addEventListener('click', () => {
+        if (minimapPanel.classList.contains('hidden')) { minimapPanel.classList.remove('hidden'); }
+        else { minimapPanel.classList.add('hidden'); minimapPanel.classList.remove('sm:block'); }
+      });
+
+      // ============================================================
+      // 9. 導覽、鏡頭移動、賞析卡、放大燈箱與 Web Audio 環境音
+      // ============================================================
+      const camTarget = new THREE.Vector3(0, EYE_Y, 5.8);
+      let yaw = 0, pitch = 0.04, targetYaw = 0, targetPitch = 0.04;
+      let isTransitioning = false, activeIdx = -1, isTour = false, tourTimer = 0, hasEntered = false;
+
+      function clampPos(v) {
+        v.x = Math.max(-ROOM_W / 2 + 1.0, Math.min(ROOM_W / 2 - 1.0, v.x));
+        v.z = Math.max(-ROOM_D / 2 + 1.0, Math.min(ROOM_D / 2 - 1.0, v.z));
+        const dPed = Math.hypot(v.x, v.z);
+        if (dPed < 1.48) { const k = 1.48 / (dPed || 1); v.x *= k; v.z *= k; }
+        [-3.55, 3.55].forEach(bx => {
+          const dx = v.x - bx, dz = v.z - 0.2;
+          if (Math.abs(dx) < 1.15 && Math.abs(dz) < 0.78) {
+            if (Math.abs(dz) / 0.78 > Math.abs(dx) / 1.15) v.z = 0.2 + (dz >= 0 ? 0.78 : -0.78);
+            else v.x = bx + (dx >= 0 ? 1.15 : -1.15);
+          }
+        });
+        v.y = EYE_Y;
+      }
+
+      const artworkDrawer = document.getElementById('artwork-drawer');
+      const manageDrawer = document.getElementById('manage-drawer');
+
+      function focusArtwork(idx) {
+        activeIdx = idx;
+        const art = artworks[idx], dims = getFrameDims(art);
+        const n = new THREE.Vector3(0, 0, 1).applyAxisAngle(new THREE.Vector3(0, 1, 0), art.rotY);
+        const isPortrait = window.innerHeight > window.innerWidth;
+        const dist = Math.max(dims.w, dims.h) * (isPortrait ? 2.15 : 1.56);
+        camTarget.set(art.pos[0] + n.x * dist, EYE_Y, art.pos[2] + n.z * dist);
+        clampPos(camTarget);
+        targetYaw = Math.atan2(-(art.pos[0] - camTarget.x), -(art.pos[2] - camTarget.z));
+        targetPitch = 0.06; isTransitioning = true;
+        updateMinimapNodes(); openArtworkCard(idx);
+      }
+
+      function openArtworkCard(idx) {
+        manageDrawer.classList.add('closed');
+        const art = artworks[idx];
+        document.getElementById('card-code').textContent = `${art.code} / 14`;
+        const badge = document.getElementById('card-source-badge');
+        if (art.hasRealPhoto) { badge.textContent = art.hasAlpha ? '實景原照（去背透明）' : '實景原照'; badge.className = 'text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 truncate'; }
+        else if (art.isReserved) { badge.textContent = '預留展位'; badge.className = 'text-[10px] px-2 py-0.5 rounded-full bg-[#d4b886]/20 text-[#d4b886] truncate'; }
+        else { badge.textContent = '程式示意'; badge.className = 'text-[10px] px-2 py-0.5 rounded-full bg-white/10 text-[#e8e0d2]/85 truncate'; }
+
+        document.getElementById('card-thumb').src = art.displayUrl;
+        document.getElementById('card-thumb-wrap').className = `w-52 h-52 overflow-hidden shadow-2xl cursor-pointer relative group ring-1 ring-[#d4b886]/35 flex items-center justify-center bg-black/35 ${art.shape === 'circular' ? 'rounded-full' : 'rounded-sm'}`;
+        document.getElementById('card-title').textContent = art.title;
+        document.getElementById('card-meta').textContent = `${art.wallName} · ${art.shape === 'circular' ? '圓形無框' : art.shape === 'auto' ? '自適應比例' : '方形無框'} · ${art.sizeText}`;
+        document.getElementById('card-verse').textContent = art.verse;
+        document.getElementById('card-desc').textContent = art.desc;
+        document.getElementById('card-file-info').textContent = art.filename ? `對應檔名：./${art.filename}` : '尚無預設圖檔';
+
+        const isFav = favSet.has(art.id);
+        document.getElementById('card-fav-heart').textContent = isFav ? '♥' : '♡';
+        document.getElementById('card-fav-heart').style.color = isFav ? '#e11d48' : '';
+        document.getElementById('card-fav-label').textContent = isFav ? '已收藏' : '收藏';
+        artworkDrawer.classList.remove('closed');
+      }
+
+      document.getElementById('close-artwork-drawer').addEventListener('click', () => artworkDrawer.classList.add('closed'));
+      const goPrev = () => { stopTour(); focusArtwork((activeIdx - 1 + artworks.length) % artworks.length); };
+      const goNext = () => { stopTour(); focusArtwork((activeIdx + 1) % artworks.length); };
+      document.getElementById('card-prev-btn').addEventListener('click', goPrev);
+      document.getElementById('card-next-btn').addEventListener('click', goNext);
+      document.getElementById('bar-prev-btn').addEventListener('click', goPrev);
+      document.getElementById('bar-next-btn').addEventListener('click', goNext);
+      document.getElementById('card-fav-btn').addEventListener('click', () => {
+        if (activeIdx < 0) return;
+        const art = artworks[activeIdx];
+        if (favSet.has(art.id)) favSet.delete(art.id); else { favSet.add(art.id); showToast(`已收藏《${art.title}》`); }
+        saveFavs(); openArtworkCard(activeIdx);
+      });
+
+      // Zoom 燈箱
+      const zoomModal = document.getElementById('zoom-modal'), zoomImg = document.getElementById('zoom-image'), zoomVp = document.getElementById('zoom-viewport');
+      let zScale = 1, zX = 0, zY = 0, zDrag = false, zSX = 0, zSY = 0;
+      const applyZoom = () => { zoomImg.style.transform = `translate(${zX}px,${zY}px) scale(${zScale})`; document.getElementById('zoom-scale-label').textContent = `${Math.round(zScale * 100)}%`; };
+      const openZoom = () => {
+        if (activeIdx < 0) return;
+        const art = artworks[activeIdx];
+        zoomImg.src = art.displayUrl; zoomImg.style.borderRadius = art.shape === 'circular' ? '9999px' : '4px';
+        document.getElementById('zoom-title').textContent = `${art.code} / 14 · ${art.title}`;
+        zScale = 1; zX = 0; zY = 0; applyZoom(); zoomModal.classList.remove('hidden'); zoomModal.classList.add('flex');
+      };
+      document.getElementById('card-zoom-btn').addEventListener('click', openZoom);
+      document.getElementById('card-thumb-wrap').addEventListener('click', openZoom);
+      document.getElementById('close-zoom-btn').addEventListener('click', () => { zoomModal.classList.add('hidden'); zoomModal.classList.remove('flex'); });
+      document.getElementById('zoom-in-btn').addEventListener('click', () => { zScale = Math.min(4, zScale + 0.35); applyZoom(); });
+      document.getElementById('zoom-out-btn').addEventListener('click', () => { zScale = Math.max(0.8, zScale - 0.35); if (zScale <= 1) { zX = 0; zY = 0; } applyZoom(); });
+      document.getElementById('zoom-reset-btn').addEventListener('click', () => { zScale = 1; zX = 0; zY = 0; applyZoom(); });
+      zoomVp.addEventListener('dblclick', () => { zScale = zScale > 1.2 ? 1 : 2.2; zX = 0; zY = 0; applyZoom(); });
+      zoomVp.addEventListener('wheel', e => { e.preventDefault(); zScale = Math.max(0.8, Math.min(4, zScale + (e.deltaY < 0 ? 0.18 : -0.18))); applyZoom(); }, { passive: false });
+      zoomVp.addEventListener('pointerdown', e => { zDrag = true; zSX = e.clientX - zX; zSY = e.clientY - zY; });
+      window.addEventListener('pointermove', e => { if (!zDrag) return; zX = e.clientX - zSX; zY = e.clientY - zSY; applyZoom(); });
+      window.addEventListener('pointerup', () => { zDrag = false; });
+
+      function nextTourIndex(fromIdx) {
+        for (let step = 1; step <= artworks.length; step++) {
+          const i = (fromIdx + step) % artworks.length;
+          if (!artworks[i].isReserved || artworks[i].hasRealPhoto) return i;
+        }
+        return 0;
+      }
+      function startTour() {
+        isTour = true; tourTimer = 0; focusArtwork(nextTourIndex(activeIdx < 0 ? -1 : activeIdx));
+        document.getElementById('tour-icon').textContent = '⏸'; document.getElementById('tour-label').textContent = '暫停導覽';
+      }
+      function stopTour() {
+        if (!isTour) return; isTour = false;
+        document.getElementById('tour-icon').textContent = '▶'; document.getElementById('tour-label').textContent = '自動導覽';
+      }
+      document.getElementById('top-tour-btn').addEventListener('click', () => isTour ? stopTour() : startTour());
+
+      let audioCtx = null, ambGain = null, isAudio = false;
+      document.getElementById('top-audio-btn').addEventListener('click', () => {
+        if (!isAudio) {
+          try {
+            const AC = window.AudioContext || window.webkitAudioContext;
+            if (!audioCtx) {
+              audioCtx = new AC(); ambGain = audioCtx.createGain(); ambGain.gain.value = 0; ambGain.connect(audioCtx.destination);
+              [130.81, 196.0, 261.63, 392.0].forEach((f, i) => {
+                const osc = audioCtx.createOscillator(); osc.type = 'sine'; osc.frequency.value = f;
+                const g = audioCtx.createGain(); g.gain.value = i === 0 ? 0.05 : 0.018;
+                osc.connect(g); g.connect(ambGain); osc.start();
+              });
+            }
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+            ambGain.gain.setTargetAtTime(0.6, audioCtx.currentTime, 1.0);
+            isAudio = true; document.getElementById('audio-icon').textContent = '🔊';
+            showToast('頌缽環境音已開啟');
+          } catch (e) {}
+        } else {
+          if (ambGain && audioCtx) ambGain.gain.setTargetAtTime(0, audioCtx.currentTime, 0.4);
+          isAudio = false; document.getElementById('audio-icon').textContent = '🔇';
+        }
+      });
+
+      // ============================================================
+      // 10. 狀態更新、管理抽屜、節流微調與雙模式匯出
+      // ============================================================
+      const urlSlotSelect = document.getElementById('url-target-slot');
+      artworks.forEach((a, i) => {
+        const opt = document.createElement('option'); opt.value = i; opt.textContent = `${a.code} ${a.title.slice(0, 4)}`;
+        urlSlotSelect.appendChild(opt);
+      });
+
+      function updateStatusBadges() {
+        const realCount = artworks.filter(a => a.hasRealPhoto).length;
+        const badge = document.getElementById('load-status-badge');
+        badge.textContent = realCount > 0 ? `實景載入 ${realCount}/13` : '預覽模式｜待讀取同資料夾原照';
+        document.getElementById('export-status-text').textContent = `實景原照 ${realCount} / 13 件`;
+        const q = document.getElementById('export-quality').value;
+        const est = (0.1 + realCount * (q === 'high' ? 0.65 : 0.38)).toFixed(1);
+        document.getElementById('export-est-size').textContent = `單檔內嵌預估：約 ${est} MB`;
+      }
+      document.getElementById('export-quality').addEventListener('change', updateStatusBadges);
+
+      const reRenderTimers = {};
+      function scheduleReRender(idx) {
+        clearTimeout(reRenderTimers[idx]);
+        reRenderTimers[idx] = setTimeout(() => {
+          const art = artworks[idx];
+          if (art.rawImg) {
+            const c = renderArtworkCanvas(art.rawImg, art, 1536);
+            rebuildArtGeometry(idx, c);
+            const th = document.getElementById(`slot-thumb-${idx}`); if (th) th.src = art.displayUrl;
+            if (activeIdx === idx && !artworkDrawer.classList.contains('closed')) document.getElementById('card-thumb').src = art.displayUrl;
+          } else {
+            rebuildArtGeometry(idx, generateFallbackCanvas(art));
+            const th = document.getElementById(`slot-thumb-${idx}`); if (th) th.src = art.displayUrl;
+          }
+        }, 65);
+      }
+
+      document.getElementById('global-crop-mode').addEventListener('change', e => {
+        globalCropMode = e.target.value;
+        artworks.forEach((_, i) => { if (artworks[i].rawImg) scheduleReRender(i); });
+        showToast(`已切換全域裁切模式：${e.target.options[e.target.selectedIndex].text}`);
+      });
+
+      function readFileAsImage(file) {
+        return new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onload = ev => {
+            const dataUrl = ev.target.result;
+            const img = new Image();
+            img.onload = () => resolve({ img, dataUrl });
+            img.onerror = () => reject(new Error('瀏覽器無法解碼此圖片'));
+            img.src = dataUrl;
+          };
+          reader.onerror = () => reject(new Error('讀取檔案失敗'));
+          reader.readAsDataURL(file);
+        });
+      }
+
+      function applyLoadedImage(idx, img, dataUrl) {
+        const art = artworks[idx];
+        art.rawImg = img; art.rawDataUrl = dataUrl;
+        art.hasRealPhoto = true; art.hasAlpha = detectTransparency(img);
+        const c = renderArtworkCanvas(img, art, 1536);
+        rebuildArtGeometry(idx, c);
+        updateStatusBadges(); updateMinimapNodes();
+      }
+
+      async function handleBatchFiles(fileList) {
+        const files = Array.from(fileList || []).filter(f => f.type.startsWith('image/') || /\.(jpe?g|png|webp|gif)$/i.test(f.name));
+        if (!files.length) { setStatus('未偵測到支援的圖片檔案（請使用 JPG / PNG / WebP）。', 'error'); return; }
+        const used = new Set(); let ok = 0;
+        for (const file of files.slice(0, 14)) {
+          let idx = artworks.findIndex((a, i) => !used.has(i) && !a.isReserved && file.name.includes(a.id));
+          if (idx === -1) idx = artworks.findIndex((a, i) => !used.has(i) && a.isReserved && !a.hasRealPhoto);
+          if (idx === -1) idx = artworks.findIndex((a, i) => !used.has(i) && !a.hasRealPhoto);
+          if (idx === -1) idx = artworks.findIndex((_, i) => !used.has(i));
+          if (idx === -1) break;
+          used.add(idx);
+          try {
+            const { img, dataUrl } = await readFileAsImage(file);
+            applyLoadedImage(idx, img, dataUrl);
+            ok++;
+          } catch (e) {}
+        }
+        renderManageSlots();
+        setStatus(`成功匯入 ${ok} 張照片並已更新至 3D 展牆。`, 'ok');
+        showToast(`成功匯入 ${ok} 張作品原照`);
+      }
+
+      document.getElementById('batch-file-input').addEventListener('change', e => {
+        try { handleBatchFiles(e.target.files); } finally { e.target.value = ''; }
+      });
+
+      const dz = document.getElementById('batch-dropzone');
+      dz.addEventListener('dragover', e => { e.preventDefault(); dz.classList.add('bg-[#d4b886]/20'); });
+      dz.addEventListener('dragleave', () => dz.classList.remove('bg-[#d4b886]/20'));
+      dz.addEventListener('drop', e => { e.preventDefault(); dz.classList.remove('bg-[#d4b886]/20'); handleBatchFiles(e.dataTransfer.files); });
+
+      window.addEventListener('paste', e => {
+        if (manageDrawer.classList.contains('closed')) return;
+        const items = (e.clipboardData && e.clipboardData.items) || [];
+        const imgs = [];
+        for (const it of items) if (it.type && it.type.startsWith('image/')) { const f = it.getAsFile(); if (f) imgs.push(f); }
+        if (imgs.length) { e.preventDefault(); handleBatchFiles(imgs); }
+      });
+
+      document.getElementById('url-import-btn').addEventListener('click', () => {
+        const idx = +urlSlotSelect.value || 0;
+        const url = document.getElementById('url-import-input').value.trim();
+        if (!url) return;
+        const img = new Image();
+        img.onload = () => {
+          applyLoadedImage(idx, img, url);
+          renderManageSlots();
+          setStatus(`展位 ${artworks[idx].code} 已成功載入圖片。`, 'ok');
+        };
+        img.onerror = () => setStatus(`載入失敗：無法讀取 ${url}`, 'error');
+        img.src = url;
+      });
+
+      function renderManageSlots() {
+        const list = document.getElementById('manage-slots-list'); list.innerHTML = '';
+        artworks.forEach((art, idx) => {
+          const badge = art.hasRealPhoto
+            ? '<span class="px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300">實景原照</span>'
+            : (art.isReserved ? '<span class="px-1.5 py-0.5 rounded bg-white/10 text-[#d4b886]">預留展位</span>' : '<span class="px-1.5 py-0.5 rounded bg-white/10 text-[#b8bcc4]">程式示意</span>');
+          const el = document.createElement('div');
+          el.className = 'rounded-2xl border border-[#d4b886]/22 bg-black/30 overflow-hidden';
+          el.innerHTML = `
+            <div class="p-2.5 flex items-center gap-2.5">
+              <div class="w-12 h-12 shrink-0 overflow-hidden bg-black/50 ring-1 ring-[#d4b886]/30 flex items-center justify-center ${art.shape === 'circular' ? 'rounded-full' : 'rounded-md'}">
+                <img id="slot-thumb-${idx}" src="${art.displayUrl}" class="w-full h-full object-contain" />
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="flex items-center gap-1.5"><span class="font-semibold text-[11px] text-[#d4b886]">${art.code}</span><span class="font-serif-tc font-semibold text-xs text-[#f4eee2] truncate">${art.title}</span></div>
+                <div class="mt-0.5 text-[10px] flex items-center gap-1.5">${badge}<span class="text-[#e8e0d2]/50 font-mono truncate">${art.filename || '無預設'}</span></div>
+              </div>
+              <div class="flex flex-col gap-1 shrink-0">
+                <div class="native-file-wrap px-2.5 py-1 rounded-lg bg-[#d4b886] text-[#111216] font-semibold text-[10px] text-center hover:bg-[#e1c48b]">
+                  <input type="file" accept="image/*" class="native-file-input slot-file" data-idx="${idx}" />
+                  <span>選取照片</span>
+                </div>
+                <button class="px-2.5 py-1 rounded-lg border border-[#d4b886]/35 text-[10px] text-[#e8e0d2] hover:bg-[#d4b886]/10 slot-toggle" data-idx="${idx}">微調</button>
+              </div>
+            </div>
+            <div id="slot-panel-${idx}" class="hidden px-3 pb-3 pt-2 border-t border-[#d4b886]/15 space-y-2 text-[10px] text-[#e8e0d2]/85">
+              <div class="grid grid-cols-2 gap-2">
+                <div><span>裁切模式</span><select class="field-input mt-0.5 s-cmode" data-idx="${idx}">
+                  <option value="inherit" ${art.cropMode === 'inherit' ? 'selected' : ''}>跟隨全域</option>
+                  <option value="calibrated" ${art.cropMode === 'calibrated' ? 'selected' : ''}>精準貼邊</option>
+                  <option value="auto" ${art.cropMode === 'auto' ? 'selected' : ''}>智慧偵測</option>
+                  <option value="raw" ${art.cropMode === 'raw' ? 'selected' : ''}>原照完整</option>
+                </select></div>
+                <div><span>畫作形狀</span><select class="field-input mt-0.5 s-shape" data-idx="${idx}">
+                  <option value="square" ${art.shape === 'square' ? 'selected' : ''}>方形無框</option>
+                  <option value="circular" ${art.shape === 'circular' ? 'selected' : ''}>圓形無框</option>
+                  <option value="auto" ${art.shape === 'auto' ? 'selected' : ''}>自適應比例</option>
+                </select></div>
+              </div>
+              <div class="grid grid-cols-3 gap-2">
+                <div><div class="flex justify-between"><span>縮放</span><span id="zm-val-${idx}">${art.zoom.toFixed(2)}x</span></div><input type="range" min="0.5" max="1.8" step="0.02" value="${art.zoom}" data-idx="${idx}" class="gold-range w-full s-zoom" /></div>
+                <div><div class="flex justify-between"><span>偏移 X</span><span id="ox-val-${idx}">${art.offsetX}%</span></div><input type="range" min="-25" max="25" value="${art.offsetX}" data-idx="${idx}" class="gold-range w-full s-ox" /></div>
+                <div><div class="flex justify-between"><span>偏移 Y</span><span id="oy-val-${idx}">${art.offsetY}%</span></div><input type="range" min="-25" max="25" value="${art.offsetY}" data-idx="${idx}" class="gold-range w-full s-oy" /></div>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <div><div class="flex justify-between"><span>亮度</span><span id="br-val-${idx}">${art.brightness.toFixed(2)}</span></div><input type="range" min="0.6" max="1.5" step="0.02" value="${art.brightness}" data-idx="${idx}" class="gold-range w-full s-br" /></div>
+                <div><div class="flex justify-between"><span>對比</span><span id="ct-val-${idx}">${art.contrast.toFixed(2)}</span></div><input type="range" min="0.7" max="1.5" step="0.02" value="${art.contrast}" data-idx="${idx}" class="gold-range w-full s-ct" /></div>
+              </div>
+              <input class="field-input s-meta" data-idx="${idx}" data-field="title" value="${art.title}" placeholder="標題" />
+              <input class="field-input s-meta" data-idx="${idx}" data-field="verse" value="${art.verse}" placeholder="題字" />
+              <textarea class="field-input s-meta" data-idx="${idx}" data-field="desc" rows="2" placeholder="賞析文字">${art.desc}</textarea>
+              <div class="flex justify-between pt-1">
+                <button class="text-[#d4b886] hover:underline s-go" data-idx="${idx}">前往觀看 →</button>
+                <button class="text-[#e8e0d2]/55 hover:text-[#f4eee2] s-reset" data-idx="${idx}">重設微調</button>
+              </div>
+            </div>
+          `;
+          list.appendChild(el);
+        });
+
+        list.querySelectorAll('.slot-toggle').forEach(b => b.addEventListener('click', () => document.getElementById(`slot-panel-${b.dataset.idx}`).classList.toggle('hidden')));
+        list.querySelectorAll('.slot-file').forEach(inp => inp.addEventListener('change', async e => {
+          const f = e.target.files && e.target.files[0]; if (!f) return;
+          try { const { img, dataUrl } = await readFileAsImage(f); applyLoadedImage(+inp.dataset.idx, img, dataUrl); renderManageSlots(); setStatus(`展位 ${artworks[+inp.dataset.idx].code} 已更新照片。`, 'ok'); }
+          catch (err) { setStatus(`讀取失敗：${err.message}`, 'error'); }
+          finally { e.target.value = ''; }
+        }));
+        list.querySelectorAll('.s-cmode').forEach(s => s.addEventListener('change', () => { artworks[+s.dataset.idx].cropMode = s.value; scheduleReRender(+s.dataset.idx); }));
+        list.querySelectorAll('.s-shape').forEach(s => s.addEventListener('change', () => { artworks[+s.dataset.idx].shape = s.value; scheduleReRender(+s.dataset.idx); updateMinimapNodes(); }));
+        const bindS = (sel, key, lbl, fmt) => list.querySelectorAll(sel).forEach(s => s.addEventListener('input', () => {
+          const idx = +s.dataset.idx; artworks[idx][key] = +s.value;
+          const t = document.getElementById(`${lbl}-${idx}`); if (t) t.textContent = fmt(+s.value);
+          scheduleReRender(idx);
+        }));
+        bindS('.s-zoom', 'zoom', 'zm-val', v => `${v.toFixed(2)}x`);
+        bindS('.s-ox', 'offsetX', 'ox-val', v => `${v}%`);
+        bindS('.s-oy', 'offsetY', 'oy-val', v => `${v}%`);
+        bindS('.s-br', 'brightness', 'br-val', v => v.toFixed(2));
+        bindS('.s-ct', 'contrast', 'ct-val', v => v.toFixed(2));
+        list.querySelectorAll('.s-meta').forEach(inp => inp.addEventListener('input', () => {
+          const idx = +inp.dataset.idx; artworks[idx][inp.dataset.field] = inp.value;
+          if (inp.dataset.field === 'title') refreshPlaque(idx);
+        }));
+        list.querySelectorAll('.s-go').forEach(b => b.addEventListener('click', () => { manageDrawer.classList.add('closed'); focusArtwork(+b.dataset.idx); }));
+        list.querySelectorAll('.s-reset').forEach(b => b.addEventListener('click', () => {
+          const idx = +b.dataset.idx, base = BASE_ARTWORKS[idx];
+          Object.assign(artworks[idx], { cropMode: 'inherit', zoom: 1.0, offsetX: 0, offsetY: 0, brightness: 1.0, contrast: 1.0, shape: base.shape, title: base.title, verse: base.verse, desc: base.desc });
+          refreshPlaque(idx); scheduleReRender(idx); renderManageSlots();
+        }));
+      }
+
+      async function exportHtmlFile(embedImages) {
+        setStatus(embedImages ? '正在打包含圖單一 HTML 檔，請稍候…' : '正在匯出輕量設定版 index.html…', 'info');
+        const viewerOnly = document.getElementById('export-viewer-only').checked;
+        const q = document.getElementById('export-quality').value;
+        const maxSide = q === 'high' ? 2048 : 1536;
+        const jpegQ = q === 'high' ? 0.92 : 0.86;
+
+        const payload = { theme: currentThemeKey, globalCropMode, viewerOnly, items: {} };
+        for (const art of artworks) {
+          const item = {
+            title: art.title, verse: art.verse, desc: art.desc, shape: art.shape,
+            cropMode: art.cropMode, zoom: art.zoom, offsetX: art.offsetX, offsetY: art.offsetY,
+            brightness: art.brightness, contrast: art.contrast, hasAlpha: art.hasAlpha
+          };
+          if (embedImages && art.hasRealPhoto && art.rawImg) {
+            const c = renderArtworkCanvas(art.rawImg, art, maxSide);
+            item.embeddedUrl = art.hasAlpha ? c.toDataURL('image/png') : c.toDataURL('image/jpeg', jpegQ);
+          }
+          payload.items[art.id] = item;
+        }
+
+        const clone = document.documentElement.cloneNode(true);
+        clone.querySelector('#embedded-gallery-data').textContent = JSON.stringify(payload);
+        if (viewerOnly) clone.querySelector('body').classList.add('viewer-only');
+        else clone.querySelector('body').classList.remove('viewer-only');
+        const ov = clone.querySelector('#welcome-overlay'); if (ov) { ov.style.opacity = '1'; ov.style.display = 'flex'; }
+
+        const filename = embedImages ? '如是無住_14件_3D線上畫展.html' : 'index.html';
+        const blob = new Blob(['<!DOCTYPE html>\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });
+        const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = filename;
+        document.body.appendChild(a); a.click(); a.remove();
+        setStatus(`匯出完成：${filename}`, 'ok');
+        showToast(`已下載 ${filename}`);
+      }
+
+      document.getElementById('export-settings-btn').addEventListener('click', () => exportHtmlFile(false));
+      document.getElementById('export-embedded-btn').addEventListener('click', () => exportHtmlFile(true));
+      document.getElementById('open-manage-btn').addEventListener('click', () => { stopTour(); artworkDrawer.classList.add('closed'); renderManageSlots(); manageDrawer.classList.remove('closed'); });
+      document.getElementById('close-manage-drawer').addEventListener('click', () => manageDrawer.classList.add('closed'));
+
+      const enterGallery = autoTour => {
+        hasEntered = true;
+        const ov = document.getElementById('welcome-overlay'); ov.style.opacity = '0';
+        setTimeout(() => { ov.style.display = 'none'; }, 500);
+        if (autoTour) startTour();
+      };
+      document.getElementById('enter-gallery-btn').addEventListener('click', () => enterGallery(false));
+      document.getElementById('intro-tour-btn').addEventListener('click', () => enterGallery(true));
+
+      // ============================================================
+      // 11. 啟動載入順序：1. 內嵌資料 -> 2. 靜默載入同資料夾 ./IMG_09XX.jpeg
+      // ============================================================
+      function bootstrapPhotos() {
+        try {
+          const emb = JSON.parse(document.getElementById('embedded-gallery-data').textContent.trim() || '{}');
+          if (emb && emb.items && Object.keys(emb.items).length > 0) {
+            if (emb.viewerOnly) document.body.classList.add('viewer-only');
+            if (emb.globalCropMode) { globalCropMode = emb.globalCropMode; document.getElementById('global-crop-mode').value = emb.globalCropMode; }
+            if (emb.theme && THEMES[emb.theme]) applyTheme(emb.theme);
+            artworks.forEach((art, idx) => {
+              const d = emb.items[art.id]; if (!d) return;
+              Object.assign(art, {
+                title: d.title, verse: d.verse, desc: d.desc, shape: d.shape,
+                cropMode: d.cropMode || 'inherit', zoom: d.zoom || 1, offsetX: d.offsetX || 0, offsetY: d.offsetY || 0,
+                brightness: d.brightness || 1, contrast: d.contrast || 1, hasAlpha: !!d.hasAlpha
+              });
+              refreshPlaque(idx);
+              if (d.embeddedUrl) {
+                const img = new Image();
+                img.onload = () => applyLoadedImage(idx, img, d.embeddedUrl);
+                img.src = d.embeddedUrl;
+              }
+            });
+          }
+        } catch (e) {}
+
+        // 靜默嘗試讀取同資料夾 ./IMG_09XX.jpeg（不設 crossOrigin 確保同網域 / GitHub Pages 無 CORS 問題）
+        artworks.forEach((art, idx) => {
+          if (!art.filename || art.hasRealPhoto) return;
+          const img = new Image();
+          img.onload = () => {
+            try {
+              art.rawImg = img;
+              art.hasRealPhoto = true;
+              art.hasAlpha = detectTransparency(img);
+              const c = renderArtworkCanvas(img, art, 1536);
+              rebuildArtGeometry(idx, c);
+              updateStatusBadges();
+              updateMinimapNodes();
+            } catch (err) {}
+          };
+          img.onerror = () => {};
+          img.src = `./${art.filename}`;
+        });
+        updateStatusBadges();
+      }
+      bootstrapPhotos();
+
+      // ============================================================
+      // 12. 互動控制與主渲染迴圈
+      // ============================================================
+      const raycaster = new THREE.Raycaster(), ndc = new THREE.Vector2(), keys = {};
+      let isDown = false, moved = false, lx = 0, ly = 0;
+      const setNDC = (x, y) => { const r = renderer.domElement.getBoundingClientRect(); ndc.x = ((x - r.left) / r.width) * 2 - 1; ndc.y = -((y - r.top) / r.height) * 2 + 1; };
+
+      renderer.domElement.addEventListener('pointerdown', e => { if (!hasEntered) return; isDown = true; moved = false; lx = e.clientX; ly = e.clientY; });
+      window.addEventListener('pointermove', e => {
+        if (!hasEntered) return; setNDC(e.clientX, e.clientY);
+        if (isDown) {
+          const dx = e.clientX - lx, dy = e.clientY - ly;
+          if (Math.abs(dx) + Math.abs(dy) > 2) { moved = true; stopTour(); targetYaw -= dx * 0.004; targetPitch = Math.max(-0.5, Math.min(0.56, targetPitch - dy * 0.0034)); }
+          lx = e.clientX; ly = e.clientY;
+        } else {
+          raycaster.setFromCamera(ndc, camera);
+          const hits = raycaster.intersectObject(floorMesh);
+          if (hits.length) { rippleMesh.position.set(hits[0].point.x, 0.018, hits[0].point.z); rippleMesh.visible = true; } else rippleMesh.visible = false;
+        }
+      });
+      window.addEventListener('pointerup', () => {
+        if (!hasEntered || !isDown) return; isDown = false; if (moved) return;
+        raycaster.setFromCamera(ndc, camera);
+        const ah = raycaster.intersectObjects(clickableObjects, false);
+        if (ah.length) { stopTour(); focusArtwork(ah[0].object.userData.artworkIndex); return; }
+        const fh = raycaster.intersectObject(floorMesh);
+        if (fh.length) { stopTour(); camTarget.set(fh[0].point.x, EYE_Y, fh[0].point.z); clampPos(camTarget); isTransitioning = true; }
+      });
+
+      window.addEventListener('keydown', e => { if (hasEntered && !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) keys[e.key.toLowerCase()] = true; });
+      window.addEventListener('keyup', e => { keys[e.key.toLowerCase()] = false; });
+      window.addEventListener('resize', () => { camera.aspect = window.innerWidth / window.innerHeight; camera.updateProjectionMatrix(); renderer.setSize(window.innerWidth, window.innerHeight); });
+
+      const clock = new THREE.Clock(), fwd = new THREE.Vector3(), right = new THREE.Vector3();
+      function animate() {
+        requestAnimationFrame(animate);
+        const dt = Math.min(clock.getDelta(), 0.05), t = clock.getElapsedTime();
+        enso.rotation.y = Math.sin(t * 0.35) * 0.18;
+        const p = 0.92 + Math.sin(t * 4) * 0.08; rippleMesh.scale.set(p, p, 1);
+
+        if (!hasEntered) {
+          targetYaw = Math.sin(t * 0.14) * 0.3; targetPitch = 0.04;
+        } else {
+          const sp = 4.0 * dt;
+          if (keys.w || keys.arrowup || keys.s || keys.arrowdown || keys.a || keys.arrowleft || keys.d || keys.arrowright) {
+            stopTour(); isTransitioning = false;
+            fwd.set(-Math.sin(yaw), 0, -Math.cos(yaw)); right.set(Math.cos(yaw), 0, -Math.sin(yaw));
+            if (keys.w || keys.arrowup) camTarget.addScaledVector(fwd, sp);
+            if (keys.s || keys.arrowdown) camTarget.addScaledVector(fwd, -sp);
+            if (keys.d || keys.arrowright) camTarget.addScaledVector(right, sp);
+            if (keys.a || keys.arrowleft) camTarget.addScaledVector(right, -sp);
+            clampPos(camTarget); camera.position.lerp(camTarget, 0.22);
+          } else if (isTransitioning) {
+            camera.position.lerp(camTarget, 0.068);
+            if (camera.position.distanceTo(camTarget) < 0.03) isTransitioning = false;
+          }
+          if (isTour) { tourTimer += dt; if (tourTimer >= 6.4) { tourTimer = 0; focusArtwork(nextTourIndex(activeIdx)); } }
+        }
+        yaw += (targetYaw - yaw) * 0.1; pitch += (targetPitch - pitch) * 0.1;
+        camera.rotation.order = 'YXZ'; camera.rotation.y = yaw; camera.rotation.x = pitch;
+        minimapVisitor.setAttribute('transform', `translate(${camera.position.x.toFixed(2)}, ${camera.position.z.toFixed(2)}) rotate(${(-yaw * 180 / Math.PI).toFixed(1)})`);
+        renderer.render(scene, camera);
+      }
+
+      window.onload = function () { animate(); };
+    })();
+  </script>
+</body>
+</html>
