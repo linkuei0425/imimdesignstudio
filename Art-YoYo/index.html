@@ -2,681 +2,1551 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<title>如是・無住｜金剛經當代書藝 3D 線上畫展</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>如是・無住｜金剛經當代書藝 3D 線上畫展（典藏 14 件・立體建築修復版）</title>
 <style>
-:root{--bg:#25282c;--panel:rgba(14,16,19,.84);--gold:#d4b47a;--gold-dim:rgba(212,180,122,.28);--txt:#f4efe6;--sub:#c8beac;--serif:"Noto Serif TC","Songti TC","PMingLiU",Georgia,serif;--sans:"PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
-*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(--txt);font-family:var(--sans);user-select:none}
-.hidden{display:none!important}
-#intro{position:fixed;inset:0;z-index:900;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;background:radial-gradient(circle at 50% 32%,#343940 0%,#1a1d21 62%,#0f1114 100%)}
-#intro .eyebrow{font-size:11px;letter-spacing:.38em;color:var(--gold);margin-bottom:14px}
-#intro h1{font-family:var(--serif);font-size:clamp(34px,9vw,62px);font-weight:500;letter-spacing:.26em;text-indent:.26em;color:var(--txt);text-shadow:0 8px 32px rgba(0,0,0,.6)}
-#intro .subtitle{font-family:var(--serif);font-size:clamp(14px,3.6vw,18px);letter-spacing:.2em;color:var(--sub);margin-top:12px}
-#intro-status{font-size:12px;color:var(--gold);margin-top:18px;padding:6px 14px;border:1px solid var(--gold-dim);border-radius:999px;background:rgba(0,0,0,.28)}
-.intro-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
-.btn{appearance:none;border:1px solid var(--gold-dim);background:rgba(20,22,26,.78);color:var(--txt);padding:10px 18px;border-radius:999px;font-size:13px;letter-spacing:.08em;cursor:pointer;font-family:var(--sans);transition:transform .16s,background .2s,border-color .2s}
-.btn:active{transform:scale(.96)}
-.btn-primary{background:linear-gradient(135deg,#e2c58d,#b89253);color:#141518;border-color:#e2c58d;font-weight:600;padding:13px 28px;font-size:14px;box-shadow:0 10px 28px rgba(0,0,0,.45)}
-.btn-secondary{padding:13px 24px;font-size:14px;border-color:rgba(212,180,122,.5)}
-#intro .hint{font-size:11px;color:rgba(200,190,172,.68);margin-top:26px;line-height:1.7}
-#canvas-wrap{position:fixed;inset:0;width:100%;height:100%;touch-action:none;z-index:1}
-#canvas-wrap canvas{display:block;width:100%;height:100%;touch-action:none}
-#gallery-2d{position:fixed;inset:0;z-index:5;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:74px 18px 88px;background:var(--bg);transition:background .35s}
-.grid-2d{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:34px 26px}
-.card-2d{display:flex;flex-direction:column;align-items:center;cursor:pointer;padding:24px 18px 18px;border-radius:16px;position:relative;transition:transform .25s}
-.card-2d:active{transform:scale(.98)}
-.card-2d .halo{position:absolute;top:0;left:50%;transform:translateX(-50%);width:260px;height:240px;background:radial-gradient(circle,rgba(255,216,158,.28) 0%,rgba(255,210,140,.08) 42%,transparent 72%);pointer-events:none}
-.card-2d .art-box{position:relative;z-index:1;width:100%;max-width:236px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 34px rgba(0,0,0,.52)}
-.card-2d .art-box.circle{border-radius:50%;overflow:hidden}
-.card-2d img{width:100%;height:100%;object-fit:cover;display:block}
-.card-2d .plaque{margin-top:16px;text-align:center;border-top:1px solid var(--gold-dim);padding-top:9px;width:82%}
-.card-2d .p-title{font-family:var(--serif);font-size:15px;letter-spacing:.08em;color:var(--txt)}
-.card-2d .p-sub{font-size:11px;color:var(--gold);margin-top:3px;letter-spacing:.1em}
-#topbar{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:max(10px,env(safe-area-inset-top)) 12px 10px;background:linear-gradient(to bottom,rgba(10,12,14,.86),rgba(10,12,14,0));pointer-events:none}
-#topbar>*{pointer-events:auto}
-.brand{display:flex;align-items:center;gap:8px;min-width:0}
-.brand .mark{font-family:var(--serif);font-size:15px;letter-spacing:.14em;color:var(--txt);white-space:nowrap}
-#live-badge{font-size:11px;color:var(--gold);border:1px solid var(--gold-dim);background:var(--panel);padding:3px 9px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(10px)}
-.top-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
-.pill{font-size:12px;padding:6px 11px;border-radius:999px;background:var(--panel);border:1px solid var(--gold-dim);color:var(--txt);cursor:pointer;backdrop-filter:blur(10px);white-space:nowrap;font-family:var(--sans)}
-.pill.active{background:rgba(212,180,122,.24);border-color:var(--gold);color:#f7dfb0}
-#bottombar{position:fixed;left:50%;bottom:max(12px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:999px;background:var(--panel);border:1px solid var(--gold-dim);backdrop-filter:blur(14px);max-width:96vw;box-shadow:0 12px 30px rgba(0,0,0,.5)}
-#bottombar .pill{background:transparent;border-color:transparent;padding:7px 11px;font-size:12px}
-#bottombar .pill.active{background:rgba(212,180,122,.22);border-color:var(--gold-dim)}
-#nav-label{font-family:var(--serif);font-size:12px;color:var(--gold);padding:0 6px;max-width:128px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:center}
-.drawer{position:fixed;top:0;right:0;bottom:0;width:min(340px,90vw);z-index:120;background:rgba(14,16,19,.95);border-left:1px solid var(--gold-dim);backdrop-filter:blur(16px);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .26s ease}
-.drawer.open{transform:translateX(0)}
-.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:max(14px,env(safe-area-inset-top)) 16px 14px;border-bottom:1px solid var(--gold-dim)}
-.drawer-head h2{font-family:var(--serif);font-size:16px;letter-spacing:.14em;color:var(--gold)}
-.drawer-body{flex:1;overflow-y:auto;padding:12px 16px 28px}
-.cat-item{display:flex;align-items:center;gap:12px;padding:10px;border-radius:10px;cursor:pointer;border:1px solid transparent;margin-bottom:6px}
-.cat-item:hover,.cat-item.current{background:rgba(212,180,122,.12);border-color:var(--gold-dim)}
-.cat-num{font-family:var(--serif);font-size:13px;color:var(--gold);width:24px;flex-shrink:0}
-.cat-info .t{font-family:var(--serif);font-size:14px;color:var(--txt)}
-.cat-info .s{font-size:11px;color:var(--sub);margin-top:2px}
-.set-group{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}
-.set-group label{display:flex;justify-content:space-between;font-size:12px;color:var(--sub);margin-bottom:8px}
-.set-group input[type=range]{width:100%;accent-color:var(--gold)}
-.set-row{display:flex;gap:8px;flex-wrap:wrap}
-#modal{position:fixed;inset:0;z-index:200;background:rgba(8,10,12,.92);backdrop-filter:blur(14px);display:flex;align-items:center;justify-content:center;padding:16px}
-.modal-card{width:100%;max-width:760px;max-height:92vh;overflow-y:auto;background:#15181c;border:1px solid var(--gold-dim);border-radius:18px;padding:20px;box-shadow:0 24px 60px rgba(0,0,0,.7)}
-.modal-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
-.modal-num{font-size:12px;letter-spacing:.2em;color:var(--gold)}
-.modal-img-wrap{width:100%;background:#0e1013;border-radius:12px;padding:18px;display:flex;align-items:center;justify-content:center;overflow:hidden;min-height:240px}
-.modal-img-wrap img{max-width:100%;max-height:50vh;object-fit:contain;transition:transform .28s ease;box-shadow:0 12px 30px rgba(0,0,0,.6)}
-.modal-img-wrap img.circle{border-radius:50%}
-.modal-img-wrap img.zoomed{transform:scale(1.85);cursor:zoom-out}
-.modal-title{font-family:var(--serif);font-size:clamp(20px,5vw,26px);letter-spacing:.12em;margin-top:16px;text-align:center}
-.modal-sub{font-size:12px;color:var(--gold);text-align:center;margin-top:6px;letter-spacing:.1em}
-.modal-note{font-size:13px;line-height:1.85;color:#dfd7c8;margin-top:14px;padding:12px 14px;background:rgba(255,255,255,.04);border-left:2px solid var(--gold);border-radius:6px}
-.modal-actions{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:16px;flex-wrap:wrap}
-#err-banner{position:fixed;left:12px;bottom:68px;z-index:999;max-width:min(360px,88vw);background:rgba(92,24,24,.94);color:#ffd8d8;border:1px solid rgba(255,130,130,.5);padding:10px 12px;border-radius:10px;font-size:12px;line-height:1.5}
-#err-banner button{margin-left:8px;background:none;border:none;color:#fff;font-weight:700;cursor:pointer}
-@media(max-width:600px){
-  .brand .mark{font-size:13px}
-  .top-tools .pill{font-size:11px;padding:5px 8px}
-  #nav-label{max-width:86px;font-size:11px}
-}
+  :root {
+    --bg: #181a1e;
+    --wall-ui: #24262b;
+    --panel: rgba(14, 15, 19, 0.84);
+    --panel-solid: #111318;
+    --gold: #d2b274;
+    --gold-bright: #ebd29b;
+    --gold-dim: rgba(210, 178, 116, 0.30);
+    --text: #f3eee5;
+    --sub: #b8ae9c;
+    --serif: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+    --sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    width: 100%; height: 100%; overflow: hidden;
+    background: var(--bg); color: var(--text); font-family: var(--sans);
+    user-select: none;
+  }
+  .hidden { display: none !important; }
+
+  /* ================= 封面遮罩 (#cover) ================= */
+  #cover {
+    position: fixed; inset: 0; z-index: 1000;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 28px 20px; text-align: center;
+    background:
+      radial-gradient(ellipse at 50% 24%, rgba(210, 178, 116, 0.14) 0%, transparent 55%),
+      radial-gradient(circle at 50% 45%, #262930 0%, #15171b 60%, #0b0c0f 100%);
+  }
+  #cover .frame-ring {
+    width: min(560px, 92vw);
+    padding: 40px 28px;
+    border: 1px solid var(--gold-dim);
+    border-radius: 20px;
+    background: rgba(14, 16, 20, 0.62);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  }
+  #cover .eyebrow {
+    font-size: 11px; letter-spacing: 0.36em; color: var(--gold); margin-bottom: 14px;
+    text-transform: uppercase;
+  }
+  #cover h1 {
+    font-family: var(--serif); font-size: clamp(34px, 8.5vw, 58px);
+    font-weight: 500; letter-spacing: 0.24em; text-indent: 0.24em;
+    color: var(--text); text-shadow: 0 10px 32px rgba(0, 0, 0, 0.65);
+  }
+  #cover .subtitle {
+    font-family: var(--serif); font-size: clamp(14px, 3.6vw, 17px);
+    letter-spacing: 0.16em; color: var(--sub); margin-top: 12px;
+  }
+  #cover .edition {
+    display: inline-block; margin-top: 16px;
+    font-size: 11px; letter-spacing: 0.12em; color: var(--gold-bright);
+    padding: 5px 14px; border-radius: 999px;
+    border: 1px solid var(--gold-dim); background: rgba(210, 178, 116, 0.08);
+  }
+  #cover-actions {
+    display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 28px;
+  }
+  .btn {
+    appearance: none; border: 1px solid var(--gold-dim);
+    background: rgba(22, 24, 30, 0.85); color: var(--text);
+    padding: 10px 18px; border-radius: 999px; font-size: 13px;
+    letter-spacing: 0.08em; cursor: pointer; font-family: var(--sans);
+    transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease;
+  }
+  .btn:hover { border-color: var(--gold); background: rgba(34, 37, 45, 0.92); }
+  .btn:active { transform: scale(0.96); }
+  .btn-primary {
+    background: linear-gradient(135deg, #e2c88f 0%, #b58d4b 100%);
+    color: #121316; border-color: #e2c88f; font-weight: 600;
+    padding: 13px 28px; font-size: 14px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+  }
+  .btn-primary:hover { background: linear-gradient(135deg, #edd7a6 0%, #c39a55 100%); }
+  .btn-secondary { padding: 13px 24px; font-size: 14px; border-color: rgba(210, 178, 116, 0.55); }
+  #cover .hint {
+    font-size: 11px; color: rgba(184, 174, 156, 0.78); margin-top: 22px; line-height: 1.75;
+  }
+
+  /* ================= 3D 畫布與 2D 畫廊 ================= */
+  #canvas-wrap { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 1; touch-action: none; }
+  #canvas-wrap canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+  #canvas-wrap canvas:active { cursor: grabbing; }
+
+  #gallery-2d {
+    position: fixed; inset: 0; z-index: 5;
+    overflow-y: auto; -webkit-overflow-scrolling: touch;
+    padding: 68px 18px 80px;
+    background: var(--wall-ui); transition: background 0.35s ease;
+  }
+  .grid-2d {
+    max-width: 1280px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(248px, 1fr));
+    gap: 32px 24px;
+  }
+  .card-2d {
+    position: relative; display: flex; flex-direction: column; align-items: center;
+    padding: 26px 18px 20px; border-radius: 16px; cursor: pointer;
+    background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(0,0,0,0.16));
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: transform 0.22s ease, border-color 0.22s ease;
+  }
+  .card-2d:hover { transform: translateY(-4px); border-color: var(--gold-dim); }
+  .card-2d .halo {
+    position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+    width: 260px; height: 240px; pointer-events: none;
+    background: radial-gradient(circle, rgba(255, 214, 152, 0.22) 0%, rgba(255, 200, 128, 0.06) 46%, transparent 72%);
+  }
+  .card-2d .art-box {
+    position: relative; z-index: 1; width: 100%; max-width: 224px; aspect-ratio: 1 / 1;
+    box-shadow: 0 18px 34px rgba(0, 0, 0, 0.55), 0 4px 10px rgba(0, 0, 0, 0.35);
+    border: 2px solid rgba(255, 255, 255, 0.06);
+  }
+  .card-2d .art-box.circle { border-radius: 50%; overflow: hidden; }
+  .card-2d img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .card-2d .plaque {
+    margin-top: 16px; width: 88%; padding-top: 10px; text-align: center;
+    border-top: 1px solid var(--gold-dim);
+  }
+  .card-2d .p-num { font-size: 10px; letter-spacing: 0.2em; color: var(--gold); }
+  .card-2d .p-title { font-family: var(--serif); font-size: 14px; letter-spacing: 0.06em; margin-top: 4px; color: var(--text); }
+  .card-2d .p-sub { font-size: 11px; color: var(--sub); margin-top: 3px; }
+
+  /* ================= 頂部超薄工具列 (48px) ================= */
+  #topbar {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 40; height: 48px;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    padding: 0 12px;
+    background: rgba(12, 13, 17, 0.80);
+    border-bottom: 1px solid var(--gold-dim);
+    backdrop-filter: blur(14px);
+  }
+  .brand { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .brand .mark {
+    font-family: var(--serif); font-size: 15px; letter-spacing: 0.14em;
+    color: var(--text); white-space: nowrap;
+  }
+  #status-pill {
+    display: inline-flex; align-items: center; gap: 5px;
+    font-size: 11px; color: var(--gold-bright);
+    padding: 2px 9px; border-radius: 999px;
+    border: 1px solid var(--gold-dim); background: rgba(210, 178, 116, 0.08);
+    white-space: nowrap;
+  }
+  #status-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 8px var(--gold); }
+  .top-tools { display: flex; align-items: center; gap: 6px; }
+  .pill {
+    appearance: none; font-size: 12px; padding: 5px 11px; border-radius: 999px;
+    background: rgba(20, 22, 27, 0.82); border: 1px solid var(--gold-dim);
+    color: var(--text); cursor: pointer; white-space: nowrap; font-family: var(--sans);
+    transition: background 0.18s, border-color 0.18s, color 0.18s;
+  }
+  .pill:hover { border-color: var(--gold); }
+  .pill.active { background: rgba(210, 178, 116, 0.24); border-color: var(--gold); color: var(--gold-bright); }
+  @media (max-width: 600px) {
+    .brand .mark { font-size: 13px; letter-spacing: 0.1em; }
+    .pill { font-size: 11px; padding: 5px 9px; }
+    .hide-xs { display: none; }
+  }
+
+  /* 純粹看畫模式 */
+  body.pure-mode #topbar,
+  body.pure-mode #minimap-wrap,
+  body.pure-mode #detail-card,
+  body.pure-mode #nav-hint { display: none !important; }
+  #btn-exit-pure {
+    position: fixed; top: max(12px, env(safe-area-inset-top)); right: 12px; z-index: 90;
+    display: none; background: rgba(12, 13, 17, 0.84); border: 1px solid var(--gold);
+    color: var(--gold-bright); padding: 7px 14px; border-radius: 999px; font-size: 12px;
+    cursor: pointer; backdrop-filter: blur(10px);
+  }
+  body.pure-mode #btn-exit-pure { display: inline-flex; }
+
+  /* 輕量操作提示 */
+  #nav-hint {
+    position: fixed; top: 58px; left: 50%; transform: translateX(-50%); z-index: 30;
+    font-size: 11px; color: rgba(235, 224, 204, 0.82);
+    padding: 4px 12px; border-radius: 999px;
+    background: rgba(12, 13, 17, 0.56); border: 1px solid rgba(255, 255, 255, 0.08);
+    pointer-events: none; white-space: nowrap; transition: opacity 0.6s ease;
+  }
+
+  /* ================= 左下角可收合互動小地圖 ================= */
+  #minimap-wrap {
+    position: fixed; left: 12px; bottom: max(12px, env(safe-area-inset-bottom)); z-index: 38;
+    background: var(--panel); border: 1px solid var(--gold-dim); border-radius: 12px;
+    overflow: hidden; backdrop-filter: blur(12px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  }
+  #minimap-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 6px 10px; font-size: 11px; color: var(--gold-bright); cursor: pointer;
+    letter-spacing: 0.08em;
+  }
+  #minimap-canvas { display: block; width: 156px; height: 128px; cursor: pointer; }
+  #minimap-wrap.collapsed #minimap-canvas { display: none; }
+
+  /* ================= 底部精簡不擋畫賞析卡 ================= */
+  #detail-card {
+    position: fixed; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%);
+    z-index: 55; width: min(640px, 92vw);
+    background: rgba(13, 15, 19, 0.90); border: 1px solid var(--gold-dim);
+    border-radius: 16px; padding: 14px 16px;
+    backdrop-filter: blur(16px); box-shadow: 0 20px 46px rgba(0, 0, 0, 0.62);
+  }
+  .dc-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .dc-title { font-family: var(--serif); font-size: 17px; letter-spacing: 0.08em; color: var(--text); }
+  .dc-num { font-size: 11px; color: var(--gold); letter-spacing: 0.14em; white-space: nowrap; }
+  .dc-sub { font-size: 11px; color: var(--gold-bright); margin-top: 2px; opacity: 0.88; }
+  .dc-note { font-size: 12.5px; line-height: 1.65; color: #dcd4c6; margin-top: 8px; }
+  .dc-actions {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 6px; margin-top: 12px; flex-wrap: wrap;
+  }
+  .dc-group { display: flex; gap: 6px; align-items: center; }
+
+  /* ================= 右側滑出「選單」抽屜 ================= */
+  #drawer-menu {
+    position: fixed; top: 0; right: 0; bottom: 0; width: min(350px, 92vw); z-index: 120;
+    background: rgba(12, 14, 18, 0.96); border-left: 1px solid var(--gold-dim);
+    backdrop-filter: blur(18px); display: flex; flex-direction: column;
+    transform: translateX(100%); transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: -16px 0 40px rgba(0, 0, 0, 0.55);
+  }
+  #drawer-menu.open { transform: translateX(0); }
+  .drawer-head {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 13px 16px; border-bottom: 1px solid var(--gold-dim);
+  }
+  .drawer-head h2 { font-family: var(--serif); font-size: 15px; letter-spacing: 0.16em; color: var(--gold-bright); }
+  .drawer-body { flex: 1; overflow-y: auto; padding: 12px 16px 32px; -webkit-overflow-scrolling: touch; }
+  .menu-sec { padding: 12px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+  .menu-sec:last-child { border-bottom: none; }
+  .sec-title { font-size: 11px; letter-spacing: 0.14em; color: var(--gold); margin-bottom: 9px; }
+  .seg-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .toggle-row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+
+  .tune-grid { display: grid; grid-template-columns: 1fr; gap: 9px; }
+  .tune-item label { display: flex; justify-content: space-between; font-size: 11px; color: var(--sub); margin-bottom: 3px; }
+  .tune-item input[type=range] { width: 100%; accent-color: var(--gold); cursor: pointer; }
+
+  /* 原生覆蓋透明 <input type="file"> 確保全平台點擊必觸發 */
+  .file-overlay-btn {
+    position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center;
+    width: 100%; padding: 9px 12px; border-radius: 10px; margin-top: 8px;
+    border: 1px dashed rgba(210, 178, 116, 0.55); background: rgba(210, 178, 116, 0.08);
+    color: var(--gold-bright); font-size: 12px; cursor: pointer;
+  }
+  .file-overlay-btn input[type=file] {
+    position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer;
+  }
+
+  .cat-list { display: flex; flex-direction: column; gap: 4px; max-height: 290px; overflow-y: auto; padding-right: 4px; }
+  .cat-item {
+    display: flex; align-items: center; gap: 10px; padding: 8px 10px;
+    border-radius: 9px; cursor: pointer; border: 1px solid transparent;
+    transition: background 0.16s, border-color 0.16s;
+  }
+  .cat-item:hover, .cat-item.current { background: rgba(210, 178, 116, 0.14); border-color: var(--gold-dim); }
+  .cat-shape { width: 12px; height: 12px; border: 1.5px solid var(--gold); flex-shrink: 0; }
+  .cat-shape.circle { border-radius: 50%; }
+  .cat-num { font-family: var(--serif); font-size: 12px; color: var(--gold); width: 20px; flex-shrink: 0; }
+  .cat-info { min-width: 0; flex: 1; }
+  .cat-info .t { font-family: var(--serif); font-size: 12.5px; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cat-info .s { font-size: 10.5px; color: var(--sub); }
+
+  /* ================= 放大燈箱檢視 ================= */
+  #modal {
+    position: fixed; inset: 0; z-index: 200;
+    background: rgba(7, 8, 11, 0.94); backdrop-filter: blur(16px);
+    display: flex; align-items: center; justify-content: center; padding: 14px;
+  }
+  .modal-card {
+    width: 100%; max-width: 820px; max-height: 92vh; overflow-y: auto;
+    background: #13151a; border: 1px solid var(--gold-dim); border-radius: 18px; padding: 16px;
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72);
+  }
+  .modal-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .modal-num { font-size: 12px; letter-spacing: 0.16em; color: var(--gold); }
+  .modal-zoom-bar { display: flex; align-items: center; gap: 8px; font-size: 11px; color: var(--sub); }
+  .modal-zoom-bar input[type=range] { width: 110px; accent-color: var(--gold); }
+  .modal-img-wrap {
+    width: 100%; height: min(56vh, 480px);
+    background: radial-gradient(circle at center, #20232a 0%, #0d0e11 100%);
+    border-radius: 12px; display: flex; align-items: center; justify-content: center;
+    overflow: hidden; position: relative; cursor: grab;
+  }
+  .modal-img-wrap img {
+    max-width: 90%; max-height: 90%; object-fit: contain;
+    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.65);
+    transform-origin: center center; transition: transform 0.12s ease-out;
+    pointer-events: none;
+  }
+  .modal-img-wrap img.circle { border-radius: 50%; }
+  .modal-title { font-family: var(--serif); font-size: clamp(18px, 4.8vw, 24px); letter-spacing: 0.1em; margin-top: 14px; text-align: center; }
+  .modal-sub { font-size: 12px; color: var(--gold-bright); text-align: center; margin-top: 4px; }
+  .modal-note {
+    font-size: 13px; line-height: 1.75; color: #dfd7c8; margin-top: 12px;
+    padding: 10px 14px; background: rgba(255, 255, 255, 0.035);
+    border-left: 2px solid var(--gold); border-radius: 6px;
+  }
+  .modal-actions { display: flex; justify-content: space-between; gap: 8px; margin-top: 14px; }
+
+  #toast {
+    position: fixed; bottom: 24px; right: 16px; z-index: 300;
+    background: rgba(16, 18, 23, 0.94); border: 1px solid var(--gold);
+    color: var(--gold-bright); font-size: 12px; padding: 8px 14px; border-radius: 999px;
+    pointer-events: none; opacity: 0; transition: opacity 0.25s ease;
+  }
+  #toast.show { opacity: 1; }
 </style>
 </head>
 <body>
 
-<div id="intro">
-  <div class="eyebrow">2026 CONTEMPORARY CALLIGRAPHY</div>
-  <h1>如是・無住</h1>
-  <div class="subtitle">金剛經當代書藝 3D 線上畫展</div>
-  <div id="intro-status">正在準備展廳與 13 幅實景作品…</div>
-  <div class="intro-actions">
-    <button id="btn-enter-3d" class="btn btn-primary" onclick="window.__enterGallery('3d')">進入 3D 展廳</button>
-    <button id="btn-enter-2d" class="btn btn-secondary" onclick="window.__enterGallery('2d')">2D 快速瀏覽</button>
+<!-- ================= 封面遮罩 (#cover) ================= -->
+<div id="cover">
+  <div class="frame-ring">
+    <div class="eyebrow">2026 CONTEMPORARY CALLIGRAPHY</div>
+    <h1>如是・無住</h1>
+    <div class="subtitle">金剛經當代書藝 · 3D 線上畫展</div>
+    <div class="edition" id="cover-status">典藏 14 件・立體建築修復版（實景載入 0/13）</div>
+    <div id="cover-actions">
+      <button id="btn-enter-3d" class="btn btn-primary" onclick="window.__enterGallery && window.__enterGallery('3d')">進入 3D 展廳</button>
+      <button id="btn-enter-2d" class="btn btn-secondary" onclick="window.__enterGallery && window.__enterGallery('2d')">2D 快速瀏覽</button>
+    </div>
+    <div class="hint">
+      滑鼠拖曳／單指環顧 · 點擊地面移動 · WASD / 方向鍵漫步 · ESC 返回全景<br>
+      點擊畫作平滑正視賞析 · 若裝置不支援 3D 將自動切換至 2D 畫廊
+    </div>
   </div>
-  <div class="hint">手機單指拖曳環顧・點地面移動・底部按鈕導覽<br>若裝置不支援 3D，將自動切換至高對比 2D 畫廊</div>
 </div>
 
+<!-- 3D / 2D 視窗 -->
 <div id="canvas-wrap"></div>
 <div id="gallery-2d" class="hidden"><div class="grid-2d" id="grid-2d"></div></div>
 
+<!-- 頂部超薄工具列 (48px) -->
 <header id="topbar" class="hidden">
   <div class="brand">
     <span class="mark">如是・無住</span>
-    <span id="live-badge">實景 0/13</span>
+    <span id="status-pill"><span id="status-dot"></span><span id="live-count">實景載入 0/13</span></span>
   </div>
   <div class="top-tools">
-    <button id="btn-mode-3d" class="pill active">3D</button>
-    <button id="btn-mode-2d" class="pill">2D</button>
-    <button id="btn-theme" class="pill">沉墨岩牆</button>
-    <button id="btn-catalog" class="pill">作品目錄</button>
-    <button id="btn-settings" class="pill">設定</button>
+    <button id="btn-tour" class="pill hide-xs">自動導覽</button>
+    <button id="btn-pure" class="pill">純粹看畫</button>
+    <button id="btn-mode-toggle" class="pill">2D 切換</button>
+    <button id="btn-menu" class="pill">選單</button>
   </div>
 </header>
 
-<nav id="bottombar" class="hidden">
-  <button id="btn-prev" class="pill">上一幅</button>
-  <span id="nav-label">01 / 14 如是</span>
-  <button id="btn-tour" class="pill">自動導覽</button>
-  <button id="btn-next" class="pill">下一幅</button>
-  <button id="btn-detail" class="pill">賞析</button>
-</nav>
+<button id="btn-exit-pure">顯示介面</button>
+<div id="nav-hint" class="hidden">拖曳環顧 · 點地面移動 · 點畫賞析 · ESC 全景</div>
 
-<aside id="drawer-catalog" class="drawer">
-  <div class="drawer-head"><h2>作品目錄 01–14</h2><button class="pill" data-close="drawer-catalog">關閉</button></div>
-  <div class="drawer-body" id="catalog-list"></div>
-</aside>
+<!-- 左下角可收合互動小地圖 -->
+<div id="minimap-wrap" class="hidden">
+  <div id="minimap-head"><span>展廳平面圖</span><span id="minimap-toggle">▾</span></div>
+  <canvas id="minimap-canvas" width="312" height="256"></canvas>
+</div>
 
-<aside id="drawer-settings" class="drawer">
-  <div class="drawer-head"><h2>展廳設定</h2><button class="pill" data-close="drawer-settings">關閉</button></div>
+<!-- 底部精簡不擋畫賞析卡 -->
+<section id="detail-card" class="hidden">
+  <div class="dc-top">
+    <div class="dc-title" id="dc-title">如是</div>
+    <div class="dc-num" id="dc-num">01 / 14</div>
+  </div>
+  <div class="dc-sub" id="dc-sub"></div>
+  <div class="dc-note" id="dc-note"></div>
+  <div class="dc-actions">
+    <div class="dc-group">
+      <button id="dc-prev" class="pill">上一件</button>
+      <button id="dc-next" class="pill">下一件</button>
+    </div>
+    <div class="dc-group">
+      <button id="dc-fav" class="pill">♡ 收藏</button>
+      <button id="dc-tune" class="pill">微調</button>
+      <button id="dc-zoom" class="pill">放大檢視</button>
+      <button id="dc-close" class="pill">關閉</button>
+    </div>
+  </div>
+</section>
+
+<!-- 右側滑出選單抽屜 -->
+<aside id="drawer-menu">
+  <div class="drawer-head">
+    <h2>展廳選單</h2>
+    <button id="btn-menu-close" class="pill">關閉</button>
+  </div>
   <div class="drawer-body">
-    <div class="set-group">
-      <label><span>裁切模式</span><span id="crop-label">精準貼邊</span></label>
-      <div class="set-row">
-        <button id="btn-crop-toggle" class="pill active">精準貼邊</button>
-        <button id="btn-sound" class="pill">環境音：關</button>
+    <div class="menu-sec">
+      <div class="sec-title">牆面高對比主題</div>
+      <div class="seg-row" id="theme-btns">
+        <button class="pill active" data-theme="0">沉墨岩牆</button>
+        <button class="pill" data-theme="1">青嵐黛牆</button>
+        <button class="pill" data-theme="2">侘寂暖泥</button>
       </div>
     </div>
-    <div class="set-group">
-      <label><span>亮度微調</span><span id="val-bright">100%</span></label>
-      <input id="rng-bright" type="range" min="70" max="135" value="100">
+
+    <div class="menu-sec">
+      <div class="sec-title">空間與氛圍控制</div>
+      <div class="toggle-row">
+        <button id="tog-bench" class="pill">長椅：關</button>
+        <button id="tog-dust" class="pill active">浮塵光影：開</button>
+        <button id="tog-audio" class="pill">禪意音效：關</button>
+        <button id="tog-tour" class="pill">自動導覽：關</button>
+      </div>
     </div>
-    <div class="set-group">
-      <label><span>對比微調</span><span id="val-contrast">100%</span></label>
-      <input id="rng-contrast" type="range" min="70" max="135" value="100">
+
+    <div class="menu-sec">
+      <div class="sec-title">目前作品微調（<span id="tune-art-label">01 如是</span>）</div>
+      <div class="tune-grid">
+        <div class="tune-item">
+          <label><span>邊框縮放裁切</span><span id="val-scale">100%</span></label>
+          <input id="rng-scale" type="range" min="80" max="135" value="100">
+        </div>
+        <div class="tune-item">
+          <label><span>X 水平偏移</span><span id="val-ox">0%</span></label>
+          <input id="rng-ox" type="range" min="-20" max="20" value="0">
+        </div>
+        <div class="tune-item">
+          <label><span>Y 垂直偏移</span><span id="val-oy">0%</span></label>
+          <input id="rng-oy" type="range" min="-20" max="20" value="0">
+        </div>
+        <div class="tune-item">
+          <label><span>亮度</span><span id="val-br">100%</span></label>
+          <input id="rng-br" type="range" min="70" max="140" value="100">
+        </div>
+        <div class="tune-item">
+          <label><span>對比</span><span id="val-ct">100%</span></label>
+          <input id="rng-ct" type="range" min="75" max="145" value="100">
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:10px">
+        <button id="btn-reset-tune" class="pill" style="flex:1">重置此件</button>
+      </div>
+      <label class="file-overlay-btn">
+        <span>選取圖片替換此展位（可置入第 14 件）</span>
+        <input id="inp-replace" type="file" accept="image/*">
+      </label>
     </div>
-    <div class="set-group">
-      <label><span>單件替換照片（可填入 14 號預留位）</span></label>
-      <select id="sel-upload-slot" style="width:100%;padding:8px;border-radius:8px;background:#22262b;color:#fff;border:1px solid var(--gold-dim);margin-bottom:8px"></select>
-      <input id="inp-upload" type="file" accept="image/*" style="width:100%;font-size:12px;color:var(--sub)">
+
+    <div class="menu-sec">
+      <div class="sec-title">14 件典藏展位快速跳轉</div>
+      <div class="cat-list" id="catalog-list"></div>
     </div>
   </div>
 </aside>
 
+<!-- 放大燈箱檢視 -->
 <div id="modal" class="hidden">
   <div class="modal-card">
     <div class="modal-top">
       <span class="modal-num" id="modal-num">01 / 14</span>
-      <div style="display:flex;gap:8px">
-        <button id="btn-modal-zoom" class="pill">放大</button>
+      <div class="modal-zoom-bar">
+        <span>縮放 <b id="modal-zoom-val">1.0x</b></span>
+        <input id="modal-zoom-rng" type="range" min="1" max="2.8" step="0.1" value="1">
         <button id="btn-modal-close" class="pill">關閉</button>
       </div>
     </div>
-    <div class="modal-img-wrap"><img id="modal-img" alt=""></div>
+    <div class="modal-img-wrap" id="modal-img-wrap">
+      <img id="modal-img" alt="">
+    </div>
     <div class="modal-title" id="modal-title"></div>
     <div class="modal-sub" id="modal-sub"></div>
     <div class="modal-note" id="modal-note"></div>
     <div class="modal-actions">
-      <button id="btn-modal-prev" class="pill">← 上一幅</button>
-      <button id="btn-modal-next" class="pill">下一幅 →</button>
+      <button id="btn-modal-prev" class="pill">← 上一件</button>
+      <button id="btn-modal-fav" class="pill">♡ 收藏</button>
+      <button id="btn-modal-next" class="pill">下一件 →</button>
     </div>
   </div>
 </div>
 
-<div id="err-banner" class="hidden"><span id="err-text"></span><button onclick="this.parentElement.classList.add('hidden')">✕</button></div>
+<div id="toast"></div>
 
 <script>
-(function(){
-'use strict';
+(function() {
+  'use strict';
 
-// 錯誤提示條（僅在實際錯誤時顯示）
-function showErr(msg){
-  var b=document.getElementById('err-banner'),t=document.getElementById('err-text');
-  if(b&&t){t.textContent=msg;b.classList.remove('hidden');}
-}
-window.onerror=function(m){showErr('提示：'+m);};
-window.addEventListener('unhandledrejection',function(e){if(e&&e.reason)showErr('非同步錯誤：'+e.reason);});
+  /* ==================== 展廳尺寸與主題 ==================== */
+  var ROOM_W = 22, ROOM_D = 18, ROOM_H = 5.8, ART_Y = 2.38, ART_SIZE = 1.92;
 
-// 3 種高對比美術館主題
-var THEMES=[
-  {id:'ink',name:'沉墨岩牆',wall:'#25282c',floor:'#2e2219',floorLine:'#1c140e',halo:'rgba(255,204,132,0.44)',bg:'#25282c',fog:'#1d2024',ceil:'#181a1d'},
-  {id:'teal',name:'青嵐黛牆',wall:'#1e3238',floor:'#282019',floorLine:'#17120e',halo:'rgba(255,244,224,0.40)',bg:'#1e3238',fog:'#17272c',ceil:'#142226'},
-  {id:'clay',name:'侘寂暖泥',wall:'#3e342d',floor:'#3a2d22',floorLine:'#231b14',halo:'rgba(255,222,162,0.40)',bg:'#3e342d',fog:'#312923',ceil:'#29221d'}
-];
-var themeIdx=0;
-
-// 精準 14 件展品（13 張自動載入 + 1 件典藏預留）
-var ARTWORKS=[
-  {id:1,file:'IMG_0919.jpeg',title:'如是',sub:'金剛經',shape:'square',wall:'N',pos:[-7.2,2.25,-8.82],rotY:0,crop:{x:0.245,y:0.238,w:0.51,h:0.52},bg:'#b8b4aa',fb:'如是',note:'剝落灰泥與微光之間，一字「如是」直指當下實相，不增不減，宛然現前。'},
-  {id:2,file:'IMG_0918.jpeg',title:'不取於相 如如不動',sub:'～金剛經',shape:'square',wall:'N',pos:[-2.4,2.25,-8.82],rotY:0,crop:{x:0.228,y:0.20,w:0.57,h:0.585},bg:'#a3a199',fb:'不取於相\n如如不動',note:'厚重冷灰水泥肌理承載蒼勁墨韻，在變動世相裡守住內在如如不動的澄明。'},
-  {id:3,file:'IMG_0907.jpeg',title:'降伏其心',sub:'～金剛經',shape:'square',wall:'N',pos:[2.4,2.25,-8.82],rotY:0,crop:{x:0.213,y:0.178,w:0.584,h:0.625},bg:'#9f9786',fb:'降伏其心',note:'暖褐岩層質感托起渾厚筆勢，提醒觀者回觀自心，化執為靜。'},
-  {id:4,file:'IMG_0916.jpeg',title:'無諍三昧',sub:'～金剛經',shape:'square',wall:'N',pos:[7.2,2.25,-8.82],rotY:0,crop:{x:0.19,y:0.152,w:0.63,h:0.693},bg:'#c7c3b7',fb:'無諍三昧',note:'象牙灰泥間綴以斑駁金箔，深靛墨跡沉靜流轉，呈現無諍無執之境。'},
-  {id:5,file:'IMG_0915.jpeg',title:'應無所住而生其心',sub:'～金剛經',shape:'square',wall:'E',pos:[10.82,2.25,-5.0],rotY:-Math.PI/2,crop:{x:0,y:0,w:1,h:1},bg:'#b9d0e0',fb:'應無所住\n而生其心',note:'滿版天藍雲霧上，行草隨勢斜落如流水穿空，自由灑脫，不著痕跡。'},
-  {id:6,file:'IMG_0911.jpeg',title:'若心有住 則為非住',sub:'～金剛經',shape:'circle',wall:'E',pos:[10.82,2.25,0],rotY:-Math.PI/2,crop:{cx:0.49,cy:0.47,dw:0.615,dh:0.562},bg:'#cfd5e2',fb:'若心有住\n則為非住',note:'圓形無框淡灰藍雲氣肌理，柔和靛藍細筆傳達心無掛礙、流動澄明的狀態。'},
-  {id:7,file:'IMG_0912.jpeg',title:'菩薩於法 應無所住行於布施',sub:'所謂不住色布施 不住聲香味觸法布施 ～金剛經',shape:'square',wall:'E',pos:[10.82,2.25,5.0],rotY:-Math.PI/2,crop:{x:0.213,y:0.18,w:0.55,h:0.638},bg:'#b7cde0',fb:'菩薩於法\n應無所住',note:'寧靜天藍與白雲厚刷交疊出遼闊空間，精緻行書如微風拂過晴空。'},
-  {id:8,file:'IMG_0914.jpeg',title:'若菩薩不住相布施 其福德不可思量',sub:'～金剛經',shape:'square',wall:'S',pos:[7.2,2.25,8.82],rotY:Math.PI,crop:{x:0.29,y:0.222,w:0.402,h:0.503},bg:'#cfc9ba',fb:'不住相布施\n福德不可思量',note:'溫潤米白厚塗肌理搭配斑駁青瓷綠意，細筆墨韻清逸綿長。'},
-  {id:9,file:'IMG_0913.jpeg',title:'諸菩薩摩訶薩 應如是生清淨心',sub:'不應住色生心 不應住聲香味觸法生心 應無所住而生其心 ～金剛經',shape:'square',wall:'S',pos:[2.4,2.25,8.82],rotY:Math.PI,crop:{x:0.19,y:0.15,w:0.644,h:0.638},bg:'#abb69f',fb:'應如是生\n清淨心',note:'青瓷苔綠釉面質感溫潤內斂，中央微光襯托清朗優雅的五列行書。'},
-  {id:10,file:'IMG_0910.jpeg',title:'一切法無我 得成於忍',sub:'～金剛經',shape:'circle',wall:'S',pos:[-2.4,2.25,8.82],rotY:Math.PI,crop:{cx:0.493,cy:0.505,dw:0.655,dh:0.668},bg:'#cfd5d8',fb:'一切法無我\n得成於忍',note:'暖象牙灰斑駁包漿帶淡藍邊暈，深靛墨韻厚實而具包容力。'},
-  {id:11,file:'IMG_0906.jpeg',title:'一切有為法 如夢幻泡影',sub:'如露亦如電 應作如是觀 ～金剛經',shape:'circle',wall:'S',pos:[-7.2,2.25,8.82],rotY:Math.PI,crop:{cx:0.50,cy:0.545,dw:0.59,dh:0.78},bg:'#bcc2c7',fb:'一切有為法\n如夢幻泡影',note:'冷銀灰橫向鏝抹灰泥圓盤，深靛四列偈語如霧露電光映照諸法如夢。'},
-  {id:12,file:'IMG_0908.jpeg',title:'信心清淨 即生實相',sub:'～金剛經',shape:'circle',wall:'W',pos:[-10.82,2.25,5.0],rotY:Math.PI/2,crop:{cx:0.49,cy:0.488,dw:0.608,dh:0.63},bg:'#dfe2bd',fb:'信心清淨\n即生實相',note:'柔光淡米底色漾開嫩黃與鼠尾草綠雲氣，青碧墨色書寫清淨信心之澄澈。'},
-  {id:13,file:'IMG_0909.jpeg',title:'還至本處',sub:'～金剛經',shape:'circle',wall:'W',pos:[-10.82,2.25,0],rotY:Math.PI/2,crop:{cx:0.493,cy:0.464,dw:0.548,dh:0.59},bg:'#e3ddd7',fb:'還至本處',note:'溫潤米白中心環繞淡紫灰與沙金筆觸，深靛墨書回歸本心的圓融靜謐。'},
-  {id:14,file:null,title:'典藏預留 XIV',sub:'待置入新作',shape:'square',wall:'W',pos:[-10.82,2.25,-5.0],rotY:Math.PI/2,crop:{x:0,y:0,w:1,h:1},bg:'#1b1d21',fb:'14・典藏預留',note:'此為第 14 號預留展位，可於右側「設定」上傳新作照片即時展示。'}
-];
-
-var state={
-  entered:false,mode:'3d',cur:0,tour:false,tourTimer:null,
-  cropTight:true,bright:100,contrast:100,loadedCount:0,
-  threeReady:false,threeLoading:false,soundOn:false
-};
-var imgs=new Array(ARTWORKS.length).fill(null);
-var canvases=new Array(ARTWORKS.length).fill(null);
-var dataUrls=new Array(ARTWORKS.length).fill('');
-var tex3d=new Array(ARTWORKS.length).fill(null);
-var meshes3d=[],halos3d=[],wallMat,floorMat,ceilMat,renderer,scene,camera,enso;
-var camTarget=null,yaw=0,pitch=0.04,targetYaw=0,targetPitch=0.04,isMove=false;
-var audioCtx=null,ambGain=null;
-
-function pad2(n){return n<10?'0'+n:''+n;}
-
-// 建立替代畫或裁切後畫布（上限 768px 保護手機記憶體）
-function buildArtCanvas(i){
-  var a=ARTWORKS[i],S=768,c=document.createElement('canvas');c.width=S;c.height=S;
-  var ctx=c.getContext('2d'),im=imgs[i];
-  ctx.clearRect(0,0,S,S);
-  if(im){
-    ctx.save();
-    if(a.shape==='circle'){
-      ctx.beginPath();ctx.arc(S/2,S/2,S/2-2,0,Math.PI*2);ctx.closePath();ctx.clip();
+  var THEMES = [
+    {
+      id: 'ink', name: '沉墨岩牆',
+      wall: '#24262b', wallBg: '#1c1e23',
+      floor: '#2b2017', floorLine: '#16100b',
+      ceil: '#14161a', coffer: '#1d2026', beam: '#181a1f',
+      lightWarm: 0xffd296, wallLight: 0xffcf8f,
+      halo: 'rgba(255, 208, 140, 0.44)', floorSpot: 'rgba(255, 206, 136, 0.24)',
+      fog: '#181a1f'
+    },
+    {
+      id: 'teal', name: '青嵐黛牆',
+      wall: '#1b2d34', wallBg: '#152329',
+      floor: '#1f2224', floorLine: '#111314',
+      ceil: '#111d22', coffer: '#182930', beam: '#142228',
+      lightWarm: 0xffe8cc, wallLight: 0xffe6c4,
+      halo: 'rgba(255, 240, 214, 0.40)', floorSpot: 'rgba(255, 238, 208, 0.21)',
+      fog: '#132026'
+    },
+    {
+      id: 'clay', name: '侘寂暖泥',
+      wall: '#332a24', wallBg: '#27201b',
+      floor: '#322519', floorLine: '#1b140d',
+      ceil: '#1d1814', coffer: '#2b231d', beam: '#221c17',
+      lightWarm: 0xffc67d, wallLight: 0xffc275,
+      halo: 'rgba(255, 204, 128, 0.42)', floorSpot: 'rgba(255, 198, 120, 0.24)',
+      fog: '#231c18'
     }
-    ctx.filter='brightness('+state.bright+'%) contrast('+state.contrast+'%)';
-    var iw=im.naturalWidth||im.width,ih=im.naturalHeight||im.height;
-    if(state.cropTight&&a.crop){
-      if(a.shape==='circle'){
-        var side=Math.round(Math.min(iw*a.crop.dw,ih*a.crop.dh)*0.985);
-        var sx=Math.max(0,Math.min(iw-side,iw*a.crop.cx-side/2));
-        var sy=Math.max(0,Math.min(ih-side,ih*a.crop.cy-side/2));
-        ctx.drawImage(im,sx,sy,side,side,0,0,S,S);
-      }else{
-        var rx=iw*a.crop.x,ry=ih*a.crop.y,rw=iw*a.crop.w,rh=ih*a.crop.h;
-        ctx.drawImage(im,rx,ry,rw,rh,0,0,S,S);
-      }
-    }else{
-      var m=Math.min(iw,ih);
-      ctx.drawImage(im,(iw-m)/2,(ih-m)/2,m,m,0,0,S,S);
-    }
-    ctx.restore();
-  }else if(a.file===null){
-    ctx.fillStyle='#191c20';ctx.fillRect(0,0,S,S);
-    ctx.strokeStyle='#d4b47a';ctx.lineWidth=4;ctx.strokeRect(42,42,S-84,S-84);
-    ctx.strokeStyle='rgba(212,180,122,0.45)';ctx.lineWidth=2;ctx.strokeRect(58,58,S-116,S-116);
-    ctx.fillStyle='rgba(212,180,122,0.22)';ctx.font='500 130px "Noto Serif TC",serif';
-    ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('XIV',S/2,S*0.44);
-    ctx.fillStyle='#d4b47a';ctx.font='500 32px "Noto Serif TC",serif';
-    ctx.fillText('14・典藏預留',S/2,S*0.62);
-  }else{
-    ctx.save();
-    if(a.shape==='circle'){ctx.beginPath();ctx.arc(S/2,S/2,S/2-2,0,Math.PI*2);ctx.closePath();ctx.clip();}
-    ctx.fillStyle=a.bg;ctx.fillRect(0,0,S,S);
-    var g=ctx.createRadialGradient(S/2,S*0.4,40,S/2,S/2,S*0.56);
-    g.addColorStop(0,'rgba(255,248,232,0.42)');g.addColorStop(1,'rgba(20,18,16,0.16)');
-    ctx.fillStyle=g;ctx.fillRect(0,0,S,S);
-    ctx.fillStyle='#18222f';ctx.textAlign='center';ctx.textBaseline='middle';
-    var lines=a.fb.split('\n');
-    ctx.font='600 '+(lines.length>1?66:112)+'px "Noto Serif TC","Songti TC",serif';
-    lines.forEach(function(ln,k){ctx.fillText(ln,S/2,S/2+(k-(lines.length-1)/2)*96);});
-    ctx.fillStyle='rgba(24,34,47,0.65)';ctx.font='400 22px "Noto Serif TC",serif';
-    ctx.fillText('～金剛經',S/2,S*0.79);
-    ctx.restore();
+  ];
+
+  /* ==================== 14 件展位完整正確清單 ==================== */
+  var ARTWORKS = [
+    // 北牆 North (z = -9, 面向 +Z)
+    { id: 1, file: 'IMG_0919.jpeg', shape: 'square', title: '如是', sub: '當代書藝・灰泥與金石肌理', base: '#b8b6af', wall: 'N', x: -7.5, z: -9, rotY: 0, crop: { l: 0.24, t: 0.23, r: 0.24, b: 0.23 }, fb: '如是', note: '厚疊灰泥如歲月剝落，上方點綴琥珀金石，墨書「如是」直指當下實相。' },
+    { id: 2, file: 'IMG_0918.jpeg', shape: 'square', title: '不取於相 如如不動', sub: '～金剛經', base: '#a8a8a3', wall: 'N', x: -2.5, z: -9, rotY: 0, crop: { l: 0.22, t: 0.20, r: 0.20, b: 0.21 }, fb: '不取於相\n如如不動', note: '厚重水泥肌理承載剛柔並濟墨跡，於外境流轉中守住不動本心。' },
+    { id: 3, file: 'IMG_0907.jpeg', shape: 'square', title: '降伏其心', sub: '～金剛經', base: '#aba498', wall: 'N', x: 2.5, z: -9, rotY: 0, crop: { l: 0.21, t: 0.18, r: 0.20, b: 0.20 }, fb: '降伏其心', note: '層層裂剝灰泥宛如塵勞，聚光燈映照中心四字「降伏其心」，收斂而安定。' },
+    { id: 4, file: 'IMG_0916.jpeg', shape: 'square', title: '無諍三昧', sub: '～金剛經', base: '#c8c4bc', wall: 'N', x: 7.5, z: -9, rotY: 0, crop: { l: 0.19, t: 0.15, r: 0.18, b: 0.16 }, fb: '無諍三昧', note: '米白肌理鋪陳斑駁金箔，蒼藍墨韻書寫「無諍三昧」，展現澄明寬容。' },
+
+    // 東牆 East (x = +11, 面向 -X)
+    { id: 5, file: 'IMG_0915.jpeg', shape: 'square', title: '應無所住而生其心', sub: '～金剛經', base: '#b6cedd', wall: 'E', x: 11, z: -5.4, rotY: -Math.PI / 2, crop: { l: 0, t: 0, r: 0, b: 0 }, fb: '應無所住\n而生其心', note: '霧藍留白如遼闊水天，錯落筆勢如流水蜿蜒而下，詮釋無所執著的生機。' },
+    { id: 6, file: 'IMG_0914.jpeg', shape: 'square', title: '若菩薩不住相布施 其福德不可思量', sub: '～金剛經', base: '#d8d6cc', wall: 'E', x: 11, z: 0, rotY: -Math.PI / 2, crop: { l: 0.29, t: 0.22, r: 0.31, b: 0.27 }, fb: '不住相布施\n福德不可思量', note: '溫潤米白畫布邊角綴以松石藍綠，細膩行草輕盈吐露布施不住相的清淨。' },
+    { id: 7, file: 'IMG_0913.jpeg', shape: 'square', title: '諸菩薩摩訶薩 應如是生清淨心', sub: '～金剛經（不應住色生心 不應住聲香味觸法生心 應無所住而生其心）', base: '#b6bfa9', wall: 'E', x: 11, z: 5.4, rotY: -Math.PI / 2, crop: { l: 0.19, t: 0.14, r: 0.19, b: 0.21 }, fb: '應如是生\n清淨心', note: '鼠尾草青灰底層細膩平靜，四行秀逸筆意遞進鋪陳，令人心生沉靜。' },
+
+    // 南牆 South (z = +9, 面向 -Z)
+    { id: 8, file: 'IMG_0912.jpeg', shape: 'square', title: '菩薩於法 應無所住行於布施', sub: '～金剛經（所謂不住色布施 不住聲香味觸法布施）', base: '#c1d4df', wall: 'S', x: 7.5, z: 9, rotY: Math.PI, crop: { l: 0.21, t: 0.18, r: 0.24, b: 0.19 }, fb: '菩薩於法\n應無所住', note: '天青雲霧層次分明，書藝疏朗如風，凝練「不住六塵」的自在精神。' },
+    { id: 9, file: 'IMG_0911.jpeg', shape: 'circle', title: '若心有住 則為非住', sub: '～金剛經', base: '#d0d5df', wall: 'S', x: 2.5, z: 9, rotY: Math.PI, circleCrop: { cx: 0.488, cy: 0.470, rH: 0.278 }, fb: '若心有住\n則為非住', note: '淡藍雲靄圓相之內，清透藍色墨韻提醒觀者鬆開執念、迴歸無住。' },
+    { id: 10, file: 'IMG_0910.jpeg', shape: 'circle', title: '一切法無我 得成於忍', sub: '～金剛經', base: '#d2d0ca', wall: 'S', x: -2.5, z: 9, rotY: Math.PI, circleCrop: { cx: 0.490, cy: 0.502, rH: 0.332 }, fb: '一切法無我\n得成於忍', note: '溫潤銀灰暈染邊緣如古陶圓鏡，勁挺濃墨立於正中，氣韻沉穩。' },
+    { id: 11, file: 'IMG_0909.jpeg', shape: 'circle', title: '還至本處', sub: '～金剛經', base: '#e3dcd3', wall: 'S', x: -7.5, z: 9, rotY: Math.PI, circleCrop: { cx: 0.495, cy: 0.463, rH: 0.298 }, fb: '還至本處', note: '象牙白圓心外緣掃過藕紫與淺金肌理，大字落筆瀟灑，照見還歸本源。' },
+
+    // 西牆 West (x = -11, 面向 +X)
+    { id: 12, file: 'IMG_0908.jpeg', shape: 'circle', title: '信心清淨 即生實相', sub: '～金剛經', base: '#d9dec5', wall: 'W', x: -11, z: 5.4, rotY: Math.PI / 2, circleCrop: { cx: 0.490, cy: 0.485, rH: 0.320 }, fb: '信心清淨\n即生實相', note: '嫩青淡黃如晨露清光暈染圓盤，青墨清雅垂直落筆，呈現初醒般的純淨。' },
+    { id: 13, file: 'IMG_0906.jpeg', shape: 'circle', title: '一切有為法 如夢幻泡影', sub: '～金剛經（如露亦如電 應作如是觀）', base: '#c3c6c9', wall: 'W', x: -11, z: 0, rotY: Math.PI / 2, circleCrop: { cx: 0.515, cy: 0.540, rH: 0.398 }, fb: '一切有為法\n如夢幻泡影', note: '銀灰橫紋雲霧如水墨長天，四行經句並立居中，定格經典結偈意境。' },
+    { id: 14, file: null, shape: 'circle', title: '典藏預留 XIV', sub: '靜待新作置入', base: '#25272d', wall: 'W', x: -11, z: -5.4, rotY: Math.PI / 2, reserved: true, fb: '典藏預留 · XIV', note: '香檳金雙環圓相預留展位，隨時可透過管理面板置入第 14 件新作。' }
+  ];
+
+  /* ==================== 狀態與本地儲存 ==================== */
+  var STORAGE_KEY = 'rushi_wuzhu_gallery_v3';
+  var defaultTune = function() { return { scale: 100, ox: 0, oy: 0, br: 100, ct: 100 }; };
+  var tunes = ARTWORKS.map(defaultTune);
+  var favs = {};
+  try {
+    var saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    if (saved.tunes && saved.tunes.length === ARTWORKS.length) tunes = saved.tunes;
+    if (saved.favs) favs = saved.favs;
+  } catch (e) {}
+
+  function saveState() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ tunes: tunes, favs: favs })); } catch (e) {}
   }
-  canvases[i]=c;
-  try{dataUrls[i]=c.toDataURL(a.shape==='circle'?'image/png':'image/jpeg',0.88);}catch(e){}
-  if(tex3d[i]){tex3d[i].image=c;tex3d[i].needsUpdate=true;}
-}
 
-function updateBadge(){
-  var txt='實景 '+state.loadedCount+'/13';
-  var b=document.getElementById('live-badge');if(b)b.textContent=txt;
-  var s=document.getElementById('intro-status');if(s)s.textContent='已就緒・'+txt+'（點擊立即進入）';
-}
-
-function loadPhotos(){
-  var isFile=location.protocol==='file:';
-  ARTWORKS.forEach(function(a,i){
-    buildArtCanvas(i);
-    if(!a.file)return;
-    var im=new Image();
-    if(!isFile)im.crossOrigin='anonymous';
-    im.onload=function(){
-      imgs[i]=im;state.loadedCount++;
-      buildArtCanvas(i);updateBadge();render2D();
-      if(!document.getElementById('modal').classList.contains('hidden')&&state.cur===i)openModal(i);
-    };
-    im.onerror=function(){};
-    im.src='./'+a.file;
-  });
-  updateBadge();
-}
-
-// 動態載入 Three.js（jsDelivr -> cdnjs 雙重備援，6s 逾時自動轉 2D）
-function loadScript(url,timeoutMs){
-  return new Promise(function(resolve,reject){
-    var s=document.createElement('script'),done=false;
-    var t=setTimeout(function(){if(!done){done=true;reject(new Error('timeout'));}},timeoutMs||6000);
-    s.src=url;s.async=true;
-    s.onload=function(){if(!done){done=true;clearTimeout(t);resolve();}};
-    s.onerror=function(){if(!done){done=true;clearTimeout(t);reject(new Error('load fail'));}};
-    document.head.appendChild(s);
-  });
-}
-
-function ensureThreeAndInit(){
-  if(state.threeReady)return;
-  if(window.THREE){init3D();return;}
-  if(state.threeLoading)return;
-  state.threeLoading=true;
-  loadScript('https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js',6000)
-    .catch(function(){return loadScript('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js',6000);})
-    .then(function(){state.threeLoading=false;init3D();})
-    .catch(function(){
-      state.threeLoading=false;
-      showErr('3D 引擎載入失敗，已自動切換為 2D 畫廊瀏覽。');
-      switchMode('2d');
-    });
-}
-
-function makePlasterTex(hex){
-  var c=document.createElement('canvas');c.width=512;c.height=512;
-  var ctx=c.getContext('2d');ctx.fillStyle=hex;ctx.fillRect(0,0,512,512);
-  for(var i=0;i<90;i++){
-    ctx.fillStyle=i%2?'rgba(255,255,255,0.032)':'rgba(0,0,0,0.05)';
-    ctx.beginPath();ctx.ellipse(Math.random()*512,Math.random()*512,40+Math.random()*95,18+Math.random()*44,Math.random()*Math.PI,0,Math.PI*2);ctx.fill();
-  }
-  var t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(3,1.2);return t;
-}
-
-function makeWoodTex(hex,lineHex){
-  var c=document.createElement('canvas');c.width=512;c.height=512;
-  var ctx=c.getContext('2d');ctx.fillStyle=hex;ctx.fillRect(0,0,512,512);
-  for(var r=0;r<8;r++){
-    ctx.strokeStyle=lineHex;ctx.lineWidth=2;ctx.strokeRect(0,r*64,512,64);
-    for(var k=0;k<3;k++){ctx.fillStyle=k%2?'rgba(255,255,255,0.02)':'rgba(0,0,0,0.05)';ctx.fillRect(k*170+((r%2)*60),r*64,170,64);}
-  }
-  var t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(5,5);return t;
-}
-
-function makeHaloTex(color){
-  var c=document.createElement('canvas');c.width=256;c.height=256;
-  var ctx=c.getContext('2d');
-  var g=ctx.createRadialGradient(128,96,10,128,128,126);
-  g.addColorStop(0,color);g.addColorStop(0.5,'rgba(255,200,130,0.12)');g.addColorStop(1,'rgba(0,0,0,0)');
-  ctx.fillStyle=g;ctx.fillRect(0,0,256,256);
-  return new THREE.CanvasTexture(c);
-}
-
-function makePlaqueTex(a){
-  var c=document.createElement('canvas');c.width=320;c.height=84;
-  var ctx=c.getContext('2d');
-  ctx.fillStyle='#141619';ctx.fillRect(0,0,320,84);
-  ctx.strokeStyle='#c9a66b';ctx.lineWidth=3;ctx.strokeRect(3,3,314,78);
-  ctx.fillStyle='#d4b47a';ctx.font='600 18px "Noto Sans TC",sans-serif';ctx.fillText(pad2(a.id),16,36);
-  ctx.fillStyle='#f4efe6';ctx.font='500 20px "Noto Serif TC",serif';ctx.fillText(a.title.slice(0,11),50,36);
-  ctx.fillStyle='#b8ab95';ctx.font='400 14px "Noto Sans TC",sans-serif';ctx.fillText(a.sub.slice(0,16),16,64);
-  return new THREE.CanvasTexture(c);
-}
-
-function init3D(){
-  var wrap=document.getElementById('canvas-wrap');
-  try{
-    var th=THEMES[themeIdx];
-    scene=new THREE.Scene();
-    scene.background=new THREE.Color(th.fog);
-    scene.fog=new THREE.Fog(th.fog,14,34);
-    camera=new THREE.PerspectiveCamera(56,window.innerWidth/window.innerHeight,0.1,70);
-    camera.position.set(0,1.72,5.6);
-    camTarget=new THREE.Vector3(0,1.72,5.6);
-
-    renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));
-    renderer.setSize(window.innerWidth,window.innerHeight);
-    renderer.outputEncoding=THREE.sRGBEncoding;
-    wrap.innerHTML='';wrap.appendChild(renderer.domElement);
-
-    renderer.domElement.addEventListener('webglcontextlost',function(e){
-      e.preventDefault();showErr('WebGL 畫面暫停，已切換 2D 畫廊。');switchMode('2d');
-    });
-
-    // 輕量 4 燈配置（無硬體 SpotLight 與 shadowMap，手機絕不崩潰）
-    scene.add(new THREE.HemisphereLight(0xfff4e0,0x1a1510,0.85));
-    scene.add(new THREE.AmbientLight(0xffffff,0.35));
-    var d1=new THREE.DirectionalLight(0xffe7c2,0.75);d1.position.set(6,10,5);scene.add(d1);
-    var d2=new THREE.DirectionalLight(0xcddae8,0.45);d2.position.set(-6,8,-5);scene.add(d2);
-
-    var W=22,D=18,H=5.4;
-    wallMat=new THREE.MeshStandardMaterial({map:makePlasterTex(th.wall),roughness:0.9,metalness:0.05});
-    floorMat=new THREE.MeshStandardMaterial({map:makeWoodTex(th.floor,th.floorLine),roughness:0.52,metalness:0.1});
-    ceilMat=new THREE.MeshStandardMaterial({color:th.ceil,roughness:0.95});
-    var bronzeMat=new THREE.MeshStandardMaterial({color:0x30261b,roughness:0.45,metalness:0.75});
-    var brassMat=new THREE.MeshStandardMaterial({color:0xc09b5c,roughness:0.32,metalness:0.86});
-
-    var floor=new THREE.Mesh(new THREE.PlaneGeometry(W,D),floorMat);floor.rotation.x=-Math.PI/2;scene.add(floor);
-    var ceil=new THREE.Mesh(new THREE.PlaneGeometry(W,D),ceilMat);ceil.rotation.x=Math.PI/2;ceil.position.y=H;scene.add(ceil);
-    var sky=new THREE.Mesh(new THREE.PlaneGeometry(9.6,5.8),new THREE.MeshBasicMaterial({color:0x2e333a}));sky.rotation.x=Math.PI/2;sky.position.y=H-0.05;scene.add(sky);
-
-    function addWall(w,x,z,ry){
-      var m=new THREE.Mesh(new THREE.PlaneGeometry(w,H),wallMat);m.position.set(x,H/2,z);m.rotation.y=ry;scene.add(m);
-      var b=new THREE.Mesh(new THREE.BoxGeometry(w,0.16,0.08),bronzeMat);b.position.set(x,0.08,z);b.rotation.y=ry;scene.add(b);
-      var n=new THREE.Vector3(0,0,1).applyAxisAngle(new THREE.Vector3(0,1,0),ry);
-      var led=new THREE.Mesh(new THREE.PlaneGeometry(w-0.4,0.04),new THREE.MeshBasicMaterial({color:0xd4a45c,transparent:true,opacity:0.48}));
-      led.position.set(x+n.x*0.05,0.18,z+n.z*0.05);led.rotation.y=ry;scene.add(led);
-    }
-    addWall(W,0,-D/2,0);addWall(W,0,D/2,Math.PI);addWall(D,-W/2,0,Math.PI/2);addWall(D,W/2,0,-Math.PI/2);
-
-    // 天花板軌道燈軌
-    [-7.4,7.4].forEach(function(rx){var r=new THREE.Mesh(new THREE.BoxGeometry(0.1,0.08,13.6),brassMat);r.position.set(rx,H-0.24,0);scene.add(r);});
-    [-5.6,5.6].forEach(function(rz){var r=new THREE.Mesh(new THREE.BoxGeometry(15.2,0.08,0.1),brassMat);r.position.set(0,H-0.24,rz);scene.add(r);});
-
-    // 中央深玄武岩台座與古銅圓相 Enso 雕塑
-    var ped=new THREE.Mesh(new THREE.CylinderGeometry(0.76,0.84,1.06,24),new THREE.MeshStandardMaterial({color:0x1b1e22,roughness:0.82}));
-    ped.position.y=0.53;scene.add(ped);
-    enso=new THREE.Mesh(new THREE.TorusGeometry(0.4,0.055,16,48,Math.PI*1.82),brassMat);
-    enso.position.y=1.64;enso.rotation.z=0.42;scene.add(enso);
-
-    // 兩張胡桃木長椅
-    [-3.6,3.6].forEach(function(bx){
-      var s=new THREE.Mesh(new THREE.BoxGeometry(1.7,0.1,0.7),new THREE.MeshStandardMaterial({color:0x36271c,roughness:0.5}));
-      s.position.set(bx,0.42,0.2);scene.add(s);
-    });
-
-    // 14 幅作品（無框立體厚畫布 + 圓形獨立 CircleGeometry 正面）
-    var haloTex=makeHaloTex(th.halo);
-    meshes3d=[];halos3d=[];
-    ARTWORKS.forEach(function(a,i){
-      var g=new THREE.Group();g.position.set(a.pos[0],a.pos[1],a.pos[2]);g.rotation.y=a.rotY;
-      var hMat=new THREE.MeshBasicMaterial({map:haloTex,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending});
-      var hPlane=new THREE.Mesh(new THREE.PlaneGeometry(4.4,4.8),hMat);hPlane.position.set(0,0.12,-0.04);g.add(hPlane);halos3d.push(hMat);
-
-      var t=new THREE.CanvasTexture(canvases[i]);t.minFilter=THREE.LinearFilter;t.magFilter=THREE.LinearFilter;t.anisotropy=2;tex3d[i]=t;
-      var edgeMat=new THREE.MeshStandardMaterial({color:0x2b2824,roughness:0.88});
-      var frontMat=new THREE.MeshStandardMaterial({map:t,roughness:0.7,transparent:a.shape==='circle'});
-      var frontMesh;
-      if(a.shape==='circle'){
-        var back=new THREE.Mesh(new THREE.CylinderGeometry(1.12,1.12,0.06,48),edgeMat);back.rotation.x=Math.PI/2;g.add(back);
-        frontMesh=new THREE.Mesh(new THREE.CircleGeometry(1.12,48),frontMat);frontMesh.position.z=0.033;g.add(frontMesh);
-      }else{
-        frontMesh=new THREE.Mesh(new THREE.BoxGeometry(2.2,2.2,0.07),[edgeMat,edgeMat,edgeMat,edgeMat,frontMat,edgeMat]);g.add(frontMesh);
-      }
-      frontMesh.userData={idx:i};meshes3d.push(frontMesh);
-
-      var plaque=new THREE.Mesh(new THREE.PlaneGeometry(0.76,0.2),new THREE.MeshBasicMaterial({map:makePlaqueTex(a)}));
-      plaque.position.set(0,-1.38,0.01);plaque.userData={idx:i};meshes3d.push(plaque);g.add(plaque);
-
-      // 簡潔軌道投射燈筒外觀
-      var n=new THREE.Vector3(0,0,1).applyAxisAngle(new THREE.Vector3(0,1,0),a.rotY);
-      var fix=new THREE.Mesh(new THREE.CylinderGeometry(0.05,0.07,0.22,12),bronzeMat);
-      fix.position.set(a.pos[0]+n.x*2.4,H-0.34,a.pos[2]+n.z*2.4);fix.lookAt(a.pos[0],a.pos[1],a.pos[2]);scene.add(fix);
-
-      scene.add(g);
-    });
-
-    // 互動控制（單指拖曳轉向 / 點地面移動 / 點畫賞析 / WASD）
-    var ray=new THREE.Raycaster(),ndc=new THREE.Vector2(),down=false,moved=false,lx=0,ly=0,keys={};
-    var dom=renderer.domElement;
-    dom.addEventListener('pointerdown',function(e){down=true;moved=false;lx=e.clientX;ly=e.clientY;});
-    window.addEventListener('pointermove',function(e){
-      if(!down||state.mode!=='3d')return;
-      var dx=e.clientX-lx,dy=e.clientY-ly;
-      if(Math.abs(dx)+Math.abs(dy)>2){moved=true;stopTour();targetYaw-=dx*0.0042;targetPitch=Math.max(-0.48,Math.min(0.5,targetPitch-dy*0.0032));}
-      lx=e.clientX;ly=e.clientY;
-    });
-    window.addEventListener('pointerup',function(e){
-      if(!down||state.mode!=='3d')return;down=false;if(moved)return;
-      var r=dom.getBoundingClientRect();
-      ndc.x=((e.clientX-r.left)/r.width)*2-1;ndc.y=-((e.clientY-r.top)/r.height)*2+1;
-      ray.setFromCamera(ndc,camera);
-      var hit=ray.intersectObjects(meshes3d,false);
-      if(hit.length){var idx=hit[0].object.userData.idx;focusArt(idx);openModal(idx);return;}
-      var fh=ray.intersectObject(floor);
-      if(fh.length){stopTour();camTarget.set(Math.max(-9.4,Math.min(9.4,fh[0].point.x)),1.72,Math.max(-7.4,Math.min(7.4,fh[0].point.z)));isMove=true;}
-    });
-    window.addEventListener('keydown',function(e){keys[e.key.toLowerCase()]=true;});
-    window.addEventListener('keyup',function(e){keys[e.key.toLowerCase()]=false;});
-    window.addEventListener('resize',function(){
-      if(!renderer||!camera)return;
-      camera.aspect=window.innerWidth/window.innerHeight;camera.updateProjectionMatrix();
-      renderer.setSize(window.innerWidth,window.innerHeight);
-    });
-
-    state.threeReady=true;
-    var clock=new THREE.Clock();
-    (function loop(){
-      requestAnimationFrame(loop);
-      if(state.mode!=='3d')return;
-      var dt=Math.min(clock.getDelta(),0.05),t=clock.getElapsedTime();
-      if(enso)enso.rotation.y=Math.sin(t*0.35)*0.2;
-      var sp=4.0*dt;
-      if(keys.w||keys.arrowup){camTarget.x-=Math.sin(yaw)*sp;camTarget.z-=Math.cos(yaw)*sp;isMove=true;}
-      if(keys.s||keys.arrowdown){camTarget.x+=Math.sin(yaw)*sp;camTarget.z+=Math.cos(yaw)*sp;isMove=true;}
-      if(keys.a||keys.arrowleft){camTarget.x-=Math.cos(yaw)*sp;camTarget.z+=Math.sin(yaw)*sp;isMove=true;}
-      if(keys.d||keys.arrowright){camTarget.x+=Math.cos(yaw)*sp;camTarget.z-=Math.sin(yaw)*sp;isMove=true;}
-      if(isMove){
-        camTarget.x=Math.max(-9.4,Math.min(9.4,camTarget.x));camTarget.z=Math.max(-7.4,Math.min(7.4,camTarget.z));
-        camera.position.lerp(camTarget,0.08);
-        if(camera.position.distanceTo(camTarget)<0.03)isMove=false;
-      }
-      yaw+=(targetYaw-yaw)*0.1;pitch+=(targetPitch-pitch)*0.1;
-      camera.rotation.order='YXZ';camera.rotation.y=yaw;camera.rotation.x=pitch;
-      renderer.render(scene,camera);
-    })();
-  }catch(err){
-    showErr('此裝置不支援 WebGL 3D，已自動切換 2D 畫廊。');
-    switchMode('2d');
-  }
-}
-
-function focusArt(i){
-  state.cur=(i+ARTWORKS.length)%ARTWORKS.length;
-  var a=ARTWORKS[state.cur];
-  document.getElementById('nav-label').textContent=pad2(a.id)+' / 14 '+a.title.slice(0,6);
-  renderCatalog();
-  if(!state.threeReady||!camTarget)return;
-  var n=new THREE.Vector3(0,0,1).applyAxisAngle(new THREE.Vector3(0,1,0),a.rotY);
-  var dist=window.innerHeight>window.innerWidth?4.9:3.8;
-  camTarget.set(a.pos[0]+n.x*dist,1.72,a.pos[2]+n.z*dist);
-  targetYaw=Math.atan2(-(a.pos[0]-camTarget.x),-(a.pos[2]-camTarget.z));
-  targetPitch=0.04;isMove=true;
-}
-
-function render2D(){
-  var g=document.getElementById('grid-2d');if(!g)return;
-  g.innerHTML='';
-  ARTWORKS.forEach(function(a,i){
-    var card=document.createElement('div');card.className='card-2d';
-    card.innerHTML='<div class="halo"></div><div class="art-box '+(a.shape==='circle'?'circle':'')+'"><img alt="'+a.title+'" src="'+dataUrls[i]+'"></div><div class="plaque"><div class="p-title">'+pad2(a.id)+'・'+a.title+'</div><div class="p-sub">'+a.sub+'</div></div>';
-    card.onclick=function(){state.cur=i;openModal(i);};
-    g.appendChild(card);
-  });
-}
-
-function renderCatalog(){
-  var list=document.getElementById('catalog-list');if(!list)return;
-  list.innerHTML='';
-  ARTWORKS.forEach(function(a,i){
-    var el=document.createElement('div');el.className='cat-item'+(i===state.cur?' current':'');
-    el.innerHTML='<div class="cat-num">'+pad2(a.id)+'</div><div class="cat-info"><div class="t">'+a.title+'</div><div class="s">'+(a.shape==='circle'?'圓形無框':'方形無框')+'・'+a.sub.slice(0,14)+'</div></div>';
-    el.onclick=function(){document.getElementById('drawer-catalog').classList.remove('open');focusArt(i);if(state.mode==='2d')openModal(i);};
-    list.appendChild(el);
-  });
-}
-
-function openModal(i){
-  state.cur=(i+ARTWORKS.length)%ARTWORKS.length;
-  var a=ARTWORKS[state.cur],img=document.getElementById('modal-img');
-  document.getElementById('modal-num').textContent=pad2(a.id)+' / 14';
-  document.getElementById('modal-title').textContent=a.title;
-  document.getElementById('modal-sub').textContent=(a.shape==='circle'?'圓形無框畫布':'方形無框畫布')+' ｜ '+a.sub;
-  document.getElementById('modal-note').textContent=a.note;
-  img.src=dataUrls[state.cur];img.className=a.shape==='circle'?'circle':'';
-  document.getElementById('btn-modal-zoom').textContent='放大';
-  document.getElementById('modal').classList.remove('hidden');
-}
-
-function stopTour(){
-  state.tour=false;if(state.tourTimer){clearInterval(state.tourTimer);state.tourTimer=null;}
-  document.getElementById('btn-tour').classList.remove('active');
-}
-
-function switchMode(m){
-  state.mode=m;
-  var is3d=m==='3d';
-  document.getElementById('canvas-wrap').classList.toggle('hidden',!is3d);
-  document.getElementById('gallery-2d').classList.toggle('hidden',is3d);
-  document.getElementById('bottombar').classList.toggle('hidden',!is3d);
-  document.getElementById('btn-mode-3d').classList.toggle('active',is3d);
-  document.getElementById('btn-mode-2d').classList.toggle('active',!is3d);
-  if(is3d)ensureThreeAndInit();else render2D();
-}
-
-// 立即解除封面遮罩（供 inline onclick 與 addEventListener 共用）
-window.__enterGallery=function(mode){
-  var intro=document.getElementById('intro');
-  if(intro){intro.classList.add('hidden');intro.style.display='none';}
-  document.getElementById('topbar').classList.remove('hidden');
-  state.entered=true;
-  render2D();renderCatalog();
-  switchMode(mode||'3d');
-  focusArt(0);
-};
-
-function applyTheme(idx){
-  themeIdx=idx%THEMES.length;var th=THEMES[themeIdx];
-  document.documentElement.style.setProperty('--bg',th.bg);
-  document.getElementById('btn-theme').textContent=th.name;
-  if(state.threeReady&&scene){
-    scene.background.set(th.fog);scene.fog.color.set(th.fog);
-    wallMat.map=makePlasterTex(th.wall);wallMat.needsUpdate=true;
-    floorMat.map=makeWoodTex(th.floor,th.floorLine);floorMat.needsUpdate=true;
-    ceilMat.color.set(th.ceil);
-    var ht=makeHaloTex(th.halo);halos3d.forEach(function(hm){hm.map=ht;hm.needsUpdate=true;});
-  }
-}
-
-// 綁定所有 UI 事件
-document.getElementById('btn-enter-3d').addEventListener('click',function(){window.__enterGallery('3d');});
-document.getElementById('btn-enter-2d').addEventListener('click',function(){window.__enterGallery('2d');});
-document.getElementById('btn-mode-3d').addEventListener('click',function(){switchMode('3d');});
-document.getElementById('btn-mode-2d').addEventListener('click',function(){stopTour();switchMode('2d');});
-document.getElementById('btn-theme').addEventListener('click',function(){applyTheme(themeIdx+1);});
-document.getElementById('btn-catalog').addEventListener('click',function(){document.getElementById('drawer-catalog').classList.add('open');});
-document.getElementById('btn-settings').addEventListener('click',function(){document.getElementById('drawer-settings').classList.add('open');});
-document.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',function(){document.getElementById(b.getAttribute('data-close')).classList.remove('open');});});
-document.getElementById('btn-prev').addEventListener('click',function(){stopTour();focusArt(state.cur-1);});
-document.getElementById('btn-next').addEventListener('click',function(){stopTour();focusArt(state.cur+1);});
-document.getElementById('btn-detail').addEventListener('click',function(){openModal(state.cur);});
-document.getElementById('btn-tour').addEventListener('click',function(){
-  if(state.tour){stopTour();return;}
-  state.tour=true;document.getElementById('btn-tour').classList.add('active');
-  focusArt(state.cur+1);
-  state.tourTimer=setInterval(function(){focusArt(state.cur+1);},4800);
-});
-document.getElementById('btn-modal-close').addEventListener('click',function(){document.getElementById('modal').classList.add('hidden');});
-document.getElementById('btn-modal-prev').addEventListener('click',function(){openModal(state.cur-1);focusArt(state.cur);});
-document.getElementById('btn-modal-next').addEventListener('click',function(){openModal(state.cur+1);focusArt(state.cur);});
-document.getElementById('btn-modal-zoom').addEventListener('click',function(){
-  var im=document.getElementById('modal-img'),z=im.classList.toggle('zoomed');
-  this.textContent=z?'還原':'放大';
-});
-document.getElementById('btn-crop-toggle').addEventListener('click',function(){
-  state.cropTight=!state.cropTight;
-  this.textContent=state.cropTight?'精準貼邊':'原照完整';
-  document.getElementById('crop-label').textContent=this.textContent;
-  ARTWORKS.forEach(function(_,i){buildArtCanvas(i);});render2D();
-});
-document.getElementById('rng-bright').addEventListener('input',function(){
-  state.bright=+this.value;document.getElementById('val-bright').textContent=state.bright+'%';
-  ARTWORKS.forEach(function(_,i){buildArtCanvas(i);});render2D();
-});
-document.getElementById('rng-contrast').addEventListener('input',function(){
-  state.contrast=+this.value;document.getElementById('val-contrast').textContent=state.contrast+'%';
-  ARTWORKS.forEach(function(_,i){buildArtCanvas(i);});render2D();
-});
-document.getElementById('btn-sound').addEventListener('click',function(){
-  try{
-    if(!audioCtx){
-      audioCtx=new(window.AudioContext||window.webkitAudioContext)();
-      ambGain=audioCtx.createGain();ambGain.gain.value=0;ambGain.connect(audioCtx.destination);
-      [130.81,196,261.63].forEach(function(f){var o=audioCtx.createOscillator();o.type='sine';o.frequency.value=f;var g=audioCtx.createGain();g.gain.value=0.025;o.connect(g);g.connect(ambGain);o.start();});
-    }
-    state.soundOn=!state.soundOn;
-    if(audioCtx.state==='suspended')audioCtx.resume();
-    ambGain.gain.setTargetAtTime(state.soundOn?0.55:0,audioCtx.currentTime,0.6);
-    this.textContent=state.soundOn?'環境音：開':'環境音：關';
-    this.classList.toggle('active',state.soundOn);
-  }catch(e){showErr('此裝置不支援網頁音效。');}
-});
-
-// 單件上傳選單（可直接補上 14 號典藏預留位）
-var sel=document.getElementById('sel-upload-slot');
-ARTWORKS.forEach(function(a,i){var o=document.createElement('option');o.value=i;o.textContent=pad2(a.id)+'・'+a.title;sel.appendChild(o);});
-document.getElementById('inp-upload').addEventListener('change',function(e){
-  var f=e.target.files&&e.target.files[0];if(!f)return;
-  var idx=+sel.value,r=new FileReader();
-  r.onload=function(ev){
-    var im=new Image();
-    im.onload=function(){imgs[idx]=im;buildArtCanvas(idx);render2D();if(state.mode==='3d')focusArt(idx);};
-    im.src=ev.target.result;
+  var state = {
+    entered: false, mode: '3d', themeIdx: 0, cur: 0,
+    benchesOn: false, dustOn: true, audioOn: false, tour: false, tourTimer: null,
+    loadedCount: 0, threeReady: false, threeLoading: false
   };
-  r.readAsDataURL(f);
-});
 
-// 啟動即載入 13 張作品原照（不阻擋封面操作）
-loadPhotos();
+  var imgs = new Array(ARTWORKS.length).fill(null);
+  var canvases = new Array(ARTWORKS.length).fill(null);
+  var dataUrls = new Array(ARTWORKS.length).fill('');
+  var tex3d = new Array(ARTWORKS.length).fill(null);
+
+  function pad2(n) { return n < 10 ? '0' + n : '' + n; }
+  function showToast(msg) {
+    var t = document.getElementById('toast');
+    if (!t) return;
+    t.textContent = msg; t.classList.add('show');
+    clearTimeout(t._tm); t._tm = setTimeout(function() { t.classList.remove('show'); }, 2200);
+  }
+
+  /* ==================== 離線 1024x1024 精準裁切與佔位畫 ==================== */
+  function buildArtCanvas(i) {
+    var a = ARTWORKS[i], tn = tunes[i] || defaultTune(), S = 1024;
+    var c = document.createElement('canvas'); c.width = S; c.height = S;
+    var ctx = c.getContext('2d'), im = imgs[i];
+    ctx.clearRect(0, 0, S, S);
+
+    if (im) {
+      ctx.save();
+      if (a.shape === 'circle') {
+        ctx.beginPath();
+        ctx.arc(S / 2, S / 2, S * 0.497, 0, Math.PI * 2);
+        ctx.closePath(); ctx.clip();
+      }
+      ctx.filter = 'brightness(' + tn.br + '%) contrast(' + tn.ct + '%)';
+      var nw = im.naturalWidth || im.width, nh = im.naturalHeight || im.height;
+      var zf = 100 / Math.max(50, tn.scale);
+
+      if (a.shape === 'circle' && a.circleCrop) {
+        // 嚴格像素正方形取樣，杜絕任何比例變成橢圓
+        var side = nh * a.circleCrop.rH * 2 * zf;
+        var cx = nw * (a.circleCrop.cx + tn.ox / 100);
+        var cy = nh * (a.circleCrop.cy + tn.oy / 100);
+        ctx.drawImage(im, cx - side / 2, cy - side / 2, side, side, 0, 0, S, S);
+      } else if (a.crop) {
+        var x0 = nw * a.crop.l, y0 = nh * a.crop.t;
+        var cw = nw * (1 - a.crop.l - a.crop.r);
+        var ch = nh * (1 - a.crop.t - a.crop.b);
+        var sSize = Math.min(cw, ch) * zf;
+        var sx = x0 + cw / 2 - sSize / 2 + cw * (tn.ox / 100);
+        var sy = y0 + ch / 2 - sSize / 2 + ch * (tn.oy / 100);
+        ctx.drawImage(im, sx, sy, sSize, sSize, 0, 0, S, S);
+      } else {
+        var m = Math.min(nw, nh) * zf;
+        var ox = (nw - m) / 2 + nw * (tn.ox / 100);
+        var oy = (nh - m) / 2 + nh * (tn.oy / 100);
+        ctx.drawImage(im, ox, oy, m, m, 0, 0, S, S);
+      }
+      ctx.restore();
+    } else if (a.reserved) {
+      // 第 14 件香檳金雙環圓相預留展位
+      ctx.save();
+      ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.497, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
+      var gr = ctx.createRadialGradient(S / 2, S * 0.4, 40, S / 2, S / 2, S * 0.56);
+      gr.addColorStop(0, '#2e3038'); gr.addColorStop(1, '#15171b');
+      ctx.fillStyle = gr; ctx.fillRect(0, 0, S, S);
+      ctx.strokeStyle = '#d2b274'; ctx.lineWidth = 5;
+      ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.43, 0, Math.PI * 2); ctx.stroke();
+      ctx.strokeStyle = 'rgba(210,178,116,0.42)'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.39, 0, Math.PI * 2); ctx.stroke();
+      ctx.fillStyle = 'rgba(210,178,116,0.22)'; ctx.font = '500 156px "Noto Serif TC", Georgia, serif';
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('XIV', S / 2, S * 0.43);
+      ctx.fillStyle = '#ebd29b'; ctx.font = '500 40px "Noto Serif TC", serif';
+      ctx.fillText('典藏預留 XIV', S / 2, S * 0.62);
+      ctx.fillStyle = 'rgba(210,178,116,0.65)'; ctx.font = '400 24px "Noto Sans TC", sans-serif';
+      ctx.fillText('靜待新作置入', S / 2, S * 0.70);
+      ctx.restore();
+    } else {
+      // 高品質程序化 Canvas 佔位畫（還原灰泥、金箔、雲霧肌理與中文書法題字）
+      ctx.save();
+      if (a.shape === 'circle') {
+        ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.497, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
+      }
+      ctx.fillStyle = a.base; ctx.fillRect(0, 0, S, S);
+      // 抹刀肌理層次
+      for (var k = 0; k < 42; k++) {
+        ctx.fillStyle = k % 2 ? 'rgba(255,255,255,0.09)' : 'rgba(40,35,28,0.05)';
+        ctx.beginPath();
+        ctx.ellipse(((k * 197 + i * 73) % S), ((k * 131 + i * 51) % S), 90 + (k % 5) * 35, 32 + (k % 4) * 18, (k % 7) * 0.4, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      // 琥珀金石或金箔點綴（01, 04）
+      if (a.id === 1 || a.id === 4) {
+        ctx.fillStyle = 'rgba(196, 152, 72, 0.35)';
+        for (var g = 0; g < 12; g++) {
+          ctx.fillRect(((g * 173) % (S - 160)) + 80, ((g * 227) % (S - 160)) + 80, 48 + (g % 3) * 26, 22 + (g % 4) * 12);
+        }
+      }
+      // 聚光柔暈
+      var rg = ctx.createRadialGradient(S / 2, S * 0.38, 30, S / 2, S / 2, S * 0.6);
+      rg.addColorStop(0, 'rgba(255, 250, 236, 0.48)');
+      rg.addColorStop(1, 'rgba(20, 18, 16, 0.18)');
+      ctx.fillStyle = rg; ctx.fillRect(0, 0, S, S);
+
+      // 直書題字
+      ctx.fillStyle = (a.id === 4 || a.id === 5 || a.id === 9 || a.id === 11 || a.id === 12) ? '#1c334a' : '#1b1d20';
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      var lines = a.fb.split('\n');
+      ctx.font = '600 ' + (lines.length > 1 ? 82 : 142) + 'px "Noto Serif TC", "Songti TC", serif';
+      lines.forEach(function(ln, idx) {
+        ctx.fillText(ln, S / 2, S * 0.46 + (idx - (lines.length - 1) / 2) * 126);
+      });
+      ctx.fillStyle = 'rgba(27, 29, 32, 0.62)';
+      ctx.font = '400 28px "Noto Serif TC", serif';
+      ctx.fillText('～金剛經', S / 2, S * 0.78);
+      ctx.restore();
+    }
+
+    canvases[i] = c;
+    try { dataUrls[i] = c.toDataURL(a.shape === 'circle' ? 'image/png' : 'image/jpeg', 0.88); } catch (e) {}
+    if (tex3d[i]) { tex3d[i].image = c; tex3d[i].needsUpdate = true; }
+  }
+
+  function updateStatus() {
+    var txt = '實景載入 ' + state.loadedCount + '/13';
+    var el1 = document.getElementById('live-count');
+    var el2 = document.getElementById('cover-status');
+    if (el1) el1.textContent = txt;
+    if (el2) el2.textContent = '典藏 14 件・立體建築修復版（' + txt + '）';
+  }
+
+  function loadAllPhotos() {
+    ARTWORKS.forEach(function(a, i) {
+      buildArtCanvas(i);
+      if (!a.file) return;
+      var im = new Image();
+      im.onload = function() {
+        imgs[i] = im;
+        state.loadedCount++;
+        buildArtCanvas(i);
+        updateStatus();
+        if (state.mode === '2d') render2D();
+        if (!document.getElementById('modal').classList.contains('hidden') && state.cur === i) openModal(i);
+      };
+      im.onerror = function() { /* 靜默保留離線佔位畫，不彈出錯誤視窗 */ };
+      im.src = './' + a.file;
+    });
+    updateStatus();
+  }
+
+  /* ==================== 動態載入 Three.js r128 ==================== */
+  function loadScript(url, timeoutMs) {
+    return new Promise(function(resolve, reject) {
+      var s = document.createElement('script'), done = false;
+      var tm = setTimeout(function() { if (!done) { done = true; reject(new Error('timeout')); } }, timeoutMs || 6000);
+      s.src = url; s.async = true;
+      s.onload = function() { if (!done) { done = true; clearTimeout(tm); resolve(); } };
+      s.onerror = function() { if (!done) { done = true; clearTimeout(tm); reject(new Error('load error')); } };
+      document.head.appendChild(s);
+    });
+  }
+
+  function ensureThree() {
+    if (state.threeReady) return;
+    if (window.THREE) { init3D(); return; }
+    if (state.threeLoading) return;
+    state.threeLoading = true;
+    loadScript('https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js', 6000)
+      .catch(function() { return loadScript('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js', 6000); })
+      .then(function() { state.threeLoading = false; init3D(); })
+      .catch(function() {
+        state.threeLoading = false;
+        showToast('3D 引擎載入失敗，已自動切換 2D 畫廊');
+        switchMode('2d');
+      });
+  }
+
+  /* ==================== 程序化高解析 Albedo + Bump 材質 ==================== */
+  function makePlasterMaps(hex, isBump) {
+    var c = document.createElement('canvas'); c.width = 512; c.height = 512;
+    var ctx = c.getContext('2d');
+    ctx.fillStyle = isBump ? '#808080' : hex;
+    ctx.fillRect(0, 0, 512, 512);
+    for (var i = 0; i < 160; i++) {
+      var x = (i * 97) % 512, y = (i * 149) % 512;
+      var rx = 28 + (i % 7) * 18, ry = 14 + (i % 5) * 9;
+      ctx.fillStyle = isBump
+        ? (i % 2 ? 'rgba(255,255,255,0.14)' : 'rgba(0,0,0,0.14)')
+        : (i % 2 ? 'rgba(255,255,255,0.032)' : 'rgba(0,0,0,0.048)');
+      ctx.beginPath(); ctx.ellipse(x, y, rx, ry, (i % 6) * 0.5, 0, Math.PI * 2); ctx.fill();
+    }
+    var t = new THREE.CanvasTexture(c);
+    t.wrapS = t.wrapT = THREE.RepeatWrapping;
+    t.repeat.set(3.5, 1.4);
+    return t;
+  }
+
+  function makeWoodMaps(hex, lineHex, isBump) {
+    var c = document.createElement('canvas'); c.width = 512; c.height = 512;
+    var ctx = c.getContext('2d');
+    ctx.fillStyle = isBump ? '#808080' : hex;
+    ctx.fillRect(0, 0, 512, 512);
+    var rows = 8, rh = 512 / rows;
+    for (var r = 0; r < rows; r++) {
+      var off = (r % 2) * 128;
+      for (var k = -1; k < 3; k++) {
+        var px = k * 256 + off;
+        if (!isBump) {
+          ctx.fillStyle = ((r + k) % 2) ? 'rgba(255,255,255,0.025)' : 'rgba(0,0,0,0.05)';
+          ctx.fillRect(px, r * rh, 256, rh);
+        }
+        ctx.strokeStyle = isBump ? 'rgba(0,0,0,0.45)' : lineHex;
+        ctx.lineWidth = 2; ctx.strokeRect(px, r * rh, 256, rh);
+        // 木紋細絲
+        ctx.strokeStyle = isBump ? 'rgba(255,255,255,0.08)' : 'rgba(255,220,180,0.03)';
+        ctx.lineWidth = 1;
+        for (var s = 1; s < 4; s++) {
+          ctx.beginPath(); ctx.moveTo(px, r * rh + s * (rh / 4));
+          ctx.lineTo(px + 256, r * rh + s * (rh / 4) + ((s % 2) ? 2 : -2)); ctx.stroke();
+        }
+      }
+    }
+    var t = new THREE.CanvasTexture(c);
+    t.wrapS = t.wrapT = THREE.RepeatWrapping;
+    t.repeat.set(5, 4);
+    return t;
+  }
+
+  function makeRadialTex(innerColor, midColor, centerYRatio) {
+    var c = document.createElement('canvas'); c.width = 256; c.height = 256;
+    var ctx = c.getContext('2d');
+    var g = ctx.createRadialGradient(128, 256 * (centerYRatio || 0.44), 6, 128, 128, 126);
+    g.addColorStop(0, innerColor);
+    g.addColorStop(0.45, midColor);
+    g.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, 256, 256);
+    return new THREE.CanvasTexture(c);
+  }
+
+  function makePlaqueTex(a) {
+    var c = document.createElement('canvas'); c.width = 512; c.height = 152;
+    var ctx = c.getContext('2d');
+    var g = ctx.createLinearGradient(0, 0, 512, 152);
+    g.addColorStop(0, '#c8a665'); g.addColorStop(0.5, '#e2c891'); g.addColorStop(1, '#a98546');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, 512, 152);
+    ctx.fillStyle = '#141519'; ctx.fillRect(6, 6, 500, 140);
+    ctx.strokeStyle = 'rgba(210,178,116,0.55)'; ctx.lineWidth = 2; ctx.strokeRect(14, 14, 484, 124);
+    ctx.fillStyle = '#ebd29b'; ctx.font = '600 32px "Noto Serif TC", serif';
+    ctx.fillText(pad2(a.id), 32, 64);
+    ctx.fillStyle = '#f3eee5'; ctx.font = '500 30px "Noto Serif TC", serif';
+    ctx.fillText(a.title.slice(0, 13), 90, 64);
+    ctx.fillStyle = '#c5b89e'; ctx.font = '400 22px "Noto Sans TC", sans-serif';
+    ctx.fillText(a.sub.slice(0, 20), 32, 108);
+    return new THREE.CanvasTexture(c);
+  }
+
+  /* ==================== Three.js 3D 立體建築初始化 ==================== */
+  var renderer, scene, camera, camTarget;
+  var wallMat, floorMat, ceilMat, cofferMat, beamMat;
+  var wallLights = [], haloMats = [], floorSpotMats = [], artMeshes = [];
+  var benchGroup, dustPoints, floorMesh, rippleRing;
+  var yaw = 0, pitch = 0.03, targetYaw = 0, targetPitch = 0.03, isMove = false;
+  var rippleLife = 0;
+
+  function init3D() {
+    var wrap = document.getElementById('canvas-wrap');
+    try {
+      var th = THEMES[state.themeIdx];
+      scene = new THREE.Scene();
+      scene.background = new THREE.Color(th.fog);
+      scene.fog = new THREE.Fog(th.fog, 16, 40);
+
+      camera = new THREE.PerspectiveCamera(52, window.innerWidth / window.innerHeight, 0.3, 85);
+      camera.position.set(0, 1.72, 6.2);
+      camTarget = new THREE.Vector3(0, 1.72, 6.2);
+
+      var isMobile = window.innerWidth < 768;
+      renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, isMobile ? 1.5 : 2));
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.outputEncoding = THREE.sRGBEncoding;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.12;
+      wrap.innerHTML = ''; wrap.appendChild(renderer.domElement);
+
+      renderer.domElement.addEventListener('webglcontextlost', function(e) {
+        e.preventDefault();
+        showToast('WebGL 暫時中斷，已自動切換 2D 畫廊');
+        switchMode('2d');
+      });
+
+      /* ----- 手機安全但戲劇感十足的燈光系統（無 14 盞硬體 SpotLight） ----- */
+      scene.add(new THREE.HemisphereLight(0xfff1dc, 0x1a1510, 0.85));
+      scene.add(new THREE.AmbientLight(0xffffff, 0.24));
+
+      // 斜向暖色主光（強化 9cm 畫板側面、壁柱與橫樑明暗面）
+      var keyLight = new THREE.DirectionalLight(0xffd7a0, 0.92);
+      keyLight.position.set(9, 10, 7); scene.add(keyLight);
+      // 對角冷灰藍補光（勾勒圓盤邊緣與古銅高光）
+      var fillLight = new THREE.DirectionalLight(0x9fb8d4, 0.48);
+      fillLight.position.set(-9, 8, -7); scene.add(fillLight);
+
+      // 4 盞牆面分組暖色 PointLight（適中衰減照亮地板反光與金屬光澤）
+      wallLights = [];
+      [[0, 3.6, -5.8], [7.8, 3.6, 0], [0, 3.6, 5.8], [-7.8, 3.6, 0]].forEach(function(p) {
+        var pl = new THREE.PointLight(th.wallLight, 0.72, 16, 1.6);
+        pl.position.set(p[0], p[1], p[2]);
+        scene.add(pl);
+        wallLights.push(pl);
+      });
+
+      /* ----- 共用材質 ----- */
+      wallMat = new THREE.MeshStandardMaterial({
+        map: makePlasterMaps(th.wall, false),
+        bumpMap: makePlasterMaps(th.wall, true), bumpScale: 0.03,
+        roughness: 0.86, metalness: 0.05
+      });
+      floorMat = new THREE.MeshStandardMaterial({
+        map: makeWoodMaps(th.floor, th.floorLine, false),
+        bumpMap: makeWoodMaps(th.floor, th.floorLine, true), bumpScale: 0.018,
+        roughness: 0.44, metalness: 0.08
+      });
+      ceilMat = new THREE.MeshStandardMaterial({ color: th.ceil, roughness: 0.94 });
+      cofferMat = new THREE.MeshStandardMaterial({ color: th.coffer, roughness: 0.9 });
+      beamMat = new THREE.MeshStandardMaterial({ color: th.beam, roughness: 0.82, metalness: 0.08 });
+      var brassMat = new THREE.MeshStandardMaterial({ color: 0xc8a464, roughness: 0.28, metalness: 0.88 });
+      var bronzeMat = new THREE.MeshStandardMaterial({ color: 0x26201a, roughness: 0.45, metalness: 0.75 });
+      var obsidianMat = new THREE.MeshStandardMaterial({ color: 0x111214, roughness: 0.65, metalness: 0.15 });
+      var ledMat = new THREE.MeshStandardMaterial({ color: 0xffdfa2, emissive: 0xf0be74, emissiveIntensity: 1.5, roughness: 0.3 });
+      var skylightMat = new THREE.MeshStandardMaterial({ color: 0xfff3dc, emissive: 0xe6cfa4, emissiveIntensity: 0.38, roughness: 0.9 });
+
+      /* ----- 地板 + 極細古銅嵌線（中央完全淨空） ----- */
+      floorMesh = new THREE.Mesh(new THREE.PlaneGeometry(ROOM_W, ROOM_D), floorMat);
+      floorMesh.rotation.x = -Math.PI / 2; scene.add(floorMesh);
+
+      var inlayPts = [
+        new THREE.Vector3(-4.2, 0.002, -3.2), new THREE.Vector3(4.2, 0.002, -3.2),
+        new THREE.Vector3(4.2, 0.002, 3.2), new THREE.Vector3(-4.2, 0.002, 3.2),
+        new THREE.Vector3(-4.2, 0.002, -3.2)
+      ];
+      scene.add(new THREE.Line(
+        new THREE.BufferGeometry().setFromPoints(inlayPts),
+        new THREE.LineBasicMaterial({ color: 0xd2b274, transparent: true, opacity: 0.38 })
+      ));
+
+      // 點擊地面擴散圓環指示
+      rippleRing = new THREE.Mesh(
+        new THREE.RingGeometry(0.18, 0.26, 32),
+        new THREE.MeshBasicMaterial({ color: 0xd2b274, transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false })
+      );
+      rippleRing.rotation.x = -Math.PI / 2; rippleRing.position.y = 0.005;
+      scene.add(rippleRing);
+
+      // 兩座極簡煙燻胡桃木低矮長椅 (高 0.34m，預設隱藏)
+      benchGroup = new THREE.Group();
+      benchGroup.visible = state.benchesOn;
+      var benchMat = new THREE.MeshStandardMaterial({ color: 0x332419, roughness: 0.48, metalness: 0.08 });
+      [-2.1, 2.1].forEach(function(bz) {
+        var bTop = new THREE.Mesh(new THREE.BoxGeometry(2.6, 0.12, 0.62), benchMat);
+        bTop.position.set(0, 0.28, bz); benchGroup.add(bTop);
+        [-1.05, 1.05].forEach(function(lx) {
+          var leg = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.22, 0.50), bronzeMat);
+          leg.position.set(lx, 0.11, bz); benchGroup.add(leg);
+        });
+      });
+      scene.add(benchGroup);
+
+      /* ----- 深格柵建築天花板 (Coffered Ceiling, y = 5.44..5.8m) ----- */
+      var ceilTop = new THREE.Mesh(new THREE.PlaneGeometry(ROOM_W, ROOM_D), ceilMat);
+      ceilTop.rotation.x = Math.PI / 2; ceilTop.position.y = ROOM_H; scene.add(ceilTop);
+
+      // 縱橫交錯結構橫樑（突出 0.36m）
+      [-11, -5.5, 0, 5.5, 11].forEach(function(bx) {
+        var beam = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.36, ROOM_D), beamMat);
+        beam.position.set(bx, ROOM_H - 0.18, 0); scene.add(beam);
+      });
+      [-9, -4.5, 0, 4.5, 9].forEach(function(bz) {
+        var beam = new THREE.Mesh(new THREE.BoxGeometry(ROOM_W, 0.36, 0.36), beamMat);
+        beam.position.set(0, ROOM_H - 0.18, bz); scene.add(beam);
+      });
+      // 內凹柔光採光井面板
+      [-2.75, 2.75].forEach(function(sx) {
+        [-2.25, 2.25].forEach(function(sz) {
+          var well = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 3.4), skylightMat);
+          well.rotation.x = Math.PI / 2; well.position.set(sx, ROOM_H - 0.03, sz);
+          scene.add(well);
+        });
+      });
+
+      /* ----- 四面牆體 + 護牆踢腳 LED + 深層天花收邊簷口 ----- */
+      function buildWallShell(len, x, z, ry, pilasterPositions) {
+        var wg = new THREE.Group();
+        wg.position.set(x, 0, z); wg.rotation.y = ry;
+
+        // 主牆面
+        var wall = new THREE.Mesh(new THREE.PlaneGeometry(len, ROOM_H), wallMat);
+        wall.position.set(0, ROOM_H / 2, 0); wg.add(wall);
+
+        // 下方 0.48m 高、突出 0.10m 的低矮護牆踢腳
+        var dado = new THREE.Mesh(new THREE.BoxGeometry(len, 0.48, 0.10), wallMat);
+        dado.position.set(0, 0.24, 0.05); wg.add(dado);
+        // 暗古銅壓條
+        var cap = new THREE.Mesh(new THREE.BoxGeometry(len, 0.035, 0.115), bronzeMat);
+        cap.position.set(0, 0.49, 0.055); wg.add(cap);
+        // 極細暖色洗地 LED 燈帶
+        var ledFloor = new THREE.Mesh(new THREE.BoxGeometry(len - 0.4, 0.02, 0.02), ledMat);
+        ledFloor.position.set(0, 0.46, 0.105); wg.add(ledFloor);
+
+        // 上方 y = 4.65..5.8m、突出 0.38m 的深層天花收邊簷口 (Cornice soffit)
+        var cornice = new THREE.Mesh(new THREE.BoxGeometry(len, 1.15, 0.38), beamMat);
+        cornice.position.set(0, 5.225, 0.19); wg.add(cornice);
+        // 簷口內側藏暖色洗牆 LED 燈帶
+        var ledTop = new THREE.Mesh(new THREE.BoxGeometry(len - 0.6, 0.025, 0.03), ledMat);
+        ledTop.position.set(0, 4.65, 0.28); wg.add(ledTop);
+
+        // 相鄰兩幅畫正中央突出 0.26m 的立體結構壁柱 (Pilasters)
+        pilasterPositions.forEach(function(px) {
+          var pil = new THREE.Mesh(new THREE.BoxGeometry(0.42, 4.18, 0.26), wallMat);
+          pil.position.set(px, 2.57, 0.13); wg.add(pil);
+          var pilTrim = new THREE.Mesh(new THREE.BoxGeometry(0.44, 0.03, 0.28), brassMat);
+          pilTrim.position.set(px, 0.50, 0.14); wg.add(pilTrim);
+        });
+
+        // 懸掛於高處 y = 4.95m 的拉絲古銅軌道燈架
+        var track = new THREE.Mesh(new THREE.BoxGeometry(len - 2.2, 0.06, 0.07), brassMat);
+        track.position.set(0, 4.95, 1.85); wg.add(track);
+
+        scene.add(wg);
+      }
+
+      buildWallShell(ROOM_W, 0, -ROOM_D / 2, 0, [-10.0, -5.0, 0, 5.0, 10.0]);
+      buildWallShell(ROOM_D, ROOM_W / 2, 0, -Math.PI / 2, [-8.1, -2.7, 2.7, 8.1]);
+      buildWallShell(ROOM_W, 0, ROOM_D / 2, Math.PI, [-10.0, -5.0, 0, 5.0, 10.0]);
+      buildWallShell(ROOM_D, -ROOM_W / 2, 0, Math.PI / 2, [-8.1, -2.7, 2.7, 8.1]);
+
+      /* ----- 14 件真實 3D 實體浮雕畫作 ----- */
+      var haloTex = makeRadialTex(th.halo, 'rgba(255, 200, 130, 0.12)', 0.42);
+      var shadowTex = makeRadialTex('rgba(0,0,0,0.58)', 'rgba(0,0,0,0.24)', 0.5);
+      var floorSpotTex = makeRadialTex(th.floorSpot, 'rgba(255,204,136,0.06)', 0.5);
+      haloMats = []; floorSpotMats = []; artMeshes = [];
+
+      ARTWORKS.forEach(function(a, i) {
+        var ag = new THREE.Group();
+        ag.position.set(a.x, 0, a.z);
+        ag.rotation.y = a.rotY;
+
+        // 1. z = 0.012: 柔和 3000K 牆面放射狀洗牆聚光暈
+        var hMat = new THREE.MeshBasicMaterial({ map: haloTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending });
+        var hPlane = new THREE.Mesh(new THREE.PlaneGeometry(ART_SIZE * 2.15, ART_SIZE * 2.35), hMat);
+        hPlane.position.set(0, ART_Y + 0.14, 0.012); hPlane.renderOrder = 1;
+        ag.add(hPlane); haloMats.push(hMat);
+
+        // 2. z = 0.022: 向下偏移的柔和懸掛牆面投射陰影
+        var shMat = new THREE.MeshBasicMaterial({ map: shadowTex, transparent: true, depthWrite: false });
+        var shPlane = new THREE.Mesh(new THREE.PlaneGeometry(ART_SIZE * 1.18, ART_SIZE * 1.18), shMat);
+        shPlane.position.set(0, ART_Y - 0.07, 0.022); shPlane.renderOrder = 2;
+        ag.add(shPlane);
+
+        // 3. z = 0.026..0.072: 0.78× 內縮啞光黑曜石懸浮背架
+        if (a.shape === 'circle') {
+          var subCyl = new THREE.Mesh(new THREE.CylinderGeometry(0.96 * 0.78, 0.96 * 0.78, 0.046, 48), obsidianMat);
+          subCyl.rotation.x = Math.PI / 2; subCyl.position.set(0, ART_Y, 0.049); ag.add(subCyl);
+        } else {
+          var subBox = new THREE.Mesh(new THREE.BoxGeometry(ART_SIZE * 0.78, ART_SIZE * 0.78, 0.046), obsidianMat);
+          subBox.position.set(0, ART_Y, 0.049); ag.add(subBox);
+        }
+
+        // 4. z = 0.072..0.162: 厚達 9.0 公分的 3D 實體畫板
+        var sideMat = new THREE.MeshStandardMaterial({
+          color: a.base, roughness: 0.78, metalness: 0.04,
+          bumpMap: makePlasterMaps(a.base, true), bumpScale: 0.02
+        });
+        if (a.shape === 'circle') {
+          var bodyCyl = new THREE.Mesh(new THREE.CylinderGeometry(0.96, 0.96, 0.09, 64), sideMat);
+          bodyCyl.rotation.x = Math.PI / 2; bodyCyl.position.set(0, ART_Y, 0.117); ag.add(bodyCyl);
+        } else {
+          var bodyBox = new THREE.Mesh(new THREE.BoxGeometry(ART_SIZE, ART_SIZE, 0.09), sideMat);
+          bodyBox.position.set(0, ART_Y, 0.117); ag.add(bodyBox);
+        }
+
+        // 5. z = 0.166: 正面獨立 PlaneGeometry / CircleGeometry（杜絕圓柱頂蓋 UV 扭曲與 Z-fighting）
+        var t = new THREE.CanvasTexture(canvases[i]);
+        t.minFilter = THREE.LinearFilter; t.magFilter = THREE.LinearFilter; t.anisotropy = 4;
+        tex3d[i] = t;
+        var frontMat = new THREE.MeshStandardMaterial({
+          map: t, roughness: 0.62, metalness: 0.04,
+          transparent: (a.shape === 'circle'),
+          polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1
+        });
+        var frontGeo = (a.shape === 'circle')
+          ? new THREE.CircleGeometry(0.96, 64)
+          : new THREE.PlaneGeometry(ART_SIZE, ART_SIZE);
+        var frontMesh = new THREE.Mesh(frontGeo, frontMat);
+        frontMesh.position.set(0, ART_Y, 0.166);
+        frontMesh.renderOrder = 3;
+        frontMesh.userData = { idx: i };
+        ag.add(frontMesh);
+        artMeshes.push(frontMesh);
+
+        // 6. 立體古銅黃銅銘牌 (y = ART_Y - 1.24m)
+        var py = ART_Y - 1.24;
+        var plaqueBase = new THREE.Mesh(new THREE.BoxGeometry(0.70, 0.22, 0.015), obsidianMat);
+        plaqueBase.position.set(0, py, 0.0325); ag.add(plaqueBase);
+        var plaquePlate = new THREE.Mesh(
+          new THREE.BoxGeometry(0.68, 0.20, 0.018),
+          [brassMat, brassMat, brassMat, brassMat, new THREE.MeshBasicMaterial({ map: makePlaqueTex(a) }), brassMat]
+        );
+        plaquePlate.position.set(0, py, 0.049);
+        plaquePlate.userData = { idx: i };
+        ag.add(plaquePlate);
+        artMeshes.push(plaquePlate);
+
+        // 7. 軌道獨立 3D 圓柱形聚光燈頭（含微發光燈杯，精準對準畫作中心）
+        var fixture = new THREE.Group();
+        fixture.position.set(0, 4.90, 1.85);
+        var stem = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.09, 8), bronzeMat);
+        stem.position.set(0, 0.045, 0); fixture.add(stem);
+        var lampBody = new THREE.Group();
+        lampBody.lookAt(0, ART_Y - 4.90, 0.166 - 1.85);
+        var can = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.062, 0.22, 14), bronzeMat);
+        can.rotation.x = Math.PI / 2; lampBody.add(can);
+        var lens = new THREE.Mesh(new THREE.CircleGeometry(0.052, 14), ledMat);
+        lens.position.set(0, 0, 0.112); lampBody.add(lens);
+        fixture.add(lampBody);
+        ag.add(fixture);
+
+        // 8. 地面柔和 3000K 暖色聚光地面光斑貼花 (y = 0.003)
+        var fsMat = new THREE.MeshBasicMaterial({ map: floorSpotTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending });
+        var fsMesh = new THREE.Mesh(new THREE.PlaneGeometry(2.8, 2.2), fsMat);
+        fsMesh.rotation.x = -Math.PI / 2; fsMesh.position.set(0, 0.003, 1.55);
+        ag.add(fsMesh); floorSpotMats.push(fsMat);
+
+        scene.add(ag);
+      });
+
+      /* ----- 極輕量暖金色浮塵微粒 (110 顆, y = 2.0..5.2m) ----- */
+      var pCount = 110, pPos = new Float32Array(pCount * 3);
+      for (var d = 0; d < pCount; d++) {
+        pPos[d * 3] = (Math.random() - 0.5) * 18;
+        pPos[d * 3 + 1] = 2.0 + Math.random() * 3.2;
+        pPos[d * 3 + 2] = (Math.random() - 0.5) * 14;
+      }
+      var pGeo = new THREE.BufferGeometry();
+      pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+      dustPoints = new THREE.Points(pGeo, new THREE.PointsMaterial({
+        color: 0xf2cf8a, size: 0.055, transparent: true, opacity: 0.28, depthWrite: false, blending: THREE.AdditiveBlending
+      }));
+      dustPoints.visible = state.dustOn;
+      scene.add(dustPoints);
+
+      /* ----- 互動控制 ----- */
+      var ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
+      var isDown = false, moved = false, lx = 0, ly = 0, keys = {};
+      var dom = renderer.domElement;
+
+      dom.addEventListener('pointerdown', function(e) { isDown = true; moved = false; lx = e.clientX; ly = e.clientY; });
+      window.addEventListener('pointermove', function(e) {
+        if (!isDown || state.mode !== '3d') return;
+        var dx = e.clientX - lx, dy = e.clientY - ly;
+        if (Math.abs(dx) + Math.abs(dy) > 2) {
+          moved = true; stopTour();
+          targetYaw -= dx * 0.0042;
+          targetPitch = Math.max(-0.42, Math.min(0.46, targetPitch - dy * 0.0032));
+        }
+        lx = e.clientX; ly = e.clientY;
+      });
+      window.addEventListener('pointerup', function(e) {
+        if (!isDown || state.mode !== '3d') return;
+        isDown = false; if (moved) return;
+        var r = dom.getBoundingClientRect();
+        ndc.x = ((e.clientX - r.left) / r.width) * 2 - 1;
+        ndc.y = -((e.clientY - r.top) / r.height) * 2 + 1;
+        ray.setFromCamera(ndc, camera);
+        var hitArt = ray.intersectObjects(artMeshes, false);
+        if (hitArt.length) {
+          focusArtwork(hitArt[0].object.userData.idx, true);
+          return;
+        }
+        var hitFloor = ray.intersectObject(floorMesh);
+        if (hitFloor.length) {
+          stopTour();
+          var fx = Math.max(-9.2, Math.min(9.2, hitFloor[0].point.x));
+          var fz = Math.max(-7.2, Math.min(7.2, hitFloor[0].point.z));
+          camTarget.set(fx, 1.72, fz); isMove = true;
+          rippleRing.position.set(fx, 0.005, fz);
+          rippleRing.scale.set(0.6, 0.6, 1);
+          rippleLife = 1.0;
+        }
+      });
+
+      dom.addEventListener('wheel', function(e) {
+        if (state.mode !== '3d') return;
+        e.preventDefault();
+        var step = e.deltaY * 0.008;
+        camTarget.x += Math.sin(yaw) * step;
+        camTarget.z += Math.cos(yaw) * step;
+        camTarget.x = Math.max(-9.2, Math.min(9.2, camTarget.x));
+        camTarget.z = Math.max(-7.2, Math.min(7.2, camTarget.z));
+        isMove = true;
+      }, { passive: false });
+
+      window.addEventListener('keydown', function(e) {
+        keys[e.key.toLowerCase()] = true;
+        if (e.key === 'Escape') {
+          document.getElementById('modal').classList.add('hidden');
+          document.getElementById('detail-card').classList.add('hidden');
+          stopTour();
+          camTarget.set(0, 1.72, 6.2); targetYaw = 0; targetPitch = 0.03; isMove = true;
+        }
+      });
+      window.addEventListener('keyup', function(e) { keys[e.key.toLowerCase()] = false; });
+
+      window.addEventListener('resize', function() {
+        if (!renderer || !camera) return;
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+      });
+
+      state.threeReady = true;
+      var clock = new THREE.Clock();
+      (function animate() {
+        requestAnimationFrame(animate);
+        if (state.mode !== '3d') return;
+        var dt = Math.min(clock.getDelta(), 0.05);
+        var sp = 4.4 * dt;
+        if (keys.w || keys.arrowup) { camTarget.x -= Math.sin(yaw) * sp; camTarget.z -= Math.cos(yaw) * sp; isMove = true; }
+        if (keys.s || keys.arrowdown) { camTarget.x += Math.sin(yaw) * sp; camTarget.z += Math.cos(yaw) * sp; isMove = true; }
+        if (keys.a || keys.arrowleft) { camTarget.x -= Math.cos(yaw) * sp; camTarget.z += Math.sin(yaw) * sp; isMove = true; }
+        if (keys.d || keys.arrowright) { camTarget.x += Math.cos(yaw) * sp; camTarget.z -= Math.sin(yaw) * sp; isMove = true; }
+        if (isMove) {
+          camTarget.x = Math.max(-9.2, Math.min(9.2, camTarget.x));
+          camTarget.z = Math.max(-7.2, Math.min(7.2, camTarget.z));
+          camera.position.lerp(camTarget, 0.085);
+          if (camera.position.distanceTo(camTarget) < 0.03) isMove = false;
+        }
+        yaw += (targetYaw - yaw) * 0.1;
+        pitch += (targetPitch - pitch) * 0.1;
+        camera.rotation.order = 'YXZ'; camera.rotation.y = yaw; camera.rotation.x = pitch;
+
+        if (rippleLife > 0) {
+          rippleLife = Math.max(0, rippleLife - dt * 1.4);
+          var sc = 0.6 + (1 - rippleLife) * 2.4;
+          rippleRing.scale.set(sc, sc, 1);
+          rippleRing.material.opacity = rippleLife * 0.72;
+        }
+        if (dustPoints && dustPoints.visible) {
+          dustPoints.rotation.y += dt * 0.012;
+        }
+        renderer.render(scene, camera);
+        drawMinimap();
+      })();
+    } catch (err) {
+      showToast('此裝置不支援 WebGL 3D，已自動切換 2D 畫廊');
+      switchMode('2d');
+    }
+  }
+
+  /* ==================== 互動小地圖 ==================== */
+  function drawMinimap() {
+    var wrap = document.getElementById('minimap-wrap');
+    if (!wrap || wrap.classList.contains('hidden') || wrap.classList.contains('collapsed')) return;
+    var c = document.getElementById('minimap-canvas'); if (!c) return;
+    var ctx = c.getContext('2d'), w = c.width, h = c.height;
+    ctx.clearRect(0, 0, w, h);
+    ctx.fillStyle = '#111317'; ctx.fillRect(0, 0, w, h);
+    ctx.strokeStyle = 'rgba(210,178,116,0.48)'; ctx.lineWidth = 2; ctx.strokeRect(14, 14, w - 28, h - 28);
+    function mx(x) { return 14 + ((x + ROOM_W / 2) / ROOM_W) * (w - 28); }
+    function mz(z) { return 14 + ((z + ROOM_D / 2) / ROOM_D) * (h - 28); }
+
+    ARTWORKS.forEach(function(a, i) {
+      var px = mx(a.x), py = mz(a.z);
+      ctx.fillStyle = (i === state.cur) ? '#f0cf88' : (a.reserved ? 'rgba(210,178,116,0.35)' : '#c8a86a');
+      ctx.beginPath();
+      if (a.shape === 'circle') { ctx.arc(px, py, i === state.cur ? 7 : 5, 0, Math.PI * 2); ctx.fill(); }
+      else { var s = i === state.cur ? 12 : 9; ctx.fillRect(px - s / 2, py - s / 2, s, s); }
+    });
+
+    if (camera) {
+      var cx = mx(camera.position.x), cy = mz(camera.position.z);
+      ctx.fillStyle = 'rgba(255,255,255,0.16)';
+      ctx.beginPath(); ctx.moveTo(cx, cy);
+      ctx.arc(cx, cy, 26, -yaw - Math.PI / 2 - 0.45, -yaw - Math.PI / 2 + 0.45);
+      ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#ffffff';
+      ctx.beginPath(); ctx.arc(cx, cy, 5, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+
+  document.getElementById('minimap-canvas').addEventListener('click', function(e) {
+    var r = this.getBoundingClientRect();
+    var px = (e.clientX - r.left) * (this.width / r.width);
+    var py = (e.clientY - r.top) * (this.height / r.height);
+    var best = -1, bestD = 26;
+    ARTWORKS.forEach(function(a, i) {
+      var ax = 14 + ((a.x + ROOM_W / 2) / ROOM_W) * (284);
+      var ay = 14 + ((a.z + ROOM_D / 2) / ROOM_D) * (228);
+      var d = Math.hypot(px - ax, py - ay);
+      if (d < bestD) { bestD = d; best = i; }
+    });
+    if (best >= 0) focusArtwork(best, true);
+  });
+
+  /* ==================== 導覽與 UI 控制 ==================== */
+  function focusArtwork(i, showCard) {
+    state.cur = (i + ARTWORKS.length) % ARTWORKS.length;
+    var a = ARTWORKS[state.cur];
+    syncTuneUI(); renderCatalog();
+    if (showCard) openDetailCard(state.cur);
+    if (!state.threeReady || !camTarget) return;
+    var nx = 0, nz = 0;
+    if (a.wall === 'N') nz = 1;
+    else if (a.wall === 'E') nx = -1;
+    else if (a.wall === 'S') nz = -1;
+    else nx = 1;
+    var cx = a.x + nx * 3.6, cz = a.z + nz * 3.6;
+    camTarget.set(cx, 2.02, cz);
+    targetYaw = Math.atan2(-(a.x - cx), -(a.z - cz));
+    targetPitch = 0.09;
+    isMove = true;
+  }
+
+  function openDetailCard(i) {
+    state.cur = (i + ARTWORKS.length) % ARTWORKS.length;
+    var a = ARTWORKS[state.cur];
+    document.getElementById('dc-num').textContent = pad2(a.id) + ' / 14';
+    document.getElementById('dc-title').textContent = a.title;
+    document.getElementById('dc-sub').textContent = (a.shape === 'circle' ? '圓形浮雕圓盤' : '方形浮雕畫板') + ' ｜ ' + a.sub;
+    document.getElementById('dc-note').textContent = a.note;
+    document.getElementById('dc-fav').textContent = favs[a.id] ? '♥ 已收藏' : '♡ 收藏';
+    document.getElementById('detail-card').classList.remove('hidden');
+  }
+
+  function render2D() {
+    var g = document.getElementById('grid-2d'); if (!g) return; g.innerHTML = '';
+    ARTWORKS.forEach(function(a, i) {
+      var card = document.createElement('div'); card.className = 'card-2d';
+      card.innerHTML =
+        '<div class="halo"></div>' +
+        '<div class="art-box ' + (a.shape === 'circle' ? 'circle' : '') + '"><img alt="' + a.title + '" src="' + dataUrls[i] + '"></div>' +
+        '<div class="plaque"><div class="p-num">' + pad2(a.id) + ' / 14' + (a.shape === 'circle' ? '・圓相' : '・方幅') + '</div>' +
+        '<div class="p-title">' + a.title + '</div><div class="p-sub">' + a.sub.slice(0, 18) + '</div></div>';
+      card.onclick = function() { state.cur = i; openModal(i); };
+      g.appendChild(card);
+    });
+  }
+
+  function renderCatalog() {
+    var list = document.getElementById('catalog-list'); if (!list) return; list.innerHTML = '';
+    ARTWORKS.forEach(function(a, i) {
+      var el = document.createElement('div');
+      el.className = 'cat-item' + (i === state.cur ? ' current' : '');
+      el.innerHTML =
+        '<div class="cat-shape ' + (a.shape === 'circle' ? 'circle' : '') + '"></div>' +
+        '<div class="cat-num">' + pad2(a.id) + '</div>' +
+        '<div class="cat-info"><div class="t">' + a.title + '</div><div class="s">' + a.sub.slice(0, 16) + '</div></div>';
+      el.onclick = function() {
+        document.getElementById('drawer-menu').classList.remove('open');
+        if (state.mode === '3d') focusArtwork(i, true); else openModal(i);
+      };
+      list.appendChild(el);
+    });
+  }
+
+  function syncTuneUI() {
+    var a = ARTWORKS[state.cur], tn = tunes[state.cur] || defaultTune();
+    document.getElementById('tune-art-label').textContent = pad2(a.id) + ' ' + a.title.slice(0, 8);
+    document.getElementById('rng-scale').value = tn.scale; document.getElementById('val-scale').textContent = tn.scale + '%';
+    document.getElementById('rng-ox').value = tn.ox; document.getElementById('val-ox').textContent = tn.ox + '%';
+    document.getElementById('rng-oy').value = tn.oy; document.getElementById('val-oy').textContent = tn.oy + '%';
+    document.getElementById('rng-br').value = tn.br; document.getElementById('val-br').textContent = tn.br + '%';
+    document.getElementById('rng-ct').value = tn.ct; document.getElementById('val-ct').textContent = tn.ct + '%';
+  }
+
+  function bindTuneSlider(id, key, valId) {
+    document.getElementById(id).addEventListener('input', function() {
+      tunes[state.cur][key] = Number(this.value);
+      document.getElementById(valId).textContent = this.value + '%';
+      buildArtCanvas(state.cur); saveState();
+      if (state.mode === '2d') render2D();
+    });
+  }
+  bindTuneSlider('rng-scale', 'scale', 'val-scale');
+  bindTuneSlider('rng-ox', 'ox', 'val-ox');
+  bindTuneSlider('rng-oy', 'oy', 'val-oy');
+  bindTuneSlider('rng-br', 'br', 'val-br');
+  bindTuneSlider('rng-ct', 'ct', 'val-ct');
+
+  document.getElementById('btn-reset-tune').addEventListener('click', function() {
+    tunes[state.cur] = defaultTune(); syncTuneUI(); buildArtCanvas(state.cur); saveState();
+    if (state.mode === '2d') render2D(); showToast('已重置此件微調');
+  });
+
+  document.getElementById('inp-replace').addEventListener('change', function(e) {
+    var f = e.target.files && e.target.files[0]; if (!f) return;
+    var r = new FileReader();
+    r.onload = function(ev) {
+      var im = new Image();
+      im.onload = function() {
+        var idx = state.cur;
+        imgs[idx] = im;
+        buildArtCanvas(idx); render2D();
+        if (state.mode === '3d') focusArtwork(idx, true);
+        showToast('已更新展位 ' + pad2(ARTWORKS[idx].id));
+      };
+      im.src = ev.target.result;
+    };
+    r.readAsDataURL(f);
+    e.target.value = '';
+  });
+
+  /* ==================== 燈箱放大檢視 (至 2.8x) ==================== */
+  var modalZoom = 1, mPanX = 0, mPanY = 0, mDrag = false, mLx = 0, mLy = 0;
+  function applyModalTransform() {
+    var im = document.getElementById('modal-img');
+    im.style.transform = 'translate(' + mPanX + 'px,' + mPanY + 'px) scale(' + modalZoom + ')';
+    document.getElementById('modal-zoom-val').textContent = modalZoom.toFixed(1) + 'x';
+    document.getElementById('modal-zoom-rng').value = modalZoom;
+  }
+  function openModal(i) {
+    state.cur = (i + ARTWORKS.length) % ARTWORKS.length;
+    var a = ARTWORKS[state.cur], im = document.getElementById('modal-img');
+    document.getElementById('modal-num').textContent = pad2(a.id) + ' / 14';
+    document.getElementById('modal-title').textContent = a.title;
+    document.getElementById('modal-sub').textContent = (a.shape === 'circle' ? '圓形浮雕圓盤' : '方形浮雕畫板') + ' ｜ ' + a.sub;
+    document.getElementById('modal-note').textContent = a.note;
+    document.getElementById('btn-modal-fav').textContent = favs[a.id] ? '♥ 已收藏' : '♡ 收藏';
+    im.src = dataUrls[state.cur];
+    im.className = (a.shape === 'circle' ? 'circle' : '');
+    modalZoom = 1; mPanX = 0; mPanY = 0; applyModalTransform();
+    document.getElementById('modal').classList.remove('hidden');
+  }
+  document.getElementById('modal-zoom-rng').addEventListener('input', function() {
+    modalZoom = Number(this.value); if (modalZoom === 1) { mPanX = 0; mPanY = 0; } applyModalTransform();
+  });
+  var mWrap = document.getElementById('modal-img-wrap');
+  mWrap.addEventListener('wheel', function(e) {
+    e.preventDefault();
+    modalZoom = Math.max(1, Math.min(2.8, modalZoom - e.deltaY * 0.002));
+    if (modalZoom === 1) { mPanX = 0; mPanY = 0; }
+    applyModalTransform();
+  }, { passive: false });
+  mWrap.addEventListener('pointerdown', function(e) { if (modalZoom > 1) { mDrag = true; mLx = e.clientX; mLy = e.clientY; } });
+  window.addEventListener('pointermove', function(e) {
+    if (!mDrag) return;
+    mPanX += e.clientX - mLx; mPanY += e.clientY - mLy;
+    mLx = e.clientX; mLy = e.clientY; applyModalTransform();
+  });
+  window.addEventListener('pointerup', function() { mDrag = false; });
+
+  /* ==================== 主題切換 / 導覽 / 禪意音效 ==================== */
+  function applyTheme(idx) {
+    state.themeIdx = idx % THEMES.length;
+    var th = THEMES[state.themeIdx];
+    document.documentElement.style.setProperty('--wall-ui', th.wallBg);
+    document.querySelectorAll('#theme-btns .pill').forEach(function(b) {
+      b.classList.toggle('active', Number(b.dataset.theme) === state.themeIdx);
+    });
+    if (state.threeReady && scene) {
+      scene.background.set(th.fog); scene.fog.color.set(th.fog);
+      wallMat.map = makePlasterMaps(th.wall, false); wallMat.needsUpdate = true;
+      floorMat.map = makeWoodMaps(th.floor, th.floorLine, false); floorMat.needsUpdate = true;
+      ceilMat.color.set(th.ceil); cofferMat.color.set(th.coffer); beamMat.color.set(th.beam);
+      wallLights.forEach(function(pl) { pl.color.set(th.wallLight); });
+      var ht = makeRadialTex(th.halo, 'rgba(255,200,130,0.12)', 0.42);
+      haloMats.forEach(function(hm) { hm.map = ht; hm.needsUpdate = true; });
+      var ft = makeRadialTex(th.floorSpot, 'rgba(255,204,136,0.06)', 0.5);
+      floorSpotMats.forEach(function(fm) { fm.map = ft; fm.needsUpdate = true; });
+    }
+  }
+
+  function stopTour() {
+    state.tour = false;
+    if (state.tourTimer) { clearInterval(state.tourTimer); state.tourTimer = null; }
+    document.getElementById('btn-tour').classList.remove('active');
+    document.getElementById('tog-tour').textContent = '自動導覽：關';
+    document.getElementById('tog-tour').classList.remove('active');
+  }
+  function toggleTour() {
+    if (state.tour) { stopTour(); return; }
+    state.tour = true;
+    document.getElementById('btn-tour').classList.add('active');
+    document.getElementById('tog-tour').textContent = '自動導覽：開';
+    document.getElementById('tog-tour').classList.add('active');
+    focusArtwork(state.cur + 1, false);
+    state.tourTimer = setInterval(function() { focusArtwork(state.cur + 1, false); }, 5200);
+  }
+
+  var audioCtx = null, audioGain = null;
+  function toggleAudio() {
+    state.audioOn = !state.audioOn;
+    var btn = document.getElementById('tog-audio');
+    btn.textContent = state.audioOn ? '禪意音效：開' : '禪意音效：關';
+    btn.classList.toggle('active', state.audioOn);
+    try {
+      if (state.audioOn) {
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+          audioGain = audioCtx.createGain(); audioGain.gain.value = 0.035;
+          audioGain.connect(audioCtx.destination);
+          [110, 164.81, 220].forEach(function(freq) {
+            var osc = audioCtx.createOscillator(); osc.type = 'sine'; osc.frequency.value = freq;
+            osc.connect(audioGain); osc.start();
+          });
+        }
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        audioGain.gain.setTargetAtTime(0.035, audioCtx.currentTime, 0.4);
+      } else if (audioGain && audioCtx) {
+        audioGain.gain.setTargetAtTime(0, audioCtx.currentTime, 0.3);
+      }
+    } catch (e) {}
+  }
+
+  function switchMode(m) {
+    state.mode = m; var is3d = (m === '3d');
+    document.getElementById('canvas-wrap').classList.toggle('hidden', !is3d);
+    document.getElementById('gallery-2d').classList.toggle('hidden', is3d);
+    document.getElementById('minimap-wrap').classList.toggle('hidden', !is3d);
+    document.getElementById('nav-hint').classList.toggle('hidden', !is3d);
+    document.getElementById('btn-mode-toggle').textContent = is3d ? '2D 切換' : '3D 切換';
+    if (is3d) ensureThree(); else { stopTour(); render2D(); }
+  }
+
+  /* ==================== 封面立即進入（inline + addEventListener） ==================== */
+  window.__enterGallery = function(mode) {
+    var cover = document.getElementById('cover');
+    if (cover) { cover.style.display = 'none'; cover.style.pointerEvents = 'none'; cover.classList.add('hidden'); }
+    document.getElementById('topbar').classList.remove('hidden');
+    state.entered = true;
+    var mm = document.getElementById('minimap-wrap');
+    if (window.innerWidth < 768) {
+      mm.classList.add('collapsed');
+      document.getElementById('minimap-toggle').textContent = '▸';
+    }
+    renderCatalog(); syncTuneUI(); render2D();
+    switchMode(mode || '3d');
+    setTimeout(function() { var h = document.getElementById('nav-hint'); if (h) h.style.opacity = '0'; }, 5500);
+  };
+
+  document.getElementById('btn-enter-3d').addEventListener('click', function() { window.__enterGallery('3d'); });
+  document.getElementById('btn-enter-2d').addEventListener('click', function() { window.__enterGallery('2d'); });
+  document.getElementById('btn-mode-toggle').addEventListener('click', function() { switchMode(state.mode === '3d' ? '2d' : '3d'); });
+  document.getElementById('btn-pure').addEventListener('click', function() { document.body.classList.add('pure-mode'); });
+  document.getElementById('btn-exit-pure').addEventListener('click', function() { document.body.classList.remove('pure-mode'); });
+  document.getElementById('btn-menu').addEventListener('click', function() { document.getElementById('drawer-menu').classList.add('open'); });
+  document.getElementById('btn-menu-close').addEventListener('click', function() { document.getElementById('drawer-menu').classList.remove('open'); });
+  document.getElementById('btn-tour').addEventListener('click', toggleTour);
+  document.getElementById('tog-tour').addEventListener('click', toggleTour);
+  document.getElementById('tog-audio').addEventListener('click', toggleAudio);
+  document.getElementById('tog-bench').addEventListener('click', function() {
+    state.benchesOn = !state.benchesOn;
+    this.textContent = state.benchesOn ? '長椅：開' : '長椅：關';
+    this.classList.toggle('active', state.benchesOn);
+    if (benchGroup) benchGroup.visible = state.benchesOn;
+  });
+  document.getElementById('tog-dust').addEventListener('click', function() {
+    state.dustOn = !state.dustOn;
+    this.textContent = state.dustOn ? '浮塵光影：開' : '浮塵光影：關';
+    this.classList.toggle('active', state.dustOn);
+    if (dustPoints) dustPoints.visible = state.dustOn;
+  });
+  document.querySelectorAll('#theme-btns .pill').forEach(function(b) {
+    b.addEventListener('click', function() { applyTheme(Number(this.dataset.theme)); });
+  });
+  document.getElementById('minimap-head').addEventListener('click', function() {
+    var w = document.getElementById('minimap-wrap');
+    w.classList.toggle('collapsed');
+    document.getElementById('minimap-toggle').textContent = w.classList.contains('collapsed') ? '▸' : '▾';
+  });
+
+  document.getElementById('dc-prev').addEventListener('click', function() { stopTour(); focusArtwork(state.cur - 1, true); });
+  document.getElementById('dc-next').addEventListener('click', function() { stopTour(); focusArtwork(state.cur + 1, true); });
+  document.getElementById('dc-close').addEventListener('click', function() { document.getElementById('detail-card').classList.add('hidden'); });
+  document.getElementById('dc-zoom').addEventListener('click', function() { openModal(state.cur); });
+  document.getElementById('dc-tune').addEventListener('click', function() { syncTuneUI(); document.getElementById('drawer-menu').classList.add('open'); });
+  document.getElementById('dc-fav').addEventListener('click', function() {
+    var id = ARTWORKS[state.cur].id; favs[id] = !favs[id]; saveState();
+    this.textContent = favs[id] ? '♥ 已收藏' : '♡ 收藏';
+  });
+
+  document.getElementById('btn-modal-close').addEventListener('click', function() { document.getElementById('modal').classList.add('hidden'); });
+  document.getElementById('btn-modal-prev').addEventListener('click', function() { openModal(state.cur - 1); if (state.mode === '3d') focusArtwork(state.cur, false); });
+  document.getElementById('btn-modal-next').addEventListener('click', function() { openModal(state.cur + 1); if (state.mode === '3d') focusArtwork(state.cur, false); });
+  document.getElementById('btn-modal-fav').addEventListener('click', function() {
+    var id = ARTWORKS[state.cur].id; favs[id] = !favs[id]; saveState();
+    this.textContent = favs[id] ? '♥ 已收藏' : '♡ 收藏';
+  });
+
+  loadAllPhotos();
 })();
 </script>
 </body>
