@@ -709,7 +709,7 @@
         <button class="chip" data-tod="night">靜夜</button>
       </div>
       <div class="seg">
-        <button id="tog-bamboo" class="chip active">微風竹影：開</button>
+        <button id="tog-bamboo" class="chip active">竹影山水：開</button>
         <button id="tog-fauna" class="chip active">蝶鳥：開</button>
       </div>
     </div>
@@ -2242,52 +2242,136 @@
     ctx.restore();
   }
 
-  function drawPerchedBird(ctx, x, y, timeSec, ph, facing, color, alphaMul) {
+  function drawDistantBird(ctx, x, y, flapPhase, scale, color, alphaMul) {
+    var wy = Math.sin(flapPhase) * 4.2;
     ctx.save();
     ctx.translate(x, y);
-    ctx.scale(facing * 0.96, 0.96);
-    ctx.globalAlpha = (alphaMul === undefined ? 0.92 : alphaMul);
-    ctx.fillStyle = color;
+    ctx.scale(scale, scale);
+    ctx.globalAlpha = (alphaMul === undefined ? 0.6 : alphaMul);
     ctx.strokeStyle = color;
-
-    // 細爪抓竹枝
-    ctx.lineWidth = 1.4;
+    ctx.lineWidth = 1.9;
+    ctx.lineCap = 'round';
     ctx.beginPath();
-    ctx.moveTo(-2, 0); ctx.lineTo(-1, -5);
-    ctx.moveTo(3, 0);  ctx.lineTo(2, -5);
+    ctx.moveTo(-11, -wy * 0.6);
+    ctx.quadraticCurveTo(-5, -5.5 - wy, 0, 0.5);
+    ctx.quadraticCurveTo(5, -5.5 - wy, 11, -wy * 0.6);
     ctx.stroke();
-
-    // 棲鳥圓潤身形與微垂長尾
-    ctx.beginPath();
-    ctx.ellipse(0, -10, 9.5, 6.2, -0.32, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.beginPath();
-    ctx.moveTo(-6, -8); ctx.lineTo(-22, 2); ctx.lineTo(-19, 6); ctx.lineTo(-3, -5);
-    ctx.closePath();
-    ctx.fill();
-
-    // 偶爾輕微歪頭顧盼
-    var tiltCycle = Math.sin(timeSec * 0.55 + ph);
-    var headTilt = tiltCycle > 0.72 ? -0.24 : (tiltCycle < -0.78 ? 0.16 : 0);
-    ctx.save();
-    ctx.translate(6.5, -15.5);
-    ctx.rotate(headTilt);
-    ctx.beginPath();
-    ctx.arc(0, 0, 5.2, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.beginPath();
-    ctx.moveTo(4.2, -1.2); ctx.lineTo(9.8, 0.2); ctx.lineTo(4.2, 1.8);
-    ctx.closePath();
-    ctx.fill();
-    ctx.restore();
-
     ctx.restore();
   }
 
-  function drawSingleWindow(ctx, timeSec, phaseOffset, mirrorLayout) {
-    var w = 256, h = 384;
-    var th = THEMES[state.theme];
-    var tod = state.timeOfDay;
+  function drawMountainRidge(ctx, pts, fadeBottomY, topRgba, botRgba, ridgeRgba) {
+    if (!pts || pts.length < 2) return;
+    var minY = pts[0][1];
+    for (var i = 1; i < pts.length; i++) {
+      if (pts[i][1] < minY) minY = pts[i][1];
+    }
+    ctx.save();
+    ctx.beginPath();
+    ctx.moveTo(pts[0][0], pts[0][1]);
+    for (var j = 1; j < pts.length - 1; j++) {
+      var mx = (pts[j][0] + pts[j + 1][0]) * 0.5;
+      var my = (pts[j][1] + pts[j + 1][1]) * 0.5;
+      ctx.quadraticCurveTo(pts[j][0], pts[j][1], mx, my);
+    }
+    var last = pts[pts.length - 1];
+    ctx.lineTo(last[0], last[1]);
+
+    // 先描繪柔和山脊淡墨線條，增加宣紙暈染層次
+    if (ridgeRgba) {
+      ctx.strokeStyle = ridgeRgba;
+      ctx.lineWidth = 1.1;
+      ctx.stroke();
+    }
+
+    ctx.lineTo(last[0], fadeBottomY);
+    ctx.lineTo(pts[0][0], fadeBottomY);
+    ctx.closePath();
+
+    var mg = ctx.createLinearGradient(0, minY, 0, fadeBottomY);
+    mg.addColorStop(0, topRgba);
+    mg.addColorStop(0.68, botRgba);
+    mg.addColorStop(1, 'rgba(0, 0, 0, 0)');
+    ctx.fillStyle = mg;
+    ctx.fill();
+    ctx.restore();
+  }
+
+  function drawInkMist(ctx, w, yCenter, bandH, timeSec, speed, rgbStr, maxAlpha, ph) {
+    ctx.save();
+    for (var m = 0; m < 3; m++) {
+      var span = w + 180;
+      var raw = ((timeSec * speed + m * (span / 3) + ph * 60) % span + span) % span;
+      var cx = raw - 90;
+      var cy = yCenter + Math.sin(timeSec * 0.25 + m * 2.1 + ph) * 6;
+      var rx = 74 + m * 16;
+      var g = ctx.createRadialGradient(cx, cy, 4, cx, cy, rx);
+      g.addColorStop(0, 'rgba(' + rgbStr + ',' + maxAlpha + ')');
+      g.addColorStop(0.55, 'rgba(' + rgbStr + ',' + (maxAlpha * 0.45) + ')');
+      g.addColorStop(1, 'rgba(' + rgbStr + ',0)');
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.scale(1, Math.max(0.18, bandH / rx));
+      ctx.fillStyle = g;
+      ctx.beginPath();
+      ctx.arc(0, 0, rx, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+    ctx.restore();
+  }
+
+  function drawInkPine(ctx, timeSec, colorRgb, tod) {
+    var sway = Math.sin(timeSec * 0.48) * 1.4;
+    var trunkA = (tod === 'night') ? 0.56 : (tod === 'dusk') ? 0.50 : 0.44;
+    var padA   = (tod === 'night') ? 0.42 : (tod === 'dusk') ? 0.36 : 0.30;
+
+    ctx.save();
+    ctx.strokeStyle = 'rgba(' + colorRgb + ',' + trunkA + ')';
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+
+    // 蒼勁彎曲主幹（從右崖向外伸入留白）
+    ctx.lineWidth = 4.6;
+    ctx.beginPath();
+    ctx.moveTo(218, 272);
+    ctx.quadraticCurveTo(206, 242, 190 + sway * 0.35, 226);
+    ctx.stroke();
+
+    ctx.lineWidth = 3.2;
+    ctx.beginPath();
+    ctx.moveTo(190 + sway * 0.35, 226);
+    ctx.quadraticCurveTo(174 + sway * 0.6, 212, 158 + sway, 220);
+    ctx.stroke();
+
+    // 側枝與高枝
+    ctx.lineWidth = 2.2;
+    ctx.beginPath();
+    ctx.moveTo(198 + sway * 0.25, 236);
+    ctx.quadraticCurveTo(208 + sway * 0.4, 212, 206 + sway * 0.7, 196);
+    ctx.moveTo(178 + sway * 0.5, 222);
+    ctx.quadraticCurveTo(162 + sway * 0.8, 238, 144 + sway, 244);
+    ctx.stroke();
+
+    // 水平暈染松針雲團（層疊墨塊）
+    var pads = [
+      { x: 206 + sway * 0.7, y: 194, rx: 22, ry: 6.5 },
+      { x: 190 + sway * 0.4, y: 214, rx: 16, ry: 5.0 },
+      { x: 158 + sway,       y: 218, rx: 24, ry: 6.8 },
+      { x: 144 + sway,       y: 242, rx: 17, ry: 5.2 }
+    ];
+    ctx.fillStyle = 'rgba(' + colorRgb + ',' + padA + ')';
+    pads.forEach(function(p) {
+      ctx.beginPath();
+      ctx.ellipse(p.x, p.y, p.rx, p.ry, -0.04, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.beginPath();
+      ctx.ellipse(p.x - 6, p.y - 3, p.rx * 0.65, p.ry * 0.72, 0.05, 0, Math.PI * 2);
+      ctx.fill();
+    });
+    ctx.restore();
+  }
+
+  function paintWindowBackdrop(ctx, w, h, tod, th) {
     var grad = ctx.createLinearGradient(0, 0, 0, h);
     if (tod === 'dusk') {
       grad.addColorStop(0, '#cf996b'); grad.addColorStop(1, '#8c6244');
@@ -2305,12 +2389,18 @@
     edgeV.addColorStop(1, 'rgba(20, 16, 12, 0.22)');
     ctx.fillStyle = edgeV;
     ctx.fillRect(0, 0, w, h);
+  }
+
+  // 左窗：純粹微風竹影 ＋ 蝶影翩翩
+  function drawBambooWindow(ctx, timeSec) {
+    var w = 256, h = 384;
+    var th = THEMES[state.theme];
+    var tod = state.timeOfDay;
+    paintWindowBackdrop(ctx, w, h, tod, th);
 
     var silColor = (tod === 'night') ? 'rgba(34, 24, 16, 0.34)' :
                    (tod === 'dusk')  ? 'rgba(42, 26, 18, 0.30)' :
                                        'rgba(32, 30, 26, 0.22)';
-    var perchPt = null;
-    var t = timeSec + phaseOffset;
 
     if (state.bambooOn) {
       ctx.strokeStyle = silColor;
@@ -2322,32 +2412,21 @@
         { bx: 214, topY: 118, sway: 10, freq: 0.66, ph: 3.9, lw: 3.2 }
       ];
 
-      stalks.forEach(function(st, sIdx) {
-        var bx = mirrorLayout ? (w - st.bx) : st.bx;
-        var d = (Math.sin(t * st.freq + st.ph) * st.sway + Math.cos(t * 0.42 + st.ph) * 4) * (mirrorLayout ? -1 : 1);
-        var tx = bx + d, cx = bx + d * 0.35;
+      stalks.forEach(function(st) {
+        var d = Math.sin(timeSec * st.freq + st.ph) * st.sway + Math.cos(timeSec * 0.42 + st.ph) * 4;
+        var tx = st.bx + d, cx = st.bx + d * 0.35;
         ctx.lineWidth = st.lw;
         ctx.beginPath();
-        ctx.moveTo(bx, h + 10);
+        ctx.moveTo(st.bx, h + 10);
         ctx.quadraticCurveTo(cx, h * 0.52, tx, st.topY);
         ctx.stroke();
 
-        // 記錄主竹枝中段位置，供靜夜棲鳥停駐並隨風同步搖曳
-        if (sIdx === 1) {
-          var pk = 0.43, pinv = 1 - pk;
-          perchPt = {
-            x: pinv * pinv * bx + 2 * pinv * pk * cx + pk * pk * tx,
-            y: pinv * pinv * (h + 10) + 2 * pinv * pk * (h * 0.52) + pk * pk * st.topY
-          };
-        }
-
-        // 竹葉簇（無任何多餘橫線）
         for (var k = 0.28; k <= 0.88; k += 0.26) {
           var inv = 1 - k;
-          var nx = inv * inv * bx + 2 * inv * k * cx + k * k * tx;
+          var nx = inv * inv * st.bx + 2 * inv * k * cx + k * k * tx;
           var ny = inv * inv * (h + 10) + 2 * inv * k * (h * 0.52) + k * k * st.topY;
           var side = (Math.round(k * 10 + st.ph) % 2 === 0) ? 1 : -1;
-          var leafSway = Math.sin(t * 1.15 + st.ph + k * 4) * 0.14;
+          var leafSway = Math.sin(timeSec * 1.15 + st.ph + k * 4) * 0.14;
           for (var lf = -1; lf <= 1; lf++) {
             ctx.save();
             ctx.translate(nx, ny);
@@ -2363,43 +2442,7 @@
       });
     }
 
-    var showBird = (state.faunaMode === 'both' || state.faunaMode === 'bird');
     var showButterfly = (state.faunaMode === 'both' || state.faunaMode === 'butterfly');
-
-    // 飛鳥 / 棲鳥剪影（晨光遠燕・暮色歸鳥・靜夜棲枝）
-    if (showBird) {
-      if (tod === 'night' && perchPt) {
-        drawPerchedBird(ctx, perchPt.x, perchPt.y, timeSec, phaseOffset, mirrorLayout ? -1 : 1, silColor, 0.96);
-      } else {
-        var period = (tod === 'dusk') ? 9.6 : 11.5;
-        var flyDur = 4.8;
-        var drawPass = function(offsetSec, baseY, sc, alphaMul, dir) {
-          var local = ((timeSec + phaseOffset + offsetSec) % period + period) % period;
-          if (local > flyDur) return;
-          var u = local / flyDur;
-          var startX = dir > 0 ? -36 : w + 36;
-          var endX   = dir > 0 ? w + 36 : -36;
-          var bx = startX + (endX - startX) * u;
-          var by = baseY - u * 26 + Math.sin(u * Math.PI * 2 + offsetSec) * 11;
-          var vx = (endX - startX) / flyDur;
-          var vy = -26 / flyDur + Math.cos(u * Math.PI * 2 + offsetSec) * 11 * (Math.PI * 2 / flyDur);
-          // 以平滑包絡線調變拍翼幅度，杜絕拍動與滑翔切換時的跳幀
-          var flapAmp = 0.25 + 0.75 * (0.5 + 0.5 * Math.sin(timeSec * 1.15 + offsetSec));
-          var flapP = timeSec * 6.8 + offsetSec * 1.9;
-          drawFlyingBird(ctx, bx, by, vx, vy, flapP, flapAmp, sc, silColor, alphaMul);
-        };
-        if (tod === 'dusk') {
-          drawPass(1.4, 128, 0.88, 0.95, mirrorLayout ? -1 : 1);
-          drawPass(0.6, 152, 0.64, 0.66, mirrorLayout ? -1 : 1);
-        } else if (tod === 'night') {
-          drawPass(2.0, 120, 0.72, 0.78, mirrorLayout ? -1 : 1);
-        } else {
-          drawPass(1.5, 118, 0.82, 0.88, mirrorLayout ? -1 : 1);
-        }
-      }
-    }
-
-    // 蝶影剪影（雙翼柔和振翅並沿曲線穿梭）
     if (showButterfly) {
       var bConfigs = (tod === 'day')
         ? [
@@ -2411,11 +2454,11 @@
             { cx: 128, cy: 236, rx: 64, ry: 48, fx: 0.26, fy: 0.40, ph: 1.1, sc: 0.78, wf: 6.2, a: 0.88 }
           ]
         : [
-            { cx: mirrorLayout ? 92 : 162, cy: 250, rx: 22, ry: 18, fx: 0.14, fy: 0.22, ph: 0.8, sc: 0.70, wf: 1.9, a: 0.82 }
+            { cx: 158, cy: 248, rx: 22, ry: 18, fx: 0.14, fy: 0.22, ph: 0.8, sc: 0.70, wf: 1.9, a: 0.82 }
           ];
 
       bConfigs.forEach(function(b) {
-        var bt = timeSec + phaseOffset * 0.6 + b.ph;
+        var bt = timeSec + b.ph;
         var x = b.cx + Math.sin(bt * b.fx) * b.rx + Math.sin(bt * b.fx * 2.1 + 1.2) * 14;
         var y = b.cy + Math.cos(bt * b.fy) * b.ry + Math.sin(bt * b.fy * 1.7) * 12;
         var vx = Math.cos(bt * b.fx) * b.rx * b.fx + Math.cos(bt * b.fx * 2.1 + 1.2) * 14 * b.fx * 2.1;
@@ -2426,12 +2469,161 @@
     }
   }
 
+  // 右窗：水墨山水畫（層疊淡墨峰巒・流動雲嵐・近崖蒼松）＋ 群鳥飛翔
+  function drawLandscapeWindow(ctx, timeSec) {
+    var w = 256, h = 384;
+    var th = THEMES[state.theme];
+    var tod = state.timeOfDay;
+    paintWindowBackdrop(ctx, w, h, tod, th);
+
+    var inkRgb  = (tod === 'night') ? '28,22,16' : (tod === 'dusk') ? '42,26,18' : '32,30,26';
+    var mistRgb = (tod === 'night') ? '234,210,168' : (tod === 'dusk') ? '252,208,158' : '244,238,226';
+    var birdCol = (tod === 'night') ? 'rgba(30,22,16,0.62)' :
+                  (tod === 'dusk')  ? 'rgba(42,24,16,0.62)' :
+                                      'rgba(28,26,22,0.52)';
+
+    if (state.bambooOn) {
+      // 日／夕陽／明月（隨晨光、暮色、靜夜自然變化）
+      var orbX = (tod === 'dusk') ? 94 : (tod === 'night') ? 76 : 86;
+      var orbY = (tod === 'dusk') ? 152 : (tod === 'night') ? 86 : 104;
+      var orbR = (tod === 'dusk') ? 22 : (tod === 'night') ? 18 : 20;
+      var halo = ctx.createRadialGradient(orbX, orbY, orbR * 0.25, orbX, orbY, orbR * 3.2);
+      if (tod === 'dusk') {
+        halo.addColorStop(0, 'rgba(255,214,158,0.52)');
+        halo.addColorStop(0.5, 'rgba(244,168,98,0.18)');
+        halo.addColorStop(1, 'rgba(244,168,98,0)');
+      } else if (tod === 'night') {
+        halo.addColorStop(0, 'rgba(250,236,204,0.62)');
+        halo.addColorStop(0.45, 'rgba(232,204,154,0.20)');
+        halo.addColorStop(1, 'rgba(232,204,154,0)');
+      } else {
+        halo.addColorStop(0, 'rgba(255,248,232,0.34)');
+        halo.addColorStop(0.6, 'rgba(246,238,220,0.12)');
+        halo.addColorStop(1, 'rgba(246,238,220,0)');
+      }
+      ctx.fillStyle = halo;
+      ctx.beginPath();
+      ctx.arc(orbX, orbY, orbR * 3.2, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = (tod === 'night') ? 'rgba(252,240,214,0.68)' :
+                      (tod === 'dusk')  ? 'rgba(255,204,142,0.54)' :
+                                          'rgba(255,250,238,0.30)';
+      ctx.beginPath();
+      ctx.arc(orbX, orbY, orbR, 0, Math.PI * 2);
+      ctx.fill();
+
+      // 第一層：遠山淡影
+      drawMountainRidge(
+        ctx,
+        [[0, 202], [32, 168], [62, 184], [108, 128], [138, 152], [174, 134], [218, 174], [256, 158]],
+        252,
+        'rgba(' + inkRgb + ',' + (tod === 'night' ? 0.24 : 0.16) + ')',
+        'rgba(' + inkRgb + ',0.04)',
+        'rgba(' + inkRgb + ',0.10)'
+      );
+
+      // 流動雲嵐 1（遠山與中峰之間）
+      drawInkMist(ctx, w, 206, 26, timeSec, 4.2, mistRgb, (tod === 'night' ? 0.20 : 0.24), 0.2);
+
+      // 第二層：中峰層巒
+      drawMountainRidge(
+        ctx,
+        [[0, 248], [38, 224], [76, 192], [116, 232], [156, 206], [198, 178], [232, 202], [256, 194]],
+        312,
+        'rgba(' + inkRgb + ',' + (tod === 'night' ? 0.34 : 0.26) + ')',
+        'rgba(' + inkRgb + ',0.07)',
+        'rgba(' + inkRgb + ',0.18)'
+      );
+
+      // 流動雲嵐 2（山腳留白霧氣）
+      drawInkMist(ctx, w, 268, 30, timeSec, 2.8, mistRgb, (tod === 'night' ? 0.22 : 0.28), 2.7);
+
+      // 左岸低遠坡
+      drawMountainRidge(
+        ctx,
+        [[0, 286], [28, 282], [62, 294], [98, 312], [132, 326]],
+        344,
+        'rgba(' + inkRgb + ',0.28)',
+        'rgba(' + inkRgb + ',0.06)',
+        'rgba(' + inkRgb + ',0.14)'
+      );
+
+      // 右岸近景石崖 ＋ 蒼松
+      drawMountainRidge(
+        ctx,
+        [[146, 336], [164, 316], [178, 286], [194, 274], [214, 266], [236, 248], [256, 244]],
+        366,
+        'rgba(' + inkRgb + ',' + (tod === 'night' ? 0.46 : 0.38) + ')',
+        'rgba(' + inkRgb + ',0.12)',
+        'rgba(' + inkRgb + ',0.24)'
+      );
+      drawInkPine(ctx, timeSec, inkRgb, tod);
+
+      // 底部湖面淡映與極柔微漣（避免生硬長線）
+      var wg = ctx.createLinearGradient(0, 324, 0, h);
+      wg.addColorStop(0, 'rgba(' + mistRgb + ',0.08)');
+      wg.addColorStop(0.55, 'rgba(' + inkRgb + ',0.08)');
+      wg.addColorStop(1, 'rgba(' + inkRgb + ',0.20)');
+      ctx.fillStyle = wg;
+      ctx.fillRect(0, 324, w, h - 324);
+
+      ctx.fillStyle = 'rgba(' + mistRgb + ',0.12)';
+      for (var r = 0; r < 5; r++) {
+        var rx = 28 + ((r * 54 + Math.sin(timeSec * 0.35 + r * 1.6) * 14) % 180);
+        var ry = 338 + r * 8;
+        ctx.beginPath();
+        ctx.ellipse(rx, ry, 18 + (r % 2) * 8, 1.3, 0, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    // 群鳥飛翔（依晝／暮／夜調整層次與節奏，朝向月洞門方向緩緩掠過）
+    var showBird = (state.faunaMode === 'both' || state.faunaMode === 'bird');
+    if (showBird) {
+      var drawPass = function(cfg, isDistant) {
+        var local = ((timeSec + cfg.offset) % cfg.period + cfg.period) % cfg.period;
+        if (local > cfg.flyDur) return;
+        var u = local / cfg.flyDur;
+        var startX = cfg.dir > 0 ? -34 : w + 34;
+        var endX   = cfg.dir > 0 ? w + 34 : -34;
+        var bx = startX + (endX - startX) * u;
+        var arc = Math.sin(u * Math.PI * 2 + cfg.offset) * (isDistant ? 5 : 9);
+        var by = cfg.startY + (cfg.endY - cfg.startY) * u + arc;
+        var vx = (endX - startX) / cfg.flyDur;
+        var vy = (cfg.endY - cfg.startY) / cfg.flyDur + Math.cos(u * Math.PI * 2 + cfg.offset) * (isDistant ? 5 : 9) * (Math.PI * 2 / cfg.flyDur);
+        if (isDistant) {
+          drawDistantBird(ctx, bx, by, timeSec * 5.2 + cfg.offset, cfg.sc, birdCol, cfg.a);
+        } else {
+          var flapAmp = 0.28 + 0.72 * (0.5 + 0.5 * Math.sin(timeSec * 1.2 + cfg.offset));
+          drawFlyingBird(ctx, bx, by, vx, vy, timeSec * 6.8 + cfg.offset * 1.7, flapAmp, cfg.sc, birdCol, cfg.a);
+        }
+      };
+
+      if (tod === 'dusk') {
+        drawPass({ period: 9.2, flyDur: 6.4, offset: 0.8, startY: 128, endY: 170, sc: 0.76, a: 0.88, dir: -1 }, false);
+        drawPass({ period: 9.2, flyDur: 6.4, offset: 0.0, startY: 146, endY: 184, sc: 0.54, a: 0.64, dir: -1 }, false);
+        drawPass({ period: 9.2, flyDur: 6.2, offset: 5.0, startY: 112, endY: 152, sc: 0.62, a: 0.76, dir: -1 }, false);
+        drawPass({ period: 12.0, flyDur: 9.8, offset: 2.0, startY: 92,  endY: 116, sc: 0.56, a: 0.52, dir: -1 }, true);
+        drawPass({ period: 12.0, flyDur: 9.8, offset: 7.4, startY: 84,  endY: 108, sc: 0.44, a: 0.44, dir: -1 }, true);
+      } else if (tod === 'night') {
+        drawPass({ period: 10.5, flyDur: 7.4, offset: 0.8, startY: 114, endY: 88,  sc: 0.62, a: 0.76, dir: -1 }, false);
+        drawPass({ period: 11.5, flyDur: 8.6, offset: 5.6, startY: 86,  endY: 106, sc: 0.48, a: 0.54, dir: 1 }, true);
+      } else {
+        drawPass({ period: 9.0,  flyDur: 6.2, offset: 0.4, startY: 134, endY: 100, sc: 0.72, a: 0.88, dir: -1 }, false);
+        drawPass({ period: 9.0,  flyDur: 6.4, offset: 4.9, startY: 160, endY: 118, sc: 0.56, a: 0.72, dir: 1 }, false);
+        drawPass({ period: 12.0, flyDur: 9.5, offset: 1.8, startY: 86,  endY: 66,  sc: 0.66, a: 0.56, dir: -1 }, true);
+        drawPass({ period: 11.0, flyDur: 8.8, offset: 6.8, startY: 76,  endY: 94,  sc: 0.50, a: 0.44, dir: -1 }, true);
+      }
+    }
+  }
+
   function drawBambooFrame(timeSec) {
     if (!bambooCtx || !bambooCtxR) initBambooCanvas();
     lastBambooTime = timeSec;
-    drawSingleWindow(bambooCtx, timeSec, 0, false);
+    drawBambooWindow(bambooCtx, timeSec);
     if (bambooTex) bambooTex.needsUpdate = true;
-    drawSingleWindow(bambooCtxR, timeSec, 5.2, true);
+    drawLandscapeWindow(bambooCtxR, timeSec);
     if (bambooTexR) bambooTexR.needsUpdate = true;
   }
 
@@ -3719,7 +3911,7 @@
 
   function syncWindowBtns() {
     var tb = document.getElementById('tog-bamboo');
-    tb.textContent = state.bambooOn ? '微風竹影：開' : '微風竹影：關';
+    tb.textContent = state.bambooOn ? '竹影山水：開' : '竹影山水：關';
     tb.classList.toggle('active', state.bambooOn);
     var tf = document.getElementById('tog-fauna');
     tf.textContent = FAUNA_LABELS[state.faunaMode] || '蝶鳥：開';
