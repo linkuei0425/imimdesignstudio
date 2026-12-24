@@ -88,12 +88,8 @@
   }
   #gallery-2d.theme-celadon-ink { background: #1d2625; }
   #gallery-2d.theme-charcoal-arch { background: #1c1b1a; }
-  .g2d-header {
-    max-width: 1120px; margin: 0 auto 22px; text-align: center;
-    padding-bottom: 14px; border-bottom: 1px solid rgba(201, 174, 130, 0.18);
-  }
-  .g2d-header .t { font-family: var(--serif); font-size: 20px; letter-spacing: 0.22em; color: #f3ede2; }
-  .g2d-header .s { font-size: 12px; letter-spacing: 0.14em; color: var(--gold); margin-top: 6px; }
+  #gallery-2d.tod-dusk { filter: sepia(0.14) brightness(0.92); }
+  #gallery-2d.tod-night { filter: brightness(0.76) contrast(1.05); }
   .grid-2d {
     max-width: 1120px; margin: 0 auto;
     display: grid; grid-template-columns: repeat(auto-fill, minmax(236px, 1fr));
@@ -265,44 +261,172 @@
     #bottom-bar .sep { height: 12px; }
   }
 
-  /* ================= 作品賞析浮動小卡（三頁籤精簡不擋畫） ================= */
+  /* ================= 靜心選單浮動面板 ================= */
+  #zen-popover {
+    position: fixed; left: 50%; bottom: calc(58px + env(safe-area-inset-bottom));
+    transform: translateX(-50%); z-index: 82;
+    min-width: 196px; padding: 8px;
+    background: rgba(28, 24, 20, 0.95);
+    border: 1px solid rgba(201, 174, 130, 0.36);
+    border-radius: 12px;
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.52);
+    display: flex; flex-direction: column; gap: 5px;
+  }
+  #zen-popover button {
+    appearance: none; width: 100%; text-align: left;
+    padding: 8px 12px; border-radius: 8px; border: 1px solid transparent;
+    background: rgba(255, 255, 255, 0.03); color: var(--ink);
+    font-family: var(--serif); font-size: 12.5px; letter-spacing: 0.08em;
+    cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+  }
+  #zen-popover button:hover { background: rgba(201, 174, 130, 0.14); border-color: rgba(201, 174, 130, 0.28); }
+  #zen-popover button span.zp-sub { font-size: 10.5px; color: var(--gold); font-family: var(--sans); }
+
+  /* ================= 宣紙「靜心臨摹」畫板 (#calligraphy-modal) ================= */
+  .cal-card {
+    width: min(500px, 95vw); max-height: 94vh; overflow-y: auto;
+    background: #24201c; color: var(--ink); border-radius: 14px;
+    border: 1px solid rgba(201, 174, 130, 0.36);
+    padding: 16px 16px 18px;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.62);
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .cal-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .cal-title { font-family: var(--serif); font-size: 14.5px; letter-spacing: 0.16em; color: var(--gold); }
+  .cal-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 11px; color: var(--muted); }
+  .cal-select {
+    flex: 1; min-width: 140px; padding: 6px 10px; border-radius: 8px;
+    background: #1b1714; color: var(--ink); border: 1px solid rgba(201, 174, 130, 0.30);
+    font-family: var(--serif); font-size: 12.5px; outline: none;
+  }
+  .cal-stage-wrap {
+    display: flex; justify-content: center; align-items: center;
+    padding: 6px 0;
+  }
+  #cal-canvas {
+    width: min(78vw, 410px); height: min(78vw, 410px);
+    display: block; border-radius: 6px; cursor: crosshair; touch-action: none;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.48), inset 0 0 0 1px rgba(139, 111, 71, 0.25);
+    background: #efe6d5;
+  }
+  .ink-swatch {
+    width: 22px; height: 22px; border-radius: 50%; padding: 0;
+    border: 2px solid rgba(255, 255, 255, 0.20); cursor: pointer;
+  }
+  .ink-swatch.active { border-color: var(--gold); transform: scale(1.12); box-shadow: 0 0 0 2px rgba(201,174,130,0.3); }
+  .cal-actions { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 2px; }
+  .cal-export-wrap { text-align: center; }
+  #cal-export-img {
+    max-width: 280px; width: 100%; height: auto; border-radius: 8px;
+    border: 1px solid rgba(201, 174, 130, 0.35); margin: 6px auto 8px; display: block;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+  }
+
+  /* ================= 一分鐘無字觀照模式 (#meditate-overlay) ================= */
+  #meditate-overlay {
+    position: fixed; inset: 0; z-index: 260;
+    background: radial-gradient(ellipse at 50% 46%, #1f1b17 0%, #100e0c 68%, #0a0908 100%);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 20px; color: var(--ink);
+  }
+  .med-close {
+    position: fixed; top: calc(16px + env(safe-area-inset-top)); right: 16px; z-index: 265;
+    transition: opacity 0.6s ease;
+  }
+  .med-stage {
+    position: relative; width: min(68vw, 310px); height: min(68vw, 310px);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .med-ring-svg {
+    position: absolute; inset: -16px; width: calc(100% + 32px); height: calc(100% + 32px);
+    transform: rotate(-90deg); pointer-events: none;
+  }
+  .med-halo {
+    position: absolute; inset: -12px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(201, 174, 130, 0.22) 0%, rgba(201, 174, 130, 0.04) 60%, rgba(201, 174, 130, 0) 76%);
+    pointer-events: none; will-change: transform, opacity;
+  }
+  .med-art-wrap {
+    width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 22px 60px rgba(0, 0, 0, 0.68); overflow: hidden;
+    background: #231f1b; will-change: transform;
+  }
+  .med-art-wrap.circle { border-radius: 50%; }
+  .med-art-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+  .med-cue {
+    font-family: var(--serif); font-size: 14px; letter-spacing: 0.28em; text-indent: 0.28em;
+    color: rgba(201, 174, 130, 0.85); margin-top: 26px; min-height: 22px;
+  }
+  .med-time {
+    font-family: var(--serif); font-size: 26px; letter-spacing: 0.16em; color: #f2ebe0;
+    margin-top: 6px; font-variant-numeric: tabular-nums;
+  }
+  .med-title {
+    font-family: var(--serif); font-size: 12.5px; letter-spacing: 0.18em; color: var(--muted);
+    margin-top: 6px;
+  }
+  .med-controls {
+    margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+    transition: opacity 0.6s ease;
+  }
+  .med-dim { opacity: 0.18 !important; }
+  .med-done {
+    margin-top: 18px; text-align: center; display: flex; flex-direction: column; gap: 10px; align-items: center;
+  }
+  .med-done .md-quote {
+    font-family: var(--serif); font-size: 15px; letter-spacing: 0.16em; color: var(--gold);
+  }
+
+  /* ================= 2D 畫廊標題與既有介面樣式補齊 ================= */
+  .g2d-header {
+    max-width: 1120px; margin: 0 auto 22px; text-align: center;
+  }
+  .g2d-header .t {
+    font-family: var(--serif); font-size: clamp(22px, 5vw, 30px);
+    letter-spacing: 0.22em; text-indent: 0.22em; color: #f3ede2;
+  }
+  .g2d-header .s {
+    font-size: 12px; color: var(--gold); letter-spacing: 0.12em; margin-top: 6px;
+  }
+
+  .btn-sm {
+    appearance: none; padding: 6px 11px; border-radius: 999px; font-size: 11.5px;
+    border: 1px solid rgba(201, 174, 130, 0.35); background: transparent; color: var(--ink);
+    cursor: pointer; white-space: nowrap; font-family: var(--sans);
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+  }
+  .btn-sm:hover { background: rgba(201, 174, 130, 0.14); }
+  .btn-sm.solid { background: var(--gold); color: #231e19; border-color: var(--gold); font-weight: 500; }
+
+  /* ================= 作品賞析浮動小卡 ================= */
   #info-card {
-    position: fixed; left: 50%; bottom: calc(60px + env(safe-area-inset-bottom));
-    transform: translateX(-50%); z-index: 50; width: min(520px, 94vw);
-    background: rgba(30, 26, 22, 0.94);
+    position: fixed; left: 50%; bottom: calc(62px + env(safe-area-inset-bottom));
+    transform: translateX(-50%); z-index: 50; width: min(520px, 92vw);
+    background: rgba(30, 26, 22, 0.92);
     border: 1px solid rgba(201, 174, 130, 0.34);
-    border-radius: 12px; padding: 11px 14px 12px;
+    border-radius: 12px; padding: 12px 14px;
     backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
     box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
     display: flex; flex-direction: column; gap: 8px;
   }
-  .ic-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+  .ic-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
   .ic-main { min-width: 0; }
   .ic-num { font-size: 10px; letter-spacing: 0.16em; color: var(--gold); }
-  .ic-title { font-family: var(--serif); font-size: 15px; color: #f6f0e6; margin-top: 2px; line-height: 1.3; }
-  .ic-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
-  .ic-tabs { display: flex; gap: 6px; border-bottom: 1px solid rgba(201, 174, 130, 0.16); padding-bottom: 6px; }
+  .ic-title { font-family: var(--serif); font-size: 15px; color: #f6f0e6; margin-top: 2px; line-height: 1.35; }
+  .ic-actions { display: flex; align-items: center; gap: 5px; flex-shrink: 0; flex-wrap: wrap; justify-content: flex-end; }
+  .ic-tabs { display: flex; gap: 6px; border-bottom: 1px solid rgba(201, 174, 130, 0.18); padding-bottom: 6px; }
   .ic-tab {
-    appearance: none; background: transparent; border: 1px solid transparent;
-    color: var(--muted); font-size: 11px; padding: 3px 9px; border-radius: 999px;
-    cursor: pointer; font-family: var(--sans); white-space: nowrap;
+    appearance: none; background: transparent; border: none; color: var(--muted);
+    font-size: 11.5px; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px;
+    cursor: pointer; font-family: var(--serif);
   }
-  .ic-tab.active { color: #231e19; background: var(--gold); font-weight: 500; }
-  .ic-body {
-    font-size: 11.8px; color: #e5ddd0; line-height: 1.62;
-    max-height: 76px; overflow-y: auto; -webkit-overflow-scrolling: touch;
-  }
-  .btn-sm {
-    appearance: none; padding: 5px 11px; border-radius: 999px; font-size: 11.5px;
-    border: 1px solid rgba(201, 174, 130, 0.35); background: transparent; color: var(--ink);
-    cursor: pointer; white-space: nowrap; font-family: var(--sans);
-  }
-  .btn-sm:hover { background: rgba(201, 174, 130, 0.12); }
-  .btn-sm.solid { background: var(--gold); color: #231e19; border-color: var(--gold); font-weight: 500; }
+  .ic-tab.active { background: rgba(201, 174, 130, 0.2); color: var(--gold); }
+  .ic-body { font-size: 12px; line-height: 1.6; color: #e6dfd3; white-space: pre-line; max-height: 82px; overflow-y: auto; }
 
   /* ================= 預設收合的設定抽屜 ================= */
   #drawer {
-    position: fixed; top: 0; right: 0; bottom: 0; width: min(344px, 92vw); z-index: 120;
+    position: fixed; top: 0; right: 0; bottom: 0; width: min(340px, 92vw); z-index: 120;
     background: rgba(30, 26, 22, 0.97); color: var(--ink);
     border-left: 1px solid var(--gold-dim);
     backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
@@ -316,15 +440,15 @@
     padding: 12px 16px; border-bottom: 1px solid rgba(201, 174, 130, 0.16);
   }
   .drawer-head h2 { font-family: var(--serif); font-size: 14.5px; letter-spacing: 0.14em; color: var(--gold); }
-  .drawer-body { flex: 1; overflow-y: auto; padding: 10px 16px 34px; -webkit-overflow-scrolling: touch; }
+  .drawer-body { flex: 1; overflow-y: auto; padding: 10px 16px 32px; -webkit-overflow-scrolling: touch; }
   .sec { padding: 12px 0; border-bottom: 1px solid rgba(201, 174, 130, 0.14); }
   .sec:last-child { border-bottom: none; }
   .sec-t { font-size: 11px; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 8px; }
   .seg { display: flex; gap: 6px; flex-wrap: wrap; }
   .chip {
-    appearance: none; flex: 1; min-width: 68px; padding: 7px 8px; border-radius: 7px;
+    appearance: none; flex: 1; min-width: 72px; padding: 7px 9px; border-radius: 7px;
     border: 1px solid rgba(201, 174, 130, 0.26); background: rgba(255, 255, 255, 0.04);
-    color: var(--ink); font-size: 11.2px; cursor: pointer; font-family: var(--sans);
+    color: var(--ink); font-size: 11.5px; cursor: pointer; font-family: var(--sans);
   }
   .chip.active { background: var(--gold); color: #231e19; border-color: var(--gold); font-weight: 500; }
   .tune-row { margin-bottom: 8px; }
@@ -337,21 +461,15 @@
     color: var(--gold); font-size: 11.5px; cursor: pointer;
   }
   .file-btn input[type=file] { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
-  .stamp-grid {
-    display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-bottom: 10px;
-  }
+  .stamp-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; margin-bottom: 9px; }
   .stamp-cell {
-    aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center;
-    font-family: var(--serif); font-size: 10.5px; border-radius: 4px; cursor: pointer;
-    border: 1px solid rgba(201, 174, 130, 0.30); color: rgba(201, 174, 130, 0.50);
-    background: rgba(255, 255, 255, 0.02); transition: transform 0.14s, background 0.18s;
+    appearance: none; aspect-ratio: 1 / 1; border-radius: 4px;
+    border: 1px solid rgba(201, 174, 130, 0.28); background: rgba(255, 255, 255, 0.03);
+    color: var(--muted); font-family: var(--serif); font-size: 10px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
   }
   .stamp-cell.circle { border-radius: 50%; }
-  .stamp-cell.got {
-    background: var(--cinnabar); color: #f6ede0; border-color: #d9b984;
-    box-shadow: 0 2px 8px rgba(158, 71, 60, 0.42);
-  }
-  .stamp-cell:hover { transform: scale(1.06); }
+  .stamp-cell.got { background: var(--cinnabar); border-color: rgba(226, 198, 148, 0.7); color: #f7efe2; }
   .cat-list { display: flex; flex-direction: column; gap: 3px; max-height: 260px; overflow-y: auto; }
   .cat-item {
     display: flex; align-items: center; gap: 7px; padding: 6px 8px; border-radius: 6px;
@@ -360,144 +478,94 @@
   .cat-item:hover, .cat-item.current { background: rgba(201, 174, 130, 0.12); border-color: rgba(201, 174, 130, 0.25); }
   .cat-dot { width: 9px; height: 9px; border: 1.5px solid var(--gold); flex-shrink: 0; }
   .cat-dot.circle { border-radius: 50%; }
-  .cat-dot.got { background: var(--cinnabar); border-color: #e4c694; }
+  .cat-dot.got { background: var(--cinnabar); border-color: #e2c590; }
   .cat-item .n { font-family: var(--serif); color: var(--gold); font-size: 10.5px; width: 18px; }
   .cat-item .t { font-family: var(--serif); color: var(--ink); flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .cat-item .st { font-size: 10px; color: #d4a14c; flex-shrink: 0; }
   .cat-item .st.ok { color: #75c48d; }
   .diag { font-size: 10.5px; color: var(--muted); line-height: 1.5; margin-top: 6px; word-break: break-all; }
 
-  /* ================= 全螢幕燈箱 #modal（鑑賞暗房聚光 + 熱點 + 空間試掛） ================= */
+  /* ================= 全螢幕燈箱與空間試掛 ================= */
   #modal {
     position: fixed; inset: 0; z-index: 200;
     background: rgba(16, 14, 12, 0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-    display: flex; align-items: center; justify-content: center; padding: 12px;
+    display: flex; align-items: center; justify-content: center; padding: 14px;
   }
   .modal-card {
-    width: 100%; max-width: 860px; max-height: 94vh; overflow-y: auto;
-    background: #24201c; color: var(--ink); border-radius: 12px; padding: 14px 16px 16px;
+    width: 100%; max-width: 840px; max-height: 92vh; overflow-y: auto;
+    background: #24201c; color: var(--ink); border-radius: 12px; padding: 16px;
     border: 1px solid rgba(201, 174, 130, 0.26);
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
   }
   .modal-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
-  .modal-tabs { display: flex; align-items: center; gap: 6px; }
+  .modal-tabs, .modal-tools { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 11px; color: var(--muted); }
   .modal-num { font-size: 11.5px; color: var(--gold); letter-spacing: 0.14em; margin-right: 4px; }
-  .modal-tools { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 11px; color: var(--muted); }
-  .modal-tools input[type=range] { width: 78px; accent-color: var(--gold); }
+  .modal-tools input[type=range] { width: 86px; accent-color: var(--gold); }
   .modal-stage {
-    width: 100%; height: min(56vh, 470px);
+    width: 100%; height: min(56vh, 480px);
     background: #1a1714; border-radius: 8px;
     display: flex; align-items: center; justify-content: center;
-    overflow: hidden; position: relative; cursor: grab; touch-action: none;
+    overflow: hidden; position: relative; cursor: grab;
   }
-  .stage-inner {
-    position: relative; display: inline-flex; align-items: center; justify-content: center;
-    transform-origin: center center; transition: transform 0.12s ease-out;
-    max-width: 90%; max-height: 90%;
-  }
-  .stage-inner img {
-    display: block; max-width: 100%; max-height: min(50vh, 420px); object-fit: contain;
-    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5); pointer-events: none;
-  }
+  .stage-inner { position: relative; display: flex; align-items: center; justify-content: center; max-width: 92%; max-height: 92%; transform-origin: center center; transition: transform 0.12s ease-out; }
+  .stage-inner img { display: block; max-width: 100%; max-height: min(52vh, 440px); object-fit: contain; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5); pointer-events: none; }
   .stage-inner img.circle { border-radius: 50%; }
   .hs-layer { position: absolute; inset: 0; pointer-events: none; }
   .hs-dot {
-    position: absolute; transform: translate(-50%, -50%);
-    width: 22px; height: 22px; border-radius: 50%;
-    border: 1.5px solid #f2dca8; background: rgba(201, 174, 130, 0.28);
-    cursor: pointer; pointer-events: auto; padding: 0;
-    box-shadow: 0 0 0 0 rgba(201, 174, 130, 0.65);
-    animation: hsPulse 2.4s infinite;
+    position: absolute; width: 22px; height: 22px; margin: -11px 0 0 -11px; border-radius: 50%;
+    border: 2px solid #f5e6c4; background: rgba(201, 174, 130, 0.45);
+    pointer-events: auto; cursor: pointer; box-shadow: 0 0 14px rgba(201, 174, 130, 0.7);
   }
-  .hs-dot::after {
-    content: ""; position: absolute; inset: 6px; border-radius: 50%; background: #f6e7c4;
-  }
-  .hs-dot.active { background: var(--cinnabar); border-color: #fff; }
-  @keyframes hsPulse {
-    0% { box-shadow: 0 0 0 0 rgba(201, 174, 130, 0.6); }
-    70% { box-shadow: 0 0 0 10px rgba(201, 174, 130, 0); }
-    100% { box-shadow: 0 0 0 0 rgba(201, 174, 130, 0); }
-  }
-  #spotlight-ov {
-    position: absolute; inset: 0; pointer-events: none;
-    background: radial-gradient(circle 135px at 50% 50%, rgba(0,0,0,0) 0%, rgba(0,0,0,0.22) 55%, rgba(8,6,4,0.88) 100%);
-  }
+  .hs-dot.active { background: var(--gold); transform: scale(1.18); }
+  #spotlight-ov { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle 135px at 50% 50%, rgba(0,0,0,0) 0%, rgba(0,0,0,0.22) 55%, rgba(8,6,4,0.88) 100%); }
   #hs-card {
     margin-top: 8px; padding: 9px 12px; border-radius: 8px;
-    background: rgba(201, 174, 130, 0.10); border: 1px solid rgba(201, 174, 130, 0.30);
-    display: flex; align-items: flex-start; justify-content: space-between; gap: 10px;
+    background: rgba(201, 174, 130, 0.09); border: 1px solid rgba(201, 174, 130, 0.30);
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
   }
-  #hs-card .hs-t { font-family: var(--serif); font-size: 13px; color: var(--gold); }
-  #hs-card .hs-d { font-size: 11.8px; color: var(--ink); margin-top: 2px; line-height: 1.5; }
-  #preview-wrap { width: 100%; display: flex; flex-direction: column; gap: 10px; }
-  #preview-canvas {
-    width: 100%; height: auto; aspect-ratio: 16 / 10; display: block;
-    border-radius: 8px; background: #2a2520; box-shadow: 0 10px 26px rgba(0,0,0,0.4);
-  }
-  .pv-controls {
-    display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between;
-    font-size: 11px; color: var(--muted);
-    background: rgba(255,255,255,0.03); border: 1px solid rgba(201,174,130,0.16);
-    border-radius: 8px; padding: 8px 10px;
-  }
+  .hs-t { font-family: var(--serif); font-size: 12.5px; color: var(--gold); }
+  .hs-d { font-size: 11.5px; color: #e5ddd0; margin-top: 2px; line-height: 1.5; }
+  #preview-canvas { width: 100%; height: auto; border-radius: 8px; display: block; background: #1a1714; }
+  .pv-controls { display: flex; flex-wrap: wrap; gap: 10px 14px; margin-top: 10px; font-size: 11.5px; color: var(--muted); }
   .pv-group { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
-  .pv-swatch {
-    width: 20px; height: 20px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.22);
-    cursor: pointer; padding: 0;
-  }
-  .pv-swatch.active { border-color: var(--gold); transform: scale(1.1); }
+  .pv-swatch { width: 20px; height: 20px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.22); cursor: pointer; }
+  .pv-swatch.active { border-color: var(--gold); transform: scale(1.12); }
   .modal-title { font-family: var(--serif); font-size: clamp(17px, 4.2vw, 22px); text-align: center; margin-top: 12px; color: #f6f0e6; letter-spacing: 0.08em; }
   .modal-sub { font-size: 12px; text-align: center; color: var(--muted); margin-top: 4px; line-height: 1.5; }
-  .modal-artist { font-family: var(--serif); font-size: 11.5px; text-align: center; color: var(--gold); margin-top: 6px; letter-spacing: 0.14em; }
-  .modal-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; }
+  .modal-artist { font-family: var(--serif); font-size: 11px; text-align: center; color: var(--gold); margin-top: 4px; letter-spacing: 0.14em; }
+  .modal-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; }
 
-  /* ================= 今日一偈抽籤彈窗 & 圓滿紀念卡彈窗 ================= */
+  /* ================= 通用覆蓋彈窗（今日一偈 / 圓滿紀念卡 / 臨摹畫板） ================= */
   .overlay-modal {
     position: fixed; inset: 0; z-index: 220;
-    background: rgba(16, 13, 10, 0.90); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    background: rgba(14, 12, 10, 0.90); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
     display: flex; align-items: center; justify-content: center; padding: 14px;
   }
   .fortune-card {
-    width: min(460px, 94vw); max-height: 92vh; overflow-y: auto;
-    background: #25211d; color: var(--ink); border-radius: 14px;
-    border: 1px solid rgba(201, 174, 130, 0.36);
-    padding: 20px 18px 18px; text-align: center;
-    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
+    width: min(440px, 94vw); max-height: 92vh; overflow-y: auto;
+    background: #24201c; border: 1px solid rgba(201, 174, 130, 0.36);
+    border-radius: 14px; padding: 22px 18px; text-align: center;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
   }
-  .fc-head { font-family: var(--serif); font-size: 12px; letter-spacing: 0.24em; color: var(--gold); }
-  .fc-shaking { padding: 48px 10px; }
+  .fc-head { font-family: var(--serif); font-size: 14px; letter-spacing: 0.24em; text-indent: 0.24em; color: var(--gold); margin-bottom: 14px; }
+  .fc-shaking { padding: 36px 0; display: flex; flex-direction: column; align-items: center; gap: 18px; }
   .lot-stick {
-    width: 14px; height: 92px; margin: 0 auto 18px; border-radius: 4px;
-    background: linear-gradient(180deg, #e2c896 0%, #c9ae82 40%, #8f7248 100%);
-    animation: lotShake 0.45s ease-in-out infinite alternate;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    width: 12px; height: 110px; border-radius: 6px;
+    background: linear-gradient(180deg, #9e473c 0%, #9e473c 24%, #d6b684 24%, #b5925b 100%);
+    animation: lotShake 0.28s ease-in-out infinite alternate;
   }
-  @keyframes lotShake {
-    from { transform: rotate(-9deg) translateY(0); }
-    to { transform: rotate(9deg) translateY(-10px); }
-  }
-  .fc-art {
-    width: 156px; height: 156px; margin: 14px auto 12px;
-    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45); background: #3a342e; overflow: hidden;
-  }
+  @keyframes lotShake { from { transform: rotate(-10deg) translateY(0); } to { transform: rotate(10deg) translateY(-6px); } }
+  .fc-art { width: 148px; height: 148px; margin: 0 auto 12px; overflow: hidden; box-shadow: 0 12px 28px rgba(0,0,0,0.48); background: #2f2a24; }
   .fc-art.circle { border-radius: 50%; }
   .fc-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .fc-num { font-size: 10.5px; letter-spacing: 0.2em; color: var(--gold); }
-  .fc-title { font-family: var(--serif); font-size: 20px; color: #f6efe3; margin-top: 4px; letter-spacing: 0.12em; }
-  .fc-verse { font-family: var(--serif); font-size: 13px; color: var(--gold); margin-top: 8px; line-height: 1.65; }
-  .fc-plain { font-size: 12px; color: #dfd6c8; margin-top: 8px; line-height: 1.65; }
-  .fc-bless {
-    margin-top: 12px; padding: 9px 12px; border-radius: 8px;
-    background: rgba(201, 174, 130, 0.08); border: 1px solid rgba(201, 174, 130, 0.24);
-    font-family: var(--serif); font-size: 12.5px; color: #f0dfbe; letter-spacing: 0.06em;
-  }
-  .fc-artist { font-size: 11px; color: var(--muted); margin-top: 10px; letter-spacing: 0.14em; }
-  .fc-share-preview {
-    max-width: 240px; width: 100%; height: auto; border-radius: 8px; margin: 10px auto 6px;
-    border: 1px solid rgba(201, 174, 130, 0.34); display: block;
-    box-shadow: 0 12px 30px rgba(0,0,0,0.48);
-  }
-  .fc-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 14px; }
+  .fc-num { font-size: 11px; letter-spacing: 0.14em; color: var(--gold); }
+  .fc-title { font-family: var(--serif); font-size: 21px; color: #f6f0e6; margin-top: 4px; letter-spacing: 0.1em; }
+  .fc-verse { font-family: var(--serif); font-size: 12.5px; color: var(--gold); margin-top: 8px; line-height: 1.6; }
+  .fc-plain { font-size: 12.5px; color: #dfd7ca; margin-top: 10px; line-height: 1.65; }
+  .fc-bless { font-family: var(--serif); font-size: 13px; color: #f3dfb6; margin-top: 12px; padding: 9px 12px; border-radius: 8px; background: rgba(201,174,130,0.09); border: 1px solid rgba(201,174,130,0.28); }
+  .fc-artist { font-family: var(--serif); font-size: 11px; color: var(--muted); margin-top: 10px; letter-spacing: 0.12em; }
+  .fc-actions { display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; margin-top: 14px; }
+  .fc-share-preview { width: 100%; max-width: 280px; height: auto; border-radius: 8px; border: 1px solid rgba(201,174,130,0.34); margin: 0 auto 10px; display: block; }
 
   #toast {
     position: fixed; bottom: calc(64px + env(safe-area-inset-bottom)); right: 14px; z-index: 300;
@@ -544,6 +612,7 @@
     <button class="tb-btn active" data-theme="walnut-taupe">溫灰陶泥</button>
     <button class="tb-btn" data-theme="celadon-ink">青黛石韻</button>
     <button class="tb-btn" data-theme="charcoal-arch">沉墨岩廊</button>
+    <button id="tb-tod" class="tb-btn" title="切換晝／暮／夜光影氛圍">晨光</button>
     <button id="tb-sound" class="tb-btn" title="音景設定">
       <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
       <span id="tb-sound-label">靜音</span>
@@ -592,9 +661,17 @@
   <button id="bb-next">下一幅</button>
   <span class="sep"></span>
   <button id="bb-fortune">一偈</button>
+  <button id="bb-zen">靜心</button>
   <button id="bb-mode">2D</button>
   <button id="bb-list">清單</button>
 </nav>
+
+<!-- 靜心浮動選單 -->
+<div id="zen-popover" class="hidden">
+  <button id="zp-cal"><span>宣紙臨摹</span><span class="zp-sub">毛筆畫板</span></button>
+  <button id="zp-med"><span>一分鐘觀照</span><span class="zp-sub">呼吸・頌缽</span></button>
+  <button id="zp-stamp"><span>無住印記</span><span class="zp-sub" id="zp-stamp-count">0/13</span></button>
+</div>
 
 <!-- 作品賞析浮動小卡（三頁籤精簡不擋畫） -->
 <section id="info-card" class="hidden">
@@ -604,6 +681,7 @@
       <div class="ic-title" id="ic-title">一切法無我</div>
     </div>
     <div class="ic-actions">
+      <button id="ic-meditate" class="btn-sm">觀照</button>
       <button id="ic-zoom" class="btn-sm solid">查看原照放大</button>
       <button id="ic-close" class="btn-sm">收合</button>
     </div>
@@ -623,6 +701,18 @@
     <button id="btn-drawer-close" class="btn-sm">關閉</button>
   </div>
   <div class="drawer-body">
+    <div class="sec">
+      <div class="sec-t">晝／暮／夜光影與窗景</div>
+      <div class="seg" style="margin-bottom:8px">
+        <button class="chip active" data-tod="day">晨光</button>
+        <button class="chip" data-tod="dusk">暮色</button>
+        <button class="chip" data-tod="night">靜夜</button>
+      </div>
+      <div class="seg">
+        <button id="tog-bamboo" class="chip active">微風竹影：開</button>
+      </div>
+    </div>
+
     <div class="sec">
       <div class="sec-t">展廳音景（連續播放・無外部音檔）</div>
       <div class="seg" style="margin-bottom:6px">
@@ -832,6 +922,99 @@
   </div>
 </div>
 
+<!-- 宣紙「靜心臨摹」畫板彈窗 -->
+<div id="calligraphy-modal" class="overlay-modal hidden">
+  <div class="cal-card">
+    <div class="cal-head">
+      <span class="cal-title">宣 紙 ・ 靜 心 臨 摹</span>
+      <button id="cal-close" class="btn-sm">關閉</button>
+    </div>
+    <div id="cal-draw-view">
+      <div class="cal-row" style="margin-bottom:8px">
+        <span>字句：</span>
+        <select id="cal-select" class="cal-select"></select>
+        <button id="cal-tog-grid" class="btn-sm solid">格線：開</button>
+        <button id="cal-tog-guide" class="btn-sm solid">範字：開</button>
+      </div>
+      <div class="cal-stage-wrap">
+        <canvas id="cal-canvas" width="840" height="840"></canvas>
+      </div>
+      <div class="cal-row" style="justify-content:space-between;margin-top:4px">
+        <div style="display:flex;align-items:center;gap:6px">
+          <span>墨色：</span>
+          <button class="ink-swatch active" data-ink="#1c1a17" style="background:#1c1a17" title="濃墨"></button>
+          <button class="ink-swatch" data-ink="#4a3d33" style="background:#4a3d33" title="焦茶"></button>
+          <button class="ink-swatch" data-ink="#5c5c58" style="background:#5c5c58" title="淡墨"></button>
+          <button class="ink-swatch" data-ink="#a6854c" style="background:#a6854c" title="泥金"></button>
+          <button class="ink-swatch" data-ink="#8f3a2e" style="background:#8f3a2e" title="硃砂"></button>
+        </div>
+        <div style="display:flex;align-items:center;gap:4px">
+          <span>粗細：</span>
+          <button class="btn-sm" data-bsize="thin">細</button>
+          <button class="btn-sm solid" data-bsize="mid">中</button>
+          <button class="btn-sm" data-bsize="thick">粗</button>
+        </div>
+      </div>
+      <div class="cal-row" style="margin-top:8px;justify-content:space-between">
+        <div style="display:flex;align-items:center;gap:4px;flex-wrap:wrap">
+          <span>落款印：</span>
+          <button class="btn-sm solid" data-seal="">無</button>
+          <button class="btn-sm" data-seal="靜心">靜心</button>
+          <button class="btn-sm" data-seal="無住">無住</button>
+          <button class="btn-sm" data-seal="如是">如是</button>
+        </div>
+      </div>
+      <div class="cal-actions" style="margin-top:12px">
+        <button id="cal-undo" class="btn-sm">復原</button>
+        <button id="cal-clear" class="btn-sm">清空</button>
+        <button id="cal-export" class="btn-sm solid">存成圖卡</button>
+      </div>
+    </div>
+    <div id="cal-export-view" class="cal-export-wrap hidden">
+      <div style="font-size:11.5px;color:var(--muted);margin-bottom:4px">手機長按圖片即可儲存至相簿</div>
+      <img id="cal-export-img" alt="宣紙臨摹分享圖卡">
+      <div class="cal-actions">
+        <button id="cal-dl" class="btn-sm solid">下載圖卡 PNG</button>
+        <button id="cal-back" class="btn-sm">繼續書寫</button>
+        <button id="cal-close-2" class="btn-sm">關閉</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 一分鐘無字觀照模式 -->
+<div id="meditate-overlay" class="hidden">
+  <button id="med-close" class="btn-sm med-close">返回展廳</button>
+  <div class="med-stage">
+    <div class="med-halo" id="med-halo"></div>
+    <svg class="med-ring-svg" viewBox="0 0 220 220">
+      <circle cx="110" cy="110" r="102" fill="none" stroke="rgba(201,174,130,0.16)" stroke-width="1.5" />
+      <circle id="med-progress-circle" cx="110" cy="110" r="102" fill="none" stroke="#c9ae82" stroke-width="2"
+              stroke-linecap="round" stroke-dasharray="640.88" stroke-dashoffset="0" />
+    </svg>
+    <div class="med-art-wrap" id="med-art-wrap">
+      <img id="med-img" alt="">
+    </div>
+  </div>
+  <div class="med-cue" id="med-cue">吸氣…</div>
+  <div class="med-time" id="med-time">01:00</div>
+  <div class="med-title" id="med-title"></div>
+  <div class="med-controls" id="med-controls">
+    <button class="btn-sm solid" data-mdur="60">1 分鐘</button>
+    <button class="btn-sm" data-mdur="180">3 分鐘</button>
+    <button class="btn-sm" data-mdur="0">自由靜觀</button>
+    <button id="med-tog-cue" class="btn-sm solid">呼吸引導</button>
+    <button id="med-tog-bowl" class="btn-sm solid">頌缽引導：開</button>
+  </div>
+  <div class="med-done hidden" id="med-done">
+    <div class="md-quote">「應無所住，而生其心。」</div>
+    <div style="display:flex;gap:8px;justify-content:center">
+      <button id="med-restart" class="btn-sm solid">繼續靜觀</button>
+      <button id="med-exit-done" class="btn-sm">回到展廳</button>
+    </div>
+  </div>
+</div>
+
 <div id="toast"></div>
 
 <script>
@@ -1010,6 +1193,8 @@
   /* ==================== 全域狀態 ==================== */
   var state = {
     theme: 'walnut-taupe',
+    timeOfDay: (savedPrefs.timeOfDay === 'dusk' || savedPrefs.timeOfDay === 'night') ? savedPrefs.timeOfDay : 'day',
+    bambooOn: (typeof savedPrefs.bambooOn === 'boolean') ? savedPrefs.bambooOn : true,
     mode: '3d',
     cur: 0,
     cropMode: 'fit',
@@ -1036,6 +1221,7 @@
     currentHall: 'front', // 'front' | 'inner'
     activeProfile: null,
     soundPopoverOpen: false,
+    zenPopoverOpen: false,
     mapOpen: false,
     stamps: loadJson(STAMP_KEY, {}),
     lastFortuneIdx: -1,
@@ -1059,7 +1245,9 @@
       globalTrim: state.globalTrim,
       autoEdge: state.autoEdge,
       globalBr: state.globalBr,
-      soundVol: state.soundVol
+      soundVol: state.soundVol,
+      timeOfDay: state.timeOfDay,
+      bambooOn: state.bambooOn
     });
   }
 
@@ -1521,6 +1709,8 @@
   function renderStampGrid() {
     var cnt = getStampCount();
     document.getElementById('stamp-count').textContent = cnt;
+    var zpCnt = document.getElementById('zp-stamp-count');
+    if (zpCnt) zpCnt.textContent = cnt + '/13';
     var grid = document.getElementById('stamp-grid');
     grid.innerHTML = '';
     ARTWORKS.forEach(function(a, i) {
@@ -1923,6 +2113,114 @@
   }
 
   /* ==================== 程序化貼圖（含南牆策展序言 + 光塵軟點） ==================== */
+  var TOD_LABELS = { day: '晨光', dusk: '暮色', night: '靜夜' };
+
+  function makeDuskLatticeShadowTex() {
+    var c = document.createElement('canvas'); c.width = 512; c.height = 512;
+    var ctx = c.getContext('2d');
+    ctx.clearRect(0, 0, 512, 512);
+    var g = ctx.createLinearGradient(0, 0, 0, 512);
+    g.addColorStop(0, 'rgba(255, 178, 98, 0.34)');
+    g.addColorStop(0.65, 'rgba(255, 162, 82, 0.14)');
+    g.addColorStop(1, 'rgba(255, 150, 70, 0)');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, 512, 512);
+    ctx.fillStyle = 'rgba(32, 20, 14, 0.38)';
+    for (var x = 24; x < 512; x += 62) { ctx.fillRect(x, 0, 10, 512); }
+    for (var y = 40; y < 512; y += 110) { ctx.fillRect(0, y, 512, 8); }
+    var t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; return t;
+  }
+
+  function makeNightSpillTex() {
+    var c = document.createElement('canvas'); c.width = 256; c.height = 256;
+    var ctx = c.getContext('2d');
+    ctx.clearRect(0, 0, 256, 256);
+    var g = ctx.createRadialGradient(128, 36, 12, 128, 96, 128);
+    g.addColorStop(0, 'rgba(232, 180, 108, 0.44)');
+    g.addColorStop(0.5, 'rgba(196, 142, 76, 0.18)');
+    g.addColorStop(1, 'rgba(180, 124, 62, 0)');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, 256, 256);
+    var t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; return t;
+  }
+
+  var bambooCanvas, bambooCtx, bambooTex = null, lastBambooMs = 0;
+  function initBambooCanvas() {
+    if (bambooCanvas) return;
+    bambooCanvas = document.createElement('canvas');
+    bambooCanvas.width = 256; bambooCanvas.height = 384;
+    bambooCtx = bambooCanvas.getContext('2d');
+  }
+  function drawBambooFrame(timeSec) {
+    if (!bambooCtx) initBambooCanvas();
+    var ctx = bambooCtx, w = 256, h = 384;
+    var th = THEMES[state.theme];
+    var tod = state.timeOfDay;
+    var grad = ctx.createLinearGradient(0, 0, 0, h);
+    if (tod === 'dusk') {
+      grad.addColorStop(0, '#cf996b'); grad.addColorStop(1, '#8c6244');
+    } else if (tod === 'night') {
+      grad.addColorStop(0, '#c8a472'); grad.addColorStop(1, '#856742');
+    } else {
+      grad.addColorStop(0, th.shoji); grad.addColorStop(1, '#6f6454');
+    }
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, w, h);
+
+    // 細微宣紙和紙橫紋
+    ctx.fillStyle = 'rgba(255, 248, 232, 0.05)';
+    for (var y = 0; y < h; y += 14) { ctx.fillRect(0, y, w, 1); }
+
+    if (!state.bambooOn) {
+      if (bambooTex) bambooTex.needsUpdate = true;
+      return;
+    }
+
+    var silColor = (tod === 'night') ? 'rgba(34, 24, 16, 0.34)' :
+                   (tod === 'dusk')  ? 'rgba(42, 26, 18, 0.30)' :
+                                       'rgba(32, 30, 26, 0.22)';
+    ctx.strokeStyle = silColor;
+    ctx.fillStyle = silColor;
+
+    var stalks = [
+      { bx: 58,  topY: 42,  sway: 14, freq: 0.72, ph: 0.2, lw: 4.5 },
+      { bx: 118, topY: 18,  sway: 18, freq: 0.58, ph: 1.4, lw: 5.5 },
+      { bx: 176, topY: 64,  sway: 12, freq: 0.84, ph: 2.6, lw: 4.0 },
+      { bx: 214, topY: 118, sway: 10, freq: 0.66, ph: 3.9, lw: 3.2 }
+    ];
+
+    stalks.forEach(function(st) {
+      var d = Math.sin(timeSec * st.freq + st.ph) * st.sway + Math.cos(timeSec * 0.42 + st.ph) * 4;
+      var tx = st.bx + d, cx = st.bx + d * 0.35;
+      ctx.lineWidth = st.lw;
+      ctx.beginPath();
+      ctx.moveTo(st.bx, h + 10);
+      ctx.quadraticCurveTo(cx, h * 0.52, tx, st.topY);
+      ctx.stroke();
+
+      // 竹節與輕柔搖曳的竹葉簇
+      for (var k = 0.28; k <= 0.88; k += 0.26) {
+        var inv = 1 - k;
+        var nx = inv * inv * st.bx + 2 * inv * k * cx + k * k * tx;
+        var ny = inv * inv * (h + 10) + 2 * inv * k * (h * 0.52) + k * k * st.topY;
+        var side = (Math.round(k * 10 + st.ph) % 2 === 0) ? 1 : -1;
+        var leafSway = Math.sin(timeSec * 1.15 + st.ph + k * 4) * 0.14;
+        for (var lf = -1; lf <= 1; lf++) {
+          ctx.save();
+          ctx.translate(nx, ny);
+          ctx.rotate(side * (0.48 + lf * 0.32) + leafSway);
+          ctx.beginPath();
+          ctx.moveTo(0, 0);
+          ctx.quadraticCurveTo(side * 16, -6, side * 34, 2);
+          ctx.quadraticCurveTo(side * 16, 6, 0, 0);
+          ctx.fill();
+          ctx.restore();
+        }
+      }
+    });
+
+    if (bambooTex) bambooTex.needsUpdate = true;
+  }
+
   function makeWallTex(hex, aoAlpha) {
     var c = document.createElement('canvas'); c.width = 512; c.height = 512;
     var ctx = c.getContext('2d');
@@ -2086,6 +2384,8 @@
   var renderer, scene, camera, camTarget, waypoints = [];
   var wallMat, partMat, floorMat, trimMat, shojiMat, ceilMat, skyMat, benchGroup, floorMesh, artMeshes = [];
   var moonGroup, archGroup, moonCeil, archCeil, prefaceMat;
+  var hemiLight, ambLight, dirLight1, dirLight2;
+  var duskDecal, nightSpillL, nightSpillR;
   var dustPoints, dustBasePos = [], dustPhases = [];
   var rippleGroup, rippleRing1, rippleRing2, rippleActive = false, rippleAge = 0;
   var yaw = 0, pitch = 0.02, targetYaw = 0, targetPitch = 0.02, isMove = false;
@@ -2126,16 +2426,20 @@
         e.preventDefault(); toast('WebGL 中斷，已自動切換 2D 畫廊'); switchMode('2d');
       });
 
-      scene.add(new THREE.HemisphereLight(0xf3ece0, 0x26201a, 0.55));
-      scene.add(new THREE.AmbientLight(0xf0e8dc, 0.32));
-      var d1 = new THREE.DirectionalLight(0xfff1dc, 0.45); d1.position.set(-6, 12, 8); scene.add(d1);
-      var d2 = new THREE.DirectionalLight(0xc9d2dc, 0.20); d2.position.set(7, 8, -7); scene.add(d2);
+      hemiLight = new THREE.HemisphereLight(0xf5efe4, 0x26201a, 0.56); scene.add(hemiLight);
+      ambLight  = new THREE.AmbientLight(0xf0e8dc, 0.32); scene.add(ambLight);
+      dirLight1 = new THREE.DirectionalLight(0xfff1dc, 0.45); dirLight1.position.set(-6, 12, 8); scene.add(dirLight1);
+      dirLight2 = new THREE.DirectionalLight(0xc9d2dc, 0.20); dirLight2.position.set(7, 8, -7); scene.add(dirLight2);
 
       wallMat  = new THREE.MeshStandardMaterial({ map: makeWallTex(th.wall, th.aoAlpha), roughness: 0.92, metalness: 0.0 });
       partMat  = new THREE.MeshStandardMaterial({ map: makeWallTex(th.partition, th.aoAlpha), roughness: 0.92, metalness: 0.0 });
       floorMat = new THREE.MeshStandardMaterial({ map: makeFloorTex(th.floor, th.arch), roughness: 0.82, metalness: 0.04 });
       trimMat  = new THREE.MeshStandardMaterial({ color: th.trim, roughness: 0.58, metalness: th.arch ? 0.45 : 0.05 });
-      shojiMat = new THREE.MeshBasicMaterial({ color: th.shoji });
+      initBambooCanvas();
+      bambooTex = new THREE.CanvasTexture(bambooCanvas);
+      bambooTex.encoding = THREE.sRGBEncoding;
+      drawBambooFrame(0);
+      shojiMat = new THREE.MeshBasicMaterial({ map: bambooTex });
       ceilMat  = new THREE.MeshStandardMaterial({ color: th.ceil, roughness: 0.95 });
       skyMat   = new THREE.MeshBasicMaterial({ color: th.sky });
       var aoStripMat = new THREE.MeshBasicMaterial({ map: makeAoStripTex(), transparent: true, depthWrite: false });
@@ -2144,20 +2448,40 @@
       floorMesh.rotation.x = -Math.PI / 2; floorMesh.position.set(0, 0, (Z_N + Z_S) / 2);
       scene.add(floorMesh);
 
+      /* ----- 暮色斜影貼片與靜夜暖窗地光 ----- */
+      duskDecal = new THREE.Mesh(
+        new THREE.PlaneGeometry(6.2, 5.2),
+        new THREE.MeshBasicMaterial({ map: makeDuskLatticeShadowTex(), transparent: true, opacity: 0.42, depthWrite: false })
+      );
+      duskDecal.rotation.x = -Math.PI / 2;
+      duskDecal.rotation.z = -0.22;
+      duskDecal.position.set(1.2, 0.004, 5.6);
+      duskDecal.visible = false;
+      scene.add(duskDecal);
+
+      var nightSpillMat = new THREE.MeshBasicMaterial({ map: makeNightSpillTex(), transparent: true, depthWrite: false });
+      nightSpillL = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 3.4), nightSpillMat);
+      nightSpillL.rotation.x = -Math.PI / 2; nightSpillL.position.set(-5.75, 0.004, 4.7); nightSpillL.visible = false;
+      nightSpillR = nightSpillL.clone(); nightSpillR.position.x = 5.75; nightSpillR.visible = false;
+      scene.add(nightSpillL); scene.add(nightSpillR);
+
+      /* ----- 地面點擊雙圈波紋 ----- */
       rippleGroup = new THREE.Group();
-      rippleGroup.rotation.x = -Math.PI / 2;
       rippleGroup.visible = false;
       rippleRing1 = new THREE.Mesh(
-        new THREE.RingGeometry(0.42, 0.46, 48),
-        new THREE.MeshBasicMaterial({ color: 0xdec494, transparent: true, opacity: 0.72, depthWrite: false, side: THREE.DoubleSide })
+        new THREE.RingGeometry(0.19, 0.22, 48),
+        new THREE.MeshBasicMaterial({ color: 0xdec496, transparent: true, opacity: 0.72, depthWrite: false, side: THREE.DoubleSide })
       );
+      rippleRing1.rotation.x = -Math.PI / 2;
       rippleRing2 = new THREE.Mesh(
-        new THREE.RingGeometry(0.28, 0.305, 48),
+        new THREE.RingGeometry(0.10, 0.125, 48),
         new THREE.MeshBasicMaterial({ color: 0xc9ae82, transparent: true, opacity: 0.52, depthWrite: false, side: THREE.DoubleSide })
       );
+      rippleRing2.rotation.x = -Math.PI / 2;
       rippleGroup.add(rippleRing1); rippleGroup.add(rippleRing2);
       scene.add(rippleGroup);
 
+      /* ----- 四面外牆 + 踢腳板 + AO 接觸陰影條 ----- */
       function addOuterWall(len, x, z, ry) {
         var g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = ry;
         var w = new THREE.Mesh(new THREE.PlaneGeometry(len, ROOM_H), wallMat);
@@ -2498,9 +2822,18 @@
           document.getElementById('tour-progress').style.width = tp + '%';
         }
 
+        if (bambooTex && state.bambooOn && !THEMES[state.theme].arch) {
+          var nowMs = performance.now();
+          if (nowMs - lastBambooMs >= 66) {
+            lastBambooMs = nowMs;
+            drawBambooFrame(elapsed);
+          }
+        }
+
         if (state.mapOpen) drawMinimap();
         renderer.render(scene, camera);
       })();
+      applyTimeOfDay(state.timeOfDay, false);
     } catch (err) {
       toast('此裝置不支援 WebGL，已切換 2D 畫廊');
       switchMode('2d');
@@ -2641,30 +2974,95 @@
   function stopTour() { state.touring = false; clearInterval(tourTimer); tourTimer = null; syncTourBtn(); }
 
   /* ==================== 主題切換（免重載，同步重繪南牆序言與自動音景） ==================== */
+  function applyAtmosphere() {
+    var th = THEMES[state.theme];
+    var tod = state.timeOfDay;
+    document.getElementById('tb-tod').textContent = TOD_LABELS[tod] || '晨光';
+    document.querySelectorAll('[data-tod]').forEach(function(b) { b.classList.toggle('active', b.dataset.tod === tod); });
+    document.getElementById('gallery-2d').className = (state.mode === '2d' ? '' : 'hidden') + ' theme-' + state.theme + ' tod-' + tod;
+
+    if (!state.threeReady) return;
+    var bgCol = new THREE.Color(th.bg);
+    var skyHex = th.sky;
+    var dustOp = 0.38;
+    var artTint = [1.0, 0.99, 0.97], artMul = 1.0;
+
+    if (tod === 'day') {
+      hemiLight.color.set(0xf5efe4); hemiLight.groundColor.set(0x26201a); hemiLight.intensity = 0.56;
+      ambLight.color.set(0xf0e8dc); ambLight.intensity = 0.32;
+      dirLight1.color.set(0xfff1dc); dirLight1.intensity = 0.45; dirLight1.position.set(-6, 12, 8);
+      dirLight2.color.set(0xc9d2dc); dirLight2.intensity = 0.20;
+      if (duskDecal) duskDecal.visible = false;
+      if (nightSpillL) nightSpillL.visible = false;
+      if (nightSpillR) nightSpillR.visible = false;
+    } else if (tod === 'dusk') {
+      bgCol.lerp(new THREE.Color('#2a1f1c'), 0.48);
+      skyHex = '#c98c58'; dustOp = 0.58;
+      artTint = [1.0, 0.94, 0.87]; artMul = 0.94;
+      hemiLight.color.set(0xffcfa0); hemiLight.groundColor.set(0x2b1e16); hemiLight.intensity = 0.48;
+      ambLight.color.set(0xe8b88a); ambLight.intensity = 0.26;
+      dirLight1.color.set(0xffae66); dirLight1.intensity = 0.62; dirLight1.position.set(-10, 5.2, 7.5);
+      dirLight2.color.set(0x7b89a6); dirLight2.intensity = 0.22;
+      if (duskDecal) duskDecal.visible = !th.arch;
+      if (nightSpillL) nightSpillL.visible = false;
+      if (nightSpillR) nightSpillR.visible = false;
+    } else {
+      bgCol.lerp(new THREE.Color('#111317'), 0.62);
+      skyHex = '#3d4a5e'; dustOp = 0.65;
+      artTint = [0.96, 0.95, 0.92]; artMul = 0.90;
+      hemiLight.color.set(0x9aaec9); hemiLight.groundColor.set(0x121316); hemiLight.intensity = 0.30;
+      ambLight.color.set(0x7a889e); ambLight.intensity = 0.20;
+      dirLight1.color.set(0xb9cce8); dirLight1.intensity = 0.24; dirLight1.position.set(-6, 12, 8);
+      dirLight2.color.set(0x8090ad); dirLight2.intensity = 0.14;
+      if (duskDecal) duskDecal.visible = false;
+      if (nightSpillL) nightSpillL.visible = !th.arch;
+      if (nightSpillR) nightSpillR.visible = !th.arch;
+    }
+
+    scene.background.copy(bgCol);
+    scene.fog.color.copy(bgCol);
+    skyMat.color.set(skyHex);
+    if (dustPoints) dustPoints.material.opacity = dustOp;
+    frontMats.forEach(function(m) {
+      if (m && window.THREE) {
+        var b = state.globalBr * artMul;
+        m.color.setRGB(b * artTint[0], b * artTint[1], b * artTint[2]);
+      }
+    });
+    drawBambooFrame(performance.now() * 0.001);
+  }
+
+  function applyTimeOfDay(tod, showMsg) {
+    if (!TOD_LABELS[tod]) return;
+    state.timeOfDay = tod;
+    persistPrefs();
+    applyAtmosphere();
+    if (showMsg) toast('已切換光影氛圍：' + TOD_LABELS[tod]);
+  }
+
   function applyTheme(key) {
     var th = THEMES[key]; if (!th) return;
     state.theme = key;
     document.querySelectorAll('[data-theme]').forEach(function(b) { b.classList.toggle('active', b.dataset.theme === key); });
-    document.getElementById('gallery-2d').className = (state.mode === '2d' ? '' : 'hidden') + ' theme-' + key;
     if (state.soundMode === 'auto') {
       var target = getHallProfile(state.theme, state.currentHall);
       crossfadeToProfile(target, 1.4);
     } else {
       updateSoundUI();
     }
-    if (!state.threeReady) return;
-    scene.background.set(th.bg); scene.fog.color.set(th.fog);
+    if (!state.threeReady) { applyAtmosphere(); return; }
     wallMat.map = makeWallTex(th.wall, th.aoAlpha); wallMat.needsUpdate = true;
     partMat.map = makeWallTex(th.partition, th.aoAlpha); partMat.needsUpdate = true;
     floorMat.map = makeFloorTex(th.floor, th.arch); floorMat.needsUpdate = true;
     trimMat.color.set(th.trim); trimMat.metalness = th.arch ? 0.45 : 0.05;
-    shojiMat.color.set(th.shoji); ceilMat.color.set(th.ceil); skyMat.color.set(th.sky);
+    ceilMat.color.set(th.ceil);
     moonGroup.visible = !th.arch; moonCeil.visible = !th.arch;
     archGroup.visible = th.arch; archCeil.visible = th.arch;
     if (prefaceMat) {
       var oldP = prefaceMat.map; prefaceMat.map = makePrefaceTex(th); prefaceMat.needsUpdate = true;
       if (oldP && oldP.dispose) oldP.dispose();
     }
+    applyAtmosphere();
     if (state.mapOpen) drawMinimap();
   }
 
@@ -2761,9 +3159,7 @@
     var v = Number(this.value); state.globalBr = v / 100;
     document.getElementById('v-global-br').textContent = v + '%';
     persistPrefs();
-    frontMats.forEach(function(m) {
-      if (m && window.THREE) m.color.setRGB(state.globalBr, state.globalBr * 0.99, state.globalBr * 0.97);
-    });
+    applyAtmosphere();
   });
 
   document.getElementById('inp-file').onchange = function(e) {
@@ -3129,41 +3525,427 @@
   document.getElementById('btn-enter-2d').addEventListener('click', function() { window.__enterGallery('2d'); });
   document.querySelectorAll('[data-theme]').forEach(function(b) { b.onclick = function() { applyTheme(this.dataset.theme); }; });
 
-  // 音景按鈕與浮動面板
+  // 晝／暮／夜光影與竹影控制
+  document.getElementById('tb-tod').onclick = function() {
+    var order = ['day', 'dusk', 'night'];
+    var next = order[(order.indexOf(state.timeOfDay) + 1) % order.length];
+    applyTimeOfDay(next, true);
+  };
+  document.querySelectorAll('[data-tod]').forEach(function(b) {
+    b.onclick = function() { applyTimeOfDay(this.dataset.tod, true); };
+  });
+  document.getElementById('tog-bamboo').onclick = function() {
+    state.bambooOn = !state.bambooOn;
+    this.textContent = state.bambooOn ? '微風竹影：開' : '微風竹影：關';
+    this.classList.toggle('active', state.bambooOn);
+    persistPrefs();
+    drawBambooFrame(performance.now() * 0.001);
+  };
+
+  // 靜心選單浮動面板
+  document.getElementById('bb-zen').onclick = function(e) {
+    e.stopPropagation();
+    state.zenPopoverOpen = !state.zenPopoverOpen;
+    document.getElementById('zen-popover').classList.toggle('hidden', !state.zenPopoverOpen);
+    var zpCnt = document.getElementById('zp-stamp-count');
+    if (zpCnt) zpCnt.textContent = getStampCount() + '/13';
+  };
+  document.addEventListener('click', function(e) {
+    if (!state.zenPopoverOpen) return;
+    var zp = document.getElementById('zen-popover'), zb = document.getElementById('bb-zen');
+    if (!zp.contains(e.target) && !zb.contains(e.target)) {
+      state.zenPopoverOpen = false; zp.classList.add('hidden');
+    }
+  });
+  document.getElementById('zp-cal').onclick = function() {
+    state.zenPopoverOpen = false; document.getElementById('zen-popover').classList.add('hidden');
+    openCalligraphy();
+  };
+  document.getElementById('zp-med').onclick = function() {
+    state.zenPopoverOpen = false; document.getElementById('zen-popover').classList.add('hidden');
+    openMeditate();
+  };
+  document.getElementById('zp-stamp').onclick = function() {
+    state.zenPopoverOpen = false; document.getElementById('zen-popover').classList.add('hidden');
+    openCompleteModal();
+  };
+  document.getElementById('ic-meditate').onclick = function() { openMeditate(); };
+
+  /* ==================== 宣紙「靜心臨摹」畫板 ==================== */
+  var calState = {
+    grid: true, guide: true, ink: '#1c1a17', size: 'mid', seal: '',
+    drawing: false, lastX: 0, lastY: 0, lastT: 0, lastW: 8,
+    undoStack: [], exportUrl: '', textIdx: 0
+  };
+  var calInkCanvas = document.createElement('canvas'); calInkCanvas.width = 840; calInkCanvas.height = 840;
+  var calInkCtx = calInkCanvas.getContext('2d');
+  var calSel = document.getElementById('cal-select');
+  ARTWORKS.forEach(function(a, i) {
+    var opt = document.createElement('option'); opt.value = i; opt.textContent = pad2(a.id) + '｜' + a.title;
+    calSel.appendChild(opt);
+  });
+
+  function getBrushBase() { return calState.size === 'thin' ? 10 : (calState.size === 'thick' ? 28 : 18); }
+
+  function drawXuanPaper(ctx, S) {
+    var g = ctx.createRadialGradient(S * 0.5, S * 0.5, S * 0.16, S * 0.5, S * 0.5, S * 0.72);
+    g.addColorStop(0, '#f4ecdc'); g.addColorStop(1, '#e3d5bc');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, S, S);
+    for (var i = 0; i < 160; i++) {
+      var fx = (i * 197) % S, fy = (i * 131) % S;
+      ctx.fillStyle = (i % 2 === 0) ? 'rgba(130, 108, 76, 0.04)' : 'rgba(255, 252, 244, 0.07)';
+      ctx.fillRect(fx, fy, 12 + (i % 18), 1.5);
+    }
+  }
+  function drawMiGrid(ctx, S) {
+    var pad = S * 0.08, box = S - pad * 2;
+    ctx.save();
+    ctx.strokeStyle = 'rgba(148, 72, 60, 0.24)';
+    ctx.lineWidth = 2; ctx.strokeRect(pad, pad, box, box);
+    ctx.setLineDash([10, 10]); ctx.lineWidth = 1.4;
+    ctx.beginPath();
+    ctx.moveTo(S / 2, pad); ctx.lineTo(S / 2, S - pad);
+    ctx.moveTo(pad, S / 2); ctx.lineTo(S - pad, S / 2);
+    ctx.moveTo(pad, pad); ctx.lineTo(S - pad, S - pad);
+    ctx.moveTo(S - pad, pad); ctx.lineTo(pad, S - pad);
+    ctx.stroke(); ctx.restore();
+  }
+  function drawGuideText(ctx, S, text) {
+    ctx.save();
+    ctx.fillStyle = 'rgba(72, 58, 44, 0.13)';
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    var chars = text.split('');
+    if (chars.length <= 2) {
+      ctx.font = '500 ' + Math.round(S * 0.34) + 'px "Noto Serif TC", "Songti TC", serif';
+      if (chars.length === 1) ctx.fillText(chars[0], S / 2, S / 2);
+      else { ctx.fillText(chars[0], S / 2, S * 0.32); ctx.fillText(chars[1], S / 2, S * 0.68); }
+    } else {
+      var cols = chars.length > 5 ? 2 : 1;
+      var perCol = Math.ceil(chars.length / cols);
+      var fs = cols === 1 ? Math.round(S * 0.14) : Math.round(S * 0.115);
+      ctx.font = '500 ' + fs + 'px "Noto Serif TC", "Songti TC", serif';
+      chars.forEach(function(ch, idx) {
+        var col = Math.floor(idx / perCol), row = idx % perCol;
+        var cx = cols === 1 ? S / 2 : (col === 0 ? S * 0.62 : S * 0.38);
+        var step = fs * 1.24;
+        var sy = S / 2 - ((Math.min(perCol, chars.length - col * perCol) - 1) * step) / 2;
+        ctx.fillText(ch, cx, sy + row * step);
+      });
+    }
+    ctx.restore();
+  }
+  function drawVisitorSeal(ctx, S, label) {
+    if (!label) return;
+    var sz = S * 0.088, x = S * 0.11, y = S * 0.80;
+    ctx.save();
+    ctx.fillStyle = '#9e3e33'; ctx.fillRect(x, y, sz, sz);
+    ctx.strokeStyle = 'rgba(246, 232, 210, 0.72)'; ctx.lineWidth = 2; ctx.strokeRect(x + 3, y + 3, sz - 6, sz - 6);
+    ctx.fillStyle = '#f8f0e4'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.font = '500 ' + Math.round(sz * 0.36) + 'px "Noto Serif TC", serif';
+    if (label.length === 2) {
+      ctx.fillText(label[0], x + sz / 2, y + sz * 0.33);
+      ctx.fillText(label[1], x + sz / 2, y + sz * 0.69);
+    } else {
+      ctx.fillText(label, x + sz / 2, y + sz / 2);
+    }
+    ctx.restore();
+  }
+  function compositeCalCanvas() {
+    var cv = document.getElementById('cal-canvas'), ctx = cv.getContext('2d'), S = cv.width;
+    drawXuanPaper(ctx, S);
+    if (calState.grid) drawMiGrid(ctx, S);
+    if (calState.guide) drawGuideText(ctx, S, ARTWORKS[calState.textIdx].title);
+    ctx.drawImage(calInkCanvas, 0, 0);
+    drawVisitorSeal(ctx, S, calState.seal);
+  }
+  function pushCalUndo() {
+    if (calState.undoStack.length >= 20) calState.undoStack.shift();
+    calState.undoStack.push(calInkCtx.getImageData(0, 0, 840, 840));
+  }
+  function getCalPt(e) {
+    var cv = document.getElementById('cal-canvas'), r = cv.getBoundingClientRect();
+    return [((e.clientX - r.left) / r.width) * cv.width, ((e.clientY - r.top) / r.height) * cv.height];
+  }
+  var calCv = document.getElementById('cal-canvas');
+  calCv.addEventListener('pointerdown', function(e) {
+    e.preventDefault(); e.stopPropagation();
+    pushCalUndo();
+    calCv.setPointerCapture && calCv.setPointerCapture(e.pointerId);
+    var p = getCalPt(e);
+    calState.drawing = true; calState.lastX = p[0]; calState.lastY = p[1];
+    calState.lastT = performance.now(); calState.lastW = getBrushBase();
+    calInkCtx.fillStyle = calState.ink;
+    calInkCtx.beginPath(); calInkCtx.arc(p[0], p[1], calState.lastW * 0.52, 0, Math.PI * 2); calInkCtx.fill();
+    compositeCalCanvas();
+  });
+  calCv.addEventListener('pointermove', function(e) {
+    if (!calState.drawing) return;
+    e.preventDefault(); e.stopPropagation();
+    var p = getCalPt(e), now = performance.now();
+    var dx = p[0] - calState.lastX, dy = p[1] - calState.lastY;
+    var dist = Math.hypot(dx, dy);
+    var dt = Math.max(8, now - calState.lastT);
+    var vel = dist / dt;
+    var base = getBrushBase();
+    var targetW = Math.max(base * 0.34, Math.min(base * 1.28, base * (1.28 - vel * 0.42)));
+    var steps = Math.max(1, Math.ceil(dist / 2.2));
+    calInkCtx.fillStyle = calState.ink;
+    for (var s = 1; s <= steps; s++) {
+      var f = s / steps;
+      var ix = calState.lastX + dx * f, iy = calState.lastY + dy * f;
+      var rw = (calState.lastW + (targetW - calState.lastW) * f) * 0.5;
+      calInkCtx.globalAlpha = 0.86;
+      calInkCtx.beginPath(); calInkCtx.arc(ix, iy, rw, 0, Math.PI * 2); calInkCtx.fill();
+      calInkCtx.globalAlpha = 0.14;
+      calInkCtx.beginPath(); calInkCtx.arc(ix, iy, rw * 1.16, 0, Math.PI * 2); calInkCtx.fill();
+    }
+    calInkCtx.globalAlpha = 1.0;
+    calState.lastX = p[0]; calState.lastY = p[1]; calState.lastT = now; calState.lastW = targetW;
+    compositeCalCanvas();
+  });
+  function endCalStroke(e) {
+    if (!calState.drawing) return;
+    calState.drawing = false;
+    try { e && calCv.releasePointerCapture && calCv.releasePointerCapture(e.pointerId); } catch (err) {}
+  }
+  calCv.addEventListener('pointerup', endCalStroke);
+  calCv.addEventListener('pointercancel', endCalStroke);
+
+  function openCalligraphy() {
+    calState.textIdx = state.cur; calSel.value = state.cur;
+    document.getElementById('cal-draw-view').classList.remove('hidden');
+    document.getElementById('cal-export-view').classList.add('hidden');
+    document.getElementById('calligraphy-modal').classList.remove('hidden');
+    compositeCalCanvas();
+  }
+  calSel.onchange = function() { calState.textIdx = Number(this.value); compositeCalCanvas(); };
+  document.getElementById('cal-tog-grid').onclick = function() {
+    calState.grid = !calState.grid; this.textContent = calState.grid ? '格線：開' : '格線：關';
+    this.classList.toggle('solid', calState.grid); compositeCalCanvas();
+  };
+  document.getElementById('cal-tog-guide').onclick = function() {
+    calState.guide = !calState.guide; this.textContent = calState.guide ? '範字：開' : '範字：關';
+    this.classList.toggle('solid', calState.guide); compositeCalCanvas();
+  };
+  document.querySelectorAll('.ink-swatch').forEach(function(b) {
+    b.onclick = function() {
+      calState.ink = this.dataset.ink;
+      document.querySelectorAll('.ink-swatch').forEach(function(x) { x.classList.toggle('active', x.dataset.ink === calState.ink); });
+    };
+  });
+  document.querySelectorAll('[data-bsize]').forEach(function(b) {
+    b.onclick = function() {
+      calState.size = this.dataset.bsize;
+      document.querySelectorAll('[data-bsize]').forEach(function(x) { x.classList.toggle('solid', x.dataset.bsize === calState.size); });
+    };
+  });
+  document.querySelectorAll('[data-seal]').forEach(function(b) {
+    b.onclick = function() {
+      calState.seal = this.dataset.seal;
+      document.querySelectorAll('[data-seal]').forEach(function(x) { x.classList.toggle('solid', x.dataset.seal === calState.seal); });
+      compositeCalCanvas();
+    };
+  });
+  document.getElementById('cal-undo').onclick = function() {
+    if (!calState.undoStack.length) return;
+    calInkCtx.putImageData(calState.undoStack.pop(), 0, 0);
+    compositeCalCanvas();
+  };
+  document.getElementById('cal-clear').onclick = function() {
+    pushCalUndo(); calInkCtx.clearRect(0, 0, 840, 840); compositeCalCanvas();
+  };
+  document.getElementById('cal-export').onclick = function() {
+    var ex = document.createElement('canvas'); ex.width = 1080; ex.height = 1080;
+    var ctx = ex.getContext('2d');
+    ctx.fillStyle = '#231f1b'; ctx.fillRect(0, 0, 1080, 1080);
+    ctx.strokeStyle = 'rgba(201,174,130,0.42)'; ctx.lineWidth = 2; ctx.strokeRect(32, 32, 1016, 1016);
+    var pSize = 800, px = (1080 - pSize) / 2, py = 92;
+    var tmp = document.createElement('canvas'); tmp.width = 840; tmp.height = 840;
+    var tctx = tmp.getContext('2d');
+    drawXuanPaper(tctx, 840);
+    if (calState.grid) drawMiGrid(tctx, 840);
+    tctx.drawImage(calInkCanvas, 0, 0);
+    drawVisitorSeal(tctx, 840, calState.seal);
+    ctx.save(); ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 10;
+    ctx.drawImage(tmp, px, py, pSize, pSize); ctx.restore();
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#c9ae82'; ctx.font = '400 26px "Noto Serif TC", serif';
+    ctx.fillText('取自《金剛經》・臨摹自「如是・無住」線上展', 540, 946);
+    ctx.fillStyle = '#dfd5c6'; ctx.font = '300 22px "Noto Serif TC", serif';
+    ctx.fillText('原作意象：林貞佑  ｜  imimdesignstudio.com/Art-YoYo/', 540, 992);
+    calState.exportUrl = ex.toDataURL('image/png');
+    document.getElementById('cal-export-img').src = calState.exportUrl;
+    document.getElementById('cal-draw-view').classList.add('hidden');
+    document.getElementById('cal-export-view').classList.remove('hidden');
+    downloadDataUrl(calState.exportUrl, '如是無住_靜心臨摹_' + ARTWORKS[calState.textIdx].title + '.png');
+  };
+  document.getElementById('cal-dl').onclick = function() {
+    if (calState.exportUrl) downloadDataUrl(calState.exportUrl, '如是無住_靜心臨摹_' + ARTWORKS[calState.textIdx].title + '.png');
+  };
+  document.getElementById('cal-back').onclick = function() {
+    document.getElementById('cal-export-view').classList.add('hidden');
+    document.getElementById('cal-draw-view').classList.remove('hidden');
+  };
+  document.getElementById('cal-close').onclick = function() { document.getElementById('calligraphy-modal').classList.add('hidden'); };
+  document.getElementById('cal-close-2').onclick = function() { document.getElementById('calligraphy-modal').classList.add('hidden'); };
+
+  /* ==================== 一分鐘無字觀照模式 ==================== */
+  var medState = {
+    open: false, dur: 60, showCue: true, useBowl: true,
+    startMs: 0, rafId: null, dimTimer: null, finished: false
+  };
+  function strikeMedBowl() {
+    if (!medState.useBowl) return;
+    if (!ensureAudio()) return;
+    try {
+      var t = audioCtx.currentTime;
+      var f = 174.6;
+      [1, 2.756, 5.404].forEach(function(r, idx) {
+        var osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+        osc.type = 'sine'; osc.frequency.setValueAtTime(f * r, t);
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.exponentialRampToValueAtTime([0.22, 0.08, 0.025][idx], t + 0.05);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + [6.0, 3.8, 2.2][idx]);
+        osc.connect(g); g.connect(masterGain);
+        osc.start(t); osc.stop(t + 6.2);
+      });
+    } catch (e) {}
+  }
+  function wakeMedUI() {
+    document.getElementById('med-controls').classList.remove('med-dim');
+    document.getElementById('med-close').classList.remove('med-dim');
+    clearTimeout(medState.dimTimer);
+    if (medState.open && !medState.finished) {
+      medState.dimTimer = setTimeout(function() {
+        document.getElementById('med-controls').classList.add('med-dim');
+        document.getElementById('med-close').classList.add('med-dim');
+      }, 4000);
+    }
+  }
+  function runMedLoop() {
+    if (!medState.open) return;
+    var elap = (performance.now() - medState.startMs) / 1000;
+    var phase = (elap % 8.0) / 8.0; // 0..0.5 吸氣, 0.5..1 吐氣
+    var breath = 0.5 - 0.5 * Math.cos(phase * Math.PI * 2);
+    var sc = 0.975 + breath * 0.055;
+    document.getElementById('med-art-wrap').style.transform = 'scale(' + sc.toFixed(4) + ')';
+    document.getElementById('med-halo').style.transform = 'scale(' + (0.94 + breath * 0.14).toFixed(4) + ')';
+    document.getElementById('med-halo').style.opacity = (0.55 + breath * 0.45).toFixed(3);
+    document.getElementById('med-cue').textContent = medState.showCue ? (phase < 0.5 ? '吸氣…' : '吐氣…') : '';
+
+    var ring = document.getElementById('med-progress-circle');
+    if (medState.dur > 0 && !medState.finished) {
+      var rem = Math.max(0, medState.dur - elap);
+      var m = Math.floor(rem / 60), s = Math.ceil(rem % 60);
+      if (s === 60) { m++; s = 0; }
+      document.getElementById('med-time').textContent = pad2(m) + ':' + pad2(s);
+      ring.setAttribute('stroke-dashoffset', ((elap / medState.dur) * 640.88).toFixed(2));
+      if (rem <= 0) {
+        medState.finished = true;
+        strikeMedBowl();
+        collectStamp(state.cur);
+        document.getElementById('med-done').classList.remove('hidden');
+        document.getElementById('med-cue').textContent = '';
+        wakeMedUI();
+      }
+    } else if (medState.dur === 0) {
+      var fm = Math.floor(elap / 60), fs = Math.floor(elap % 60);
+      document.getElementById('med-time').textContent = pad2(fm) + ':' + pad2(fs);
+      ring.setAttribute('stroke-dashoffset', '0');
+    }
+    medState.rafId = requestAnimationFrame(runMedLoop);
+  }
+  function startMeditateSession() {
+    medState.startMs = performance.now();
+    medState.finished = false;
+    document.getElementById('med-done').classList.add('hidden');
+    strikeMedBowl();
+    wakeMedUI();
+    if (medState.rafId) cancelAnimationFrame(medState.rafId);
+    medState.rafId = requestAnimationFrame(runMedLoop);
+  }
+  function openMeditate() {
+    var a = ARTWORKS[state.cur];
+    var wrap = document.getElementById('med-art-wrap');
+    wrap.className = 'med-art-wrap' + (a.shape === 'circle' ? ' circle' : '');
+    document.getElementById('med-img').src = dataUrls[state.cur];
+    document.getElementById('med-title').textContent = pad2(a.id) + '｜' + a.title;
+    document.getElementById('meditate-overlay').classList.remove('hidden');
+    medState.open = true;
+    startMeditateSession();
+  }
+  function closeMeditate() {
+    medState.open = false;
+    if (medState.rafId) { cancelAnimationFrame(medState.rafId); medState.rafId = null; }
+    clearTimeout(medState.dimTimer);
+    document.getElementById('meditate-overlay').classList.add('hidden');
+  }
+  document.getElementById('med-close').onclick = closeMeditate;
+  document.getElementById('med-exit-done').onclick = closeMeditate;
+  document.getElementById('med-restart').onclick = startMeditateSession;
+  document.getElementById('meditate-overlay').addEventListener('pointerdown', wakeMedUI);
+  document.querySelectorAll('[data-mdur]').forEach(function(b) {
+    b.onclick = function() {
+      medState.dur = Number(this.dataset.mdur);
+      document.querySelectorAll('[data-mdur]').forEach(function(x) { x.classList.toggle('solid', Number(x.dataset.mdur) === medState.dur); });
+      startMeditateSession();
+    };
+  });
+  document.getElementById('med-tog-cue').onclick = function() {
+    medState.showCue = !medState.showCue;
+    this.textContent = medState.showCue ? '呼吸引導' : '無字純觀';
+    this.classList.toggle('solid', medState.showCue);
+  };
+  document.getElementById('med-tog-bowl').onclick = function() {
+    medState.useBowl = !medState.useBowl;
+    this.textContent = medState.useBowl ? '頌缽引導：開' : '頌缽引導：關';
+    this.classList.toggle('solid', medState.useBowl);
+  };
+  window.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+      if (medState.open) closeMeditate();
+      document.getElementById('calligraphy-modal').classList.add('hidden');
+      document.getElementById('zen-popover').classList.add('hidden');
+      state.zenPopoverOpen = false;
+    }
+  });
+
+  /* ==================== 音景 Popover 與音量控制 ==================== */
   document.getElementById('tb-sound').onclick = function(e) {
     e.stopPropagation();
-    if (state.soundMode === 'mute' && !state.soundPopoverOpen) {
+    if (state.soundMode === 'mute') {
       setSoundMode('auto');
+      state.soundPopoverOpen = true;
+    } else {
+      state.soundPopoverOpen = !state.soundPopoverOpen;
     }
-    state.soundPopoverOpen = !state.soundPopoverOpen;
     document.getElementById('sound-popover').classList.toggle('hidden', !state.soundPopoverOpen);
   };
   document.getElementById('sp-close').onclick = function() {
     state.soundPopoverOpen = false;
     document.getElementById('sound-popover').classList.add('hidden');
   };
+  document.addEventListener('click', function(e) {
+    if (!state.soundPopoverOpen) return;
+    var sp = document.getElementById('sound-popover'), sb = document.getElementById('tb-sound');
+    if (!sp.contains(e.target) && !sb.contains(e.target)) {
+      state.soundPopoverOpen = false; sp.classList.add('hidden');
+    }
+  });
   document.querySelectorAll('[data-sound]').forEach(function(b) {
     b.onclick = function() { setSoundMode(this.dataset.sound); };
   });
-  function onVolInput(val) {
-    state.soundVol = Number(val) / 100;
-    persistPrefs();
+  function onVolInput() {
+    var v = Number(this.value);
+    state.soundVol = Math.max(0, Math.min(1, v / 100));
     if (masterGain && audioCtx) {
-      try { masterGain.gain.setTargetAtTime(state.soundVol, audioCtx.currentTime, 0.06); } catch (e) { masterGain.gain.value = state.soundVol; }
+      try { masterGain.gain.setTargetAtTime(state.soundVol, audioCtx.currentTime, 0.04); } catch (e) {}
     }
+    persistPrefs();
     updateSoundUI();
   }
-  document.getElementById('r-vol').addEventListener('input', function() { onVolInput(this.value); });
-  document.getElementById('sp-r-vol').addEventListener('input', function() { onVolInput(this.value); });
-
-  document.addEventListener('click', function(e) {
-    if (!state.soundPopoverOpen) return;
-    var pop = document.getElementById('sound-popover');
-    var btn = document.getElementById('tb-sound');
-    if (!pop.contains(e.target) && !btn.contains(e.target)) {
-      state.soundPopoverOpen = false; pop.classList.add('hidden');
-    }
-  });
+  document.getElementById('r-vol').addEventListener('input', onVolInput);
+  document.getElementById('sp-r-vol').addEventListener('input', onVolInput);
 
   document.getElementById('tb-settings').onclick = function() { document.getElementById('drawer').classList.add('open'); };
   document.getElementById('bb-list').onclick = function() { document.getElementById('drawer').classList.add('open'); };
