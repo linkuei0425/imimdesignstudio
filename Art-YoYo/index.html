@@ -2166,10 +2166,6 @@
     ctx.fillStyle = grad;
     ctx.fillRect(0, 0, w, h);
 
-    // 細微宣紙和紙橫紋
-    ctx.fillStyle = 'rgba(255, 248, 232, 0.05)';
-    for (var y = 0; y < h; y += 14) { ctx.fillRect(0, y, w, 1); }
-
     if (!state.bambooOn) {
       if (bambooTex) bambooTex.needsUpdate = true;
       return;
@@ -2531,14 +2527,16 @@
         var pan = new THREE.Mesh(new THREE.PlaneGeometry(2.35, 3.45), shojiMat);
         pan.position.set(wx, 2.38, PART_Z + PART_T / 2 + 0.008); moonGroup.add(pan);
         var panB = pan.clone(); panB.rotation.y = Math.PI; panB.position.z = PART_Z - PART_T / 2 - 0.008; moonGroup.add(panB);
-        for (var s = -4; s <= 4; s++) {
-          var vBar = new THREE.Mesh(new THREE.BoxGeometry(0.032, 3.45, PART_T + 0.045), trimMat);
-          vBar.position.set(wx + s * 0.29, 2.38, PART_Z); moonGroup.add(vBar);
-        }
-        for (var h = 0; h <= 4; h++) {
-          var hBar = new THREE.Mesh(new THREE.BoxGeometry(2.40, 0.036, PART_T + 0.045), trimMat);
-          hBar.position.set(wx, 0.655 + h * 0.86, PART_Z); moonGroup.add(hBar);
-        }
+        // 僅保留齊邊外框，移除窗內所有縱橫格柵線條與凸出端頭
+        var ft = 0.045, fd = PART_T + 0.04;
+        var fL = new THREE.Mesh(new THREE.BoxGeometry(ft, 3.45 + ft * 2, fd), trimMat);
+        fL.position.set(wx - 2.35 / 2 - ft / 2, 2.38, PART_Z); moonGroup.add(fL);
+        var fR = fL.clone();
+        fR.position.x = wx + 2.35 / 2 + ft / 2; moonGroup.add(fR);
+        var fT = new THREE.Mesh(new THREE.BoxGeometry(2.35, ft, fd), trimMat);
+        fT.position.set(wx, 2.38 + 3.45 / 2 + ft / 2, PART_Z); moonGroup.add(fT);
+        var fB = fT.clone();
+        fB.position.y = 2.38 - 3.45 / 2 - ft / 2; moonGroup.add(fB);
       });
       var zAo1 = new THREE.Mesh(new THREE.PlaneGeometry(W, 0.62), aoStripMat);
       zAo1.rotation.x = -Math.PI / 2; zAo1.position.set(0, 0.003, PART_Z + PART_T / 2 + 0.31); moonGroup.add(zAo1);
