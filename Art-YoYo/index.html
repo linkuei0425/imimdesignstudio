@@ -532,7 +532,6 @@
   .pv-swatch.active { border-color: var(--gold); transform: scale(1.12); }
   .modal-title { font-family: var(--serif); font-size: clamp(17px, 4.2vw, 22px); text-align: center; margin-top: 12px; color: #f6f0e6; letter-spacing: 0.08em; }
   .modal-sub { font-size: 12px; text-align: center; color: var(--muted); margin-top: 4px; line-height: 1.5; }
-  .modal-artist { font-family: var(--serif); font-size: 11px; text-align: center; color: var(--gold); margin-top: 4px; letter-spacing: 0.14em; }
   .modal-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; }
 
   /* ================= 通用覆蓋彈窗（今日一偈 / 圓滿紀念卡 / 臨摹畫板） ================= */
@@ -563,7 +562,6 @@
   .fc-verse { font-family: var(--serif); font-size: 12.5px; color: var(--gold); margin-top: 8px; line-height: 1.6; }
   .fc-plain { font-size: 12.5px; color: #dfd7ca; margin-top: 10px; line-height: 1.65; }
   .fc-bless { font-family: var(--serif); font-size: 13px; color: #f3dfb6; margin-top: 12px; padding: 9px 12px; border-radius: 8px; background: rgba(201,174,130,0.09); border: 1px solid rgba(201,174,130,0.28); }
-  .fc-artist { font-family: var(--serif); font-size: 11px; color: var(--muted); margin-top: 10px; letter-spacing: 0.12em; }
   .fc-actions { display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; margin-top: 14px; }
   .fc-share-preview { width: 100%; max-width: 280px; height: auto; border-radius: 8px; border: 1px solid rgba(201,174,130,0.34); margin: 0 auto 10px; display: block; }
 
@@ -584,7 +582,7 @@
   <div class="cover-card">
     <h1 class="cover-title">如是・無住</h1>
     <div class="cover-line"></div>
-    <div class="cover-sub">金剛經當代書藝 3D 線上展廳｜林貞佑 創作・13 件典藏</div>
+    <div class="cover-sub">金剛經當代書藝 3D 線上展廳｜13 件典藏</div>
     <div class="cover-actions">
       <button id="btn-enter-3d" class="btn-primary" onclick="window.__enterGallery && window.__enterGallery('3d')">進入 3D 展廳</button>
       <button id="btn-enter-2d" class="btn-ghost" onclick="window.__enterGallery && window.__enterGallery('2d')">2D 畫廊瀏覽</button>
@@ -597,7 +595,7 @@
 <div id="gallery-2d" class="hidden">
   <div class="g2d-header">
     <div class="t">如是・無住</div>
-    <div class="s">金剛經當代書藝 13 件典藏｜創作者：林貞佑</div>
+    <div class="s">金剛經當代書藝 13 件典藏</div>
   </div>
   <div class="grid-2d" id="grid-2d"></div>
 </div>
@@ -712,7 +710,7 @@
         <button id="tog-bamboo" class="chip active">荷塘山水：開</button>
         <button id="tog-fauna" class="chip active">蝶鳥：開</button>
       </div>
-      <div class="diag" style="margin-top:6px">開啟「微雨」音景會同步飄雨；點擊光窗可驚魚生波／驚起遠鳥</div>
+      <div class="diag" style="margin-top:6px">開啟「微雨」音景時窗外與魚池皆會同步落雨；點擊光窗或玻璃地板可生波驚魚／驚起遠鳥</div>
     </div>
 
     <div class="sec">
@@ -750,6 +748,7 @@
       </div>
       <div class="seg" style="margin-bottom:10px">
         <button id="tog-auto-edge" class="chip active">智慧去白邊：開</button>
+        <button id="tog-pond" class="chip active">玻璃魚池：開</button>
         <button id="tog-bench" class="chip active">顯示長椅：開</button>
       </div>
       <div class="tune-row" style="margin-bottom:0">
@@ -868,7 +867,6 @@
 
     <div class="modal-title" id="m-title"></div>
     <div class="modal-sub" id="m-sub"></div>
-    <div class="modal-artist">創作者｜林貞佑</div>
     <div class="modal-foot">
       <button id="m-prev" class="btn-sm">‹ 上一幅</button>
       <button id="m-next" class="btn-sm">下一幅 ›</button>
@@ -891,7 +889,6 @@
       <div class="fc-verse" id="fc-verse"></div>
       <div class="fc-plain" id="fc-plain"></div>
       <div class="fc-bless" id="fc-bless"></div>
-      <div class="fc-artist">創作者｜林貞佑</div>
       <div class="fc-actions">
         <button id="fc-go" class="btn-sm solid">飛往這幅畫</button>
         <button id="fc-gen" class="btn-sm">生成分享圖卡</button>
@@ -916,7 +913,7 @@
   <div class="fortune-card">
     <div class="fc-head">無 住 圓 滿 ｜ 典 藏 紀 念 卡</div>
     <img id="cp-img" class="fc-share-preview" alt="十三枚無住印記圓滿紀念卡">
-    <div class="fc-plain" id="cp-sub">恭喜圓滿拾得十三枚無住印記，感謝與林貞佑共赴一場金剛經靜觀之約。</div>
+    <div class="fc-plain" id="cp-sub">恭喜圓滿拾得十三枚無住印記，感謝共赴一場金剛經靜觀之約。</div>
     <div class="fc-actions">
       <button id="cp-dl" class="btn-sm solid">下載紀念卡 PNG</button>
       <button id="cp-close" class="btn-sm">關閉</button>
@@ -1029,6 +1026,12 @@
   var ROOM_H = 5.2;
   var PART_Z = 2.78, PART_T = 0.56; // 隔間牆佔 Z: +2.50 .. +3.06
   var BOARD_THICK = 0.022; // 2.2cm 美術館薄型背板
+  // 玻璃魚池地板尺寸（貫穿前廳、月洞門／拱門開口中央至內廳，與門框兩側保留充足淨寬）
+  var POND_W = 2.08, POND_HALF_W = 1.04;
+  var POND_ZN = -4.2, POND_ZS = 6.9;
+  var POND_LEN = POND_ZS - POND_ZN; // 11.1m
+  var POND_Z = (POND_ZN + POND_ZS) / 2; // 1.35m
+  var POND_DEPTH = 0.42;
 
   /* ==================== 3 款深邃礦物主題色盤（嚴格保留） ==================== */
   var THEMES = {
@@ -1057,7 +1060,7 @@
     { id: 1,  file: 'IMG_0910.jpeg', title: '一切法無我',       text: '一切法無我 得成於忍 ～金剛經',                                                               zone: '內廳主牆（中）', shape: 'circle', size: 2.05, pos: [0,     2.00, -6.5], rotY: 0,            nx: 0,  nz: 1,  crop: { cx: 0.52,  cy: 0.51,  sizeBy: 'h', s: 0.68 },  edge: '#b7bcc0', base: '#cfd3d6', ink: '#1e2c44', fb: ['一切法無我', '得成於忍'],
       plain: '當我們不再死守「我一定是對的」這份執念，內心便多出寬闊的餘裕，能安然承受世事的變化與不同。',
       bless: '今日願你少一分防備，多一分容納的自在。',
-      medium: '複合媒材・礦物灰泥書藝｜圓形畫布｜創作者 林貞佑\n淡冷銀灰礦物層疊肌理，襯托沉穩靛藍直書，呈現澄靜無礙的空間氣度。',
+      medium: '複合媒材・礦物灰泥書藝｜圓形畫布\n淡冷銀灰礦物層疊肌理，襯托沉穩靛藍直書，呈現澄靜無礙的空間氣度。',
       hotspots: [
         { x: 50, y: 46, title: '主句結構', desc: '中軸直書「一切法無我 得成於忍」，筆勢舒朗穩健，如置身月洞門正中的定心之柱。' },
         { x: 26, y: 66, title: '銀灰底層肌理', desc: '柔和的冷灰礦物層次，隨視角產生細微明暗過渡，象徵萬法不滯於單一相貌。' }
@@ -1066,7 +1069,7 @@
     { id: 2,  file: 'IMG_0919.jpeg', title: '如是',             text: '如是',                                                                                         zone: '內廳主牆（左）', shape: 'square', size: 1.55, pos: [-4.2,  1.95, -6.5], rotY: 0,            nx: 0,  nz: 1,  crop: { x: 0.24,  y: 0.23,  w: 0.52,  h: 0.53 },          edge: '#9b9c96', base: '#b6b7b1', ink: '#1f1e1c', fb: ['如是'], goldDot: true,
       plain: '「就是這樣，原本如此。」放下急於評判與改寫的衝動，單純而溫柔地如實看見當下每一刻。',
       bless: '此刻的你，本自具足，一切皆如是安好。',
-      medium: '複合媒材・礦物灰泥書藝｜方形畫布｜創作者 林貞佑\n質樸水泥灰泥基底配點睛暖金，極簡二字留白深遠，如靜觀一念初生。',
+      medium: '複合媒材・礦物灰泥書藝｜方形畫布\n質樸水泥灰泥基底配點睛暖金，極簡二字留白深遠，如靜觀一念初生。',
       hotspots: [
         { x: 50, y: 24, title: '畫龍點睛之金', desc: '灰泥上方綴以一抹內斂暖金圓點，在沉靜單色調裡點出明覺與微光。' },
         { x: 50, y: 54, title: '厚重沉墨「如是」', desc: '大字穩居畫面中央，起落簡淨俐落，保留大量礦物留白供觀者靜默呼吸。' }
@@ -1075,7 +1078,7 @@
     { id: 3,  file: 'IMG_0918.jpeg', title: '不取於相 如如不動', text: '不取於相 如如不動 ～金剛經',                                                                 zone: '內廳主牆（右）', shape: 'square', size: 1.55, pos: [4.2,   1.95, -6.5], rotY: 0,            nx: 0,  nz: 1,  crop: { x: 0.22,  y: 0.20,  w: 0.58,  h: 0.59 },          edge: '#8d8f8b', base: '#a6a8a3', ink: '#1a1b1d', fb: ['不取於相', '如如不動'],
       plain: '外在的讚譽或風浪只是暫時的表象，不被它們牽著走，內心就能像磐石一樣保持澄明與平靜。',
       bless: '風起雲湧之間，願你心有定錨、安然如如。',
-      medium: '複合媒材・礦物灰泥書藝｜方形畫布｜創作者 林貞佑\n冷潤灰石質地與深濃墨色相融，展現經文「不動」的厚實與莊重。',
+      medium: '複合媒材・礦物灰泥書藝｜方形畫布\n冷潤灰石質地與深濃墨色相融，展現經文「不動」的厚實與莊重。',
       hotspots: [
         { x: 58, y: 44, title: '沉著行筆', desc: '墨色濃重而內斂，線條轉折果斷不滯，呼應「不取於相」的清醒力道。' },
         { x: 30, y: 74, title: '石質刮痕', desc: '灰暗基底隱約可見自然堆疊的灰泥質感，如歷經風雨卻依舊靜默的山岩。' }
@@ -1084,7 +1087,7 @@
     { id: 4,  file: 'IMG_0907.jpeg', title: '降伏其心',         text: '降伏其心 ～金剛經',                                                                           zone: '內廳西牆',       shape: 'square', size: 1.48, pos: [-7.5,  1.92, -4.1], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { x: 0.216, y: 0.186, w: 0.577, h: 0.623 },         edge: '#9d9483', base: '#b4a996', ink: '#1e1b17', fb: ['降伏其心'],
       plain: '真正的力量不是強行壓抑念頭，而是溫柔地看見心裡的躁動與焦慮，陪著它慢慢沉澱下來。',
       bless: '慢下來，深呼吸，讓喧鬧的心輕輕落地。',
-      medium: '複合媒材・礦物灰泥書藝｜方形畫布｜創作者 林貞佑\n剝落層疊的土灰礦物灰泥肌理，搭配沉黑飛白墨韻，如古城牆上歷久彌新的箴言。',
+      medium: '複合媒材・礦物灰泥書藝｜方形畫布\n剝落層疊的土灰礦物灰泥肌理，搭配沉黑飛白墨韻，如古城牆上歷久彌新的箴言。',
       hotspots: [
         { x: 28, y: 34, title: '剝落土灰層疊', desc: '宛如歲月斑駁的牆面層次，裸露出底層溫潤土色與灰泥的對比張力。' },
         { x: 56, y: 50, title: '沉黑飛白筆觸', desc: '「降伏其心」墨跡蒼勁而帶自然飛白，像是在喧囂裡劃開一道安靜的空間。' }
@@ -1093,7 +1096,7 @@
     { id: 5,  file: 'IMG_0916.jpeg', title: '無諍三昧',         text: '無諍三昧 ～金剛經',                                                                           zone: '內廳西牆',       shape: 'square', size: 1.48, pos: [-7.5,  1.92, -1.6], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { x: 0.19,  y: 0.15,  w: 0.63,  h: 0.70 },          edge: '#b3a487', base: '#cdc4b3', ink: '#21354f', fb: ['無諍三昧'], goldFoil: true,
       plain: '停止無謂的比較與爭辯，把力氣收回來照顧自己的清淨，和諧便會自然而然地顯現。',
       bless: '今日不必贏過誰，安然做個溫柔的傾聽者。',
-      medium: '複合媒材・礦物灰泥書藝｜方形畫布｜創作者 林貞佑\n淺暖礦物底上點綴金箔斑駁肌理，配以深藍書寫，流露典雅從容的和氣。',
+      medium: '複合媒材・礦物灰泥書藝｜方形畫布\n淺暖礦物底上點綴金箔斑駁肌理，配以深藍書寫，流露典雅從容的和氣。',
       hotspots: [
         { x: 34, y: 30, title: '金箔斑駁肌理', desc: '細碎而不張揚的金箔錯落其中，在低照度光線下呈現溫潤而不刺眼的古樸光澤。' },
         { x: 52, y: 54, title: '靛藍靜氣書藝', desc: '深藍色字跡落於暖金灰底上，冷暖相濟，傳遞「無諍」的安定與寬和。' }
@@ -1102,7 +1105,7 @@
     { id: 6,  file: 'IMG_0913.jpeg', title: '諸菩薩摩訶薩',     text: '諸菩薩摩訶薩 應如是生清淨心 不應住色生心 不應住聲香味觸法生心 應無所住而生其心 ～金剛經', zone: '內廳西牆',       shape: 'square', size: 1.48, pos: [-7.5,  1.92,  0.9], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { x: 0.19,  y: 0.14,  w: 0.65,  h: 0.65 },          edge: '#9eab98', base: '#b7c2b2', ink: '#1f261f', fb: ['諸菩薩摩訶薩', '應如是生清淨心'],
       plain: '感官不斷接收外面的聲音與畫面，若能欣賞卻不黏著，就能在日常喧鬧裡保有清淨的初心。',
       bless: '經歷一切風景，同時保有最初的澄澈。',
-      medium: '複合媒材・礦物灰泥書藝｜方形畫布｜創作者 林貞佑\n柔和苔灰青綠底色，多行細密直書如微風拂過竹林，展現清淨生機。',
+      medium: '複合媒材・礦物灰泥書藝｜方形畫布\n柔和苔灰青綠底色，多行細密直書如微風拂過竹林，展現清淨生機。',
       hotspots: [
         { x: 48, y: 44, title: '多行章法韻律', desc: '長句經文以疏密有致的直行排開，讓視線順著字間呼吸起伏，如同輕聲誦讀。' },
         { x: 74, y: 70, title: '苔青礦物微粒', desc: '柔和的青灰底色帶有自然沉澱的植物感，舒緩而富有生機。' }
@@ -1111,7 +1114,7 @@
     { id: 7,  file: 'IMG_0914.jpeg', title: '若菩薩不住相布施', text: '若菩薩不住相布施 其福德不可思量 ～金剛經',                                                   zone: '內廳東牆',       shape: 'square', size: 1.48, pos: [7.5,   1.92, -4.1], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { x: 0.29,  y: 0.22,  w: 0.41,  h: 0.51 },          edge: '#8ca098', base: '#d0d2c9', ink: '#1f303a', fb: ['不住相布施', '福德不可思量'],
       plain: '真誠的善意一旦不求回報、不記功勞，那份溫暖就能無限延展，比計算得失更加豐盛。',
       bless: '送出一份不求回音的善意，讓心變得更寬。',
-      medium: '複合媒材・礦物灰泥書藝｜方形畫布｜創作者 林貞佑\n清雅霧灰青白基底，字跡收放自然，傳達不執著於形式與回報的寬廣。',
+      medium: '複合媒材・礦物灰泥書藝｜方形畫布\n清雅霧灰青白基底，字跡收放自然，傳達不執著於形式與回報的寬廣。',
       hotspots: [
         { x: 48, y: 42, title: '簡淨行氣', desc: '筆畫輕重相間，像無聲流動的清風，體現「不住相」的輕盈無礙。' },
         { x: 72, y: 28, title: '霧青留白', desc: '畫布四周保有柔和的青白空間，襯托內斂的深墨色澤與寧靜氣質。' }
@@ -1120,7 +1123,7 @@
     { id: 8,  file: 'IMG_0915.jpeg', title: '應無所住而生其心', text: '應無所住而生其心 ～金剛經',                                                                   zone: '內廳東牆',       shape: 'square', size: 1.48, pos: [7.5,   1.92, -1.6], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { x: 0,     y: 0,     w: 1.0,   h: 1.0 }, fullBleed: true, edge: '#9ab8cf', base: '#b8cfe0', ink: '#192c46', fb: ['應無所住', '而生其心'],
       plain: '不把過去的遺憾或未來的擔憂緊抓在手，正是那份「不卡住」的空間，讓新的靈感與慈悲自然長出來。',
       bless: '放開緊握的雙手，生命自會贈與新的可能。',
-      medium: '複合媒材・礦物灰泥書藝｜方形滿版畫布｜創作者 林貞佑\n澄明晴空藍灰漸層與深藍筆墨交融，滿版呈現天空般無邊無際的心量。',
+      medium: '複合媒材・礦物灰泥書藝｜方形滿版畫布\n澄明晴空藍灰漸層與深藍筆墨交融，滿版呈現天空般無邊無際的心量。',
       hotspots: [
         { x: 52, y: 48, title: '核心經句', desc: '「應無所住而生其心」是金剛經最動人的眼目，深藍筆勢清澈而有力度。' },
         { x: 24, y: 26, title: '滿版天藍渲染', desc: '全幅無邊界的淡藍灰暈染，讓人彷彿抬頭望向雨後清朗的天空。' }
@@ -1129,7 +1132,7 @@
     { id: 9,  file: 'IMG_0912.jpeg', title: '菩薩於法',         text: '菩薩於法 應無所住行於布施 所謂不住色布施 不住聲香味觸法布施 ～金剛經',                       zone: '內廳東牆',       shape: 'square', size: 1.48, pos: [7.5,   1.92,  0.9], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { x: 0.21,  y: 0.18,  w: 0.55,  h: 0.64 },          edge: '#a5bed0', base: '#bccfdf', ink: '#1d2f42', fb: ['菩薩於法', '不住色布施'],
       plain: '行善與分享不只是給出物質，更是把溫暖與安定的品質，自然地帶入每一次遇見與互動裡。',
       bless: '一個溫柔的微笑與專注的聆聽，就是最好的贈予。',
-      medium: '複合媒材・礦物灰泥書藝｜方形畫布｜創作者 林貞佑\n清透粉藍礦物肌理搭配細緻行草直書，如水波般輕緩展開。',
+      medium: '複合媒材・礦物灰泥書藝｜方形畫布\n清透粉藍礦物肌理搭配細緻行草直書，如水波般輕緩展開。',
       hotspots: [
         { x: 48, y: 42, title: '連貫直書節奏', desc: '筆意流暢不中斷，字與字之間彼此呼應，恰似涓涓流水不留痕跡。' },
         { x: 30, y: 74, title: '柔藍暈色層', desc: '淡雅的藍灰基底與東牆其餘兩幅相互串聯，形成澄淨的冷色視覺走廊。' }
@@ -1138,7 +1141,7 @@
     { id: 10, file: 'IMG_0906.jpeg', title: '一切有為法',       text: '一切有為法 如夢幻泡影 如露亦如電 應作如是觀 ～金剛經',                                       zone: '前廳西牆',       shape: 'circle', size: 1.56, pos: [-7.5,  1.92,  5.0], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { cx: 0.508, cy: 0.540, sizeBy: 'h', s: 0.803 }, edge: '#b3b8be', base: '#c6cbd0', ink: '#1c3149', fb: ['一切有為法', '如夢幻泡影'],
       plain: '世間一切的美好與困境都像露水、晨夢般短暫；正因如此，更值得不執著、卻深深地珍惜當下。',
       bless: '如夢如露的今日，願你輕盈走過、溫柔品味。',
-      medium: '複合媒材・礦物灰泥書藝｜圓形畫布｜創作者 林貞佑\n銀灰橫向刮擦筆觸構築時間痕跡，中央以藍黑四行直書收攝經典四句偈。',
+      medium: '複合媒材・礦物灰泥書藝｜圓形畫布\n銀灰橫向刮擦筆觸構築時間痕跡，中央以藍黑四行直書收攝經典四句偈。',
       hotspots: [
         { x: 50, y: 46, title: '藍黑四行直書', desc: '經典四句偈穩聚圓心，字形清秀內斂，在流動的銀灰底色中顯得格外靜定。' },
         { x: 76, y: 66, title: '銀灰橫向刮擦筆觸', desc: '水平推抹的礦物肌理宛如微風吹過的水面或散開的晨霧，呼應「如夢幻泡影」。' }
@@ -1147,7 +1150,7 @@
     { id: 11, file: 'IMG_0911.jpeg', title: '若心有住 則為非住', text: '若心有住 則為非住 ～金剛經',                                                                 zone: '前廳西牆',       shape: 'circle', size: 1.56, pos: [-7.5,  1.92,  7.8], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { cx: 0.485, cy: 0.47,  sizeBy: 'h', s: 0.56 },  edge: '#b9c3cf', base: '#cfd6df', ink: '#223d5c', fb: ['若心有住', '則為非住'],
       plain: '心若緊緊攀附在某個結果上，反而容易失去真正的安住；只有輕輕放下，才能隨處都自在。',
       bless: '不急著抓住答案，心反而能安穩地停泊。',
-      medium: '複合媒材・礦物灰泥書藝｜圓形畫布｜創作者 林貞佑\n淡冷雲藍灰圓盤，筆意空靈舒朗，呈現「無住」的輕盈圓滿。',
+      medium: '複合媒材・礦物灰泥書藝｜圓形畫布\n淡冷雲藍灰圓盤，筆意空靈舒朗，呈現「無住」的輕盈圓滿。',
       hotspots: [
         { x: 50, y: 44, title: '圓心留白呼應', desc: '圓形畫布放大了四周的留白比例，讓「若心有住 則為非住」宛如懸於晴空。' },
         { x: 28, y: 64, title: '雲霧淡藍灰底', desc: '細膩的藍灰層次自然過渡，視覺上清涼而安定。' }
@@ -1156,7 +1159,7 @@
     { id: 12, file: 'IMG_0908.jpeg', title: '信心清淨 即生實相', text: '信心清淨 即生實相 ～金剛經',                                                                 zone: '前廳東牆',       shape: 'circle', size: 1.56, pos: [7.5,   1.92,  5.0], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { cx: 0.500, cy: 0.488, sizeBy: 'h', s: 0.642 }, edge: '#cfcba3', base: '#dad7b6', ink: '#203c56', fb: ['信心清淨', '即生實相'],
       plain: '當雜念與懷疑慢慢退去，那份純淨而篤定的信任，會帶你看見事物最真實、最清明的模樣。',
       bless: '把心擦亮一分，前方的路就清晰一分。',
-      medium: '複合媒材・礦物灰泥書藝｜圓形畫布｜創作者 林貞佑\n溫潤淡黃青釉暈染如春日晨光，配以靛藍細楷直書，清澈而富有暖意。',
+      medium: '複合媒材・礦物灰泥書藝｜圓形畫布\n溫潤淡黃青釉暈染如春日晨光，配以靛藍細楷直書，清澈而富有暖意。',
       hotspots: [
         { x: 50, y: 46, title: '靛藍細楷', desc: '字跡精緻清瘦、筆畫乾淨，與柔潤的底色形成溫柔對比。' },
         { x: 74, y: 42, title: '淡黃青釉暈染', desc: '柔和的嫩黃與淺青綠自然交融，如同晨光穿過薄霧灑落水面。' }
@@ -1165,7 +1168,7 @@
     { id: 13, file: 'IMG_0909.jpeg', title: '還至本處',         text: '還至本處 ～金剛經',                                                                           zone: '前廳東牆',       shape: 'circle', size: 1.56, pos: [7.5,   1.92,  7.8], rotY: -Math.PI / 2, nx: -1, nz: 0,  crop: { cx: 0.495, cy: 0.462, sizeBy: 'h', s: 0.603 }, edge: '#c4b5ab', base: '#d9cfc7', ink: '#1a314c', fb: ['還至本處'], rimTint: true,
       plain: '走過千山萬水，最終都要回到自己最原本、最安靜的起點；在忙碌過後，記得回來照顧自己。',
       bless: '無論今天走得多遠，隨時都可以安心回到本處。',
-      medium: '複合媒材・礦物灰泥書藝｜圓形畫布｜創作者 林貞佑\n溫白厚塗中心外環藕紫金邊，搭配深藍行草大字，收束整場展覽的回歸意象。',
+      medium: '複合媒材・礦物灰泥書藝｜圓形畫布\n溫白厚塗中心外環藕紫金邊，搭配深藍行草大字，收束整場展覽的回歸意象。',
       hotspots: [
         { x: 48, y: 44, title: '深藍行草', desc: '瀟灑而厚實的深藍筆墨落於溫白厚塗中央，帶著圓滿歸返的從容氣勢。' },
         { x: 50, y: 84, title: '藕紫金邊外環', desc: '外緣柔和的藕紫與金褐筆觸包覆圓盤，宛如暮色輕輕擁抱歸人。' }
@@ -1203,6 +1206,7 @@
     cropMode: 'fit',
     autoEdge: (typeof savedPrefs.autoEdge === 'boolean') ? savedPrefs.autoEdge : true,
     globalTrim: (typeof savedPrefs.globalTrim === 'number') ? savedPrefs.globalTrim : 102,
+    glassPondOn: (typeof savedPrefs.glassPondOn === 'boolean') ? savedPrefs.glassPondOn : true,
     benchOn: true,
     globalBr: (typeof savedPrefs.globalBr === 'number') ? savedPrefs.globalBr : 0.93,
     touring: false,
@@ -1251,7 +1255,8 @@
       soundVol: state.soundVol,
       timeOfDay: state.timeOfDay,
       bambooOn: state.bambooOn,
-      faunaMode: state.faunaMode
+      faunaMode: state.faunaMode,
+      glassPondOn: state.glassPondOn
     });
   }
 
@@ -2197,12 +2202,10 @@
   function onLotusWindowClick(cx, cy) {
     var rx = Math.max(20, Math.min(236, cx));
     var ry = Math.max(264, Math.min(370, cy));
-    // 激起兩圈錯落的大漣漪
     pondBurstRipples.push({ x: rx, y: ry, age: 0, maxR: 54, life: 2.3 });
     pondBurstRipples.push({ x: rx, y: ry, age: -0.22, maxR: 38, life: 1.9 });
     if (pondBurstRipples.length > 10) pondBurstRipples.splice(0, pondBurstRipples.length - 10);
 
-    // 驚動三尾游魚朝點擊外圍散開並加快擺尾
     FISH_ORBITS.forEach(function(f, idx) {
       var ft = lastBambooTime + f.ph;
       var fx = f.cx + Math.sin(ft * f.fx) * f.rx + fishOffsets[idx].x;
@@ -2215,7 +2218,6 @@
       fishOffsets[idx].wag = 1.0;
     });
 
-    // 若點在上方花葉區域，輕晃荷花並飄落花瓣
     if (cy < 268) {
       lotusSwayBurst = 1.0;
       for (var p = 0; p < 2; p++) {
@@ -2237,7 +2239,6 @@
     var clampedX = Math.max(24, Math.min(232, cx));
     var dir = clampedX > 138 ? -1 : 1;
     var launchY = Math.max(84, Math.min(256, cy));
-    // 驚起一對飛燕朝開闊山谷斜飛掠過
     birdBurst.push({
       x: clampedX, y: launchY,
       vx: dir * (58 + Math.random() * 14), vy: -(22 + Math.random() * 10),
@@ -2250,7 +2251,6 @@
     });
     if (birdBurst.length > 8) birdBurst.splice(0, birdBurst.length - 8);
 
-    // 點在湖面／扁舟區也會盪開波紋並讓扁舟微晃
     if (cy > 304) {
       lakeBurstRipples.push({ x: Math.max(22, Math.min(230, cx)), y: Math.max(328, Math.min(370, cy)), age: 0, maxR: 34, life: 2.0 });
       boatBobBurst = 1.0;
@@ -2324,19 +2324,27 @@
   function paintWindowBackdrop(ctx, w, h, tod, th) {
     var grad = ctx.createLinearGradient(0, 0, 0, h);
     if (tod === 'dusk') {
-      grad.addColorStop(0, '#cf996b'); grad.addColorStop(0.65, '#ab7852'); grad.addColorStop(1, '#845b3e');
+      grad.addColorStop(0, '#6a566b');
+      grad.addColorStop(0.36, '#b87660');
+      grad.addColorStop(0.72, '#d89b6e');
+      grad.addColorStop(1, '#9e6b4f');
     } else if (tod === 'night') {
-      grad.addColorStop(0, '#c8a472'); grad.addColorStop(0.65, '#a28054'); grad.addColorStop(1, '#795c39');
+      grad.addColorStop(0, '#223347');
+      grad.addColorStop(0.45, '#344c5f');
+      grad.addColorStop(0.80, '#4c6572');
+      grad.addColorStop(1, '#31454f');
     } else {
-      grad.addColorStop(0, th.shoji); grad.addColorStop(0.65, '#867a68'); grad.addColorStop(1, '#6b6050');
+      grad.addColorStop(0, '#c8d6d2');
+      grad.addColorStop(0.38, '#dce2d7');
+      grad.addColorStop(0.72, '#d8d0ba');
+      grad.addColorStop(1, '#a9b5a6');
     }
     ctx.fillStyle = grad;
     ctx.fillRect(0, 0, w, h);
 
-    // 內緣微暗角，搭配極簡木外框呈現真實嵌牆景深
-    var vg = ctx.createRadialGradient(w * 0.5, h * 0.48, w * 0.24, w * 0.5, h * 0.5, h * 0.64);
+    var vg = ctx.createRadialGradient(w * 0.5, h * 0.48, w * 0.24, w * 0.5, h * 0.5, h * 0.66);
     vg.addColorStop(0, 'rgba(20, 14, 10, 0)');
-    vg.addColorStop(1, 'rgba(20, 14, 10, 0.22)');
+    vg.addColorStop(1, 'rgba(22, 18, 14, 0.22)');
     ctx.fillStyle = vg;
     ctx.fillRect(0, 0, w, h);
   }
@@ -2375,14 +2383,12 @@
     [-1, 1].forEach(function(side) {
       ctx.save();
       ctx.scale(side * flap, 1);
-      // 上翅
       ctx.beginPath();
       ctx.moveTo(0, -1);
       ctx.bezierCurveTo(6, -11, 17, -10, 14, -2);
       ctx.bezierCurveTo(12, 3, 5, 3, 0, 1);
       ctx.closePath();
       ctx.fill();
-      // 下翅
       ctx.beginPath();
       ctx.moveTo(0, 1);
       ctx.bezierCurveTo(8, 2, 11, 9, 6, 12);
@@ -2391,7 +2397,6 @@
       ctx.fill();
       ctx.restore();
     });
-    // 細長蝶身與觸角
     ctx.lineWidth = 1.4;
     ctx.beginPath();
     ctx.ellipse(0, 2, 1.3, 5.2, 0, 0, Math.PI * 2);
@@ -2444,8 +2449,15 @@
 
   function drawInkPine(ctx, timeSec, inkRgb, tod) {
     var sw = Math.sin(timeSec * 0.65) * 3.0;
-    var trunkCol = 'rgba(' + inkRgb + ',' + (tod === 'night' ? 0.68 : 0.56) + ')';
-    var needleCol = 'rgba(' + inkRgb + ',' + (tod === 'night' ? 0.62 : 0.50) + ')';
+    var trunkCol = (tod === 'night') ? 'rgba(30,28,24,0.82)' :
+                   (tod === 'dusk')  ? 'rgba(58,36,24,0.84)' :
+                                       'rgba(78,52,34,0.86)';
+    var needleBase = (tod === 'night') ? 'rgba(32,62,56,0.82)' :
+                     (tod === 'dusk')  ? 'rgba(52,72,54,0.82)' :
+                                         'rgba(46,96,72,0.84)';
+    var needleHi = (tod === 'night') ? 'rgba(116,162,152,0.34)' :
+                   (tod === 'dusk')  ? 'rgba(196,154,96,0.34)' :
+                                       'rgba(104,158,118,0.48)';
     ctx.save();
     ctx.strokeStyle = trunkCol;
     ctx.lineCap = 'round';
@@ -2465,7 +2477,6 @@
     ctx.quadraticCurveTo(228 + sw * 0.2, 216, 244 + sw * 0.5, 206);
     ctx.stroke();
 
-    // 蒼松雲片針葉層
     var tufts = [
       { x: 174 + sw * 0.6, y: 196, rx: 24, ry: 7.5 },
       { x: 152 + sw * 0.8, y: 218, rx: 20, ry: 6.2 },
@@ -2473,11 +2484,16 @@
       { x: 236 + sw * 0.4, y: 206, rx: 21, ry: 6.4 },
       { x: 218 + sw * 0.5, y: 218, rx: 18, ry: 5.5 }
     ];
-    ctx.fillStyle = needleCol;
     tufts.forEach(function(tf) {
+      ctx.fillStyle = needleBase;
       ctx.beginPath();
       ctx.ellipse(tf.x, tf.y, tf.rx, tf.ry, 0, Math.PI, Math.PI * 2);
       ctx.quadraticCurveTo(tf.x, tf.y + tf.ry * 0.55, tf.x - tf.rx, tf.y);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = needleHi;
+      ctx.beginPath();
+      ctx.ellipse(tf.x - 1.5, tf.y - 2.2, tf.rx * 0.72, tf.ry * 0.45, 0, Math.PI, Math.PI * 2);
       ctx.closePath();
       ctx.fill();
     });
@@ -2514,7 +2530,6 @@
     ctx.strokeStyle = color;
     ctx.lineCap = 'round';
 
-    // 流線鳥身與剪尾
     ctx.beginPath();
     ctx.moveTo(12, -1);
     ctx.quadraticCurveTo(4, -4, -7, -1);
@@ -2526,7 +2541,6 @@
     ctx.closePath();
     ctx.fill();
 
-    // 雙翼（自然弧線拍動）
     ctx.lineWidth = 2.6;
     ctx.beginPath();
     ctx.moveTo(2, -1);
@@ -2562,7 +2576,7 @@
     ctx.restore();
   }
 
-  // 左窗：荷塘清蓮・漣漪游魚（層疊荷葉・盛開蓮花・蓮蓬・水草・飄落花瓣・游魚・浮萍・點水蜻蜓・蝶影・流螢）
+  // 左窗：荷塘清蓮・漣漪游魚
   function drawPondRipple(ctx, x, y, r, colorRgb, alpha) {
     if (r < 2 || alpha <= 0.005) return;
     ctx.save();
@@ -2592,7 +2606,6 @@
     ctx.scale(scale, scale);
     ctx.globalAlpha = alpha;
 
-    // 胸鰭
     ctx.fillStyle = finColor;
     [-1, 1].forEach(function(side) {
       ctx.beginPath();
@@ -2603,7 +2616,6 @@
       ctx.fill();
     });
 
-    // 搖擺尾鰭
     ctx.save();
     ctx.translate(-8.5, 0);
     ctx.rotate(wag);
@@ -2617,7 +2629,6 @@
     ctx.fill();
     ctx.restore();
 
-    // 魚身
     ctx.fillStyle = bodyColor;
     ctx.beginPath();
     ctx.moveTo(10.5, 0);
@@ -2628,7 +2639,6 @@
     ctx.closePath();
     ctx.fill();
 
-    // 淡雅錦鯉背暈（極低飽和，保持水墨調和感）
     if (accentRgba) {
       ctx.fillStyle = accentRgba;
       ctx.beginPath();
@@ -2676,7 +2686,6 @@
     ctx.translate(x, y);
     ctx.rotate(tilt);
 
-    // 荷葉波浪外緣（微弧形不對稱，自然生動）
     ctx.beginPath();
     ctx.moveTo(-rx, 0);
     ctx.quadraticCurveTo(-rx * 0.72, -ry * 1.12, -rx * 0.18, -ry * 0.92);
@@ -2697,7 +2706,6 @@
       ctx.lineWidth = 1.25;
       ctx.stroke();
     }
-    // 葉臍與輻射葉脈
     ctx.strokeStyle = veinCol;
     ctx.lineWidth = 0.85;
     for (var i = -3; i <= 3; i++) {
@@ -2737,24 +2745,20 @@
     };
 
     if (openness < 0.35) {
-      // 含苞花蕾
       drawPetal(-0.18, 9, 24, 0.78);
       drawPetal(0.18, 9, 24, 0.78);
       drawPetal(0, 10.5, 29, 0.92);
     } else {
-      // 後層花瓣
       drawPetal(-0.88 * openness, 10, 26, 0.68);
       drawPetal(0.88 * openness, 10, 26, 0.68);
       drawPetal(-0.46 * openness, 11, 29, 0.80);
       drawPetal(0.46 * openness, 11, 29, 0.80);
-      // 淡黃花心
       if (openness > 0.65) {
         ctx.fillStyle = coreCol;
         ctx.beginPath();
         ctx.ellipse(0, -10, 7, 4, 0, 0, Math.PI * 2);
         ctx.fill();
       }
-      // 前層花瓣
       drawPetal(-0.24 * openness, 9.5, 24, 0.88);
       drawPetal(0.24 * openness, 9.5, 24, 0.88);
       drawPetal(0, 10.5, 27, 0.96);
@@ -2782,7 +2786,6 @@
     ctx.ellipse(0, -11, 11.5, 3.6, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.stroke();
-    // 蓮子孔點
     ctx.fillStyle = outlineCol;
     [-6, -2, 2, 6].forEach(function(dx) {
       ctx.beginPath();
@@ -2800,7 +2803,6 @@
     ctx.scale(scale, scale);
     ctx.globalAlpha = alphaMul;
     ctx.fillStyle = color;
-    // 細長軀體與頭部
     ctx.beginPath();
     ctx.ellipse(4, 0, 2.2, 1.6, 0, 0, Math.PI * 2);
     ctx.fill();
@@ -2811,7 +2813,6 @@
     ctx.moveTo(2, 0);
     ctx.lineTo(-14, 0);
     ctx.stroke();
-    // 透明雙對薄翅
     ctx.globalAlpha = alphaMul * 0.42;
     [-1, 1].forEach(function(s) {
       ctx.save();
@@ -2836,49 +2837,55 @@
     var tod = state.timeOfDay;
     paintWindowBackdrop(ctx, w, h, tod, th);
 
-    var inkRgb  = (tod === 'night') ? '24,20,16' : (tod === 'dusk') ? '42,26,18' : '34,36,30';
-    var mistRgb = (tod === 'night') ? '234,210,168' : (tod === 'dusk') ? '252,208,158' : '244,238,226';
-    var silColor = (tod === 'night') ? 'rgba(30,22,16,0.44)' :
-                   (tod === 'dusk')  ? 'rgba(42,26,18,0.40)' :
-                                       'rgba(32,34,28,0.34)';
+    var inkRgb  = (tod === 'night') ? '24,34,42' : (tod === 'dusk') ? '56,36,28' : '38,62,56';
+    var mistRgb = (tod === 'night') ? '218,228,222' : (tod === 'dusk') ? '252,214,174' : '244,242,232';
+    var silColor = (tod === 'night') ? 'rgba(30,28,26,0.68)' :
+                   (tod === 'dusk')  ? 'rgba(54,32,24,0.64)' :
+                                       'rgba(38,44,48,0.58)';
 
     if (state.bambooOn) {
-      // 遠景月華／晨光暈（呼應右窗，位於左上偏中留白）
       var orbX = (tod === 'night') ? 196 : 192;
       var orbY = (tod === 'dusk') ? 98 : 76;
       var orbR = (tod === 'night') ? 16 : 22;
       var halo = ctx.createRadialGradient(orbX, orbY, orbR * 0.2, orbX, orbY, orbR * 3.4);
       if (tod === 'night') {
-        halo.addColorStop(0, 'rgba(250,236,204,0.52)');
-        halo.addColorStop(0.5, 'rgba(232,204,154,0.16)');
-        halo.addColorStop(1, 'rgba(232,204,154,0)');
+        halo.addColorStop(0, 'rgba(252,242,212,0.66)');
+        halo.addColorStop(0.5, 'rgba(218,224,206,0.18)');
+        halo.addColorStop(1, 'rgba(218,224,206,0)');
       } else if (tod === 'dusk') {
-        halo.addColorStop(0, 'rgba(255,212,156,0.36)');
-        halo.addColorStop(0.55, 'rgba(244,168,98,0.12)');
-        halo.addColorStop(1, 'rgba(244,168,98,0)');
+        halo.addColorStop(0, 'rgba(255,216,158,0.48)');
+        halo.addColorStop(0.55, 'rgba(244,158,98,0.16)');
+        halo.addColorStop(1, 'rgba(244,158,98,0)');
       } else {
-        halo.addColorStop(0, 'rgba(255,248,232,0.28)');
-        halo.addColorStop(1, 'rgba(246,238,220,0)');
+        halo.addColorStop(0, 'rgba(255,250,232,0.46)');
+        halo.addColorStop(1, 'rgba(244,242,226,0)');
       }
       ctx.fillStyle = halo;
       ctx.beginPath();
       ctx.arc(orbX, orbY, orbR * 3.4, 0, Math.PI * 2);
       ctx.fill();
 
-      // 輕柔池面水霧
-      drawInkMist(ctx, w, 256, 36, timeSec, -2.4, mistRgb, (tod === 'night' ? 0.16 : 0.20), 1.3);
+      drawInkMist(ctx, w, 256, 36, timeSec, -2.4, mistRgb, (tod === 'night' ? 0.18 : 0.24), 1.3);
 
-      // 池水漸層（無生硬地平線，自然暈入上方霧氣）
       var wg = ctx.createLinearGradient(0, 232, 0, h);
-      wg.addColorStop(0, 'rgba(' + inkRgb + ',0)');
-      wg.addColorStop(0.32, 'rgba(' + inkRgb + ',' + (tod === 'night' ? 0.16 : 0.11) + ')');
-      wg.addColorStop(1, 'rgba(' + inkRgb + ',' + (tod === 'night' ? 0.34 : 0.24) + ')');
+      if (tod === 'night') {
+        wg.addColorStop(0, 'rgba(42,74,82,0)');
+        wg.addColorStop(0.32, 'rgba(32,62,72,0.42)');
+        wg.addColorStop(1, 'rgba(18,38,48,0.72)');
+      } else if (tod === 'dusk') {
+        wg.addColorStop(0, 'rgba(116,96,98,0)');
+        wg.addColorStop(0.32, 'rgba(72,78,84,0.40)');
+        wg.addColorStop(1, 'rgba(42,52,60,0.68)');
+      } else {
+        wg.addColorStop(0, 'rgba(112,158,154,0)');
+        wg.addColorStop(0.32, 'rgba(72,126,124,0.34)');
+        wg.addColorStop(1, 'rgba(44,92,94,0.58)');
+      }
       ctx.fillStyle = wg;
       ctx.fillRect(0, 232, w, h - 232);
 
-      // 月光或夕陽在水面的柔和碎影
       if (tod === 'night' || tod === 'dusk') {
-        ctx.fillStyle = (tod === 'night') ? 'rgba(248,230,192,0.16)' : 'rgba(255,204,136,0.15)';
+        ctx.fillStyle = (tod === 'night') ? 'rgba(248,236,198,0.20)' : 'rgba(255,198,128,0.22)';
         for (var mr = 0; mr < 6; mr++) {
           var mrx = 186 + Math.sin(timeSec * 0.55 + mr * 1.4) * 14;
           var mry = 286 + mr * 14;
@@ -2888,7 +2895,6 @@
         }
       }
 
-      // 1) 水面擴散同心圓漣漪
       var ripples = [
         { x: 102, y: 312, period: 5.4, ph: 0.4, maxR: 32 },
         { x: 196, y: 300, period: 6.2, ph: 2.3, maxR: 26 },
@@ -2899,32 +2905,30 @@
         var u = ((timeSec + rp.ph) % rp.period) / rp.period;
         if (u < 0.85) {
           var p = u / 0.85;
-          drawPondRipple(ctx, rp.x, rp.y, 4 + p * rp.maxR, mistRgb, (1 - p) * (tod === 'night' ? 0.24 : 0.28));
+          drawPondRipple(ctx, rp.x, rp.y, 4 + p * rp.maxR, mistRgb, (1 - p) * (tod === 'night' ? 0.28 : 0.34));
         }
       });
 
-      // 微雨連動：水面新增密集雨滴漣漪
       if (rainIntensity > 0.01) {
         for (var rdIdx = 0; rdIdx < 8; rdIdx++) {
           var rPer = 1.65 + (rdIdx % 3) * 0.42;
           var ru = ((timeSec + rdIdx * 0.73) % rPer) / rPer;
           var dropX = 22 + ((rdIdx * 67 + Math.floor((timeSec + rdIdx * 0.73) / rPer) * 41) % 212);
           var dropY = 268 + ((rdIdx * 43 + Math.floor((timeSec + rdIdx * 0.73) / rPer) * 29) % 102);
-          drawPondRipple(ctx, dropX, dropY, 2 + ru * 18, mistRgb, (1 - ru) * 0.36 * rainIntensity);
+          drawPondRipple(ctx, dropX, dropY, 2 + ru * 18, mistRgb, (1 - ru) * 0.38 * rainIntensity);
         }
       }
 
-      // 點擊互動：大圈擴散漣漪
       pondBurstRipples.forEach(function(br) {
         if (br.age < 0) return;
         var bp = Math.min(1, br.age / br.life);
-        drawPondRipple(ctx, br.x, br.y, 5 + (1 - Math.pow(1 - bp, 2.4)) * br.maxR, mistRgb, (1 - bp) * 0.56);
+        drawPondRipple(ctx, br.x, br.y, 5 + (1 - Math.pow(1 - bp, 2.4)) * br.maxR, mistRgb, (1 - bp) * 0.58);
       });
 
-      // 2) 水下靈動游魚（三尾錯落穿梭，尾鰭擺動；點擊時驚游加速散開再緩緩歸隊）
-      var fBody1 = (tod === 'night') ? 'rgba(34,26,20,0.68)' : 'rgba(46,42,38,0.52)';
-      var fFin1  = (tod === 'night') ? 'rgba(54,42,32,0.44)' : 'rgba(62,56,50,0.32)';
-      var fAcc   = (tod === 'night') ? 'rgba(196,128,96,0.36)' : 'rgba(182,92,74,0.38)';
+      var fBody1 = (tod === 'night') ? 'rgba(232,218,198,0.82)' : 'rgba(244,236,222,0.86)';
+      var fFin1  = (tod === 'night') ? 'rgba(218,202,180,0.50)' : 'rgba(236,224,206,0.56)';
+      var fAcc   = (tod === 'night') ? 'rgba(222,94,64,0.82)' : 'rgba(218,76,48,0.86)';
+      var fGold  = (tod === 'night') ? 'rgba(234,182,78,0.82)' : 'rgba(230,168,54,0.88)';
       FISH_ORBITS.forEach(function(f, idx) {
         var fo = fishOffsets[idx];
         var ft = timeSec + f.ph;
@@ -2933,15 +2937,16 @@
         var fvx = Math.cos(ft * f.fx) * f.rx * f.fx + fo.vx * 0.65;
         var fvy = -Math.sin(ft * f.fy) * f.ry * f.fy + fo.vy * 0.65;
         var tailFreq = 5.6 + fo.wag * 9.0;
-        drawPondFish(ctx, fx, fy, fvx, fvy, timeSec * tailFreq + f.ph * 2.3, f.sc, fBody1, fFin1, f.isAccent ? fAcc : null, f.a);
+        var bCol = idx === 1 ? fGold : fBody1;
+        var acc = idx === 1 ? 'rgba(248,226,162,0.55)' : fAcc;
+        drawPondFish(ctx, fx, fy, fvx, fvy, timeSec * tailFreq + f.ph * 2.3, f.sc, bCol, fFin1, acc, f.a);
       });
 
-      // 3) 水面平貼浮葉（蓮葉浮盤）＋ 漂浮浮萍
-      var padFill = (tod === 'night') ? 'rgba(34,36,28,0.62)' :
-                    (tod === 'dusk')  ? 'rgba(54,42,30,0.48)' :
-                                        'rgba(52,62,50,0.34)';
-      var padRim  = (tod === 'night') ? 'rgba(218,194,148,0.22)' : 'rgba(244,236,220,0.20)';
-      var padVein = 'rgba(' + mistRgb + ',0.16)';
+      var padFill = (tod === 'night') ? 'rgba(42,72,62,0.74)' :
+                    (tod === 'dusk')  ? 'rgba(66,86,62,0.68)' :
+                                        'rgba(78,124,90,0.66)';
+      var padRim  = (tod === 'night') ? 'rgba(182,212,188,0.30)' : 'rgba(222,238,214,0.40)';
+      var padVein = 'rgba(' + mistRgb + ',0.22)';
       var pads = [
         { x: 66,  y: 304, rx: 26, ry: 8.5, rot: -0.06, n: 0.4 },
         { x: 184, y: 318, rx: 30, ry: 9.5, rot: 0.05,  n: -2.4 },
@@ -2955,7 +2960,6 @@
         drawLilyPad(ctx, p.x + driftX, p.y + driftY, p.rx, p.ry, p.rot, p.n, padFill, padRim, padVein);
       });
 
-      // 浮萍點點
       ctx.fillStyle = padFill;
       for (var d = 0; d < 14; d++) {
         var dx = 18 + ((d * 47 + Math.sin(timeSec * 0.32 + d * 1.1) * 5) % 218);
@@ -2965,9 +2969,8 @@
         ctx.fill();
       }
 
-      // 4) 池畔搖曳水草弧線（柔和填補左下與右下底角，無生硬直線）
       ctx.save();
-      ctx.strokeStyle = 'rgba(' + inkRgb + ',' + (tod === 'night' ? 0.44 : 0.32) + ')';
+      ctx.strokeStyle = (tod === 'night') ? 'rgba(42,68,58,0.62)' : 'rgba(58,98,68,0.58)';
       ctx.lineCap = 'round';
       var reeds = [
         { bx: 8,   cx: 20,  tx: 32,  ty: 248, lw: 2.4, ph: 0.1 },
@@ -2986,28 +2989,26 @@
       });
       ctx.restore();
 
-      // 5) 亭亭出水荷莖（背後層 → 中景 → 前景，向中央月洞門優雅舒展）
-      var stemCol = (tod === 'night') ? 'rgba(28,28,22,0.58)' :
-                    (tod === 'dusk')  ? 'rgba(48,34,24,0.48)' :
-                                        'rgba(44,50,40,0.42)';
-      var leafTop = (tod === 'night') ? 'rgba(42,42,34,0.68)' :
-                    (tod === 'dusk')  ? 'rgba(72,50,34,0.56)' :
-                                        'rgba(62,74,60,0.44)';
-      var leafBot = (tod === 'night') ? 'rgba(22,22,18,0.72)' :
-                    (tod === 'dusk')  ? 'rgba(44,30,22,0.58)' :
-                                        'rgba(38,46,38,0.48)';
-      var leafRim = (tod === 'night') ? 'rgba(228,204,154,0.28)' :
-                    (tod === 'dusk')  ? 'rgba(255,198,136,0.34)' :
-                                        'rgba(244,238,226,0.24)';
-
-      var drawStem = function(bx, by, cx, cy, tx, ty, lw) {
+      var stemCol = (tod === 'night') ? 'rgba(48,74,62,0.74)' :
+                    (tod === 'dusk')  ? 'rgba(72,88,64,0.70)' :
+                                        'rgba(66,104,76,0.68)';
+      var leafTop = (tod === 'night') ? 'rgba(58,98,82,0.78)' :
+                    (tod === 'dusk')  ? 'rgba(84,116,80,0.76)' :
+                                        'rgba(92,140,104,0.78)';
+      var leafBot = (tod === 'night') ? 'rgba(30,54,48,0.82)' :
+                    (tod === 'dusk')  ? 'rgba(52,72,54,0.80)' :
+                                        'rgba(54,94,70,0.80)';
+      var leafRim = (tod === 'night') ? 'rgba(196,220,192,0.34)' :
+                    (tod === 'dusk')  ? 'rgba(252,202,138,0.44)' :
+                                        'rgba(232,240,218,0.46)';
+      var drawStem = function(x0, y0, cx, cy, x1, y1, lw) {
         ctx.save();
         ctx.strokeStyle = stemCol;
         ctx.lineWidth = lw;
         ctx.lineCap = 'round';
         ctx.beginPath();
-        ctx.moveTo(bx, by);
-        ctx.quadraticCurveTo(cx, cy, tx, ty);
+        ctx.moveTo(x0, y0);
+        ctx.quadraticCurveTo(cx, cy, x1, y1);
         ctx.stroke();
         ctx.restore();
       };
@@ -3017,32 +3018,25 @@
       var swC = Math.sin(timeSec * 0.50 + 2.7) * (5.8 + lotusSwayBurst * 9.5);
       var swD = Math.sin(timeSec * 0.72 + 4.1) * (3.6 + lotusSwayBurst * 6.5);
 
-      // 後景高荷葉與荷梗
       drawStem(64, h + 10, 72 + swA * 0.3, 276, 84 + swA, 162, 3.0);
       drawRisingLotusLeaf(ctx, 84 + swA, 162, 44, 19, 0.14 + swA * 0.008, leafTop, leafBot, leafRim, padVein);
 
-      // 中景左大荷葉
       drawStem(22, h + 10, 26 + swB * 0.3, 300, 44 + swB, 218, 3.4);
       drawRisingLotusLeaf(ctx, 44 + swB, 218, 52, 23, 0.22 + swB * 0.009, leafTop, leafBot, leafRim, padVein);
 
-      // 主花莖 + 盛開清蓮（右上舒展面向月洞門）
       var flowerX = 144 + swC, flowerY = 152 + Math.cos(timeSec * 0.52) * 2.0;
       drawStem(96, h + 10, 114 + swC * 0.4, 262, flowerX, flowerY + 8, 3.2);
 
-      // 蓮蓬莖 + 蓮蓬
       var podX = 108 + swB * 0.9, podY = 212;
       drawStem(82, h + 10, 92 + swB * 0.4, 296, podX, podY + 2, 2.5);
       drawLotusSeedPod(ctx, podX, podY, 0.92, -0.18 + swB * 0.01, leafTop, stemCol);
 
-      // 次花莖 + 半開蓮花（左中）
       var f2X = 58 + swA * 0.85, f2Y = 178;
       drawStem(40, h + 10, 48 + swA * 0.3, 286, f2X, f2Y + 8, 2.6);
 
-      // 含苞花蕾（右側低俯）
       var budX = 188 + swD, budY = 228;
       drawStem(152, h + 10, 168 + swD * 0.4, 302, budX, budY + 6, 2.4);
 
-      // 前景傘狀荷葉（覆於底部層次）
       drawStem(114, h + 10, 122 + swD * 0.3, 316, 134 + swD, 250, 3.2);
       drawRisingLotusLeaf(ctx, 134 + swD, 250, 42, 16, -0.12 + swD * 0.008, leafTop, leafBot, leafRim, padVein);
 
@@ -3052,21 +3046,19 @@
       drawStem(206, h + 10, 212 + swD * 0.2, 344, 218 + swD * 0.6, 298, 2.6);
       drawRisingLotusLeaf(ctx, 218 + swD * 0.6, 298, 34, 13, -0.18, leafTop, leafBot, leafRim, padVein);
 
-      // 6) 清蓮花朵（素雅米白淡粉水墨渲染，低飽和極耐看）
-      var pBase = (tod === 'night') ? 'rgba(232,222,208,0.68)' :
-                  (tod === 'dusk')  ? 'rgba(250,224,198,0.74)' :
-                                      'rgba(248,240,232,0.78)';
-      var pTip  = (tod === 'night') ? 'rgba(202,174,166,0.52)' :
-                  (tod === 'dusk')  ? 'rgba(222,158,142,0.58)' :
-                                      'rgba(206,158,150,0.54)';
+      var pBase = (tod === 'night') ? 'rgba(240,224,220,0.82)' :
+                  (tod === 'dusk')  ? 'rgba(252,224,210,0.86)' :
+                                      'rgba(254,242,240,0.90)';
+      var pTip  = (tod === 'night') ? 'rgba(208,128,144,0.76)' :
+                  (tod === 'dusk')  ? 'rgba(228,128,124,0.80)' :
+                                      'rgba(222,126,142,0.82)';
       var pLine = 'rgba(' + inkRgb + ',0.32)';
-      var pCore = (tod === 'night') ? 'rgba(238,208,132,0.68)' : 'rgba(218,182,104,0.74)';
+      var pCore = (tod === 'night') ? 'rgba(242,206,112,0.88)' : 'rgba(238,186,78,0.92)';
 
       drawLotusBlossom(ctx, f2X, f2Y, 0.84, -0.16 + swA * 0.01, 0.62, pBase, pTip, pLine, pCore);
       drawLotusBlossom(ctx, flowerX, flowerY, 1.08, 0.12 + swC * 0.01, 0.94, pBase, pTip, pLine, pCore);
       drawLotusBlossom(ctx, budX, budY, 0.78, 0.24 + swD * 0.01, 0.18, pBase, pTip, pLine, pCore);
 
-      // 7) 飄落花瓣（落入水面時同步激起細微漣漪）
       var petals = [
         { sx: 146, sy: 158, endY: 318, period: 11.0, ph: 1.2, sc: 0.95 },
         { sx: 64,  sy: 186, endY: 336, period: 13.5, ph: 6.4, sc: 0.82 },
@@ -3099,7 +3091,6 @@
         }
       });
 
-      // 點擊花葉時額外飄落的花瓣
       burstPetals.forEach(function(pt) {
         var k = Math.min(1, pt.age / pt.dur);
         var px = pt.x + Math.sin(k * Math.PI * 3.4 + pt.ph) * 18 + k * 22;
@@ -3121,12 +3112,10 @@
         ctx.restore();
       });
 
-      // 微雨連動：窗面細斜雨絲
       if (rainIntensity > 0.01) {
         drawSlantingRain(ctx, w, h, timeSec, mistRgb, rainIntensity * 0.85, 18, h);
       }
 
-      // 8) 靜夜／暮色流螢微光（溫暖點綴，靜謐不雜亂）
       var fCount = (tod === 'night') ? 7 : (tod === 'dusk' ? 3 : 0);
       for (var fi = 0; fi < fCount; fi++) {
         var fph = fi * 1.9 + 0.6;
@@ -3144,7 +3133,6 @@
       }
     }
 
-    // 9) 蝶影翩翩 ＋ 點水蜻蜓（沿用「蝶鳥」開關控制）
     var showButterfly = (state.faunaMode === 'both' || state.faunaMode === 'butterfly');
     if (showButterfly) {
       var bConfigs = (tod === 'day')
@@ -3170,7 +3158,6 @@
         drawButterfly(ctx, x, y, ang, bt * b.wf + Math.sin(bt * 1.1), b.sc, silColor, b.a);
       });
 
-      // 晨光／暮色：一隻輕巧水墨蜻蜓點掠花蕾上方
       if (tod !== 'night') {
         var dt = timeSec * 0.45;
         var drx = 188 + Math.sin(dt * 1.25) * 28 + Math.cos(dt * 2.6) * 8;
@@ -3188,25 +3175,30 @@
     var period = 24.0;
     var u = (((timeSec + 10.5) % period) + period) % period / period;
     var boatX = 152 - u * 168; // 從右崖霧中緩緩向左上遠岸划行
+    var dir = -1; // 船頭朝左
     var bob = Math.sin(timeSec * 1.7) * (1.2 + boatBobBurst * 2.4);
     var boatY = 342 + bob;
     var rock = Math.sin(timeSec * 1.35 + 0.5) * (0.035 + boatBobBurst * 0.05);
+    var rowPhase = timeSec * 1.95;
+    var lean = Math.sin(rowPhase);
 
     var alpha = 1.0;
     if (u < 0.12) alpha = u / 0.12;
-    else if (u > 0.86) alpha = (1.0 - u) / 0.14;
-    if (alpha <= 0.01) return;
+    else if (u > 0.88) alpha = (1 - u) / 0.12;
 
-    var rowPhase = timeSec * 2.15;
-    var lean = Math.sin(rowPhase);
-    var dir = -1; // 船頭朝左
-
-    var hullCol = (tod === 'night') ? 'rgba(20,16,12,0.88)' :
-                  (tod === 'dusk')  ? 'rgba(34,20,14,0.84)' :
-                                      'rgba(28,26,22,0.78)';
-    var canopyCol = (tod === 'night') ? 'rgba(36,28,22,0.80)' :
-                    (tod === 'dusk')  ? 'rgba(54,34,24,0.74)' :
-                                        'rgba(46,42,36,0.68)';
+    var hullCol = (tod === 'night') ? 'rgba(28,22,18,0.92)' :
+                  (tod === 'dusk')  ? 'rgba(72,42,26,0.92)' :
+                                      'rgba(104,64,38,0.92)';
+    var canopyCol = (tod === 'night') ? 'rgba(78,66,46,0.88)' :
+                    (tod === 'dusk')  ? 'rgba(138,94,54,0.90)' :
+                                        'rgba(174,138,84,0.92)';
+    var robeCol = (tod === 'night') ? 'rgba(42,64,84,0.92)' :
+                  (tod === 'dusk')  ? 'rgba(54,68,86,0.92)' :
+                                      'rgba(48,84,108,0.94)';
+    var hatCol = (tod === 'night') ? 'rgba(148,126,84,0.92)' :
+                 (tod === 'dusk')  ? 'rgba(196,152,92,0.94)' :
+                                     'rgba(212,174,106,0.95)';
+    var strokeCol = (tod === 'night') ? 'rgba(22,18,16,0.88)' : 'rgba(64,42,26,0.88)';
 
     // 先繪製船尾水波漣漪（擴散於船後水面）
     ctx.save();
@@ -3242,7 +3234,7 @@
     ctx.fill();
     ctx.restore();
 
-    // 烏篷小拱棚（置於中前段，不遮蔽船尾划櫓船夫）
+    // 烏篷小拱棚
     ctx.fillStyle = canopyCol;
     ctx.beginPath();
     ctx.moveTo(-2, -1);
@@ -3256,14 +3248,13 @@
     ctx.moveTo(9, -6.5); ctx.lineTo(9, -1.2);
     ctx.stroke();
 
-    // 船夫（斗笠＋蓑衣／長衫，隨划槳節奏俯仰擺動）
+    // 船夫（斗笠＋長衫，隨划槳節奏俯仰擺動）
     var shoulderX = -14.0 + lean * 2.6;
     var shoulderY = -10.8 + Math.abs(lean) * 0.4;
     var headX = shoulderX + lean * 0.8;
     var headY = shoulderY - 3.2;
 
-    // 長衫／蓑衣軀幹
-    ctx.fillStyle = hullCol;
+    ctx.fillStyle = robeCol;
     ctx.beginPath();
     ctx.moveTo(shoulderX - 2.6, shoulderY);
     ctx.lineTo(shoulderX + 2.6, shoulderY);
@@ -3272,13 +3263,14 @@
     ctx.closePath();
     ctx.fill();
 
-    // 頭部與斗笠（略隨俯仰傾角）
+    ctx.fillStyle = strokeCol;
     ctx.beginPath();
     ctx.arc(headX, headY, 2.1, 0, Math.PI * 2);
     ctx.fill();
     ctx.save();
     ctx.translate(headX, headY - 1.4);
     ctx.rotate(lean * 0.14);
+    ctx.fillStyle = hatCol;
     ctx.beginPath();
     ctx.moveTo(-6.2, 1.4);
     ctx.lineTo(0, -2.5);
@@ -3287,15 +3279,14 @@
     ctx.fill();
     ctx.restore();
 
-    // 船尾長櫓／船槳（以船舷 px=-17.0, py=-3.0 為支點，雙手推動橢圓划水軌跡）
+    // 船尾長櫓／船槳
     var pivX = -17.0, pivY = -3.0;
     var bladeX = -27.0 - Math.sin(rowPhase) * 6.5;
     var bladeY = 2.8 + Math.cos(rowPhase) * 2.8;
     var handX = pivX + (pivX - bladeX) * 0.52;
     var handY = pivY + (pivY - bladeY) * 0.52;
 
-    // 手臂
-    ctx.strokeStyle = hullCol;
+    ctx.strokeStyle = robeCol;
     ctx.lineWidth = 1.9;
     ctx.lineCap = 'round';
     ctx.beginPath();
@@ -3303,8 +3294,7 @@
     ctx.lineTo(handX, handY);
     ctx.stroke();
 
-    // 槳身與槳葉
-    ctx.strokeStyle = hullCol;
+    ctx.strokeStyle = strokeCol;
     ctx.lineWidth = 1.5;
     ctx.beginPath();
     ctx.moveTo(handX, handY);
@@ -3320,7 +3310,6 @@
     ctx.fill();
     ctx.restore();
 
-    // 槳葉入水時激起小水花漣漪
     if (bladeY >= 2.2) {
       ctx.strokeStyle = 'rgba(' + mistRgb + ',' + (0.48 * Math.min(1, (bladeY - 2.0) / 3.0)).toFixed(3) + ')';
       ctx.lineWidth = 1.0;
@@ -3361,125 +3350,136 @@
       ctx.arc(lx, ly, tod === 'night' ? 14 : 9, 0, Math.PI * 2);
       ctx.fill();
 
-      ctx.fillStyle = 'rgba(255, 224, 152, 0.94)';
+      ctx.fillStyle = 'rgba(255, 234, 176, 0.95)';
       ctx.beginPath();
-      ctx.arc(lx, ly, 2.0, 0, Math.PI * 2);
+      ctx.ellipse(lx, ly, 2.0, 2.6, 0, 0, Math.PI * 2);
       ctx.fill();
 
-      // 水面漁燈柔影
-      ctx.fillStyle = 'rgba(255, 212, 128, ' + (tod === 'night' ? '0.28' : '0.16') + ')';
+      var reflG = ctx.createRadialGradient(lx, 5.5, 0.5, lx, 5.5, 11);
+      reflG.addColorStop(0, 'rgba(255, 212, 128, ' + (tod === 'night' ? '0.42' : '0.26') + ')');
+      reflG.addColorStop(1, 'rgba(255, 192, 96, 0)');
+      ctx.fillStyle = reflG;
       ctx.beginPath();
-      ctx.ellipse(lx, 7.2, 5.8, 1.5, 0, 0, Math.PI * 2);
+      ctx.ellipse(lx, 5.5, 10, 3.2, 0, 0, Math.PI * 2);
       ctx.fill();
     }
-
     ctx.restore();
   }
 
-  // 右窗：水墨山水畫（層疊淡墨峰巒・流動雲嵐・近崖蒼松・一葉扁舟動態划櫓）＋ 群鳥飛翔
+  // 右窗：彩墨青綠山水畫（石青遠峰・石綠赭石中巒・流動雲嵐・青松石崖・彩舟划櫓）＋ 群鳥飛翔
   function drawLandscapeWindow(ctx, timeSec) {
     var w = 256, h = 384;
     var th = THEMES[state.theme];
     var tod = state.timeOfDay;
     paintWindowBackdrop(ctx, w, h, tod, th);
 
-    var inkRgb  = (tod === 'night') ? '28,22,16' : (tod === 'dusk') ? '42,26,18' : '32,30,26';
-    var mistRgb = (tod === 'night') ? '234,210,168' : (tod === 'dusk') ? '252,208,158' : '244,238,226';
-    var birdCol = (tod === 'night') ? 'rgba(30,22,16,0.62)' :
-                  (tod === 'dusk')  ? 'rgba(42,24,16,0.62)' :
-                                      'rgba(28,26,22,0.52)';
+    var mistRgb = (tod === 'night') ? '218,228,222' : (tod === 'dusk') ? '252,208,158' : '246,242,228';
+    var birdCol = (tod === 'night') ? 'rgba(28,32,38,0.74)' :
+                  (tod === 'dusk')  ? 'rgba(54,30,24,0.76)' :
+                                      'rgba(32,42,54,0.72)';
 
     if (state.bambooOn) {
-      // 日／夕陽／明月（隨晨光、暮色、靜夜自然變化）
       var orbX = (tod === 'dusk') ? 94 : (tod === 'night') ? 76 : 86;
       var orbY = (tod === 'dusk') ? 152 : (tod === 'night') ? 86 : 104;
       var orbR = (tod === 'dusk') ? 22 : (tod === 'night') ? 18 : 20;
-      var halo = ctx.createRadialGradient(orbX, orbY, orbR * 0.25, orbX, orbY, orbR * 3.2);
+      var halo = ctx.createRadialGradient(orbX, orbY, orbR * 0.25, orbX, orbY, orbR * 3.4);
       if (tod === 'dusk') {
-        halo.addColorStop(0, 'rgba(255,214,158,0.52)');
-        halo.addColorStop(0.5, 'rgba(244,168,98,0.18)');
-        halo.addColorStop(1, 'rgba(244,168,98,0)');
+        halo.addColorStop(0, 'rgba(255,214,148,0.68)');
+        halo.addColorStop(0.5, 'rgba(238,136,84,0.28)');
+        halo.addColorStop(1, 'rgba(238,136,84,0)');
       } else if (tod === 'night') {
-        halo.addColorStop(0, 'rgba(250,236,204,0.62)');
-        halo.addColorStop(0.45, 'rgba(232,204,154,0.20)');
-        halo.addColorStop(1, 'rgba(232,204,154,0)');
+        halo.addColorStop(0, 'rgba(252,240,206,0.72)');
+        halo.addColorStop(0.45, 'rgba(218,224,202,0.24)');
+        halo.addColorStop(1, 'rgba(218,224,202,0)');
       } else {
-        halo.addColorStop(0, 'rgba(255,248,232,0.34)');
-        halo.addColorStop(0.6, 'rgba(246,238,220,0.12)');
-        halo.addColorStop(1, 'rgba(246,238,220,0)');
+        halo.addColorStop(0, 'rgba(255,244,204,0.64)');
+        halo.addColorStop(0.55, 'rgba(246,220,168,0.22)');
+        halo.addColorStop(1, 'rgba(246,220,168,0)');
       }
       ctx.fillStyle = halo;
       ctx.beginPath();
-      ctx.arc(orbX, orbY, orbR * 3.2, 0, Math.PI * 2);
+      ctx.arc(orbX, orbY, orbR * 3.4, 0, Math.PI * 2);
       ctx.fill();
 
-      ctx.fillStyle = (tod === 'night') ? 'rgba(252,240,214,0.68)' :
-                      (tod === 'dusk')  ? 'rgba(255,204,142,0.54)' :
-                                          'rgba(255,250,238,0.30)';
+      ctx.fillStyle = (tod === 'night') ? 'rgba(254,244,216,0.82)' :
+                      (tod === 'dusk')  ? 'rgba(244,132,78,0.78)' :
+                                          'rgba(238,118,86,0.58)';
       ctx.beginPath();
       ctx.arc(orbX, orbY, orbR, 0, Math.PI * 2);
       ctx.fill();
 
-      // 第一層：遠山淡影
       drawMountainRidge(
         ctx,
         [[0, 202], [32, 168], [62, 184], [108, 128], [138, 152], [174, 134], [218, 174], [256, 158]],
         252,
-        'rgba(' + inkRgb + ',' + (tod === 'night' ? 0.24 : 0.16) + ')',
-        'rgba(' + inkRgb + ',0.04)',
-        'rgba(' + inkRgb + ',0.10)'
+        (tod === 'night') ? 'rgba(54,88,112,0.72)' : (tod === 'dusk') ? 'rgba(104,76,102,0.68)' : 'rgba(72,118,142,0.62)',
+        (tod === 'night') ? 'rgba(42,64,82,0.12)' :  (tod === 'dusk') ? 'rgba(168,112,92,0.12)' : 'rgba(176,198,194,0.12)',
+        (tod === 'night') ? 'rgba(178,208,218,0.34)' : (tod === 'dusk') ? 'rgba(255,198,136,0.40)' : 'rgba(128,176,192,0.45)'
       );
 
-      // 流動雲嵐 1（遠山與中峰之間）
-      drawInkMist(ctx, w, 206, 26, timeSec, 4.2, mistRgb, (tod === 'night' ? 0.20 : 0.24), 0.2);
+      drawInkMist(ctx, w, 206, 26, timeSec, 4.2, mistRgb, (tod === 'night' ? 0.20 : 0.30), 0.2);
 
-      // 第二層：中峰層巒
       drawMountainRidge(
         ctx,
         [[0, 248], [38, 224], [76, 192], [116, 232], [156, 206], [198, 178], [232, 202], [256, 194]],
         312,
-        'rgba(' + inkRgb + ',' + (tod === 'night' ? 0.34 : 0.26) + ')',
-        'rgba(' + inkRgb + ',0.07)',
-        'rgba(' + inkRgb + ',0.18)'
+        (tod === 'night') ? 'rgba(38,92,94,0.84)' : (tod === 'dusk') ? 'rgba(84,96,76,0.84)' : 'rgba(48,116,96,0.82)',
+        (tod === 'night') ? 'rgba(44,62,60,0.22)' : (tod === 'dusk') ? 'rgba(148,96,62,0.28)' : 'rgba(168,130,82,0.28)',
+        (tod === 'night') ? 'rgba(142,198,188,0.38)' : (tod === 'dusk') ? 'rgba(248,188,108,0.52)' : 'rgba(104,182,146,0.62)'
       );
 
-      // 流動雲嵐 2（山腳留白霧氣）
-      drawInkMist(ctx, w, 268, 30, timeSec, 2.8, mistRgb, (tod === 'night' ? 0.22 : 0.28), 2.7);
+      drawInkMist(ctx, w, 268, 30, timeSec, 2.8, mistRgb, (tod === 'night' ? 0.22 : 0.34), 2.7);
 
-      // 左岸低遠坡
       drawMountainRidge(
         ctx,
         [[0, 286], [28, 282], [62, 294], [98, 312], [132, 326]],
         344,
-        'rgba(' + inkRgb + ',0.28)',
-        'rgba(' + inkRgb + ',0.06)',
-        'rgba(' + inkRgb + ',0.14)'
+        (tod === 'night') ? 'rgba(44,78,72,0.82)' : (tod === 'dusk') ? 'rgba(116,84,56,0.78)' : 'rgba(92,126,76,0.76)',
+        (tod === 'night') ? 'rgba(34,48,46,0.18)' : (tod === 'dusk') ? 'rgba(136,92,58,0.22)' : 'rgba(166,134,88,0.24)',
+        (tod === 'night') ? 'rgba(144,186,170,0.28)' : (tod === 'dusk') ? 'rgba(244,182,106,0.40)' : 'rgba(148,184,116,0.46)'
       );
 
-      // 底部湖面淡映
       var wg = ctx.createLinearGradient(0, 324, 0, h);
-      wg.addColorStop(0, 'rgba(' + mistRgb + ',0.08)');
-      wg.addColorStop(0.55, 'rgba(' + inkRgb + ',0.08)');
-      wg.addColorStop(1, 'rgba(' + inkRgb + ',0.20)');
+      if (tod === 'night') {
+        wg.addColorStop(0, 'rgba(66,104,118,0.32)');
+        wg.addColorStop(0.55, 'rgba(36,68,84,0.58)');
+        wg.addColorStop(1, 'rgba(18,38,52,0.78)');
+      } else if (tod === 'dusk') {
+        wg.addColorStop(0, 'rgba(218,144,98,0.32)');
+        wg.addColorStop(0.55, 'rgba(104,82,92,0.52)');
+        wg.addColorStop(1, 'rgba(48,46,56,0.74)');
+      } else {
+        wg.addColorStop(0, 'rgba(128,176,176,0.30)');
+        wg.addColorStop(0.55, 'rgba(72,128,132,0.48)');
+        wg.addColorStop(1, 'rgba(42,88,96,0.68)');
+      }
       ctx.fillStyle = wg;
       ctx.fillRect(0, 324, w, h - 324);
 
-      // 一葉扁舟 ＋ 船夫動態划櫓（於前景石崖之前繪製，自然自崖後霧中緩緩駛出）
-      drawRowingBoat(ctx, timeSec, inkRgb, mistRgb, tod);
+      ctx.fillStyle = (tod === 'night') ? 'rgba(248,236,198,0.22)' :
+                      (tod === 'dusk')  ? 'rgba(255,186,108,0.28)' :
+                                          'rgba(255,246,214,0.22)';
+      for (var sr = 0; sr < 5; sr++) {
+        var srx = orbX + Math.sin(timeSec * 0.65 + sr * 1.3) * 10;
+        var sry = 332 + sr * 9.5;
+        ctx.beginPath();
+        ctx.ellipse(srx, sry, 22 - sr * 2.2, 1.5, 0, 0, Math.PI * 2);
+        ctx.fill();
+      }
 
-      // 右岸近景石崖 ＋ 蒼松
+      drawRowingBoat(ctx, timeSec, (tod === 'night' ? '24,32,38' : '48,36,26'), mistRgb, tod);
+
       drawMountainRidge(
         ctx,
         [[146, 336], [164, 316], [178, 286], [194, 274], [214, 266], [236, 248], [256, 244]],
         366,
-        'rgba(' + inkRgb + ',' + (tod === 'night' ? 0.46 : 0.38) + ')',
-        'rgba(' + inkRgb + ',0.12)',
-        'rgba(' + inkRgb + ',0.24)'
+        (tod === 'night') ? 'rgba(64,58,52,0.90)' : (tod === 'dusk') ? 'rgba(116,74,50,0.90)' : 'rgba(132,98,66,0.88)',
+        (tod === 'night') ? 'rgba(28,28,28,0.52)' : (tod === 'dusk') ? 'rgba(58,36,24,0.48)' : 'rgba(68,54,38,0.46)',
+        (tod === 'night') ? 'rgba(108,148,130,0.42)' : (tod === 'dusk') ? 'rgba(222,158,86,0.54)' : 'rgba(98,148,92,0.68)'
       );
-      drawInkPine(ctx, timeSec, inkRgb, tod);
+      drawInkPine(ctx, timeSec, '32,30,26', tod);
 
-      // 極柔微漣（浮於水面與船尾之後）
-      ctx.fillStyle = 'rgba(' + mistRgb + ',0.10)';
+      ctx.fillStyle = 'rgba(' + mistRgb + ',0.16)';
       for (var r = 0; r < 5; r++) {
         var rx = 28 + ((r * 54 + Math.sin(timeSec * 0.35 + r * 1.6) * 14) % 180);
         var ry = 352 + r * 6;
@@ -3488,13 +3488,11 @@
         ctx.fill();
       }
 
-      // 點擊湖面激起的波紋
       lakeBurstRipples.forEach(function(br) {
         var bp = Math.min(1, br.age / br.life);
         drawPondRipple(ctx, br.x, br.y, 4 + (1 - Math.pow(1 - bp, 2.3)) * br.maxR, mistRgb, (1 - bp) * 0.52);
       });
 
-      // 微雨連動：右窗山水斜雨絲與湖面細雨點
       if (rainIntensity > 0.01) {
         for (var lr = 0; lr < 6; lr++) {
           var lPer = 1.55 + (lr % 3) * 0.38;
@@ -3507,7 +3505,6 @@
       }
     }
 
-    // 群鳥飛翔（依晝／暮／夜調整層次與節奏，朝向月洞門方向緩緩掠過）
     var showBird = (state.faunaMode === 'both' || state.faunaMode === 'bird');
     if (showBird) {
       var drawPass = function(cfg, isDistant) {
@@ -3546,7 +3543,6 @@
       }
     }
 
-    // 點擊互動：驚起飛掠的成對飛燕（不受 faunaMode 限制，確保每次點擊皆有回饋）
     birdBurst.forEach(function(bb) {
       if (bb.delay > 0) return;
       var u = Math.min(1, bb.age / bb.dur);
@@ -3661,18 +3657,16 @@
 
     ctx.textAlign = 'center';
     ctx.fillStyle = '#f3ede2'; ctx.font = '500 94px "Noto Serif TC", "Songti TC", serif';
-    ctx.fillText('如 是 ・ 無 住', 800, 210);
+    ctx.fillText('如 是 ・ 無 住', 800, 220);
     ctx.fillStyle = '#c9ae82'; ctx.font = '400 34px "Noto Serif TC", "Songti TC", serif';
-    ctx.fillText('金 剛 經 當 代 書 藝 線 上 展 廳', 800, 286);
-    ctx.fillStyle = 'rgba(201,174,130,0.65)'; ctx.fillRect(720, 326, 160, 2);
-    ctx.fillStyle = '#efe9df'; ctx.font = '400 32px "Noto Serif TC", "Songti TC", serif';
-    ctx.fillText('創 作 者 ｜ 林 貞 佑', 800, 392);
+    ctx.fillText('金 剛 經 當 代 書 藝 線 上 展 廳', 800, 296);
+    ctx.fillStyle = 'rgba(201,174,130,0.65)'; ctx.fillRect(720, 342, 160, 2);
     ctx.fillStyle = 'rgba(239,233,223,0.88)'; ctx.font = '300 30px "Noto Serif TC", "Songti TC", serif';
-    ctx.fillText('以當代礦物灰泥肌理與留白，靜觀《金剛經》「應無所住而生其心」的微光。', 800, 490);
-    ctx.fillText('穿行於前廳圓相與內廳方正之間，藉月洞門的框景節奏，', 800, 548);
-    ctx.fillText('在沉靜光影裡放下喧囂，與此刻澄明的自己溫柔相遇。', 800, 606);
+    ctx.fillText('以當代礦物灰泥肌理與留白，靜觀《金剛經》「應無所住而生其心」的微光。', 800, 444);
+    ctx.fillText('穿行於前廳圓相與內廳方正之間，藉月洞門的框景節奏，', 800, 508);
+    ctx.fillText('在沉靜光影裡放下喧囂，與此刻澄明的自己溫柔相遇。', 800, 572);
     ctx.fillStyle = '#c9ae82'; ctx.font = '400 24px "Noto Sans TC", sans-serif';
-    ctx.fillText('13 件當代書藝典藏 ｜ 八幅方形・五幅圓形', 800, 696);
+    ctx.fillText('13 件當代書藝典藏 ｜ 八幅方形・五幅圓形', 800, 686);
 
     var t = new THREE.CanvasTexture(c);
     t.encoding = THREE.sRGBEncoding; t.minFilter = THREE.LinearFilter; t.magFilter = THREE.LinearFilter;
@@ -3727,14 +3721,553 @@
   /* ==================== 3D 雙進式深礦物美術館建置 ==================== */
   var renderer, scene, camera, camTarget, waypoints = [];
   var wallMat, partMat, floorMat, trimMat, shojiMat, shojiMatR, ceilMat, skyMat, benchGroup, floorMesh, artMeshes = [];
+  var floorSolidMesh, floorSurroundMeshes = [], glassPondGroup, pondGlassMesh, pondBedMat, pondLedMat;
+  var causticMesh1, causticMesh2, pondWeeds = [], koiList = [], pondSurfRipples = [];
+  var benchShadowFull, benchLegShadowL, benchLegShadowR;
+  var pondRainAccum = 0, pondAmbAccum = 0, lastPondToastMs = 0;
   var windowMeshes = [];
   var moonGroup, archGroup, moonCeil, archCeil, prefaceMat;
   var hemiLight, ambLight, dirLight1, dirLight2;
   var duskDecal, nightSpillL, nightSpillR;
   var dustPoints, dustBasePos = [], dustPhases = [];
   var rippleGroup, rippleRing1, rippleRing2, rippleActive = false, rippleAge = 0;
-  var yaw = 0, pitch = 0.02, targetYaw = 0, targetPitch = 0.02, isMove = false;
+  var yaw = 0, pitch = -0.02, targetYaw = 0, targetPitch = -0.02, isMove = false;
   var isDragging = false, moved = false, lx = 0, ly = 0;
+
+  /* ==================== 玻璃魚池地板輔助函式（彩色鵝卵石・雙層焦散・3D 錦鯉） ==================== */
+  function mulberry32(seed) {
+    return function() {
+      var t = seed += 0x6D2B79F5;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function makePondBedTex() {
+    var c = document.createElement('canvas'); c.width = 512; c.height = 1024;
+    var ctx = c.getContext('2d');
+    var bg = ctx.createLinearGradient(0, 0, 512, 0);
+    bg.addColorStop(0, '#2a3d36');
+    bg.addColorStop(0.22, '#214548');
+    bg.addColorStop(0.50, '#183c42');
+    bg.addColorStop(0.78, '#214548');
+    bg.addColorStop(1, '#2a3d36');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, 512, 1024);
+
+    var rng = mulberry32(20261225);
+    for (var s = 0; s < 140; s++) {
+      var sx = rng() * 512, sy = rng() * 1024, sr = 24 + rng() * 68;
+      var sg = ctx.createRadialGradient(sx, sy, 2, sx, sy, sr);
+      var isWarm = rng() > 0.5;
+      sg.addColorStop(0, isWarm ? 'rgba(92,102,78,0.18)' : 'rgba(38,94,100,0.20)');
+      sg.addColorStop(1, 'rgba(20,52,58,0)');
+      ctx.fillStyle = sg;
+      ctx.beginPath(); ctx.arc(sx, sy, sr, 0, Math.PI * 2); ctx.fill();
+    }
+
+    var pebbleCols = [
+      '#9e5d44', '#b68c4c', '#5b8a74', '#4d7a84',
+      '#bfb6a2', '#8f6960', '#6d7e54', '#505c66', '#c29b5e', '#7b8b78'
+    ];
+    for (var i = 0; i < 640; i++) {
+      var px = rng() * 512, py = rng() * 1024;
+      var rx = 5 + rng() * 14, ry = rx * (0.62 + rng() * 0.34);
+      var rot = rng() * Math.PI;
+      ctx.save();
+      ctx.translate(px, py); ctx.rotate(rot);
+      ctx.fillStyle = 'rgba(8,14,16,0.34)';
+      ctx.beginPath(); ctx.ellipse(2, 2.5, rx, ry, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = pebbleCols[Math.floor(rng() * pebbleCols.length)];
+      ctx.globalAlpha = 0.52 + rng() * 0.34;
+      ctx.beginPath(); ctx.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = 'rgba(255,248,232,0.20)';
+      ctx.beginPath(); ctx.ellipse(-rx * 0.25, -ry * 0.25, rx * 0.38, ry * 0.32, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+    }
+
+    var eL = ctx.createLinearGradient(0, 0, 66, 0);
+    eL.addColorStop(0, 'rgba(6,12,14,0.68)'); eL.addColorStop(1, 'rgba(6,12,14,0)');
+    ctx.fillStyle = eL; ctx.fillRect(0, 0, 66, 1024);
+    var eR = ctx.createLinearGradient(512, 0, 446, 0);
+    eR.addColorStop(0, 'rgba(6,12,14,0.68)'); eR.addColorStop(1, 'rgba(6,12,14,0)');
+    ctx.fillStyle = eR; ctx.fillRect(446, 0, 66, 1024);
+    var eT = ctx.createLinearGradient(0, 0, 0, 66);
+    eT.addColorStop(0, 'rgba(6,12,14,0.64)'); eT.addColorStop(1, 'rgba(6,12,14,0)');
+    ctx.fillStyle = eT; ctx.fillRect(0, 0, 512, 66);
+    var eB = ctx.createLinearGradient(0, 1024, 0, 958);
+    eB.addColorStop(0, 'rgba(6,12,14,0.64)'); eB.addColorStop(1, 'rgba(6,12,14,0)');
+    ctx.fillStyle = eB; ctx.fillRect(0, 958, 512, 66);
+
+    var t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; return t;
+  }
+
+  function makePondWallTex() {
+    var c = document.createElement('canvas'); c.width = 256; c.height = 128;
+    var ctx = c.getContext('2d');
+    var g = ctx.createLinearGradient(0, 0, 0, 128);
+    g.addColorStop(0, '#3e4240');
+    g.addColorStop(0.28, '#2b3435');
+    g.addColorStop(1, '#121b1d');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, 256, 128);
+    for (var i = 0; i < 60; i++) {
+      ctx.fillStyle = i % 2 ? 'rgba(200,224,218,0.04)' : 'rgba(6,10,12,0.08)';
+      ctx.fillRect((i * 43) % 256, (i * 19) % 128, 36, 4);
+    }
+    var t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding;
+    t.wrapS = THREE.RepeatWrapping; t.repeat.set(4, 1);
+    return t;
+  }
+
+  function makeCausticsTex() {
+    var c = document.createElement('canvas'); c.width = 256; c.height = 256;
+    var ctx = c.getContext('2d');
+    ctx.fillStyle = '#000000'; ctx.fillRect(0, 0, 256, 256);
+    var rng = mulberry32(99173);
+    ctx.lineCap = 'round';
+    for (var i = 0; i < 22; i++) {
+      var cx = rng() * 256, cy = rng() * 256, rad = 22 + rng() * 34;
+      [-256, 0, 256].forEach(function(ox) {
+        [-256, 0, 256].forEach(function(oy) {
+          var g = ctx.createRadialGradient(cx + ox, cy + oy, rad * 0.58, cx + ox, cy + oy, rad);
+          g.addColorStop(0, 'rgba(0,0,0,0)');
+          g.addColorStop(0.75, 'rgba(130,220,218,0.34)');
+          g.addColorStop(1, 'rgba(0,0,0,0)');
+          ctx.fillStyle = g;
+          ctx.beginPath(); ctx.arc(cx + ox, cy + oy, rad, 0, Math.PI * 2); ctx.fill();
+        });
+      });
+    }
+    var t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding;
+    t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(1.8, 5.2);
+    return t;
+  }
+
+  function makeGlassOverlayTex() {
+    var c = document.createElement('canvas'); c.width = 512; c.height = 1024;
+    var ctx = c.getContext('2d');
+    ctx.clearRect(0, 0, 512, 1024);
+
+    ctx.fillStyle = 'rgba(186, 224, 232, 0.08)';
+    ctx.fillRect(0, 0, 512, 1024);
+
+    var drawSheen = function(y0, h, alpha) {
+      var g = ctx.createLinearGradient(0, y0, 512, y0 + h);
+      g.addColorStop(0, 'rgba(255,252,244,0)');
+      g.addColorStop(0.35, 'rgba(255,252,244,' + alpha + ')');
+      g.addColorStop(0.55, 'rgba(220,242,246,' + (alpha * 0.55) + ')');
+      g.addColorStop(1, 'rgba(255,252,244,0)');
+      ctx.fillStyle = g;
+      ctx.beginPath();
+      ctx.moveTo(0, y0); ctx.lineTo(512, y0 - 110);
+      ctx.lineTo(512, y0 - 110 + h); ctx.lineTo(0, y0 + h);
+      ctx.closePath(); ctx.fill();
+    };
+    drawSheen(140, 120, 0.14);
+    drawSheen(460, 160, 0.12);
+    drawSheen(780, 110, 0.13);
+
+    ctx.strokeStyle = 'rgba(226, 240, 244, 0.24)';
+    ctx.lineWidth = 2;
+    [205, 410, 615, 820].forEach(function(sy) {
+      ctx.beginPath(); ctx.moveTo(0, sy); ctx.lineTo(512, sy); ctx.stroke();
+      ctx.strokeStyle = 'rgba(18, 28, 32, 0.30)';
+      ctx.beginPath(); ctx.moveTo(0, sy + 2); ctx.lineTo(512, sy + 2); ctx.stroke();
+      ctx.strokeStyle = 'rgba(226, 240, 244, 0.24)';
+      ctx.fillStyle = 'rgba(201, 174, 130, 0.45)';
+      [18, 494].forEach(function(bx) {
+        ctx.beginPath(); ctx.arc(bx, sy - 10, 4, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(bx, sy + 12, 4, 0, Math.PI * 2); ctx.fill();
+      });
+    });
+
+    ctx.strokeStyle = 'rgba(214, 242, 246, 0.34)';
+    ctx.lineWidth = 8; ctx.strokeRect(4, 4, 504, 1016);
+
+    var t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; return t;
+  }
+
+  function makeKoiShadowTex() {
+    var c = document.createElement('canvas'); c.width = 64; c.height = 128;
+    var ctx = c.getContext('2d');
+    var g = ctx.createRadialGradient(32, 64, 4, 32, 64, 52);
+    g.addColorStop(0, 'rgba(6, 12, 14, 0.44)');
+    g.addColorStop(0.55, 'rgba(6, 12, 14, 0.18)');
+    g.addColorStop(1, 'rgba(6, 12, 14, 0)');
+    ctx.fillStyle = g;
+    ctx.save(); ctx.translate(32, 64); ctx.scale(0.56, 1.0);
+    ctx.beginPath(); ctx.arc(0, 0, 52, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
+    var t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; return t;
+  }
+
+  function makeKoiSkinTex(cfg) {
+    var c = document.createElement('canvas'); c.width = 256; c.height = 128;
+    var ctx = c.getContext('2d');
+    ctx.fillStyle = cfg.base; ctx.fillRect(0, 0, 256, 128);
+    var drawWrappedSpot = function(x, y, rx, ry, rot, col) {
+      [-256, 0, 256].forEach(function(ox) {
+        ctx.save();
+        ctx.translate(x + ox, y); ctx.rotate(rot);
+        ctx.fillStyle = col;
+        ctx.beginPath(); ctx.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.restore();
+      });
+    };
+    cfg.spots.forEach(function(sp) {
+      drawWrappedSpot(sp[0], sp[1], sp[2], sp[3], sp[4], sp[5]);
+    });
+    var g = ctx.createLinearGradient(0, 0, 0, 128);
+    g.addColorStop(0, 'rgba(255,252,244,0.14)');
+    g.addColorStop(0.5, 'rgba(255,255,255,0.04)');
+    g.addColorStop(1, 'rgba(10,10,14,0.16)');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, 256, 128);
+    var t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; return t;
+  }
+
+  function buildArticulatedKoi(cfg, shared) {
+    var skinTex = makeKoiSkinTex(cfg);
+    var bodyMat = new THREE.MeshStandardMaterial({
+      map: skinTex, roughness: 0.36, metalness: 0.04,
+      emissiveMap: skinTex, emissive: new THREE.Color(0xffffff), emissiveIntensity: 0.30
+    });
+    var finMat = new THREE.MeshBasicMaterial({
+      color: cfg.fin, transparent: true, opacity: 0.72, side: THREE.DoubleSide
+    });
+    var eyeMat = new THREE.MeshBasicMaterial({ color: 0x111216 });
+
+    var root = new THREE.Group();
+    root.scale.set(cfg.sc, cfg.sc, cfg.sc);
+
+    var headSeg = new THREE.Group();
+    var hMesh = new THREE.Mesh(shared.headGeo, bodyMat);
+    hMesh.scale.set(0.056, 0.044, 0.105);
+    headSeg.add(hMesh);
+    [-1, 1].forEach(function(s) {
+      var eye = new THREE.Mesh(shared.eyeGeo, eyeMat);
+      eye.position.set(s * 0.036, 0.017, 0.072);
+      headSeg.add(eye);
+      var pec = new THREE.Mesh(s > 0 ? shared.pecGeoR : shared.pecGeoL, finMat);
+      pec.position.set(s * 0.044, -0.008, 0.022);
+      pec.userData.side = s;
+      headSeg.add(pec);
+      if (s > 0) headSeg.userData.pecR = pec; else headSeg.userData.pecL = pec;
+    });
+    root.add(headSeg);
+
+    var midSeg = new THREE.Group();
+    midSeg.position.set(0, 0, -0.078);
+    var mMesh = new THREE.Mesh(shared.headGeo, bodyMat);
+    mMesh.scale.set(0.048, 0.038, 0.095);
+    mMesh.position.set(0, 0, -0.032);
+    midSeg.add(mMesh);
+    var dorsal = new THREE.Mesh(shared.dorsalGeo, finMat);
+    dorsal.position.set(0, 0.030, -0.028);
+    midSeg.add(dorsal);
+    [-1, 1].forEach(function(s) {
+      var pelv = new THREE.Mesh(s > 0 ? shared.pecGeoR : shared.pecGeoL, finMat);
+      pelv.scale.set(0.55, 0.55, 0.55);
+      pelv.position.set(s * 0.030, -0.016, -0.022);
+      midSeg.add(pelv);
+    });
+    headSeg.add(midSeg);
+
+    var rearSeg = new THREE.Group();
+    rearSeg.position.set(0, 0, -0.090);
+    var rMesh = new THREE.Mesh(shared.headGeo, bodyMat);
+    rMesh.scale.set(0.028, 0.026, 0.082);
+    rMesh.position.set(0, 0, -0.036);
+    rearSeg.add(rMesh);
+    midSeg.add(rearSeg);
+
+    var tailSeg = new THREE.Group();
+    tailSeg.position.set(0, 0, -0.096);
+    var tailFin = new THREE.Mesh(shared.tailGeo, finMat);
+    tailSeg.add(tailFin);
+    rearSeg.add(tailSeg);
+
+    var shadow = new THREE.Mesh(shared.shadowGeo, shared.shadowMat);
+    shadow.scale.set(cfg.sc, 1, cfg.sc);
+    shadow.position.set(cfg.cx, -POND_DEPTH + 0.016, cfg.cz);
+
+    return {
+      root: root, shadow: shadow, bodyMat: bodyMat,
+      headSeg: headSeg, midSeg: midSeg, rearSeg: rearSeg, tailSeg: tailSeg,
+      pecL: headSeg.userData.pecL, pecR: headSeg.userData.pecR,
+      cx: cfg.cx, cz: cfg.cz, rx: cfg.rx, rz: cfg.rz,
+      fx: cfg.fx, fz: cfg.fz, ph: cfg.ph, y: cfg.y,
+      x: cfg.cx, z: cfg.cz, vx: 0, vz: 0.25, ox: 0, oz: 0, ovx: 0, ovz: 0,
+      wag: 0, yaw: 0
+    };
+  }
+
+  function spawnPondSurfaceRipple(x, z, maxScale, life) {
+    if (!pondSurfRipples.length) return;
+    var r = null;
+    for (var i = 0; i < pondSurfRipples.length; i++) {
+      if (!pondSurfRipples[i].active) { r = pondSurfRipples[i]; break; }
+    }
+    if (!r) r = pondSurfRipples[0];
+    r.active = true; r.age = 0; r.life = life || 2.1; r.maxScale = maxScale || 2.0;
+    r.mesh.position.set(x, -0.036, z);
+    r.mesh.scale.set(0.18, 0.18, 1);
+    r.mesh.material.opacity = 0.56;
+    r.mesh.visible = true;
+  }
+
+  function onGlassPondClick(wx, wz) {
+    var px = Math.max(-POND_HALF_W + 0.14, Math.min(POND_HALF_W - 0.14, wx));
+    var pz = Math.max(POND_ZN + 0.20, Math.min(POND_ZS - 0.20, wz));
+    spawnPondSurfaceRipple(px, pz, 2.5, 2.2);
+    spawnPondSurfaceRipple(px, pz, 1.5, 1.7);
+    koiList.forEach(function(k) {
+      var dx = k.x - px, dz = k.z - pz;
+      var dist = Math.hypot(dx, dz) || 0.01;
+      if (dist < 2.8) {
+        var pow = Math.max(0.5, (2.8 - dist) * 0.68);
+        k.ovx += (dx / dist) * pow;
+        k.ovz += (dz / dist) * pow;
+        k.wag = Math.min(1.0, k.wag + 0.9);
+      }
+    });
+    playWaterPlink(690);
+    var now = Date.now();
+    if (now - lastPondToastMs > 2800) {
+      lastPondToastMs = now;
+      toast('輕觸琉璃・錦鯉驚游生波');
+    }
+  }
+
+  function buildGlassPond() {
+    glassPondGroup = new THREE.Group();
+    glassPondGroup.visible = state.glassPondOn;
+
+    var bedTex = makePondBedTex();
+    pondBedMat = new THREE.MeshStandardMaterial({
+      map: bedTex, roughness: 0.94, metalness: 0.0,
+      emissiveMap: bedTex, emissive: new THREE.Color(0xffffff), emissiveIntensity: 0.24
+    });
+    var bedMesh = new THREE.Mesh(new THREE.PlaneGeometry(POND_W, POND_LEN), pondBedMat);
+    bedMesh.rotation.x = -Math.PI / 2;
+    bedMesh.position.set(0, -POND_DEPTH, POND_Z);
+    glassPondGroup.add(bedMesh);
+
+    var wallSideMat = new THREE.MeshStandardMaterial({
+      map: makePondWallTex(), roughness: 0.85, metalness: 0.05, side: THREE.DoubleSide
+    });
+    var wallL = new THREE.Mesh(new THREE.PlaneGeometry(POND_LEN, POND_DEPTH), wallSideMat);
+    wallL.rotation.y = Math.PI / 2; wallL.position.set(-POND_HALF_W, -POND_DEPTH / 2, POND_Z);
+    var wallR = wallL.clone(); wallR.rotation.y = -Math.PI / 2; wallR.position.x = POND_HALF_W;
+    var wallN = new THREE.Mesh(new THREE.PlaneGeometry(POND_W, POND_DEPTH), wallSideMat);
+    wallN.position.set(0, -POND_DEPTH / 2, POND_ZN);
+    var wallS = wallN.clone(); wallS.rotation.y = Math.PI; wallS.position.z = POND_ZS;
+    glassPondGroup.add(wallL, wallR, wallN, wallS);
+
+    pondLedMat = new THREE.MeshBasicMaterial({ color: 0xbce6df, transparent: true, opacity: 0.72 });
+    var ledL = new THREE.Mesh(new THREE.BoxGeometry(0.018, 0.018, POND_LEN - 0.04), pondLedMat);
+    ledL.position.set(-POND_HALF_W + 0.012, -0.055, POND_Z);
+    var ledR = ledL.clone(); ledR.position.x = POND_HALF_W - 0.012;
+    var ledN = new THREE.Mesh(new THREE.BoxGeometry(POND_W - 0.04, 0.018, 0.018), pondLedMat);
+    ledN.position.set(0, -0.055, POND_ZN + 0.012);
+    var ledS = ledN.clone(); ledS.position.z = POND_ZS - 0.012;
+    glassPondGroup.add(ledL, ledR, ledN, ledS);
+
+    var curbT = 0.09, curbH = 0.018;
+    var curbL = new THREE.Mesh(new THREE.BoxGeometry(curbT, curbH, POND_LEN + curbT * 2), trimMat);
+    curbL.position.set(-POND_HALF_W - curbT / 2, 0.005, POND_Z);
+    var curbR = curbL.clone(); curbR.position.x = POND_HALF_W + curbT / 2;
+    var curbN = new THREE.Mesh(new THREE.BoxGeometry(POND_W, curbH, curbT), trimMat);
+    curbN.position.set(0, 0.005, POND_ZN - curbT / 2);
+    var curbS = curbN.clone(); curbS.position.z = POND_ZS + curbT / 2;
+    glassPondGroup.add(curbL, curbR, curbN, curbS);
+
+    var stonePalette = [
+      '#a86246', '#c2944c', '#5e9278', '#4f7f8a',
+      '#cec4ae', '#9c7068', '#748858', '#566470', '#d0a462'
+    ];
+    var stoneMats = stonePalette.map(function(hex) {
+      return new THREE.MeshStandardMaterial({
+        color: hex, roughness: 0.42, metalness: 0.04,
+        emissive: hex, emissiveIntensity: 0.14
+      });
+    });
+    var pebbleGeo = new THREE.SphereGeometry(1, 10, 7);
+    var rng = mulberry32(42069);
+    for (var sIdx = 0; sIdx < 115; sIdx++) {
+      var sideBias = rng();
+      var sx;
+      if (sideBias < 0.42) sx = -POND_HALF_W + 0.09 + rng() * 0.46;
+      else if (sideBias < 0.84) sx = POND_HALF_W - 0.09 - rng() * 0.46;
+      else sx = (rng() - 0.5) * (POND_W - 0.36);
+      var sz = POND_ZN + 0.18 + rng() * (POND_LEN - 0.36);
+      var rad = 0.055 + rng() * 0.095;
+      var syScale = rad * (0.36 + rng() * 0.22);
+      var stone = new THREE.Mesh(pebbleGeo, stoneMats[Math.floor(rng() * stoneMats.length)]);
+      stone.scale.set(rad * (0.85 + rng() * 0.48), syScale, rad * (0.82 + rng() * 0.45));
+      stone.position.set(sx, -POND_DEPTH + syScale * 0.58, sz);
+      stone.rotation.set((rng() - 0.5) * 0.18, rng() * Math.PI * 2, (rng() - 0.5) * 0.18);
+      glassPondGroup.add(stone);
+    }
+
+    pondWeeds = [];
+    var weedMat = new THREE.MeshStandardMaterial({
+      color: '#3e7a62', roughness: 0.72, side: THREE.DoubleSide,
+      emissive: '#1e4234', emissiveIntensity: 0.25
+    });
+    var weedGeo = new THREE.PlaneGeometry(0.06, 0.28, 1, 2);
+    weedGeo.translate(0, 0.14, 0);
+    for (var wIdx = 0; wIdx < 16; wIdx++) {
+      var side = (wIdx % 2 === 0) ? -1 : 1;
+      var wx = side * (POND_HALF_W - 0.14 - rng() * 0.18);
+      var wz = POND_ZN + 0.55 + rng() * (POND_LEN - 1.1);
+      var cluster = new THREE.Group();
+      cluster.position.set(wx, -POND_DEPTH + 0.01, wz);
+      for (var b = 0; b < 3; b++) {
+        var blade = new THREE.Mesh(weedGeo, weedMat);
+        blade.rotation.y = (b / 3) * Math.PI * 2 + rng() * 0.6;
+        blade.rotation.x = 0.28 + rng() * 0.32;
+        blade.scale.set(0.8 + rng() * 0.4, 0.75 + rng() * 0.45, 1);
+        cluster.add(blade);
+      }
+      glassPondGroup.add(cluster);
+      pondWeeds.push({ group: cluster, ph: rng() * Math.PI * 2 });
+    }
+
+    var causticsTex = makeCausticsTex();
+    var cMat1 = new THREE.MeshBasicMaterial({
+      map: causticsTex, color: 0xa2ece4, transparent: true, opacity: 0.26,
+      depthWrite: false, blending: THREE.AdditiveBlending
+    });
+    causticMesh1 = new THREE.Mesh(new THREE.PlaneGeometry(POND_W, POND_LEN), cMat1);
+    causticMesh1.rotation.x = -Math.PI / 2; causticMesh1.position.set(0, -POND_DEPTH + 0.11, POND_Z);
+    var cTex2 = causticsTex.clone(); cTex2.needsUpdate = true;
+    var cMat2 = new THREE.MeshBasicMaterial({
+      map: cTex2, color: 0xe6d49e, transparent: true, opacity: 0.14,
+      depthWrite: false, blending: THREE.AdditiveBlending
+    });
+    causticMesh2 = new THREE.Mesh(new THREE.PlaneGeometry(POND_W, POND_LEN), cMat2);
+    causticMesh2.rotation.x = -Math.PI / 2; causticMesh2.position.set(0, -POND_DEPTH + 0.13, POND_Z);
+    glassPondGroup.add(causticMesh1, causticMesh2);
+
+    var headGeo = new THREE.SphereGeometry(1, 12, 9);
+    headGeo.rotateX(Math.PI / 2);
+    var eyeGeo = new THREE.SphereGeometry(0.011, 6, 6);
+
+    var makePecGeo = function(side) {
+      var s = new THREE.Shape();
+      s.moveTo(0, 0);
+      s.quadraticCurveTo(side * 0.048, -0.004, side * 0.068, -0.018);
+      s.quadraticCurveTo(side * 0.052, -0.048, side * 0.012, -0.036);
+      s.lineTo(0, -0.018);
+      s.closePath();
+      var g = new THREE.ShapeGeometry(s);
+      g.rotateX(Math.PI / 2);
+      return g;
+    };
+    var tailShape = new THREE.Shape();
+    tailShape.moveTo(0, 0);
+    tailShape.quadraticCurveTo(0.048, 0.028, 0.095, 0.048);
+    tailShape.quadraticCurveTo(0.064, 0, 0.095, -0.048);
+    tailShape.quadraticCurveTo(0.048, -0.028, 0, 0);
+    var tailGeo = new THREE.ShapeGeometry(tailShape);
+    tailGeo.rotateY(Math.PI / 2);
+
+    var dorsalShape = new THREE.Shape();
+    dorsalShape.moveTo(-0.045, 0);
+    dorsalShape.quadraticCurveTo(-0.01, 0.034, 0.045, 0.012);
+    dorsalShape.lineTo(0.045, 0);
+    dorsalShape.closePath();
+    var dorsalGeo = new THREE.ShapeGeometry(dorsalShape);
+    dorsalGeo.rotateY(Math.PI / 2);
+
+    var shadowGeo = new THREE.PlaneGeometry(0.24, 0.62);
+    shadowGeo.rotateX(-Math.PI / 2);
+    var sharedKoi = {
+      headGeo: headGeo, eyeGeo: eyeGeo,
+      pecGeoL: makePecGeo(-1), pecGeoR: makePecGeo(1),
+      tailGeo: tailGeo, dorsalGeo: dorsalGeo,
+      shadowGeo: shadowGeo,
+      shadowMat: new THREE.MeshBasicMaterial({ map: makeKoiShadowTex(), transparent: true, depthWrite: false })
+    };
+
+    var koiConfigs = [
+      { cx: -0.25, cz: 5.2,  rx: 0.48, rz: 1.15, fx: 0.36, fz: 0.24, ph: 0.2, y: -0.14, sc: 1.28, base: '#f7f1e6', fin: '#f7eee0', spots: [[192,34,26,18,0.1,'#e24624'],[186,74,34,20,-0.2,'#d83a22'],[198,108,22,14,0.15,'#e24624']] },
+      { cx: 0.36,  cz: 4.5,  rx: 0.42, rz: 1.35, fx: -0.32, fz: 0.22, ph: 1.9, y: -0.20, sc: 1.15, base: '#f4b938', fin: '#f6d884', spots: [[192,48,38,26,0,'#df901c'],[190,92,28,18,0.2,'#c87616']] },
+      { cx: -0.18, cz: 3.8,  rx: 0.56, rz: 1.05, fx: 0.40, fz: -0.26, ph: 3.4, y: -0.17, sc: 1.22, base: '#f5f0e6', fin: '#f2ece0', spots: [[192,38,24,18,0,'#dd3426'],[176,74,18,12,0.3,'#1f2026'],[204,88,26,16,-0.2,'#d83622'],[188,106,12,10,0.1,'#1e2026']] },
+      { cx: 0.22,  cz: 5.7,  rx: 0.52, rz: 0.80, fx: -0.42, fz: -0.28, ph: 4.8, y: -0.13, sc: 1.06, base: '#f8f5ef', fin: '#f5f2ec', spots: [[192,28,22,16,0,'#df2c24']] },
+      { cx: 0.02,  cz: 2.8,  rx: 0.62, rz: 1.55, fx: 0.28, fz: 0.20, ph: 2.5, y: -0.23, sc: 1.18, base: '#24262c', fin: '#dcd6cc', spots: [[192,36,28,20,0.2,'#e24424'],[184,74,24,14,-0.1,'#f2ece2'],[202,94,28,18,0.25,'#dc3b22']] },
+      { cx: -0.14, cz: 0.8,  rx: 0.54, rz: 1.65, fx: -0.34, fz: 0.22, ph: 0.9, y: -0.16, sc: 1.24, base: '#628fa8', fin: '#e8b07e', spots: [[160,64,22,42,0,'#e87838'],[224,64,22,42,0,'#e87838'],[192,32,20,16,0,'#527a92']] },
+      { cx: 0.28,  cz: -0.8, rx: 0.48, rz: 1.45, fx: 0.30, fz: -0.24, ph: 4.1, y: -0.21, sc: 1.30, base: '#f6f0e4', fin: '#f8e6c8', spots: [[192,34,30,22,-0.1,'#ee7a22'],[186,80,32,22,0.15,'#e86c1c']] },
+      { cx: -0.30, cz: -2.2, rx: 0.44, rz: 1.25, fx: 0.38, fz: 0.26, ph: 1.4, y: -0.14, sc: 1.12, base: '#f6efe2', fin: '#f2e8da', spots: [[190,46,28,22,0.2,'#d83a26'],[196,92,24,18,-0.2,'#d83a26'],[176,66,14,12,0,'#222226']] },
+      { cx: 0.16,  cz: -3.0, rx: 0.52, rz: 0.90, fx: -0.36, fz: 0.30, ph: 5.2, y: -0.19, sc: 1.05, base: '#f2e9d8', fin: '#f5ecd8', spots: [[192,48,34,26,0,'#e4b856'],[192,92,24,16,0,'#d8a43c']] },
+      { cx: -0.05, cz: -1.3, rx: 0.58, rz: 1.70, fx: -0.26, fz: -0.18, ph: 3.0, y: -0.24, sc: 1.16, base: '#f8f2e8', fin: '#f5ece0', spots: [[188,36,28,20,0.1,'#e24e28'],[200,82,30,22,-0.1,'#e24e28']] }
+    ];
+
+    koiList = [];
+    koiConfigs.forEach(function(cfg) {
+      var koi = buildArticulatedKoi(cfg, sharedKoi);
+      glassPondGroup.add(koi.shadow);
+      glassPondGroup.add(koi.root);
+      koiList.push(koi);
+    });
+
+    pondSurfRipples = [];
+    var sRipGeo = new THREE.RingGeometry(0.11, 0.135, 36);
+    sRipGeo.rotateX(-Math.PI / 2);
+    for (var ri = 0; ri < 10; ri++) {
+      var rMesh = new THREE.Mesh(sRipGeo, new THREE.MeshBasicMaterial({
+        color: 0xdff6f6, transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide
+      }));
+      rMesh.visible = false;
+      glassPondGroup.add(rMesh);
+      pondSurfRipples.push({ mesh: rMesh, active: false, age: 0, life: 2.0, maxScale: 2.0 });
+    }
+
+    var glassMat = new THREE.MeshBasicMaterial({
+      map: makeGlassOverlayTex(), transparent: true, opacity: 0.92, depthWrite: false
+    });
+    pondGlassMesh = new THREE.Mesh(new THREE.PlaneGeometry(POND_W, POND_LEN), glassMat);
+    pondGlassMesh.rotation.x = -Math.PI / 2;
+    pondGlassMesh.position.set(0, -0.002, POND_Z);
+    glassPondGroup.add(pondGlassMesh);
+
+    scene.add(glassPondGroup);
+  }
+
+  function addFloorPanel(x0, x1, z0, z1) {
+    var pw = x1 - x0, pl = z1 - z0;
+    var cx = (x0 + x1) / 2, cz = (z0 + z1) / 2;
+    var geo = new THREE.PlaneGeometry(pw, pl);
+    var pos = geo.attributes.position, uv = geo.attributes.uv;
+    for (var i = 0; i < pos.count; i++) {
+      var wx = cx + pos.getX(i);
+      var wz = cz - pos.getY(i);
+      uv.setXY(i, (wx + HALF_W) / W, (Z_S - wz) / LEN);
+    }
+    uv.needsUpdate = true;
+    var m = new THREE.Mesh(geo, floorMat);
+    m.rotation.x = -Math.PI / 2;
+    m.position.set(cx, 0, cz);
+    scene.add(m);
+    return m;
+  }
+
+  function syncPondBtn() {
+    var b = document.getElementById('tog-pond');
+    if (!b) return;
+    b.textContent = state.glassPondOn ? '玻璃魚池：開' : '玻璃魚池：關';
+    b.classList.toggle('active', state.glassPondOn);
+  }
+
+  function applyPondVisibility() {
+    if (!state.threeReady) return;
+    if (glassPondGroup) glassPondGroup.visible = state.glassPondOn;
+    if (floorSolidMesh) floorSolidMesh.visible = !state.glassPondOn;
+    floorSurroundMeshes.forEach(function(m) { m.visible = state.glassPondOn; });
+    if (benchShadowFull) benchShadowFull.visible = !state.glassPondOn;
+    if (benchLegShadowL) benchLegShadowL.visible = state.glassPondOn;
+    if (benchLegShadowR) benchLegShadowR.visible = state.glassPondOn;
+  }
 
   function calcFov() { return (window.innerWidth / window.innerHeight < 0.85) ? 64 : 50; }
 
@@ -3794,7 +4327,16 @@
 
       floorMesh = new THREE.Mesh(new THREE.PlaneGeometry(W, LEN), floorMat);
       floorMesh.rotation.x = -Math.PI / 2; floorMesh.position.set(0, 0, (Z_N + Z_S) / 2);
-      scene.add(floorMesh);
+      floorSolidMesh = floorMesh;
+      scene.add(floorSolidMesh);
+
+      floorSurroundMeshes = [
+        addFloorPanel(-HALF_W, HALF_W, Z_N, POND_ZN),
+        addFloorPanel(-HALF_W, HALF_W, POND_ZS, Z_S),
+        addFloorPanel(-HALF_W, -POND_HALF_W, POND_ZN, POND_ZS),
+        addFloorPanel(POND_HALF_W, HALF_W, POND_ZN, POND_ZS)
+      ];
+      buildGlassPond();
 
       /* ----- 暮色柔和暖光貼片與靜夜暖窗地光 ----- */
       duskDecal = new THREE.Mesh(
@@ -3877,7 +4419,6 @@
 
       windowMeshes = [];
       [-5.75, 5.75].forEach(function(wx) {
-        // 荷塘山水光窗：保留極簡齊平外框（無窗內格柵線條、無凸出端頭）
         var winW = 2.35, winH = 3.45, ft = 0.055, fd = PART_T + 0.036;
         var side = wx < 0 ? 'left' : 'right';
         var matW = side === 'left' ? shojiMat : shojiMatR;
@@ -3979,20 +4520,24 @@
       dustPoints = new THREE.Points(dGeo, dMat);
       scene.add(dustPoints);
 
-      /* ----- 低矮極簡煙燻胡桃木長椅 ----- */
+      /* ----- 低矮極簡煙燻胡桃木長椅（跨越玻璃魚池兩側，如美術館小橋） ----- */
       benchGroup = new THREE.Group();
-      var seat = new THREE.Mesh(new THREE.BoxGeometry(2.3, 0.07, 0.56), trimMat);
+      var seat = new THREE.Mesh(new THREE.BoxGeometry(2.76, 0.07, 0.56), trimMat);
       seat.position.set(0, 0.305, -1.2); benchGroup.add(seat);
-      [-0.88, 0.88].forEach(function(lx) {
-        var leg = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.27, 0.44), trimMat);
+      [-1.18, 1.18].forEach(function(lx) {
+        var leg = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.27, 0.44), trimMat);
         leg.position.set(lx, 0.135, -1.2); benchGroup.add(leg);
       });
-      var bSh = new THREE.Mesh(
-        new THREE.PlaneGeometry(2.75, 0.96),
-        new THREE.MeshBasicMaterial({ map: makeArtShadowTex(false), transparent: true, depthWrite: false })
-      );
-      bSh.rotation.x = -Math.PI / 2; bSh.position.set(0, 0.004, -1.2); benchGroup.add(bSh);
+      var bShMat = new THREE.MeshBasicMaterial({ map: makeArtShadowTex(false), transparent: true, depthWrite: false });
+      benchShadowFull = new THREE.Mesh(new THREE.PlaneGeometry(3.15, 0.96), bShMat);
+      benchShadowFull.rotation.x = -Math.PI / 2; benchShadowFull.position.set(0, 0.004, -1.2);
+      benchGroup.add(benchShadowFull);
+      benchLegShadowL = new THREE.Mesh(new THREE.PlaneGeometry(0.36, 0.68), bShMat);
+      benchLegShadowL.rotation.x = -Math.PI / 2; benchLegShadowL.position.set(-1.18, 0.004, -1.2);
+      benchLegShadowR = benchLegShadowL.clone(); benchLegShadowR.position.x = 1.18;
+      benchGroup.add(benchLegShadowL, benchLegShadowR);
       scene.add(benchGroup);
+      applyPondVisibility();
 
       /* ----- 13 件 3D 浮雕作品（2.2cm 超薄無白邊背板 + 壓暗側邊 + 緊貼正面） ----- */
       var sqShadowTex = makeArtShadowTex(false);
@@ -4092,10 +4637,14 @@
           return;
         }
         if (hitArt.length) { focusArtwork(hitArt[0].object.userData.idx, true); return; }
-        var hitFl = ray.intersectObject(floorMesh, false);
+        var floorTargets = state.glassPondOn ? floorSurroundMeshes.concat([pondGlassMesh]) : [floorSolidMesh];
+        var hitFl = ray.intersectObjects(floorTargets, false);
         if (hitFl.length) {
           stopTour();
           var pt = hitFl[0].point;
+          if (state.glassPondOn && hitFl[0].object === pondGlassMesh) {
+            onGlassPondClick(pt.x, pt.z);
+          }
           var tx = Math.max(-HALF_W + 0.9, Math.min(HALF_W - 0.9, pt.x));
           var tz = Math.max(Z_N + 1.1, Math.min(Z_S - 1.0, pt.z));
           triggerRipple(tx, tz);
@@ -4155,7 +4704,6 @@
           if (camera.position.distanceTo(camTarget) < 0.04) isMove = false;
         }
 
-        // 過門音景自動切換（±0.25m 遲滯區防抖動）
         if (state.currentHall === 'front' && camera.position.z < PART_Z - 0.25) {
           setHall('inner', true);
         } else if (state.currentHall === 'inner' && camera.position.z > PART_Z + 0.25) {
@@ -4189,6 +4737,93 @@
           rippleRing1.material.opacity = 0.72 * (1 - pr);
           rippleRing2.material.opacity = 0.52 * (1 - pr);
           if (pr >= 1) { rippleActive = false; rippleGroup.visible = false; }
+        }
+
+        if (state.glassPondOn && glassPondGroup) {
+          if (causticMesh1 && causticMesh1.material.map) {
+            causticMesh1.material.map.offset.x = (elapsed * 0.018) % 1;
+            causticMesh1.material.map.offset.y = (elapsed * 0.012) % 1;
+          }
+          if (causticMesh2 && causticMesh2.material.map) {
+            causticMesh2.material.map.offset.x = (-elapsed * 0.014) % 1;
+            causticMesh2.material.map.offset.y = (elapsed * 0.016) % 1;
+          }
+          for (var wi = 0; wi < pondWeeds.length; wi++) {
+            var wd = pondWeeds[wi];
+            wd.group.rotation.z = Math.sin(elapsed * 0.9 + wd.ph) * 0.08;
+            wd.group.rotation.x = Math.cos(elapsed * 0.7 + wd.ph) * 0.06;
+          }
+          for (var ki = 0; ki < koiList.length; ki++) {
+            var k = koiList[ki];
+            var kt = elapsed + k.ph;
+            var tx = k.cx + Math.sin(kt * k.fx) * k.rx;
+            var tz = k.cz + Math.cos(kt * k.fz) * k.rz;
+            var tvx = Math.cos(kt * k.fx) * k.rx * k.fx;
+            var tvz = -Math.sin(kt * k.fz) * k.rz * k.fz;
+
+            k.ovx -= k.ox * 2.2 * dt;
+            k.ovz -= k.oz * 2.2 * dt;
+            var kDamp = Math.exp(-2.8 * dt);
+            k.ovx *= kDamp; k.ovz *= kDamp;
+            k.ox += k.ovx * dt; k.oz += k.ovz * dt;
+            k.wag *= Math.exp(-1.2 * dt);
+
+            k.x = Math.max(-POND_HALF_W + 0.24, Math.min(POND_HALF_W - 0.24, tx + k.ox));
+            k.z = Math.max(POND_ZN + 0.44, Math.min(POND_ZS - 0.44, tz + k.oz));
+            k.vx = tvx + k.ovx * 0.7;
+            k.vz = tvz + k.ovz * 0.7;
+
+            var targetKoiYaw = Math.atan2(k.vx, k.vz);
+            var dyaw = targetKoiYaw - k.yaw;
+            while (dyaw > Math.PI) dyaw -= Math.PI * 2;
+            while (dyaw < -Math.PI) dyaw += Math.PI * 2;
+            k.yaw += dyaw * Math.min(1, dt * 6.0);
+
+            k.root.position.set(k.x, k.y + Math.sin(elapsed * 1.1 + k.ph) * 0.012, k.z);
+            k.root.rotation.y = k.yaw;
+
+            var wFreq = 4.6 + k.wag * 7.5;
+            var wAmp = 1.0 + k.wag * 0.75;
+            var wPh = elapsed * wFreq + k.ph * 2.0;
+            k.headSeg.rotation.y = Math.sin(wPh) * 0.055 * wAmp;
+            k.midSeg.rotation.y = Math.sin(wPh - 0.9) * 0.13 * wAmp;
+            k.rearSeg.rotation.y = Math.sin(wPh - 1.8) * 0.22 * wAmp;
+            k.tailSeg.rotation.y = Math.sin(wPh - 2.7) * 0.34 * wAmp;
+            if (k.pecL) k.pecL.rotation.y = Math.sin(wPh * 0.7) * 0.18;
+            if (k.pecR) k.pecR.rotation.y = -Math.sin(wPh * 0.7) * 0.18;
+
+            k.shadow.position.set(k.x + 0.06, -POND_DEPTH + 0.016, k.z + 0.05);
+            k.shadow.rotation.y = k.yaw;
+          }
+
+          pondAmbAccum += dt;
+          if (pondAmbAccum > 2.4 && koiList.length) {
+            pondAmbAccum = 0;
+            var rk = koiList[Math.floor(Math.random() * koiList.length)];
+            spawnPondSurfaceRipple(rk.x, rk.z, 1.45, 2.0);
+          }
+          if (rainIntensity > 0.08) {
+            pondRainAccum += dt * rainIntensity;
+            if (pondRainAccum > 0.42) {
+              pondRainAccum = 0;
+              spawnPondSurfaceRipple(
+                (Math.random() - 0.5) * (POND_W - 0.28),
+                POND_ZN + 0.26 + Math.random() * (POND_LEN - 0.52),
+                1.25, 1.5
+              );
+            }
+          }
+          for (var srIdx = 0; srIdx < pondSurfRipples.length; srIdx++) {
+            var rpObj = pondSurfRipples[srIdx];
+            if (!rpObj.active) continue;
+            rpObj.age += dt;
+            var ru = Math.min(1, rpObj.age / rpObj.life);
+            var rEase = 1 - Math.pow(1 - ru, 2.4);
+            var sc = 0.18 + rEase * rpObj.maxScale;
+            rpObj.mesh.scale.set(sc, sc, 1);
+            rpObj.mesh.material.opacity = 0.52 * (1 - ru);
+            if (ru >= 1) { rpObj.active = false; rpObj.mesh.visible = false; }
+          }
         }
 
         if (state.touring) {
@@ -4242,6 +4877,16 @@
     var tl = mapToCanvas(-HALF_W, Z_N, cw, ch), br = mapToCanvas(HALF_W, Z_S, cw, ch);
     ctx.strokeStyle = 'rgba(201, 174, 130, 0.55)'; ctx.lineWidth = 3;
     ctx.strokeRect(tl[0], tl[1], br[0] - tl[0], br[1] - tl[1]);
+
+    if (state.glassPondOn) {
+      var ptl = mapToCanvas(-POND_HALF_W, POND_ZN, cw, ch);
+      var pbr = mapToCanvas(POND_HALF_W, POND_ZS, cw, ch);
+      ctx.fillStyle = 'rgba(66, 146, 148, 0.28)';
+      ctx.strokeStyle = 'rgba(148, 214, 210, 0.45)';
+      ctx.lineWidth = 1.5;
+      ctx.fillRect(ptl[0], ptl[1], pbr[0] - ptl[0], pbr[1] - ptl[1]);
+      ctx.strokeRect(ptl[0], ptl[1], pbr[0] - ptl[0], pbr[1] - ptl[1]);
+    }
 
     var py = mapToCanvas(0, PART_Z, cw, ch)[1];
     var doorHalf = THEMES[state.theme].arch ? 1.85 : 2.40;
@@ -4341,7 +4986,7 @@
   function goEntry() {
     stopTour(); state.closeup = false; syncTourBtn();
     document.getElementById('info-card').classList.add('hidden');
-    if (state.threeReady) { planPath(0, 1.66, 8.6); targetYaw = 0; targetPitch = 0.02; }
+    if (state.threeReady) { planPath(0, 1.66, 8.6); targetYaw = 0; targetPitch = -0.02; }
   }
 
   function syncTourBtn() {
@@ -4396,6 +5041,28 @@
       if (duskDecal) duskDecal.visible = false;
       if (nightSpillL) nightSpillL.visible = !th.arch;
       if (nightSpillR) nightSpillR.visible = !th.arch;
+    }
+
+    if (pondBedMat && pondLedMat) {
+      if (tod === 'day') {
+        pondBedMat.emissiveIntensity = 0.24;
+        pondLedMat.color.set('#bce6df'); pondLedMat.opacity = 0.65;
+        if (causticMesh1) { causticMesh1.material.color.set('#a8f0e8'); causticMesh1.material.opacity = 0.26; }
+        if (causticMesh2) { causticMesh2.material.color.set('#f0dc9e'); causticMesh2.material.opacity = 0.14; }
+        koiList.forEach(function(k) { k.bodyMat.emissiveIntensity = 0.30; });
+      } else if (tod === 'dusk') {
+        pondBedMat.emissiveIntensity = 0.30;
+        pondLedMat.color.set('#ffc882'); pondLedMat.opacity = 0.80;
+        if (causticMesh1) { causticMesh1.material.color.set('#ffd096'); causticMesh1.material.opacity = 0.24; }
+        if (causticMesh2) { causticMesh2.material.color.set('#a0dcd4'); causticMesh2.material.opacity = 0.14; }
+        koiList.forEach(function(k) { k.bodyMat.emissiveIntensity = 0.42; });
+      } else {
+        pondBedMat.emissiveIntensity = 0.36;
+        pondLedMat.color.set('#8fd6cf'); pondLedMat.opacity = 0.90;
+        if (causticMesh1) { causticMesh1.material.color.set('#96dcd8'); causticMesh1.material.opacity = 0.24; }
+        if (causticMesh2) { causticMesh2.material.color.set('#e8c482'); causticMesh2.material.opacity = 0.16; }
+        koiList.forEach(function(k) { k.bodyMat.emissiveIntensity = 0.50; });
+      }
     }
 
     scene.background.copy(bgCol);
@@ -4809,10 +5476,8 @@
     ctx.fillStyle = '#f2e0be'; ctx.font = '400 32px "Noto Serif TC", serif';
     ctx.fillText('「' + a.bless + '」', 540, boxY + 74);
 
-    ctx.fillStyle = '#d8cbb8'; ctx.font = '400 30px "Noto Serif TC", serif';
-    ctx.fillText('創作者｜林貞佑', 540, 1700);
     ctx.fillStyle = '#9e9283'; ctx.font = '300 24px "Noto Sans TC", sans-serif';
-    ctx.fillText('imimdesignstudio.com/Art-YoYo/', 540, 1762);
+    ctx.fillText('imimdesignstudio.com/Art-YoYo/', 540, 1736);
 
     state.shareUrl = c.toDataURL('image/png');
     document.getElementById('fc-share-img').src = state.shareUrl;
@@ -4866,17 +5531,15 @@
 
     var d = new Date();
     var dateStr = d.getFullYear() + '.' + pad2(d.getMonth() + 1) + '.' + pad2(d.getDate());
-    ctx.fillStyle = '#e5ddd0'; ctx.font = '400 32px "Noto Serif TC", serif';
-    ctx.fillText('創作者｜林貞佑', 540, 1020);
     ctx.fillStyle = '#c9ae82'; ctx.font = '300 26px "Noto Sans TC", sans-serif';
-    ctx.fillText(dateStr, 540, 1084);
+    ctx.fillText(dateStr, 540, 1048);
     ctx.fillStyle = '#9e9283'; ctx.font = '300 24px "Noto Sans TC", sans-serif';
-    ctx.fillText('imimdesignstudio.com/Art-YoYo/', 540, 1146);
+    ctx.fillText('imimdesignstudio.com/Art-YoYo/', 540, 1112);
 
     state.completeUrl = c.toDataURL('image/png');
     document.getElementById('cp-img').src = state.completeUrl;
     document.getElementById('cp-sub').textContent = cnt === 13
-      ? '恭喜圓滿拾得十三枚無住印記，感謝與林貞佑共赴一場金剛經靜觀之約。'
+      ? '恭喜圓滿拾得十三枚無住印記，感謝共赴一場金剛經靜觀之約。'
       : ('目前已拾得 ' + cnt + ' / 13 枚無住印記，繼續走訪展廳即可集滿圓滿紀念。');
     document.getElementById('complete-modal').classList.remove('hidden');
   }
@@ -4908,7 +5571,7 @@
     cv.style.display = 'none'; cv.classList.add('hidden');
     document.getElementById('topbar').classList.remove('hidden');
     document.getElementById('bottom-bar').classList.remove('hidden');
-    renderCatalog(); renderStampGrid(); syncTuneUI(); syncWindowBtns(); updateSoundUI(); render2D();
+    renderCatalog(); renderStampGrid(); syncTuneUI(); syncWindowBtns(); syncPondBtn(); updateSoundUI(); render2D();
     switchMode(mode || '3d');
   };
 
@@ -4916,7 +5579,6 @@
   document.getElementById('btn-enter-2d').addEventListener('click', function() { window.__enterGallery('2d'); });
   document.querySelectorAll('[data-theme]').forEach(function(b) { b.onclick = function() { applyTheme(this.dataset.theme); }; });
 
-  // 晝／暮／夜光影與竹影・蝶鳥控制
   document.getElementById('tb-tod').onclick = function() {
     var order = ['day', 'dusk', 'night'];
     var next = order[(order.indexOf(state.timeOfDay) + 1) % order.length];
@@ -4939,8 +5601,16 @@
     toast('窗景動態：' + FAUNA_LABELS[state.faunaMode]);
   };
   syncWindowBtns();
+  document.getElementById('tog-pond').onclick = function() {
+    state.glassPondOn = !state.glassPondOn;
+    syncPondBtn();
+    persistPrefs();
+    applyPondVisibility();
+    if (state.mapOpen) drawMinimap();
+    toast(state.glassPondOn ? '已開啟玻璃魚池地板' : '已切換為全實木／石材地板');
+  };
+  syncPondBtn();
 
-  // 靜心選單浮動面板
   document.getElementById('bb-zen').onclick = function(e) {
     e.stopPropagation();
     state.zenPopoverOpen = !state.zenPopoverOpen;
@@ -5170,7 +5840,7 @@
     ctx.fillStyle = '#c9ae82'; ctx.font = '400 26px "Noto Serif TC", serif';
     ctx.fillText('取自《金剛經》・臨摹自「如是・無住」線上展', 540, 946);
     ctx.fillStyle = '#dfd5c6'; ctx.font = '300 22px "Noto Serif TC", serif';
-    ctx.fillText('原作意象：林貞佑  ｜  imimdesignstudio.com/Art-YoYo/', 540, 992);
+    ctx.fillText('imimdesignstudio.com/Art-YoYo/', 540, 992);
     calState.exportUrl = ex.toDataURL('image/png');
     document.getElementById('cal-export-img').src = calState.exportUrl;
     document.getElementById('cal-draw-view').classList.add('hidden');
@@ -5223,7 +5893,7 @@
   function runMedLoop() {
     if (!medState.open) return;
     var elap = (performance.now() - medState.startMs) / 1000;
-    var phase = (elap % 8.0) / 8.0; // 0..0.5 吸氣, 0.5..1 吐氣
+    var phase = (elap % 8.0) / 8.0;
     var breath = 0.5 - 0.5 * Math.cos(phase * Math.PI * 2);
     var sc = 0.975 + breath * 0.055;
     document.getElementById('med-art-wrap').style.transform = 'scale(' + sc.toFixed(4) + ')';
