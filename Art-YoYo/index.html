@@ -3929,7 +3929,7 @@
     var skinTex = makeKoiSkinTex(cfg);
     var bodyMat = new THREE.MeshStandardMaterial({
       map: skinTex, roughness: 0.36, metalness: 0.04,
-      emissiveMap: skinTex, emissive: new THREE.Color(0xffffff), emissiveIntensity: 0.30
+      emissiveMap: skinTex, emissive: new THREE.Color(0xffffff), emissiveIntensity: 0.36
     });
     var finMat = new THREE.MeshBasicMaterial({
       color: cfg.fin, transparent: true, opacity: 0.72, side: THREE.DoubleSide
@@ -3987,6 +3987,7 @@
     rearSeg.add(tailSeg);
 
     var shadow = new THREE.Mesh(shared.shadowGeo, shared.shadowMat);
+    shadow.renderOrder = 1;
     shadow.scale.set(cfg.sc, 1, cfg.sc);
     shadow.position.set(cfg.cx, -POND_DEPTH + 0.016, cfg.cz);
 
@@ -4045,7 +4046,7 @@
     var bedTex = makePondBedTex();
     pondBedMat = new THREE.MeshStandardMaterial({
       map: bedTex, roughness: 0.94, metalness: 0.0,
-      emissiveMap: bedTex, emissive: new THREE.Color(0xffffff), emissiveIntensity: 0.24
+      emissiveMap: bedTex, emissive: new THREE.Color(0xffffff), emissiveIntensity: 0.30
     });
     var bedMesh = new THREE.Mesh(new THREE.PlaneGeometry(POND_W, POND_LEN), pondBedMat);
     bedMesh.rotation.x = -Math.PI / 2;
@@ -4088,7 +4089,7 @@
     var stoneMats = stonePalette.map(function(hex) {
       return new THREE.MeshStandardMaterial({
         color: hex, roughness: 0.42, metalness: 0.04,
-        emissive: hex, emissiveIntensity: 0.14
+        emissive: hex, emissiveIntensity: 0.16
       });
     });
     var pebbleGeo = new THREE.SphereGeometry(1, 10, 7);
@@ -4140,6 +4141,7 @@
     });
     causticMesh1 = new THREE.Mesh(new THREE.PlaneGeometry(POND_W, POND_LEN), cMat1);
     causticMesh1.rotation.x = -Math.PI / 2; causticMesh1.position.set(0, -POND_DEPTH + 0.11, POND_Z);
+    causticMesh1.renderOrder = 1;
     var cTex2 = causticsTex.clone(); cTex2.needsUpdate = true;
     var cMat2 = new THREE.MeshBasicMaterial({
       map: cTex2, color: 0xe6d49e, transparent: true, opacity: 0.14,
@@ -4147,6 +4149,7 @@
     });
     causticMesh2 = new THREE.Mesh(new THREE.PlaneGeometry(POND_W, POND_LEN), cMat2);
     causticMesh2.rotation.x = -Math.PI / 2; causticMesh2.position.set(0, -POND_DEPTH + 0.13, POND_Z);
+    causticMesh2.renderOrder = 1;
     glassPondGroup.add(causticMesh1, causticMesh2);
 
     var headGeo = new THREE.SphereGeometry(1, 12, 9);
@@ -4218,17 +4221,19 @@
       var rMesh = new THREE.Mesh(sRipGeo, new THREE.MeshBasicMaterial({
         color: 0xdff6f6, transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide
       }));
+      rMesh.renderOrder = 2;
       rMesh.visible = false;
       glassPondGroup.add(rMesh);
       pondSurfRipples.push({ mesh: rMesh, active: false, age: 0, life: 2.0, maxScale: 2.0 });
     }
 
     var glassMat = new THREE.MeshBasicMaterial({
-      map: makeGlassOverlayTex(), transparent: true, opacity: 0.92, depthWrite: false
+      map: makeGlassOverlayTex(), transparent: true, opacity: 0.78, depthWrite: false
     });
     pondGlassMesh = new THREE.Mesh(new THREE.PlaneGeometry(POND_W, POND_LEN), glassMat);
     pondGlassMesh.rotation.x = -Math.PI / 2;
     pondGlassMesh.position.set(0, -0.002, POND_Z);
+    pondGlassMesh.renderOrder = 3;
     glassPondGroup.add(pondGlassMesh);
 
     scene.add(glassPondGroup);
@@ -4260,7 +4265,6 @@
   }
 
   function applyPondVisibility() {
-    if (!state.threeReady) return;
     if (glassPondGroup) glassPondGroup.visible = state.glassPondOn;
     if (floorSolidMesh) floorSolidMesh.visible = !state.glassPondOn;
     floorSurroundMeshes.forEach(function(m) { m.visible = state.glassPondOn; });
@@ -4328,6 +4332,7 @@
       floorMesh = new THREE.Mesh(new THREE.PlaneGeometry(W, LEN), floorMat);
       floorMesh.rotation.x = -Math.PI / 2; floorMesh.position.set(0, 0, (Z_N + Z_S) / 2);
       floorSolidMesh = floorMesh;
+      floorSolidMesh.visible = !state.glassPondOn;
       scene.add(floorSolidMesh);
 
       floorSurroundMeshes = [
@@ -4363,11 +4368,13 @@
         new THREE.MeshBasicMaterial({ color: 0xdec496, transparent: true, opacity: 0.72, depthWrite: false, side: THREE.DoubleSide })
       );
       rippleRing1.rotation.x = -Math.PI / 2;
+      rippleRing1.renderOrder = 4;
       rippleRing2 = new THREE.Mesh(
         new THREE.RingGeometry(0.10, 0.125, 48),
         new THREE.MeshBasicMaterial({ color: 0xc9ae82, transparent: true, opacity: 0.52, depthWrite: false, side: THREE.DoubleSide })
       );
       rippleRing2.rotation.x = -Math.PI / 2;
+      rippleRing2.renderOrder = 4;
       rippleGroup.add(rippleRing1); rippleGroup.add(rippleRing2);
       scene.add(rippleGroup);
 
@@ -5045,23 +5052,23 @@
 
     if (pondBedMat && pondLedMat) {
       if (tod === 'day') {
-        pondBedMat.emissiveIntensity = 0.24;
-        pondLedMat.color.set('#bce6df'); pondLedMat.opacity = 0.65;
-        if (causticMesh1) { causticMesh1.material.color.set('#a8f0e8'); causticMesh1.material.opacity = 0.26; }
-        if (causticMesh2) { causticMesh2.material.color.set('#f0dc9e'); causticMesh2.material.opacity = 0.14; }
-        koiList.forEach(function(k) { k.bodyMat.emissiveIntensity = 0.30; });
-      } else if (tod === 'dusk') {
         pondBedMat.emissiveIntensity = 0.30;
-        pondLedMat.color.set('#ffc882'); pondLedMat.opacity = 0.80;
-        if (causticMesh1) { causticMesh1.material.color.set('#ffd096'); causticMesh1.material.opacity = 0.24; }
-        if (causticMesh2) { causticMesh2.material.color.set('#a0dcd4'); causticMesh2.material.opacity = 0.14; }
-        koiList.forEach(function(k) { k.bodyMat.emissiveIntensity = 0.42; });
+        pondLedMat.color.set('#bce6df'); pondLedMat.opacity = 0.70;
+        if (causticMesh1) { causticMesh1.material.color.set('#a8f0e8'); causticMesh1.material.opacity = 0.28; }
+        if (causticMesh2) { causticMesh2.material.color.set('#f0dc9e'); causticMesh2.material.opacity = 0.16; }
+        koiList.forEach(function(k) { k.bodyMat.emissiveIntensity = 0.36; });
+      } else if (tod === 'dusk') {
+        pondBedMat.emissiveIntensity = 0.35;
+        pondLedMat.color.set('#ffc882'); pondLedMat.opacity = 0.84;
+        if (causticMesh1) { causticMesh1.material.color.set('#ffd096'); causticMesh1.material.opacity = 0.26; }
+        if (causticMesh2) { causticMesh2.material.color.set('#a0dcd4'); causticMesh2.material.opacity = 0.16; }
+        koiList.forEach(function(k) { k.bodyMat.emissiveIntensity = 0.46; });
       } else {
-        pondBedMat.emissiveIntensity = 0.36;
-        pondLedMat.color.set('#8fd6cf'); pondLedMat.opacity = 0.90;
-        if (causticMesh1) { causticMesh1.material.color.set('#96dcd8'); causticMesh1.material.opacity = 0.24; }
-        if (causticMesh2) { causticMesh2.material.color.set('#e8c482'); causticMesh2.material.opacity = 0.16; }
-        koiList.forEach(function(k) { k.bodyMat.emissiveIntensity = 0.50; });
+        pondBedMat.emissiveIntensity = 0.40;
+        pondLedMat.color.set('#8fd6cf'); pondLedMat.opacity = 0.92;
+        if (causticMesh1) { causticMesh1.material.color.set('#96dcd8'); causticMesh1.material.opacity = 0.26; }
+        if (causticMesh2) { causticMesh2.material.color.set('#e8c482'); causticMesh2.material.opacity = 0.18; }
+        koiList.forEach(function(k) { k.bodyMat.emissiveIntensity = 0.54; });
       }
     }
 
