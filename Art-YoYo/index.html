@@ -464,6 +464,7 @@
     background: #1a1714; border-radius: 8px;
     display: flex; align-items: center; justify-content: center;
     overflow: hidden; position: relative; cursor: grab;
+    touch-action: none;
   }
   .stage-inner { position: relative; display: flex; align-items: center; justify-content: center; max-width: 92%; max-height: 92%; transform-origin: center center; transition: transform 0.12s ease-out; }
   .stage-inner img { display: block; max-width: 100%; max-height: min(52vh, 440px); object-fit: contain; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5); pointer-events: none; }
@@ -1181,7 +1182,7 @@
         { x: 52, y: 74, title: '豐收果實花簇', desc: '胡桃木色小果實與米白小花層次相疊，呼應踏實耕耘後的踏實圓滿。' }
       ]
     },
-    { id: 18, file: 'IMG_0952.jpeg', title: '過去心不可得',     text: '過去心不可得 現在心不可得 未來心不可得 ～金剛經',                                           zone: '後廳西牆',       shape: 'rect', w: 1.06, h: 1.88, size: 1.88, pos: [-7.5,  1.94, -13.8], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { x: 0.233,  y: 0.175, w: 0.538, h: 0.645 }, hasFrame: true, fbStyle: 'lavenderHorizon', edge: '#6a6532', base: '#c9b8cd', ink: '#1d1c1e', fb: ['過去心不可得', '現在心不可得', '未來心不可得'],
+    { id: 18, file: 'IMG_0952.jpeg', title: '過去心不可得',     text: '過去心不可得 現在心不可得 未來心不可得 ～金剛經',                                           zone: '後廳西牆',       shape: 'rect', w: 1.18, h: 1.88, size: 1.88, pos: [-7.5,  1.94, -13.8], rotY: Math.PI / 2,  nx: 1,  nz: 0,  crop: { x: 0.233, y: 0.175, w: 0.538, h: 0.645 }, hasFrame: true, fbStyle: 'lavenderHorizon', edge: '#6a6532', base: '#c9b8cd', ink: '#1d1c1e', fb: ['過去心不可得', '現在心不可得', '未來心不可得'],
       plain: '昨天的已經過去，此刻轉瞬即逝，明天的尚未到來；正因念頭抓不住，才更能鬆開執著、輕盈活在當下。',
       bless: '放下已逝與未至的掛礙，享受這一口平靜的呼吸。',
       medium: '複合媒材・礦物渲染書藝・橄欖金雙層木框\n柔霧淡紫天際過渡至嫩綠原野，三行直書錯落其間，讓深邃哲理充滿詩意與生機。',
@@ -3545,80 +3546,64 @@
 
       rearLight = new THREE.PointLight(0xfff1dc, 0.50, 26); rearLight.position.set(0, 4.4, -13.8); scene.add(rearLight);
 
-      /* ----- 天花 A / B（涵蓋三進式全館） ----- */
-      moonCeil = new THREE.Group();
-      var cZen = new THREE.Mesh(new THREE.PlaneGeometry(W, LEN_TOTAL), ceilMat); cZen.rotation.x = Math.PI / 2; cZen.position.set(0, ROOM_H, (Z_N3 + Z_S) / 2); moonCeil.add(cZen);
-      var dPanel = new THREE.Mesh(new THREE.PlaneGeometry(5.2, 6.2), skyMat); dPanel.rotation.x = Math.PI / 2; dPanel.position.set(0, ROOM_H - 0.02, -1.8); moonCeil.add(dPanel);
-      var dPanel2 = new THREE.Mesh(new THREE.PlaneGeometry(5.6, 6.8), skyMat); dPanel2.rotation.x = Math.PI / 2; dPanel2.position.set(0, ROOM_H - 0.02, -13.8); moonCeil.add(dPanel2);
-      for (var bz = -18.5; bz <= 7.8; bz += 3.28) { var bm = new THREE.Mesh(new THREE.BoxGeometry(W, 0.14, 0.10), trimMat); bm.position.set(0, ROOM_H - 0.07, bz); moonCeil.add(bm); }
-      [-3.75, 0, 3.75].forEach(function(bx) { var bm2 = new THREE.Mesh(new THREE.BoxGeometry(0.10, 0.14, LEN_TOTAL), trimMat); bm2.position.set(bx, ROOM_H - 0.07, (Z_N3 + Z_S) / 2); moonCeil.add(bm2); });
-      scene.add(moonCeil);
+      /* ----- 操控：單指拖曳環顧 / 雙指縮放前後移動 / 點地面或魚池移動+波紋 / 點光窗互動 / 點畫特寫 / 滾輪鍵盤 ----- */
+      var ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), keys = {}, dom = renderer.domElement;
+      var activePtrs = {}, lastPinchDist = 0, pinchUsed = false;
 
-      archCeil = new THREE.Group(); archCeil.visible = false;
-      var cArch = new THREE.Mesh(new THREE.PlaneGeometry(W, LEN_TOTAL), ceilMat); cArch.rotation.x = Math.PI / 2; cArch.position.set(0, ROOM_H, (Z_N3 + Z_S) / 2); archCeil.add(cArch);
-      var cove1 = new THREE.Mesh(new THREE.PlaneGeometry(0.18, LEN_TOTAL - 2), skyMat); cove1.rotation.x = Math.PI / 2; cove1.position.set(-4.2, ROOM_H - 0.02, (Z_N3 + Z_S) / 2); archCeil.add(cove1);
-      var cove2 = cove1.clone(); cove2.position.x = 4.2; archCeil.add(cove2);
-      for (var mz = -18.5; mz <= 7.5; mz += 3.25) { var m2 = new THREE.Mesh(new THREE.BoxGeometry(W, 0.16, 0.14), trimMat); m2.position.set(0, ROOM_H - 0.08, mz); archCeil.add(m2); }
-      scene.add(archCeil);
-
-      /* ----- 天窗光塵微動（延伸至三廳全館 130 顆） ----- */
-      var dCount = 130, dPos = new Float32Array(dCount * 3); dustBasePos = []; dustPhases = [];
-      for (var p = 0; p < dCount; p++) {
-        var px = -6.0 + Math.random() * 12.0, py = 0.65 + Math.random() * 4.30, pz = -19.2 + Math.random() * 27.8;
-        dPos[p * 3] = px; dPos[p * 3 + 1] = py; dPos[p * 3 + 2] = pz;
-        dustBasePos.push([px, py, pz]); dustPhases.push(Math.random() * Math.PI * 2);
+      function getPinchDist(map) {
+        var ks = Object.keys(map);
+        if (ks.length < 2) return 0;
+        var p1 = map[ks[0]], p2 = map[ks[1]];
+        return Math.hypot(p2.x - p1.x, p2.y - p1.y);
       }
-      var dGeo = new THREE.BufferGeometry(); dGeo.setAttribute('position', new THREE.BufferAttribute(dPos, 3));
-      dustPoints = new THREE.Points(dGeo, new THREE.PointsMaterial({ size: 0.085, map: makeDustTex(), transparent: true, opacity: 0.42, depthWrite: false, blending: THREE.AdditiveBlending }));
-      scene.add(dustPoints);
 
-      /* ----- 胡桃木橋形長椅（中廳跨水長椅 ＋ 後廳靜坐長椅） ----- */
-      benchGroup = new THREE.Group();
-      var seat = new THREE.Mesh(new THREE.BoxGeometry(2.76, 0.07, 0.56), trimMat); seat.position.set(0, 0.305, -1.2); benchGroup.add(seat);
-      [-1.18, 1.18].forEach(function(lx) { var leg = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.27, 0.44), trimMat); leg.position.set(lx, 0.135, -1.2); benchGroup.add(leg); });
-      var bShMat = new THREE.MeshBasicMaterial({ map: makeArtShadowTex(false), transparent: true, depthWrite: false });
-      benchShadowFull = new THREE.Mesh(new THREE.PlaneGeometry(3.15, 0.96), bShMat); benchShadowFull.rotation.x = -Math.PI / 2; benchShadowFull.position.set(0, 0.004, -1.2); benchGroup.add(benchShadowFull);
-      benchLegShadowL = new THREE.Mesh(new THREE.PlaneGeometry(0.36, 0.68), bShMat); benchLegShadowL.rotation.x = -Math.PI / 2; benchLegShadowL.position.set(-1.18, 0.004, -1.2);
-      benchLegShadowR = benchLegShadowL.clone(); benchLegShadowR.position.x = 1.18;
-      benchGroup.add(benchLegShadowL, benchLegShadowR);
-      var seat2 = new THREE.Mesh(new THREE.BoxGeometry(2.50, 0.07, 0.56), trimMat); seat2.position.set(0, 0.305, -13.8); benchGroup.add(seat2);
-      [-1.02, 1.02].forEach(function(lx) { var leg2 = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.27, 0.44), trimMat); leg2.position.set(lx, 0.135, -13.8); benchGroup.add(leg2); });
-      var bSh2 = new THREE.Mesh(new THREE.PlaneGeometry(2.90, 0.96), bShMat); bSh2.rotation.x = -Math.PI / 2; bSh2.position.set(0, 0.004, -13.8); benchGroup.add(bSh2);
-      scene.add(benchGroup); applyPondVisibility();
+      // 防止 iOS Safari 將雙指手勢誤判為整頁縮放或捲動
+      dom.addEventListener('touchstart', function(e) {
+        if (e.touches && e.touches.length > 1) e.preventDefault();
+      }, { passive: false });
+      dom.addEventListener('touchmove', function(e) {
+        e.preventDefault();
+      }, { passive: false });
 
-      /* ----- 28 件 3D 浮雕作品（圓形／方形／立體木框／無框灰泥直碑） ----- */
-      var sqShadowTex = makeArtShadowTex(false), ciShadowTex = makeArtShadowTex(true); artMeshes = [];
-      ARTWORKS.forEach(function(a, i) {
-        var aw = a.w || a.size || 1, ah = a.h || a.size || 1;
-        var thick = a.hasFrame ? 0.055 : BOARD_THICK;
-        var ag = new THREE.Group(); ag.position.set(a.pos[0], 0, a.pos[2]); ag.rotation.y = a.rotY;
-        var sh = new THREE.Mesh(new THREE.PlaneGeometry(aw * 1.18, ah * 1.18), new THREE.MeshBasicMaterial({ map: a.shape === 'circle' ? ciShadowTex : sqShadowTex, transparent: true, depthWrite: false }));
-        sh.position.set(0, a.pos[1] - 0.03, 0.006); ag.add(sh);
-        var edgeMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(a.edge).multiplyScalar(a.hasFrame ? 0.65 : 0.36) });
-        if (a.shape === 'circle') {
-          var cyl = new THREE.Mesh(new THREE.CylinderGeometry(aw / 2 - 0.012, aw / 2 - 0.012, thick, 64, 1, true), edgeMat);
-          cyl.rotation.x = Math.PI / 2; cyl.position.set(0, a.pos[1], thick / 2); ag.add(cyl);
-        } else {
-          var box = new THREE.Mesh(new THREE.BoxGeometry(aw - (a.hasFrame ? 0.006 : 0.024), ah - (a.hasFrame ? 0.006 : 0.024), thick), edgeMat);
-          box.position.set(0, a.pos[1], thick / 2); ag.add(box);
+      dom.addEventListener('pointerdown', function(e) {
+        if (state.mode !== '3d') return;
+        activePtrs[e.pointerId] = { x: e.clientX, y: e.clientY };
+        try { dom.setPointerCapture && dom.setPointerCapture(e.pointerId); } catch (err) {}
+        var ks = Object.keys(activePtrs);
+        if (ks.length === 1) {
+          isDragging = true; moved = false; pinchUsed = false; lastPinchDist = 0;
+          lx = e.clientX; ly = e.clientY;
+        } else if (ks.length >= 2) {
+          // 進入雙指縮放：鎖定旋轉與誤點判定，並由當前位置平順接管
+          pinchUsed = true; moved = true; stopTour();
+          if (waypoints.length) { camTarget.copy(camera.position); waypoints = []; }
+          lastPinchDist = getPinchDist(activePtrs);
         }
-        var t = new THREE.CanvasTexture(canvases[i]); t.encoding = THREE.sRGBEncoding; t.minFilter = THREE.LinearFilter; t.magFilter = THREE.LinearFilter; t.anisotropy = Math.min(8, maxAniso);
-        var br = state.globalBr;
-        var fMat = new THREE.MeshBasicMaterial({ map: t, color: new THREE.Color(br, br * 0.99, br * 0.97), transparent: (a.shape === 'circle'), alphaTest: (a.shape === 'circle') ? 0.08 : 0.0, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1 });
-        frontMats[i] = fMat;
-        var fMesh = new THREE.Mesh((a.shape === 'circle') ? new THREE.CircleGeometry(aw / 2, 64) : new THREE.PlaneGeometry(aw, ah), fMat);
-        fMesh.position.set(0, a.pos[1], thick + 0.001); fMesh.userData = { idx: i }; ag.add(fMesh); artMeshes.push(fMesh);
-        var plaque = new THREE.Mesh(new THREE.PlaneGeometry(0.62, 0.13), new THREE.MeshBasicMaterial({ map: makePlaqueTex(a) }));
-        plaque.position.set(0, a.pos[1] - ah / 2 - 0.25, 0.016); plaque.userData = { idx: i }; ag.add(plaque); artMeshes.push(plaque);
-        scene.add(ag);
       });
 
-      /* ----- 操控：拖曳環顧 / 點地面或魚池移動+波紋 / 點光窗互動 / 點畫特寫 / 滾輪鍵盤 ----- */
-      var ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), keys = {}, dom = renderer.domElement;
-
-      dom.addEventListener('pointerdown', function(e) { isDragging = true; moved = false; lx = e.clientX; ly = e.clientY; });
       window.addEventListener('pointermove', function(e) {
-        if (!isDragging || state.mode !== '3d') return;
+        if (!activePtrs[e.pointerId] || state.mode !== '3d') return;
+        activePtrs[e.pointerId] = { x: e.clientX, y: e.clientY };
+        var ks = Object.keys(activePtrs);
+        if (ks.length >= 2) {
+          var curDist = getPinchDist(activePtrs);
+          if (lastPinchDist > 0) {
+            var deltaDist = curDist - lastPinchDist;
+            if (Math.abs(deltaDist) > 0.5) {
+              var unit = Math.max(240, Math.min(window.innerWidth, window.innerHeight));
+              var moveStep = (deltaDist / unit) * 11.5;
+              stopTour();
+              if (waypoints.length) { camTarget.copy(camera.position); waypoints = []; }
+              // 雙指張開向前靠近，捏合向後退開
+              camTarget.x = Math.max(-HALF_W + 0.9, Math.min(HALF_W - 0.9, camTarget.x - Math.sin(yaw) * moveStep));
+              camTarget.z = Math.max(Z_N3 + 1.1, Math.min(Z_S - 1.0, camTarget.z - Math.cos(yaw) * moveStep));
+              isMove = true;
+            }
+          }
+          lastPinchDist = curDist;
+          return;
+        }
+        if (!isDragging || pinchUsed) return;
         var dx = e.clientX - lx, dy = e.clientY - ly;
         if (Math.abs(dx) + Math.abs(dy) > 2) {
           moved = true; stopTour(); waypoints = [];
@@ -3626,9 +3611,25 @@
         }
         lx = e.clientX; ly = e.clientY;
       });
-      window.addEventListener('pointerup', function(e) {
-        if (!isDragging || state.mode !== '3d') return;
-        isDragging = false; if (moved) return;
+
+      function on3DPointerEnd(e, isCancel) {
+        if (!activePtrs[e.pointerId]) return;
+        delete activePtrs[e.pointerId];
+        try { dom.releasePointerCapture && dom.releasePointerCapture(e.pointerId); } catch (err) {}
+        var ks = Object.keys(activePtrs);
+        if (ks.length >= 2) {
+          lastPinchDist = getPinchDist(activePtrs);
+          return;
+        }
+        if (ks.length === 1) {
+          // 剩下一指時同步基準座標，避免鬆開單指時畫面跳動
+          var rem = activePtrs[ks[0]];
+          lx = rem.x; ly = rem.y; lastPinchDist = 0;
+          return;
+        }
+        var shouldTap = (!isCancel && isDragging && !moved && !pinchUsed && state.mode === '3d');
+        isDragging = false; pinchUsed = false; lastPinchDist = 0;
+        if (!shouldTap) return;
         var r = dom.getBoundingClientRect();
         ndc.x = ((e.clientX - r.left) / r.width) * 2 - 1;
         ndc.y = -((e.clientY - r.top) / r.height) * 2 + 1;
@@ -3668,11 +3669,17 @@
           var tz = Math.max(Z_N3 + 1.1, Math.min(Z_S - 1.0, pt.z));
           triggerRipple(tx, tz); planPath(tx, 1.66, tz);
         }
+      }
+      window.addEventListener('pointerup', function(e) { on3DPointerEnd(e, false); });
+      window.addEventListener('pointercancel', function(e) { on3DPointerEnd(e, true); });
+      window.addEventListener('blur', function() {
+        activePtrs = {}; isDragging = false; pinchUsed = false; lastPinchDist = 0;
       });
 
       dom.addEventListener('wheel', function(e) {
         if (state.mode !== '3d') return;
         e.preventDefault(); stopTour();
+        if (waypoints.length) { camTarget.copy(camera.position); waypoints = []; }
         var step = e.deltaY * 0.006;
         camTarget.x = Math.max(-HALF_W + 0.9, Math.min(HALF_W - 0.9, camTarget.x + Math.sin(yaw) * step));
         camTarget.z = Math.max(Z_N3 + 1.1, Math.min(Z_S - 1.0, camTarget.z + Math.cos(yaw) * step));
@@ -4078,28 +4085,133 @@
   };
 
   /* ==================== 全螢幕燈箱 #modal ==================== */
+  var mStage = document.getElementById('m-stage'), mInner = document.getElementById('m-inner');
   var mZoom = 1, mPx = 0, mPy = 0, mDrag = false, mlx = 0, mly = 0;
-  function applyM() {
-    document.getElementById('m-inner').style.transform = 'translate(' + mPx + 'px,' + mPy + 'px) scale(' + mZoom + ')';
-    document.getElementById('m-zval').textContent = mZoom.toFixed(1) + 'x';
-    document.getElementById('m-zrng').value = mZoom;
+  var mPtrs = {}, mPinchDist = 0, mPinchUsed = false, mLastMidX = 0, mLastMidY = 0;
+  var mDownX = 0, mDownY = 0, mMoved = false, mLastTapT = 0, mLastTapX = 0, mLastTapY = 0, mLastTouchToggleT = 0;
+
+  function clampMPan() {
+    if (mZoom <= 1.001) { mZoom = 1; mPx = 0; mPy = 0; return; }
+    var r = mStage.getBoundingClientRect();
+    var maxX = Math.max(80, r.width * 0.55 * (mZoom - 1) + 60);
+    var maxY = Math.max(80, r.height * 0.55 * (mZoom - 1) + 60);
+    mPx = Math.max(-maxX, Math.min(maxX, mPx));
+    mPy = Math.max(-maxY, Math.min(maxY, mPy));
   }
-  function renderHotspots() {
-    var layer = document.getElementById('m-hs-layer'); layer.innerHTML = ''; layer.classList.toggle('hidden', !state.hsOn);
-    document.getElementById('hs-card').classList.add('hidden'); state.activeHs = -1;
-    var a = ARTWORKS[state.cur]; if (!a.hotspots || !a.hotspots.length) return;
-    a.hotspots.forEach(function(h, idx) {
-      var b = document.createElement('button'); b.className = 'hs-dot';
-      b.style.left = h.x + '%'; b.style.top = h.y + '%'; b.title = h.title;
-      b.onclick = function(ev) {
-        ev.stopPropagation(); state.activeHs = idx;
-        layer.querySelectorAll('.hs-dot').forEach(function(d, di) { d.classList.toggle('active', di === idx); });
-        document.getElementById('hs-title').textContent = h.title;
-        document.getElementById('hs-desc').textContent = h.desc;
-        document.getElementById('hs-card').classList.remove('hidden');
-      };
-      layer.appendChild(b);
-    });
+  function applyM() {
+    clampMPan();
+    mInner.style.transform = 'translate(' + mPx + 'px,' + mPy + 'px) scale(' + mZoom + ')';
+    document.getElementById('m-zval').textContent = mZoom.toFixed(1) + 'x';
+    document.getElementById('m-zrng').value = mZoom.toFixed(1);
+  }
+  document.getElementById('m-zrng').oninput = function() {
+    mInner.style.transition = '';
+    mZoom = Number(this.value);
+    if (mZoom === 1) { mPx = 0; mPy = 0; }
+    applyM();
+  };
+  mStage.ondblclick = function(e) {
+    if (e && e.target && e.target.classList.contains('hs-dot')) return;
+    if (performance.now() - mLastTouchToggleT < 450) return;
+    mInner.style.transition = '';
+    mZoom = mZoom > 1.2 ? 1 : 2.0; mPx = 0; mPy = 0; applyM();
+  };
+
+  // 阻止手機瀏覽器在燈箱畫布上觸發整頁縮放或捲動
+  mStage.addEventListener('touchstart', function(e) {
+    if (e.touches && e.touches.length > 1) e.preventDefault();
+  }, { passive: false });
+  mStage.addEventListener('touchmove', function(e) {
+    e.preventDefault();
+  }, { passive: false });
+
+  mStage.addEventListener('pointerdown', function(e) {
+    if (e.target.classList.contains('hs-dot')) return;
+    mPtrs[e.pointerId] = { x: e.clientX, y: e.clientY };
+    try { mStage.setPointerCapture && mStage.setPointerCapture(e.pointerId); } catch (err) {}
+    var ks = Object.keys(mPtrs);
+    if (ks.length === 1) {
+      mDownX = e.clientX; mDownY = e.clientY; mMoved = false; mPinchUsed = false; mPinchDist = 0;
+      if (mZoom > 1) { mDrag = true; mlx = e.clientX; mly = e.clientY; mInner.style.transition = 'none'; }
+    } else if (ks.length >= 2) {
+      var p1 = mPtrs[ks[0]], p2 = mPtrs[ks[1]];
+      mPinchUsed = true; mDrag = false; mMoved = true;
+      mPinchDist = Math.hypot(p2.x - p1.x, p2.y - p1.y);
+      mLastMidX = (p1.x + p2.x) / 2; mLastMidY = (p1.y + p2.y) / 2;
+      mInner.style.transition = 'none';
+    }
+  });
+
+  window.addEventListener('pointermove', function(e) {
+    var modalHidden = document.getElementById('modal').classList.contains('hidden');
+    if (state.spotOn && !modalHidden && (mStage.contains(e.target) || mPtrs[e.pointerId])) {
+      var sr0 = mStage.getBoundingClientRect();
+      var sx = ((e.clientX - sr0.left) / sr0.width) * 100, sy = ((e.clientY - sr0.top) / sr0.height) * 100;
+      document.getElementById('spotlight-ov').style.background = 'radial-gradient(circle 135px at ' + sx + '% ' + sy + '%, rgba(0,0,0,0) 0%, rgba(0,0,0,0.22) 55%, rgba(8,6,4,0.88) 100%)';
+    }
+    if (!mPtrs[e.pointerId]) return;
+    mPtrs[e.pointerId] = { x: e.clientX, y: e.clientY };
+    var ks = Object.keys(mPtrs);
+    if (ks.length >= 2) {
+      var p1 = mPtrs[ks[0]], p2 = mPtrs[ks[1]];
+      var curDist = Math.hypot(p2.x - p1.x, p2.y - p1.y);
+      var midX = (p1.x + p2.x) / 2, midY = (p1.y + p2.y) / 2;
+      if (mPinchDist > 8) {
+        var nextZoom = Math.max(1, Math.min(2.8, mZoom * (curDist / mPinchDist)));
+        var sr = mStage.getBoundingClientRect();
+        var fx = midX - (sr.left + sr.width / 2), fy = midY - (sr.top + sr.height / 2);
+        var ratio = nextZoom / mZoom;
+        // 以雙指中心點為焦點進行縮放並支援同步拖曳平移
+        mPx = fx - (fx - mPx) * ratio + (midX - mLastMidX);
+        mPy = fy - (fy - mPy) * ratio + (midY - mLastMidY);
+        mZoom = nextZoom;
+        applyM();
+      }
+      mPinchDist = curDist; mLastMidX = midX; mLastMidY = midY;
+      return;
+    }
+    if (Math.hypot(e.clientX - mDownX, e.clientY - mDownY) > 6) mMoved = true;
+    if (mDrag && !mPinchUsed) {
+      mPx += e.clientX - mlx; mPy += e.clientY - mly; mlx = e.clientX; mly = e.clientY;
+      applyM();
+    }
+  });
+
+  function onMPointerEnd(e, isCancel) {
+    if (!mPtrs[e.pointerId]) return;
+    delete mPtrs[e.pointerId];
+    try { mStage.releasePointerCapture && mStage.releasePointerCapture(e.pointerId); } catch (err) {}
+    var ks = Object.keys(mPtrs);
+    if (ks.length >= 2) {
+      var p1 = mPtrs[ks[0]], p2 = mPtrs[ks[1]];
+      mPinchDist = Math.hypot(p2.x - p1.x, p2.y - p1.y);
+      mLastMidX = (p1.x + p2.x) / 2; mLastMidY = (p1.y + p2.y) / 2;
+      return;
+    }
+    if (ks.length === 1) {
+      var rem = mPtrs[ks[0]];
+      mlx = rem.x; mly = rem.y; mPinchDist = 0;
+      return;
+    }
+    var wasTap = (!isCancel && !mMoved && !mPinchUsed && e.pointerType !== 'mouse');
+    mDrag = false; mPinchUsed = false; mPinchDist = 0;
+    mInner.style.transition = '';
+    if (wasTap) {
+      var now = performance.now();
+      if (now - mLastTapT < 280 && Math.hypot(e.clientX - mLastTapX, e.clientY - mLastTapY) < 28) {
+        mLastTouchToggleT = now;
+        mZoom = mZoom > 1.2 ? 1 : 2.0; mPx = 0; mPy = 0; applyM();
+        mLastTapT = 0;
+      } else {
+        mLastTapT = now; mLastTapX = e.clientX; mLastTapY = e.clientY;
+      }
+    }
+  }
+  window.addEventListener('pointerup', function(e) { onMPointerEnd(e, false); });
+  window.addEventListener('pointercancel', function(e) { onMPointerEnd(e, true); });
+  window.addEventListener('blur', function() {
+    mPtrs = {}; mDrag = false; mPinchUsed = false; mPinchDist = 0; mInner.style.transition = '';
+  });
   }
   function setModalTab(tab) {
     state.mTab = tab; var isView = (tab === 'view');
