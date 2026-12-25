@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>如是・無住｜金剛經當代書藝 3D 線上展廳</title>
+<link rel="alternate" hreflang="zh-Hant" href="index.html">
+<link rel="alternate" hreflang="en" href="index-en.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
@@ -516,6 +518,27 @@
     pointer-events: none; opacity: 0; transition: opacity 0.22s ease; max-width: 86vw;
   }
   #toast.show { opacity: 1; }
+
+  /* ================= 語言切換連結（相對路徑 index-en.html） ================= */
+  .cover-lang-bar {
+    display: inline-flex; align-items: center; gap: 4px; padding: 3px;
+    border-radius: 999px; border: 1px solid rgba(201, 174, 130, 0.32);
+    background: rgba(20, 17, 14, 0.55); margin-bottom: 18px;
+  }
+  .cover-lang-btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    text-decoration: none; border: none; background: transparent; color: var(--muted);
+    font-size: 11px; letter-spacing: 0.1em; padding: 4px 12px; border-radius: 999px;
+    cursor: pointer; font-family: var(--sans); transition: background 0.16s, color 0.16s;
+  }
+  .cover-lang-btn:hover { color: var(--ink); }
+  .cover-lang-btn.active { background: var(--gold); color: #231e19; font-weight: 500; cursor: default; }
+  a.tb-btn.lang-pill {
+    text-decoration: none; border-color: rgba(201, 174, 130, 0.45); color: var(--gold);
+    font-weight: 500; letter-spacing: 0.06em;
+  }
+  a.tb-btn.lang-pill:hover { background: rgba(201, 174, 130, 0.18); color: #f6ead4; }
+
 </style>
 </head>
 <body>
@@ -523,6 +546,10 @@
 <!-- 開場封面 -->
 <div id="cover">
   <div class="cover-card">
+    <div class="cover-lang-bar" role="navigation" aria-label="語言切換">
+      <span class="cover-lang-btn active">繁體中文</span>
+      <a class="cover-lang-btn" href="index-en.html" lang="en">English</a>
+    </div>
     <h1 class="cover-title">如是・無住</h1>
     <div class="cover-line"></div>
     <div class="cover-sub" id="cover-sub">金剛經當代書藝 3D 線上展廳｜三進式美術館・28 件典藏</div>
@@ -562,6 +589,7 @@
       <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
       <span id="tb-sound-label">靜音</span>
     </button>
+    <a id="tb-lang" class="tb-btn lang-pill" href="index-en.html" lang="en" title="Switch to English / 切換雙語版">EN</a>
     <button id="tb-settings" class="tb-btn">設定</button>
   </div>
 </header>
