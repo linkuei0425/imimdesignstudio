@@ -135,7 +135,7 @@
   }
   .status-dot { width: 6px; height: 6px; border-radius: 50%; background: #d4a14c; flex-shrink: 0; }
   .status-dot.ok { background: #64b47c; }
-  .tb-right { display: flex; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+  .tb-right { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
   .tb-right::-webkit-scrollbar { display: none; }
   .tb-btn {
     appearance: none; font-size: 11.5px; padding: 4px 9px; border-radius: 999px;
@@ -172,9 +172,8 @@
   #pure-exit:hover { opacity: 1; background: rgba(26, 22, 18, 0.88); }
 
   @media (max-width: 620px) {
-    .tb-brand { font-size: 12px; letter-spacing: 0.06em; }
-    .tb-btn { font-size: 10.5px; padding: 4px 6px; }
-    .status-pill { font-size: 10px; padding: 2px 6px; }
+    .tb-brand { font-size: 12.5px; letter-spacing: 0.06em; }
+    .tb-btn { font-size: 11px; padding: 4px 7px; }
   }
 
   /* ================= 頂部音景浮動面板 ================= */
@@ -583,22 +582,17 @@
 <!-- 純享模式退出按鈕 -->
 <button id="pure-exit" class="hidden">顯示介面</button>
 
-<!-- 頂部窄條 -->
+<!-- 頂部窄條（精簡無擠壓：音景・純享・雙語・設定） -->
 <header id="topbar" class="hidden">
   <div class="tb-left">
     <span class="tb-brand" id="tb-brand">Thusness · Non-Abiding</span>
-    <span class="status-pill" id="status-pill"><span class="status-dot" id="status-dot"></span><span id="status-text">示意</span></span>
   </div>
   <div class="tb-right">
-    <button class="tb-btn active" data-theme="walnut-taupe">溫灰陶泥</button>
-    <button class="tb-btn" data-theme="celadon-ink">青黛石韻</button>
-    <button class="tb-btn" data-theme="charcoal-arch">沉墨岩廊</button>
-    <button id="tb-tod" class="tb-btn" title="切換晝／暮／夜光影氛圍">晨光</button>
-    <button id="tb-pure" class="tb-btn" title="一鍵隱藏所有介面 (快捷鍵 H)">純享</button>
-    <button id="tb-sound" class="tb-btn" title="音景設定">
+    <button id="tb-sound" class="tb-btn" title="Soundscape & Volume">
       <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
-      <span id="tb-sound-label">靜音</span>
+      <span id="tb-sound-label">Mute</span>
     </button>
+    <button id="tb-pure" class="tb-btn" title="Hide UI (Shortcut H)">Zen</button>
     <button id="tb-lang" class="tb-btn lang-pill" title="Switch Language / 切換語言">中文</button>
     <button id="tb-settings" class="tb-btn">Settings</button>
   </div>
@@ -680,120 +674,62 @@
   <div class="ic-body" id="ic-body">一切法無我 得成於忍 ～金剛經</div>
 </section>
 
-<!-- 設定抽屜 -->
+<!-- 設定抽屜（僅保留音量・動畫・蓋章・典藏索引） -->
 <aside id="drawer">
   <div class="drawer-head">
     <h2 id="dr-title">Gallery Settings</h2>
-    <button id="btn-drawer-close" class="btn-sm">關閉</button>
+    <button id="btn-drawer-close" class="btn-sm">Close</button>
   </div>
   <div class="drawer-body">
     <div class="sec">
-      <div class="sec-t" id="dr-sec-light">Lighting & 8-Scene Dynamic Windows</div>
-      <div class="seg" style="margin-bottom:8px">
-        <button class="chip active" data-tod="day">晨光</button>
-        <button class="chip" data-tod="dusk">暮色</button>
-        <button class="chip" data-tod="night">靜夜</button>
-      </div>
+      <div class="sec-t" id="dr-sec-sound">Continuous Spatial Soundscape & Volume</div>
       <div class="seg" style="margin-bottom:6px">
-        <button id="tog-bamboo" class="chip active">動態窗景：開</button>
-        <button id="tog-fauna" class="chip active">蝶鳥：開</button>
-      </div>
-      <div class="seg" style="margin-bottom:6px">
-        <button id="tog-win-cycle" class="chip active">輪播：5秒</button>
-        <button id="btn-win-next" class="chip">立即換畫</button>
-      </div>
-      <div class="diag" id="win-scene-label">目前窗景：荷塘清蓮 × 青綠山水</div>
-    </div>
-
-    <div class="sec">
-      <div class="sec-t" id="dr-sec-decor">Museum Atmosphere & Spatial Decor</div>
-      <div class="seg" style="margin-bottom:6px">
-        <button id="tog-pond" class="chip active">玻璃魚池：開</button>
-        <button id="tog-decor" class="chip active">空間造景：開</button>
-      </div>
-      <div class="seg" style="margin-bottom:6px">
-        <button id="tog-bump" class="chip active">肌理浮雕：開</button>
-        <button id="tog-tint" class="chip active">主色微染：開</button>
-      </div>
-      <div class="seg">
-        <button id="tog-bench" class="chip active">顯示長椅：開</button>
-        <button id="btn-go-rear" class="chip">前往後廳</button>
-      </div>
-    </div>
-
-    <div class="sec">
-      <div class="sec-t" id="dr-sec-sound">Continuous Spatial Soundscape</div>
-      <div class="seg" style="margin-bottom:6px">
-        <button class="chip" data-sound="auto" style="flex:1 1 100%">隨展間自動切換（推薦）</button>
+        <button class="chip" data-sound="auto" style="flex:1 1 100%">Auto-Switch by Hall (Recommended)</button>
       </div>
       <div class="seg" style="margin-bottom:8px">
-        <button class="chip active" data-sound="mute">靜音</button>
-        <button class="chip" data-sound="bowl">頌缽</button>
-        <button class="chip" data-sound="rain">微雨</button>
-        <button class="chip" data-sound="chime">風鈴</button>
+        <button class="chip active" data-sound="mute">Mute</button>
+        <button class="chip" data-sound="bowl">Bowl</button>
+        <button class="chip" data-sound="rain">Rain</button>
+        <button class="chip" data-sound="chime">Chime</button>
       </div>
       <div class="tune-row" style="margin-bottom:4px">
         <label><span id="dr-l-vol">Volume</span><span id="v-vol">65%</span></label>
         <input id="r-vol" type="range" min="0" max="100" value="65">
       </div>
-      <div class="diag" id="dr-sound-status">目前位置：前廳｜目前為靜音狀態</div>
+      <div class="diag" id="dr-sound-status">Location: Front Hall | Muted</div>
+    </div>
+
+    <div class="sec">
+      <div class="sec-t" id="dr-sec-anim">Dynamic Windows & Spatial Animations</div>
+      <div class="seg" style="margin-bottom:6px">
+        <button id="tog-bamboo" class="chip active">Windows: On</button>
+        <button id="tog-fauna" class="chip active">Fauna: On</button>
+      </div>
+      <div class="seg" style="margin-bottom:6px">
+        <button id="tog-win-cycle" class="chip active">Cycle: 5s</button>
+        <button id="btn-win-next" class="chip">Next Scene</button>
+      </div>
+      <div class="seg" style="margin-bottom:6px">
+        <button id="tog-pond" class="chip active">Koi Pond: On</button>
+        <button id="tog-decor" class="chip active">Spatial Decor: On</button>
+      </div>
+      <div class="seg" style="margin-bottom:4px">
+        <button id="btn-go-rear" class="chip">Go to Rear Hall</button>
+      </div>
+      <div class="diag" id="win-scene-label">Current Scene: Lotus Pond × Blue-Green Peaks</div>
     </div>
 
     <div class="sec">
       <div class="sec-t"><span id="dr-sec-stamp-lbl">Non-Abiding Stamp Passport</span> (<span id="stamp-count">0</span>/<span id="stamp-total">28</span>)</div>
       <div class="stamp-grid" id="stamp-grid"></div>
       <div class="seg">
-        <button id="btn-complete-card" class="chip">查看圓滿卡</button>
-        <button id="btn-reset-stamps" class="chip">重設印記</button>
+        <button id="btn-complete-card" class="chip">Completion Card</button>
+        <button id="btn-reset-stamps" class="chip">Reset Stamps</button>
       </div>
     </div>
 
     <div class="sec">
-      <div class="sec-t" id="dr-sec-crop">Framing Alignment & Brightness</div>
-      <div class="seg" style="margin-bottom:8px">
-        <button class="chip active" data-crop="fit">精準貼邊</button>
-        <button class="chip" data-crop="full">完整原照</button>
-      </div>
-      <div class="seg" style="margin-bottom:10px">
-        <button id="tog-auto-edge" class="chip active">智慧去白邊：開</button>
-      </div>
-      <div class="tune-row">
-        <label><span id="dr-l-trim">Global Edge Trim Zoom</span><span id="v-global-trim">102%</span></label>
-        <input id="r-global-trim" type="range" min="96" max="112" value="102">
-      </div>
-      <div class="tune-row" style="margin-bottom:0">
-        <label><span id="dr-l-br">Artwork Brightness</span><span id="v-global-br">93%</span></label>
-        <input id="r-global-br" type="range" min="65" max="105" value="93">
-      </div>
-    </div>
-
-    <div class="sec">
-      <div class="sec-t"><span id="dr-sec-tune-lbl">Per-Work Fine Tune</span> (<span id="tune-label">01</span>)</div>
-      <div class="tune-row">
-        <label><span id="dr-l-scale">Crop Zoom</span><span id="v-scale">100%</span></label>
-        <input id="r-scale" type="range" min="80" max="135" value="100">
-      </div>
-      <div class="tune-row">
-        <label><span id="dr-l-ox">X Offset</span><span id="v-ox">0%</span></label>
-        <input id="r-ox" type="range" min="-20" max="20" value="0">
-      </div>
-      <div class="tune-row">
-        <label><span id="dr-l-oy">Y Offset</span><span id="v-oy">0%</span></label>
-        <input id="r-oy" type="range" min="-20" max="20" value="0">
-      </div>
-      <div class="seg" style="margin-top:6px">
-        <button id="btn-reset-tune" class="chip">重置此件</button>
-        <button id="btn-reset-all-tunes" class="chip">重置全部微調</button>
-      </div>
-      <label class="file-btn">
-        <span id="dr-l-replace">Replace This Artwork Image</span>
-        <input id="inp-file" type="file" accept="image/*">
-      </label>
-      <div class="diag" id="diag-line">檔名狀態：正在檢測同資料夾原照…</div>
-    </div>
-
-    <div class="sec">
-      <div class="sec-t"><span id="cat-total-title">28</span> <span id="dr-sec-cat-lbl">Works Index (Loaded</span> <span id="cat-loaded">0</span>/<span id="cat-total">28</span>)</div>
+      <div class="sec-t"><span id="cat-total-title">28</span> <span id="dr-sec-cat-lbl">Works Index</span></div>
       <div class="cat-list" id="cat-list"></div>
     </div>
   </div>
@@ -1119,7 +1055,7 @@
       coverSub: 'Diamond Sutra Contemporary Calligraphy 3D Exhibition\nThree-Hall Virtual Museum · 28 Works',
       g2dSub: 'Diamond Sutra Contemporary Calligraphy · 28 Works | Front · Non-Abiding · Ten Thousand Forms',
       enter3d: 'Enter 3D Gallery', enter2d: '2D Collection',
-      pureExit: 'Show UI', tbLang: '中文', tbPure: 'Zen View', tbSettings: 'Settings',
+      pureExit: 'Show UI', tbLang: '中文', tbPure: 'Zen', tbSettings: 'Settings',
       themes: { 'walnut-taupe': 'Warm Clay', 'celadon-ink': 'Celadon', 'charcoal-arch': 'Charcoal' },
       tod: { day: 'Morning', dusk: 'Dusk', night: 'Night' },
       halls: { front: 'Front Hall', mid: 'Mid · Non-Abiding', rear: 'Rear · Ten Thousand Forms' },
@@ -1144,13 +1080,10 @@
       icMed: 'Meditate', icZoom: 'Inspect Detail', icClose: 'Hide',
       icVerse: 'Sutra Verse', icPlain: 'Reflection', icMedium: 'Medium',
       drTitle: 'Gallery Settings', close: 'Close',
-      drSecLight: 'Lighting & 8-Scene Dynamic Windows',
-      drSecDecor: 'Museum Atmosphere & Spatial Decor',
-      drSecSound: 'Continuous Spatial Soundscape',
+      drSecAnim: 'Dynamic Windows & Spatial Animations',
+      drSecSound: 'Soundscape & Volume',
       drSecStamp: 'Non-Abiding Stamp Passport',
-      drSecCrop: 'Framing Alignment & Brightness',
-      drSecTune: 'Per-Work Fine Tune',
-      drSecCat: 'Works Index (Loaded',
+      drSecCat: 'Works Index',
       btnWinOn: 'Windows: On', btnWinOff: 'Windows: Off',
       fauna: { all: 'Fauna: On', butterfly: 'Butterflies', bird: 'Birds Only', off: 'Fauna: Off' },
       cycleFmt: function(s) { return s > 0 ? ('Cycle: ' + s + 's') : 'Cycle: Fixed'; },
@@ -1166,7 +1099,7 @@
       lTrim: 'Global Edge Trim Zoom', lBr: 'Artwork Brightness',
       lScale: 'Crop Zoom', lOx: 'X Offset', lOy: 'Y Offset',
       btnResetTune: 'Reset Work', btnResetAll: 'Reset All',
-      lReplace: 'Replace This Artwork Image',
+      
       mView: 'Inspect', mPreview: 'Room Preview', mSpot: 'Spotlight', mHs: 'Hotspots',
       pvScene: 'Room:', pvLiving: 'Wabi-Sabi Living', pvTea: 'Wood Tea Room', pvStudy: 'Study Entry',
       pvWall: 'Wall:', pvSize: 'Size:', pvS: 'S', pvM: 'M', pvL: 'L',
@@ -1259,13 +1192,10 @@
       icMed: '觀照', icZoom: '查看原照放大', icClose: '收合',
       icVerse: '經文原意', icPlain: '白話共鳴', icMedium: '創作媒材',
       drTitle: '展廳設定', close: '關閉',
-      drSecLight: '晝／暮／夜光影與 8 幅輪播光窗',
-      drSecDecor: '美術館質感與空間造景（全零遮擋）',
-      drSecSound: '展廳音景（連續播放・無外部音檔）',
+      drSecAnim: '動態窗景與空間動畫',
+      drSecSound: '展廳音景與音量',
       drSecStamp: '無住印記護照',
-      drSecCrop: '全館去白邊對齊與亮度',
-      drSecTune: '單件微調',
-      drSecCat: '件典藏索引（實景',
+      drSecCat: '件典藏清單',
       btnWinOn: '動態窗景：開', btnWinOff: '動態窗景：關',
       fauna: { all: '蝶鳥：開', butterfly: '僅蝴蝶', bird: '僅飛鳥', off: '蝶鳥：關' },
       cycleFmt: function(s) { return s > 0 ? ('輪播：' + s + '秒') : '輪播：固定'; },
@@ -1281,7 +1211,7 @@
       lTrim: '全域去白邊縮放', lBr: '全部畫作亮度（防反白）',
       lScale: '縮放裁切', lOx: 'X 偏移', lOy: 'Y 偏移',
       btnResetTune: '重置此件', btnResetAll: '重置全部微調',
-      lReplace: '替換此幅作品圖片',
+      
       mView: '鑑賞', mPreview: '空間試掛', mSpot: '暗房聚光', mHs: '肌理熱點',
       pvScene: '情境：', pvLiving: '侘寂客廳', pvTea: '茶室木牆', pvStudy: '書房玄關',
       pvWall: '牆色：', pvSize: '尺寸：', pvS: '小', pvM: '中', pvL: '大',
@@ -1668,26 +1598,31 @@
   var defTune = function() { return { scale: 100, ox: 0, oy: 0 }; };
 
   /* ==================== 全域狀態 ==================== */
+  var RANDOM_THEMES = ['walnut-taupe', 'celadon-ink', 'charcoal-arch'];
+  var RANDOM_TODS = ['day', 'dusk', 'night'];
+  var INIT_THEME = RANDOM_THEMES[Math.floor(Math.random() * RANDOM_THEMES.length)];
+  var INIT_TOD = RANDOM_TODS[Math.floor(Math.random() * RANDOM_TODS.length)];
+
   var state = {
-    theme: 'walnut-taupe',
-    timeOfDay: (savedPrefs.timeOfDay === 'dusk' || savedPrefs.timeOfDay === 'night') ? savedPrefs.timeOfDay : 'day',
+    theme: INIT_THEME,
+    timeOfDay: INIT_TOD,
     bambooOn: (typeof savedPrefs.bambooOn === 'boolean') ? savedPrefs.bambooOn : true,
     faunaMode: (['all', 'butterfly', 'bird', 'off'].indexOf(savedPrefs.faunaMode) >= 0) ? savedPrefs.faunaMode : 'all',
     winCycleSec: (typeof savedPrefs.winCycleSec === 'number') ? savedPrefs.winCycleSec : 5,
     glassPondOn: (typeof savedPrefs.glassPondOn === 'boolean') ? savedPrefs.glassPondOn : true,
     decorOn: (typeof savedPrefs.decorOn === 'boolean') ? savedPrefs.decorOn : true,
-    bumpOn: (typeof savedPrefs.bumpOn === 'boolean') ? savedPrefs.bumpOn : true,
-    tintOn: (typeof savedPrefs.tintOn === 'boolean') ? savedPrefs.tintOn : true,
+    bumpOn: true,
+    tintOn: true,
     pureMode: false,
     routeKey: 'all',
     routeStep: 0,
     mode: '3d',
     cur: 0,
     cropMode: 'fit',
-    autoEdge: (typeof savedPrefs.autoEdge === 'boolean') ? savedPrefs.autoEdge : true,
-    globalTrim: (typeof savedPrefs.globalTrim === 'number') ? savedPrefs.globalTrim : 102,
+    autoEdge: true,
+    globalTrim: 102,
     benchOn: true,
-    globalBr: (typeof savedPrefs.globalBr === 'number') ? savedPrefs.globalBr : 0.93,
+    globalBr: 0.93,
     touring: false,
     closeup: false,
     loaded: 0,
@@ -1716,30 +1651,17 @@
     completeUrl: ''
   };
 
-  var tunes = ARTWORKS.map(function(_, i) {
-    var sv = savedPrefs.tunes && savedPrefs.tunes[i];
-    if (sv && typeof sv.scale === 'number' && typeof sv.ox === 'number' && typeof sv.oy === 'number') {
-      return { scale: sv.scale, ox: sv.ox, oy: sv.oy };
-    }
-    return defTune();
-  });
+  var tunes = ARTWORKS.map(defTune);
   var autoCrops = new Array(ARTWORKS.length).fill(null);
 
   function persistPrefs() {
     saveJson(STORAGE_PREFS_KEY, {
-      tunes: tunes,
-      globalTrim: state.globalTrim,
-      autoEdge: state.autoEdge,
-      globalBr: state.globalBr,
       soundVol: state.soundVol,
-      timeOfDay: state.timeOfDay,
       bambooOn: state.bambooOn,
       faunaMode: state.faunaMode,
       winCycleSec: state.winCycleSec,
       glassPondOn: state.glassPondOn,
-      decorOn: state.decorOn,
-      bumpOn: state.bumpOn,
-      tintOn: state.tintOn
+      decorOn: state.decorOn
     });
   }
 
@@ -2534,23 +2456,11 @@
   }
 
   function updateLoadStatusUI() {
-    var okCount = 0, failed = [], tot = ARTWORKS.length;
-    for (var i = 0; i < tot; i++) {
-      if (fileState[i] === 'ok') okCount++;
-      else if (fileState[i] === 'fail') failed.push(ARTWORKS[i].file);
-    }
+    var okCount = 0, tot = ARTWORKS.length;
+    for (var i = 0; i < tot; i++) { if (fileState[i] === 'ok') okCount++; }
     state.loaded = okCount;
-    var dot = document.getElementById('status-dot'), txt = document.getElementById('status-text');
-    document.getElementById('cat-loaded').textContent = okCount;
-    document.getElementById('cat-total').textContent = tot;
-    document.getElementById('cat-total-title').textContent = tot;
-    var d = L();
-    if (okCount === tot) { dot.classList.add('ok'); txt.textContent = d.statusReal + ' ' + tot + '/' + tot; }
-    else if (okCount > 0) { dot.classList.remove('ok'); txt.textContent = d.statusReal + ' ' + okCount + '/' + tot; }
-    else { dot.classList.remove('ok'); txt.textContent = d.statusDemo + ' (0/' + tot + ')'; }
-    var diag = document.getElementById('diag-line');
-    if (failed.length === 0 && okCount === tot) diag.textContent = d.diagAllOk(tot);
-    else if (failed.length > 0) diag.textContent = d.diagFail(failed);
+    var ct = document.getElementById('cat-total-title');
+    if (ct) ct.textContent = tot;
   }
 
   function tryLoadFile(i, candidates, cIdx) {
@@ -4030,6 +3940,23 @@
         var pil = new THREE.Mesh(new THREE.BoxGeometry(0.32, 2.50, PART_T + 0.08), trimMat); pil.position.set(px, 1.25, PART_Z); archGroup.add(pil);
       });
       var corn = new THREE.Mesh(new THREE.BoxGeometry(W, 0.14, PART_T + 0.10), trimMat); corn.position.set(0, ROOM_H - 0.07, PART_Z); archGroup.add(corn);
+      [{ wx: -5.75, mat: winMatL, side: 'left' }, { wx: 5.75, mat: winMatR, side: 'right' }].forEach(function(cfg) {
+        var pan = new THREE.Mesh(new THREE.PlaneGeometry(2.35, 3.45), cfg.mat);
+        pan.position.set(cfg.wx, 2.38, PART_Z + PART_T / 2 + 0.01);
+        pan.userData = { winSide: cfg.side }; archGroup.add(pan); winClickMeshes.push(pan);
+        var panB = new THREE.Mesh(new THREE.PlaneGeometry(2.35, 3.45), cfg.mat);
+        panB.rotation.y = Math.PI; panB.position.set(cfg.wx, 2.38, PART_Z - PART_T / 2 - 0.01);
+        panB.userData = { winSide: cfg.side }; archGroup.add(panB); winClickMeshes.push(panB);
+        var ft = 0.042, fd = PART_T + 0.036;
+        var fL = new THREE.Mesh(new THREE.BoxGeometry(ft, 3.45 + ft * 2, fd), trimMat);
+        fL.position.set(cfg.wx - 2.35 / 2 - ft / 2, 2.38, PART_Z); archGroup.add(fL);
+        var fR = fL.clone(); fR.position.x = cfg.wx + 2.35 / 2 + ft / 2; archGroup.add(fR);
+        var fT = new THREE.Mesh(new THREE.BoxGeometry(2.35, ft, fd), trimMat);
+        fT.position.set(cfg.wx, 2.38 + 3.45 / 2 + ft / 2, PART_Z); archGroup.add(fT);
+        var fB = fT.clone(); fB.position.y = 2.38 - 3.45 / 2 - ft / 2; archGroup.add(fB);
+      });
+      moonGroup.visible = !th.arch;
+      archGroup.visible = th.arch;
       scene.add(archGroup);
 
       /* ----- 第二隔間牆（中廳無住堂 ⇄ 後廳萬相堂，左右雙側拱門 X = ±6.10） ----- */
@@ -4082,7 +4009,8 @@
       });
       scene.add(moonCeil);
 
-      archCeil = new THREE.Group(); archCeil.visible = false;
+      moonCeil.visible = !th.arch;
+      archCeil = new THREE.Group(); archCeil.visible = th.arch;
       var cArch = new THREE.Mesh(new THREE.PlaneGeometry(W, LEN), ceilMat);
       cArch.rotation.x = Math.PI / 2; cArch.position.set(0, ROOM_H, (Z_N + Z_S) / 2); archCeil.add(cArch);
       [-4.2, 4.2].forEach(function(cx) {
@@ -4398,7 +4326,7 @@
         if (hitArt.length) { focusArtwork(hitArt[0].object.userData.idx, true); return; }
 
         // 2. 點擊左右動態光窗 -> 場景專屬互動反應
-        if (!THEMES[state.theme].arch) {
+        {
           var hitWin = ray.intersectObjects(winClickMeshes, false);
           if (hitWin.length) {
             var side = hitWin[0].object.userData.winSide;
@@ -4668,7 +4596,7 @@
         // 8 幅光窗輪播 & 後廳雲海高窗節流更新 (~15fps，手機流暢省電)
         if (nowMs - lastWinMs >= 66) {
           lastWinMs = nowMs;
-          if (!THEMES[state.theme].arch) drawWindowPairFrame(elapsed, nowMs);
+          drawWindowPairFrame(elapsed, nowMs);
           if (state.decorOn) drawClerestoryFrame(elapsed);
         }
 
@@ -4895,8 +4823,6 @@
   /* ==================== 晝／暮／夜氛圍與主題切換 ==================== */
   function applyAtmosphere() {
     var th = THEMES[state.theme], tod = state.timeOfDay;
-    document.getElementById('tb-tod').textContent = L().tod[tod] || L().tod.day;
-    document.querySelectorAll('[data-tod]').forEach(function(b) { b.classList.toggle('active', b.dataset.tod === tod); });
     document.getElementById('gallery-2d').className = (state.mode === '2d' ? '' : 'hidden') + ' theme-' + state.theme + ' tod-' + tod;
 
     if (!state.threeReady) return;
@@ -4917,7 +4843,7 @@
       ambLight.color.set(0xe8b88a); ambLight.intensity = 0.34;
       dirLight1.color.set(0xffae66); dirLight1.intensity = 0.66; dirLight1.position.set(-10, 5.2, 7.5);
       dirLight2.color.set(0x7b89a6); dirLight2.intensity = 0.24;
-      if (duskDecal) duskDecal.visible = !th.arch;
+      if (duskDecal) duskDecal.visible = true;
       if (nightSpillL) nightSpillL.visible = false; if (nightSpillR) nightSpillR.visible = false;
     } else {
       skyHex = '#3d4a5e'; dustOp = 0.65; washOp = 0.66; rayOp = 0.14; bulbOp = 1.0;
@@ -4927,7 +4853,7 @@
       dirLight1.color.set(0xb9cce8); dirLight1.intensity = 0.28; dirLight1.position.set(-6, 12, 8);
       dirLight2.color.set(0x8090ad); dirLight2.intensity = 0.18;
       if (duskDecal) duskDecal.visible = false;
-      if (nightSpillL) nightSpillL.visible = !th.arch; if (nightSpillR) nightSpillR.visible = !th.arch;
+      if (nightSpillL) nightSpillL.visible = true; if (nightSpillR) nightSpillR.visible = true;
     }
 
     updateDominantTint();
@@ -5007,10 +4933,9 @@
     var l = document.getElementById('cat-list'); l.innerHTML = '';
     ARTWORKS.forEach(function(a, i) {
       var el = document.createElement('div'); el.className = 'cat-item' + (i === state.cur ? ' current' : '');
-      var ok = fileState[i] === 'ok', got = !!state.stamps[a.id];
+      var got = !!state.stamps[a.id];
       el.innerHTML = '<div class="cat-dot ' + (a.shape === 'circle' ? 'circle' : '') + (got ? ' got' : '') + '"></div>' +
-        '<span class="n">' + pad2(a.id) + '</span><span class="t">' + artTitleBi(a) + '</span>' +
-        '<span class="st ' + (ok ? 'ok' : '') + '">' + (ok ? L().statusReal : L().statusDemo) + '</span>';
+        '<span class="n">' + pad2(a.id) + '</span><span class="t">' + artTitleBi(a) + '</span>';
       el.onclick = function() {
         document.getElementById('drawer').classList.remove('open');
         if (state.mode === '3d') focusArtwork(i, true); else openModal(i);
@@ -5019,20 +4944,7 @@
     });
   }
 
-  function syncTuneUI() {
-    var a = ARTWORKS[state.cur], tn = tunes[state.cur];
-    document.getElementById('tune-label').textContent = pad2(a.id) + ' ' + artTitle(a);
-    ['scale', 'ox', 'oy'].forEach(function(k) {
-      document.getElementById('r-' + k).value = tn[k]; document.getElementById('v-' + k).textContent = tn[k] + '%';
-    });
-    document.getElementById('r-global-trim').value = state.globalTrim;
-    document.getElementById('v-global-trim').textContent = state.globalTrim + '%';
-    document.getElementById('r-global-br').value = Math.round(state.globalBr * 100);
-    document.getElementById('v-global-br').textContent = Math.round(state.globalBr * 100) + '%';
-    var aeBtn = document.getElementById('tog-auto-edge');
-    aeBtn.textContent = state.autoEdge ? L().autoEdgeOn : L().autoEdgeOff;
-    aeBtn.classList.toggle('active', state.autoEdge);
-  }
+  function syncTuneUI() {}
 
   function syncAllPrefsUI() {
     var d = L();
@@ -5042,61 +4954,11 @@
     fBtn.textContent = d.fauna[state.faunaMode] || d.fauna.all; fBtn.classList.toggle('active', state.faunaMode !== 'off');
     var cBtn = document.getElementById('tog-win-cycle');
     cBtn.textContent = d.cycleFmt(state.winCycleSec); cBtn.classList.toggle('active', state.winCycleSec > 0);
-    var buBtn = document.getElementById('tog-bump');
-    buBtn.textContent = state.bumpOn ? d.btnBumpOn : d.btnBumpOff; buBtn.classList.toggle('active', state.bumpOn);
-    var tiBtn = document.getElementById('tog-tint');
-    tiBtn.textContent = state.tintOn ? d.btnTintOn : d.btnTintOff; tiBtn.classList.toggle('active', state.tintOn);
-    var bnBtn = document.getElementById('tog-bench');
-    if (bnBtn) { bnBtn.textContent = state.benchOn ? d.btnBenchOn : d.btnBenchOff; bnBtn.classList.toggle('active', state.benchOn); }
     applyPondVisibility(); applyDecorVisibility();
     var rtObj = d.routes[state.routeKey] || d.routes.all;
     document.getElementById('zp-route-sub').textContent = rtObj.name.split('（')[0].split(' (')[0];
     document.getElementById('win-scene-label').textContent = d.winCurPrefix + d.winLabels[winState.pairIdx];
   }
-
-  ['scale', 'ox', 'oy'].forEach(function(k) {
-    document.getElementById('r-' + k).addEventListener('input', function() {
-      tunes[state.cur][k] = Number(this.value); document.getElementById('v-' + k).textContent = this.value + '%';
-      persistPrefs();
-      if (imgs[state.cur]) { applyImageToArtwork(state.cur, imgs[state.cur], false); if (state.mode === '2d') render2D(); }
-    });
-  });
-  document.getElementById('r-global-trim').addEventListener('input', function() {
-    state.globalTrim = Number(this.value); document.getElementById('v-global-trim').textContent = this.value + '%';
-    persistPrefs(); reRenderAllArtworks();
-  });
-  document.getElementById('tog-auto-edge').onclick = function() {
-    state.autoEdge = !state.autoEdge; persistPrefs(); syncTuneUI(); reRenderAllArtworks();
-    toast(state.autoEdge ? L().tAutoEdgeOn : L().tAutoEdgeOff);
-  };
-  document.getElementById('btn-reset-tune').onclick = function() {
-    tunes[state.cur] = defTune(); persistPrefs(); syncTuneUI();
-    if (imgs[state.cur]) { applyImageToArtwork(state.cur, imgs[state.cur], false); if (state.mode === '2d') render2D(); }
-  };
-  document.getElementById('btn-reset-all-tunes').onclick = function() {
-    tunes = ARTWORKS.map(defTune); state.globalTrim = 102; persistPrefs(); syncTuneUI(); reRenderAllArtworks();
-    toast(L().tResetAll);
-  };
-  document.getElementById('r-global-br').addEventListener('input', function() {
-    var v = Number(this.value); state.globalBr = v / 100; document.getElementById('v-global-br').textContent = v + '%';
-    persistPrefs(); applyAtmosphere();
-  });
-  document.getElementById('inp-file').onchange = function(e) {
-    var f = e.target.files && e.target.files[0]; if (!f) return;
-    var r = new FileReader();
-    r.onload = function(ev) {
-      var im = new Image();
-      im.onload = function() {
-        imgs[state.cur] = im; fileState[state.cur] = 'ok';
-        autoCrops[state.cur] = (ARTWORKS[state.cur].fullBleed || ARTWORKS[state.cur].keepFrame) ? ARTWORKS[state.cur].crop : autoRefineCrop(state.cur, im);
-        applyImageToArtwork(state.cur, im, true);
-        updateLoadStatusUI(); renderCatalog(); if (state.mode === '2d') render2D();
-        toast(L().tReplaced(pad2(ARTWORKS[state.cur].id)));
-      };
-      im.src = ev.target.result;
-    };
-    r.readAsDataURL(f); e.target.value = '';
-  };
 
   /* ==================== 全螢幕燈箱 #modal（含手機雙指縮放與連點兩下放大） ==================== */
   var mZoom = 1, mPx = 0, mPy = 0, mPointers = {}, mPinchDist = 0, mPinchMidX = 0, mPinchMidY = 0, mLastTapMs = 0;
@@ -5749,10 +5611,7 @@
     switchMode(mode || '3d');
   };
 
-  /* btn-enter-3d / btn-enter-2d 由 inline onclick 觸發，避免重複執行 */
-  document.querySelectorAll('[data-theme]').forEach(function(b) { b.onclick = function() { applyTheme(this.dataset.theme); }; });
-  document.getElementById('tb-tod').onclick = function() { var ord = ['day', 'dusk', 'night']; applyTimeOfDay(ord[(ord.indexOf(state.timeOfDay) + 1) % 3], true); };
-  document.querySelectorAll('[data-tod]').forEach(function(b) { b.onclick = function() { applyTimeOfDay(this.dataset.tod, true); }; });
+  /* btn-enter-3d / btn-enter-2d 由 inline onclick 觸發，避免重複執行；展廳主題與光影進場隨機展現 */
   document.getElementById('tb-pure').onclick = function() { togglePureMode(); };
   document.getElementById('pure-exit').onclick = function() { togglePureMode(false); };
 
@@ -5784,14 +5643,6 @@
   document.getElementById('tog-decor').onclick = function() {
     state.decorOn = !state.decorOn; persistPrefs(); applyDecorVisibility();
     toast(state.decorOn ? L().tDecorOn : L().tDecorOff);
-  };
-  document.getElementById('tog-bump').onclick = function() {
-    state.bumpOn = !state.bumpOn; persistPrefs(); syncAllPrefsUI(); applyAtmosphere();
-    toast(state.bumpOn ? L().tBumpOn : L().tBumpOff);
-  };
-  document.getElementById('tog-tint').onclick = function() {
-    state.tintOn = !state.tintOn; persistPrefs(); syncAllPrefsUI(); updateDominantTint();
-    toast(state.tintOn ? L().tTintOn : L().tTintOff);
   };
   document.getElementById('btn-go-rear').onclick = goRearHall;
 
@@ -5862,19 +5713,7 @@
     }
   };
   document.querySelectorAll('.ic-tab').forEach(function(b) { b.onclick = function() { state.icTab = this.dataset.ictab; renderInfoCardBody(); }; });
-  document.querySelectorAll('[data-crop]').forEach(function(b) {
-    b.onclick = function() {
-      state.cropMode = this.dataset.crop;
-      document.querySelectorAll('[data-crop]').forEach(function(x) { x.classList.toggle('active', x.dataset.crop === state.cropMode); });
-      reRenderAllArtworks();
-    };
-  });
-  document.getElementById('tog-bench').onclick = function() {
-    state.benchOn = !state.benchOn;
-    this.textContent = state.benchOn ? L().btnBenchOn : L().btnBenchOff;
-    this.classList.toggle('active', state.benchOn);
-    if (benchGroup) benchGroup.visible = state.benchOn;
-  };
+
   document.getElementById('btn-complete-card').onclick = openCompleteModal;
   document.getElementById('btn-reset-stamps').onclick = function() {
     state.stamps = {}; saveJson(STAMP_KEY, state.stamps);
@@ -5934,10 +5773,6 @@
 
     // Topbar
     setTxt('tb-brand', d.brandShort);
-    document.querySelectorAll('[data-theme]').forEach(function(b) {
-      if (d.themes[b.dataset.theme]) b.textContent = d.themes[b.dataset.theme];
-    });
-    setTxt('tb-tod', d.tod[state.timeOfDay] || d.tod.day);
     setTxt('tb-pure', d.tbPure);
     setTxt('tb-lang', d.tbLang);
     setTxt('tb-settings', d.tbSettings);
@@ -5986,22 +5821,13 @@
       else if (b.dataset.ictab === 'medium') b.textContent = d.icMedium;
     });
 
-    // Settings Drawer
+    // Settings Drawer (Soundscape, Animations, Stamps, Read-Only Index)
     setTxt('dr-title', d.drTitle); setTxt('btn-drawer-close', d.close);
-    setTxt('dr-sec-light', d.drSecLight);
-    document.querySelectorAll('[data-tod]').forEach(function(b) { if (d.tod[b.dataset.tod]) b.textContent = d.tod[b.dataset.tod]; });
-    setTxt('btn-win-next', d.btnWinNext);
-    setTxt('dr-sec-decor', d.drSecDecor); setTxt('btn-go-rear', d.btnGoRear);
     setTxt('dr-sec-sound', d.drSecSound);
+    setTxt('dr-sec-anim', d.drSecAnim);
+    setTxt('btn-win-next', d.btnWinNext); setTxt('btn-go-rear', d.btnGoRear);
     setTxt('dr-sec-stamp-lbl', d.drSecStamp);
     setTxt('btn-complete-card', d.btnComplete); setTxt('btn-reset-stamps', d.btnResetStamps);
-    setTxt('dr-sec-crop', d.drSecCrop);
-    document.querySelectorAll('[data-crop]').forEach(function(b) { b.textContent = b.dataset.crop === 'fit' ? d.cropFit : d.cropFull; });
-    setTxt('dr-l-trim', d.lTrim); setTxt('dr-l-br', d.lBr);
-    setTxt('dr-sec-tune-lbl', d.drSecTune);
-    setTxt('dr-l-scale', d.lScale); setTxt('dr-l-ox', d.lOx); setTxt('dr-l-oy', d.lOy);
-    setTxt('btn-reset-tune', d.btnResetTune); setTxt('btn-reset-all-tunes', d.btnResetAll);
-    setTxt('dr-l-replace', d.lReplace);
     setTxt('dr-sec-cat-lbl', d.drSecCat);
 
     // Modal Lightbox & Room Preview
