@@ -1,1 +1,1349 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>旅遊達人 Travel Quiz</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --panel: #151c2c;
+      --panel-border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #10b981;
+      --chip: #1e293b;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+    }
+
+    /* 啟動語言選擇頁 */
+    .lang-gate {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: radial-gradient(circle at top, #172554 0%, #070b14 70%);
+    }
+    .lang-gate.hidden {
+      display: none;
+    }
+    .lang-card {
+      width: 100%;
+      max-width: 360px;
+      background: rgba(21, 28, 44, 0.95);
+      border: 1px solid var(--panel-border);
+      border-radius: 20px;
+      padding: 24px 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .lang-card h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+    .lang-card p {
+      margin: 0 0 6px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .lang-intro {
+      margin: 2px 0 6px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--muted);
+      text-align: left;
+    }
+    .lang-intro .en {
+      display: block;
+      margin-top: 4px;
+      color: #94a3b8;
+      font-size: 11.5px;
+    }
+    .lang-choice {
+      border: 1px solid var(--panel-border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      background: var(--chip);
+      color: var(--text);
+    }
+    .lang-choice.primary {
+      background: var(--accent);
+      color: #042f2e;
+      border-color: transparent;
+    }
+
+    .app-shell {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      height: 100dvh;
+      padding: max(6px, env(safe-area-inset-top)) 8px max(8px, env(safe-area-inset-bottom)) 8px;
+      gap: 6px;
+    }
+
+    .top-bar {
+      flex: 0 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      position: relative;
+      z-index: 40;
+    }
+
+    .compact-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 12px;
+      padding: 6px 8px;
+    }
+
+    .hud-mini {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      white-space: nowrap;
+      font-size: 12px;
+      scrollbar-width: none;
+    }
+    .hud-mini::-webkit-scrollbar { display: none; }
+
+    .compact-actions {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex: 0 0 auto;
+    }
+
+    .toolbar-drawer {
+      display: none;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 12px;
+      padding: 8px;
+    }
+    .toolbar-drawer.open { display: flex; }
+
+    .btn {
+      border: 1px solid var(--panel-border);
+      background: var(--chip);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      touch-action: manipulation;
+    }
+    .btn.active {
+      outline: 2px solid #38bdf8;
+      background: #0f2942;
+    }
+    .btn.primary {
+      background: var(--accent);
+      color: #042f2e;
+      border-color: transparent;
+    }
+    .btn.warn {
+      background: #7c2d12;
+      border-color: #fb923c;
+      color: #ffedd5;
+    }
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .main-stage {
+      flex: 1 1 auto;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .map-viewport {
+      position: relative;
+      flex: 1 1 auto;
+      min-height: 180px;
+      width: 100%;
+      overflow: hidden;
+      border-radius: 14px;
+      border: 1px solid var(--panel-border);
+      background: #0b1220;
+      touch-action: none;
+      z-index: 10;
+    }
+
+    .map-stage {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-origin: center center;
+      will-change: transform;
+    }
+
+    .map-stage img.map-bg {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      user-select: none;
+      -webkit-user-drag: none;
+      pointer-events: none;
+    }
+
+    .target-dot {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border-radius: 999px;
+      background: #38bdf8;
+      border: 2px solid #ffffff;
+      box-shadow: 0 0 0 5px rgba(56, 189, 248, 0.35);
+      transform: translate(-50%, -50%);
+      transition: left 0.45s ease, top 0.45s ease;
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    .char-sprite {
+      position: absolute;
+      width: 48px;
+      height: 48px;
+      transform: translate(-50%, -88%);
+      background-repeat: no-repeat;
+      background-size: 600% 100%;
+      background-position: 0% 0%;
+      pointer-events: none;
+      filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.65));
+      transition: left 0.45s ease, top 0.45s ease;
+      z-index: 6;
+    }
+
+    .zoom-badge {
+      position: absolute;
+      left: 10px;
+      bottom: 10px;
+      z-index: 20;
+      padding: 4px 8px;
+      border-radius: 8px;
+      background: rgba(15, 23, 42, 0.85);
+      color: var(--muted);
+      font-size: 11.5px;
+      pointer-events: none;
+    }
+
+    .map-zoom-controls {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      z-index: 20;
+      display: flex;
+      gap: 5px;
+    }
+
+    .zoom-btn {
+      min-width: 36px;
+      height: 32px;
+      padding: 0 8px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(15, 23, 42, 0.92);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .bottom-bar {
+      flex: 0 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      position: relative;
+      z-index: 30;
+    }
+
+    .scroll-arrow {
+      flex: 0 0 28px;
+      width: 28px;
+      height: 38px;
+      padding: 0;
+      border-radius: 9px;
+      border: 1px solid var(--panel-border);
+      background: var(--panel);
+      color: var(--text);
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .country-strip {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: flex;
+      flex-direction: row;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      overflow-y: hidden;
+      -webkit-overflow-scrolling: touch;
+      touch-action: pan-x;
+      gap: 6px;
+      padding: 2px;
+      scrollbar-width: none;
+    }
+    .country-strip::-webkit-scrollbar { display: none; }
+
+    .country-btn {
+      flex: 0 0 auto;
+      white-space: nowrap;
+      border: 1px solid var(--panel-border);
+      background: var(--chip);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    .country-btn.active {
+      background: #0284c7;
+      border-color: #38bdf8;
+    }
+
+    @media (orientation: landscape) {
+      .app-shell { padding: 4px 8px 6px 8px; gap: 4px; }
+      .map-viewport { min-height: 140px; }
+      .country-btn { padding: 6px 10px; font-size: 12px; }
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(0, 0, 0, 0.68);
+    }
+    .modal-backdrop.open { display: flex; }
+
+    .modal-card {
+      width: 100%;
+      max-width: 420px;
+      max-height: 88dvh;
+      overflow-y: auto;
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--panel-border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .timer-pill {
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.18);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: #7dd3fc;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .modal-body {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .city-select-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .city-select-btn {
+      width: 100%;
+      border: 1px solid var(--panel-border);
+      background: var(--chip);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14px;
+      font-weight: 700;
+      text-align: left;
+      cursor: pointer;
+    }
+    .city-select-btn.active {
+      background: #0284c7;
+      border-color: #38bdf8;
+    }
+    .guide-box {
+      margin-top: 8px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #a7f3d0;
+      font-size: 12.5px;
+    }
+    .ad-reward-bar {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      background: rgba(15, 23, 42, 0.85);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: #fde68a;
+    }
+  </style>
+</head>
+<body>
+  <!-- 啟動先選語言 -->
+  <div id="lang-gate" class="lang-gate" role="dialog" aria-modal="true">
+    <div class="lang-card">
+      <h1>✈️ 旅遊達人</h1>
+      <p>請先選擇語言後進入航線地圖<br>Choose language to enter the map</p>
+      <div class="lang-intro">
+        挑國家、選城市，挑戰 15 秒限時問答與 100 題航線關卡；收集飛機章、善用 3 次導遊提示與 3 顆愛心。
+        <span class="en">Pick a country &amp; city for 15s travel quizzes, 100-question runs, wing badges, 3 guide hints, and 3 lives.</span>
+      </div>
+      <button class="lang-choice primary" type="button" data-choose-lang="zh">🇹🇼 繁體中文版</button>
+      <button class="lang-choice" type="button" data-choose-lang="en">🌐 English Version</button>
+    </div>
+  </div>
+
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="compact-bar">
+        <div class="hud-mini">
+          <span>📍<strong id="hud-location">泰國·曼谷</strong></span>
+          <span>❤️<strong id="hud-lives">3</strong></span>
+          <span>🧭<strong id="hud-hints">3</strong></span>
+          <span>⭐<strong id="hud-score">0</strong></span>
+          <span>✈️<strong id="hud-badges">0</strong></span>
+        </div>
+        <div class="compact-actions">
+          <button class="btn primary" type="button" id="checkin-btn">簽到曼谷</button>
+          <button class="btn" type="button" id="toggle-tools-btn" aria-expanded="false">工具 ▾</button>
+        </div>
+      </div>
+
+      <div class="toolbar-drawer" id="toolbar-drawer">
+        <button class="btn active" type="button" data-role="girl">👧 女孩</button>
+        <button class="btn" type="button" data-role="boy">👦 男孩</button>
+        <button class="btn" type="button" data-role="dog">🐶 貴賓</button>
+        <button class="btn" type="button" id="lang-btn">中 / EN</button>
+        <button class="btn" type="button" id="quiz-btn">🏆 排行 / 搶答</button>
+        <button class="btn" type="button" id="passport-btn">🛂 護照</button>
+        <button class="btn" type="button" id="export-btn">📤 匯出卡</button>
+      </div>
+    </header>
+
+    <main class="main-stage">
+      <section id="map-viewport" class="map-viewport" aria-label="航線地圖">
+        <div id="map-stage" class="map-stage">
+          <img
+            id="world-map-img"
+            class="map-bg"
+            src="./assets/map_chibi_apac.png"
+            alt="航線地圖"
+            onerror="this.style.display='none'"
+          />
+          <div id="target-dot" class="target-dot" style="left: 55%; top: 58%;"></div>
+          <div id="char-sprite" class="char-sprite" style="left: 55%; top: 58%;"></div>
+        </div>
+
+        <div id="zoom-badge" class="zoom-badge">1.0x</div>
+        <div class="map-zoom-controls">
+          <button class="zoom-btn" type="button" id="zoom-in-btn">+</button>
+          <button class="zoom-btn" type="button" id="zoom-out-btn">−</button>
+          <button class="zoom-btn" type="button" id="zoom-reset-btn">重置</button>
+        </div>
+      </section>
+
+      <footer class="bottom-bar">
+        <button class="scroll-arrow" type="button" id="scroll-left-btn" aria-label="向左滑動">‹</button>
+        <div class="country-strip" id="country-strip"></div>
+        <button class="scroll-arrow" type="button" id="scroll-right-btn" aria-label="向右滑動">›</button>
+      </footer>
+    </main>
+  </div>
+
+  <div id="app-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <strong id="modal-title">功能</strong>
+        <span id="quiz-timer" class="timer-pill" style="display:none;">15s</span>
+        <button class="btn" type="button" id="modal-close">關閉</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div id="ad-reward-bar" class="ad-reward-bar">
+        <span id="heart-regen-info">❤️ 愛心 3/3</span>
+        <button class="btn warn" type="button" id="refill-heart-ad-btn" style="display:none;">📺 看廣告補滿 3 顆心</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const MAX_LIVES = 3;
+      const MAX_HINTS = 3;
+      const REGEN_MS = 60 * 60 * 1000;
+      const QUIZ_SESSION_COUNT = 100;
+      const STORAGE_LIVES_KEY = 'tq_lives_v5';
+      const STORAGE_TS_KEY = 'tq_life_ts_v5';
+      const STORAGE_HINTS_KEY = 'tq_hints_v5';
+
+      const escapeHtml = (str) => String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+
+      const COUNTRIES = [
+        { name: '泰國', en: 'Thailand', flag: '🇹🇭', left: '55%', top: '58%', cities: [
+          { zh: '曼谷', en: 'Bangkok' }, { zh: '普吉島', en: 'Phuket' }
+        ]},
+        { name: '越南', en: 'Vietnam', flag: '🇻🇳', left: '63%', top: '52%', cities: [
+          { zh: '河內', en: 'Hanoi' }, { zh: '峴港', en: 'Da Nang' }, { zh: '胡志明市', en: 'Ho Chi Minh' }
+        ]},
+        { name: '馬來西亞', en: 'Malaysia', flag: '🇲🇾', left: '58%', top: '72%', cities: [
+          { zh: '吉隆坡', en: 'Kuala Lumpur' }
+        ]},
+        { name: '日本', en: 'Japan', flag: '🇯🇵', left: '82%', top: '34%', cities: [
+          { zh: '東京', en: 'Tokyo' }, { zh: '大阪', en: 'Osaka' }, { zh: '福岡', en: 'Fukuoka' }, { zh: '沖繩', en: 'Okinawa' }, { zh: '北海道', en: 'Hokkaido' }
+        ]},
+        { name: '韓國', en: 'Korea', flag: '🇰🇷', left: '76%', top: '35%', cities: [
+          { zh: '首爾', en: 'Seoul' }, { zh: '釜山', en: 'Busan' }
+        ]},
+        { name: '台灣', en: 'Taiwan', flag: '🇹🇼', left: '72%', top: '46%', cities: [
+          { zh: '台北', en: 'Taipei' }, { zh: '金門', en: 'Kinmen' }, { zh: '馬祖', en: 'Matsu' }, { zh: '澎湖', en: 'Penghu' }
+        ]},
+        { name: '香港', en: 'Hong Kong', flag: '🇭🇰', left: '70%', top: '50%', cities: [
+          { zh: '香港', en: 'Hong Kong' }
+        ]},
+        { name: '新加坡', en: 'Singapore', flag: '🇸🇬', left: '60%', top: '77%', cities: [
+          { zh: '新加坡', en: 'Singapore' }
+        ]},
+        { name: '中國', en: 'China', flag: '🇨🇳', left: '69%', top: '41%', cities: [
+          { zh: '上海', en: 'Shanghai' }, { zh: '深圳', en: 'Shenzhen' }, { zh: '廣州', en: 'Guangzhou' }, { zh: '成都', en: 'Chengdu' }, { zh: '重慶', en: 'Chongqing' }, { zh: '哈爾濱', en: 'Harbin' }, { zh: '福建', en: 'Fujian' }, { zh: '雲南', en: 'Yunnan' }
+        ]},
+        { name: '緬甸', en: 'Myanmar', flag: '🇲🇲', left: '57%', top: '54%', cities: [
+          { zh: '仰光', en: 'Yangon' }
+        ]},
+        { name: '捷克', en: 'Czechia', flag: '🇨🇿', left: '42%', top: '26%', cities: [
+          { zh: '布拉格', en: 'Prague' }
+        ]},
+        { name: '澳洲', en: 'Australia', flag: '🇦🇺', left: '82%', top: '86%', cities: [
+          { zh: '雪梨', en: 'Sydney' }
+        ]}
+      ];
+
+      const CITY_FILE_MAP = {
+        '曼谷': 'bangkok.json',
+        '普吉島': 'phuket.json',
+        '河內': 'hanoi.json',
+        '峴港': 'danang.json',
+        '胡志明市': 'hochiminh.json',
+        '吉隆坡': 'kuala_lumpur.json',
+        '東京': 'tokyo.json',
+        '大阪': 'osaka.json',
+        '福岡': 'fukuoka.json',
+        '沖繩': 'okinawa.json',
+        '北海道': 'hokkaido.json',
+        '首爾': 'seoul.json',
+        '釜山': 'busan.json',
+        '台北': 'taipei.json',
+        '金門': 'kinmen.json',
+        '馬祖': 'matsu.json',
+        '澎湖': 'penghu.json',
+        '香港': 'hongkong.json',
+        '新加坡': 'singapore.json',
+        '上海': 'shanghai.json',
+        '深圳': 'shenzhen.json',
+        '廣州': 'guangzhou.json',
+        '成都': 'chengdu.json',
+        '重慶': 'chongqing.json',
+        '哈爾濱': 'harbin.json',
+        '福建': 'fujian.json',
+        '雲南': 'yunnan.json',
+        '仰光': 'yangon.json',
+        '布拉格': 'prague.json',
+        '雪梨': 'sydney.json'
+      };
+
+      const CITY_BANK_CACHE = new Map();
+
+      function normalizeCitySpots(data, countryName, cityZh) {
+        const spots = Array.isArray(data?.spots) ? data.spots : [];
+        const drawIds = Array.isArray(data?.session_draw_ids) ? data.session_draw_ids : [];
+        const drawCount = Number(data?.session_draw_count) || QUIZ_SESSION_COUNT;
+        const rows = [];
+
+        for (const spot of spots) {
+          const quiz = spot?.quiz;
+          if (!quiz) continue;
+          const q = quiz.q_zh || quiz.q || '';
+          const enQ = quiz.q_en || quiz.enQ || q;
+          const rawOpts = Array.isArray(quiz.options) ? quiz.options : [];
+          if (!q || rawOpts.length < 2) continue;
+
+          const ansIdx = Number.isInteger(quiz.answer) ? quiz.answer : 0;
+          const opts = rawOpts.map((o, i) => ({
+            zh: o?.zh || o?.label || String(o ?? ''),
+            en: o?.en || o?.label_en || o?.zh || String(o ?? ''),
+            ok: i === ansIdx
+          }));
+
+          rows.push({
+            id: spot.id || '',
+            countries: [countryName],
+            cities: [cityZh],
+            q,
+            enQ,
+            hint: quiz.hint_zh || quiz.hint || '導遊提示：留意景點位置與交通線索。',
+            hintEn: quiz.hint_en || quiz.hintEn || 'Guide hint: Check the area & transit clue.',
+            opts
+          });
+        }
+
+        return { rows, drawIds, drawCount };
+      }
+
+      async function loadCityQuizPool(countryName, cityZh) {
+        const fileName = CITY_FILE_MAP[cityZh];
+        if (!fileName) return { rows: [], drawIds: [], drawCount: QUIZ_SESSION_COUNT, error: 'missing_map' };
+        const cacheKey = `${countryName}::${cityZh}`;
+        if (CITY_BANK_CACHE.has(cacheKey)) return CITY_BANK_CACHE.get(cacheKey);
+
+        try {
+          const res = await fetch(`./quiz_json/${fileName}`, { cache: 'no-store' });
+          if (!res.ok) return { rows: [], drawIds: [], drawCount: QUIZ_SESSION_COUNT, error: `http_${res.status}` };
+          const data = await res.json();
+          const parsed = normalizeCitySpots(data, countryName, cityZh);
+          const result = { ...parsed, error: parsed.rows.length > 0 ? '' : 'empty_spots' };
+          CITY_BANK_CACHE.set(cacheKey, result);
+          return result;
+        } catch (err) {
+          return { rows: [], drawIds: [], drawCount: QUIZ_SESSION_COUNT, error: err?.message || 'fetch_error' };
+        }
+      }
+
+      function shuffleArray(arr) {
+        const copy = arr.slice();
+        for (let i = copy.length - 1; i > 0; i -= 1) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy;
+      }
+
+      async function startRandom100SessionAsync() {
+        const c = getCurrentCountryObj();
+        const city = getCurrentCityObj();
+        const loaded = await loadCityQuizPool(c.name, city.zh);
+        const rows = loaded.rows || [];
+
+        if (rows.length === 0) {
+          sessionQuestions = [];
+          currentQuestionIdx = 0;
+          return loaded.error || 'no_data';
+        }
+
+        const targetCount = Math.min(QUIZ_SESSION_COUNT, loaded.drawCount || QUIZ_SESSION_COUNT, rows.length);
+        const byId = new Map(rows.map((r) => [r.id, r]));
+        const priority = [];
+        for (const id of loaded.drawIds || []) {
+          if (byId.has(id)) priority.push(byId.get(id));
+        }
+
+        const pickedIds = new Set();
+        const picked = [];
+
+        for (const q of shuffleArray(priority)) {
+          if (picked.length >= targetCount) break;
+          if (pickedIds.has(q.id)) continue;
+          pickedIds.add(q.id);
+          picked.push({ ...q, opts: shuffleArray(q.opts) });
+        }
+
+        for (const q of shuffleArray(rows)) {
+          if (picked.length >= targetCount) break;
+          if (q.id && pickedIds.has(q.id)) continue;
+          if (q.id) pickedIds.add(q.id);
+          picked.push({ ...q, opts: shuffleArray(q.opts) });
+        }
+
+        sessionQuestions = picked;
+        currentQuestionIdx = 0;
+        return '';
+      }
+
+      const roleSprites = {
+        girl: './assets/char_girl_anim.png',
+        boy: './assets/char_boy_anim.png',
+        dog: './assets/char_dog_anim.png'
+      };
+
+      const countryMap = Object.fromEntries(COUNTRIES.map((c) => [c.name, c]));
+      let isEn = false;
+      let currentCountry = '泰國';
+      let currentCityIdx = 0;
+      let sessionQuestions = [];
+      let currentQuestionIdx = 0;
+      let badgesCount = 0;
+      let score = 0;
+      let lives = MAX_LIVES;
+      let hintsLeft = MAX_HINTS;
+      let regenDeadline = 0;
+      let moveTimer = null;
+      let nextQTimer = null;
+      let quizInterval = null;
+      let hintShownThisQ = false;
+      let sessionSeq = 0;
+
+      const langGate = document.getElementById('lang-gate');
+      const stripContainer = document.getElementById('country-strip');
+      const drawer = document.getElementById('toolbar-drawer');
+      const toggleToolsBtn = document.getElementById('toggle-tools-btn');
+      const viewport = document.getElementById('map-viewport');
+      const stage = document.getElementById('map-stage');
+      const zoomBadge = document.getElementById('zoom-badge');
+      const locationEl = document.getElementById('hud-location');
+      const scoreEl = document.getElementById('hud-score');
+      const livesEl = document.getElementById('hud-lives');
+      const hintsEl = document.getElementById('hud-hints');
+      const badgesEl = document.getElementById('hud-badges');
+      const checkinBtn = document.getElementById('checkin-btn');
+      const sprite = document.getElementById('char-sprite');
+      const targetDot = document.getElementById('target-dot');
+      const modal = document.getElementById('app-modal');
+      const modalTitle = document.getElementById('modal-title');
+      const modalBody = document.getElementById('modal-body');
+      const quizTimerEl = document.getElementById('quiz-timer');
+      const heartRegenInfo = document.getElementById('heart-regen-info');
+      const refillHeartAdBtn = document.getElementById('refill-heart-ad-btn');
+
+      function loadLivesState() {
+        const savedLives = Number(localStorage.getItem(STORAGE_LIVES_KEY));
+        const savedTs = Number(localStorage.getItem(STORAGE_TS_KEY));
+        const savedHints = Number(localStorage.getItem(STORAGE_HINTS_KEY));
+
+        lives = Number.isFinite(savedLives) ? Math.min(MAX_LIVES, Math.max(0, savedLives)) : MAX_LIVES;
+        hintsLeft = Number.isFinite(savedHints) ? Math.min(MAX_HINTS, Math.max(0, savedHints)) : MAX_HINTS;
+        regenDeadline = Number.isFinite(savedTs) ? savedTs : 0;
+        checkEmptyHeartRegen();
+      }
+
+      function saveLivesState() {
+        localStorage.setItem(STORAGE_LIVES_KEY, String(lives));
+        localStorage.setItem(STORAGE_TS_KEY, String(regenDeadline));
+        localStorage.setItem(STORAGE_HINTS_KEY, String(hintsLeft));
+      }
+
+      function checkEmptyHeartRegen() {
+        if (lives > 0) {
+          regenDeadline = 0;
+          return;
+        }
+        const now = Date.now();
+        if (!regenDeadline) {
+          regenDeadline = now + REGEN_MS;
+          saveLivesState();
+          return;
+        }
+        if (now >= regenDeadline) {
+          lives = MAX_LIVES;
+          regenDeadline = 0;
+          saveLivesState();
+        }
+      }
+
+      function loseLife() {
+        if (lives <= 0) return;
+        lives -= 1;
+        if (lives === 0) {
+          regenDeadline = Date.now() + REGEN_MS;
+        }
+        saveLivesState();
+        syncHud();
+      }
+
+      function formatRemaining(ms) {
+        const sec = Math.max(0, Math.floor(ms / 1000));
+        const m = Math.floor(sec / 60);
+        const s = sec % 60;
+        return `${String(m).padStart(2, '0')}m${String(s).padStart(2, '0')}s`;
+      }
+
+      function updateHeartBar() {
+        checkEmptyHeartRegen();
+        if (lives > 0) {
+          heartRegenInfo.textContent = isEn ? `❤️ ${lives}/${MAX_LIVES}` : `❤️ 愛心 ${lives}/${MAX_LIVES}`;
+          refillHeartAdBtn.style.display = 'none';
+        } else {
+          const rem = formatRemaining(regenDeadline - Date.now());
+          heartRegenInfo.textContent = isEn
+            ? `❤️ Empty! Refill in ${rem}`
+            : `❤️ 已用完！1 小時補滿（剩餘 ${rem}）`;
+          refillHeartAdBtn.style.display = 'inline-block';
+          refillHeartAdBtn.textContent = isEn ? '📺 Ad: Refill 3 Lives' : '📺 看廣告補滿 3 顆心';
+        }
+      }
+
+      function syncHud() {
+        scoreEl.textContent = String(score);
+        livesEl.textContent = String(lives);
+        hintsEl.textContent = String(hintsLeft);
+        badgesEl.textContent = String(badgesCount);
+        updateHeartBar();
+      }
+
+      function stopQuizTimer() {
+        clearInterval(quizInterval);
+        quizInterval = null;
+        clearTimeout(nextQTimer);
+        nextQTimer = null;
+        quizTimerEl.style.display = 'none';
+      }
+
+      function closeModal() {
+        sessionSeq += 1;
+        stopQuizTimer();
+        modal.classList.remove('open');
+      }
+      document.getElementById('modal-close').addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+
+      function showRewardedAd(reason, onRewarded) {
+        if (typeof window.showRewardedAd === 'function' && window.showRewardedAd !== showRewardedAd) {
+          return window.showRewardedAd(reason, onRewarded);
+        }
+        let sec = 3;
+        const statusEl = document.getElementById('ad-status-msg');
+        if (statusEl) statusEl.textContent = isEn ? `Playing ad... ${sec}s` : `廣告播放中... ${sec} 秒`;
+        const t = setInterval(() => {
+          sec -= 1;
+          if (statusEl) statusEl.textContent = isEn ? `Playing ad... ${sec}s` : `廣告播放中... ${sec} 秒`;
+          if (sec <= 0) {
+            clearInterval(t);
+            if (statusEl) statusEl.textContent = '';
+            onRewarded();
+          }
+        }, 1000);
+      }
+
+      function startQuestionCountdown() {
+        clearInterval(quizInterval);
+        quizInterval = null;
+        let left = 15;
+        quizTimerEl.style.display = 'inline-block';
+        quizTimerEl.textContent = `${left}s`;
+        quizInterval = setInterval(() => {
+          left -= 1;
+          quizTimerEl.textContent = `${Math.max(0, left)}s`;
+          if (left <= 0) {
+            clearInterval(quizInterval);
+            quizInterval = null;
+            quizTimerEl.style.display = 'none';
+            loseLife();
+            const fb = document.getElementById('quiz-feedback');
+            const nextBtn = document.getElementById('next-q-btn');
+            modalBody.querySelectorAll('[data-quiz-opt]').forEach((b) => { b.disabled = true; });
+            if (fb) {
+              fb.style.color = '#f87171';
+              if (lives === 0) {
+                fb.textContent = isEn
+                  ? 'Time up! No lives left, watch ad below.'
+                  : '時間到且沒愛心了！可點下方看廣告補滿 3 顆心';
+              } else {
+                fb.textContent = isEn
+                  ? `Time up! ${lives} lives left. Next question...`
+                  : `時間到！剩 ${lives} 顆愛心，準備下一題…`;
+                if (nextBtn) nextBtn.style.display = 'inline-block';
+                nextQTimer = setTimeout(goToNextQuestion, 1300);
+              }
+            }
+          }
+        }, 1000);
+      }
+
+      refillHeartAdBtn.addEventListener('click', () => {
+        refillHeartAdBtn.disabled = true;
+        showRewardedAd('refill_heart', () => {
+          lives = MAX_LIVES;
+          regenDeadline = 0;
+          saveLivesState();
+          syncHud();
+          refillHeartAdBtn.disabled = false;
+          const fb = document.getElementById('quiz-feedback');
+          if (fb) {
+            fb.style.color = '#34d399';
+            fb.textContent = isEn ? '3 lives restored! You can answer now.' : '已補滿 3 顆愛心！現在可以繼續作答';
+          }
+          const optBtns = modalBody.querySelectorAll('[data-quiz-opt]');
+          if (optBtns.length > 0) {
+            optBtns.forEach((b) => { b.disabled = false; });
+            startQuestionCountdown();
+          }
+        });
+      });
+
+      function getCurrentCountryObj() {
+        return countryMap[currentCountry] || COUNTRIES[0];
+      }
+      function getCurrentCityObj() {
+        const c = getCurrentCountryObj();
+        return c.cities[currentCityIdx] || c.cities[0];
+      }
+
+      function updateHudLocation() {
+        const c = getCurrentCountryObj();
+        const city = getCurrentCityObj();
+        locationEl.textContent = isEn ? `${c.en}·${city.en}` : `${c.name}·${city.zh}`;
+        checkinBtn.textContent = isEn ? `Check-in ${city.en}` : `簽到${city.zh}`;
+      }
+
+      function applyGuideHintToQuestion(item) {
+        hintShownThisQ = true;
+        const hintBox = document.getElementById('guide-hint-box');
+        if (hintBox) {
+          hintBox.style.display = 'block';
+          hintBox.textContent = isEn ? item.hintEn : item.hint;
+        }
+        const wrongBtn = [...modalBody.querySelectorAll('[data-quiz-opt]')].find((b) => !item.opts[Number(b.dataset.quizOpt)].ok);
+        if (wrongBtn) wrongBtn.disabled = true;
+      }
+
+      function updateGuideButtonLabel(guideBtn) {
+        if (!guideBtn) return;
+        if (hintsLeft > 0) {
+          guideBtn.classList.remove('warn');
+          guideBtn.textContent = isEn
+            ? `🧭 Guide Hint (${hintsLeft}/${MAX_HINTS})`
+            : `🧭 導遊提示（剩 ${hintsLeft}/${MAX_HINTS} 次）`;
+        } else {
+          guideBtn.classList.add('warn');
+          guideBtn.textContent = isEn
+            ? '📺 Ad: +3 Guide Hints'
+            : '📺 看廣告再取得 3 次提示';
+        }
+      }
+
+      function goToNextQuestion() {
+        stopQuizTimer();
+        currentQuestionIdx += 1;
+        openCityQuizModal(true, false);
+      }
+
+      function openCityPickerModal() {
+        sessionSeq += 1;
+        stopQuizTimer();
+        const c = getCurrentCountryObj();
+        const listHtml = c.cities.map((item, idx) =>
+          `<button class="city-select-btn${idx === currentCityIdx ? ' active' : ''}" type="button" data-pick-city="${idx}">📍 ${escapeHtml(isEn ? item.en : item.zh)}</button>`
+        ).join('');
+
+        modalTitle.textContent = `${c.flag} ${isEn ? `Select city in ${c.en}` : `請選擇「${c.name}」城市`}`;
+        modalBody.innerHTML = `
+          <div style="margin-bottom:6px;color:#94a3b8;font-size:13px;">${isEn ? 'Choose a city to start the 100-question challenge.' : '選好城市後即開始該城市的隨機 100 題挑戰。'}</div>
+          <div class="city-select-list">${listHtml}</div>
+        `;
+        modal.classList.add('open');
+        updateHeartBar();
+
+        modalBody.querySelectorAll('[data-pick-city]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            currentCityIdx = Number(btn.dataset.pickCity);
+            updateHudLocation();
+            openCityQuizModal(true, true);
+          });
+        });
+      }
+
+      async function openCityQuizModal(withTimer = true, reshuffle = false) {
+        const mySeq = ++sessionSeq;
+        stopQuizTimer();
+        hintShownThisQ = false;
+        const c = getCurrentCountryObj();
+        const city = getCurrentCityObj();
+        const fileName = CITY_FILE_MAP[city.zh] || '';
+        updateHudLocation();
+
+        let loadErr = '';
+        if (reshuffle || sessionQuestions.length === 0) {
+          modalTitle.textContent = `${c.flag} ${isEn ? city.en : city.zh}`;
+          modalBody.innerHTML = `<div>${isEn ? 'Loading city quiz bank...' : '正在載入城市題庫…'}</div>`;
+          modal.classList.add('open');
+          loadErr = await startRandom100SessionAsync();
+          if (mySeq !== sessionSeq) return;
+        }
+
+        if (sessionQuestions.length === 0) {
+          modalTitle.textContent = `${c.flag} ${isEn ? city.en : city.zh}`;
+          modalBody.innerHTML = `
+            <div style="color:#f87171;">${isEn ? `Failed to load ./quiz_json/${escapeHtml(fileName)} (${escapeHtml(loadErr)}).` : `無法讀取 ./quiz_json/${escapeHtml(fileName)}（${escapeHtml(loadErr)}），請確認已執行 npx cap sync android。`}</div>
+          `;
+          modal.classList.add('open');
+          updateHeartBar();
+          return;
+        }
+
+        if (currentQuestionIdx >= sessionQuestions.length) {
+          modalTitle.textContent = `${c.flag} ${isEn ? city.en : city.zh} · ${isEn ? 'Cleared!' : '本輪完成'}`;
+          modalBody.innerHTML = `
+            <div style="margin-bottom:10px;">${isEn ? `Completed ${sessionQuestions.length} questions!` : `已完成本輪 ${sessionQuestions.length} 題挑戰！`}</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button class="btn primary" type="button" id="replay-city-btn">${isEn ? 'Draw Again' : '重新抽題'}</button>
+              <button class="btn" type="button" id="repick-city-btn">${isEn ? 'Change City' : '重選城市'}</button>
+            </div>
+          `;
+          modal.classList.add('open');
+          updateHeartBar();
+
+          document.getElementById('replay-city-btn')?.addEventListener('click', () => openCityQuizModal(true, true));
+          document.getElementById('repick-city-btn')?.addEventListener('click', openCityPickerModal);
+          return;
+        }
+
+        const item = sessionQuestions[currentQuestionIdx];
+        const optsHtml = item.opts.map((opt, idx) =>
+          `<button class="btn" type="button" data-quiz-opt="${idx}" style="display:block;width:100%;text-align:left;margin-top:8px;padding:10px 12px;white-space:normal;line-height:1.4;"${lives === 0 ? ' disabled' : ''}>${escapeHtml(isEn ? opt.en : opt.zh)}</button>`
+        ).join('');
+
+        modalTitle.textContent = `${c.flag} ${isEn ? city.en : city.zh} (${currentQuestionIdx + 1}/${sessionQuestions.length})`;
+        modalBody.innerHTML = `
+          <div style="margin-bottom:8px;">${escapeHtml(isEn ? item.enQ : item.q)}</div>
+          <div id="quiz-opts">${optsHtml}</div>
+          <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">
+            <button class="btn" type="button" id="guide-hint-btn"></button>
+            <button class="btn primary" type="button" id="next-q-btn" style="display:none;">${isEn ? 'Next →' : '下一題 →'}</button>
+          </div>
+          <div id="guide-hint-box" class="guide-box" style="display:none;"></div>
+          <div id="quiz-feedback" style="margin-top:10px;font-weight:700;color:${lives === 0 ? '#f87171' : '#34d399'};">${lives === 0 ? (isEn ? 'No lives left! Watch an ad below to refill.' : '沒愛心了！請先點下方「看廣告補滿 3 顆心」再作答') : ''}</div>
+          <div id="ad-status-msg" style="margin-top:6px;font-size:12px;color:#94a3b8;"></div>
+        `;
+        modal.classList.add('open');
+        updateHeartBar();
+
+        const guideBtn = document.getElementById('guide-hint-btn');
+        const nextBtn = document.getElementById('next-q-btn');
+        updateGuideButtonLabel(guideBtn);
+
+        nextBtn.addEventListener('click', goToNextQuestion);
+
+        guideBtn.addEventListener('click', () => {
+          if (hintsLeft > 0) {
+            if (hintShownThisQ) return;
+            hintsLeft -= 1;
+            saveLivesState();
+            syncHud();
+            applyGuideHintToQuestion(item);
+            guideBtn.disabled = true;
+            updateGuideButtonLabel(guideBtn);
+          } else {
+            guideBtn.disabled = true;
+            showRewardedAd('guide_hint_refill', () => {
+              hintsLeft = MAX_HINTS;
+              saveLivesState();
+              syncHud();
+              guideBtn.disabled = false;
+              updateGuideButtonLabel(guideBtn);
+              const fb = document.getElementById('quiz-feedback');
+              if (fb) {
+                fb.style.color = '#34d399';
+                fb.textContent = isEn ? '+3 guide hints restored!' : '已補滿 3 次導遊提示！';
+              }
+            });
+          }
+        });
+
+        modalBody.querySelectorAll('[data-quiz-opt]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            if (lives === 0) return;
+            clearInterval(quizInterval);
+            quizInterval = null;
+            quizTimerEl.style.display = 'none';
+
+            const opt = item.opts[Number(btn.dataset.quizOpt)];
+            const fb = document.getElementById('quiz-feedback');
+            modalBody.querySelectorAll('[data-quiz-opt]').forEach((b) => { b.disabled = true; });
+            if (opt.ok) {
+              score += 10;
+              badgesCount += 1;
+              syncHud();
+              fb.style.color = '#34d399';
+              fb.textContent = isEn ? 'Correct! Next question...' : '答對了！+10 分、飛機章 +1，準備下一題…';
+              nextBtn.style.display = 'inline-block';
+              nextQTimer = setTimeout(goToNextQuestion, 1100);
+            } else {
+              loseLife();
+              fb.style.color = '#f87171';
+              if (lives === 0) {
+                fb.textContent = isEn
+                  ? 'No lives left! Watch an ad below to refill.'
+                  : '沒愛心了！可點下方看廣告補滿 3 顆心';
+              } else {
+                fb.textContent = isEn
+                  ? `Not quite! ${lives} lives left. Next question...`
+                  : `差一點，剩 ${lives} 顆愛心，準備下一題…`;
+                nextBtn.style.display = 'inline-block';
+                nextQTimer = setTimeout(goToNextQuestion, 1300);
+              }
+            }
+          });
+        });
+
+        if (withTimer && lives > 0) {
+          startQuestionCountdown();
+        }
+      }
+
+      function renderCountries(activeName = currentCountry, openPicker = false) {
+        currentCountry = activeName;
+        currentCityIdx = 0;
+        const info = getCurrentCountryObj();
+        stripContainer.innerHTML = '';
+
+        COUNTRIES.forEach((c) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `country-btn${c.name === activeName ? ' active' : ''}`;
+          btn.textContent = `${c.flag} ${isEn ? c.en : c.name}`;
+          btn.addEventListener('click', () => renderCountries(c.name, true));
+          stripContainer.appendChild(btn);
+        });
+
+        updateHudLocation();
+        targetDot.style.left = info.left;
+        targetDot.style.top = info.top;
+        sprite.style.left = info.left;
+        sprite.style.top = info.top;
+
+        clearTimeout(moveTimer);
+        if (openPicker) {
+          moveTimer = setTimeout(openCityPickerModal, 450);
+        }
+      }
+
+      function applyToolLabels() {
+        const btns = drawer.querySelectorAll('.btn');
+        if (btns[0]) btns[0].textContent = isEn ? '👧 Girl' : '👧 女孩';
+        if (btns[1]) btns[1].textContent = isEn ? '👦 Boy' : '👦 男孩';
+        if (btns[2]) btns[2].textContent = isEn ? '🐶 Poodle' : '🐶 貴賓';
+        document.getElementById('lang-btn').textContent = isEn ? 'EN / 中' : '中 / EN';
+        document.getElementById('quiz-btn').textContent = isEn ? '🏆 Rank / Quiz' : '🏆 排行 / 搶答';
+        document.getElementById('passport-btn').textContent = isEn ? '🛂 Passport' : '🛂 護照';
+        document.getElementById('export-btn').textContent = isEn ? '📤 Export' : '📤 匯出卡';
+        if (!drawer.classList.contains('open')) {
+          toggleToolsBtn.textContent = isEn ? 'Tools ▾' : '工具 ▾';
+        }
+        updateHeartBar();
+      }
+
+      document.querySelectorAll('[data-choose-lang]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          isEn = btn.dataset.chooseLang === 'en';
+          document.documentElement.lang = isEn ? 'en' : 'zh-Hant';
+          langGate.classList.add('hidden');
+          applyToolLabels();
+          renderCountries(currentCountry, false);
+        });
+      });
+
+      toggleToolsBtn.addEventListener('click', () => {
+        const opened = drawer.classList.toggle('open');
+        toggleToolsBtn.setAttribute('aria-expanded', String(opened));
+        toggleToolsBtn.textContent = opened ? (isEn ? 'Hide ▴' : '收合 ▴') : (isEn ? 'Tools ▾' : '工具 ▾');
+      });
+
+      document.getElementById('scroll-left-btn').addEventListener('click', () => {
+        stripContainer.scrollBy({ left: -180, behavior: 'smooth' });
+      });
+      document.getElementById('scroll-right-btn').addEventListener('click', () => {
+        stripContainer.scrollBy({ left: 180, behavior: 'smooth' });
+      });
+
+      checkinBtn.addEventListener('click', () => {
+        stopQuizTimer();
+        badgesCount += 1;
+        syncHud();
+        const city = getCurrentCityObj();
+        modalTitle.textContent = isEn ? 'Check-in' : '簽到成功';
+        modalBody.innerHTML = isEn
+          ? `Collected wing badge at ${escapeHtml(city.en)} (${badgesCount}).`
+          : `已在 ${escapeHtml(city.zh)} 收集飛機章（累計 ${badgesCount} 枚）。`;
+        modal.classList.add('open');
+      });
+
+      document.getElementById('lang-btn').addEventListener('click', () => {
+        isEn = !isEn;
+        document.documentElement.lang = isEn ? 'en' : 'zh-Hant';
+        applyToolLabels();
+        renderCountries(currentCountry, false);
+      });
+      document.getElementById('quiz-btn').addEventListener('click', openCityPickerModal);
+      document.getElementById('passport-btn').addEventListener('click', () => {
+        stopQuizTimer();
+        const city = getCurrentCityObj();
+        modalTitle.textContent = isEn ? 'Passport' : '旅遊護照';
+        modalBody.innerHTML = `${isEn ? 'Location' : '目前位置'}：${escapeHtml(currentCountry)}·${escapeHtml(city.zh)}<br>${isEn ? 'Badges' : '飛機章'}：${badgesCount}`;
+        modal.classList.add('open');
+      });
+      document.getElementById('export-btn').addEventListener('click', () => {
+        stopQuizTimer();
+        const city = getCurrentCityObj();
+        modalTitle.textContent = isEn ? 'Export Card' : '匯出卡';
+        modalBody.innerHTML = `${escapeHtml(currentCountry)}·${escapeHtml(city.zh)} check-in card ready.`;
+        modal.classList.add('open');
+      });
+
+      let frame = 0;
+      sprite.style.backgroundImage = `url("${roleSprites.girl}")`;
+      setInterval(() => {
+        frame = (frame + 1) % 6;
+        sprite.style.backgroundPosition = `${(frame / 5) * 100}% 0%`;
+      }, 220);
+
+      document.querySelectorAll('[data-role]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const role = btn.dataset.role;
+          document.querySelectorAll('[data-role]').forEach((b) => b.classList.toggle('active', b === btn));
+          sprite.style.backgroundImage = `url("${roleSprites[role]}")`;
+        });
+      });
+
+      const MIN_SCALE = 1, MAX_SCALE = 4;
+      let scale = 1, tx = 0, ty = 0;
+      const pointers = new Map();
+      let lastPinchDist = 0, lastPanPoint = null, isDragging = false;
+      const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
+
+      function renderTransform() {
+        const vw = viewport.clientWidth || 360;
+        const vh = viewport.clientHeight || 200;
+        const maxPanX = Math.max(0, (vw * (scale - 1)) / 2);
+        const maxPanY = Math.max(0, (vh * (scale - 1)) / 2);
+        tx = clamp(tx, -maxPanX, maxPanX);
+        ty = clamp(ty, -maxPanY, maxPanY);
+        stage.style.transform = `translate3d(${tx}px, ${ty}px, 0) scale(${scale})`;
+        zoomBadge.textContent = `${scale.toFixed(1)}x`;
+      }
+
+      function zoomAt(nextScale, cx, cy) {
+        const clamped = clamp(nextScale, MIN_SCALE, MAX_SCALE);
+        const ratio = clamped / scale;
+        tx = (tx - cx) * ratio + cx;
+        ty = (ty - cy) * ratio + cy;
+        scale = clamped;
+        if (scale <= 1.001) { scale = 1; tx = 0; ty = 0; }
+        renderTransform();
+      }
+
+      viewport.addEventListener('pointerdown', (e) => {
+        if (e.target.closest('.map-zoom-controls')) return;
+        viewport.setPointerCapture(e.pointerId);
+        pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        if (pointers.size === 1) {
+          isDragging = true;
+          lastPanPoint = { x: e.clientX, y: e.clientY };
+        } else if (pointers.size === 2) {
+          isDragging = false;
+          const [a, b] = [...pointers.values()];
+          lastPinchDist = Math.hypot(b.x - a.x, b.y - a.y);
+        }
+      });
+
+      viewport.addEventListener('pointermove', (e) => {
+        if (!pointers.has(e.pointerId)) return;
+        pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        if (pointers.size === 1 && isDragging && lastPanPoint) {
+          const dx = e.clientX - lastPanPoint.x;
+          const dy = e.clientY - lastPanPoint.y;
+          if (scale > 1) { tx += dx; ty += dy; renderTransform(); }
+          lastPanPoint = { x: e.clientX, y: e.clientY };
+        } else if (pointers.size === 2) {
+          const [a, b] = [...pointers.values()];
+          const dist = Math.hypot(b.x - a.x, b.y - a.y);
+          const rect = viewport.getBoundingClientRect();
+          const cx = (a.x + b.x) / 2 - rect.left - rect.width / 2;
+          const cy = (a.y + b.y) / 2 - rect.top - rect.height / 2;
+          if (lastPinchDist > 0) zoomAt(scale * (dist / lastPinchDist), cx, cy);
+          lastPinchDist = dist;
+        }
+      });
+
+      function releasePointer(e) {
+        pointers.delete(e.pointerId);
+        if (pointers.size < 2) lastPinchDist = 0;
+        if (pointers.size === 0) { isDragging = false; lastPanPoint = null; }
+      }
+      viewport.addEventListener('pointerup', releasePointer);
+      viewport.addEventListener('pointercancel', releasePointer);
+
+      document.getElementById('zoom-in-btn').addEventListener('click', () => zoomAt(scale + 0.6, 0, 0));
+      document.getElementById('zoom-out-btn').addEventListener('click', () => zoomAt(scale - 0.6, 0, 0));
+      document.getElementById('zoom-reset-btn').addEventListener('click', () => { scale = 1; tx = 0; ty = 0; renderTransform(); });
+
+      window.addEventListener('resize', renderTransform);
+      setInterval(updateHeartBar, 1000);
+
+      loadLivesState();
+      syncHud();
+      renderCountries('泰國', false);
+      renderTransform();
+    })();
+  </script>
+</body>
+</html>
 
