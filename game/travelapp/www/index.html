@@ -508,6 +508,7 @@
           <button class="zoom-btn" type="button" id="zoom-in-btn">+</button>
           <button class="zoom-btn" type="button" id="zoom-out-btn">−</button>
           <button class="zoom-btn" type="button" id="zoom-reset-btn">重置</button>
+          <button class="zoom-btn" type="button" id="guide-link-btn">自由行懶人包</button>
         </div>
       </section>
 
@@ -645,10 +646,14 @@
             ok: i === ansIdx
           }));
 
+          const rawLevel = Number(spot?.difficulty?.level);
+          const level = Number.isFinite(rawLevel) ? Math.min(3, Math.max(1, rawLevel)) : 2;
+
           rows.push({
             id: spot.id || '',
             countries: [countryName],
             cities: [cityZh],
+            level,
             q,
             enQ,
             hint: quiz.hint_zh || quiz.hint || '導遊提示：留意景點位置與交通線索。',
@@ -724,6 +729,8 @@
           picked.push({ ...q, opts: shuffleArray(q.opts) });
         }
 
+        // 由淺入深：入門 (1) → 進階 (2) → 達人 (3)，同難度維持隨機順序
+        picked.sort((a, b) => (a.level ?? 2) - (b.level ?? 2));
         sessionQuestions = picked;
         currentQuestionIdx = 0;
         return '';
@@ -775,13 +782,29 @@
       const refillHeartAdBtn = document.getElementById('refill-heart-ad-btn');
 
       function loadLivesState() {
-        const savedLives = Number(localStorage.getItem(STORAGE_LIVES_KEY));
+        const rawLives = localStorage.getItem(STORAGE_LIVES_KEY);
+        const savedLives = rawLives === null ? MAX_LIVES : Number(rawLives);
         const savedTs = Number(localStorage.getItem(STORAGE_TS_KEY));
-        const savedHints = Number(localStorage.getItem(STORAGE_HINTS_KEY));
+        const rawHints = localStorage.getItem(STORAGE_HINTS_KEY);
+        const savedHints = rawHints === null ? MAX_HINTS : Number(rawHints);
 
-        lives = Number.isFinite(savedLives) ? Math.min(MAX_LIVES, Math.max(0, savedLives)) : MAX_LIVES;
         hintsLeft = Number.isFinite(savedHints) ? Math.min(MAX_HINTS, Math.max(0, savedHints)) : MAX_HINTS;
         regenDeadline = Number.isFinite(savedTs) ? savedTs : 0;
+
+        if (rawLives === null || !Number.isFinite(savedLives)) {
+          lives = MAX_LIVES;
+          regenDeadline = 0;
+          saveLivesState();
+          return;
+        }
+
+        lives = Math.min(MAX_LIVES, Math.max(0, savedLives));
+        if (lives === 0 && !regenDeadline) {
+          lives = MAX_LIVES;
+          regenDeadline = 0;
+          saveLivesState();
+          return;
+        }
         checkEmptyHeartRegen();
       }
 
@@ -1185,6 +1208,7 @@
         document.getElementById('quiz-btn').textContent = isEn ? '🏆 Rank / Quiz' : '🏆 排行 / 搶答';
         document.getElementById('passport-btn').textContent = isEn ? '🛂 Passport' : '🛂 護照';
         document.getElementById('export-btn').textContent = isEn ? '📤 Export' : '📤 匯出卡';
+        document.getElementById('guide-link-btn').textContent = isEn ? 'Travel Guides' : '自由行懶人包';
         if (!drawer.classList.contains('open')) {
           toggleToolsBtn.textContent = isEn ? 'Tools ▾' : '工具 ▾';
         }
@@ -1334,6 +1358,9 @@
       document.getElementById('zoom-in-btn').addEventListener('click', () => zoomAt(scale + 0.6, 0, 0));
       document.getElementById('zoom-out-btn').addEventListener('click', () => zoomAt(scale - 0.6, 0, 0));
       document.getElementById('zoom-reset-btn').addEventListener('click', () => { scale = 1; tx = 0; ty = 0; renderTransform(); });
+      document.getElementById('guide-link-btn').addEventListener('click', () => {
+        window.open('https://kokko-travel.com/', '_blank', 'noopener,noreferrer');
+      });
 
       window.addEventListener('resize', renderTransform);
       setInterval(updateHeartBar, 1000);
@@ -1346,4 +1373,3 @@
   </script>
 </body>
 </html>
-
