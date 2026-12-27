@@ -445,6 +445,16 @@
       font-size: 12px;
       color: #fde68a;
     }
+    .reward-card-box {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(15, 23, 42, 0.72);
+    }
+    .reward-card-box.locked {
+      opacity: 0.65;
+    }
   </style>
 </head>
 <body>
@@ -541,15 +551,89 @@
       const MAX_HINTS = 3;
       const REGEN_MS = 60 * 60 * 1000;
       const QUIZ_SESSION_COUNT = 100;
+      const BLOCK_SIZE = 20;
+      const PASS_CORRECT = 16; // 80% of 20
       const STORAGE_LIVES_KEY = 'tq_lives_v5';
       const STORAGE_TS_KEY = 'tq_life_ts_v5';
       const STORAGE_HINTS_KEY = 'tq_hints_v5';
+      const STORAGE_CARDS_KEY = 'tq_reward_cards_v1';
 
       const escapeHtml = (str) => String(str ?? '')
         .replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
         .replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;');
+
+      const DEFAULT_5_CARDS = [
+        { tier: 1, unlock_q: 20, key: 'airport_transit', icon: '🚆', title_zh: '機場／市區進城卡', title_en: 'Airport to City Guide', summary_zh: '依航班抵達時間選擇機場快線或預約接送，避開尖峰塞車。', summary_en: 'Pick rail or pre-booked transfer based on arrival time.', tips_zh: ['先查票卡與末班車時間', '深夜改搭官方乘車區'], tips_en: ['Check pass & last train', 'Use official pickup late'], cta_url: 'https://kokko-travel.com/' },
+        { tier: 2, unlock_q: 40, key: 'tax_refund', icon: '🧾', title_zh: '退稅門檻卡', title_en: 'VAT Refund Rules', summary_zh: '單店達門檻索取退稅單，離境前依規定完成海關查驗。', summary_en: 'Meet store minimums and get customs validation before departure.', tips_zh: ['保留護照與明細正本', '高金額需預留查驗時間'], tips_en: ['Keep passport & receipts', 'Allow extra inspection time'], cta_url: 'https://kokko-travel.com/' },
+        { tier: 3, unlock_q: 60, key: 'customs_rules', icon: '🚫', title_zh: '入境／海關與違禁品紅線卡', title_en: 'Customs & Prohibited Items', summary_zh: '留意菸酒限量、肉類與電子菸等禁限帶規定，避免受罰。', summary_en: 'Watch limits on tobacco, alcohol, meat, and vapes.', tips_zh: ['不替陌生人代帶行李', '處方藥備妥英文證明'], tips_en: ['Never carry others bags', 'Carry Rx documentation'], cta_url: 'https://kokko-travel.com/' },
+        { tier: 4, unlock_q: 80, key: 'day_trips', icon: '🗺️', title_zh: '周邊一日遊卡', title_en: 'Day Trips from the City', summary_zh: '挑同向路線排一日遊，預估往返車程與開放日。', summary_en: 'Group nearby routes with realistic travel times.', tips_zh: ['避開公休或市集非開放日', '旺季建議先訂票'], tips_en: ['Verify closure days', 'Book peak slots early'], cta_url: 'https://kokko-travel.com/' },
+        { tier: 5, unlock_q: 100, key: 'power_emergency', icon: '🔌', title_zh: '插座／電壓／網卡與緊急電話卡', title_en: 'Power, SIM & Emergency', summary_zh: '確認插頭規格與 eSIM 備援，存好當地報警與急難專線。', summary_en: 'Check plug types, eSIM backup, and emergency numbers.', tips_zh: ['隨身拍下護照與保單', '下載離線地圖與翻譯'], tips_en: ['Save passport/policy photos', 'Keep offline maps ready'], cta_url: 'https://kokko-travel.com/' }
+      ];
+
+      let rewardCardsBank = null;
+      let rewardCardsLoading = false;
+
+      async function loadRewardCardsBank() {
+        if (rewardCardsBank) return rewardCardsBank;
+        if (rewardCardsLoading) return {};
+        rewardCardsLoading = true;
+        try {
+          const res = await fetch('./reward_cards.json', { cache: 'no-store' });
+          if (res.ok) {
+            rewardCardsBank = await res.json();
+            return rewardCardsBank;
+          }
+        } catch (_) {}
+        rewardCardsBank = {};
+        return rewardCardsBank;
+      }
+
+      function getCityCardsSpec(cityId) {
+        const bank = rewardCardsBank || {};
+        const arr = Array.isArray(bank[cityId]) && bank[cityId].length === 5 ? bank[cityId] : DEFAULT_5_CARDS;
+        return arr;
+      }
+
+      function loadCardsProgress() {
+        try {
+          return JSON.parse(localStorage.getItem(STORAGE_CARDS_KEY) || '{}') || {};
+        } catch (_) {
+          return {};
+        }
+      }
+
+      function saveCardsProgress(prog) {
+        localStorage.setItem(STORAGE_CARDS_KEY, JSON.stringify(prog));
+      }
+
+      function getCityUnlockedTiers(cityId) {
+        const prog = loadCardsProgress();
+        const cityProg = prog[cityId] || { unlocked: [] };
+        return new Set(Array.isArray(cityProg.unlocked) ? cityProg.unlocked : []);
+      }
+
+      function unlockCityCardTier(cityId, tier, correctInBlock) {
+        const prog = loadCardsProgress();
+        const cityProg = prog[cityId] || { unlocked: [], blocks: {} };
+        const set = new Set(Array.isArray(cityProg.unlocked) ? cityProg.unlocked : []);
+        const isNew = !set.has(tier);
+        set.add(tier);
+        cityProg.unlocked = [...set].sort((a, b) => a - b);
+        cityProg.blocks = cityProg.blocks || {};
+        cityProg.blocks[String(tier)] = Math.max(Number(cityProg.blocks[String(tier)] || 0), correctInBlock);
+        prog[cityId] = cityProg;
+        saveCardsProgress(prog);
+        return isNew;
+      }
+
+      function buildCardShareText(cityZh, card) {
+        const title = isEn ? card.title_en : card.title_zh;
+        const summary = isEn ? card.summary_en : card.summary_zh;
+        const tips = (isEn ? card.tips_en : card.tips_zh) || [];
+        return `${card.icon || '✈️'} [${cityZh}] ${title}\n${summary}${tips.length ? `\n• ${tips.join('\n• ')}` : ''}\n${card.cta_url || 'https://kokko-travel.com/'}`;
+      }
 
       const COUNTRIES = [
         { name: '泰國', en: 'Thailand', flag: '🇹🇭', left: '55%', top: '58%', cities: [
@@ -733,6 +817,8 @@
         picked.sort((a, b) => (a.level ?? 2) - (b.level ?? 2));
         sessionQuestions = picked;
         currentQuestionIdx = 0;
+        blockCorrectCount = 0;
+        pendingMilestone = null;
         return '';
       }
 
@@ -748,6 +834,8 @@
       let currentCityIdx = 0;
       let sessionQuestions = [];
       let currentQuestionIdx = 0;
+      let blockCorrectCount = 0;
+      let pendingMilestone = null;
       let badgesCount = 0;
       let score = 0;
       let lives = MAX_LIVES;
@@ -1003,10 +1091,86 @@
         }
       }
 
+      function evaluate20BlockMilestone() {
+        const answered = currentQuestionIdx + 1;
+        if (answered % BLOCK_SIZE !== 0) return;
+        const tier = answered / BLOCK_SIZE; // 1..5
+        const city = getCurrentCityObj();
+        const cityId = (CITY_FILE_MAP[city.zh] || city.en.toLowerCase()).replace(/\.json$/, '');
+        const passed = blockCorrectCount >= PASS_CORRECT;
+        const isNew = passed ? unlockCityCardTier(cityId, tier, blockCorrectCount) : false;
+
+        pendingMilestone = {
+          tier,
+          unlockQ: answered,
+          correct: blockCorrectCount,
+          passed,
+          isNew,
+          cityId,
+          cityZh: city.zh
+        };
+        blockCorrectCount = 0;
+      }
+
       function goToNextQuestion() {
         stopQuizTimer();
+        if (pendingMilestone) {
+          const m = pendingMilestone;
+          pendingMilestone = null;
+          openMilestoneModal(m);
+          return;
+        }
         currentQuestionIdx += 1;
         openCityQuizModal(true, false);
+      }
+
+      async function openMilestoneModal(m) {
+        await loadRewardCardsBank();
+        const c = getCurrentCountryObj();
+        const cards = getCityCardsSpec(m.cityId);
+        const card = cards[m.tier - 1] || DEFAULT_5_CARDS[m.tier - 1];
+        const title = isEn ? card.title_en : card.title_zh;
+        const summary = isEn ? card.summary_en : card.summary_zh;
+        const tips = (isEn ? card.tips_en : card.tips_zh) || [];
+
+        modalTitle.textContent = `${c.flag} ${isEn ? `Stage ${m.tier} (${m.unlockQ} Qs)` : `第 ${m.tier} 階段結算（${m.unlockQ} 題）`}`;
+        modalBody.innerHTML = `
+          <div style="margin-bottom:8px;">${isEn ? `Block accuracy: ${m.correct}/${BLOCK_SIZE} (need ${PASS_CORRECT}/20)` : `本段答對：${m.correct} / ${BLOCK_SIZE} 題（門檻 ${PASS_CORRECT} 題 / 80%）`}</div>
+          <div class="reward-card-box${m.passed ? '' : ' locked'}">
+            <div style="font-weight:700;color:#f8fafc;">${escapeHtml(card.icon || '✈️')} ${escapeHtml(title)} ${m.passed ? (m.isNew ? '✨ NEW' : '✅') : '🔒'}</div>
+            <div style="margin-top:6px;font-size:13px;">${escapeHtml(summary)}</div>
+            ${tips.length ? `<div style="margin-top:6px;font-size:12px;color:#94a3b8;">• ${tips.map(escapeHtml).join('<br>• ')}</div>` : ''}
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
+            ${m.passed
+              ? `<button class="btn" type="button" id="copy-milestone-card-btn">${isEn ? 'Copy Share Card' : '複製轉發文案'}</button>`
+              : `<button class="btn warn" type="button" id="ad-unlock-card-btn">${isEn ? '📺 Ad: Unlock Card' : '📺 看廣告解鎖此卡'}</button>`
+            }
+            <button class="btn primary" type="button" id="continue-after-milestone-btn">${isEn ? 'Continue →' : '繼續作答 →'}</button>
+          </div>
+          <div id="ad-status-msg" style="margin-top:6px;font-size:12px;color:#94a3b8;"></div>
+        `;
+        modal.classList.add('open');
+        updateHeartBar();
+
+        document.getElementById('copy-milestone-card-btn')?.addEventListener('click', async (e) => {
+          const text = buildCardShareText(isEn ? getCurrentCityObj().en : m.cityZh, card);
+          try { await navigator.clipboard?.writeText(text); } catch (_) {}
+          e.currentTarget.textContent = isEn ? 'Copied!' : '已複製！';
+        });
+
+        document.getElementById('ad-unlock-card-btn')?.addEventListener('click', (e) => {
+          e.currentTarget.disabled = true;
+          showRewardedAd('unlock_reward_card', () => {
+            unlockCityCardTier(m.cityId, m.tier, m.correct);
+            openMilestoneModal({ ...m, passed: true, isNew: true });
+          });
+        });
+
+        document.getElementById('continue-after-milestone-btn')?.addEventListener('click', () => {
+          currentQuestionIdx += 1;
+          openCityQuizModal(true, false);
+        });
       }
 
       function openCityPickerModal() {
@@ -1144,13 +1308,16 @@
             if (opt.ok) {
               score += 10;
               badgesCount += 1;
+              blockCorrectCount += 1;
               syncHud();
+              evaluate20BlockMilestone();
               fb.style.color = '#34d399';
               fb.textContent = isEn ? 'Correct! Next question...' : '答對了！+10 分、飛機章 +1，準備下一題…';
               nextBtn.style.display = 'inline-block';
               nextQTimer = setTimeout(goToNextQuestion, 1100);
             } else {
               loseLife();
+              evaluate20BlockMilestone();
               fb.style.color = '#f87171';
               if (lives === 0) {
                 fb.textContent = isEn
@@ -1257,12 +1424,44 @@
         renderCountries(currentCountry, false);
       });
       document.getElementById('quiz-btn').addEventListener('click', openCityPickerModal);
-      document.getElementById('passport-btn').addEventListener('click', () => {
+      document.getElementById('passport-btn').addEventListener('click', async () => {
         stopQuizTimer();
+        await loadRewardCardsBank();
         const city = getCurrentCityObj();
+        const cityId = (CITY_FILE_MAP[city.zh] || city.en.toLowerCase()).replace(/\.json$/, '');
+        const cards = getCityCardsSpec(cityId);
+        const unlocked = getCityUnlockedTiers(cityId);
+
+        const cardsHtml = cards.map((card, i) => {
+          const tier = i + 1;
+          const ok = unlocked.has(tier);
+          const title = isEn ? card.title_en : card.title_zh;
+          const summary = isEn ? card.summary_en : card.summary_zh;
+          return `
+            <div class="reward-card-box${ok ? '' : ' locked'}">
+              <div style="font-weight:700;color:#f8fafc;">${escapeHtml(card.icon || '✈️')} ${tier * 20}題 · ${escapeHtml(title)} ${ok ? '✅' : '🔒'}</div>
+              <div style="margin-top:4px;font-size:12.5px;">${ok ? escapeHtml(summary) : (isEn ? 'Answer 16/20 in this block to unlock.' : '本段 20 題答對 16 題以上解鎖')}</div>
+              ${ok ? `<div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap;">
+                <button class="btn" type="button" data-copy-card="${i}">${isEn ? 'Copy' : '複製'}</button>
+                <a class="btn" href="${escapeHtml(card.cta_url || 'https://kokko-travel.com/')}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">kokko-travel.com</a>
+              </div>` : ''}
+            </div>
+          `;
+        }).join('');
+
         modalTitle.textContent = isEn ? 'Passport' : '旅遊護照';
-        modalBody.innerHTML = `${isEn ? 'Location' : '目前位置'}：${escapeHtml(currentCountry)}·${escapeHtml(city.zh)}<br>${isEn ? 'Badges' : '飛機章'}：${badgesCount}`;
+        modalBody.innerHTML = `${isEn ? 'Location' : '目前位置'}：${escapeHtml(currentCountry)}·${escapeHtml(city.zh)}<br>${isEn ? 'Badges' : '飛機章'}：${badgesCount} · ${isEn ? 'Cards' : '收藏卡'}：${unlocked.size}/5${cardsHtml}`;
         modal.classList.add('open');
+        updateHeartBar();
+
+        modalBody.querySelectorAll('[data-copy-card]').forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const idx = Number(btn.dataset.copyCard);
+            const text = buildCardShareText(isEn ? city.en : city.zh, cards[idx]);
+            try { await navigator.clipboard?.writeText(text); } catch (_) {}
+            btn.textContent = isEn ? 'Copied!' : '已複製！';
+          });
+        });
       });
       document.getElementById('export-btn').addEventListener('click', () => {
         stopQuizTimer();
@@ -1365,6 +1564,7 @@
       window.addEventListener('resize', renderTransform);
       setInterval(updateHeartBar, 1000);
 
+      loadRewardCardsBank();
       loadLivesState();
       syncHud();
       renderCountries('泰國', false);
