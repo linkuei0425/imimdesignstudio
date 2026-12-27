@@ -227,6 +227,46 @@
       pointer-events: none;
     }
 
+    .map-fx-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 4;
+    }
+
+    .fx-ripple {
+      position: absolute;
+      width: 28px;
+      height: 28px;
+      border: 2px solid rgba(255, 255, 255, 0.72);
+      border-radius: 999px;
+      transform: translate(-50%, -50%) scale(0.4);
+      animation: fxRipple 2.8s ease-out infinite;
+    }
+
+    .fx-bob {
+      position: absolute;
+      font-size: 20px;
+      transform: translate(-50%, -50%);
+      animation: fxBob 1.8s ease-in-out infinite;
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.95), 0 0 18px rgba(250, 204, 21, 0.9);
+      z-index: 7;
+    }
+
+    
+
+    @keyframes fxRipple {
+      0% { transform: translate(-50%, -50%) scale(0.4); opacity: 0.85; }
+      100% { transform: translate(-50%, -50%) scale(2.2); opacity: 0; }
+    }
+
+    @keyframes fxBob {
+      0%, 100% { transform: translate(-50%, -50%) translateY(0); opacity: 0.45; }
+      50% { transform: translate(-50%, -50%) translateY(-5px); opacity: 1; }
+    }
+
+    
+
     .target-dot {
       position: absolute;
       width: 14px;
@@ -372,11 +412,19 @@
       max-width: 420px;
       max-height: 88dvh;
       overflow-y: auto;
+      display: flex;
+      flex-direction: column;
       background: var(--panel);
       color: var(--text);
       border: 1px solid var(--panel-border);
       border-radius: 14px;
       padding: 16px;
+    }
+    .modal-head {
+      flex: 0 0 auto;
+    }
+    .ad-reward-bar {
+      flex: 0 0 auto;
     }
     .modal-head {
       display: flex;
@@ -396,9 +444,27 @@
       white-space: nowrap;
     }
     .modal-body {
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
       font-size: 14px;
       line-height: 1.55;
       color: var(--muted);
+      padding-right: 2px;
+    }
+    .quiz-q-text {
+      margin-bottom: 8px;
+      max-height: 24dvh;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: #f8fafc;
     }
     .city-select-list {
       display: flex;
@@ -445,6 +511,73 @@
       font-size: 12px;
       color: #fde68a;
     }
+    .reward-card-box {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(15, 23, 42, 0.72);
+    }
+    .reward-card-box.locked {
+      opacity: 0.65;
+    }
+    .review-box {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(248, 113, 113, 0.35);
+      background: rgba(69, 10, 10, 0.32);
+      font-size: 12.5px;
+      color: #fecaca;
+    }
+    .review-item {
+      margin-top: 6px;
+      padding-top: 6px;
+      border-top: 1px dashed rgba(248, 113, 113, 0.25);
+      color: #e2e8f0;
+    }
+    .modal-tabs {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .modal-tab {
+      flex: 1;
+      border: 1px solid var(--panel-border);
+      background: var(--chip);
+      color: var(--muted);
+      border-radius: 10px;
+      padding: 7px 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .modal-tab.active {
+      background: #0284c7;
+      border-color: #38bdf8;
+      color: #fff;
+    }
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin: 8px 0 10px;
+    }
+    .stat-pill {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      padding: 8px 6px;
+      text-align: center;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .stat-pill strong {
+      display: block;
+      font-size: 15px;
+      color: #f8fafc;
+      margin-top: 2px;
+    }
   </style>
 </head>
 <body>
@@ -454,11 +587,12 @@
       <h1>✈️ 旅遊達人</h1>
       <p>請先選擇語言後進入航線地圖<br>Choose language to enter the map</p>
       <div class="lang-intro">
-        挑國家、選城市，挑戰 15 秒限時問答與 100 題航線關卡；收集飛機章、善用 3 次導遊提示與 3 顆愛心。
-        <span class="en">Pick a country &amp; city for 15s travel quizzes, 100-question runs, wing badges, 3 guide hints, and 3 lives.</span>
+        挑國家、選城市，挑戰 20 秒限時問答與 100 題航線關卡；收集飛機章、善用 3 次導遊提示與 3 顆愛心。
+        <span class="en">Pick a country &amp; city for 20s travel quizzes, 100-question runs, wing badges, 3 guide hints, and 3 lives.</span>
       </div>
       <button class="lang-choice primary" type="button" data-choose-lang="zh">🇹🇼 繁體中文版</button>
       <button class="lang-choice" type="button" data-choose-lang="en">🌐 English Version</button>
+      <a href="https://imimdesignstudio.com/game/privacy.html" target="_blank" rel="noopener noreferrer" style="margin-top:4px;font-size:12px;color:#94a3b8;text-decoration:underline;">🔒 隱私權政策 · Privacy Policy</a>
     </div>
   </div>
 
@@ -486,6 +620,8 @@
         <button class="btn" type="button" id="quiz-btn">🏆 排行 / 搶答</button>
         <button class="btn" type="button" id="passport-btn">🛂 護照</button>
         <button class="btn" type="button" id="export-btn">📤 匯出卡</button>
+        <button class="btn" type="button" id="privacy-btn">🔒 隱私權政策</button>
+        <button class="btn primary" type="button" id="deals-btn">📩 免費領取最新攻略跟旅遊優惠訊息</button>
       </div>
     </header>
 
@@ -499,6 +635,19 @@
             alt="航線地圖"
             onerror="this.style.display='none'"
           />
+                    <div class="map-fx-layer" aria-hidden="true">
+            <!-- 海洋動物水波紋（鯨魚／海豚／海龜） -->
+            <span class="fx-ripple" style="left: 91%; top: 92%;"></span>
+            <span class="fx-ripple" style="left: 93%; top: 69%; animation-delay: 1.2s;"></span>
+            <span class="fx-ripple" style="left: 47%; top: 86%; animation-delay: 0.6s;"></span>
+
+            <!-- 陸地動物互動微光（熊貓／袋鼠／無尾熊等） -->
+            <span class="fx-bob" style="left: 29%; top: 58%;">✨</span>
+            <span class="fx-bob" style="left: 69%; top: 65%; animation-delay: 0.6s;">✨</span>
+            <span class="fx-bob" style="left: 77%; top: 53%; animation-delay: 1.2s;">✨</span>
+          </div>
+
+            
           <div id="target-dot" class="target-dot" style="left: 55%; top: 58%;"></div>
           <div id="char-sprite" class="char-sprite" style="left: 55%; top: 58%;"></div>
         </div>
@@ -508,6 +657,7 @@
           <button class="zoom-btn" type="button" id="zoom-in-btn">+</button>
           <button class="zoom-btn" type="button" id="zoom-out-btn">−</button>
           <button class="zoom-btn" type="button" id="zoom-reset-btn">重置</button>
+          <button class="zoom-btn" type="button" id="guide-link-btn">自由行懶人包</button>
         </div>
       </section>
 
@@ -523,7 +673,7 @@
     <div class="modal-card">
       <div class="modal-head">
         <strong id="modal-title">功能</strong>
-        <span id="quiz-timer" class="timer-pill" style="display:none;">15s</span>
+        <span id="quiz-timer" class="timer-pill" style="display:none;">20s</span>
         <button class="btn" type="button" id="modal-close">關閉</button>
       </div>
       <div class="modal-body" id="modal-body"></div>
@@ -540,15 +690,362 @@
       const MAX_HINTS = 3;
       const REGEN_MS = 60 * 60 * 1000;
       const QUIZ_SESSION_COUNT = 100;
+      const BLOCK_SIZE = 20;
+      const PASS_CORRECT = 16; // 80% of 20
       const STORAGE_LIVES_KEY = 'tq_lives_v5';
       const STORAGE_TS_KEY = 'tq_life_ts_v5';
       const STORAGE_HINTS_KEY = 'tq_hints_v5';
+      const STORAGE_CARDS_KEY = 'tq_reward_cards_v1';
+      const STORAGE_PROFILE_KEY = 'tq_profile_v1';
+      const STORAGE_WRONG_KEY = 'tq_wrong_bank_v1';
+
+      function getLocalDateStr(offsetDays = 0) {
+        const d = new Date();
+        d.setDate(d.getDate() + offsetDays);
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, '0');
+        const day = String(d.getDate()).padStart(2, '0');
+        return `${y}-${m}-${day}`;
+      }
+
+      let audioCtx = null;
+      function getAudioCtx() {
+        if (!audioCtx) {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (Ctx) audioCtx = new Ctx();
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume().catch(() => {});
+        }
+        return audioCtx;
+      }
+
+      function playTone(freq, duration = 0.12, type = 'sine', delay = 0, gainVal = 0.08) {
+        try {
+          const ctx = getAudioCtx();
+          if (!ctx) return;
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = type;
+          osc.frequency.value = freq;
+          gain.gain.setValueAtTime(0.0001, ctx.currentTime + delay);
+          gain.gain.exponentialRampToValueAtTime(gainVal, ctx.currentTime + delay + 0.015);
+          gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + delay + duration);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(ctx.currentTime + delay);
+          osc.stop(ctx.currentTime + delay + duration + 0.02);
+        } catch (_) {}
+      }
+
+      function triggerFeedback(kind) {
+        const haptics = window.Capacitor?.Plugins?.Haptics;
+        if (kind === 'correct') {
+          playTone(660, 0.1, 'sine', 0, 0.08);
+          playTone(880, 0.16, 'sine', 0.08, 0.08);
+          if (haptics?.impact) haptics.impact({ style: 'LIGHT' }).catch(() => {});
+          else navigator.vibrate?.(30);
+        } else if (kind === 'wrong') {
+          playTone(220, 0.18, 'triangle', 0, 0.09);
+          playTone(170, 0.22, 'triangle', 0.1, 0.08);
+          if (haptics?.notification) haptics.notification({ type: 'ERROR' }).catch(() => {});
+          else navigator.vibrate?.([40, 40, 60]);
+        } else if (kind === 'unlock') {
+          playTone(523.25, 0.12, 'sine', 0, 0.08);
+          playTone(659.25, 0.12, 'sine', 0.09, 0.08);
+          playTone(783.99, 0.22, 'sine', 0.18, 0.09);
+          if (haptics?.notification) haptics.notification({ type: 'SUCCESS' }).catch(() => {});
+          else navigator.vibrate?.([30, 30, 50]);
+        } else if (kind === 'checkin') {
+          playTone(587.33, 0.1, 'sine', 0, 0.07);
+          playTone(880, 0.18, 'sine', 0.08, 0.08);
+          if (haptics?.impact) haptics.impact({ style: 'MEDIUM' }).catch(() => {});
+          else navigator.vibrate?.(35);
+        }
+      }
+
+      let profile = {
+        score: 0,
+        bestScore: 0,
+        badgesCount: 0,
+        streakDays: 0,
+        lastCheckinDate: '',
+        checkedCities: []
+      };
+
+      function loadProfile() {
+        try {
+          const saved = JSON.parse(localStorage.getItem(STORAGE_PROFILE_KEY) || '{}') || {};
+          profile = {
+            score: Number(saved.score) || 0,
+            bestScore: Number(saved.bestScore) || 0,
+            badgesCount: Number(saved.badgesCount) || 0,
+            streakDays: Number(saved.streakDays) || 0,
+            lastCheckinDate: String(saved.lastCheckinDate || ''),
+            checkedCities: Array.isArray(saved.checkedCities) ? saved.checkedCities : []
+          };
+          score = profile.score;
+          badgesCount = profile.badgesCount;
+        } catch (_) {}
+      }
+
+      function saveProfile() {
+        profile.score = score;
+        profile.badgesCount = badgesCount;
+        if (score > profile.bestScore) profile.bestScore = score;
+        localStorage.setItem(STORAGE_PROFILE_KEY, JSON.stringify(profile));
+      }
+
+      function loadWrongBank() {
+        try {
+          return JSON.parse(localStorage.getItem(STORAGE_WRONG_KEY) || '{}') || {};
+        } catch (_) {
+          return {};
+        }
+      }
+
+      function saveWrongItem(cityId, item) {
+        if (!cityId || !item) return;
+        const bank = loadWrongBank();
+        const list = Array.isArray(bank[cityId]) ? bank[cityId] : [];
+        const qKey = item.q || item.enQ || '';
+        if (!qKey) return;
+        if (list.some((x) => x.q === qKey)) return;
+        list.unshift({
+          q: item.q || '',
+          enQ: item.enQ || item.q || '',
+          hint: item.hint || '',
+          hintEn: item.hintEn || item.hint || '',
+          ts: Date.now()
+        });
+        bank[cityId] = list.slice(0, 50);
+        localStorage.setItem(STORAGE_WRONG_KEY, JSON.stringify(bank));
+      }
+
+      function getCityWrongList(cityId) {
+        const bank = loadWrongBank();
+        return Array.isArray(bank[cityId]) ? bank[cityId] : [];
+      }
+
+      function clearCityWrongList(cityId) {
+        const bank = loadWrongBank();
+        delete bank[cityId];
+        localStorage.setItem(STORAGE_WRONG_KEY, JSON.stringify(bank));
+      }
+
+      const ADMOB_CFG = {
+        enabled: true,
+        testMode: true, // 上架正式打包前改成 false
+        rewardedUnitAndroid: 'ca-app-pub-8671014625554883/7317221264',
+        dailyLimit: 10
+      };
+
+      function todayAdKey() {
+        return `tq_ad_cnt_${new Date().toISOString().slice(0, 10)}`;
+      }
+
+      async function initAdMobOnce() {
+        const admob = window.Capacitor?.Plugins?.AdMob;
+        if (!admob || typeof admob.initialize !== 'function') return;
+        try {
+          await admob.initialize({ initializeForTesting: ADMOB_CFG.testMode });
+        } catch (_) {}
+      }
 
       const escapeHtml = (str) => String(str ?? '')
         .replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
         .replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;');
+
+      const DEFAULT_5_CARDS = [
+        { tier: 1, unlock_q: 20, key: 'airport_transit', icon: '🚆', title_zh: '機場／市區進城卡', title_en: 'Airport to City Guide', summary_zh: '依航班抵達時間選擇機場快線或預約接送，避開尖峰塞車。', summary_en: 'Pick rail or pre-booked transfer based on arrival time.', tips_zh: ['先查票卡與末班車時間', '深夜改搭官方乘車區'], tips_en: ['Check pass & last train', 'Use official pickup late'], cta_url: 'https://kokko-travel.com/' },
+        { tier: 2, unlock_q: 40, key: 'tax_refund', icon: '🧾', title_zh: '退稅門檻卡', title_en: 'VAT Refund Rules', summary_zh: '單店達門檻索取退稅單，離境前依規定完成海關查驗。', summary_en: 'Meet store minimums and get customs validation before departure.', tips_zh: ['保留護照與明細正本', '高金額需預留查驗時間'], tips_en: ['Keep passport & receipts', 'Allow extra inspection time'], cta_url: 'https://kokko-travel.com/' },
+        { tier: 3, unlock_q: 60, key: 'customs_rules', icon: '🚫', title_zh: '入境／海關與違禁品紅線卡', title_en: 'Customs & Prohibited Items', summary_zh: '留意菸酒限量、肉類與電子菸等禁限帶規定，避免受罰。', summary_en: 'Watch limits on tobacco, alcohol, meat, and vapes.', tips_zh: ['不替陌生人代帶行李', '處方藥備妥英文證明'], tips_en: ['Never carry others bags', 'Carry Rx documentation'], cta_url: 'https://kokko-travel.com/' },
+        { tier: 4, unlock_q: 80, key: 'day_trips', icon: '🗺️', title_zh: '周邊一日遊卡', title_en: 'Day Trips from the City', summary_zh: '挑同向路線排一日遊，預估往返車程與開放日。', summary_en: 'Group nearby routes with realistic travel times.', tips_zh: ['避開公休或市集非開放日', '旺季建議先訂票'], tips_en: ['Verify closure days', 'Book peak slots early'], cta_url: 'https://kokko-travel.com/' },
+        { tier: 5, unlock_q: 100, key: 'power_emergency', icon: '🔌', title_zh: '插座／電壓／網卡與緊急電話卡', title_en: 'Power, SIM & Emergency', summary_zh: '確認插頭規格與 eSIM 備援，存好當地報警與急難專線。', summary_en: 'Check plug types, eSIM backup, and emergency numbers.', tips_zh: ['隨身拍下護照與保單', '下載離線地圖與翻譯'], tips_en: ['Save passport/policy photos', 'Keep offline maps ready'], cta_url: 'https://kokko-travel.com/' }
+      ];
+
+      let rewardCardsBank = null;
+      let rewardCardsLoading = false;
+
+      async function loadRewardCardsBank() {
+        if (rewardCardsBank) return rewardCardsBank;
+        if (rewardCardsLoading) return {};
+        rewardCardsLoading = true;
+        try {
+          const res = await fetch('./reward_cards.json', { cache: 'no-store' });
+          if (res.ok) {
+            rewardCardsBank = await res.json();
+            return rewardCardsBank;
+          }
+        } catch (_) {}
+        rewardCardsBank = {};
+        return rewardCardsBank;
+      }
+
+            const CITY_GUIDE_FOLDERS = {
+        bangkok: 'BANGKOK',
+        busan: 'BUSAN',
+        chengdu: 'CHENGDU',
+        chongqing: 'CHONGQING',
+        danang: 'DA NANG',
+        fujian: 'FUJIAN',
+        fukuoka: 'FUKUOKA',
+        guangzhou: 'GUANGZHOU',
+        hanoi: 'HANOI',
+        harbin: 'HARBIN',
+        hochiminh: 'HO CHI MINH',
+        hokkaido: 'HOKKAIDO',
+        hongkong: 'HONGKONG',
+        kaohsiung: 'KAOHSIUNG',
+        kinmen: 'KINMEN',
+        kuala_lumpur: 'KUALA LUMPUR',
+        matsu: 'MATSU',
+        okinawa: 'OKINAWA',
+        osaka: 'OSAKA',
+        penghu: 'PENGHU',
+        phuket: 'PHUKET',
+        prague: 'PRAGUE',
+        seoul: 'SEOUL',
+        shanghai: 'SHANGHAI',
+        shenzhen: 'SHENZHEN',
+        singapore: 'SINGAPORE',
+        sydney: 'SYDNEY',
+        taipei: 'TAIPEI',
+        tokyo: 'TOKYO',
+        yangon: 'YANGON',
+        yunnan: 'YUNNAN'
+      };
+
+      function getCityGuideUrl(cityId) {
+        const slug = String(cityId || '').replace(/\.json$/, '').trim().toLowerCase();
+        const folder = CITY_GUIDE_FOLDERS[slug];
+        if (!folder) return 'https://kokko-travel.com/';
+        const fileName = isEn ? 'index_en.html' : 'index.html';
+        return `https://kokko-travel.com/global/${folder.replace(/ /g, '%20')}/${fileName}`;
+      }
+
+      function getCityCardsSpec(cityId) {
+        const bank = rewardCardsBank || {};
+        const arr = Array.isArray(bank[cityId]) && bank[cityId].length === 5 ? bank[cityId] : DEFAULT_5_CARDS;
+        const cityUrl = getCityGuideUrl(cityId);
+        return arr.map((card) => ({ ...card, cta_url: cityUrl }));
+      }
+
+
+      function loadCardsProgress() {
+        try {
+          return JSON.parse(localStorage.getItem(STORAGE_CARDS_KEY) || '{}') || {};
+        } catch (_) {
+          return {};
+        }
+      }
+
+      function saveCardsProgress(prog) {
+        localStorage.setItem(STORAGE_CARDS_KEY, JSON.stringify(prog));
+      }
+
+      function getCityUnlockedTiers(cityId) {
+        const prog = loadCardsProgress();
+        const cityProg = prog[cityId] || { unlocked: [] };
+        return new Set(Array.isArray(cityProg.unlocked) ? cityProg.unlocked : []);
+      }
+
+      function unlockCityCardTier(cityId, tier, correctInBlock) {
+        const prog = loadCardsProgress();
+        const cityProg = prog[cityId] || { unlocked: [], blocks: {} };
+        const set = new Set(Array.isArray(cityProg.unlocked) ? cityProg.unlocked : []);
+        const isNew = !set.has(tier);
+        set.add(tier);
+        cityProg.unlocked = [...set].sort((a, b) => a - b);
+        cityProg.blocks = cityProg.blocks || {};
+        cityProg.blocks[String(tier)] = Math.max(Number(cityProg.blocks[String(tier)] || 0), correctInBlock);
+        prog[cityId] = cityProg;
+        saveCardsProgress(prog);
+        return isNew;
+      }
+
+      function buildCardShareText(cityLabel, card, cityId) {
+        const title = isEn ? card.title_en : card.title_zh;
+        const summary = isEn ? card.summary_en : card.summary_zh;
+        const tips = (isEn ? card.tips_en : card.tips_zh) || [];
+        return `${card.icon || '✈️'} [${cityLabel}] ${title}\n${summary}${tips.length ? `\n• ${tips.join('\n• ')}` : ''}\n${getCityGuideUrl(cityId)}`;
+      }
+
+      function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight) {
+        const chars = Array.from(String(text || ''));
+        let line = '';
+        let curY = y;
+        for (const ch of chars) {
+          const test = line + ch;
+          if (ctx.measureText(test).width > maxWidth && line) {
+            ctx.fillText(line, x, curY);
+            line = ch;
+            curY += lineHeight;
+          } else {
+            line = test;
+          }
+        }
+        if (line) {
+          ctx.fillText(line, x, curY);
+          curY += lineHeight;
+        }
+        return curY;
+      }
+
+      function downloadRewardCardImage(cityLabel, card, cityId) {
+        const canvas = document.createElement('canvas');
+        canvas.width = 720;
+        canvas.height = 1080;
+        const ctx = canvas.getContext('2d');
+
+        const bg = ctx.createLinearGradient(0, 0, 720, 1080);
+        bg.addColorStop(0, '#0f172a');
+        bg.addColorStop(1, '#1e293b');
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, 720, 1080);
+
+        ctx.fillStyle = 'rgba(16, 185, 129, 0.16)';
+        ctx.fillRect(48, 48, 624, 984);
+        ctx.strokeStyle = 'rgba(56, 189, 248, 0.55)';
+        ctx.lineWidth = 4;
+        ctx.strokeRect(48, 48, 624, 984);
+
+        ctx.fillStyle = '#38bdf8';
+        ctx.font = 'bold 34px system-ui, sans-serif';
+        ctx.fillText(`${card.icon || '✈️'} ${cityLabel}`, 88, 130);
+
+        ctx.fillStyle = '#f8fafc';
+        ctx.font = 'bold 46px system-ui, sans-serif';
+        let y = wrapCanvasText(ctx, isEn ? card.title_en : card.title_zh, 88, 220, 544, 62);
+
+        ctx.fillStyle = '#e2e8f0';
+        ctx.font = '32px system-ui, sans-serif';
+        y = wrapCanvasText(ctx, isEn ? card.summary_en : card.summary_zh, 88, y + 36, 544, 48);
+
+        const tips = (isEn ? card.tips_en : card.tips_zh) || [];
+        if (tips.length) {
+          ctx.fillStyle = '#a7f3d0';
+          ctx.font = '28px system-ui, sans-serif';
+          y += 40;
+          for (const tip of tips) {
+            y = wrapCanvasText(ctx, `• ${tip}`, 88, y, 544, 42) + 12;
+          }
+        }
+
+        ctx.fillStyle = '#94a3b8';
+        ctx.font = '24px system-ui, sans-serif';
+        ctx.fillText('Travel Quiz · 旅遊達人行前小抄卡', 88, 920);
+        ctx.fillStyle = '#38bdf8';
+        ctx.font = 'bold 26px system-ui, sans-serif';
+        ctx.fillText(getCityGuideUrl(cityId).replace(/^https?:\/\//, ''), 88, 970);
+
+        const link = document.createElement('a');
+        link.download = `travel_card_${cityId}_tier${card.tier || 1}.png`;
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+      }
 
       const COUNTRIES = [
         { name: '泰國', en: 'Thailand', flag: '🇹🇭', left: '55%', top: '58%', cities: [
@@ -645,10 +1142,14 @@
             ok: i === ansIdx
           }));
 
+          const rawLevel = Number(spot?.difficulty?.level);
+          const level = Number.isFinite(rawLevel) ? Math.min(3, Math.max(1, rawLevel)) : 2;
+
           rows.push({
             id: spot.id || '',
             countries: [countryName],
             cities: [cityZh],
+            level,
             q,
             enQ,
             hint: quiz.hint_zh || quiz.hint || '導遊提示：留意景點位置與交通線索。',
@@ -724,8 +1225,13 @@
           picked.push({ ...q, opts: shuffleArray(q.opts) });
         }
 
+        // 由淺入深：入門 (1) → 進階 (2) → 達人 (3)，同難度維持隨機順序
+        picked.sort((a, b) => (a.level ?? 2) - (b.level ?? 2));
         sessionQuestions = picked;
         currentQuestionIdx = 0;
+        blockCorrectCount = 0;
+        blockWrongItems = [];
+        pendingMilestone = null;
         return '';
       }
 
@@ -741,6 +1247,9 @@
       let currentCityIdx = 0;
       let sessionQuestions = [];
       let currentQuestionIdx = 0;
+      let blockCorrectCount = 0;
+      let blockWrongItems = [];
+      let pendingMilestone = null;
       let badgesCount = 0;
       let score = 0;
       let lives = MAX_LIVES;
@@ -775,13 +1284,29 @@
       const refillHeartAdBtn = document.getElementById('refill-heart-ad-btn');
 
       function loadLivesState() {
-        const savedLives = Number(localStorage.getItem(STORAGE_LIVES_KEY));
+        const rawLives = localStorage.getItem(STORAGE_LIVES_KEY);
+        const savedLives = rawLives === null ? MAX_LIVES : Number(rawLives);
         const savedTs = Number(localStorage.getItem(STORAGE_TS_KEY));
-        const savedHints = Number(localStorage.getItem(STORAGE_HINTS_KEY));
+        const rawHints = localStorage.getItem(STORAGE_HINTS_KEY);
+        const savedHints = rawHints === null ? MAX_HINTS : Number(rawHints);
 
-        lives = Number.isFinite(savedLives) ? Math.min(MAX_LIVES, Math.max(0, savedLives)) : MAX_LIVES;
         hintsLeft = Number.isFinite(savedHints) ? Math.min(MAX_HINTS, Math.max(0, savedHints)) : MAX_HINTS;
         regenDeadline = Number.isFinite(savedTs) ? savedTs : 0;
+
+        if (rawLives === null || !Number.isFinite(savedLives)) {
+          lives = MAX_LIVES;
+          regenDeadline = 0;
+          saveLivesState();
+          return;
+        }
+
+        lives = Math.min(MAX_LIVES, Math.max(0, savedLives));
+        if (lives === 0 && !regenDeadline) {
+          lives = MAX_LIVES;
+          regenDeadline = 0;
+          saveLivesState();
+          return;
+        }
         checkEmptyHeartRegen();
       }
 
@@ -865,12 +1390,44 @@
       document.getElementById('modal-close').addEventListener('click', closeModal);
       modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
 
-      function showRewardedAd(reason, onRewarded) {
+      async function showRewardedAd(reason, onRewarded) {
+        if (!ADMOB_CFG.enabled) {
+          onRewarded();
+          return;
+        }
+        const statusEl = document.getElementById('ad-status-msg');
+        const used = Number(localStorage.getItem(todayAdKey()) || '0');
+        if (used >= ADMOB_CFG.dailyLimit) {
+          if (statusEl) statusEl.textContent = isEn ? 'Daily ad limit reached.' : '今日廣告獎勵次數已達上限';
+          return;
+        }
+
+        const admob = window.Capacitor?.Plugins?.AdMob;
+        if (admob && typeof admob.prepareRewardVideoAd === 'function' && typeof admob.showRewardVideoAd === 'function') {
+          try {
+            await initAdMobOnce();
+            if (statusEl) statusEl.textContent = isEn ? 'Loading ad...' : '正在載入廣告…';
+            await admob.prepareRewardVideoAd({
+              adId: ADMOB_CFG.rewardedUnitAndroid,
+              isTesting: ADMOB_CFG.testMode
+            });
+            const reward = await admob.showRewardVideoAd();
+            localStorage.setItem(todayAdKey(), String(used + 1));
+            if (statusEl) statusEl.textContent = '';
+            if (reward) onRewarded();
+            return;
+          } catch (_) {
+            if (statusEl) statusEl.textContent = isEn ? 'Ad unavailable, try again.' : '廣告暫時無法載入，請稍後再試';
+            return;
+          }
+        }
+
         if (typeof window.showRewardedAd === 'function' && window.showRewardedAd !== showRewardedAd) {
+          localStorage.setItem(todayAdKey(), String(used + 1));
           return window.showRewardedAd(reason, onRewarded);
         }
+
         let sec = 3;
-        const statusEl = document.getElementById('ad-status-msg');
         if (statusEl) statusEl.textContent = isEn ? `Playing ad... ${sec}s` : `廣告播放中... ${sec} 秒`;
         const t = setInterval(() => {
           sec -= 1;
@@ -878,6 +1435,7 @@
           if (sec <= 0) {
             clearInterval(t);
             if (statusEl) statusEl.textContent = '';
+            localStorage.setItem(todayAdKey(), String(used + 1));
             onRewarded();
           }
         }, 1000);
@@ -886,7 +1444,7 @@
       function startQuestionCountdown() {
         clearInterval(quizInterval);
         quizInterval = null;
-        let left = 15;
+        let left = 20;
         quizTimerEl.style.display = 'inline-block';
         quizTimerEl.textContent = `${left}s`;
         quizInterval = setInterval(() => {
@@ -897,21 +1455,29 @@
             quizInterval = null;
             quizTimerEl.style.display = 'none';
             loseLife();
+            const curItem = sessionQuestions[currentQuestionIdx];
+            triggerFeedback('wrong');
+            if (curItem) {
+              saveWrongItem(getCurrentCityId(), curItem);
+              blockWrongItems.push({ q: isEn ? curItem.enQ : curItem.q, tip: isEn ? curItem.hintEn : curItem.hint });
+            }
+            evaluate20BlockMilestone();
             const fb = document.getElementById('quiz-feedback');
             const nextBtn = document.getElementById('next-q-btn');
             modalBody.querySelectorAll('[data-quiz-opt]').forEach((b) => { b.disabled = true; });
             if (fb) {
               fb.style.color = '#f87171';
+              const cheatNote = curItem ? `<br><span style="color:#a7f3d0;font-weight:400;font-size:12.5px;">💡 ${escapeHtml(isEn ? curItem.hintEn : curItem.hint)}</span>` : '';
               if (lives === 0) {
-                fb.textContent = isEn
+                fb.innerHTML = (isEn
                   ? 'Time up! No lives left, watch ad below.'
-                  : '時間到且沒愛心了！可點下方看廣告補滿 3 顆心';
+                  : '時間到且沒愛心了！可點下方看廣告補滿 3 顆心') + cheatNote;
               } else {
-                fb.textContent = isEn
+                fb.innerHTML = (isEn
                   ? `Time up! ${lives} lives left. Next question...`
-                  : `時間到！剩 ${lives} 顆愛心，準備下一題…`;
+                  : `時間到！剩 ${lives} 顆愛心，準備下一題…`) + cheatNote;
                 if (nextBtn) nextBtn.style.display = 'inline-block';
-                nextQTimer = setTimeout(goToNextQuestion, 1300);
+                nextQTimer = setTimeout(goToNextQuestion, 1800);
               }
             }
           }
@@ -945,6 +1511,10 @@
       function getCurrentCityObj() {
         const c = getCurrentCountryObj();
         return c.cities[currentCityIdx] || c.cities[0];
+      }
+      function getCurrentCityId() {
+        const city = getCurrentCityObj();
+        return (CITY_FILE_MAP[city.zh] || city.en.toLowerCase()).replace(/\.json$/, '');
       }
 
       function updateHudLocation() {
@@ -980,10 +1550,100 @@
         }
       }
 
+      function evaluate20BlockMilestone() {
+        const answered = currentQuestionIdx + 1;
+        if (answered % BLOCK_SIZE !== 0) return;
+        const tier = answered / BLOCK_SIZE; // 1..5
+        const city = getCurrentCityObj();
+        const cityId = getCurrentCityId();
+        const passed = blockCorrectCount >= PASS_CORRECT;
+        const isNew = passed ? unlockCityCardTier(cityId, tier, blockCorrectCount) : false;
+        if (isNew) triggerFeedback('unlock');
+
+        pendingMilestone = {
+          tier,
+          unlockQ: answered,
+          correct: blockCorrectCount,
+          passed,
+          isNew,
+          cityId,
+          cityZh: city.zh,
+          wrongItems: blockWrongItems.slice(0, 5)
+        };
+        blockCorrectCount = 0;
+        blockWrongItems = [];
+      }
+
       function goToNextQuestion() {
         stopQuizTimer();
+        if (pendingMilestone) {
+          const m = pendingMilestone;
+          pendingMilestone = null;
+          openMilestoneModal(m);
+          return;
+        }
         currentQuestionIdx += 1;
         openCityQuizModal(true, false);
+      }
+
+      async function openMilestoneModal(m) {
+        await loadRewardCardsBank();
+        const c = getCurrentCountryObj();
+        const cityLabel = isEn ? getCurrentCityObj().en : m.cityZh;
+        const cards = getCityCardsSpec(m.cityId);
+        const card = cards[m.tier - 1] || DEFAULT_5_CARDS[m.tier - 1];
+        const title = isEn ? card.title_en : card.title_zh;
+        const summary = isEn ? card.summary_en : card.summary_zh;
+        const tips = (isEn ? card.tips_en : card.tips_zh) || [];
+        const reviewHtml = (m.wrongItems && m.wrongItems.length)
+          ? `<div class="review-box"><strong>${isEn ? '📝 Quick Cheat-Sheet Review' : '📝 行前小抄回顧（本段易錯題）'}</strong>${m.wrongItems.map((w) => `<div class="review-item"><div>${escapeHtml(w.q)}</div><div style="color:#a7f3d0;margin-top:2px;">💡 ${escapeHtml(w.tip)}</div></div>`).join('')}</div>`
+          : '';
+
+        modalTitle.textContent = `${c.flag} ${isEn ? `Stage ${m.tier} (${m.unlockQ} Qs)` : `第 ${m.tier} 階段結算（${m.unlockQ} 題）`}`;
+        modalBody.innerHTML = `
+          <div style="margin-bottom:8px;">${isEn ? `Block accuracy: ${m.correct}/${BLOCK_SIZE} (need ${PASS_CORRECT}/20)` : `本段答對：${m.correct} / ${BLOCK_SIZE} 題（門檻 ${PASS_CORRECT} 題 / 80%）`}</div>
+          <div class="reward-card-box${m.passed ? '' : ' locked'}">
+            <div style="font-weight:700;color:#f8fafc;">${escapeHtml(card.icon || '✈️')} ${escapeHtml(title)} ${m.passed ? (m.isNew ? '✨ NEW' : '✅') : '🔒'}</div>
+            <div style="margin-top:6px;font-size:13px;">${escapeHtml(summary)}</div>
+            ${tips.length ? `<div style="margin-top:6px;font-size:12px;color:#94a3b8;">• ${tips.map(escapeHtml).join('<br>• ')}</div>` : ''}
+          </div>
+          ${reviewHtml}
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
+            ${m.passed
+              ? `<button class="btn" type="button" id="copy-milestone-card-btn">${isEn ? 'Copy Share Text' : '複製轉發文案'}</button>
+                 <button class="btn" type="button" id="img-milestone-card-btn">${isEn ? 'Save Share Image' : '下載分享圖'}</button>`
+              : `<button class="btn warn" type="button" id="ad-unlock-card-btn">${isEn ? '📺 Ad: Unlock Card' : '📺 看廣告解鎖此卡'}</button>`
+            }
+            <a class="btn" href="${escapeHtml(getCityGuideUrl(m.cityId))}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">${isEn ? 'City Guide' : '本城懶人包'}</a>
+            <button class="btn primary" type="button" id="continue-after-milestone-btn">${isEn ? 'Continue →' : '繼續作答 →'}</button>
+          </div>
+          <div id="ad-status-msg" style="margin-top:6px;font-size:12px;color:#94a3b8;"></div>
+        `;
+        modal.classList.add('open');
+        updateHeartBar();
+
+        document.getElementById('copy-milestone-card-btn')?.addEventListener('click', async (e) => {
+          const text = buildCardShareText(cityLabel, card, m.cityId);
+          try { await navigator.clipboard?.writeText(text); } catch (_) {}
+          e.currentTarget.textContent = isEn ? 'Copied!' : '已複製！';
+        });
+
+        document.getElementById('img-milestone-card-btn')?.addEventListener('click', () => {
+          downloadRewardCardImage(cityLabel, card, m.cityId);
+        });
+
+        document.getElementById('ad-unlock-card-btn')?.addEventListener('click', (e) => {
+          e.currentTarget.disabled = true;
+          showRewardedAd('unlock_reward_card', () => {
+            unlockCityCardTier(m.cityId, m.tier, m.correct);
+            openMilestoneModal({ ...m, passed: true, isNew: true });
+          });
+        });
+
+        document.getElementById('continue-after-milestone-btn')?.addEventListener('click', () => {
+          currentQuestionIdx += 1;
+          openCityQuizModal(true, false);
+        });
       }
 
       function openCityPickerModal() {
@@ -1058,12 +1718,12 @@
 
         const item = sessionQuestions[currentQuestionIdx];
         const optsHtml = item.opts.map((opt, idx) =>
-          `<button class="btn" type="button" data-quiz-opt="${idx}" style="display:block;width:100%;text-align:left;margin-top:8px;padding:10px 12px;white-space:normal;line-height:1.4;"${lives === 0 ? ' disabled' : ''}>${escapeHtml(isEn ? opt.en : opt.zh)}</button>`
+          `<button class="btn" type="button" data-quiz-opt="${idx}" style="display:block;width:100%;text-align:left;margin-top:6px;padding:8px 11px;white-space:normal;line-height:1.35;"${lives === 0 ? ' disabled' : ''}>${escapeHtml(isEn ? opt.en : opt.zh)}</button>`
         ).join('');
 
         modalTitle.textContent = `${c.flag} ${isEn ? city.en : city.zh} (${currentQuestionIdx + 1}/${sessionQuestions.length})`;
         modalBody.innerHTML = `
-          <div style="margin-bottom:8px;">${escapeHtml(isEn ? item.enQ : item.q)}</div>
+          <div class="quiz-q-text">${escapeHtml(isEn ? item.enQ : item.q)}</div>
           <div id="quiz-opts">${optsHtml}</div>
           <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">
             <button class="btn" type="button" id="guide-hint-btn"></button>
@@ -1121,24 +1781,33 @@
             if (opt.ok) {
               score += 10;
               badgesCount += 1;
+              blockCorrectCount += 1;
+              saveProfile();
+              triggerFeedback('correct');
               syncHud();
+              evaluate20BlockMilestone();
               fb.style.color = '#34d399';
               fb.textContent = isEn ? 'Correct! Next question...' : '答對了！+10 分、飛機章 +1，準備下一題…';
               nextBtn.style.display = 'inline-block';
               nextQTimer = setTimeout(goToNextQuestion, 1100);
             } else {
               loseLife();
+              saveWrongItem(getCurrentCityId(), item);
+              triggerFeedback('wrong');
+              blockWrongItems.push({ q: isEn ? item.enQ : item.q, tip: isEn ? item.hintEn : item.hint });
+              evaluate20BlockMilestone();
               fb.style.color = '#f87171';
+              const cheatNote = `<br><span style="color:#a7f3d0;font-weight:400;font-size:12.5px;">💡 ${escapeHtml(isEn ? item.hintEn : item.hint)}</span>`;
               if (lives === 0) {
-                fb.textContent = isEn
+                fb.innerHTML = (isEn
                   ? 'No lives left! Watch an ad below to refill.'
-                  : '沒愛心了！可點下方看廣告補滿 3 顆心';
+                  : '沒愛心了！可點下方看廣告補滿 3 顆心') + cheatNote;
               } else {
-                fb.textContent = isEn
+                fb.innerHTML = (isEn
                   ? `Not quite! ${lives} lives left. Next question...`
-                  : `差一點，剩 ${lives} 顆愛心，準備下一題…`;
+                  : `差一點，剩 ${lives} 顆愛心，準備下一題…`) + cheatNote;
                 nextBtn.style.display = 'inline-block';
-                nextQTimer = setTimeout(goToNextQuestion, 1300);
+                nextQTimer = setTimeout(goToNextQuestion, 1800);
               }
             }
           });
@@ -1185,6 +1854,9 @@
         document.getElementById('quiz-btn').textContent = isEn ? '🏆 Rank / Quiz' : '🏆 排行 / 搶答';
         document.getElementById('passport-btn').textContent = isEn ? '🛂 Passport' : '🛂 護照';
         document.getElementById('export-btn').textContent = isEn ? '📤 Export' : '📤 匯出卡';
+        document.getElementById('privacy-btn').textContent = isEn ? '🔒 Privacy Policy' : '🔒 隱私權政策';
+        document.getElementById('deals-btn').textContent = isEn ? '📩 Free Travel Guides & Deals' : '📩 免費領取最新攻略跟旅遊優惠訊息';
+        document.getElementById('guide-link-btn').textContent = isEn ? 'Travel Guides' : '自由行懶人包';
         if (!drawer.classList.contains('open')) {
           toggleToolsBtn.textContent = isEn ? 'Tools ▾' : '工具 ▾';
         }
@@ -1216,13 +1888,36 @@
 
       checkinBtn.addEventListener('click', () => {
         stopQuizTimer();
-        badgesCount += 1;
-        syncHud();
         const city = getCurrentCityObj();
-        modalTitle.textContent = isEn ? 'Check-in' : '簽到成功';
-        modalBody.innerHTML = isEn
-          ? `Collected wing badge at ${escapeHtml(city.en)} (${badgesCount}).`
-          : `已在 ${escapeHtml(city.zh)} 收集飛機章（累計 ${badgesCount} 枚）。`;
+        const cityId = getCurrentCityId();
+        const today = getLocalDateStr(0);
+        const yesterday = getLocalDateStr(-1);
+        const alreadyToday = profile.lastCheckinDate === today;
+
+        let msg = '';
+        if (!alreadyToday) {
+          profile.streakDays = profile.lastCheckinDate === yesterday ? profile.streakDays + 1 : 1;
+          profile.lastCheckinDate = today;
+          badgesCount += 1;
+          if (!profile.checkedCities.includes(cityId)) profile.checkedCities.push(cityId);
+          saveProfile();
+          syncHud();
+          triggerFeedback('checkin');
+          msg = isEn
+            ? `Daily check-in at ${escapeHtml(city.en)}! Wing badge +1 (Streak: ${profile.streakDays} days, Cities: ${profile.checkedCities.length}).`
+            : `已在 ${escapeHtml(city.zh)} 完成今日簽到！飛機章 +1（連續 ${profile.streakDays} 天，已簽到 ${profile.checkedCities.length} 城）。`;
+        } else {
+          if (!profile.checkedCities.includes(cityId)) {
+            profile.checkedCities.push(cityId);
+            saveProfile();
+          }
+          msg = isEn
+            ? `Already checked in today! Current streak: ${profile.streakDays} days (Cities: ${profile.checkedCities.length}).`
+            : `今天已經簽到過囉！目前連續 ${profile.streakDays} 天（已簽到 ${profile.checkedCities.length} 城）。`;
+        }
+
+        modalTitle.textContent = isEn ? 'Check-in' : '簽到紀錄';
+        modalBody.innerHTML = msg;
         modal.classList.add('open');
       });
 
@@ -1233,19 +1928,106 @@
         renderCountries(currentCountry, false);
       });
       document.getElementById('quiz-btn').addEventListener('click', openCityPickerModal);
-      document.getElementById('passport-btn').addEventListener('click', () => {
+      async function renderPassportModal(tab = 'cards') {
         stopQuizTimer();
+        await loadRewardCardsBank();
         const city = getCurrentCityObj();
+        const cityId = getCurrentCityId();
+        const cityLabel = isEn ? city.en : city.zh;
+        const cards = getCityCardsSpec(cityId);
+        const unlocked = getCityUnlockedTiers(cityId);
+        const wrongList = getCityWrongList(cityId);
+
+        const statsHtml = `
+          <div class="stat-grid">
+            <div class="stat-pill">${isEn ? 'Best Score' : '最高分'}<strong>${profile.bestScore}</strong></div>
+            <div class="stat-pill">${isEn ? 'Streak' : '連續簽到'}<strong>${profile.streakDays}${isEn ? 'd' : '天'}</strong></div>
+            <div class="stat-pill">${isEn ? 'Cities' : '解鎖城市'}<strong>${profile.checkedCities.length}</strong></div>
+          </div>
+          <div class="modal-tabs">
+            <button class="modal-tab${tab === 'cards' ? ' active' : ''}" type="button" data-pp-tab="cards">${isEn ? `Cards (${unlocked.size}/5)` : `收藏卡 (${unlocked.size}/5)`}</button>
+            <button class="modal-tab${tab === 'wrong' ? ' active' : ''}" type="button" data-pp-tab="wrong">${isEn ? `Review (${wrongList.length})` : `錯題本 (${wrongList.length})`}</button>
+          </div>
+        `;
+
+        let contentHtml = '';
+        if (tab === 'cards') {
+          contentHtml = cards.map((card, i) => {
+            const tier = i + 1;
+            const ok = unlocked.has(tier);
+            const title = isEn ? card.title_en : card.title_zh;
+            const summary = isEn ? card.summary_en : card.summary_zh;
+            return `
+              <div class="reward-card-box${ok ? '' : ' locked'}">
+                <div style="font-weight:700;color:#f8fafc;">${escapeHtml(card.icon || '✈️')} ${tier * 20}題 · ${escapeHtml(title)} ${ok ? '✅' : '🔒'}</div>
+                <div style="margin-top:4px;font-size:12.5px;">${ok ? escapeHtml(summary) : (isEn ? 'Answer 16/20 in this block to unlock.' : '本段 20 題答對 16 題以上解鎖')}</div>
+                ${ok ? `<div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap;">
+                  <button class="btn" type="button" data-copy-card="${i}">${isEn ? 'Copy' : '複製'}</button>
+                  <button class="btn" type="button" data-img-card="${i}">${isEn ? 'Save Image' : '下載分享圖'}</button>
+                  <a class="btn" href="${escapeHtml(getCityGuideUrl(cityId))}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">${isEn ? 'City Guide' : '本城懶人包'}</a>
+                </div>` : ''}
+              </div>
+            `;
+          }).join('');
+        } else {
+          if (wrongList.length === 0) {
+            contentHtml = `<div class="reward-card-box">${isEn ? 'No missed questions in this city yet!' : '這座城市目前沒有錯題紀錄，繼續保持！'}</div>`;
+          } else {
+            contentHtml = `
+              <div style="text-align:right;margin-bottom:6px;">
+                <button class="btn" type="button" id="clear-wrong-btn">${isEn ? 'Clear City Review' : '清除本城錯題'}</button>
+              </div>
+              ${wrongList.map((w) => `
+                <div class="reward-card-box">
+                  <div style="font-size:13px;color:#f8fafc;">${escapeHtml(isEn ? w.enQ : w.q)}</div>
+                  <div style="font-size:12px;color:#a7f3d0;margin-top:5px;">💡 ${escapeHtml(isEn ? w.hintEn : w.hint)}</div>
+                </div>
+              `).join('')}
+            `;
+          }
+        }
+
         modalTitle.textContent = isEn ? 'Passport' : '旅遊護照';
-        modalBody.innerHTML = `${isEn ? 'Location' : '目前位置'}：${escapeHtml(currentCountry)}·${escapeHtml(city.zh)}<br>${isEn ? 'Badges' : '飛機章'}：${badgesCount}`;
+        modalBody.innerHTML = `${isEn ? 'Location' : '目前位置'}：${escapeHtml(currentCountry)}·${escapeHtml(city.zh)} · ${isEn ? 'Badges' : '飛機章'}：${badgesCount}${statsHtml}${contentHtml}`;
         modal.classList.add('open');
-      });
+        updateHeartBar();
+
+        modalBody.querySelectorAll('[data-pp-tab]').forEach((btn) => {
+          btn.addEventListener('click', () => renderPassportModal(btn.dataset.ppTab));
+        });
+        modalBody.querySelectorAll('[data-copy-card]').forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const idx = Number(btn.dataset.copyCard);
+            const text = buildCardShareText(cityLabel, cards[idx], cityId);
+            try { await navigator.clipboard?.writeText(text); } catch (_) {}
+            btn.textContent = isEn ? 'Copied!' : '已複製！';
+          });
+        });
+        modalBody.querySelectorAll('[data-img-card]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.dataset.imgCard);
+            downloadRewardCardImage(cityLabel, cards[idx], cityId);
+          });
+        });
+        document.getElementById('clear-wrong-btn')?.addEventListener('click', () => {
+          clearCityWrongList(cityId);
+          renderPassportModal('wrong');
+        });
+      }
+
+      document.getElementById('passport-btn').addEventListener('click', () => renderPassportModal('cards'));
       document.getElementById('export-btn').addEventListener('click', () => {
         stopQuizTimer();
         const city = getCurrentCityObj();
         modalTitle.textContent = isEn ? 'Export Card' : '匯出卡';
         modalBody.innerHTML = `${escapeHtml(currentCountry)}·${escapeHtml(city.zh)} check-in card ready.`;
         modal.classList.add('open');
+      });
+      document.getElementById('privacy-btn').addEventListener('click', () => {
+        window.open('https://imimdesignstudio.com/game/privacy.html', '_blank', 'noopener,noreferrer');
+      });
+      document.getElementById('deals-btn').addEventListener('click', () => {
+        window.open('https://pse.is/a33lcw', '_blank', 'noopener,noreferrer');
       });
 
       let frame = 0;
@@ -1334,10 +2116,16 @@
       document.getElementById('zoom-in-btn').addEventListener('click', () => zoomAt(scale + 0.6, 0, 0));
       document.getElementById('zoom-out-btn').addEventListener('click', () => zoomAt(scale - 0.6, 0, 0));
       document.getElementById('zoom-reset-btn').addEventListener('click', () => { scale = 1; tx = 0; ty = 0; renderTransform(); });
+      document.getElementById('guide-link-btn').addEventListener('click', () => {
+        window.open(getCityGuideUrl(getCurrentCityId()), '_blank', 'noopener,noreferrer');
+      });
 
       window.addEventListener('resize', renderTransform);
       setInterval(updateHeartBar, 1000);
 
+      initAdMobOnce();
+      loadRewardCardsBank();
+      loadProfile();
       loadLivesState();
       syncHud();
       renderCountries('泰國', false);
