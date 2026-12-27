@@ -1,0 +1,2912 @@
+{
+  "bangkok": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "素萬那普機場(BKK)可搭乘機場快線ARL直達市區Phaya Thai站轉乘BTS；廊曼機場(DMK)可搭乘SRT紅線或A1/A2巴士。搭乘計程車記得要求按表計費（By Meter）。",
+      "summary_en": "From BKK, take the Airport Rail Link (ARL) to Phaya Thai for BTS transfers. From DMK, use the SRT Red Line or A1/A2 airport buses. Always insist on using the meter when taking taxis.",
+      "tips_zh": [
+        "BKK可搭ARL快線至Phaya Thai轉乘BTS",
+        "計程車須加收50泰銖機場服務費與過路費"
+      ],
+      "tips_en": [
+        "Take ARL from BKK to Phaya Thai for easy BTS transfers.",
+        "Airport taxis require a 50 THB surcharge plus tolls."
+      ],
+      "cta_url": "https://kokko-travel.com/global/BANGKOK/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "同店單日消費滿2,000泰銖即可向店家索取退稅單（PP10）。旅程中總消費滿5,000泰銖，可在機場海關蓋章後辦理7%退稅，記得攜帶護照隨身正本。",
+      "summary_en": "Spend at least 2,000 THB in one shop per day to get a yellow PP10 form. Once total spending reaches 5,000 THB, claim up to 7% VAT refund at the airport after customs inspection.",
+      "tips_zh": [
+        "單店滿2,000泰銖需結帳時索取黃色PP10退稅單",
+        "機場托運前需先至海關櫃檯蓋章檢查商品"
+      ],
+      "tips_en": [
+        "Spend 2,000 THB/store/day and request the yellow PP10 form.",
+        "Get customs stamps BEFORE checking in luggage at the airport."
+      ],
+      "cta_url": "https://kokko-travel.com/global/BANGKOK/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "泰國嚴禁攜帶電子煙與加熱菸入境，違者面臨重罰或監禁。大麻嚴禁攜帶出入境。每人限帶香煙200支或煙草250克，外幣等值超過2萬美元須申報。",
+      "summary_en": "E-cigarettes and vapes are strictly illegal in Thailand, carrying heavy fines or prison sentences. Cannabis exports/imports are strictly banned. Duty-free tobacco limit is 200 cigarettes per adult.",
+      "tips_zh": [
+        "電子煙與加熱菸完全禁止攜帶入境，違者將重罰",
+        "每人免稅香菸上限200支，切勿幫他人代攜過關"
+      ],
+      "tips_en": [
+        "E-cigarettes and vapes are strictly prohibited in Thailand.",
+        "Duty-free tobacco limit is 200 cigarettes per person; do not carry for others."
+      ],
+      "cta_url": "https://kokko-travel.com/global/BANGKOK/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "曼谷周邊首推前往「大城」探索歷史遺跡古都；也可造訪「美功鐵道市場」觀賞火車穿梭攤位，順遊「丹能莎朵水上市場」體驗傳統船家風情。",
+      "summary_en": "Top day trips include Ayutthaya for ancient temple ruins, and Maeklong Railway Market combined with Damnoen Saduak Floating Market for authentic traditional market culture.",
+      "tips_zh": [
+        "前往大城古城參觀寺廟時，服裝需符合穿著規範",
+        "美功鐵道市場與水上市場建議包車或報名一日遊"
+      ],
+      "tips_en": [
+        "Dress modestly covering shoulders and knees when visiting Ayutthaya.",
+        "Book a guided tour or private car for Maeklong Railway Market."
+      ],
+      "cta_url": "https://kokko-travel.com/global/BANGKOK/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "泰國電壓220V，插座兼具雙孔扁針與雙圓孔。網卡首選AIS或TrueMove。緊急狀況請撥打觀光警察1155（提供多語服務）或報警191、救護車1669。",
+      "summary_en": "Voltage is 220V with Type A/B/C/O sockets (standard 2-pin flat plugs work). Top SIM networks are AIS and TrueMove. Emergency numbers: Tourist Police 1155, Police 191, Ambulance 1669.",
+      "tips_zh": [
+        "台灣兩腳扁插頭可直接使用，充電器需支援220V",
+        "緊急狀況優先撥打觀光警察專線 1155"
+      ],
+      "tips_en": [
+        "Standard 2-pin flat plugs work; check if devices support 220V.",
+        "Dial 1155 for Tourist Police with multi-language assistance."
+      ],
+      "cta_url": "https://kokko-travel.com/global/BANGKOK/index.html"
+    }
+  ],
+  "busan": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "從金海機場前往市區相當便捷。搭乘輕軌至沙上站轉乘地下鐵2號線即可抵達西面或海雲台；也可搭乘機場巴士或計程車直達市區飯店。",
+      "summary_en": "Traveling from Gimhae Airport to downtown Busan is convenient. Take the Light Rail to Sasang Station and transfer to Metro Line 2 for Seomyeon or Haeundae, or opt for an airport bus or taxi.",
+      "tips_zh": [
+        "搭乘輕軌轉乘地下鐵可以使用 T-money 或 WOWPASS 交通卡。",
+        "若行李較多或同行人數多，搭乘計程車直達西面約需 20,000 韓元。"
+      ],
+      "tips_en": [
+        "Use a T-money or WOWPASS card for seamless light rail and metro transfers.",
+        "Taxis to Seomyeon cost around 20,000 KRW, ideal for groups or heavy luggage."
+      ],
+      "cta_url": "https://kokko-travel.com/global/BUSAN/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "韓國單筆消費滿 15,000 韓元即可退稅。標有 Tax Free 的店家多提供現場折抵；若未現場退稅，可持單據於金海機場退稅機辦理。",
+      "summary_en": "Visitors spending over 15,000 KRW in a single transaction can claim a VAT refund. Many Tax-Free shops offer instant discounts, or you can use kiosks at Gimhae Airport.",
+      "tips_zh": [
+        "現場結帳退稅需出示護照正本，建議隨身攜帶。",
+        "退稅金額較大或需海關查驗商品時，請先蓋海關章再辦理託運。"
+      ],
+      "tips_en": [
+        "Always carry your physical passport for instant duty-free shopping discounts.",
+        "Keep expensive refundable goods in hand luggage if customs inspection is required."
+      ],
+      "cta_url": "https://kokko-travel.com/global/BUSAN/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "入境韓國嚴禁攜帶各類肉類製品（含肉乾、香腸）、生鮮水果與植物，違者面臨重罰。攜帶超過 1 萬美元現金或等值外幣需主動向海關申報。",
+      "summary_en": "Strictly prohibited items include all meat products, fresh fruits, and plants. Violators face heavy fines. Cash over $10,000 USD or equivalent must be declared.",
+      "tips_zh": [
+        "切勿攜帶包含豬肉、牛肉成分的泡麵或零食入境韓國。",
+        "若攜帶管制藥品或大量自用藥物，請隨身備妥英文醫師處方籤。"
+      ],
+      "tips_en": [
+        "Avoid bringing instant noodles or snacks containing pork/beef ingredients.",
+        "Bring an English doctor's prescription if carrying controlled personal medications."
+      ],
+      "cta_url": "https://kokko-travel.com/global/BUSAN/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "從釜山搭乘 KTX 約 30 分鐘即可抵達千年末羅古都慶州，探索世界遺產與韓屋村；亦可前往機張品嚐新鮮海鮮與享用海邊咖啡館的美景。",
+      "summary_en": "Explore Gyeongju's UNESCO historic sites, just 30 minutes away via KTX. Alternatively, head to Gijang for fresh snow crabs and scenic oceanfront cafes.",
+      "tips_zh": [
+        "前往慶州建議先搭乘 KTX 至新慶州站，再轉乘公車進入市區遺址區。",
+        "走訪機張可以搭乘東海線電鐵，順遊海東龍宮寺與竹城聖堂。"
+      ],
+      "tips_en": [
+        "Take KTX to Singyeongju Station and transfer to local buses for Gyeongju sites.",
+        "Use the Donghae Line metro to visit Gijang, Haedong Yonggungsa, and local seafood markets."
+      ],
+      "cta_url": "https://kokko-travel.com/global/BUSAN/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "韓國電壓為 220V、使用雙圓孔 F 型插座，需備轉接頭。建議開通 eSIM 維持連線。緊急號碼：報警 112、消防救護 119、觀光翻譯熱線 1330。",
+      "summary_en": "Korea uses 220V with Type F 2-pin round sockets; travel adapters are required. eSIMs offer convenient mobile data. Emergency: Police 112, Ambulance 119, Tourist Line 1330.",
+      "tips_zh": [
+        "觀光諮詢熱線 1330 提供 24 小時多語言（含中文）旅遊協助與翻譯服務。",
+        "部分高功率加熱電器（如吹風機）需留意電壓相容性以防故障。"
+      ],
+      "tips_en": [
+        "Dial 1330 for 24/7 travel assistance and free translation services in English/Chinese.",
+        "Check your high-wattage appliances (e.g., hair dryers) for 220V compatibility."
+      ],
+      "cta_url": "https://kokko-travel.com/global/BUSAN/index.html"
+    }
+  ],
+  "chengdu": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "成都擁有天府國際機場(TFU)與雙流國際機場(CTU)。天府機場搭乘地鐵18號線約50分鐘直達市區；雙流機場搭乘地鐵10號線僅需15分鐘。搭乘計程車或網約車亦非常方便。",
+      "summary_en": "Chengdu has TFU and CTU airports. Metro Line 18 connects TFU to the city center in ~50 mins, while Metro Line 10 reaches CTU in 15 mins. Taxis and ride-hailing services are also readily available.",
+      "tips_zh": [
+        "前往天府機場建議搭乘地鐵18號線快車以節省時間",
+        "準備好支付寶或微信支付可直接掃碼搭乘地鐵"
+      ],
+      "tips_en": [
+        "Take the Metro Line 18 Express train for faster travel to TFU.",
+        "Use Alipay or WeChat Pay to scan and ride the metro directly."
+      ],
+      "cta_url": "https://kokko-travel.com/global/CHENGDU/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "外籍旅客在指定退稅商店同一天消費滿500元人民幣，且離境前未拆封使用，退稅率為11%（扣除手續費後實得約9%）。離境時須出示發票、退稅申請單與商品供海關核驗。",
+      "summary_en": "Overseas visitors spending at least 500 RMB in designated tax-refund stores on the same day can claim an 11% VAT refund (approx. 9% net). Present items, invoices, and forms at customs upon departure.",
+      "tips_zh": [
+        "認明商店入口處貼有「Tax Free 離境退稅」標誌",
+        "天府機場海關驗貨點需提前辦理手續並預留時間"
+      ],
+      "tips_en": [
+        "Look for stores displaying the official 'Tax Free' logo.",
+        "Allow extra time for customs inspection at TFU airport."
+      ],
+      "cta_url": "https://kokko-travel.com/global/CHENGDU/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "入境中國嚴禁攜帶違禁藥物、新鮮水果、肉製品、各類動植物產品與肉類伴手禮。每人限帶2000元人民幣免稅商品及2條香煙、1瓶烈酒。攜帶超過2萬元人民幣現金須申報。",
+      "summary_en": "Prohibited items include illegal drugs, fresh fruits, meat products, and plant materials. Duty-free limits allow 200 cigarettes and 1 bottle of alcohol. Declare cash over 20,000 RMB.",
+      "tips_zh": [
+        "切勿攜帶含肉類的零食或伴手禮入境以免受罰",
+        "超過兩萬元人民幣或同等價值外幣需填寫申報單"
+      ],
+      "tips_en": [
+        "Do not bring meat snacks or fresh produce into China.",
+        "Declare cash exceeding 20,000 RMB or equivalent foreign currency."
+      ],
+      "cta_url": "https://kokko-travel.com/global/CHENGDU/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "成都周邊景點豐富，搭乘高鐵可輕鬆到達。推薦造訪大熊貓繁育研究基地觀賞熊貓，或搭乘高鐵半小時前往青城山與都江堰，感受道教文化與千年水利工程的宏偉。",
+      "summary_en": "Take a high-speed train to Dujiangyan and Mount Qingcheng in just 30 minutes to explore ancient engineering and Taoist history. Don't miss the Chengdu Research Base of Giant Panda Breeding.",
+      "tips_zh": [
+        "前往大熊貓基地建議清晨出發以觀看熊貓進食",
+        "青城山與都江堰可購買高鐵聯票一天完成兩地行程"
+      ],
+      "tips_en": [
+        "Visit the Panda Base early in the morning for peak animal activity.",
+        "Dujiangyan and Mt. Qingcheng can be combined into a single day trip via high-speed train."
+      ],
+      "cta_url": "https://kokko-travel.com/global/CHENGDU/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "中國電壓為220V/50Hz，採用雙孔扁插及三孔斜插。建議在機場購買當地SIM卡或提前開通漫遊。緊急電話：報警110、救護車120、消防119、旅遊服務熱線12345。",
+      "summary_en": "Standard voltage is 220V/50Hz using type A, C, and I plugs. Buy a SIM card at the airport or use roaming/eSIM. Emergency numbers: Police 110, Ambulance 120, Fire 119, Tourist Hotline 12345.",
+      "tips_zh": [
+        "大部分通用插座相容雙孔扁插，多頭電器建議攜帶轉接頭",
+        "遭遇旅遊糾紛或緊急求助可撥打12345市民服務熱線"
+      ],
+      "tips_en": [
+        "Carry a universal adapter for 3-prong grounded electronics.",
+        "Dial 12345 for city services, complaints, or travel assistance."
+      ],
+      "cta_url": "https://kokko-travel.com/global/CHENGDU/index.html"
+    }
+  ],
+  "chongqing": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "重慶江北機場（CKG）往市區，搭乘地鐵10號線或3號線約50分鐘可達解放碑等核心商圈。亦可使用網約車，車程約30至40分鐘。",
+      "summary_en": "From Chongqing Jiangbei Airport (CKG), take CRT Line 10 or Line 3 to reach Jiefangbei in ~50 mins. Ride-hailing taxis take around 30-40 mins to the city center.",
+      "tips_zh": [
+        "搭乘地鐵可直接刷雲閃付或支付寶乘車碼",
+        "航廈間有免費接駁巴士連通T2與T3"
+      ],
+      "tips_en": [
+        "Use Alipay or WeChat transport codes for direct subway gating.",
+        "Free shuttle buses run frequently between Terminal 2 and Terminal 3."
+      ],
+      "cta_url": "https://kokko-travel.com/global/CHONGQING/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "在貼有「離境退稅」標誌商店同日消費滿500元人民幣，可申請退稅。出境時憑退稅單與商品在重慶江北機場海關辦理驗核與退款。",
+      "summary_en": "Spend at least 500 RMB at designated tax-free stores in a single day to qualify for a VAT refund. Verify goods and forms at CKG Airport Customs before departure.",
+      "tips_zh": [
+        "結帳時須出示護照正本並索取退稅申請單",
+        "商品須保持全新未拆封以備海關查驗"
+      ],
+      "tips_en": [
+        "Present your original passport at checkout to request the VAT refund form.",
+        "Keep refunded items sealed and unused for customs inspection."
+      ],
+      "cta_url": "https://kokko-travel.com/global/CHONGQING/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "入境中國大陸禁止攜帶生鮮肉類、水果及違禁出版物。攜帶現金超過20,000元人民幣或等值5,000美元須主動申報，電子煙亦受規範。",
+      "summary_en": "Fresh meat, fruit, and illegal publications are banned. Cash exceeding 20,000 RMB or 5,000 USD equivalent must be declared at customs. E-cigarettes are strictly regulated.",
+      "tips_zh": [
+        "嚴禁攜帶動植物及其產品入境以防違規",
+        "現金超額須在入境時填寫海關申報單"
+      ],
+      "tips_en": [
+        "Do not bring animal or plant products into the country.",
+        "Fill out a customs declaration form if carrying excess currency."
+      ],
+      "cta_url": "https://kokko-travel.com/global/CHONGQING/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "重慶周邊首推「武隆喀斯特」，可搭乘高鐵至武隆站轉乘專線車，探訪天生三橋與仙女山；或搭高鐵半小時至大足區遊覽世界文化遺產「大足石刻」。",
+      "summary_en": "Visit Wulong Karst by bullet train to see the Three Natural Bridges, or take a 30-minute high-speed train to Dazu to explore the UNESCO World Heritage Dazu Rock Carvings.",
+      "tips_zh": [
+        "前往武隆建議提前購買高鐵票並預留整天時間",
+        "大足石刻景區腹地大，建議租用語音導覽"
+      ],
+      "tips_en": [
+        "Book bullet train tickets to Wulong early and reserve a full day.",
+        "Rent an audio guide when visiting the vast Dazu Rock Carvings site."
+      ],
+      "cta_url": "https://kokko-travel.com/global/CHONGQING/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "中國標準電壓為220V，採用兩腳扁型或三腳八字型插座。外國旅客需預先準備漫遊卡或VPN以使用海外軟體。報警撥打110，救護車撥打120。",
+      "summary_en": "Voltage is 220V (50Hz) using Type A/I sockets. Prepare an eSIM/roaming or VPN to access blocked overseas apps. Emergency: Police 110, Ambulance 120.",
+      "tips_zh": [
+        "建議攜帶萬用轉接頭與支援220V的電器",
+        "緊急電話：報警110、救護車120、旅遊諮詢12345"
+      ],
+      "tips_en": [
+        "Bring a plug adapter and verify device compatibility with 220V.",
+        "Key numbers: Police 110, Ambulance 120, Tourist Helpline 12345."
+      ],
+      "cta_url": "https://kokko-travel.com/global/CHONGQING/index.html"
+    }
+  ],
+  "danang": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "峴港國際機場距離市中心僅約 3 至 5 公里。最推薦下載 Grab APP 叫車，車程約 10 至 15 分鐘，價格公開透明且能避免計程車繞路爭議。",
+      "summary_en": "Da Nang International Airport is only 3-5 km from the city center. Booking via Grab APP takes 10-15 minutes, providing clear upfront fares and avoiding taxi scams.",
+      "tips_zh": [
+        "搭乘 Grab 叫車，請依指引前往客運大樓外的專用上車區候車。",
+        "若搭乘現場排隊計程車，請認明 Mai Linh（綠色）或 Vinasun（白色）大品牌。"
+      ],
+      "tips_en": [
+        "Follow airport signs to the designated Grab pick-up area outside the terminal.",
+        "If taking a street taxi, rely strictly on reputable brands like Mai Linh or Vinasun."
+      ],
+      "cta_url": "https://kokko-travel.com/global/DA%20NANG/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "外籍旅客於標有 VAT Refund 店家單日消費滿 200 萬越盾可索取退稅單。離境時在峴港機場海關蓋章後，即可至指定櫃檯提領退稅現金。",
+      "summary_en": "Foreign tourists spending over 2 million VND in a single day at VAT Refund participating stores can get a refund. Obtain customs approval at Da Nang Airport before claiming cash.",
+      "tips_zh": [
+        "購物結帳時需隨身出示護照正本，才能順利開立退稅申請單據。",
+        "托運行李前務必先至機場退稅海關櫃檯出示商品、發票與退稅單查驗。"
+      ],
+      "tips_en": [
+        "Always carry your original passport while shopping to get official VAT refund forms.",
+        "Visit the airport VAT refund counter to inspect items before checking in your luggage."
+      ],
+      "cta_url": "https://kokko-travel.com/global/DA%20NANG/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "入境攜帶超過 5,000 美元現金或 1,500 萬越盾需申報。嚴禁攜帶電子煙、未經許可的無人機、生鮮肉品蔬果及政治敏感出版物，違規者將面臨重罰。",
+      "summary_en": "Declare cash over USD 5,000 or VND 15 million. E-cigarettes, unauthorized drones, fresh meat/produce, and politically sensitive books/media are strictly prohibited.",
+      "tips_zh": [
+        "空拍機（無人機）未提前取得越南官方進口許可者，入境海關將直接扣押。",
+        "越南對電子煙與加熱菸查驗嚴格且執法標準浮動，強烈建議勿攜帶入境。"
+      ],
+      "tips_en": [
+        "Drones brought without prior official authorization from Vietnam will be confiscated.",
+        "Avoid bringing e-cigarettes or heated tobacco, as regulations are strictly enforced."
+      ],
+      "cta_url": "https://kokko-travel.com/global/DA%20NANG/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "熱門一日遊首推搭纜車至「巴拿山」觀賞黃金佛手橋；傍晚前往車程 45 分鐘的「會安古鎮」感受燈籠街景；亦可造訪世界文化遺產「美山聖地」探尋歷史。",
+      "summary_en": "Top day trips include Ba Na Hills for the Golden Bridge, historic Hoi An Ancient Town (45 mins away) for evening lanterns, and the UNESCO heritage site My Son Sanctuary.",
+      "tips_zh": [
+        "巴拿山建議早起出發，除可避開團客開園人潮外，午後山區較易起霧下雨。",
+        "會安古鎮適合下午抵達，順遊古宅與日本橋，傍晚剛好欣賞河岸燈籠夜景。"
+      ],
+      "tips_en": [
+        "Start early for Ba Na Hills to dodge tourist crowds and afternoon mist or precipitation.",
+        "Head to Hoi An in the afternoon to visit historic homes and catch the evening lanterns."
+      ],
+      "cta_url": "https://kokko-travel.com/global/DA%20NANG/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "越南電壓 220V，插座相容雙針扁插。網卡可在機場購買或使用 eSIM。緊急專線：報警 113、救護車 115、峴港觀光警察 +84 236 3822 413。",
+      "summary_en": "Voltage is 220V with outlets fitting standard two-flat or round plugs. Get eSIM or buy physical SIM at the airport. Emergency: Police 113, Ambulance 115, Tourist Police +84 236 3822 413.",
+      "tips_zh": [
+        "台灣大部分手機平板充電器皆支援 100-240V 電壓，無須額外攜帶變壓器。",
+        "入境峴港機場提領行李區即有 Viettel 或 Vinaphone 櫃檯可快速申辦網卡。"
+      ],
+      "tips_en": [
+        "Most phone/laptop chargers support 100-240V, so voltage converters are rarely needed.",
+        "Viettel and Vinaphone counters in the baggage reclaim area offer instant SIM card activation."
+      ],
+      "cta_url": "https://kokko-travel.com/global/DA%20NANG/index.html"
+    }
+  ],
+  "fujian": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "福建主要樞紐為廈門高崎與福州長樂機場。廈門高崎離市區近，搭計程車約20分鐘；福州長樂機場可搭機場巴士或地鐵快線直達市中心。",
+      "summary_en": "Fujian's main hubs are Xiamen Gaoqi (XMN) and Fuzhou Changle (FOC) airports. Xiamen Airport is just 20 mins from downtown by taxi, while Fuzhou Airport offers convenient express buses to central hubs.",
+      "tips_zh": [
+        "廈門高崎機場離市區極近，搭乘地鐵接駁公車或計程車快捷划算",
+        "福州長樂機場可搭乘長途大巴直達福州火車站或阿波羅大酒店"
+      ],
+      "tips_en": [
+        "Xiamen Airport is close to downtown; metro shuttle buses and taxis are easy options.",
+        "Fuzhou Airport buses connect directly to Fuzhou Railway Station and city center hotels."
+      ],
+      "cta_url": "https://kokko-travel.com/global/FUJIAN/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "在福建指定退稅商店同一人同日消費滿 500 元人民幣，可申請離境退稅。扣除手續費後實際退稅率約為 8% 至 9%。",
+      "summary_en": "Overseas tourists spending at least 500 RMB at designated tax-free stores in Fujian on the same day can apply for VAT refund, yielding around 8-9% net refund.",
+      "tips_zh": [
+        "購物時認明「Tax Refund 離境退稅」標識並請店家開立退稅申請單",
+        "離境時須在廈門高崎等機場海關出示未拆封商品與單據進行核驗"
+      ],
+      "tips_en": [
+        "Look for 'Tax Refund' stores and request official tax exemption forms upon purchase.",
+        "Present unused items and forms at airport customs (e.g., Xiamen Airport) before departure."
+      ],
+      "cta_url": "https://kokko-travel.com/global/FUJIAN/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "入境嚴禁攜帶違禁出版物、動植物產品與新鮮水果。攜帶現金超過 2 萬元人民幣或 5,000 美元外幣須主動向海關申報。",
+      "summary_en": "Prohibited items include illegal publications, animal products, and fresh fruits. Cash over 20,000 RMB or 5,000 USD equivalent must be declared to customs upon entry.",
+      "tips_zh": [
+        "肉類製品、生鮮水果及未加工海鮮產品一律禁止攜帶入境",
+        "行動電源須額定能量小於 100Wh 且標籤清晰，且必須隨身攜帶"
+      ],
+      "tips_en": [
+        "Meat, fresh fruits, and unprocessed seafood are strictly banned from entry.",
+        "Power banks must be under 100Wh with readable labels and carried in hand luggage only."
+      ],
+      "cta_url": "https://kokko-travel.com/global/FUJIAN/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "福建景點豐富。從廈門出發可造訪世界遺產鼓浪嶼與福建土樓；從福州出發可前往三坊七巷古街區或平潭島欣賞海濱風光。",
+      "summary_en": "Discover Fujian's wonders: take short trips from Xiamen to Gulangyu Island or Fujian Tulou, or travel from Fuzhou to Sanfang Qixiang and Pingtan Island.",
+      "tips_zh": [
+        "前往鼓浪嶼須提前在微信官方小程序購買外地遊客船票",
+        "利用高鐵從廈門或福州前往武夷山風景區僅需 1.5 至 2 小時"
+      ],
+      "tips_en": [
+        "Book ferry tickets to Gulangyu Island in advance via the official WeChat program.",
+        "High-speed trains connect Xiamen or Fuzhou to Mount Wuyi in just 1.5–2 hours."
+      ],
+      "cta_url": "https://kokko-travel.com/global/FUJIAN/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "中國電壓 220V，插座為雙孔與三孔型。建議使用 eSIM 或漫遊網絡。報警撥 110，救護車 120，旅遊諮詢撥 12345。",
+      "summary_en": "Voltage is 220V (50Hz) with Type A/C/I sockets. Use an eSIM or roaming for full internet access. Emergency: Police 110, Ambulance 120, Tourism Hotline 12345.",
+      "tips_zh": [
+        "消費高度依賴手機支付，建議提前下載微信與支付寶並綁定國際信用卡",
+        "緊急號碼：公安報警 110、醫療救護 120、消防救援 119、政務旅遊 12345"
+      ],
+      "tips_en": [
+        "Mobile payments dominate; link your foreign Visa/Mastercard to WeChat Pay or Alipay.",
+        "Emergency numbers: Police 110, Ambulance 120, Fire 119, Tourist Hotline 12345."
+      ],
+      "cta_url": "https://kokko-travel.com/global/FUJIAN/index.html"
+    }
+  ],
+  "fukuoka": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "福岡機場距離市區極近。搭乘免費接駁巴士從國際航廈至國內航廈，再轉乘地下鐵機場線，僅需 5 分鐘即可抵達博多站，11 分鐘到天神，極為便利。",
+      "summary_en": "Fukuoka Airport is extremely close to the city center. Take the free shuttle bus from the International Terminal to the Domestic Terminal, then transfer to the Fukuoka City Subway Airport Line to reach Hakata Station in just 5 minutes.",
+      "tips_zh": [
+        "搭乘接駁車至國內航廈轉乘地下鐵最便利",
+        "直達公車也可前往博多與天神地區"
+      ],
+      "tips_en": [
+        "Take the shuttle to Domestic Terminal for the subway.",
+        "Direct bus services to Hakata and Tenjin are also available."
+      ],
+      "cta_url": "https://kokko-travel.com/global/FUKUOKA/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "日本消費稅為 10%。同一店家單日未稅消費滿 5,000 日圓以上即可辦理免稅。需出示護照正本，消耗品（食品、化妝品）包裝封條不可在境內拆封。",
+      "summary_en": "Japan's consumption tax is 10%. Tax refunds are available for purchases of 5,000 JPY or more (excluding tax) at the same store on the same day. Passport required; consumables must remain sealed in Japan.",
+      "tips_zh": [
+        "結帳時需出示入境護照正本辦理免稅",
+        "消耗品必須密封包裝且不得在境內拆封使用"
+      ],
+      "tips_en": [
+        "Present your original passport at checkout for tax exemption.",
+        "Consumables must remain sealed and unused within Japan."
+      ],
+      "cta_url": "https://kokko-travel.com/global/FUKUOKA/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "入境日本嚴禁攜帶肉類製品（含肉乾、香腸）、新鮮水果及違法藥物。入境前建議填寫 Visit Japan Web 完成檢疫與海關申報，可加速通關時間。",
+      "summary_en": "Strictly prohibited to bring meat products (beef jerky, sausages), fresh fruits, and illegal drugs into Japan. Complete the Visit Japan Web declaration online before arrival for faster immigration clearance.",
+      "tips_zh": [
+        "嚴禁攜帶任何肉類製品與未檢疫動植物產品",
+        "建議提前填寫 Visit Japan Web 以快速通關"
+      ],
+      "tips_en": [
+        "Meat products and uninspected plant/animal items are strictly forbidden.",
+        "Fill out Visit Japan Web in advance for faster clearance."
+      ],
+      "cta_url": "https://kokko-travel.com/global/FUKUOKA/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "從福岡出發，可搭特急列車前往「太宰府天滿宮」祈求學業，或搭乘觀光列車至「由布院」享受溫泉與逛街樂趣。使用 JR 九州鐵路周遊券更為划算。",
+      "summary_en": "From Fukuoka, take a train to Dazaifu Tenmangu Shrine for academic blessings, or ride a scenic train to Yufuin for hot springs and charming shops. A JR Kyushu Rail Pass offers great value.",
+      "tips_zh": [
+        "前往太宰府可搭乘西鐵觀光列車旅人號",
+        "走訪由布院溫泉建議搭乘觀光列車由布院之森"
+      ],
+      "tips_en": [
+        "Take the Nishitetsu Tabito train to Dazaifu Shrine.",
+        "Ride the Yufuin no Mori sightseeing train to Yufuin Onsen."
+      ],
+      "cta_url": "https://kokko-travel.com/global/FUKUOKA/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "日本電壓為 100V（兩孔扁腳 A 型），台灣插頭可直插。建議購買 Docomo 或 SoftBank eSIM。緊急電話：報警 110、救護車/消防 119、觀光熱線 050-3816-2720。",
+      "summary_en": "Japan uses 100V, Type A 2-pin plugs. Recommend purchasing Docomo or SoftBank eSIM/SIM cards. Emergency numbers: Police 110, Ambulance/Fire 119, Japan Visitor Hotline 050-3816-2720.",
+      "tips_zh": [
+        "報警撥打 110，急救與火警撥打 119",
+        "雙孔扁頭插頭適用，高功率電器需注意電壓"
+      ],
+      "tips_en": [
+        "Call 110 for police, 119 for ambulance or fire emergency.",
+        "Type A plugs are standard; check voltage for high-power devices."
+      ],
+      "cta_url": "https://kokko-travel.com/global/FUKUOKA/index.html"
+    }
+  ],
+  "guangzhou": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "從廣州白雲機場前往市區最便利的是地鐵3號線，約45分鐘可直達市中心天河區。亦可搭乘機場快線巴士或預約滴滴網約車直達酒店。",
+      "summary_en": "Guangzhou Baiyun Airport connects to the city center via Metro Line 3 in about 45 minutes. Airport Express buses and DiDi ride-hailing are also convenient options.",
+      "tips_zh": [
+        "搭乘地鐵3號線請注意北延段於體育西路站的轉乘提示。",
+        "搭乘計程車請至官方排隊區，切勿搭乘非法拉客黑車。"
+      ],
+      "tips_en": [
+        "Take Metro Line 3 directly to Tianhe District in about 45 minutes.",
+        "Use official taxi stands or ride-hailing apps like DiDi to avoid scams."
+      ],
+      "cta_url": "https://kokko-travel.com/global/GUANGZHOU/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "在標有退稅標示的商家同日同一店消費滿500元人民幣，可於白雲機場辦理離境退稅，扣除手續費後實際退稅率約為9%。",
+      "summary_en": "Foreign tourists spending at least 500 RMB at designated tax-free stores in a single day can claim a VAT refund at Baiyun Airport (net refund rate approx. 9%).",
+      "tips_zh": [
+        "購物時請主動索取退稅申請單並出示護照正本。",
+        "請於白雲機場辦理登機前先至海關查驗蓋章再托運行李。"
+      ],
+      "tips_en": [
+        "Request a VAT refund form and present your passport when shopping.",
+        "Get your goods verified at airport customs before checking in luggage."
+      ],
+      "cta_url": "https://kokko-travel.com/global/GUANGZHOU/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "入境中國嚴禁攜帶毒品、肉類、蔬果及違禁出版物。免稅額度為香煙400支與酒類1.5公升；隨身攜帶超過2萬元人民幣現金須向海關申報。",
+      "summary_en": "Prohibited items include drugs, fresh meat, fruits, and banned publications. Duty-free limits allow 400 cigarettes and 1.5L alcohol. Declare cash over 20,000 RMB.",
+      "tips_zh": [
+        "新鮮水果與各類生熟肉製品切勿放進行李入境。",
+        "攜帶超過現鈔20,000元人民幣或等值5,000美元須主動申報。"
+      ],
+      "tips_en": [
+        "Fresh fruits, plants, and meat products are strictly prohibited.",
+        "Declare cash amounts exceeding 20,000 RMB or 5,000 USD upon entry."
+      ],
+      "cta_url": "https://kokko-travel.com/global/GUANGZHOU/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "廣州周邊交通極為便利，搭乘高鐵或地鐵30分鐘即可抵達順德品嚐在地美食；或搭乘高鐵30分鐘直達深圳，體驗科技創新的都市魅力。",
+      "summary_en": "Guangzhou is super accessible: reach Shunde in 30 minutes via metro/bullet train for world-famous Cantonese food, or take a 30-minute train to modern Shenzhen.",
+      "tips_zh": [
+        "前往順德尋味可搭乘廣佛線地鐵或廣珠城際鐵路。",
+        "熱門高鐵車票建議提前透過鐵路12306或攜程網預訂。"
+      ],
+      "tips_en": [
+        "Take the metro or intercity train to Shunde for famous local food.",
+        "Book high-speed rail tickets in advance via 12306 or Trip.com."
+      ],
+      "cta_url": "https://kokko-travel.com/global/GUANGZHOU/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "中國電壓220V，採用兩孔扁插與三孔斜插，請備轉接頭。建議開通漫遊或購買免翻牆eSIM。緊急號碼：報警110、救護車120、市務熱線12345。",
+      "summary_en": "Standard voltage is 220V with Type A/I plugs. Use roaming or a non-GFW eSIM for internet access. Emergency numbers: Police 110, Ambulance 120, Hotline 12345.",
+      "tips_zh": [
+        "建議選購中港台通用eSIM，免去網路翻牆不便。",
+        "急救請撥120，治安報警請撥110，觀光諮詢撥12345。"
+      ],
+      "tips_en": [
+        "Use a mainland-compatible eSIM or roaming to maintain app access.",
+        "Emergency numbers: 110 for police, 120 for ambulance, 12345 for info."
+      ],
+      "cta_url": "https://kokko-travel.com/global/GUANGZHOU/index.html"
+    }
+  ],
+  "hanoi": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "內排機場距市中心約 45 分鐘車程。搭乘 86 號公車直達老城區最划算；亦可使用 Grab 叫車，或預約飯店機場接送，安全又便捷。",
+      "summary_en": "Noi Bai Airport is about 45 minutes from Hanoi city center. Express Bus 86 is the cheapest route to the Old Quarter. Grab app and pre-booked transfers offer reliable door-to-door service.",
+      "tips_zh": [
+        "搭乘 86 號公車單程票價約 45,000 盾，車上直接以現金購票。",
+        "使用 Grab 叫車請至指定上車區，避免搭乘路邊隨意攬客的無牌計程車。"
+      ],
+      "tips_en": [
+        "Express Bus 86 costs around 45,000 VND one-way; pay cash directly on the bus.",
+        "Use the Grab app and meet at designated pickups; avoid unmetered street taxis."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HANOI/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "在貼有 VAT Refund 標誌店家單日消費滿 200 萬越南盾可申請退稅。結帳時須出示護照索取退稅單，並於離境時在機場辦理海關查驗與退稅。",
+      "summary_en": "Foreign tourists spending at least 2 million VND in a single day at participating stores with VAT Refund signs can claim a refund. Request a VAT receipt at checkout and process at the airport before departure.",
+      "tips_zh": [
+        "購物時需隨身攜帶護照正本，確認店家開立退稅申請單與明細。",
+        "內排機場出境前需先至海關櫃檯驗貨蓋章，商品請勿先託運。"
+      ],
+      "tips_en": [
+        "Carry your original passport while shopping to get valid VAT refund tax invoices.",
+        "Present un-bagged items and invoices at the airport customs counter before check-in."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HANOI/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "入境攜帶超過 5,000 美元或 1,500 萬越南盾現金需申報。嚴禁攜帶毒品、違禁書籍及超過 1.5 公升烈酒或 200 支香菸，請留意入境規範。",
+      "summary_en": "Cash over $5,000 USD or 15 million VND must be declared. Narcotics, illegal publications, and weapons are strictly forbidden. Duty-free limits: 1.5L spirits and 200 cigarettes.",
+      "tips_zh": [
+        "貴重古董或限制類中藥材出境時需提供主管機關許可文件。",
+        "申辦電子簽證 (e-Visa) 需確認姓名拼音與護照號碼完全符合。"
+      ],
+      "tips_en": [
+        "Antiques and regulated herbs require government permit documents to export.",
+        "Double-check your e-Visa details against your passport to prevent entry denial."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HANOI/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "從河內出發，可造訪世界遺產「下龍灣」欣賞壯麗喀斯特海景，或前往「陸龍灣（寧平）」搭乘手搖船穿梭山水奇景，亦可搭火車前往「沙壩」感受梯田風情。",
+      "summary_en": "Popular day trips from Hanoi include UNESCO World Heritage Ha Long Bay, Trang An/Ninh Binh for scenic karst boat tours, and Sapa for majestic mountain rice terraces.",
+      "tips_zh": [
+        "下龍灣一日遊車程較長，建議選擇走高速公路的精品商務車團型。",
+        "寧平陸龍灣划船時可準備小額零錢作為船伕的辛苦小費。"
+      ],
+      "tips_en": [
+        "Choose Ha Long Bay tours using the expressway luxury limousine vans to save travel time.",
+        "Prepare small cash tips for local rowers when taking boat tours in Ninh Binh."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HANOI/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "越南電壓 220V，插座多為雙孔圓形 (A/C 型)。SIM 卡可在機場購買 Viettel 或 Vinaphone。緊急電話：報警 113、救護 115、消防 114。",
+      "summary_en": "Vietnam uses 220V power with Type A/C plugs. Buy Viettel or Vinaphone SIM cards at the airport or use eSIM. Emergency numbers: Police 113, Ambulance 115, Fire 114.",
+      "tips_zh": [
+        "多數插座相容扁平雙針插頭，但若帶三腳電器建議自備萬國轉接頭。",
+        "遇到旅遊糾紛可致電河內觀光旅遊熱線 (1800556896) 求助。"
+      ],
+      "tips_en": [
+        "Flat 2-pin plugs fit most outlets; bring a universal adapter for 3-pin appliances.",
+        "Contact the Hanoi Tourist Support Center hotline (1800556896) for visitor assistance."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HANOI/index.html"
+    }
+  ],
+  "harbin": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "從哈爾濱太平國際機場前往市區（中央大街附近），可搭乘機場巴士1號線（約20元人民幣），或搭乘計程車（約100-130元）。",
+      "summary_en": "Travel from Harbin Taiping Airport (HRB) to Central Street downtown via Airport Express Bus Line 1 (RMB 20, ~60 mins) or Taxi/DiDi (RMB 100-130, ~50 mins).",
+      "tips_zh": [
+        "冬季機場大巴車廂內有暖氣且班次密集，為高CP值選擇",
+        "搭乘計程車請至指定排隊區上車，切勿搭乘機場內喊價拉客車"
+      ],
+      "tips_en": [
+        "Airport Express Bus Line 1 is heated and very cost-effective during winter.",
+        "Always take official taxis from designated ranks or use DiDi; avoid unmetered touts."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HARBIN/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "外國旅客在哈爾濱標有退稅標誌的指定商店，同一天消費滿500元人民幣，可申領退稅單，並於太平國際機場辦理離境退稅。",
+      "summary_en": "Foreign tourists spending at least RMB 500 at designated tax-free stores on the same day can apply for a VAT refund (approx. 9-11%) at Harbin Airport.",
+      "tips_zh": [
+        "購物結帳時請出示護照並索取退稅申請單與增值稅發票",
+        "建議離境當天提前到達機場海關櫃檯完成物品驗放與退稅"
+      ],
+      "tips_en": [
+        "Present your passport at checkout to request tax refund forms and official receipts.",
+        "Arrive at the airport early to complete Customs physical inspection and tax refund processing."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HARBIN/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "入境中國嚴禁攜帶各類違禁品、生鮮肉類、水果與動植物製品。現金攜帶上限為2萬人民幣或5,000美元，超額須誠實申報。",
+      "summary_en": "China strictly prohibits raw meat, fresh fruits, and illegal items. Cash limits are RMB 20,000 or USD 5,000 equivalent without official customs declaration.",
+      "tips_zh": [
+        "肉乾、臘肉及新鮮水果切勿隨身或託運攜帶入境",
+        "隨身攜帶超過2萬元人民幣現金時請務必填寫海關申報單"
+      ],
+      "tips_en": [
+        "Do not bring fresh meat products, jerky, or fresh fruits in checked or carry-on luggage.",
+        "Declare cash amounts exceeding RMB 20,000 or USD 5,000 to Customs upon arrival."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HARBIN/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "熱門一日遊推薦：搭高鐵1小時直達亞布力滑雪場體驗冰雪運動；或前往伏爾加莊園感受俄式建築風情，當日皆可往返市區。",
+      "summary_en": "Top day trips: Take a 1-hour high-speed train to Yabuli Ski Resort, or take a short shuttle/taxi to Volga Manor to explore Russian architecture.",
+      "tips_zh": [
+        "冬季去亞布力滑雪建議提前透過官方管道購買高鐵車票",
+        "雪鄉距離市區單程需5小時以上，不建議規劃為一日往返"
+      ],
+      "tips_en": [
+        "Book high-speed train tickets to Yabuli Ski Resort well in advance during peak winter.",
+        "China Snow Town takes ~5-6 hours drive one-way; it is not recommended as a single day trip."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HARBIN/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "電壓220V/50Hz，採用雙平頭與三平頭插座。申辦當地SIM卡或電信漫遊，緊急電話：報警110、救護車120、旅遊服務12345。",
+      "summary_en": "Voltage is 220V (Plug Type A/I). Use a local SIM or roaming. Emergency numbers: Police 110, Ambulance 120, Tourism Helpline 12345.",
+      "tips_zh": [
+        "極寒氣候下手機與行動電源易快速耗電，請放入內層口袋保暖",
+        "中國主要使用行動支付，建議出發前下載並綁定Alipay或微信支付"
+      ],
+      "tips_en": [
+        "Keep phones and power banks inside inner pockets to prevent rapid battery drain in extreme cold.",
+        "Cashless mobile payment (Alipay / WeChat Pay) is standard; set them up before traveling."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HARBIN/index.html"
+    }
+  ],
+  "hochiminh": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "新山一機場 (SGN) 距離第一區約 8 公里。搭乘 109 號公車直達市中心最划算，或使用 Grab / Be 叫車 App（約 10-15 萬越盾），請避免搭乘無標示的排班計程車。",
+      "summary_en": "Tan Son Nhat Airport (SGN) is 8 km from District 1. Bus #109 is the cheapest option to downtown. Using Grab or Be apps costs around 100k-150k VND; avoid unmetered street taxis.",
+      "tips_zh": [
+        "搭乘叫車服務請至指定搭乘區（如 1 樓停車場）",
+        "若選計程車請認明 Vinasun 或 Mai Linh 正規車公司"
+      ],
+      "tips_en": [
+        "Use designated pickup zones in the parking structure for Grab",
+        "Choose official Vinasun or Mai Linh taxis if taking street cabs"
+      ],
+      "cta_url": "https://kokko-travel.com/global/HO%20CHI%20MINH/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "在貼有 VAT Refund 標誌的店家單日消費滿 200 萬越盾，可憑護照索取退稅單。離境前於新山一機場海關蓋章查驗後即可領取現金退稅，退稅手續費約 15%。",
+      "summary_en": "Spend over 2,000,000 VND in a single day at participating VAT refund stores to request a tax form. Present items and passport at SGN Airport customs before departure for refund minus ~15% fee.",
+      "tips_zh": [
+        "辦理退稅商品需保持全新未拆封狀態以備海關抽查",
+        "機場海關辦理需預留額外 30-45 分鐘排隊時間"
+      ],
+      "tips_en": [
+        "Keep items sealed and unused for potential customs inspection",
+        "Allow an extra 30-45 minutes at airport customs for processing"
+      ],
+      "cta_url": "https://kokko-travel.com/global/HO%20CHI%20MINH/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "免稅攜帶香菸 200 支、烈酒 1.5 公升。攜帶超過 1,500 萬越盾或 5,000 美金現金需申報。嚴禁攜帶未授權出版物、反動文宣、槍械毒品及無許可證的無人機。",
+      "summary_en": "Duty-free limits include 200 cigarettes and 1.5L of spirits. Cash over 5,000 USD or 150M VND must be declared. Drones require prior permit; anti-government materials and illegal drugs are strictly banned.",
+      "tips_zh": [
+        "未經事前申請核可攜帶空拍機入境易遭沒收與重罰",
+        "入境前請確認電子簽證 (e-Visa) 個人資訊完全無誤"
+      ],
+      "tips_en": [
+        "Drones brought without prior authorization will be confiscated",
+        "Ensure all details on your e-Visa strictly match your passport"
+      ],
+      "cta_url": "https://kokko-travel.com/global/HO%20CHI%20MINH/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "熱門一日遊首推「古芝地道」體驗越戰歷史地底迷宮，或前往「湄公河三角洲」搭乘手搖槳木船體驗水上人家生活。欲放鬆可前往頭頓海灘吃海鮮。",
+      "summary_en": "Top day trips include the Cu Chi Tunnels to explore Vietnam War history, or the Mekong Delta for rowing boat tours along mangrove waterways. Head to Vung Tau beach for fresh seafood.",
+      "tips_zh": [
+        "古芝地道防蚊液必備且坑道空間較為狹窄幽暗",
+        "湄公河水上行程建議選擇優質小團體驗較佳"
+      ],
+      "tips_en": [
+        "Bring insect repellent and be prepared for tight spaces at Cu Chi",
+        "Join small-group tours for a higher quality Mekong Delta experience"
+      ],
+      "cta_url": "https://kokko-travel.com/global/HO%20CHI%20MINH/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "電壓 220V/50Hz，插座多為雙孔圓形與扁平通用。網卡首選 Viettel 或 Vinaphone。緊急電話：報警 113、救護車 115、消防 114、觀光警察 +84-28-3920-0386。",
+      "summary_en": "Voltage is 220V/50Hz using Type A, C, and F hybrid sockets. Recommend Viettel or Vinaphone SIMs. Emergency: Police 113, Ambulance 115, Fire 114, Tourist Police (+84 28 3920 0386).",
+      "tips_zh": [
+        "台灣常見兩腳扁插頭大多可直接使用免轉接頭",
+        "抵達機場入境大廳購買 eSIM 或實體網卡非常迅速"
+      ],
+      "tips_en": [
+        "Standard US/Taiwan 2-pin flat plugs fit most local sockets",
+        "eSIM or physical SIM cards are readily available at airport arrival"
+      ],
+      "cta_url": "https://kokko-travel.com/global/HO%20CHI%20MINH/index.html"
+    }
+  ],
+  "hokkaido": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "從新千歲機場前往札幌市區最快搭乘 JR Rapid Airport 線，約 37 分鐘直達札幌站。亦可選擇高速巴士直達大通公園或薄野地區，便利且無需搬運行李。",
+      "summary_en": "The JR Rapid Airport train is the fastest way from New Chitose Airport to Sapporo Station in just 37 minutes. Airport buses directly connect to Odori Park and Susukino.",
+      "tips_zh": [
+        "搭乘 JR 快速 Airport 線 37 分鐘直達札幌站。",
+        "攜帶大行李可選機場巴士直達薄野或大通飯店。"
+      ],
+      "tips_en": [
+        "Take JR Rapid Airport train to Sapporo Station in 37 mins.",
+        "Airport limousine buses offer direct drops at major hotels."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HOKKAIDO/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "在貼有免稅標誌店家消費，同一天同店家一般物品或消耗品未稅滿 5,000 日圓即可現場辦理 10% 免稅。需出示護照正本，消耗品將會封袋。",
+      "summary_en": "Tax-free shopping applies for spending over 5,000 JPY (excl. tax) per day at eligible stores. Present your passport to get a 10% tax exemption instantly.",
+      "tips_zh": [
+        "同一店家當日消費滿 5,000 日圓（未稅）即可退稅。",
+        "購物時須隨身攜帶護照正本，密封袋不可在境內拆封。"
+      ],
+      "tips_en": [
+        "Minimum spend of 5,000 JPY (excl. tax) at participating stores.",
+        "Must present original passport; tax-free sealed bags opened only outside Japan."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HOKKAIDO/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "入境前建議填寫 Visit Japan Web 申報。嚴禁攜帶任何肉製品（包含含肉泡麵、肉乾）與未檢疫動植物。攜帶黃金或大量現金超額需依法申報。",
+      "summary_en": "Fill out Visit Japan Web before arrival. Strictly prohibited: meat products (including jerky and meat instant noodles) and uninspected plants. Declare gold or large cash amounts.",
+      "tips_zh": [
+        "嚴禁攜帶含肉類食品、香腸及未檢疫水果入境。",
+        "請預先填寫 Visit Japan Web 以加速通關作業。"
+      ],
+      "tips_en": [
+        "Meat products, jerky, and uninspected fruits are strictly forbidden.",
+        "Complete Visit Japan Web beforehand for faster customs clearance."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HOKKAIDO/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "從札幌出發，搭乘 JR 30 分鐘可達復古浪漫的小樽運河；亦可參加一日遊巴士前往富良野彩虹花海、美瑛青池，或是登別地獄谷體驗名湯溫泉。",
+      "summary_en": "Easy day trips from Sapporo include romantic Otaru Canal (30 mins by train), scenic Furano flower fields & Biei Blue Pond, or Noboribetsu Hell Valley hot springs.",
+      "tips_zh": [
+        "搭 JR 30 分鐘即可抵達浪漫小樽運河與音樂盒堂。",
+        "前往美瑛青池與富良野花田建議搭乘觀光巴士或自駕。"
+      ],
+      "tips_en": [
+        "Take JR 30 mins to explore historic Otaru Canal and glass shops.",
+        "Book a day tour or rent a car for Biei Blue Pond and Furano fields."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HOKKAIDO/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "日本電壓 100V、雙平腳插座。網路可選 eSIM 或預付卡。緊急狀況請撥打警察 110、急救 119、觀光局多語言熱線 050-3816-2720。",
+      "summary_en": "Japan uses 100V with Type A dual-prong plugs. eSIMs or prepaid SIMs offer easy data. Emergency numbers: Police 110, Ambulance 119, JNTO Tourist Hotline 050-3816-2720.",
+      "tips_zh": [
+        "電壓 100V 為雙平腳 A 型插座，需留意高功率電器。",
+        "警察請撥 110，救護車 119，觀光諮詢 050-3816-2720。"
+      ],
+      "tips_en": [
+        "Voltage is 100V with Type A plugs; check device compatibility.",
+        "Call 110 for Police, 119 for Ambulance, 050-3816-2720 for Tourist Hotline."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HOKKAIDO/index.html"
+    }
+  ],
+  "hongkong": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "香港國際機場前往市區最快搭乘機場快綫，約24分鐘抵達中環；亦可選擇城巴/九巴機場巴士（A線）省錢，或搭乘計程車直達飯店。",
+      "summary_en": "The Airport Express is the fastest route to central Hong Kong in 24 minutes. Cityflyer buses offer budget options, while taxis provide direct door-to-door convenience.",
+      "tips_zh": [
+        "建議購買八達通卡或使用感應式信用卡刷卡搭乘港鐵與巴士。",
+        "線上預訂機場快綫車票通常比現場櫃檯購買更享優惠價格。"
+      ],
+      "tips_en": [
+        "Get an Octopus Card or use contactless credit cards for MTR and bus fares.",
+        "Pre-book Airport Express tickets online for better discounts than counter prices."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HONGKONG/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "香港為自由港，大部分商品皆為零關稅且無附加增值稅（VAT），故不設外國旅客退稅制度，商品標價即為最終免稅售價。",
+      "summary_en": "Hong Kong is a free port with no Value Added Tax (VAT) or sales tax on most goods. Consequently, there is no tax refund system; prices shown are final tax-free prices.",
+      "tips_zh": [
+        "消費時無須尋找退稅標章，一般商品標價即為最終免稅價。",
+        "購買高單價精品或電子產品，請妥善保留店家發票作為保固憑證。"
+      ],
+      "tips_en": [
+        "No need to look for tax refund signs; all retail prices are already duty-free.",
+        "Keep original receipts for luxury items and electronics for global warranty validation."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HONGKONG/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "香港對違禁品查驗極嚴，嚴禁攜帶電子煙、加熱菸、伸縮警棍、防狼噴霧與電擊棒入境；攜帶超過19支香煙或1支雪茄即須依法申報。",
+      "summary_en": "Hong Kong strictly prohibits e-cigarettes, heated tobacco, stun guns, pepper spray, and extendable batons. Passengers carrying over 19 cigarettes must declare them.",
+      "tips_zh": [
+        "切勿攜帶任何電子煙產品入境或轉機過境，違者將面臨高額罰款與刑責。",
+        "防狼噴霧與電槍在香港被視為無牌照槍械，攜帶屬於違法行為。"
+      ],
+      "tips_en": [
+        "Alternative smoking products (vapes/e-cigarettes) are illegal to bring into HK, even in transit.",
+        "Pepper spray and stun guns are classified as unlicensed arms and strictly illegal."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HONGKONG/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "從香港可輕鬆搭乘港珠澳大橋穿梭巴士或噴射飛航前往澳門；亦可搭乘高鐵僅需14分鐘抵達深圳福田，體驗大灣區一日生活圈。",
+      "summary_en": "Easily visit Macau via the Hong Kong-Zhuhai-Macao Bridge HZMB bus or TurboJET ferries. Alternatively, take the High-Speed Rail to Shenzhen Futian in just 14 minutes.",
+      "tips_zh": [
+        "前往澳門或深圳須隨身攜帶護照或有效入境證件，並確認港簽/台胞證可二次入境香港。",
+        "搭乘高鐵前往深圳建議提前使用 12306 官方 App 完成實名制購票。"
+      ],
+      "tips_en": [
+        "Ensure valid visas/permits for Macau or Mainland China and verify your HK re-entry allowance.",
+        "Book High-Speed Rail tickets to Shenzhen in advance using official real-name booking channels."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HONGKONG/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "香港電壓為 220V，使用英規三孔扁平插頭（G型）。網卡需完成實名登記方可使用。緊急報案、求救與消防請撥打 999。",
+      "summary_en": "Hong Kong uses 220V voltage with Type G 3-prong UK plugs. Local SIM cards require real-name registration. Dial 999 for police, fire, or ambulance emergencies.",
+      "tips_zh": [
+        "建議自備英規轉接頭；當地 SIM 卡啟用後須至電信商官網上傳證件完成實名登記。",
+        "緊急求救電話（報案／救護車／消防）：999；香港旅遊發展局諮詢熱線：+852 2508 1234。"
+      ],
+      "tips_en": [
+        "Bring a UK Type-G adapter; passport real-name registration is mandatory for local SIM cards.",
+        "Emergency Services (Police/Ambulance/Fire): 999; HK Tourism Board Hotline: +852 2508 1234."
+      ],
+      "cta_url": "https://kokko-travel.com/global/HONGKONG/index.html"
+    }
+  ],
+  "kinmen": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "金門尚義機場前往金城或山外市區，最便利的方式為搭乘公車（如3路等）或計程車。租機車或汽車自駕也是深度探索金門的熱門選擇。",
+      "summary_en": "Kinmen Shangyi Airport connects to Jincheng and Shanwai via local buses and taxis. Renting a scooter or car at the airport is also a popular way to explore.",
+      "tips_zh": [
+        "搭乘公車可用悠遊卡或一卡通付費",
+        "機場現場提供多家租車業者取車服務"
+      ],
+      "tips_en": [
+        "Buses accept EasyCard and iPASS for payment.",
+        "Multiple car and scooter rental desks are available at the airport."
+      ],
+      "cta_url": "https://kokko-travel.com/global/KINMEN/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "金門設有免稅店，持機票與證件購物可享免稅優惠。一般店家若有TRS標籤，外籍旅客單日消費滿新台幣2000元可辦理退還5%營業稅。",
+      "summary_en": "Kinmen offers duty-free shopping with valid travel documents. At marked TRS stores, foreign visitors spending over NT$2,000 in a single day can claim a 5% VAT refund.",
+      "tips_zh": [
+        "於昇恆昌免稅店購物須出示離境機票或船票",
+        "一般退稅需在消費當日起90天內攜帶商品離境"
+      ],
+      "tips_en": [
+        "Present outbound travel tickets when shopping at duty-free stores.",
+        "Claim VAT refunds within 90 days of purchase upon departure."
+      ],
+      "cta_url": "https://kokko-travel.com/global/KINMEN/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "嚴禁攜帶肉類製品與新鮮蔬果入境台灣，違者重罰。攜帶金門高粱酒搭機至台灣本島，免稅與攜帶總限量為每人5公升，超過須申報。",
+      "summary_en": "Meat products and fresh fruits are strictly prohibited from entering Taiwan. Traveling from Kinmen to Taiwan main island allows a total limit of 5 liters of Kinmen Kaoliang Liquor per person.",
+      "tips_zh": [
+        "切勿攜帶含肉類伴手禮進入台灣境內",
+        "攜帶超過免稅額酒類需主動向海關申報"
+      ],
+      "tips_en": [
+        "Do not bring meat products or fresh produce into Taiwan.",
+        "Declare alcohol exceeding tax-exempt limits to customs."
+      ],
+      "cta_url": "https://kokko-travel.com/global/KINMEN/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "推薦搭乘金烈大橋前往小金門（烈嶼），探索九宮坑道；或至建功嶼欣賞摩西分海奇景。亦可參觀得月樓與翟山坑道體驗戰地風情。",
+      "summary_en": "Cross the Kinmen Bridge to Lieyu (Little Kinmen) to explore Jiugong Tunnel. Visit Jiangong Islet during low tide to experience the Moses Sea Parting effect and historic war tunnels.",
+      "tips_zh": [
+        "前往建功嶼請務必提前查詢潮汐時間以維安全",
+        "金烈大橋已通車，可騎機車或開車直達小金門"
+      ],
+      "tips_en": [
+        "Check tide schedules before visiting Jiangong Islet.",
+        "The Kinmen Bridge allows direct drive or scooter access to Lieyu."
+      ],
+      "cta_url": "https://kokko-travel.com/global/KINMEN/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "金門電壓為110V，使用兩孔扁插座。各大電信提供SIM卡服務。緊急號碼：報警110、救護119、金門旅遊專線1999。",
+      "summary_en": "Voltage is 110V with Type A/B sockets. SIM cards are available at the airport and downtown. Emergency numbers: Police 110, Ambulance 119, Kinmen Tourism Service 1999.",
+      "tips_zh": [
+        "攜帶三孔電器請自備轉接頭或延長線",
+        "金門離島部分山區或坑道內電信訊號較弱"
+      ],
+      "tips_en": [
+        "Bring a plug adapter if using 3-prong appliances.",
+        "Cellular signal may be weaker inside underground tunnels or remote areas."
+      ],
+      "cta_url": "https://kokko-travel.com/global/KINMEN/index.html"
+    }
+  ],
+  "kuala_lumpur": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "從吉隆坡國際機場搭乘 KLIA Ekspres 機場快綫，28 分鐘即可直達 KL Sentral；若想省錢亦可搭乘機場巴士，車程約 1 小時。",
+      "summary_en": "Take the KLIA Ekspres for the fastest 28-minute connection from KLIA/KLIA2 to KL Sentral. Express airport buses offer a budget-friendly alternative taking about 1 hour.",
+      "tips_zh": [
+        "搭乘 KLIA Ekspres 線上預訂票券常有折扣",
+        "使用 Grab 叫車前請確認停靠航廈與上車地點"
+      ],
+      "tips_en": [
+        "Book KLIA Ekspres tickets online in advance for discounts.",
+        "Check terminal pickup points when using Grab ride-hailing."
+      ],
+      "cta_url": "https://kokko-travel.com/global/KUALA%20LUMPUR/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "馬來西亞目前實行銷售與服務稅（SST），已取消外國旅客購物退稅制度（TRS）。在吉隆坡市區購物均無法申請退稅，請直接在機場免稅店購買商品。",
+      "summary_en": "Malaysia currently applies SST and has abolished the Tourist Refund Scheme (TRS). Tourists cannot claim tax refunds for purchases in KL; shop directly at airport duty-free stores instead.",
+      "tips_zh": [
+        "市區購物無法辦理退稅，結帳前無須索取退稅單",
+        "若需免稅商品可於 KLIA 機場出境免稅店購買"
+      ],
+      "tips_en": [
+        "No tax refund is available in the city; no tax forms needed.",
+        "Duty-free items can be purchased at KLIA departure stores."
+      ],
+      "cta_url": "https://kokko-travel.com/global/KUALA%20LUMPUR/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "入境馬來西亞須填寫 MDAC 電子入境卡。嚴禁攜帶毒品，電子菸與過量酒精海關查驗嚴格，攜帶超過 1 萬美元現金必須主動申報。",
+      "summary_en": "Complete the MDAC digital arrival card before arrival. Drug offenses carry severe penalties. Strict limits apply to alcohol (max 1L), e-cigarettes, and undeclared cash over $10,000 USD.",
+      "tips_zh": [
+        "出發前 3 天內必須線上填寫 MDAC 馬來西亞數位入境卡",
+        "攜帶超過 1 公升烈酒或菸草產品入境必須申報繳稅"
+      ],
+      "tips_en": [
+        "Fill out the MDAC digital arrival card within 3 days before travel.",
+        "Declare alcohol exceeding 1 liter or tobacco products upon arrival."
+      ],
+      "cta_url": "https://kokko-travel.com/global/KUALA%20LUMPUR/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "熱門一日遊包含前往黑風洞欣賞彩虹階梯與印度教神殿、走訪布城粉紅清真寺，或搭車前往充滿世界遺產與美食的馬六甲古城。",
+      "summary_en": "Popular day trips include visiting Batu Caves for colorful steps and temples, Putrajaya for the Pink Mosque, and historic Melaka for heritage architecture and Nyonya cuisine.",
+      "tips_zh": [
+        "前往黑風洞與清真寺請穿著遮蓋肩膝的得體服裝",
+        "至馬六甲建議搭乘巴士或包車，單程約需 2 小時"
+      ],
+      "tips_en": [
+        "Dress modestly covering shoulders and knees for temples and mosques.",
+        "Melaka is best reached by bus or private charter (approx. 2 hours)."
+      ],
+      "cta_url": "https://kokko-travel.com/global/KUALA%20LUMPUR/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "馬來西亞電壓 240V，使用英規三孔插座（G型），須備轉接頭。網卡推薦 CelcomDigi。緊急求助撥 999，觀光警察熱線 03-2149 6590。",
+      "summary_en": "Voltage is 240V with UK Type G 3-pin plugs; an adapter is required. Buy SIM cards (CelcomDigi/Maxis) at the airport. Emergency contacts: Police/Ambulance 999, Tourist Police 03-2149 6590.",
+      "tips_zh": [
+        "攜帶英規三孔轉接頭，部分飯店提供 USB 直接充電口",
+        "緊急狀況撥打 999 報警求助，觀光警察可提供雙語協助"
+      ],
+      "tips_en": [
+        "Bring a UK Type-G adapter, though some hotels offer USB ports.",
+        "Dial 999 for police/ambulance; Tourist Police offers bilingual assistance."
+      ],
+      "cta_url": "https://kokko-travel.com/global/KUALA%20LUMPUR/index.html"
+    }
+  ],
+  "matsu": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "馬祖擁有南竿與北竿兩座機場。抵達後可搭乘公車、計程車或租借機車前往各村落，各島嶼之間則依賴船班接駁，建議提前預約租車或民宿接送。",
+      "summary_en": "Matsu has airports on Nangan and Beigan. Visitors can explore via local buses, taxis, or rental scooters. Inter-island ferries connect Nangan, Beigan, Dongyin, and Juguang.",
+      "tips_zh": [
+        "島上地形崎嶇陡峭，騎乘機車需特別注意安全與煞車。",
+        "若遇霧季航班易取消，請密切留意天候與船車備案。"
+      ],
+      "tips_en": [
+        "Matsu terrain is steep; exercise extra caution when riding scooters.",
+        "Fog season often delays flights; monitor weather and ferry backups."
+      ],
+      "cta_url": "https://kokko-travel.com/global/MATSU/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "馬祖適用台灣退稅制度。外籍旅客於貼有 TRS 標誌之合作店家消費滿新台幣 2,000 元以上可申請退稅；離島購買老酒與免稅品享有特定免稅額度。",
+      "summary_en": "Matsu follows Taiwan's VAT refund system. Foreign visitors spending over NT$2,000 at marked TRS shops can claim a refund. Local duty-free stores offer duty-free quotas on alcohol.",
+      "tips_zh": [
+        "出示護照可在指定 TRS 商店或機場退稅櫃檯辦理退稅。",
+        "購買馬祖老酒或高粱酒攜回台灣本島請注意免稅數量限制。"
+      ],
+      "tips_en": [
+        "Present your passport at TRS stores to apply for a VAT tax refund.",
+        "Note duty-free limits when bringing Matsu liquor back to Taiwan mainland."
+      ],
+      "cta_url": "https://kokko-travel.com/global/MATSU/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "馬祖屬軍事重鎮且鄰近中國大陸，嚴禁對軍事管制區攝影或飛行無人機。嚴格禁止攜帶任何大陸肉類製品入境，違反者將處以重罰。",
+      "summary_en": "Matsu is a sensitive military zone. Photography of military sites and unauthorized drone flying are strictly banned. Bringing meat products from mainland China carries severe fines.",
+      "tips_zh": [
+        "看到軍事基地或營區時切勿拍照，空拍機須遵守相關法規申請。",
+        "禁止採摘保護區植物或攜帶生鮮農產品與未檢疫肉製品。"
+      ],
+      "tips_en": [
+        "Do not photograph military bases; drone operations require permits.",
+        "Importing meat products or uninspected fresh produce is strictly prohibited."
+      ],
+      "cta_url": "https://kokko-travel.com/global/MATSU/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "以南竿為樞紐進行離島跳島遊。可至北竿芹壁聚落體驗地中海風情、跳島莒光探索大埔石刻，或搭船前往東引欣賞壯麗陡峭的海蝕崖與燈塔。",
+      "summary_en": "Use Nangan as a hub for island hopping. Visit Qinbi Village in Beigan for Mediterranean vibes, explore Juguang's historical sites, or take a ferry to Dongyin's dramatic cliffs.",
+      "tips_zh": [
+        "夜間可預約南竿北海坑道搖槳體驗，近距離觀賞藍眼淚奇景。",
+        "島際交通船班受風浪影響大，建議預留彈性時間並備妥暈船藥。"
+      ],
+      "tips_en": [
+        "Book a night rowboat tour in Nangan's Beihai Tunnel for Blue Tears.",
+        "Inter-island ferries depend on sea conditions; carry motion sickness medicine."
+      ],
+      "cta_url": "https://kokko-travel.com/global/MATSU/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "電壓為 110V（雙孔扁腳插座）。台灣各大電信在馬祖皆有訊號。報警請撥 110，救護車請撥 119，觀光專線為 0800-011-765。",
+      "summary_en": "Power is 110V with Type A/B sockets. Major Taiwanese telecom providers cover Matsu. Emergency contacts: Police 110, Ambulance/Fire 119, Tourism Hotline 0800-011-765.",
+      "tips_zh": [
+        "偏遠島嶼或海邊訊號可能較弱，建議備妥實體 SIM 卡或 eSIM。",
+        "離島醫療資源有限，如有急症請立即撥打 119 尋求支援。"
+      ],
+      "tips_en": [
+        "Signals may weaken on remote beaches; carry a reliable eSIM or SIM card.",
+        "Medical resources are limited; dial 119 immediately for emergencies."
+      ],
+      "cta_url": "https://kokko-travel.com/global/MATSU/index.html"
+    }
+  ],
+  "okinawa": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "沖繩那霸機場往市區極便利。搭乘單軌電車（Yui Rail）僅需13分鐘即可抵達國際通，亦可搭乘路線巴士或租車直接開啟環島之旅。",
+      "summary_en": "Naha Airport offers quick access to downtown. Take the Yui Rail Monorail to Kokusai-dori in just 13 minutes, or opt for airport buses and car rentals for island trips.",
+      "tips_zh": [
+        "單軌電車支援 OKICA 與各大日本交通 IC 卡（如 Suica）。",
+        "自駕租車建議提前預約，機場接駁專車會送至取車據點。"
+      ],
+      "tips_en": [
+        "Yui Rail accepts OKICA and standard IC cards like Suica.",
+        "Book rental cars in advance; free shuttle buses pick up at the airport."
+      ],
+      "cta_url": "https://kokko-travel.com/global/OKINAWA/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "日本消費稅為10%。在貼有 Tax-Free 標誌店家，一般物品或消耗品未稅消費滿 5,000 日圓即可憑護照辦理現場直接退稅。",
+      "summary_en": "Japan charges a 10% consumption tax. Spend over 5,000 JPY (excl. tax) on general goods or consumables at Tax-Free stores to claim immediate tax exemption with your passport.",
+      "tips_zh": [
+        "消耗品會密封包裝，離境前切勿撕開拆封使用。",
+        "結帳時須出示護照正本，不接受影本或照片。"
+      ],
+      "tips_en": [
+        "Consumable items will be sealed; do not open before departing Japan.",
+        "Must present original physical passport at checkout; copies are not accepted."
+      ],
+      "cta_url": "https://kokko-travel.com/global/OKINAWA/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "嚴禁攜帶肉製品、新鮮蔬果及未經檢疫植物入境日本。入境前建議預先填寫 Visit Japan Web 以加速通關與海關申報流程。",
+      "summary_en": "Strictly no meat products, fresh fruits, vegetables, or uninspected plants allowed. Register on Visit Japan Web before arrival for faster immigration and customs clearance.",
+      "tips_zh": [
+        "含肉類成分之泡麵、香腸與肉乾一律禁止攜帶入境。",
+        "攜帶黃金或貴重金屬超額者須如實辦理海關申報。"
+      ],
+      "tips_en": [
+        "Instant noodles containing meat, sausages, and jerky are strictly banned.",
+        "Declare excess gold or precious metals to customs upon arrival."
+      ],
+      "cta_url": "https://kokko-travel.com/global/OKINAWA/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "從那霸出發可租車或參加一日遊包車。北上造訪美麗海水族館與萬座毛，或搭船前往慶良間諸島體驗頂級潛水與清徹蔚藍海景。",
+      "summary_en": "Drive or join day tours from Naha. Visit Okinawa Churaumi Aquarium and Cape Manzamo in the north, or take a ferry to Kerama Islands for world-class diving.",
+      "tips_zh": [
+        "美麗海水族館建議安排半天以上，黑潮之海餵食秀不可錯過。",
+        "往離島渡輪受天候影響，出發前務必確認船班運行狀態。"
+      ],
+      "tips_en": [
+        "Allow at least half a day for Churaumi Aquarium and catch the Kuroshio feeding show.",
+        "Ferries to outer islands depend on weather; check sailing status beforehand."
+      ],
+      "cta_url": "https://kokko-travel.com/global/OKINAWA/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "日本電壓 100V（雙平腳插頭 A 型）。網卡可選 eSIM 或實體卡。緊急電話：警察 110、消防救護 119、觀光熱線 0570-002449。",
+      "summary_en": "Voltage is 100V with Type A two-pin plugs. eSIMs or physical SIM cards are widely available. Emergency numbers: Police 110, Ambulance/Fire 119, Tourist Hotline 0570-002449.",
+      "tips_zh": [
+        "大部分雙孔扁平插頭可直接使用，高功率電器需注意電壓相容性。",
+        "日本訪客熱線提供 24 小時多語言緊急諮詢與旅遊協助。"
+      ],
+      "tips_en": [
+        "Standard two-pin Type A plugs work fine; check high-wattage appliance compatibility.",
+        "Japan Visitor Hotline offers 24/7 multilingual emergency tourist assistance."
+      ],
+      "cta_url": "https://kokko-travel.com/global/OKINAWA/index.html"
+    }
+  ],
+  "osaka": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "從關西國際機場（KIX）前往大阪市區，可搭乘南海電鐵特急Rapi:t約38分鐘直達難波，或搭乘JR關空快速與Haruka特急直達天王寺與梅田，非常便利。",
+      "summary_en": "From Kansai International Airport (KIX), take the Nankai Rapi:t express to Namba in 38 minutes, or use JR Haruka and Kanku Rapid trains to reach Tennoji, Umeda, and Shin-Osaka easily.",
+      "tips_zh": [
+        "前往難波區域推薦搭乘南海電鐵Rapi:t特急列車",
+        "前往梅田或新大阪建議搭乘JR Haruka特急"
+      ],
+      "tips_en": [
+        "Take the Nankai Rapi:t express for direct access to Namba.",
+        "Use the JR Haruka express for traveling to Umeda and Shin-Osaka."
+      ],
+      "cta_url": "https://kokko-travel.com/global/OSAKA/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "在日本貼有Tax-Free標誌的店家，同日同店消費滿5,000日圓（不含稅）即可辦理免稅。結帳時需出示護照正本，消耗品會密封且不可在境內拆封使用。",
+      "summary_en": "Tourists can claim 10% tax exemption on purchases over 5,000 JPY (excl. tax) at designated Tax-Free stores on the same day. Present your original passport at checkout; consumables must remain sealed.",
+      "tips_zh": [
+        "單筆消費滿5000日圓即可現場出示護照退稅",
+        "消耗品經免稅封裝後在離境前嚴禁拆封使用"
+      ],
+      "tips_en": [
+        "Spend over 5,000 JPY (excl. tax) at tax-free shops with your passport.",
+        "Do not unseal packaged consumable goods before departing Japan."
+      ],
+      "cta_url": "https://kokko-travel.com/global/OSAKA/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "嚴禁攜帶肉類製品（含肉乾、香腸及含肉塊泡麵）、新鮮水果與植物入境日本。過量菸酒需申報，並建議提前填寫Visit Japan Web完成海關申報。",
+      "summary_en": "Strict ban on bringing meat products (jerky, sausages), fresh fruits, and plants into Japan. Excess alcohol or tobacco requires declaration. Complete Visit Japan Web before arrival for smooth customs.",
+      "tips_zh": [
+        "嚴禁攜帶任何肉類製品與未檢疫新鮮蔬果入境",
+        "建議入境前填寫Visit Japan Web取得通關QR"
+      ],
+      "tips_en": [
+        "All meat items and uninspected plants/fruits are strictly forbidden.",
+        "Complete Visit Japan Web QR codes prior to landing for fast clearance."
+      ],
+      "cta_url": "https://kokko-travel.com/global/OSAKA/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "大阪地理位置優越，搭乘電車30至50分鐘即可抵達京都體驗古都風情、前往奈良與神鹿互動，或至神戶品嚐美味神戶牛與欣賞千萬夜景，極適合一日遊。",
+      "summary_en": "Osaka is a perfect hub: reach Kyoto in 40 mins for ancient shrines, Nara in 45 mins to feed friendly deer, or Kobe in 30 mins to savor famous Kobe beef and scenic port night views.",
+      "tips_zh": [
+        "搭乘阪急或JR電車約40分鐘即可輕鬆直達京都",
+        "前往奈良公園可搭乘近鐵電車至近鐵奈良站"
+      ],
+      "tips_en": [
+        "Take Hankyu Railway or JR lines for a 40-minute commute to Kyoto.",
+        "Use the Kintetsu Line to reach Kintetsu-Nara Station directly near the park."
+      ],
+      "cta_url": "https://kokko-travel.com/global/OSAKA/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "日本電壓為100V，插座為雙平腳A型插頭。建議購買docomo或SoftBank網卡。緊急電話：報警110、救護車119、觀光熱線+81-50-3816-2720。",
+      "summary_en": "Japan uses 100V electricity with Type A 2-pin flat plugs. SIM cards using Docomo or SoftBank networks offer stable service. Emergency contacts: Police 110, Ambulance/Fire 119, Visitor Hotline +81-50-3816-2720.",
+      "tips_zh": [
+        "插座為兩孔扁腳100V，高功率家電需注意電壓",
+        "緊急求助：警察局撥110、消防救護車撥119"
+      ],
+      "tips_en": [
+        "Uses Type A 2-pin flat plugs at 100V; verify your device supports dual voltage.",
+        "Emergency contacts: Call 110 for Police, 119 for Fire/Ambulance."
+      ],
+      "cta_url": "https://kokko-travel.com/global/OSAKA/index.html"
+    }
+  ],
+  "penghu": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "從澎湖機場前往馬公市區約15-20分鐘。可搭乘公車、租借機車/汽車或搭計程車（約250-300元），亦可預約飯店專車接送。",
+      "summary_en": "Penghu Airport is a 15-20 min drive to Magong City. Transport options include public buses, taxis (~NT$250-300), rental vehicles, or hotel shuttles.",
+      "tips_zh": [
+        "機車是暢遊澎湖最便利的交通工具",
+        "旺季建議提前預訂機場接送或租車服務"
+      ],
+      "tips_en": [
+        "Scooters are the most convenient way to explore Penghu.",
+        "Book rental cars or shuttles in advance during peak season."
+      ],
+      "cta_url": "https://kokko-travel.com/global/PENGHU/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "澎湖適用離島建設條例免徵5%營業稅。旅客可於澎坊免稅店（Pier3）購物，出示證件與離境票券即享免稅價格，無需辦理退稅。",
+      "summary_en": "Penghu offers a 5% VAT exemption under the Offshore Islands Act. Shop duty-free at Pier3 with valid ID and departure ticket without extra refund steps.",
+      "tips_zh": [
+        "免稅商品需於澎湖機場或碼頭提領專區領取",
+        "購物時須出示身分證件/護照與離境機船票"
+      ],
+      "tips_en": [
+        "Duty-free purchases must be collected at the airport or ferry terminal.",
+        "Present a valid ID/passport and return ticket when shopping."
+      ],
+      "cta_url": "https://kokko-travel.com/global/PENGHU/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "入境嚴禁攜帶肉類製品與違禁品。澎湖環境受法律保護，嚴禁隨意採摘玄武岩、保育類珊瑚與特殊貝類帶離離島，違者將面臨重罰。",
+      "summary_en": "Meat imports are strictly banned in Taiwan. In Penghu, taking basalt rocks, protected corals, or rare shells away from the islands is illegal.",
+      "tips_zh": [
+        "切勿攜帶含肉類食品或生鮮農產品入境台灣",
+        "揀拾開採玄武岩與保護類海洋生物將受重罰"
+      ],
+      "tips_en": [
+        "Do not bring meat products or fresh produce into Taiwan.",
+        "Collecting basalt rocks or protected marine species carries heavy fines."
+      ],
+      "cta_url": "https://kokko-travel.com/global/PENGHU/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "經典跳島路線包含南海七美（雙心石滬）、望安及吉貝島水上活動；本島可跨越澎湖跨海大橋前往二崁聚落與大菓葉柱狀玄武岩。",
+      "summary_en": "Popular day trips include South Sea islands (Qimei & Wangan) and Jibei Island. On the main island, cross the Great Bridge to Erkan Village and Basalt Rocks.",
+      "tips_zh": [
+        "跳島航程易受天候影響，建議預留時間彈性",
+        "搭船前請備妥暈船藥並注意防曬補水"
+      ],
+      "tips_en": [
+        "Island-hopping boats depend on sea conditions; keep schedules flexible.",
+        "Take motion sickness meds before boat trips and apply sun protection."
+      ],
+      "cta_url": "https://kokko-travel.com/global/PENGHU/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "電壓110V雙孔插頭（與台灣相同）。各大電信訊號良好。緊急電話：報警110、消防救護119、海巡118、澎湖遊客中心06-9267745。",
+      "summary_en": "Voltage is 110V (Type A/B). Mobile signal is strong. Emergencies: Police 110, Ambulance 119, Coast Guard 118, Visitor Center 06-9267745.",
+      "tips_zh": [
+        "插座規格與台灣本島相同，美規雙針可直接使用",
+        "從事海邊戲水活動請注意潮汐並記下118海巡專線"
+      ],
+      "tips_en": [
+        "Plugs match US standard Type A/B (110V, 60Hz).",
+        "Check tide schedules for beach activities and save 118 for Coast Guard."
+      ],
+      "cta_url": "https://kokko-travel.com/global/PENGHU/index.html"
+    }
+  ],
+  "phuket": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "普吉機場至市區可搭乘 Smart Bus（沿海均一價 100 泰銖），或使用 Grab/Bolt 叫車與機場巴士。建議提前下載叫車 App 避免現場被喊價。",
+      "summary_en": "Take the Phuket Smart Bus (100 THB flat rate along beaches), Airport Bus, or use Grab/Bolt apps to reach Patong and Phuket Town safely without overpriced taxi quotes.",
+      "tips_zh": [
+        "沿海主要海灘推薦搭乘 Phuket Smart Bus 省錢直達",
+        "使用 Grab 或 Bolt 叫車軟體，避免在機場搭乘無表喊價計程車"
+      ],
+      "tips_en": [
+        "Phuket Smart Bus is the budget-friendly way to connect major West Coast beaches.",
+        "Use Grab or Bolt apps to secure fair taxi fares straight from the airport."
+      ],
+      "cta_url": "https://kokko-travel.com/global/PHUKET/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "在標有 VAT Refund 的店家單日消費滿 2,000 泰銖可索取黃色 PP10 表格，離境總消費滿 5,000 泰銖即可在普吉機場海關蓋章並辦理退稅。",
+      "summary_en": "Spend at least 2,000 THB in a single store marked with VAT Refund to request a PP10 form. Accumulate 5,000 THB total purchases to claim cash back at Phuket Airport.",
+      "tips_zh": [
+        "購物時需隨身攜帶護照正本，並請店家開立 PP10 退稅單",
+        "出境前須先至機場 VAT 海關櫃檯蓋章，行李托運前完成檢查"
+      ],
+      "tips_en": [
+        "Present your original passport at checkout to request the yellow PP10 refund form.",
+        "Get your refund form stamped at the airport Customs office before checking in your luggage."
+      ],
+      "cta_url": "https://kokko-travel.com/global/PHUKET/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "泰國嚴格禁止攜帶電子菸（違者處重罰或監禁）。每人免稅香煙限 200 支、酒類 1 公升。大麻產品合法但絕不可攜帶搭機或帶出境。",
+      "summary_en": "E-cigarettes and vapes are strictly illegal in Thailand with heavy fines or jail time. Duty-free allowance is 200 cigarettes and 1L of alcohol. Cannabis products cannot be brought on flights out of Thailand.",
+      "tips_zh": [
+        "電子菸與加熱菸全境禁止攜帶與使用，海關查獲將面臨重罰",
+        "大麻商品雖在當地受控管銷售，但絕對嚴禁攜帶登機或帶回國"
+      ],
+      "tips_en": [
+        "Vapes and e-cigarettes are strictly illegal—do not bring them into Thailand.",
+        "Cannabis products are strictly banned on international flights out of the country."
+      ],
+      "cta_url": "https://kokko-travel.com/global/PHUKET/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "普吉島周邊跳島首選皮皮島觀賞瑪雅灣絕美景緻，或前往攀牙灣體驗獨木舟；10月至5月限定開放的斯米蘭群島則是浮潛與潛水天堂。",
+      "summary_en": "Explore Phi Phi Islands and Maya Bay by speedboat, kayak around Phang Nga Bay's limestone cliffs, or visit Similan Islands (open Oct-May) for world-class snorkeling.",
+      "tips_zh": [
+        "跳島行程建議預訂包含飯店接送與保險的快艇或雙體帆船一日遊",
+        "斯米蘭群島為季節性開放（10月至5月），實施每日人流管制需提早預約"
+      ],
+      "tips_en": [
+        "Book a catamaran or speedboat day tour to Phi Phi Islands with hotel transfers included.",
+        "Similan Islands are open seasonally (Oct–May); book early as visitor numbers are capped."
+      ],
+      "cta_url": "https://kokko-travel.com/global/PHUKET/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "泰國電壓 220V，多數兩孔插頭免轉接。網卡推薦 AIS 或 TrueMove。緊急電話：觀光警察 1155、報警 191、急救 1669。",
+      "summary_en": "Thailand uses 220V voltage with A/B/C plug types (two-pin flat/round work without adapters). Get AIS or TrueMove SIMs. Emergency numbers: Tourist Police 1155, Police 191, Ambulance 1669.",
+      "tips_zh": [
+        "雙孔扁平或雙孔圓形插頭可直接插入使用，三孔插頭需備轉接頭",
+        "遭遇旅遊糾紛或緊急求助，請直接撥打觀光警察熱線 1155（提供多語服務）"
+      ],
+      "tips_en": [
+        "Standard 2-pin plugs fit most Thailand sockets; bring an adapter for 3-pin plugs.",
+        "Call Tourist Police at 1155 for English/multilingual assistance during emergencies."
+      ],
+      "cta_url": "https://kokko-travel.com/global/PHUKET/index.html"
+    }
+  ],
+  "prague": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "瓦茨拉夫·哈維爾機場（PRG）前往布拉格市區可搭乘59號公車轉乘地鐵A線，或搭乘AE快線巴士直達布拉格中央車站，車程約30至40分鐘。",
+      "summary_en": "From Prague Airport (PRG), take Bus 59 transferring to Metro Line A, or the Airport Express (AE) bus direct to Prague Main Station in 30-40 minutes.",
+      "tips_zh": [
+        "乘車前須先購票，上車後務必在黃色驗票機打卡啟用。",
+        "若行李較多，可使用 Uber 或 Bolt 叫車服務直達飯店。"
+      ],
+      "tips_en": [
+        "Buy tickets before boarding and validate them in the yellow machines upon entering.",
+        "Consider using Uber or Bolt for a hassle-free direct transfer if carrying heavy luggage."
+      ],
+      "cta_url": "https://kokko-travel.com/global/PRAGUE/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "捷克標準增值稅為21%。非歐盟旅客在同一店家單日消費滿2,001捷克克朗（CZK）即可索取退稅單，並於離境時在海關蓋章申請退稅。",
+      "summary_en": "Czech VAT is 21%. Non-EU residents spending over 2,001 CZK in a single shop on the same day can request a VAT refund form to get stamped at customs.",
+      "tips_zh": [
+        "結帳時認明 Tax Free 標誌並主動索取退稅單與發票。",
+        "機場辦理退稅需保留未拆封商品，建議提早3小時抵達。"
+      ],
+      "tips_en": [
+        "Look for Tax Free signs and request a tax refund form with your receipt at checkout.",
+        "Keep goods unused for customs inspection; arrive at the airport 3 hours early."
+      ],
+      "cta_url": "https://kokko-travel.com/global/PRAGUE/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "入境捷克攜帶現金達10,000歐元以上須申報。嚴禁自非歐盟區攜帶肉類與乳製品，香菸免稅額為200支，切勿攜帶仿冒品以免觸犯海關法規。",
+      "summary_en": "Carrying €10,000+ cash requires customs declaration. Meat and dairy from non-EU countries are prohibited. Duty-free allowance includes 200 cigarettes.",
+      "tips_zh": [
+        "自非歐盟國家入境嚴禁攜帶肉乾、新鮮水果與含奶食品。",
+        "攜帶超過免稅額度的菸酒或昂貴物品請主動行經紅色申報通道。"
+      ],
+      "tips_en": [
+        "Meat products, fresh fruits, and dairy from non-EU countries are strictly forbidden.",
+        "Declare items exceeding duty-free allowances by choosing the Red Channel at customs."
+      ],
+      "cta_url": "https://kokko-travel.com/global/PRAGUE/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "從布拉格出發可搭巴士前往中世紀童話小鎮克魯姆洛夫（CK小鎮），或搭火車至庫特納霍拉參觀人骨教堂與卡羅維瓦利溫泉鎮，皆適合當日往返。",
+      "summary_en": "Take a day trip to the fairy-tale town of Český Krumlov by bus, or visit Kutná Hora's Bone Church and Karlovy Vary spa town by train or coach.",
+      "tips_zh": [
+        "前往 CK 小鎮建議搭乘 RegioJet 或 FlixBus，車程約3小時。",
+        "前往庫特納霍拉（Kutná Hora）搭乘捷克國鐵火車最為便捷方便。"
+      ],
+      "tips_en": [
+        "Book RegioJet or FlixBus tickets early for the 3-hour trip to Český Krumlov.",
+        "Take direct Czech Railways (ČD) trains for a quick 1-hour trip to Kutná Hora."
+      ],
+      "cta_url": "https://kokko-travel.com/global/PRAGUE/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "捷克電壓230V，採歐規雙圓孔插座(C/E型)。網卡可選Vodafone或O2。緊急電話：通用求救112、報警158、救護車155。",
+      "summary_en": "Czech Republic uses 230V, Type C/E plugs. SIM cards from Vodafone or O2 are recommended. Emergencies: EU universal 112, Police 158, Ambulance 155.",
+      "tips_zh": [
+        "捷克插座常帶有接地棒，建議使用帶圓孔的歐規兩針轉接頭。",
+        "撥打 112 通用緊急專線支援英語通話，免付費且無SIM卡亦可撥打。"
+      ],
+      "tips_en": [
+        "Sockets often feature an earth pin; ensure your Europlug adapter has a matching hole.",
+        "Dial 112 for universal emergencies with English support; works without a local SIM."
+      ],
+      "cta_url": "https://kokko-travel.com/global/PRAGUE/index.html"
+    }
+  ],
+  "seoul": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "從仁川機場可搭乘 AREX 機場快線直達首爾站（約 43 分鐘），或搭乘機場巴士直達各大飯店區域。金浦機場則可搭乘地鐵 5、9 號線快速進入市區。",
+      "summary_en": "Take the AREX Express Train from Incheon Airport directly to Seoul Station (43 mins), or use Airport Limousine Buses. From Gimpo Airport, Subway Lines 5 and 9 offer quick access to the city center.",
+      "tips_zh": [
+        "建議提前購買 AREX 直通列車車票或使用 T-money 卡",
+        "深夜抵達可利用 24 小時機場巴士或 Kakao T 預約計程車"
+      ],
+      "tips_en": [
+        "Buy AREX Express train tickets in advance or use a T-money card.",
+        "For late-night arrivals, take 24-hour airport buses or use Kakao T for taxis."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SEOUL/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "韓國單筆消費滿 15,000 韓元即可退稅。許多店家提供現場即時扣抵退稅，未現場退稅者可憑退稅單在機場海關櫃檯或自動退稅機（KIOSK）辦理現金或信用卡退稅。",
+      "summary_en": "Eligible purchases over 15,000 KRW qualify for a VAT refund. Many tax-free shops offer immediate tax instant refunds on-site. Otherwise, claim your refund at airport kiosks or tax counters before departing.",
+      "tips_zh": [
+        "購物時請隨身攜帶護照以辦理現場扣抵或索取退稅單",
+        "單筆退稅金額較高或特殊商品需保留原包裝供海關抽查"
+      ],
+      "tips_en": [
+        "Always carry your passport while shopping to get immediate discounts or tax forms.",
+        "Keep expensive items sealed as custom officials may inspect them at the airport."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SEOUL/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "嚴禁攜帶肉類製品（含肉乾、香腸）、新鮮水果及違禁藥品入境韓國。入境前可線上填寫 K-ETA（依國籍規定）及健康申報 Q-Code，可加快通關速度。",
+      "summary_en": "Meat products (beef jerky, sausages), fresh fruits, and illegal drugs are strictly prohibited. Complete the electronic health declaration (Q-Code) and K-ETA (if applicable) before arrival for faster clearance.",
+      "tips_zh": [
+        "違規攜帶肉製品入境將面臨最高 1,000 萬韓元重罰",
+        "建議入境前預先在官方網站填寫 Q-Code 並儲存 QR Code"
+      ],
+      "tips_en": [
+        "Bringing meat products into Korea results in fines up to 10 million KRW.",
+        "Fill out the online Q-Code health form prior to departure to get a quick QR code scan."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SEOUL/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "從首爾出發可輕鬆抵達京畿道與周邊景點：前往水原華城感受歷史古蹟、造訪南怡島與小法國村欣賞自然風光，或參與 DMZ 非軍事區一日遊體驗歷史國界。",
+      "summary_en": "Explore popular day trips near Seoul: Visit Suwon Hwaseong Fortress for rich history, travel to Nami Island and Petite France for scenic views, or join a guided tour to the DMZ border area.",
+      "tips_zh": [
+        "前往水原可搭乘 KTX 或電鐵 1 號線，車程僅需 30-45 分鐘",
+        "DMZ 區域必須參加持照旅行團並隨身攜帶護照查驗"
+      ],
+      "tips_en": [
+        "Take the KTX or Subway Line 1 to Suwon, taking only 30-45 minutes.",
+        "DMZ tours require pre-booked authorized tours and a valid passport for entry checkpoints."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SEOUL/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "韓國電壓為 220V（雙孔圓形插座 type C/F）。網卡可於機場申辦 eSIM 或實體卡。緊急電話：報警 112、消防救護 119、觀光諮詢與翻譯專線 1330。",
+      "summary_en": "South Korea uses 220V with Type C/F round 2-pin sockets. Pick up an eSIM or physical SIM at the airport. Emergency contacts: Police 112, Ambulance/Fire 119, Tourist Helpline 1330.",
+      "tips_zh": [
+        "旅客需自備德規/歐規雙圓孔轉接頭與變壓器",
+        "撥打 1330 觀光熱線提供 24 小時多國語言（含中/英）免費翻譯服務"
+      ],
+      "tips_en": [
+        "Bring a European Type C/F adapter for Korean 220V dual round pin sockets.",
+        "Call the 1330 Tourist Helpline for 24/7 multilingual support and emergency interpretation."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SEOUL/index.html"
+    }
+  ],
+  "shanghai": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "浦東機場可搭乘磁浮列車7分鐘直達龍陽路，或搭地鐵2號線貫穿市區；虹橋機場則有地鐵2號與10號線直通市中心，極為便利。",
+      "summary_en": "Maglev trains connect Pudong Airport to Longyang Rd in 7 minutes, while Metro Line 2 serves both PVG and SHA airports. Metro Line 10 directly reaches downtown from SHA.",
+      "tips_zh": [
+        "搭乘磁浮列車出示當日機票可享票價折扣",
+        "建議下載「Metro大都會」App或使用支付寶掃碼乘車"
+      ],
+      "tips_en": [
+        "Show a same-day air ticket for a discount on Maglev fares.",
+        "Use Alipay or the 'Metro Daduhui' app to scan for subway rides."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SHANGHAI/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "外國旅客在標有「退稅／Tax Refund」商店同日同店消費滿500元人民幣即可申請退稅，退稅率最高11%，扣除手續費後實退約9%。",
+      "summary_en": "Overseas tourists spending at least 500 RMB at designated tax-free stores in a single day can apply for a VAT refund, with net returns around 9% after service fees.",
+      "tips_zh": [
+        "購物結帳時須出示護照正本並索取退稅申請單",
+        "離境時請預留時間於機場海關驗貨並蓋章辦理"
+      ],
+      "tips_en": [
+        "Present your original passport to request VAT refund forms at checkout.",
+        "Allow extra time at the airport for customs inspection and stamp verification."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SHANGHAI/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "嚴禁攜帶新鮮水果、肉類及其製品入境。攜帶超過20,000元人民幣現金或等值外幣須申報。空拍機等設備有嚴格管制與實名登記要求。",
+      "summary_en": "Fresh fruits, meats, and agricultural products are strictly prohibited. Cash over 20,000 RMB (or foreign equivalent) must be declared. Drones face registration laws.",
+      "tips_zh": [
+        "新鮮水果與生熟肉製品切勿放入隨身或託運行李",
+        "攜帶遙控無人機入境前請先查詢並完成實名登記規定"
+      ],
+      "tips_en": [
+        "Do not bring fresh fruits or meat products in checked or carry-on luggage.",
+        "Check registration rules before flying consumer drones in city limits."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SHANGHAI/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "鄰近江南水鄉與歷史名城，搭高鐵30分鐘可達蘇州遊園林、1小時至杭州賞西湖，亦可搭地鐵17號線直達朱家角水鄉古鎮體驗水鄉風情。",
+      "summary_en": "Take high-speed rail to Suzhou (30 mins) for classical gardens, Hangzhou (1 hr) for West Lake, or ride Metro Line 17 directly to Zhujiajiao Water Town.",
+      "tips_zh": [
+        "高鐵車票建議提前使用官方12306 App或攜程預訂",
+        "朱家角古鎮地鐵直達，適合安排半天至一日輕旅行"
+      ],
+      "tips_en": [
+        "Book high-speed rail tickets early via the official 12306 app or Trip.com.",
+        "Zhujiajiao Water Town is accessible via metro for an easy day trip."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SHANGHAI/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "電壓220V/50Hz，採用兩孔扁平及三孔斜扁插座。建議出發前備妥國際漫遊卡或VPN。緊急電話：報警110、救護車120、旅遊服務12345。",
+      "summary_en": "Voltage is 220V/50Hz with Type A/I sockets. Use international roaming or a VPN for global social media. Emergency: Police 110, Ambulance 120, Tourist Hotline 12345.",
+      "tips_zh": [
+        "建議入境前準備好中港卡、漫遊eSIM或VPN以順暢聯網",
+        "緊急求助電話：報警110、急救120、市民旅遊諮詢熱線12345"
+      ],
+      "tips_en": [
+        "Arrange roaming eSIM or VPN prior to arrival to access global services.",
+        "Key emergency numbers: Police 110, Ambulance 120, Hotline 12345."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SHANGHAI/index.html"
+    }
+  ],
+  "shenzhen": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "深圳寶安國際機場搭乘地鐵11號線可直達福田市中心，僅需約30分鐘。亦可搭乘機場巴士或使用網約車前往市區各大商圈，交通十分便捷。",
+      "summary_en": "From Shenzhen Bao'an International Airport (SZX), take Metro Line 11 directly to Futian city center in about 30 minutes. Taxis and ride-hailing services are also widely available.",
+      "tips_zh": [
+        "推薦下載「深圳地鐵」App 或使用微信/支付寶乘車碼掃碼進站。",
+        "計程車請至指定排隊區搭乘，避免搭乘非法拉客車輛。"
+      ],
+      "tips_en": [
+        "Use WeChat or Alipay transit QR codes to easily ride the Shenzhen Metro.",
+        "Queue at official taxi stands and avoid unofficial driver solicitations."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SHENZHEN/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "境外旅客在指定離境退稅商店同日消費滿500元人民幣，並於退稅點取得申請單，即可於離境時辦理約9%至11%的離境退稅手續。",
+      "summary_en": "Overseas visitors spending at least 500 RMB at designated tax-refund stores on the same day can apply for a VAT refund (approx. 9-11%) upon departure via airport customs.",
+      "tips_zh": [
+        "購物時須出示護照並索取「離境退稅申請單」與增值稅普通發票。",
+        "辦理退稅時商品須保持未拆封狀態，並預留充足機場辦理時間。"
+      ],
+      "tips_en": [
+        "Show your passport to get a VAT refund form and tax invoice when shopping.",
+        "Keep items sealed and unused until customs verification at the airport."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SHENZHEN/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "入境中國深圳嚴禁攜帶未經檢疫的肉類、新鮮水果、植物及違禁藥物。攜帶超過20,000元人民幣現鈔或等值5,000美元外幣時須主動向海關申報。",
+      "summary_en": "Entering Shenzhen requires strict adherence to Chinese customs rules: fresh fruits, meat products, and illegal drugs are strictly prohibited. Declare cash exceeding 20,000 RMB.",
+      "tips_zh": [
+        "切勿攜帶含肉類成份之伴手禮或新鮮生鮮蔬果入境。",
+        "攜帶超額現金或高價值貴重的物品入境請走紅色申報通道。"
+      ],
+      "tips_en": [
+        "Do not bring meat products, fresh fruits, or unverified agricultural goods.",
+        "Use the Red Channel to declare excess currency or high-value luxury items."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SHENZHEN/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "深圳周邊旅遊豐富，搭乘高鐵約15-30分鐘即可抵達香港或廣州；亦可至大鵬半島探索海灘自然風光，或造訪世界之窗與錦繡中華等知名主題樂園。",
+      "summary_en": "Take high-speed rail to Hong Kong or Guangzhou in 15-30 minutes. Alternatively, visit the Dapeng Peninsula for coastal scenery, or explore Windows of the World in Futian/Nanshan.",
+      "tips_zh": [
+        "前往香港須確認持有效簽證/港澳通行證，高鐵實名制購票。",
+        "前往大鵬半島或較場尾海邊建議避開週末假日交通壅塞。"
+      ],
+      "tips_en": [
+        "Ensure valid visas/permits for Hong Kong day trips via high-speed rail.",
+        "Visit Dapeng Peninsula beaches on weekdays to avoid weekend traffic congestion."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SHENZHEN/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "中國電壓為220V/50Hz，採用兩孔扁平及三孔斜角插座。建議購買支持中港漫遊之eSIM/網卡。緊急電話：報警110、救護車120、市民服務12345。",
+      "summary_en": "China uses 220V/50Hz with Type A/I sockets. Get an international roaming SIM/eSIM to bypass local network limits. Emergency: Police 110, Ambulance 120, Tourist Helpline 12345.",
+      "tips_zh": [
+        "攜帶萬用轉接頭，若需存取國際網站建議購買具中港漫遊功能之網卡。",
+        "遭遇消費糾紛或旅遊問題可撥打市民熱線12345尋求協助。"
+      ],
+      "tips_en": [
+        "Bring a universal adapter and use a roaming SIM to access international sites.",
+        "Dial 12345 for city service and tourist assistance during your stay."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SHENZHEN/index.html"
+    }
+  ],
+  "singapore": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "從樟宜機場前往市區極為便利。乘搭地鐵東西線（綠線）或機場巴士直達市中心，約需 30 至 45 分鐘。搭乘 Grab 或計程車車程約 20 分鐘，便利快捷。",
+      "summary_en": "Traveling from Changi Airport to downtown is highly convenient. Take the MRT East West Line or airport shuttle to the city center in 30-45 minutes, or take a Grab/taxi in about 20 minutes.",
+      "tips_zh": [
+        "刷 Visa/MasterCard 感應卡直接搭乘 MRT",
+        "深夜抵達可預約 Grab 或搭乘計程車"
+      ],
+      "tips_en": [
+        "Tap Visa/MasterCard contactless cards directly for MRT",
+        "Book Grab or take a taxi for late-night arrivals"
+      ],
+      "cta_url": "https://kokko-travel.com/global/SINGAPORE/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "新加坡提供消費稅（GST）退稅。遊客在貼有 eTRS 標誌的商店單日消費滿 100 新幣即可申請退稅。結帳時須出示護照，並於樟宜機場 eTRS 自助機辦理。",
+      "summary_en": "Singapore offers GST refunds. Tourists spending over SGD 100 in a single day at participating eTRS stores can claim a tax refund using their passport at airport eTRS kiosks.",
+      "tips_zh": [
+        "消費時須出示護照正本登錄 eTRS 系統",
+        "機場辦理退稅需於辦理托運行李前確認"
+      ],
+      "tips_en": [
+        "Present original passport at checkout for eTRS registration",
+        "Complete eTRS kiosk validation before checking in baggage"
+      ],
+      "cta_url": "https://kokko-travel.com/global/SINGAPORE/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "新加坡海關規定嚴格。口香糖、電子煙及口服菸草完全禁止入境。攜帶香煙必須申報繳稅，無免稅煙草額度。販毒與攜帶毒品最高可判處死刑。",
+      "summary_en": "Singapore has strict customs laws. Chewing gum, e-cigarettes, and smokeless tobacco are prohibited. All cigarettes must be declared and taxed, with zero duty-free allowance.",
+      "tips_zh": [
+        "嚴禁攜帶電子煙、口香糖及未申報香菸入境",
+        "入境前須於 3 天內線上填寫 SG Arrival Card"
+      ],
+      "tips_en": [
+        "Strictly no e-cigarettes, chewing gum, or untaxed tobacco",
+        "Submit SG Arrival Card online within 3 days prior to arrival"
+      ],
+      "cta_url": "https://kokko-travel.com/global/SINGAPORE/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "從市區可輕鬆前往聖淘沙島體驗環球影城與沙灘；或跨國至馬來西亞新山體驗購物與主題樂園；亦可搭乘渡輪前往印尼民丹島或巴淡島享受海島度假。",
+      "summary_en": "Easily travel from the city to Sentosa Island for Universal Studios, take a land trip across the border to Johor Bahru, Malaysia, or board a ferry to Bintan/Batam Island in Indonesia.",
+      "tips_zh": [
+        "搭乘聖淘沙捷運或纜車輕鬆前往聖淘沙",
+        "跨國至新山或民丹島需注意簽證與過境時間"
+      ],
+      "tips_en": [
+        "Take the Sentosa Express or cable car to Sentosa",
+        "Check visa requirements and border time for Johor Bahru/Bintan"
+      ],
+      "cta_url": "https://kokko-travel.com/global/SINGAPORE/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "電壓 230V、50Hz，採用英規三腳扁型插座（G 型），建議攜帶轉接頭。網卡可於機場購買預付卡。緊急電話：報警 999，救護車與消防 995。",
+      "summary_en": "Voltage is 230V, 50Hz with Type G 3-pin plugs; an adapter is recommended. Pre-paid SIM cards are readily available. Emergency numbers: Police 999, Ambulance/Fire 995.",
+      "tips_zh": [
+        "使用英規三腳扁型插座，請備萬國轉接頭",
+        "報警打 999，救護車與消防請撥 995"
+      ],
+      "tips_en": [
+        "Uses UK Type G plugs; bring a universal adapter",
+        "Call 999 for Police, 995 for Ambulance & Fire"
+      ],
+      "cta_url": "https://kokko-travel.com/global/SINGAPORE/index.html"
+    }
+  ],
+  "sydney": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "雪梨機場進市區最快搭乘 Airport Link 火車約 15 分鐘直達中央車站；亦可刷 Opal 卡或信用卡搭乘 400 號公車轉乘火車以節省機場閘門附加費。",
+      "summary_en": "The Airport Link train takes about 15 minutes to Sydney Central Station. Alternatively, take bus 400 to Mascot Station to transfer and save on the airport access fee.",
+      "tips_zh": [
+        "搭乘火車可直接刷信用卡或 Opal 卡進站。",
+        "想省錢可搭 400 號公車至 Mascot 站再轉乘火車。"
+      ],
+      "tips_en": [
+        "Tap on directly using a contactless credit card or Opal card.",
+        "Take bus 400 to Mascot station to bypass the airport gate fee."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SYDNEY/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "澳洲適用 TRS 退稅。同一商家消費滿 300 澳幣（含稅），離境前 60 天內購買並攜帶實體商品與含 ABN 發票，可退 10% GST。建議預先使用 TRS App 申報。",
+      "summary_en": "Under the TRS scheme, claim a 10% GST refund on purchases of AUD 300+ from a single business within 60 days of departure. Present tax invoices with ABN and items at customs.",
+      "tips_zh": [
+        "單一店家累積滿 $300 澳幣並索取含 ABN 的稅務發票。",
+        "下載 TRS App 預先填寫資料可走快速通關通道。"
+      ],
+      "tips_en": [
+        "Spend AUD 300+ per merchant and request a tax invoice showing ABN.",
+        "Use the official TRS app to pre-fill claims for faster processing."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SYDNEY/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "澳洲海關檢疫極為嚴格！新鮮蔬果、肉類製品、蛋類、中藥材及未申報食物嚴禁攜帶。有疑問務必於入境卡填寫申報，違規將面臨高額罰款甚至起訴。",
+      "summary_en": "Australia has strict biosecurity regulations. Fresh produce, meat products, eggs, and unverified food items are strictly prohibited. Declare all food items to avoid severe fines.",
+      "tips_zh": [
+        "所有食物、動植物製品皆須誠實申報，不確定就勾選 yes。",
+        "嚴禁攜帶含肉類、蛋黃的食品及未處理的新鮮農產品。"
+      ],
+      "tips_en": [
+        "Always declare food, plant, and animal items on your Incoming Passenger Card.",
+        "Fresh fruits, vegetables, meat products, and eggs are strictly banned."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SYDNEY/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "熱門周邊包含藍山國家公園（觀賞三姊妹岩與搭纜車）、獵人谷葡萄酒產區品酒，或搭乘渡輪前往曼利海灘與前往邦代海灘體驗海岸步道。",
+      "summary_en": "Top day trips include the Blue Mountains for iconic landscapes and Scenic World, Hunter Valley for wine tasting, and ferry rides to Manly Beach or coastal walks at Bondi Beach.",
+      "tips_zh": [
+        "前往藍山可搭乘火車至 Katoomba 站轉乘觀光巴士。",
+        "前往曼利海灘建議從環形碼頭搭渡輪，沿途欣賞歌劇院景致。"
+      ],
+      "tips_en": [
+        "Take the train to Katoomba for easy access to the Blue Mountains.",
+        "Take the scenic ferry from Circular Quay to Manly Beach."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SYDNEY/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "澳洲電壓為 230V/50Hz，插座為八字三腳斜插（Type I），須備轉接頭。網卡可在機場購買 Telstra 或 Optus。急難救助電話統一撥打 000（報警/救護/消防）。",
+      "summary_en": "Australia operates on 230V/50Hz with Type I (3-pin angled) plugs. Local SIMs (Telstra/Optus) are available at the airport. Dial 000 for emergency services (police/fire/ambulance).",
+      "tips_zh": [
+        "插頭為三孔斜角八字型（Type I），需攜帶專用轉接頭。",
+        "緊急報警、救護車與消防局請統一撥打 000。"
+      ],
+      "tips_en": [
+        "Bring a Type I plug adapter for Australian 3-pin angled sockets.",
+        "Call 000 for all emergency services including police, fire, and ambulance."
+      ],
+      "cta_url": "https://kokko-travel.com/global/SYDNEY/index.html"
+    }
+  ],
+  "taipei": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "從桃園機場搭乘機場捷運直達車僅需39分鐘即可抵達台北車站；也可選擇國光客運1819路線或計程車。市區內使用悠遊卡搭乘捷運與公車極為便利。",
+      "summary_en": "Express Taoyuan Airport MRT reaches Taipei Main Station in 39 minutes. Kuo-Kuang Bus 1819 and taxis are also available. Using an EasyCard makes MRT and bus travel seamless.",
+      "tips_zh": [
+        "搭乘桃捷紫色直達車最快，車上提供免費Wi-Fi與手機充電",
+        "購買悠遊卡或一卡通，可輕鬆搭乘捷運、公車與超商消費"
+      ],
+      "tips_en": [
+        "Take the Express MRT (Purple line) for the fastest 39-minute ride with free Wi-Fi.",
+        "Buy an EasyCard or iPASS for convenient transit and convenience store payments."
+      ],
+      "cta_url": "https://kokko-travel.com/global/TAIPEI/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "外籍旅客持護照在貼有TRS標誌的店家，同一天同一店家消費滿新台幣2,000元以上，即可申請5%退稅。現場小額退稅或機場辦理皆可。",
+      "summary_en": "Foreign tourists spending NT$2,000 or more in a single day at TRS-eligible stores can apply for a 5% VAT refund on-site (small amounts) or at airport kiosks.",
+      "tips_zh": [
+        "含稅消費滿NT$2,000即可開立退稅單，結帳時需出示護照正本",
+        "單筆消費低於NT$48,300可於指定特約商店辦理現場小額退稅"
+      ],
+      "tips_en": [
+        "Spend NT$2,000+ at eligible stores to request a tax refund form with your original passport.",
+        "On-site small-amount refunds are available for purchases under NT$48,300 at authorized stores."
+      ],
+      "cta_url": "https://kokko-travel.com/global/TAIPEI/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "台灣海關嚴禁攜帶任何肉製品（含豬肉乾、肉鬆蛋黃酥及含有肉類成分之泡麵），違者最高可罰款100萬新台幣。新鮮水果亦嚴格禁止入境。",
+      "summary_en": "Taiwan strictly prohibits all meat products (including pork jerky, meat pastry, and instant noodles containing meat) with fines up to NT$1 million. Fresh fruits are also banned.",
+      "tips_zh": [
+        "絕對不可攜帶肉製品與新鮮水果入境，違規將面臨重罰",
+        "免稅菸酒限制為年滿20歲旅客可攜帶香菸1條（200支）或酒類1公升"
+      ],
+      "tips_en": [
+        "Never bring meat products or fresh fruits; violations carry severe fines up to NT$1 million.",
+        "Duty-free allowance for travelers 20+: 200 cigarettes and 1 liter of alcohol."
+      ],
+      "cta_url": "https://kokko-travel.com/global/TAIPEI/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "台北周邊一日遊首推九份老街與十分平溪天燈體驗；亦可搭乘台鐵前往宜蘭礁溪泡湯，或搭捷運至淡水欣賞日落與淡水老街美食。",
+      "summary_en": "Top day trips from Taipei include Jiufen Old Street and Pingxi sky lanterns. You can also take the train to Yilan for hot springs or the MRT to Tamsui for scenic sunsets.",
+      "tips_zh": [
+        "搭乘965號公車可直達九份老街，傍晚造訪燈籠夜景最迷人",
+        "前往十分放天燈後，可順遊十分瀑布感受壯麗山林風光"
+      ],
+      "tips_en": [
+        "Take Bus 965 directly to Jiufen; visiting at dusk offers the best red lantern atmosphere.",
+        "Combine Pingxi sky lantern releases with a walk to the scenic Shifen Waterfall."
+      ],
+      "cta_url": "https://kokko-travel.com/global/TAIPEI/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "台灣電壓為110V，使用美規雙平腳插座（A/B型）。各大機場可申辦吃到飽SIM卡。緊急電話：報警110、救護車119、觀光諮詢0800-011-765。",
+      "summary_en": "Taiwan uses 110V power with Type A/B flat two-pin sockets. Unlimited SIM cards are available at airport terminals. Emergency: Police 110, Ambulance 119, Tourist Hotline 0800-011-765.",
+      "tips_zh": [
+        "電壓為110V/60Hz，雙平腳插頭通用（與美規相同），220V電器需轉接變壓器",
+        "報警請撥110，救護車與消防請撥119，24小時旅遊諮詢專線0800-011-765"
+      ],
+      "tips_en": [
+        "Standard voltage is 110V/60Hz with Type A/B plugs; high-voltage items require a transformer.",
+        "Dial 110 for Police, 119 for Ambulance/Fire, and 0800-011-765 for 24/7 Tourist Assistance."
+      ],
+      "cta_url": "https://kokko-travel.com/global/TAIPEI/index.html"
+    }
+  ],
+  "tokyo": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "成田機場可搭乘 Skyliner 至上野或 N'EX 直達東京與新宿；羽田機場搭乘單軌電車或京急電鐵約 30 分鐘即可抵達市區，極為便捷。",
+      "summary_en": "From Narita Airport, take Skyliner to Ueno or N'EX to Tokyo/Shinjuku. From Haneda Airport, Tokyo Monorail or Keikyu Line reaches central Tokyo in 30 minutes.",
+      "tips_zh": [
+        "搭乘 Skyliner 可提前線上購買優惠車票",
+        "建議準備 Suica 或 Pasmo 電子票卡方便轉乘"
+      ],
+      "tips_en": [
+        "Purchase Skyliner tickets online in advance for discounts.",
+        "Use a Suica or Pasmo IC card for seamless transit transfer."
+      ],
+      "cta_url": "https://kokko-travel.com/global/TOKYO/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "日本針對外國遊客實施免稅制度。在貼有 Tax-Free 標誌的店家，同一天同一店家消費未稅滿 5,000 日圓即可申請退稅，一般物品與消耗品門檻相同。",
+      "summary_en": "Foreign tourists in Japan can get tax-free shopping at participating stores when spending at least 5,000 yen (excluding tax) on the same day. Show your passport at checkout.",
+      "tips_zh": [
+        "結帳時須出示護照正本（不接受影本）",
+        "消耗品（食品、化妝品）在離境前不可拆封"
+      ],
+      "tips_en": [
+        "Present your physical passport at checkout (copies not accepted).",
+        "Consumable items (food, cosmetics) must remain sealed until departure."
+      ],
+      "cta_url": "https://kokko-travel.com/global/TOKYO/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "嚴禁攜帶肉類製品（含肉乾、香腸）、新鮮水果植物入境日本。入境前建議填寫 Visit Japan Web 完成檢疫與海關申報，以加速通關程序。",
+      "summary_en": "Meat products (beef jerky, sausages) and fresh fruits/plants are strictly prohibited. Complete your health and customs declarations online via Visit Japan Web before arrival.",
+      "tips_zh": [
+        "切勿攜帶含肉類成分之零食或伴手禮",
+        "建議登機前填妥 Visit Japan Web 並截屏 QR Code"
+      ],
+      "tips_en": [
+        "Do not pack snacks or souvenirs containing meat ingredients.",
+        "Fill out Visit Japan Web before flight and screenshot the QR codes."
+      ],
+      "cta_url": "https://kokko-travel.com/global/TOKYO/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "東京近郊一日遊首選河口湖賞富士山景色、箱根體驗溫泉與海賊船、鐮倉江之島感受湘南海岸風光，或搭乘新幹線前往輕井澤避暑購物。",
+      "summary_en": "Top day trips from Tokyo include Kawaguchiko for Mt. Fuji views, Hakone for hot springs, Kamakura & Enoshima for coastal views, and Karuizawa for shopping.",
+      "tips_zh": [
+        "往河口湖建議提早預訂富士回遊特急列車",
+        "前往箱根推薦購買箱根周遊券（Hakone Freepass）"
+      ],
+      "tips_en": [
+        "Book Fuji Excursion express train seats early for Kawaguchiko.",
+        "Get the Hakone Freepass for unlimited transport in Hakone."
+      ],
+      "cta_url": "https://kokko-travel.com/global/TOKYO/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "日本電壓為 100V，採用雙平腳 A 型插座。緊急求助號碼：報警撥 110、火災與救護車撥 119、日本政府觀光局熱線撥 03-3201-3331。",
+      "summary_en": "Japan uses 100V with Type A (2-pin) plugs. Emergency numbers: Police 110, Fire/Ambulance 119, Tourist Hotline 03-3201-3331 (English available).",
+      "tips_zh": [
+        "雙腳扁平插頭可直接使用，三腳插頭需轉接頭",
+        "遇緊急醫療事件可撥打 119 或聯繫 JNTO 諮詢"
+      ],
+      "tips_en": [
+        "2-prong US style plugs work fine; 3-prong plugs need an adapter.",
+        "Call 119 for medical emergencies or contact JNTO hotline for assistance."
+      ],
+      "cta_url": "https://kokko-travel.com/global/TOKYO/index.html"
+    }
+  ],
+  "yangon": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "仰光國際機場距市區約15公里。前往市區最建議搭乘叫車軟體Grab或機場預付計程車，車程約30至60分鐘，費用相當親民。",
+      "summary_en": "Yangon International Airport is 15 km from the city center. Taking a Grab or prepaid airport taxi takes 30-60 minutes and is the safest and most convenient option.",
+      "tips_zh": [
+        "建議在航廈內先更換部分現鈔或購買SIM卡後再叫車。",
+        "搭乘計程車前請先確認是否開啟空調與最終議定車資。"
+      ],
+      "tips_en": [
+        "Exchange some local currency or buy a SIM card inside the terminal before booking.",
+        "Confirm taxi fare and ensure air conditioning is working before starting the trip."
+      ],
+      "cta_url": "https://kokko-travel.com/global/YANGON/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "緬甸目前針對外國觀光客「無消費退稅機制」。購物時標價即為最終價格，在傳統市場與手工藝品店購買商品時可適度進行合宜殺價。",
+      "summary_en": "Myanmar currently does not have a VAT refund system for foreign tourists. Displayed prices are final, though friendly bargaining is accepted at traditional markets.",
+      "tips_zh": [
+        "購買昂貴翡翠寶石務必索取官方發票與出口認證許可。",
+        "緬甸消費多以現鈔為主，請準備全新無折痕的美金現鈔。"
+      ],
+      "tips_en": [
+        "Always request official certificates and receipts when purchasing jade or gemstones.",
+        "Cash is king in Myanmar; bring pristine, unblemished USD bills for exchange."
+      ],
+      "cta_url": "https://kokko-travel.com/global/YANGON/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "未經許可嚴禁攜帶空拍機入境。古董、未獲許可的佛像與未經登記的原石珠寶禁止攜出。入寺廟須脫鞋襪，且嚴禁對佛教文化不敬。",
+      "summary_en": "Drones are strictly prohibited without authorization. Antiques, unauthorized Buddha images, and uncertified gems cannot be exported. Show respect at temples.",
+      "tips_zh": [
+        "切勿攜帶空拍機入境，海關查獲將被沒收並可能面臨刑罰。",
+        "拍攝當地軍警設施、政府機構與政治敏感區域皆為違法行為。"
+      ],
+      "tips_en": [
+        "Do not bring drones; they will be confiscated and may lead to legal consequences.",
+        "Photographing military installations, police, or government buildings is illegal."
+      ],
+      "cta_url": "https://kokko-travel.com/global/YANGON/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "可安排前往勃固（Bago）探訪巨型臥佛與古都遺跡，或前往潔梯優（Kyaiktiyo）朝聖懸崖上的神奇金石，體驗濃厚的佛教文化。",
+      "summary_en": "Take a day trip to Bago to explore massive reclining Buddhas and ancient ruins, or visit Kyaiktiyo to marvel at the sacred, cliff-balancing Golden Rock.",
+      "tips_zh": [
+        "前往勃固車程約2小時，建議包車並提前安排早出晚歸行程。",
+        "金石山路較崎嶇且需換乘當地卡車，建議評估體力並穿著便鞋。"
+      ],
+      "tips_en": [
+        "Bago is a 2-hour drive; hiring a private car for the day is highly recommended.",
+        "Visiting Golden Rock involves steep truck rides; wear comfortable footwear."
+      ],
+      "cta_url": "https://kokko-travel.com/global/YANGON/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "電壓230V，插座多為三圓孔與兩孔雙用型，建議帶萬國轉接頭與行動電源。報警撥199，救護車撥192，觀光警察專線+95 1 379991。",
+      "summary_en": "230V voltage using C, D, F, G plug types; bring a universal adapter and power bank. Emergency: Police 199, Ambulance 192, Tourist Police +95 1 379991.",
+      "tips_zh": [
+        "仰光偶有停電狀況，隨身攜帶大容量行動電源與小電筒更安心。",
+        "建議抵達後辦理ATOM或MPT網卡，並下載離線地圖以備不時之需。"
+      ],
+      "tips_en": [
+        "Power outages occur occasionally; carry a large power bank and a small flashlight.",
+        "Buy an ATOM or MPT SIM card at the airport and download offline maps."
+      ],
+      "cta_url": "https://kokko-travel.com/global/YANGON/index.html"
+    }
+  ],
+  "yunnan": [
+    {
+      "tier": 1,
+      "unlock_q": 20,
+      "key": "airport_transit",
+      "icon": "🚆",
+      "title_zh": "機場／市區進城卡",
+      "title_en": "Airport to City Guide",
+      "summary_zh": "昆明長水國際機場（KMG）至市區可搭乘地鐵 6 號線至塘子巷轉乘。機場巴士路線多，計程車或網約車至市中心約 40 至 60 分鐘。",
+      "summary_en": "From Kunming Changshui Airport (KMG), take Metro Line 6 to Tangzixiang for transfers. Airport express buses and taxis/Didi take around 40-60 minutes to downtown.",
+      "tips_zh": [
+        "搭乘地鐵 6 號線於塘子巷站可輕鬆轉乘 2 號線進入核心商圈。",
+        "深夜抵達可選擇機場大巴或預約網約車，請認明正規招呼站。"
+      ],
+      "tips_en": [
+        "Take Metro Line 6 to Tangzixiang Station to transfer directly into downtown.",
+        "For late-night arrivals, use official airport express buses or licensed ride-hailing apps."
+      ],
+      "cta_url": "https://kokko-travel.com/global/YUNNAN/index.html"
+    },
+    {
+      "tier": 2,
+      "unlock_q": 40,
+      "key": "tax_refund",
+      "icon": "🧾",
+      "title_zh": "退稅門檻卡",
+      "title_en": "VAT Refund Rules",
+      "summary_zh": "中國實行境外旅客購物離境退稅政策。在指定退稅商店同日消費滿 500 元人民幣，未拆封商品離境時可辦理約 9% 至 11% 退稅。",
+      "summary_en": "Foreign tourists spending at least 500 RMB at designated tax-free stores in a single day can claim a 9%-11% VAT refund upon departure.",
+      "tips_zh": [
+        "結帳時請主動索取退稅申請單並出示護照正本。",
+        "於昆明長水機場離境時，需預留時間至海關驗核並辦理退稅手續。"
+      ],
+      "tips_en": [
+        "Request a departure tax refund form and present your passport at check-out.",
+        "Allow extra time at Kunming Airport to verify items with customs before departure."
+      ],
+      "cta_url": "https://kokko-travel.com/global/YUNNAN/index.html"
+    },
+    {
+      "tier": 3,
+      "unlock_q": 60,
+      "key": "customs_rules",
+      "icon": "🚫",
+      "title_zh": "入境／海關與違禁品紅線卡",
+      "title_en": "Customs & Prohibited Items",
+      "summary_zh": "入境中國嚴禁攜帶肉類製品、新鮮水果與植物。攜帶超過 20,000 元人民幣或 5,000 美元等值外幣需申報，空拍機亦受空域管制。",
+      "summary_en": "Meat products, fresh fruits, and plants are prohibited. Declare cash exceeding 20,000 RMB or 5,000 USD. Drones require real-name registration and compliance with no-fly zones.",
+      "tips_zh": [
+        "嚴禁攜帶肉乾、香腸與水果入境，違反規定將遭沒收與罰款。",
+        "攜帶空拍機（無人機）需事前進行實名登記並留意雲南各景區禁飛區。"
+      ],
+      "tips_en": [
+        "Fresh fruit, meat products, and sausages are strictly prohibited from entering China.",
+        "Drones must be registered real-name online; observe strict local no-fly zones."
+      ],
+      "cta_url": "https://kokko-travel.com/global/YUNNAN/index.html"
+    },
+    {
+      "tier": 4,
+      "unlock_q": 80,
+      "key": "day_trips",
+      "icon": "🗺️",
+      "title_zh": "周邊一日遊卡",
+      "title_en": "Day Trips from the City",
+      "summary_zh": "昆明周邊推薦石林國家地質公園，搭高鐵約 20 分鐘即可抵達；或搭乘動車 2 小時前往大理古城，當天往返體驗滇西風情。",
+      "summary_en": "Visit the Stone Forest Geological Park via a 20-minute high-speed train, or take a 2-hour bullet train to Dali Old Town for a rich day trip experience.",
+      "tips_zh": [
+        "搭乘高鐵至石林西站轉乘景區專線，半天即可輕鬆遊覽奇岩怪石。",
+        "早上搭乘高鐵赴大理，可租借電瓶車環洱海一日遊後晚間返回昆明。"
+      ],
+      "tips_en": [
+        "Take the high-speed rail to Shilin West Station for convenient access to Stone Forest.",
+        "Take a morning bullet train to Dali to cycle around Erhai Lake before returning."
+      ],
+      "cta_url": "https://kokko-travel.com/global/YUNNAN/index.html"
+    },
+    {
+      "tier": 5,
+      "unlock_q": 100,
+      "key": "power_emergency",
+      "icon": "🔌",
+      "title_zh": "插座／電壓／網卡與緊急電話卡",
+      "title_en": "Power, SIM & Emergency",
+      "summary_zh": "中國電壓 220V，使用雙孔扁型與三孔斜角插座。建議出發前備妥國際 eSIM。緊急電話：報警 110、救護車 120、旅遊諮詢 12345。",
+      "summary_en": "Standard voltage is 220V (Type A/I). Purchase an eSIM before arrival for roaming access. Emergency contacts: Police 110, Ambulance 120, Tourist Helpline 12345.",
+      "tips_zh": [
+        "國際通用雙孔插頭可直接使用，三孔插座需準備專用轉接頭。",
+        "緊急電話：報警 110、救護車 120、消防 119、旅遊服務熱線 12345。"
+      ],
+      "tips_en": [
+        "Type A 2-pin plugs fit directly, but 3-pin Type I appliances require an adapter.",
+        "Emergency contacts: Police 110, Ambulance 120, Fire 119, Tourist Helpline 12345."
+      ],
+      "cta_url": "https://kokko-travel.com/global/YUNNAN/index.html"
+    }
+  ]
+}

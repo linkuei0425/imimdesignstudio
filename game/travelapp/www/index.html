@@ -605,12 +605,46 @@
         return rewardCardsBank;
       }
 
+            const CITY_GUIDE_FOLDERS = {
+        bangkok: 'BANGKOK',
+        busan: 'BUSAN',
+        chengdu: 'CHENGDU',
+        chongqing: 'CHONGQING',
+        danang: 'DA NANG',
+        fujian: 'FUJIAN',
+        fukuoka: 'FUKUOKA',
+        guangzhou: 'GUANGZHOU',
+        hanoi: 'HANOI',
+        harbin: 'HARBIN',
+        hochiminh: 'HO CHI MINH',
+        hokkaido: 'HOKKAIDO',
+        hongkong: 'HONGKONG',
+        kaohsiung: 'KAOHSIUNG',
+        kinmen: 'KINMEN',
+        kuala_lumpur: 'KUALA LUMPUR',
+        matsu: 'MATSU',
+        okinawa: 'OKINAWA',
+        osaka: 'OSAKA',
+        penghu: 'PENGHU',
+        phuket: 'PHUKET',
+        prague: 'PRAGUE',
+        seoul: 'SEOUL',
+        shanghai: 'SHANGHAI',
+        shenzhen: 'SHENZHEN',
+        singapore: 'SINGAPORE',
+        sydney: 'SYDNEY',
+        taipei: 'TAIPEI',
+        tokyo: 'TOKYO',
+        yangon: 'YANGON',
+        yunnan: 'YUNNAN'
+      };
+
       function getCityGuideUrl(cityId) {
-        const slug = String(cityId || '').replace(/\.json$/, '').trim();
-        if (!slug) return 'https://kokko-travel.com/';
-        return isEn
-          ? `https://kokko-travel.com/${slug}/index_en.html`
-          : `https://kokko-travel.com/${slug}/`;
+        const slug = String(cityId || '').replace(/\.json$/, '').trim().toLowerCase();
+        const folder = CITY_GUIDE_FOLDERS[slug];
+        if (!folder) return 'https://kokko-travel.com/';
+        const fileName = isEn ? 'index_en.html' : 'index.html';
+        return `https://kokko-travel.com/global/${folder.replace(/ /g, '%20')}/${fileName}`;
       }
 
       function getCityCardsSpec(cityId) {
@@ -619,6 +653,7 @@
         const cityUrl = getCityGuideUrl(cityId);
         return arr.map((card) => ({ ...card, cta_url: cityUrl }));
       }
+
 
       function loadCardsProgress() {
         try {
