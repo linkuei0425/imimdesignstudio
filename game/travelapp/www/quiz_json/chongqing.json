@@ -9,9 +9,24 @@
     "en": "China"
   },
   "theme_color": "#9a3412",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "cho_hc007",
+    "cho_hc037",
+    "cho_hc028",
+    "cho_hc034",
+    "cho_hc033",
+    "cho_hc035",
+    "cho_hc026",
+    "cho_hc025",
+    "cho_hc004",
+    "cho_hc021",
+    "cho_hc009",
+    "cho_hc019",
+    "cho_hc002",
+    "cho_hc018",
+    "cho_hc010",
     "cho_276",
     "cho_004",
     "cho_003",
@@ -96,22 +111,7 @@
     "cho_339",
     "cho_321",
     "cho_460",
-    "cho_315",
-    "cho_438",
-    "cho_309",
-    "cho_134",
-    "cho_457",
-    "cho_354",
-    "cho_476",
-    "cho_096",
-    "cho_326",
-    "cho_273",
-    "cho_449",
-    "cho_311",
-    "cho_162",
-    "cho_484",
-    "cho_192",
-    "cho_279"
+    "cho_315"
   ],
   "spots": [
     {
@@ -30837,6 +30837,3056 @@
         "tip_zh": "正餐時段好選擇｜可跟周邊順路景點排在同一區動線（亮點：熱鍋與暖胃）",
         "tip_en": "Suited for a full meal or sharing · Pair mains with a refreshing drink or soup (Focus: noodles & broth)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "cho_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "洪崖洞",
+        "en": "Hongyadong"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "洪崖洞以壯觀的吊腳樓建築群聞名，其建築風格源自巴渝傳統民居。請問這種懸空築於懸崖邊的建築形式主要目的是為了適應什麼？",
+        "q_en": "Hongyadong is famous for its Diaojiaolou (stilt house) architecture. What was the main practical purpose of building these structures suspended on cliffs?",
+        "options": [
+          {
+            "zh": "防禦外敵攻擊",
+            "en": "Defense against enemies"
+          },
+          {
+            "zh": "克服山地地形與潮濕",
+            "en": "Adapting to mountainous terrain and humidity"
+          },
+          {
+            "zh": "方便船隻停泊",
+            "en": "Facilitating boat docking"
+          },
+          {
+            "zh": "祭祀江神民俗",
+            "en": "Worshipping river gods"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "重慶地形多山多崖，且氣候較為潮濕。",
+        "hint_en": "Chongqing features mountainous terrain and a humid climate."
+      },
+      "culture_card": {
+        "zh": "吊腳樓是巴渝傳統建築，利用木柱支撐於斜坡懸崖上，既節省平地資源又能防潮通風，完美展現山城人民適應自然環境的智慧。",
+        "en": "Diaojiaolou is traditional Bayu architecture built on slopes using wooden stilts, saving level land while providing ventilation against humidity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶火鍋",
+        "en": "Chongqing Hotpot"
+      },
+      "area": {
+        "zh": "重慶",
+        "en": "Chongqing"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶麻辣火鍋如今風靡全球，請問其最早起源於清末民初長江與嘉陵江交會處的哪一個特定職業族群的飲食習慣？",
+        "q_en": "Chongqing spicy hotpot is famous worldwide. Which specific occupational group at the riverbanks originally created this dish in the late Qing Dynasty?",
+        "options": [
+          {
+            "zh": "鹽商與茶客",
+            "en": "Salt merchants and tea drinkers"
+          },
+          {
+            "zh": "碼頭纖夫與船工",
+            "en": "Dock porters and boatmen"
+          },
+          {
+            "zh": "絲綢織工",
+            "en": "Silk weavers"
+          },
+          {
+            "zh": "官府名廚",
+            "en": "Imperial court chefs"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "當年江邊勞動者需要廉價且能祛濕禦寒的高熱量食物。",
+        "hint_en": "Riverside laborers needed inexpensive, high-calorie food to fight off dampness and cold."
+      },
+      "culture_card": {
+        "zh": "19世紀末長江邊的碼頭工人用低廉的牛內臟配上花椒與辣椒煮沸，既能抵禦江邊寒濕又能填飽肚子，逐漸演變成今日著名的重慶火鍋。",
+        "en": "In the late 19th century, dock workers boiled cheap beef offal with Sichuan peppercorns and chili to ward off cold and dampness, originating Chongqing hotpot."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶抗戰遺址",
+        "en": "Chongqing WWII Wartime Sites"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在第二次世界大戰期間，重慶曾作為中華民國的「陪都」。請問當時為了應對長達數年的大規模空襲，重慶構建了何種特殊的城市防禦系統？",
+        "q_en": "During WWII, Chongqing served as China's wartime capital. What unique urban defense system was built to endure years of heavy aerial bombings?",
+        "options": [
+          {
+            "zh": "護城河水堡",
+            "en": "Moat water fortresses"
+          },
+          {
+            "zh": "大規模地下防空洞群",
+            "en": "Extensive underground air-raid shelter network"
+          },
+          {
+            "zh": "高空竹編防空網",
+            "en": "High-altitude bamboo defense nets"
+          },
+          {
+            "zh": "石砌巨型城牆",
+            "en": "Giant stone city walls"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "利用重慶獨特的山體硬質岩石進行開鑿。",
+        "hint_en": "Excavated directly into Chongqing's solid rocky hills."
+      },
+      "culture_card": {
+        "zh": "為了躲避戰時的大轟炸，重慶利用天然山體地質開鑿出廣達數十萬平方公尺的防空洞群，如今許多已被改造成火鍋店與加油站。",
+        "en": "Chongqing dug vast air-raid shelters inside its rocky hills during WWII bombings. Today, many shelters have been repurposed into hotpot restaurants and gas stations."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "李子壩站",
+        "en": "Liziba Station"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶軌道交通2號線李子壩站因「單軌列車穿過居民樓」而成為全球知名奇景。請問該建築在設計之初是如何處理輕軌與大樓關係的？",
+        "q_en": "Liziba Station is famous for its monorail train passing directly through a residential building. How were the rail and building designed relative to each other?",
+        "options": [
+          {
+            "zh": "先建大樓後強行打通",
+            "en": "Building built first, then drilled through"
+          },
+          {
+            "zh": "輕軌與大樓同步設計興建",
+            "en": "Rail and building designed and constructed together"
+          },
+          {
+            "zh": "拆除部分住宅後鋪設",
+            "en": "Demolished residences then laid tracks"
+          },
+          {
+            "zh": "列車行駛於樓頂花園",
+            "en": "Train runs on top of a rooftop garden"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "該工程並非後來強行改造，而是土地資源高效利用的經典產物。",
+        "hint_en": "It was not a retroactive modification, but an efficient design for scarce land space."
+      },
+      "culture_card": {
+        "zh": "李子壩站興建於1998至2004年間，大樓與軌道交通結構完全分離，設有獨立柱支撐，因此列車經過時住戶不會感到劇烈震動。",
+        "en": "Built between 1998 and 2004, the rail and residential building were co-designed. Their structures are physically separated, so train vibrations do not affect residents."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "朝天門",
+        "en": "Chaotianmen Pier"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "朝天門位於長江與嘉陵江交會處，是重慶古城十七座城門中規模最大的一座。請問「朝天門」這個名稱在明代最初代表什麼歷史含義？",
+        "q_en": "Located at the confluence of the Yangtze and Jialing rivers, Chaotianmen was the largest city gate. What historical meaning did its name hold in the Ming Dynasty?",
+        "options": [
+          {
+            "zh": "面朝天子迎接聖旨",
+            "en": "Facing the Emperor to receive imperial decrees"
+          },
+          {
+            "zh": "祈求上天風調雨順",
+            "en": "Praying to Heaven for favorable weather"
+          },
+          {
+            "zh": "靠近高山通往天際",
+            "en": "Nearing mountains leading to the sky"
+          },
+          {
+            "zh": "朝向天府之國四川",
+            "en": "Facing Sichuan, the Land of Abundance"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「朝天」意指朝見統治全國的皇帝。",
+        "hint_en": "\"Chaotian\" literally means facing the Emperor of China."
+      },
+      "culture_card": {
+        "zh": "明代重慶修建城門時，因朝天門面向長江下游接迎來自京師南京或北京的詔書聖旨，故命名為「朝天門」，意為「朝迎天子」。",
+        "en": "In the Ming Dynasty, Chaotianmen faced downstream towards the capital. Imperial decrees arrived here by boat, so it was named \"Gate Facing the Emperor\"."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶棒棒軍",
+        "en": "Chongqing Porters (Bangbang Army)"
+      },
+      "area": {
+        "zh": "重慶",
+        "en": "Chongqing"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶街頭曾有一群肩挑竹槓、手繫繩索的街頭搬運工，被親切地稱為「棒棒軍」。請問這種特殊職業的興起與重慶哪項地理特徵最相關？",
+        "q_en": "Porters carrying bamboo poles and ropes, known as the \"Bangbang Army\", were a unique sign of Chongqing. Which geographic feature created this profession?",
+        "options": [
+          {
+            "zh": "江面寬廣渡輪多",
+            "en": "Wide rivers and frequent ferries"
+          },
+          {
+            "zh": "氣候炎熱潮濕",
+            "en": "Hot and humid climate"
+          },
+          {
+            "zh": "山城坡多路陡地形",
+            "en": "Steep slopes and stairs in the mountain city"
+          },
+          {
+            "zh": "森林資源豐富",
+            "en": "Abundant forest resources"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "重慶地形高低落差大，車輛難以直接抵達許多階梯小巷。",
+        "hint_en": "Huge elevation differences made vehicles unable to access stairways and alleys."
+      },
+      "culture_card": {
+        "zh": "重慶地勢起伏大，大量樓梯與窄巷使傳統車輛無法搬運貨物。「棒棒軍」靠著一根竹棒與雙腿幫市民搬運行李與貨物，成為山城獨有的文化符號。",
+        "en": "Chongqing's steep terrain and countless stairs prevented vehicles from delivering goods directly. Porters with bamboo poles filled this gap, becoming iconic cultural figures."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "磁器口古鎮",
+        "en": "Ciqikou Ancient Town"
+      },
+      "area": {
+        "zh": "沙坪壩區",
+        "en": "Shapingba District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沙坪壩區的磁器口古鎮歷史悠久，素有「小重慶」之稱。請問這座古鎮在明清時期主要因產銷與運輸哪種商品而得名並繁榮？",
+        "q_en": "Ciqikou Ancient Town in Shapingba is known as \"Little Chongqing\". Which commodity's production and trade gave the town its current name during the Ming and Qing Dynasties?",
+        "options": [
+          {
+            "zh": "井鹽與臘肉",
+            "en": "Well salt and cured meat"
+          },
+          {
+            "zh": "瓷器皿",
+            "en": "Porcelain ware"
+          },
+          {
+            "zh": "蜀錦與刺繡",
+            "en": "Shu brocade and embroidery"
+          },
+          {
+            "zh": "茶葉與藥材",
+            "en": "Tea leaves and medicinal herbs"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "原名「龍陰鎮」，後因當地白鹽井瓷器興盛而改名。",
+        "hint_en": "Originally named Longyin, it was renamed due to its flourishing porcelain trade."
+      },
+      "culture_card": {
+        "zh": "磁器口古鎮原名龍陰鎮，清朝初年因當地瓷器產業發達且設有水運碼頭集散瓷器，逐漸被大眾稱為「磁器口」（「磁」同「瓷」）。",
+        "en": "Formerly named Longyin, the town became a major hub for porcelain trade in the early Qing Dynasty, earning the name \"Ciqikou\" (Porcelain Port)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大足石刻",
+        "en": "Dazu Rock Carvings"
+      },
+      "area": {
+        "zh": "大足區",
+        "en": "Dazu District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "名列世界文化遺產的大足石刻是石窟藝術的代表作。請問大足石刻在宗教融會上有何極為顯著且罕見的文化特色？",
+        "q_en": "Dazu Rock Carvings is a UNESCO World Heritage Site. What rare cultural feature regarding religious integration makes it stand out globally?",
+        "options": [
+          {
+            "zh": "融合儒釋道三教造像",
+            "en": "Integration of Confucianism, Buddhism, and Taoism"
+          },
+          {
+            "zh": "僅刻畫印度原生佛教",
+            "en": "Depicting exclusively Indian origin Buddhism"
+          },
+          {
+            "zh": "結合基督教與伊斯蘭教",
+            "en": "Combining Christianity and Islam"
+          },
+          {
+            "zh": "專為薩滿教祭祀所設",
+            "en": "Dedicated solely to Shamanic rituals"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "中國本土思想與引進宗教在大足石刻中和諧共存。",
+        "hint_en": "Native Chinese philosophies and imported religion coexist harmoniously here."
+      },
+      "culture_card": {
+        "zh": "大足石刻開鑿於公元9至13世紀，突破了傳統單一佛教石窟的限制，將儒家孝道思想、道教神仙與佛教涅槃像融為一體，呈現「三教合一」的景觀。",
+        "en": "Carved between the 9th and 13th centuries, Dazu Rock Carvings uniquely blend Confucianism, Taoism, and Buddhism into a unified artistic vision."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶火鍋蘸料",
+        "en": "Chongqing Hotpot Dipping Sauce"
+      },
+      "area": {
+        "zh": "重慶",
+        "en": "Chongqing"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "吃正宗重慶老火鍋時，在地人必定會調配以香油（芝麻油）為主的「油碟」。請問在傳統火鍋文化中，使用油碟的主要降溫降火原理是什麼？",
+        "q_en": "When eating authentic Chongqing hotpot, locals always use a sesame oil dipping sauce (\"Youdie\"). What is its traditional functional purpose?",
+        "options": [
+          {
+            "zh": "增加鹹味與酸度",
+            "en": "Increasing saltiness and acidity"
+          },
+          {
+            "zh": "包裹食材降溫並解辣降火",
+            "en": "Coating food to cool it down and soothe heat"
+          },
+          {
+            "zh": "稀釋鍋底麻辣香氣",
+            "en": "Diluting the spicy hotpot aroma"
+          },
+          {
+            "zh": "防止食材黏連在一起",
+            "en": "Preventing food items from sticking together"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "麻油富含油脂且具潤滑與降溫功效，配上蒜泥還能殺菌。",
+        "hint_en": "Oil coats hot food to rapidly cool it down while protecting the stomach."
+      },
+      "culture_card": {
+        "zh": "傳統重慶火鍋油碟以純芝麻香油加蒜泥為主。香油能包裹剛出鍋的高溫食材進行迅速物理降溫，並能保護胃黏膜、緩解麻辣刺激。",
+        "en": "Traditional Chongqing hotpot dipping sauce uses pure sesame oil and garlic. The oil coats hot food to rapidly lower temperature and protect the stomach lining from intense spice."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "武隆天生三橋",
+        "en": "Wulong Karst (Three Natural Bridges)"
+      },
+      "area": {
+        "zh": "武隆區",
+        "en": "Wulong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "武隆天生三橋擁有雄偉的喀斯特天生橋群與天坑景觀。請問唐代在此地曾設有哪座歷史官驛，後來被張藝謀電影選為拍攝取景地？",
+        "q_en": "Wulong Three Natural Bridges features grand Karst formations. Which ancient Tang Dynasty posthouse located here was rebuilt for a famous Zhang Yimou film?",
+        "options": [
+          {
+            "zh": "龍門客棧",
+            "en": "Longmen Inn"
+          },
+          {
+            "zh": "悅來客棧",
+            "en": "Yuelai Inn"
+          },
+          {
+            "zh": "天福官驛",
+            "en": "Tianfu Official Posthouse"
+          },
+          {
+            "zh": "平安驛站",
+            "en": "Ping'an Posthouse"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "名稱帶有「天福」，曾出現在電影《滿城盡帶黃金甲》中。",
+        "hint_en": "The name contains \"Tianfu\" and was featured in \"Curse of the Golden Flower\"."
+      },
+      "culture_card": {
+        "zh": "天福官驛始建於唐武德九年（626年），是古代重要郵驛。現存建築為2005年拍攝電影《滿城盡帶黃金甲》時按唐代風格嚴格復建，隱匿於天坑峭壁之下。",
+        "en": "Originally established in 626 AD, Tianfu Posthouse was rebuilt in Tang dynasty style for Zhang Yimou's film \"Curse of the Golden Flower\" inside the giant sinkhole."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雙重喜慶（重慶地名由來）",
+        "en": "Origin of Chongqing's Name"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶在南宋以前曾被稱為恭州。公元1189年，宋光宗先封恭王、後即帝位，自認「雙重喜慶」，因而將此地升格改名為重慶。這段歷史記載於哪座朝代？",
+        "q_en": "Chongqing was called Gongzhou before the Southern Song Dynasty. In 1189, Prince Zhao Dun was named King of Gong and crowned Emperor in the same year. Celebrating this 'double happiness,' he renamed the city Chongqing. Which dynasty did this happen in?",
+        "options": [
+          {
+            "zh": "唐朝",
+            "en": "Tang Dynasty"
+          },
+          {
+            "zh": "南宋",
+            "en": "Southern Song Dynasty"
+          },
+          {
+            "zh": "明朝",
+            "en": "Ming Dynasty"
+          },
+          {
+            "zh": "清朝",
+            "en": "Qing Dynasty"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這皇位繼承事件發生於南宋時期，皇帝為宋光宗趙惇。",
+        "hint_en": "This succession event occurred during the Southern Song Dynasty under Emperor Guangzong."
+      },
+      "culture_card": {
+        "zh": "「重慶」一名源於南宋淳熙十六年（1189年），宋光宗趙惇先封恭王再即帝位，自覺雙喜臨門，升恭州為重慶府，意為「雙重喜慶」。",
+        "en": "The name 'Chongqing' originated in 1189 during the Southern Song Dynasty, meaning 'double celebration' to mark Prince Zhao Dun being crowned King of Gong and then Emperor in quick succession."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "洪崖洞",
+        "en": "Hongyadong"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "洪崖洞景區以其奇幻夜景聞名，其建築風格主要源自巴渝傳統建築「吊腳樓」。請問這種依山崖而建、懸空托起的建築樣式最初主要用途是什麼？",
+        "q_en": "Hongyadong is famous for its night view and traditional Ba-Yu stilt house architecture. What was the primary practical reason for constructing stilt houses along steep mountain cliffs in ancient Chongqing?",
+        "options": [
+          {
+            "zh": "適應山地地形與防潮",
+            "en": "Adapt to mountain terrain & prevent dampness"
+          },
+          {
+            "zh": "抵禦北方強烈寒風",
+            "en": "Shield against harsh northern winds"
+          },
+          {
+            "zh": "純粹為美觀吸引遊客",
+            "en": "Attract ancient tourists for aesthetics"
+          },
+          {
+            "zh": "作為宗教祭祀神臺",
+            "en": "Serve exclusively as religious altars"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "重慶地形多山且長江邊濕氣極重，建築需因地制宜拓展空間。",
+        "hint_en": "Chongqing features mountainous terrain and heavy moisture along the Yangtze River."
+      },
+      "culture_card": {
+        "zh": "巴渝吊腳樓是適應山地與潮濕氣候的傳統建築，懸空延伸空間以克服平地不足，同時具備良好的防潮與通風避暑功能。",
+        "en": "Ba-Yu stilt houses (Diaojiaolou) were developed to adapt to steep terrain and damp climates, maximizing living space on limited flat land while offering moisture protection."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶麻辣火鍋",
+        "en": "Chongqing Hotpot"
+      },
+      "area": {
+        "zh": "九龍坡區",
+        "en": "Jiulongpo District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶麻辣火鍋名揚天下，但其最早的起源並非出自高檔酒樓，而是與長江邊的哪種人群與飲食習慣密切相關？這群人因為貧困而將水牛內臟下鍋煮食。",
+        "q_en": "Chongqing spicy hotpot is famous worldwide. Rather than originating in high-end restaurants, it was created by a specific group of working-class people along the Yangtze River docks. Who were they?",
+        "options": [
+          {
+            "zh": "宮廷御膳廚師",
+            "en": "Royal court chefs"
+          },
+          {
+            "zh": "碼頭工人與纖夫",
+            "en": "Dockworkers and boat trackers"
+          },
+          {
+            "zh": "山區採藥醫師",
+            "en": "Mountain herbal medicine doctors"
+          },
+          {
+            "zh": "外來絲綢商人",
+            "en": "Visiting silk merchants"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "19世紀末長江碼頭上靠體力拉船與搬運貨物的底層勞動者。",
+        "hint_en": "19th-century manual laborers who hauled boats and cargo along the Yangtze docks."
+      },
+      "culture_card": {
+        "zh": "重慶火鍋起源於明末清初長江碼頭的纖夫與搬運工，他們購買廉價的水牛內臟（如毛肚），加入花椒、辣椒煮湯禦寒驅濕，演變成今日的火鍋文化。",
+        "en": "Chongqing hotpot originated among Yangtze dockworkers who boiled cheap beef offal with Sichuan pepper and chili to stay warm and expel dampness while working outdoors."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "湖廣會館",
+        "en": "Huguang Guild Hall"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於渝中區的湖廣會館建築群保存完好，記錄了清代一場大規模的人口遷徙歷史事件。這場讓湖南、湖北等地居民大量移居四川與重慶的歷史運動被稱為什麼？",
+        "q_en": "The well-preserved Huguang Guild Hall in Yuzhong District records a massive historical migration during the Qing Dynasty. What was this famous movement of people from Hubei, Hunan, and other provinces into Sichuan and Chongqing called?",
+        "options": [
+          {
+            "zh": "湖廣填四川",
+            "en": "Huguang Fills Sichuan"
+          },
+          {
+            "zh": "走西口",
+            "en": "Zou Xikou"
+          },
+          {
+            "zh": "闖關東",
+            "en": "Chuang Guandong"
+          },
+          {
+            "zh": "下南洋",
+            "en": "Xia Nanyang"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "清初政府為恢復戰亂後四川與重慶的人口與農業所推動的大規模移民政策。",
+        "hint_en": "A Qing government policy to restore population and farming after devastating wars."
+      },
+      "culture_card": {
+        "zh": "「湖廣填四川」是指明末清初因戰亂人口銳減，清政府招募湖廣（今湖北、湖南）等地移民墾荒的大規模遷徙運動，深刻塑造了現代重慶的方言與飲食文化。",
+        "en": "'Huguang Fills Sichuan' refers to the massive Qing-era migration movement where people from Huguang (Hunan/Hubei) resettled in depopulated Sichuan and Chongqing, shaping local dialects and cuisine."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大足石刻",
+        "en": "Dazu Rock Carvings"
+      },
+      "area": {
+        "zh": "大足區",
+        "en": "Dazu District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶唯一的世界文化遺產「大足石刻」，集結了中國晚期石窟藝術精華。這裡的造像風格除了佛教之外，還巧妙融合了哪另外兩種中國本土傳統思想？",
+        "q_en": "As Chongqing's only UNESCO World Cultural Heritage site, Dazu Rock Carvings represents late Chinese cave temple art. Besides Buddhism, which two traditional Chinese philosophies are harmoniously integrated into these carvings?",
+        "options": [
+          {
+            "zh": "儒家與道家",
+            "en": "Confucianism and Taoism"
+          },
+          {
+            "zh": "基督教與伊斯蘭教",
+            "en": "Christianity and Islam"
+          },
+          {
+            "zh": "景教與拜火教",
+            "en": "Nestorianism and Zoroastrianism"
+          },
+          {
+            "zh": "墨家與法家",
+            "en": "Mohism and Legalism"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "體現了中國傳統文化中「三教合一」的獨特石窟藝術景觀。",
+        "hint_en": "It is a classic representation of the 'Three Teachings in One' concept in Chinese history."
+      },
+      "culture_card": {
+        "zh": "大足石刻始於唐末、盛於兩宋，以「三教合一」（佛、道、儒）融會貫通為最大特色，造像世俗化與生活化，展現極高的藝術與歷史價值。",
+        "en": "Created between the late Tang and Song dynasties, Dazu Rock Carvings uniquely blend Buddhism, Taoism, and Confucianism into everyday social art, making it a masterpiece of cave sculpture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶抗戰遺址博物館",
+        "en": "Chongqing Anti-Japanese War Museum"
+      },
+      "area": {
+        "zh": "南岸區",
+        "en": "Nanan District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1937年至1945年抗日戰爭期間，重慶曾扮演極其重要的政治與軍事角色。當時國民政府將重慶定為何種特殊法律地位的城市？",
+        "q_en": "During the Second Sino-Japanese War from 1937 to 1945, Chongqing played a crucial political and military role. What special official title did the Nationalist Government designate for Chongqing?",
+        "options": [
+          {
+            "zh": "戰時陪都",
+            "en": "Wartime Capital (Peitou)"
+          },
+          {
+            "zh": "邊境貿易自由區",
+            "en": "Border Free Trade Zone"
+          },
+          {
+            "zh": "經濟特區",
+            "en": "Special Economic Zone"
+          },
+          {
+            "zh": "租界行政區",
+            "en": "Foreign Concession Area"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "代表國家在首都南京陷落後的戰時臨時行政與戰略指揮中心。",
+        "hint_en": "It acted as the secondary/wartime national capital when Nanjing fell."
+      },
+      "culture_card": {
+        "zh": "1937年國民政府遷都重慶，將其定為「陪都」，使重慶成為二戰期間反法西斯盟軍在遠東地區的指揮中心與外交樞紐。",
+        "en": "In 1937, the ROC government designated Chongqing as its Wartime Secondary Capital, turning it into a key Far East allied political and military command center during World War II."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶棒棒軍",
+        "en": "Chongqing Bangbang Men"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶因山地崎嶇，產生了一種獨特的人文景觀與職業文化。從業者手持一根竹棒與兩條繩索，在坡道與梯階間幫人搬運重物，這群人被稱作什麼？",
+        "q_en": "Chongqing's steep and hilly terrain created a unique urban culture of porters equipped with a bamboo pole and two ropes, who haul cargo up long stairs. What are these iconic porters called?",
+        "options": [
+          {
+            "zh": "棒棒軍",
+            "en": "Bangbang Men (Pole Porters)"
+          },
+          {
+            "zh": "轎夫隊",
+            "en": "Sedan Chair Bearers"
+          },
+          {
+            "zh": "馬幫",
+            "en": "Caravaneer Teams"
+          },
+          {
+            "zh": "茶馬古道客",
+            "en": "Tea Horse Road Merchants"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "名稱源於他們隨身攜帶、用來挑運貨物的「竹棒」。",
+        "hint_en": "Named after the sturdy bamboo pole ('bang') they carry for hauling goods."
+      },
+      "culture_card": {
+        "zh": "「棒棒軍」是重慶山城特有的勞動群體，憑藉一根竹棒和繩索靠體力為市民與商家搬運貨物，象徵著重慶人堅韌吃苦、勤勞肯幹的精神。",
+        "en": "'Bangbang Men' are freelance shoulder-pole porters in Chongqing who navigate steep staircases with heavy loads, symbolizing local resilience and hardworking spirit."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "李子壩輕軌站",
+        "en": "Liziba Monorail Station"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶軌道交通2號線的李子壩站以「單軌列車穿過居民樓」聞名世界。關於該建築的設計歷史冷知識，下列敘述何者正確？",
+        "q_en": "Liziba Station on Chongqing Rail Transit Line 2 is world-famous for monorail trains passing directly through a residential building. Which of the following is true regarding its construction design history?",
+        "options": [
+          {
+            "zh": "車站與樓房是同步設計建造的",
+            "en": "Station and building were designed & built together"
+          },
+          {
+            "zh": "樓房蓋好多年後強行拆洞建軌道",
+            "en": "Track was carved into an old building years later"
+          },
+          {
+            "zh": "列車誤闖民宅後保留下來的遺跡",
+            "en": "Accidental train crash site preserved as historic landmark"
+          },
+          {
+            "zh": "專為好萊塢電影拍攝搭建的臨時影棚",
+            "en": "Temporary set built specifically for a Hollywood movie"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "雖然外觀看似後加鑿通，但實際上是城市規劃者與建築師同時進行設計的產物。",
+        "hint_en": "Despite appearances, urban planners designed both the station and apartment building simultaneously."
+      },
+      "culture_card": {
+        "zh": "李子壩站於1998年規劃、2004年建成，採用「站樓合一」設計，住宅樓與軌道結構完全獨立分開，避震隔音，並非後續硬鑿通穿。",
+        "en": "Built between 1998 and 2004, Liziba Station integrated residential housing and transit in one joint design with completely separated structural pillars for noise cancellation."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "長江索道",
+        "en": "Yangtze River Cableway"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "長江索道被譽為「空中客車」，橫跨長江連接渝中區與南岸區。這條索道在1987年通車時，其最初興建的主要歷史目的為何？",
+        "q_en": "The Yangtze River Cableway spans the river connecting Yuzhong and Nanan districts. When it opened in 1987, what was its original historical primary purpose?",
+        "options": [
+          {
+            "zh": "日常城市公共跨江交通工具",
+            "en": "Daily urban public river-crossing transit"
+          },
+          {
+            "zh": "專供觀光客俯瞰夜景的設施",
+            "en": "Exclusive tourist sightseeing attraction"
+          },
+          {
+            "zh": "軍事物資秘密運輸通道",
+            "en": "Secret military supply transport route"
+          },
+          {
+            "zh": "運送煤礦與重工業原料",
+            "en": "Coal and heavy industrial raw material transport"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在大型跨江大橋尚未普及前，這是市民日常橫跨長江通勤的主要工具。",
+        "hint_en": "Used by local residents for daily commuting before widespread bridge construction."
+      },
+      "culture_card": {
+        "zh": "長江索道於1987年建成開通，是重慶解決長江兩岸市民過江通勤的大眾運輸工具，隨著交通發展，現已轉型為熱門的文化旅遊體驗地標。",
+        "en": "Opened in 1987, the Yangtze River Cableway was originally built as a public transit line for commuters before evolving into a major tourist icon."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "磁器口古鎮",
+        "en": "Ciqikou Ancient Town"
+      },
+      "area": {
+        "zh": "沙坪壩區",
+        "en": "Shapingba District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "磁器口古鎮舊稱「龍隱鎮」，因何種傳統產業在此興盛集散，才在清朝時期正式更名為「磁器口」？",
+        "q_en": "Ciqikou Ancient Town was originally named Longyin Town. Why was it renamed 'Ciqikou' during the Qing Dynasty?",
+        "options": [
+          {
+            "zh": "陶瓷與瓷器生產貿易",
+            "en": "Porcelain production and trading"
+          },
+          {
+            "zh": "磁鐵礦採掘與冶鍊",
+            "en": "Magnetite mining and smelting"
+          },
+          {
+            "zh": "刺繡與絲綢加工",
+            "en": "Embroidery and silk processing"
+          },
+          {
+            "zh": "火藥與指南針製造",
+            "en": "Gunpowder and compass manufacturing"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「磁」字在古漢語中常與「瓷」通假，代表瓷器產業。",
+        "hint_en": "The Chinese character for magnet ('磁') was used interchangeably with porcelain ('瓷')."
+      },
+      "culture_card": {
+        "zh": "磁器口因清代周邊地區盛產瓷器並在此碼頭轉運集散而得名（「磁」通「瓷」），曾有「白日千人拱手，夜裏萬盞明燈」的繁華水陸碼頭景觀。",
+        "en": "Ciqikou derived its name from being the major shipping port for local porcelain during the Qing Dynasty, renowned for its bustling commercial dock activities."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶",
+        "en": "Chongqing"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶在南宋淳熙十六年獲賜現名，當時宋光宗因先封恭王、後即帝位，喜感「雙重喜慶」而升恭州為重慶府。請參照歷史，這位賜名的宋朝皇帝是誰？",
+        "q_en": "In 1189 during the Southern Song Dynasty, Chongqing received its name when an emperor celebrated being named Prince of Gong and then ascending the throne. Who was this emperor?",
+        "options": [
+          {
+            "zh": "宋高宗",
+            "en": "Emperor Gaozong"
+          },
+          {
+            "zh": "宋光宗",
+            "en": "Emperor Guangzong"
+          },
+          {
+            "zh": "宋孝宗",
+            "en": "Emperor Xiaozong"
+          },
+          {
+            "zh": "宋寧宗",
+            "en": "Emperor Ningzong"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這位皇帝名為趙惇，取「雙重喜慶」之意將恭州升格為府。",
+        "hint_en": "This emperor named Zhao Dun elevated Gongzhou to Chongqing Prefecture, meaning 'Double Celebration'."
+      },
+      "culture_card": {
+        "zh": "重慶古稱巴陵、江州、恭州。公元1189年，宋光宗趙惇先封恭王、後即帝位，自矜「雙重喜慶」，遂下詔將恭州升為重慶府，「重慶」之名由此沿用至今。",
+        "en": "Historically known as Jiangzhou and Gongzhou, Chongqing got its present name in 1189 when Zhao Dun (Emperor Guangzong) was crowned Prince of Gong and ascended the throne in the same year, declaring it a 'Double Celebration' (Chongqing)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶",
+        "en": "Chongqing"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶經典的「九宮格火鍋」源於清末民初的長江與嘉陵江碼頭。當時碼頭工人與纖夫為了方便算錢與劃分食材，採用了什麼特別的飲食形式？",
+        "q_en": "Chongqing's famous nine-grid hot pot originated at river docks in the late Qing Dynasty. Why did dockworkers put a wooden nine-grid into a single shared boiling pot?",
+        "options": [
+          {
+            "zh": "防止食材滾燙濺出",
+            "en": "To prevent boiling broth from splashing"
+          },
+          {
+            "zh": "分格計價並與陌生人共鍋",
+            "en": "To share a pot with strangers and pay per grid"
+          },
+          {
+            "zh": "讓麻辣與清湯完全隔開",
+            "en": "To separate spicy broth from clear soup"
+          },
+          {
+            "zh": "加速鍋底煮沸的時間",
+            "en": "To make the hot pot boil faster"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "當時船夫與搬運工收入微薄，分格能讓不認識的人同坐一桌、各自選格算錢。",
+        "hint_en": "Poor dockworkers shared one large pot, using the grid to claim their own space and pay only for what they ate."
+      },
+      "culture_card": {
+        "zh": "重慶火鍋起源於朝天門等碼頭的攤販。工人買便宜的牛內臟在麻辣湯頭中燙煮，為了讓互不相識的人能共用一鍋並各自算帳，攤主便用木格將鐵鍋分為九格，發展出獨特的九宮格文化。",
+        "en": "Chongqing hot pot was created by street vendors at river docks. To allow unacquainted porters to share one boiling pot cheaply, wooden dividers were added to create nine separate spaces for individual accounting."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶",
+        "en": "Chongqing"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "熱門景點洪崖洞以夜景著稱，其建築風格傳承了巴渝地區因應山地陡峭地形而建的傳統民居。這種依山而建、懸空支撐的建築形式稱作什麼？",
+        "q_en": "The iconic Hongyadong complex reflects traditional Bayu architecture adapted to steep mountain slopes. What is this wooden, elevated building style called?",
+        "options": [
+          {
+            "zh": "四合院",
+            "en": "Siheyuan"
+          },
+          {
+            "zh": "吊腳樓",
+            "en": "Diaojialou (Stilt House)"
+          },
+          {
+            "zh": "土樓",
+            "en": "Tulou"
+          },
+          {
+            "zh": "窯洞",
+            "en": "Yaodong"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這種建築利用木柱支撐於懸崖邊或斜坡上，順應山勢拓展生活空間。",
+        "hint_en": "This architectural style uses wooden stilts along cliffs or steep hillsides to expand living space."
+      },
+      "culture_card": {
+        "zh": "吊腳樓是巴渝傳統山地建築的代表，主要建於江邊與山坡陡峭處。通過木柱支撐出懸空平台，既節省平地資源又能防潮防獸，洪崖洞即是以現代鋼構重現此傳統風格。",
+        "en": "Diaojialou (stilt houses) are iconic traditional dwellings in the mountainous Bayu region. Built on steep slopes along rivers using wooden supports, they inspired the design of modern Hongyadong."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶",
+        "en": "Chongqing"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "名列世界文化遺產的大足石刻以寶頂山與北山最為著名。南宋時期主導開鑿寶頂山摩崖造像、將儒釋道三教融為一體的傳奇高僧是哪一位？",
+        "q_en": "The UNESCO World Heritage Dazu Rock Carvings integrate Buddhism, Taoism, and Confucianism. Which Song Dynasty monk led the creation of the Baodingshan cliff carvings?",
+        "options": [
+          {
+            "zh": "玄奘大師",
+            "en": "Monk Xuanzang"
+          },
+          {
+            "zh": "趙智鳳",
+            "en": "Monk Zhao Zhifeng"
+          },
+          {
+            "zh": "鑒真和尚",
+            "en": "Monk Jianzhen"
+          },
+          {
+            "zh": "虛雲老和尚",
+            "en": "Monk Xuyun"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "他花費了七十餘年歲月主持寶頂山石刻的總體規劃與施工。",
+        "hint_en": "He spent over 70 years planning and directing the artistic masterpiece at Mount Baoding."
+      },
+      "culture_card": {
+        "zh": "南宋高僧趙智鳳於公元1179年至1249年間主持開鑿寶頂山石刻。大足石刻以圖解式的世俗化造像聞名，完美融合了佛教倫理與中國儒家孝道思想，是晚期石窟藝術的頂點。",
+        "en": "Monk Zhao Zhifeng spent 70 years (1179–1249) directing the carving of Baodingshan at Dazu. The cliff sculptures are famous for translating Buddhist, Taoist, and Confucian teachings into vivid, storytelling stone art."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶",
+        "en": "Chongqing"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "先秦時期，重慶地區曾是古代某個重要諸侯國的都城所在地，該國以勇猛善戰的民風著稱，後來被秦國所滅。這個奠定重慶簡稱的古國是什麼？",
+        "q_en": "During the Pre-Qin period, Chongqing served as the capital of an ancient state famous for its fierce warriors. Which state gave Chongqing its modern one-character abbreviation?",
+        "options": [
+          {
+            "zh": "巴國",
+            "en": "Ba State"
+          },
+          {
+            "zh": "蜀國",
+            "en": "Shu State"
+          },
+          {
+            "zh": "楚國",
+            "en": "Chu State"
+          },
+          {
+            "zh": "滇國",
+            "en": "Dian State"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "重慶至今仍被稱為「〇渝」，與四川的「蜀」相對應。",
+        "hint_en": "Chongqing is often paired with Sichuan as 'Ba-Shu' region."
+      },
+      "culture_card": {
+        "zh": "周代至戰國時期，重慶為巴國國都（江州）。巴人以尚武勇猛、歌舞剛勁著稱。公元前316年秦國滅巴蜀，設巴郡。如今重慶的文化與地域簡稱仍深具「巴文化」印記。",
+        "en": "From the Zhou Dynasty to the Warring States period, Chongqing was the capital of the Ba State. Known for brave warriors, the Ba State was conquered by Qin in 316 BC, leaving a lasting legacy in 'Ba-Yu' culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶",
+        "en": "Chongqing"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶長江邊的「湖廣會館」見證了明清時期中國歷史上規模宏大的移民運動。這場徹底重塑重慶人口結構、方言與飲食習慣的歷史事件稱作什麼？",
+        "q_en": "The Huguang Guild Hall on the Yangtze riverbank stands as a monument to a massive migration wave during the Ming and Qing Dynasties. What was this historic event called?",
+        "options": [
+          {
+            "zh": "走西口",
+            "en": "Zou Xi Kou"
+          },
+          {
+            "zh": "闖關東",
+            "en": "Chuang Guan Dong"
+          },
+          {
+            "zh": "湖廣填四川",
+            "en": "Huguang Fills Sichuan"
+          },
+          {
+            "zh": "下南洋",
+            "en": "Xia Nan Yang"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "因戰亂導致人口銳減，清廷招募湖廣（今湖南、湖北等地）居民遷移至川渝地區。",
+        "hint_en": "The Qing government encouraged people from Hunan and Hubei (Huguang) to repopulate Sichuan and Chongqing."
+      },
+      "culture_card": {
+        "zh": "明末清初因戰亂四川與重慶人口銳減，康熙年間實施「湖廣填四川」政策，上百萬移民自湖南、湖北、廣東等地遷入。重慶湖廣會館即為移民鄉親聚會與商貿交流的重要歷史建築群。",
+        "en": "Following wars in the late Ming Dynasty, the Qing government enacted the 'Huguang Fills Sichuan' policy, prompting millions from Hunan, Hubei, and Guangdong to migrate to Chongqing and Sichuan, profoundly shaping local culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶",
+        "en": "Chongqing"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在中國抗日戰爭期間（1937年—1945年），重慶曾扮演極其關鍵的政治與軍事角色，當時國民政府將重慶定為具有什麼特別地位的城市？",
+        "q_en": "During the Second Sino-Japanese War (1937–1945), Chongqing played a pivotal role as China's wartime headquarters. What was its official designation?",
+        "options": [
+          {
+            "zh": "陪都（戰時首都）",
+            "en": "Wartime Capital (Peidu)"
+          },
+          {
+            "zh": "租界",
+            "en": "Foreign Concession"
+          },
+          {
+            "zh": "直轄市",
+            "en": "Direct-Administered Municipality"
+          },
+          {
+            "zh": "自由港",
+            "en": "Free Port"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "中央政府在首都南京陷落前將政府機構西遷至重慶，稱其為副首都或戰時首都。",
+        "hint_en": "The Chinese government relocated its headquarters to Chongqing, establishing it as the auxiliary/wartime capital."
+      },
+      "culture_card": {
+        "zh": "1937年抗日戰爭爆發，國民政府遷都重慶，將其定為「陪都」。重慶作為反法西斯盟軍的東亞指揮中心之一，經歷了長達數年的重慶大轟炸，展現出極強韌的城市精神。",
+        "en": "In 1937, the Chinese government designated Chongqing as its 'Peidu' (Wartime Capital). Chongqing became an allied command seat in Asia and endured years of heavy aerial bombings during WWII."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶",
+        "en": "Chongqing"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶軌道交通 2 號線李子壩站「單軌穿樓」的奇觀聞名世界。關於這個特殊建築構造，下列哪一項冷知識敘述是完全正確的？",
+        "q_en": "Liziba Station on Chongqing Rail Transit Line 2 is world-famous for its monorail train passing through a building. Which statement about its design is true?",
+        "options": [
+          {
+            "zh": "車站是樓房建好後硬打洞穿過",
+            "en": "The hole was drilled after the residential building was completed"
+          },
+          {
+            "zh": "樓房與軌道車站同時設計同步建造",
+            "en": "The station and residential building were designed and built together"
+          },
+          {
+            "zh": "單軌行駛震動常導致居民無法入住",
+            "en": "Monorail vibrations rendered the upper floors uninhabitable"
+          },
+          {
+            "zh": "原本是鐵路後來改建為輕軌",
+            "en": "It was originally a heavy railway converted into a monorail"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這並不是後來的改建工程，而是城市規劃者與建築師合作開發的「樓企共建」作品。",
+        "hint_en": "It wasn't a retrofit; engineers co-designed the residential apartments and the station simultaneously."
+      },
+      "culture_card": {
+        "zh": "李子壩站於1998年規劃、2004年建成，採用「樓宅共建」模式。1至5樓為商鋪，6至8樓為輕軌車站，9至19樓為住宅。車站支柱與大樓結構完全獨立分離，減少震動傳導，是山城空間利用的極致範例。",
+        "en": "Built together between 1998 and 2004, Liziba Station integrates 6th-8th floors as transit platforms within a 19-story residential building. Structural columns for the monorail are separate from the apartments to minimize vibration."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶",
+        "en": "Chongqing"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶被譽為「中國霧都」，一年中平均霧天高達上百天。造成這種獨特多霧氣候的主要地理原因除了雙江交匯外，還包含哪項地形特徵？",
+        "q_en": "Known as China's 'Fog Capital', Chongqing experiences over 100 foggy days annually. Besides river confluence, what geographical feature contributes most to this climate?",
+        "options": [
+          {
+            "zh": "四面環山的盆地與丘陵地形",
+            "en": "Basin and hilly terrain surrounded by mountains"
+          },
+          {
+            "zh": "平坦開闊的沿海平原",
+            "en": "Flat coastal plains"
+          },
+          {
+            "zh": "高海拔的青藏高原邊緣",
+            "en": "High-altitude Tibetan plateau edge"
+          },
+          {
+            "zh": "廣袤無垠的熱帶雨林",
+            "en": "Vast tropical rainforests"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "長江與嘉陵江交匯處的水氣不易散去，是因為周圍被高山與丘陵包圍。",
+        "hint_en": "Moisture from the rivers gets trapped because the region is surrounded by hills and mountains."
+      },
+      "culture_card": {
+        "zh": "重慶位於四川盆地東部，長江與嘉陵江在此交匯，水氣極為充足。加上四面環山、風速極小，濕氣極易凝結成霧且不易擴散，年均霧日達100至150天，因而獲得「霧都」稱號。",
+        "en": "Located at the confluence of the Yangtze and Jialing Rivers and surrounded by mountains in the Sichuan Basin, Chongqing traps high humidity with low wind speeds, resulting in 100–150 foggy days per year."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶",
+        "en": "Chongqing"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶有一種歷史悠久的本土古老犬種，舊稱「川東獵犬」，以竹籤尾、蒜瓣腳與面部皺紋為特徵，古代常用於護衛與打獵。這種犬種通稱什麼？",
+        "q_en": "Chongqing is home to an ancient indigenous dog breed historically used for hunting and guarding, known for its tail shape and wrinkled face. What is it commonly called?",
+        "options": [
+          {
+            "zh": "重慶犬（鄰水犬）",
+            "en": "Chongqing Dog"
+          },
+          {
+            "zh": "松獅犬",
+            "en": "Chow Chow"
+          },
+          {
+            "zh": "藏獒",
+            "en": "Tibetan Mastiff"
+          },
+          {
+            "zh": "藏梗",
+            "en": "Tibetan Terrier"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該犬種直接以重慶這座城市命名，西漢時期的墓葬陶俑中便可見其身影。",
+        "hint_en": "This breed bears the city's name and dates back to pottery relics from the Western Han Dynasty."
+      },
+      "culture_card": {
+        "zh": "重慶犬（又稱川東獵犬）是中國本土極為古老的稀有犬種，起源於川東與重慶山區。漢代墓葬出土的陶犬俑即呈現其特徵。牠們性格忠誠敏捷，具有標誌性的「竹籤尾」與薄頭皮皺紋。",
+        "en": "The Chongqing Dog (Chuandong Hound) is an ancient native Chinese breed from eastern Sichuan and Chongqing. Depicted in Han Dynasty pottery artifacts, it is famous for its loyalty, bamboo-stick tail, and distinctive wrinkled forehead."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "朝天門",
+        "en": "Chaotianmen"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "南宋光宗趙惇先封恭王再即帝位，自詡「雙重喜慶」而將恭州升格為府。請選出這座城市因而獲得的現名為何？",
+        "q_en": "Emperor Guangzong of Song was crowned King of Gong and then Emperor, naming the city after 'Double Celebration.' What is its modern name?",
+        "options": [
+          {
+            "zh": "成都",
+            "en": "Chengdu"
+          },
+          {
+            "zh": "重慶",
+            "en": "Chongqing"
+          },
+          {
+            "zh": "長沙",
+            "en": "Changsha"
+          },
+          {
+            "zh": "貴陽",
+            "en": "Guiyang"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "「雙重喜慶」即為此城名字的由來。",
+        "hint_en": "The city's name literally translates to 'Double Celebration.'"
+      },
+      "culture_card": {
+        "zh": "1189年，宋光宗趙惇將恭州升為重慶府，取「雙重喜慶」之意，「重慶」之名由此沿用至今。",
+        "en": "In 1189, Emperor Guangzong promoted Gongzhou to Chongqing Mansion, meaning 'Double Celebration', establishing the city's modern name."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "解放碑",
+        "en": "Jiefangbei"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶麻辣火鍋最早起源於清末民初，請問最初發源自哪一個人群在江邊碼頭廉價美味的飲食習慣？",
+        "q_en": "Chongqing spicy hotpot originated in the late Qing Dynasty. Which group's cheap dining habits at river docks created it?",
+        "options": [
+          {
+            "zh": "宮廷御廚",
+            "en": "Imperial chefs"
+          },
+          {
+            "zh": "纖夫與碼頭工人",
+            "en": "Trackers and dockworkers"
+          },
+          {
+            "zh": "外國商人",
+            "en": "Foreign merchants"
+          },
+          {
+            "zh": "文人墨客",
+            "en": "Scholars"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "當時江邊工人物資匱乏，常以便宜的動物內臟配重油重辣烹煮。",
+        "hint_en": "River dockworkers boiled cheap animal offal with tallow and heavy spices to ward off damp cold."
+      },
+      "culture_card": {
+        "zh": "重慶火鍋源於川江碼頭的纖夫與苦力勞工，他們將平價牛內臟放入加了花椒與辣椒的麻辣鍋中燙食以禦寒祛濕。",
+        "en": "Chongqing hotpot originated among boat trackers and dock laborers who boiled inexpensive offal in spicy tallow broth for warmth."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "山城步道",
+        "en": "Mountain City Trail"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "由於重慶地形崎嶇，歷史上衍生出一種肩挑竹槓、穿梭街巷幫人搬運貨物的特殊職業，請問該職業稱為？",
+        "q_en": "Due to Chongqing's hilly terrain, a unique occupation emerged using bamboo poles to transport goods through alleys. What is it called?",
+        "options": [
+          {
+            "zh": "棒棒軍",
+            "en": "Bangbang Army"
+          },
+          {
+            "zh": "馬幫",
+            "en": "Horse Caravans"
+          },
+          {
+            "zh": "轎伕",
+            "en": "Sedan Chair Bearers"
+          },
+          {
+            "zh": "駱駝隊",
+            "en": "Camel Teams"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該名稱來自他們隨身攜帶的一根青竹槓（棒棒）。",
+        "hint_en": "The name originates from the heavy bamboo poles ('bangbang') they carry daily."
+      },
+      "culture_card": {
+        "zh": "「棒棒軍」是山城重慶獨特的流動勞力群體，憑藉一根竹棒與兩條繩索穿梭於梯坎之間，承載了幾代山城人的歷史記憶。",
+        "en": "The 'Bangbang Army' refers to freelance porters in Chongqing who use bamboo poles to haul heavy loads across the city's steep steps."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "洪崖洞",
+        "en": "Hongyadong"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "洪崖洞建築群展現了古代巴渝傳統的民居智慧，順應崖壁地勢依山而建。請問這種傳統建築樣式被稱作什麼？",
+        "q_en": "Hongyadong demonstrates traditional Ba-Yu architectural wisdom built along cliff slopes. What is this architectural style called?",
+        "options": [
+          {
+            "zh": "吊腳樓",
+            "en": "Stilt House (Diaojiaolou)"
+          },
+          {
+            "zh": "四合院",
+            "en": "Siheyuan"
+          },
+          {
+            "zh": "土樓",
+            "en": "Tulou"
+          },
+          {
+            "zh": "窯洞",
+            "en": "Yaodong"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種建築主要靠木柱支撐斜坡或懸崖邊。",
+        "hint_en": "This style relies on vertical wooden stilts supporting structures on steep riverbank cliffs."
+      },
+      "culture_card": {
+        "zh": "吊腳樓是巴渝地區的傳統民居，能有效適應山地陡峭地形，防潮防獸且節省平地空間。",
+        "en": "Diaojiaolou (Stilt Houses) are traditional dwellings in the Ba-Yu region, designed to master steep terrain while providing ventilation."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大足石刻",
+        "en": "Dazu Rock Carvings"
+      },
+      "area": {
+        "zh": "大足區",
+        "en": "Dazu District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "世界文化遺產「大足石刻」中的寶頂山石刻，是由南宋哪位高僧花了70餘年精心設計與主持開鑿的？",
+        "q_en": "Which Southern Song Dynasty monk spent over 70 years designing and supervising the Baoding Mountain Rock Carvings in Dazu?",
+        "options": [
+          {
+            "zh": "趙智鳳",
+            "en": "Zhao Zhifeng"
+          },
+          {
+            "zh": "玄奘",
+            "en": "Xuanzang"
+          },
+          {
+            "zh": "鑑真",
+            "en": "Jianzhen"
+          },
+          {
+            "zh": "虛雲",
+            "en": "Xuyun"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該高僧自號「六祖重興傳密印法師」。",
+        "hint_en": "He dedicated his lifetime to creating a complete Tantric Buddhist ritual site at Baoding Mountain."
+      },
+      "culture_card": {
+        "zh": "趙智鳳於南宋時期主持建造寶頂山石刻，融合佛、道、儒三教思想，締造了密宗石窟藝術的頂峰。",
+        "en": "Monk Zhao Zhifeng spent his life creating the Baoding Mountain carvings during the Southern Song, seamlessly blending Buddhist, Taoist, and Confucian themes."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "湖廣會館",
+        "en": "Huguang Guild Hall"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "清初政府為恢復戰亂後的四川人口，推動了大規模移民政策。重慶湖廣會館即為該歷史事件的見證，請問該事件稱為？",
+        "q_en": "In the early Qing Dynasty, a massive migration policy rebuilt Sichuan's population. Huguang Guild Hall bears witness to which event?",
+        "options": [
+          {
+            "zh": "湖廣填四川",
+            "en": "Huguang Fills Sichuan"
+          },
+          {
+            "zh": "衣冠南渡",
+            "en": "Southern Migration"
+          },
+          {
+            "zh": "走西口",
+            "en": "Zou Xi Kou"
+          },
+          {
+            "zh": "闖關東",
+            "en": "Chuang Guan Dong"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該政策將湖南、湖北、廣東等地移民大量遷入四川與重慶。",
+        "hint_en": "Millions migrated from provinces like Hunan, Hubei, and Guangdong into Sichuan and Chongqing."
+      },
+      "culture_card": {
+        "zh": "「湖廣填四川」是明末清初重大的移民運動，湖廣會館便是移民建立的同鄉聯誼與祭祀場所，塑了現代重慶包容多元的文化。",
+        "en": "'Huguang Fills Sichuan' was a historic Qing Dynasty migration movement. The guild hall served as a community hub for immigrant clans."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "抗戰勝利紀功碑",
+        "en": "Anti-Japanese War Victory Monument"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "二戰期間，重慶作為中華民國的戰時首都，享有非常特殊的政治地位。當時重慶被尊稱為哪一個稱號？",
+        "q_en": "During World War II, Chongqing served as the wartime capital of China. What official title was given to Chongqing?",
+        "options": [
+          {
+            "zh": "陪都",
+            "en": "Peidu (Wartime Capital)"
+          },
+          {
+            "zh": "東都",
+            "en": "Dongdu"
+          },
+          {
+            "zh": "夏都",
+            "en": "Xiadu"
+          },
+          {
+            "zh": "輔都",
+            "en": "Fudu"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "意為輔佐中央政府的戰時副首都。",
+        "hint_en": "The term literally means secondary or auxiliary capital during war time."
+      },
+      "culture_card": {
+        "zh": "1937年至1945年間，重慶作為「陪都」，成為中國抗戰的指揮中心與遠東反法西斯盟軍的重要戰略樞紐。",
+        "en": "From 1937 to 1945, Chongqing served as 'Peidu' (Wartime Capital), acting as the Far East command hub for Allied anti-fascist resistance."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "李子壩單軌站",
+        "en": "Liziba Station"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名的「列車穿樓」李子壩站，展現了重慶立體交通與建築的融合。請問輕軌列車穿過的是哪一棟建築的內部？",
+        "q_en": "The famous Liziba station features a monorail passing through a building. Which type of structure does it pass through?",
+        "options": [
+          {
+            "zh": "居民住宅樓",
+            "en": "Residential apartment building"
+          },
+          {
+            "zh": "大型百貨商場",
+            "en": "Shopping mall"
+          },
+          {
+            "zh": "政府辦公大樓",
+            "en": "Government office building"
+          },
+          {
+            "zh": "歷史博物館",
+            "en": "History museum"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該建築6至8層為輕軌軌道與車站，其餘樓層住著一般民眾。",
+        "hint_en": "Floors 6 to 8 contain the transit station, while the other floors are private apartment flats."
+      },
+      "culture_card": {
+        "zh": "李子壩站於1998年與19層居民樓同步設計建構，體現了重慶地形陡峭下「因地制宜、共生共建」的空間立體利用方式。",
+        "en": "Designed simultaneously with a 19-story apartment complex in 1998, Liziba Station shows ingenious 3D urban space utilization."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶中國三峽博物館",
+        "en": "Three Gorges Museum"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "先秦時期重慶地區為古巴國之地。根據歷史記載與考古發現，古巴人具有勇猛尚武的性格，並特別崇拜哪種動物？",
+        "q_en": "In ancient times, Chongqing was the heartland of the Ba State. Historical records show the Ba people revered which animal as a totem?",
+        "options": [
+          {
+            "zh": "白虎",
+            "en": "White Tiger"
+          },
+          {
+            "zh": "青龍",
+            "en": "Azure Dragon"
+          },
+          {
+            "zh": "朱雀",
+            "en": "Vermilion Bird"
+          },
+          {
+            "zh": "玄武",
+            "en": "Black Tortoise"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳說古巴族首領廩君死後化為該猛獸。",
+        "hint_en": "Legend states that Linjun, the legendary leader of the Ba people, transformed into this creature after death."
+      },
+      "culture_card": {
+        "zh": "古巴人以白虎為圖騰信仰，史載「巴氏以虎為姓，虎死化為石」，象徵勇敢與尚武精神，是巴渝文化的標誌。",
+        "en": "The ancient Ba people worshipped the White Tiger as their tribal totem, symbolizing martial courage and bravery."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "磁器口古鎮",
+        "en": "Ciqikou Ancient Town"
+      },
+      "area": {
+        "zh": "沙坪壩區",
+        "en": "Shapingba District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "磁器口古鎮原名「龍隱鎮」，傳說是因為哪一位明代皇帝在靖難之變逃亡途中曾隱居於此而得名？",
+        "q_en": "Ciqikou was originally named 'Longyin Town'. Legend says which Ming Emperor hid here after losing the throne?",
+        "options": [
+          {
+            "zh": "建文帝 朱允炆",
+            "en": "Emperor Jianwen (Zhu Yunwen)"
+          },
+          {
+            "zh": "永樂帝 朱棣",
+            "en": "Emperor Yongle (Zhu Di)"
+          },
+          {
+            "zh": "崇禎帝 朱由檢",
+            "en": "Emperor Chongzhen (Zhu Youjian)"
+          },
+          {
+            "zh": "洪武帝 朱元璋",
+            "en": "Emperor Hongwu (Zhu Yuanzhang)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是朱元璋的孫子，在皇位被叔父奪取後隱姓埋名。",
+        "hint_en": "He was the grandson of Zhu Yuanzhang who disappeared after being overthrown by his uncle."
+      },
+      "culture_card": {
+        "zh": "傳說明建文帝朱允炆在「靖難之變」後避難流落至此隱居，故舊稱龍隱鎮，清代因陶瓷貿易發達更名為磁器口。",
+        "en": "Legend tells that Emperor Jianwen hid in Ciqikou after losing his throne, giving it the original name Longyin (Hidden Dragon) Town."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶市中心",
+        "en": "Downtown Chongqing"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "南宋淳熙十六年，宋光宗趙惇先封恭王，同年即帝位，取「雙重喜慶」之意將恭州升格為重慶府。請問「重慶」這個地名最早誕生於哪一個朝代？",
+        "q_en": "In 1189, Emperor Guangzong of Song was crowned Prince of Gong and ascended the throne in the same year, naming the city Chongqing for 'double celebration.' In which dynasty was the name 'Chongqing' officially created?",
+        "options": [
+          {
+            "zh": "唐朝",
+            "en": "Tang Dynasty"
+          },
+          {
+            "zh": "南宋",
+            "en": "Southern Song Dynasty"
+          },
+          {
+            "zh": "元朝",
+            "en": "Yuan Dynasty"
+          },
+          {
+            "zh": "明朝",
+            "en": "Ming Dynasty"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "與宋光宗趙惇登基的年份（1189年）有關。",
+        "hint_en": "It is related to the year Emperor Guangzong of Song ascended the throne (1189)."
+      },
+      "culture_card": {
+        "zh": "重慶古稱江州、巴郡、恭州。公元1189年，宋光宗趙惇先封恭王，後即帝位，自喜「雙重喜慶」，遂升恭州為重慶府，「重慶」之名由此始沿用至今。",
+        "en": "Chongqing was historically known as Jiangzhou, Bajun, and Gongzhou. In 1189, Zhao Dun was made Prince of Gong and became Emperor in the same year. He renamed Gongzhou to Chongqing Mansion to celebrate his 'double celebration' (Shuangzhong Xiqing)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "朝天門",
+        "en": "Chaotianmen"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶麻辣火鍋名揚天下，其最早的飲食起源與長江、嘉陵江交匯處的哪一群基層勞動者密切相關？他們當時用牛內臟與花椒、辣椒煮食以驅寒去濕。",
+        "q_en": "Chongqing hotpot originated along the Yangtze and Jialing rivers. Which working-class group created this dish using beef offal, chili, and Sichuan pepper to fight off damp cold?",
+        "options": [
+          {
+            "zh": "鹽井工人",
+            "en": "Salt well miners"
+          },
+          {
+            "zh": "碼頭纖夫與船工",
+            "en": "Dock trackers and boatmen"
+          },
+          {
+            "zh": "採茶農夫",
+            "en": "Tea farmers"
+          },
+          {
+            "zh": "城牆木匠",
+            "en": "City wall carpenters"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這群人在長江邊拉船、搬運貨物，需要廉價且能祛濕禦寒的高熱量食物。",
+        "hint_en": "These workers pulled boats and loaded cargo along the river, needing cheap, warming food."
+      },
+      "culture_card": {
+        "zh": "重慶火鍋發源於清末民初的朝天門等長江碼頭。當時的纖夫與船工將屠宰場廢棄的牛內臟洗淨，切塊放入平底鐵鍋中，加上花椒、辣椒與牛油熬煮，既省錢又增強體力、驅散江邊濕寒。",
+        "en": "Chongqing hotpot originated in late Qing dynasty river docks like Chaotianmen. Boat trackers cooked cheap discarded beef offal with chili, Sichuan pepper, and beef tallow in flat iron pots to ward off cold and dampness."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "洪崖洞",
+        "en": "Hongyadong"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "洪崖洞景區依山沿崖而建，夜景璀璨迷人。這種利用木柱支撐於懸崖斜坡上的建築樣式，屬於巴渝傳統建築中的哪一種特色構造？",
+        "q_en": "Hongyadong is built along steep cliffs and features unique wooden structure supported by stilts. What is this traditional Bayu architectural style called?",
+        "options": [
+          {
+            "zh": "四合院",
+            "en": "Siheyuan"
+          },
+          {
+            "zh": "吊腳樓",
+            "en": "Diaojiaolou (Stilt Houses)"
+          },
+          {
+            "zh": "窯洞",
+            "en": "Yaodong (Cave Houses)"
+          },
+          {
+            "zh": "客家土樓",
+            "en": "Hakka Tulou"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這種建築下方以木柱支撐，適應重慶多山地與陡崖的地形。",
+        "hint_en": "This building style uses wooden stilts underneath to adapt to Chongqing's hilly, steep terrain."
+      },
+      "culture_card": {
+        "zh": "吊腳樓是巴渝傳統民居的精華，因重慶山多平地少，古人沿江崖邊立木柱支撐房屋，兼具通風防潮與適應地形的優勢。現代洪崖洞正是以傳統吊腳樓為造型重塑的景觀建築群。",
+        "en": "Diaojiaolou (Stilt Houses) are traditional Bayu dwellings. Due to scarce flat land, people erected wooden stilts on cliffs along rivers to construct houses that are well-ventilated, moisture-proof, and space-efficient."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "磁器口古鎮",
+        "en": "Ciqikou Ancient Town"
+      },
+      "area": {
+        "zh": "沙坪壩區",
+        "en": "Shapingba District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "千年古鎮磁器口在明代曾被稱為「龍隱鎮」，相傳是因為哪一位在靖難之變中失蹤的明代皇帝曾隱居於鎮上的寶輪寺而得名？",
+        "q_en": "Ciqikou Ancient Town was formerly known as Longyin Town. According to legend, which vanished Ming Dynasty emperor hid here at Baolun Temple after losing the throne?",
+        "options": [
+          {
+            "zh": "明太祖 朱元璋",
+            "en": "Emperor Hongwu (Zhu Yuanzhang)"
+          },
+          {
+            "zh": "明惠宗 朱允炆",
+            "en": "Emperor Jianwen (Zhu Yunwen)"
+          },
+          {
+            "zh": "明成祖 朱棣",
+            "en": "Emperor Yongle (Zhu Di)"
+          },
+          {
+            "zh": "明神宗 朱翊鈞",
+            "en": "Emperor Wanli (Zhu Yijun)"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "他是明朝第二位皇帝，在叔父朱棣發起靖難之役後不知所終。",
+        "hint_en": "He was the second emperor of the Ming Dynasty, who vanished after his uncle Zhu Di took Nanjing."
+      },
+      "culture_card": {
+        "zh": "磁器口古鎮原名白崖場，民間傳說明建文帝朱允炆在靖難之變被推翻後削髮為僧，曾隱居鎮上的寶輪寺，故該鎮改稱「龍隱鎮」。直到清代因青花瓷業發達才改名「磁器口」。",
+        "en": "Ciqikou was originally Baiyachang. Legend says Emperor Jianwen (Zhu Yunwen) escaped after being overthrown by his uncle and lived as a monk at Baolun Temple, earning the town the name 'Longyin' (Hidden Dragon)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶湖廣會館",
+        "en": "Chongqing Huguang Guild Hall"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶東水門的湖廣會館建築群保存完好，記錄了清代初年因戰亂導致四川人口驟減而實施的大規模移民運動。這場歷史著名的移民潮稱作什麼？",
+        "q_en": "The Chongqing Huguang Guild Hall represents a massive Qing dynasty migration movement to repopulate the region after war. What was this historic migration called?",
+        "options": [
+          {
+            "zh": "衣冠南渡",
+            "en": "Yiguan Nandu"
+          },
+          {
+            "zh": "走西口",
+            "en": "Zou Xikou"
+          },
+          {
+            "zh": "闖關東",
+            "en": "Chuang Guandong"
+          },
+          {
+            "zh": "湖廣填四川",
+            "en": "Huguang Fills Sichuan"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "指清初將湖廣（今湖南、湖北等地）居民大規模遷入四川與重慶地區。",
+        "hint_en": "Refers to moving populations from Huguang (Hunan/Hubei) into Sichuan and Chongqing."
+      },
+      "culture_card": {
+        "zh": "明末清初四川戰亂頻繁、人口急劇減少。清康熙年間中央政府實施「湖廣填四川」移民政策，吸引湖廣、廣東、福建等地數百萬人入川。同鄉建立的會館即為移民聚會與商貿場所。",
+        "en": "After heavy war losses in the late Ming and early Qing, Kangxi Emperor ordered the 'Huguang Fills Sichuan' movement. Millions migrated from Huguang, Guangdong, and Fujian, establishing regional guild halls across Chongqing."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大足石刻",
+        "en": "Dazu Rock Carvings"
+      },
+      "area": {
+        "zh": "大足區",
+        "en": "Dazu District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大足石刻是世界文化遺產，其中寶頂山石刻主要由南宋高僧趙智鳳主持開鑿歷時數十年而成。大足石刻在宗教信仰融會上的最大特色是什麼？",
+        "q_en": "The Dazu Rock Carvings, built under monk Zhao Zhifeng in the Southern Song dynasty, are world-renowned. What is the key cultural and religious feature of these carvings?",
+        "options": [
+          {
+            "zh": "純粹為藏傳佛教密宗",
+            "en": "Exclusively Tibetan Tantric Buddhism"
+          },
+          {
+            "zh": "融合儒釋道三教合一",
+            "en": "Integration of Confucianism, Buddhism, and Taoism"
+          },
+          {
+            "zh": "僅宣揚印度婆羅門教",
+            "en": "Dedicated solely to Indian Brahmanism"
+          },
+          {
+            "zh": "專為道教符籙派所建",
+            "en": "Built exclusively for Taoist Talismanic Sects"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "展現了中國本土哲學與外來宗教的和睦共處與世俗化融合。",
+        "hint_en": "Exhibits a harmonious blend of indigenous Chinese philosophy and imported religious teachings."
+      },
+      "culture_card": {
+        "zh": "大足石刻始於初唐、盛於兩宋，是中國石窟藝術最後一座豐碑。其最大亮點是打破單一宗教局限，將佛教、道教與儒家倫理思想（如孝道）有機融為一體，具有極高的世俗化與生活化特質。",
+        "en": "Dazu Rock Carvings represent the pinnacle of late Chinese cave art. Unlike earlier grottoes, Dazu uniquely integrates Buddhism, Taoism, and Confucianism, translating abstract dogmas into vivid secular stories."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "重慶抗戰遺址博物館",
+        "en": "Chongqing Anti-Japanese War Museum"
+      },
+      "area": {
+        "zh": "南岸區",
+        "en": "Nanan District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在第二次世界大戰期間，重慶因其險要的地形與策略位置，曾作為中華民國的「陪都」。請問重慶是在哪一年獲國民政府正式升格為陪都？",
+        "q_en": "During WWII, Chongqing served as the provisional wartime capital (Peidu) of China due to its strategic geography. In which year was Chongqing officially designated as Peidu?",
+        "options": [
+          {
+            "zh": "1931年",
+            "en": "1931"
+          },
+          {
+            "zh": "1937年",
+            "en": "1937"
+          },
+          {
+            "zh": "1940年",
+            "en": "1940"
+          },
+          {
+            "zh": "1945年",
+            "en": "1945"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "雖然1937年已開始遷都重慶，但官方頒布明令頒定「陪都」稱號是在1940年9月。",
+        "hint_en": "Although government bodies moved in 1937, the official mandate declaring it 'Peidu' was issued in Sept 1940."
+      },
+      "culture_card": {
+        "zh": "抗日戰爭爆發後，國民政府於1937年宣布遷都重慶，並於1940年9月6日正式頒令定重慶為「陪都」。作為戰時指揮中心，重慶頂住了長達數年的大轟炸，成為世界反法西斯戰爭遠東戰場的重要樞紐。",
+        "en": "Following the outbreak of WWII in Asia, the Nationalist Government moved to Chongqing in 1937 and officially designated it as the auxiliary capital (Peidu) on Sept 6, 1940, serving as the Far East WWII command hub."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "涪陵816地下核工程",
+        "en": "816 Underground Nuclear Plant"
+      },
+      "area": {
+        "zh": "涪陵區",
+        "en": "Fuling District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於涪陵的「816地下核工程」擁有世界最大的解密人工洞體。這座解密的冷戰時期巨型地下核工廠，誕生於中國歷史上的哪一項國防建設戰略？",
+        "q_en": "The 816 Underground Nuclear Project in Fuling is the world's largest man-made cave. Under which major Chinese defense initiative during the Cold War was it constructed?",
+        "options": [
+          {
+            "zh": "三線建設",
+            "en": "Third Front Construction"
+          },
+          {
+            "zh": "洋務運動",
+            "en": "Self-Strengthening Movement"
+          },
+          {
+            "zh": "大躍進運動",
+            "en": "Great Leap Forward"
+          },
+          {
+            "zh": "拓荒墾殖工程",
+            "en": "Land Reclamation Project"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是20世紀60年代起中國在內陸中西部地區開展的大規模國防工業建設。",
+        "hint_en": "A massive mid-1960s industrial and military development program in inland southwestern China."
+      },
+      "culture_card": {
+        "zh": "816工程開鑿於20世紀60年代冷戰背景下的「三線建設」時期，數萬名建設者深山鑿洞17年，建造出世界上最大的人工地下洞體。該工程於1984年停建，後解密轉為冷戰工業遺址旅遊區。",
+        "en": "Constructed in the 1960s under the 'Third Front Construction' strategy during the Cold War, tens of thousands of workers excavated mountains for 17 years to build this subterranean nuclear enterprise, now open to visitors."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "巴渝文化博物館",
+        "en": "Bayu Culture Museum"
+      },
+      "area": {
+        "zh": "渝北區",
+        "en": "Yubei District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "重慶古稱「巴」，在商周時期的古巴國擁有獨特的青銅文化與軍事傳統。根據歷史記載與考古發掘，古巴人最為崇拜並作為民族圖騰的野生動物是什麼？",
+        "q_en": "Chongqing was historically known as 'Ba'. The ancient Ba State had a unique bronze culture. According to historical records and archaeology, which animal was worshipped as their totem?",
+        "options": [
+          {
+            "zh": "白虎",
+            "en": "White Tiger"
+          },
+          {
+            "zh": "大熊貓",
+            "en": "Giant Panda"
+          },
+          {
+            "zh": "巨蟒",
+            "en": "Giant Python"
+          },
+          {
+            "zh": "金絲猴",
+            "en": "Golden Snub-nosed Monkey"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "《後漢書·南蠻西南夷列傳》記載：「巴氏先祖…死，魂魄化為此物」。",
+        "hint_en": "Historical texts record that the soul of the ancient ancestor of the Ba people transformed into this fierce feline."
+      },
+      "culture_card": {
+        "zh": "古巴人以勇猛善戰著稱，崇拜「白虎」。據《後漢書》記載，巴人始祖廩君死後魂魄化為白虎，因此古巴國的青銅器（如虎鈕錞于）常刻有虎形圖騰，成為巴文化的重要符號。",
+        "en": "Ancient Ba people were warrior tribes who worshipped the White Tiger. Legend holds that the soul of Linjun, founder of the Ba clan, turned into a white tiger, making the tiger emblem prominent on ancient Ba bronzes."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "cho_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "李子壩輕軌站",
+        "en": "Liziba Monorail Station"
+      },
+      "area": {
+        "zh": "渝中區",
+        "en": "Yuzhong District"
+      },
+      "scene_img": "assets/chongqing/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "李子壩單軌列車「穿樓而過」的奇觀聞名全球。這種將軌道交通與民居大樓同步設計建成的獨特景觀，主要反映了重慶哪一種顯著的地理環境特徵？",
+        "q_en": "The Liziba monorail train passing through a residential building is world-famous. This integrated design primarily reflects which geographical characteristic of Chongqing?",
+        "options": [
+          {
+            "zh": "平原遼闊多沼澤",
+            "en": "Vast marshy plains"
+          },
+          {
+            "zh": "山城立體地形與空間高密度",
+            "en": "Mountainous 3D terrain and dense space density"
+          },
+          {
+            "zh": "海拔四千公尺的高原",
+            "en": "High plateau above 4,000 meters"
+          },
+          {
+            "zh": "喀斯特溶洞地底世界",
+            "en": "Karst cave underground system"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "重慶被譽為「山城」與「魔幻8D城市」，高低落差極大。",
+        "hint_en": "Chongqing is known as the 'Mountain City' and '8D Magic City' with extreme vertical elevation variations."
+      },
+      "culture_card": {
+        "zh": "重慶山多地少，高低落差顯著。李子壩站於1998年規劃時，跨軌單軌與住宅大樓選擇「商宅軌道共建」模式同步設計建設，創下了8D魔幻山城立體空間利用的建築典範。",
+        "en": "Due to Chongqing's hilly 3D terrain, Liziba Station was co-designed and co-built simultaneously with a 19-story residential complex in 1998, showcasing clever 3D urban space utilization."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

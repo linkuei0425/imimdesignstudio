@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "tok_hc002",
+    "tok_hc049",
+    "tok_hc009",
+    "tok_hc028",
+    "tok_hc042",
+    "tok_hc007",
+    "tok_hc015",
+    "tok_hc033",
+    "tok_hc008",
+    "tok_hc041",
+    "tok_hc044",
+    "tok_hc005",
+    "tok_hc020",
+    "tok_hc031",
+    "tok_hc030",
     "tok_166",
     "tok_187",
     "tok_243",
@@ -96,22 +111,7 @@
     "tok_251",
     "tok_133",
     "tok_354",
-    "tok_362",
-    "tok_184",
-    "tok_049",
-    "tok_436",
-    "tok_241",
-    "tok_154",
-    "tok_323",
-    "tok_277",
-    "tok_180",
-    "tok_200",
-    "tok_442",
-    "tok_226",
-    "tok_021",
-    "tok_034",
-    "tok_013",
-    "tok_121"
+    "tok_362"
   ],
   "spots": [
     {
@@ -30905,6 +30905,3056 @@
         "tip_zh": "份量與飽足感較足｜建議先抓好食量再加點配菜或主食（可點：一圓）",
         "tip_en": "Filling local meal · Works well as a main lunch or dinner stop in the area (Focus: noodles & broth)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "tok_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "淺草寺",
+        "en": "Senso-ji Temple"
+      },
+      "area": {
+        "zh": "台東區",
+        "en": "Taito Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "淺草寺的地標「雷門」掛著巨大的紅燈籠，這座著名的燈籠是由哪一位日本企業家捐贈修復的？",
+        "q_en": "The giant red lantern at Senso-ji's Kaminarimon Gate was donated and restored by which famous Japanese entrepreneur?",
+        "options": [
+          {
+            "zh": "松下幸之助",
+            "en": "Konosuke Matsushita"
+          },
+          {
+            "zh": "盛田昭夫",
+            "en": "Akio Morita"
+          },
+          {
+            "zh": "本田宗一郎",
+            "en": "Soichiro Honda"
+          },
+          {
+            "zh": "豐田喜一郎",
+            "en": "Kiichiro Toyota"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是松下電器（Panasonic）的創辦人。",
+        "hint_en": "He was the founder of Panasonic."
+      },
+      "culture_card": {
+        "zh": "1960年松下幸之助因祈求膝疾痊癒而向淺草寺獻納重修雷門與大燈籠，至今燈籠底座仍刻有松下電器字樣。",
+        "en": "In 1960, Konosuke Matsushita donated the restored Kaminarimon Gate and lantern after praying for recovery from knee illness."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東京鐵塔",
+        "en": "Tokyo Tower"
+      },
+      "area": {
+        "zh": "港區",
+        "en": "Minato Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1958年完工的東京鐵塔，建造時為了節省鋼材，塔頂部分的金屬使用了哪種特殊的回收廢鐵？",
+        "q_en": "Completed in 1958, what special recycled metal was used for the top portion of Tokyo Tower to save steel?",
+        "options": [
+          {
+            "zh": "美軍退役戰車",
+            "en": "Decommissioned US tanks"
+          },
+          {
+            "zh": "舊鐵道軌道",
+            "en": "Old railway tracks"
+          },
+          {
+            "zh": "報廢沉沒軍艦",
+            "en": "Scrapped warships"
+          },
+          {
+            "zh": "廢棄建築鋼筋",
+            "en": "Demolished building steel"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這些廢鐵來自韓戰期間的美軍裝備。",
+        "hint_en": "This metal came from US military equipment used during the Korean War."
+      },
+      "culture_card": {
+        "zh": "東京鐵塔特別展望台以上的金屬材料，部分來自韓戰期間美軍退役的廢棄戰車，具有歷史時代意義。",
+        "en": "Steel from decommissioned US military tanks used in the Korean War was melted down to build the top portion of Tokyo Tower."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "明治神宮",
+        "en": "Meiji Shrine"
+      },
+      "area": {
+        "zh": "澀谷區",
+        "en": "Shibuya Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明治神宮擁有佔地廣大的森林，這片看似原始的森林在百年前建造時其實有何獨特的林業設計理念？",
+        "q_en": "What unique design concept was used a century ago when planting the vast forest surrounding Meiji Shrine?",
+        "options": [
+          {
+            "zh": "能自我演替百年的天然林",
+            "en": "A 100-year self-sustaining forest"
+          },
+          {
+            "zh": "全數植栽櫻花作為景觀",
+            "en": "Planted entirely with cherry blossoms"
+          },
+          {
+            "zh": "專植松樹以示皇室尊貴",
+            "en": "Planted only with pine trees"
+          },
+          {
+            "zh": "每隔十年全數重新造林",
+            "en": "Replanted completely every ten years"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "設計團隊預測了植物生長週期，使其無需人工干預即可自然演替。",
+        "hint_en": "Designers predicted tree growth cycles so the forest would sustain itself naturally without human intervention."
+      },
+      "culture_card": {
+        "zh": "1920年建立時，學者精心挑選各地的樹種，設計出歷經百年自然演替成永恆常綠闊葉林的「人工原生林」。",
+        "en": "Planted in 1920, the artificial forest was mathematically designed to naturally evolve into a self-sustaining evergreen forest over 100 years."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "歌舞伎町",
+        "en": "Kabukicho"
+      },
+      "area": {
+        "zh": "新宿區",
+        "en": "Shinjuku Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新宿著名的繁華街「歌舞伎町」以此命名，但實際上這座街區在歷史上曾有何特殊的建築發展由來？",
+        "q_en": "Shinjuku's famous district is named Kabukicho, but what actually happened historically regarding its name?",
+        "options": [
+          {
+            "zh": "預計興建劇院但從未建成",
+            "en": "A theatre was planned but never built"
+          },
+          {
+            "zh": "曾是日本最大歌舞伎劇場",
+            "en": "It housed Japan's largest Kabuki theatre"
+          },
+          {
+            "zh": "禁止傳統歌舞伎表演演出",
+            "en": "Kabuki performances were banned here"
+          },
+          {
+            "zh": "由知名歌舞伎演員興建",
+            "en": "It was built by a famous Kabuki actor"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "戰後重構計畫曾想以此招攬旅客，但因資金短缺而中途取消。",
+        "hint_en": "A reconstruction plan after WWII aimed to attract tourists, but funding ran out before construction."
+      },
+      "culture_card": {
+        "zh": "二戰後政府原計畫在此打造歌舞伎劇場吸引遊客並命名為歌舞伎町，後因資金不足計畫終止，但地名沿用至今。",
+        "en": "Named after a planned Kabuki theater during post-WWII reconstruction, the theater was never built due to budget limits, but the name stuck."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "築地場外市場",
+        "en": "Tsukiji Outer Market"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "現今全球流行的「握壽司（江戸前壽司）」最早在19世紀的江戶時代，是以何種餐飲形式出現的？",
+        "q_en": "In 19th-century Edo (Tokyo), how was the famous 'Nigiri Sushi' originally served and sold to customers?",
+        "options": [
+          {
+            "zh": "街頭攤販的快餐小吃",
+            "en": "Street vendor fast food"
+          },
+          {
+            "zh": "貴族專屬的高級宴會料理",
+            "en": "Exclusive high-end aristocratic banquets"
+          },
+          {
+            "zh": "神社祭典獻給神明的供品",
+            "en": "Shrine offerings for gods"
+          },
+          {
+            "zh": "保存魚肉用的發酵食品",
+            "en": "Fermented preserved fish"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時的人們隨買隨吃，類似現代的速食。",
+        "hint_en": "People bought it on the go, similar to modern fast food."
+      },
+      "culture_card": {
+        "zh": "江戶時代的握壽司是立食攤販賣給忙碌民眾的平民速食，當時的醋飯尺寸甚至比現代大上兩倍。",
+        "en": "Edo-style Nigiri Sushi originated as quick street food sold at stalls for busy laborers, with portions twice as large as today's."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "神田明神",
+        "en": "Kanda Myojin Shrine"
+      },
+      "area": {
+        "zh": "千代田區",
+        "en": "Chiyoda Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "鄰近秋葉原的神田明神歷史悠久，近年因應周邊產業發展，推出哪種全日本獨樹一格的特色御守？",
+        "q_en": "Located near Akihabara, what unique type of modern amulet does the historical Kanda Myojin Shrine famously issue?",
+        "options": [
+          {
+            "zh": "IT資訊安全防護御守",
+            "en": "IT Information Security Amulet"
+          },
+          {
+            "zh": "電競遊戲必勝御守",
+            "en": "Esports Gaming Victory Amulet"
+          },
+          {
+            "zh": "漫畫創作熱銷御守",
+            "en": "Manga Creator Bestseller Amulet"
+          },
+          {
+            "zh": "防範網路霸凌御守",
+            "en": "Cyberbullying Prevention Amulet"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個御守專為保護伺服器與電腦不當機、防範病毒而設計。",
+        "hint_en": "This amulet is specifically designed to protect servers and computers from crashes and viruses."
+      },
+      "culture_card": {
+        "zh": "位於秋葉原附近的神田明神因應科技企業需求，推出了印有基板圖樣的「IT情報安全守」，祈求電腦不當機與資料安全。",
+        "en": "Situated near Akihabara, Kanda Myojin sells circuit-board-shaped 'IT Security Amulets' to protect electronic devices from viruses and crashes."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "月島文字燒街",
+        "en": "Tsukishima Monja Street"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東京平民美食「文字燒（Monjayaki）」名稱中的「文字」二字，最初的歷史由來是什麼？",
+        "q_en": "What is the historical origin of the word 'Monja' (letters) in Tokyo's famous local dish 'Monjayaki'?",
+        "options": [
+          {
+            "zh": "小孩在鐵板上用麵糊寫字學習",
+            "en": "Children wrote words with batter to learn"
+          },
+          {
+            "zh": "店家在麵餅上刻印文人詩詞",
+            "en": "Shops stamped literary poems on batter"
+          },
+          {
+            "zh": "烤熟後麵餅會呈現字體紋路",
+            "en": "Cooked batter naturally formed words"
+          },
+          {
+            "zh": "源自古法煎餅店的招牌文字",
+            "en": "Named after traditional shop signboards"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "物資匱乏時，雜貨店兼當教室，讓孩童邊吃邊學習寫字。",
+        "hint_en": "During times of paper shortage, shopkeepers used liquid batter to teach kids writing on hot plates."
+      },
+      "culture_card": {
+        "zh": "昭和初期物資匱乏，駄菓子屋（零食店）利用稀麵糊在鐵板上畫出文字教小朋友寫字兼當零食，衍生出「文字燒」。",
+        "en": "During post-war shortages, candy shops taught children how to write letters using runny batter on hot griddles, creating 'Monjayaki'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "兩國國技館",
+        "en": "Ryogoku Kokugikan"
+      },
+      "area": {
+        "zh": "墨田區",
+        "en": "Sumida Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在日本傳統相撲比賽開場前，力士會向土俵（比賽場地）灑鹽，這個動作在神道教文化中代表什麼涵義？",
+        "q_en": "Before a traditional sumo match, wrestlers throw salt onto the ring (dohyo). What does this ritual signify in Shinto culture?",
+        "options": [
+          {
+            "zh": "淨化場地與祈求不受傷",
+            "en": "Purifying the ring and praying for safety"
+          },
+          {
+            "zh": "向對手表示敬意與謝意",
+            "en": "Showing respect to the opponent"
+          },
+          {
+            "zh": "增加腳底踩踏的摩擦力",
+            "en": "Increasing traction underfoot"
+          },
+          {
+            "zh": "慶祝比賽即將順利開始",
+            "en": "Celebrating the start of the match"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "相撲源自神道教儀式，鹽在神道教中具有辟邪功能。",
+        "hint_en": "Sumo originated from Shinto rituals, where salt is used for purification."
+      },
+      "culture_card": {
+        "zh": "相撲原本是獻給神明的神事儀式。力士撒鹽具有淨化土俵驅除邪氣、並向神明祈求自身競技安全的作用。",
+        "en": "Derived from Shinto rituals, throwing salt purifies the sacred dohyo ring to drive away evil spirits and protect wrestlers from injury."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "皇居外苑",
+        "en": "Imperial Palace Outer Garden"
+      },
+      "area": {
+        "zh": "千代田區",
+        "en": "Chiyoda Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "江戶城（今皇居）的護城河石牆上有許多刻有奇特圖案與符號的石塊，這些石刻標記在歷史上的用途為何？",
+        "q_en": "Many stones on the moat walls of Edo Castle (Imperial Palace) bear carved symbols. What was the historical purpose of these markings?",
+        "options": [
+          {
+            "zh": "標記負責建造的各路大名",
+            "en": "Identifying responsible feudal lords (Daimyo)"
+          },
+          {
+            "zh": "防止石塊遭小偷盜採帶走",
+            "en": "Preventing stone theft during construction"
+          },
+          {
+            "zh": "記錄建造時的工程日期時間",
+            "en": "Recording construction dates and times"
+          },
+          {
+            "zh": "風水師設計的鎮宅辟邪陣法",
+            "en": "Feng shui symbols to ward off evil"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "德川家康命令各地大名（領主）協助築城，這些是各家族的家紋或標記。",
+        "hint_en": "Tokugawa Ieyasu ordered various Daimyo to supply stones, and they marked their family crests to claim credit."
+      },
+      "culture_card": {
+        "zh": "江戶城建造時由德川幕府強令各地大名供奉石材（天下普請），大名會在自己運來的石頭刻上家徽或記號以防混淆並表功勞。",
+        "en": "During the construction of Edo Castle, feudal lords (Daimyo) were forced to supply stones, carving their family crests on them to prove their contribution."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澀谷站前忠犬八公像",
+        "en": "Shibuya Hachiko Statue"
+      },
+      "area": {
+        "zh": "澀谷區",
+        "en": "Shibuya Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澀谷的地標「忠犬八公像」，這隻著名的秋田犬八公在歷史上是在何時獲得大眾關注與報導的？",
+        "q_en": "Shibuya's iconic 'Hachiko Statue' commemorates a loyal Akita dog. When did Hachiko's story first become widely famous across Japan?",
+        "options": [
+          {
+            "zh": "在主人去世後的生前即成名",
+            "en": "During his lifetime after his master died"
+          },
+          {
+            "zh": "在八公過世多年後才被挖掘",
+            "en": "Many years after Hachiko's death"
+          },
+          {
+            "zh": "雕像設立並揭幕當天突發名",
+            "en": "On the day the statue was unveiled"
+          },
+          {
+            "zh": "被改編成電影上映後才知名",
+            "en": "Only after a movie was released"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1932年報紙報導了他長年在車站等候已故主人的故事，使他還活著時就成為全國明星。",
+        "hint_en": "A 1932 newspaper article made him a national celebrity while he was still alive and waiting at the station."
+      },
+      "culture_card": {
+        "zh": "1932年《朝日新聞》報導八公每天在澀谷站等待過世7年的主人，故事感動全國，雕像甚至在八公仍在世時（1934年）就已立起。",
+        "en": "In 1932, a newspaper published Hachiko's story of waiting 7 years for his deceased owner. The statue was unveiled in 1934 while Hachiko was still alive."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "淺草寺",
+        "en": "Senso-ji Temple"
+      },
+      "area": {
+        "zh": "淺草",
+        "en": "Asakusa"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "淺草寺是東京都內最古老的寺廟。根據傳說，這座寺廟起初是因為兩位漁夫兄弟在墨田區打撈到了哪一位神祇的聖像而建立的？",
+        "q_en": "Senso-ji is Tokyo's oldest temple. According to legend, it was established after two fisherman brothers netted a statue of which deity from the Sumida River?",
+        "options": [
+          {
+            "zh": "觀世音菩薩",
+            "en": "Kannon Bodhisattva"
+          },
+          {
+            "zh": "不動明王",
+            "en": "Fudo Myoo"
+          },
+          {
+            "zh": "藥師佛",
+            "en": "Bhaisajyaguru"
+          },
+          {
+            "zh": "阿彌陀佛",
+            "en": "Amitabha Buddha"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這尊聖像象徵著慈悲與救贖，民間常稱為觀音大士。",
+        "hint_en": "This deity symbolizes mercy and compassion, often referred to as the Goddess of Mercy."
+      },
+      "culture_card": {
+        "zh": "西元 628 年，檜前濱成與竹成兄弟在宮戶川（今墨田川）捕魚時撈獲金銅觀音像，當地鄉長集會後決定出家供奉，此即淺草寺之起源。",
+        "en": "In 628 AD, brothers Hinokuma Hamanari and Takenari hauled a golden Kannon statue from the Sumida River, leading to the founding of Senso-ji."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "明治神宮",
+        "en": "Meiji Jingu"
+      },
+      "area": {
+        "zh": "原宿",
+        "en": "Harajuku"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明治神宮擁有一片龐大的綠意森林，這片看似原始的森林其實是一項壯舉。請問這座森林的由來為何？",
+        "q_en": "Meiji Jingu features a vast surrounding forest. What is the true historical origin of this seemingly ancient primeval woodland?",
+        "options": [
+          {
+            "zh": "百年人工造林",
+            "en": "Centennial man-made forest"
+          },
+          {
+            "zh": "天然原生林",
+            "en": "Primeval virgin forest"
+          },
+          {
+            "zh": "江戶大名庭園",
+            "en": "Edo feudal lord garden"
+          },
+          {
+            "zh": "皇室狩獵場",
+            "en": "Imperial hunting ground"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "建宮時從日本全國及海外捐贈了超過十萬株樹木精心規劃而成。",
+        "hint_en": "Over 100,000 trees donated from across Japan and overseas were planted according to a 100-year plan."
+      },
+      "culture_card": {
+        "zh": "明治神宮創建於 1920 年，林學家林彌一郎等人設計了「百年永續計畫」，將原本的荒地打造為完全不需要人工撫育的自然人工林。",
+        "en": "Created in 1920, foresters designed a 100-year sustainability plan, transforming barren land into a self-sustaining artificial forest."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "歌舞伎町",
+        "en": "Kabukicho"
+      },
+      "area": {
+        "zh": "新宿",
+        "en": "Shinjuku"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東京著名的紅燈區「歌舞伎町」以此命名，但實際上當地卻沒有任何一座歌舞伎劇場。請問當初命名該地的真實原因為何？",
+        "q_en": "Tokyo's nightlife district Kabukicho is named after kabuki, yet has no kabuki theater. What was the original reason for this naming?",
+        "options": [
+          {
+            "zh": "計畫興建劇院但未成",
+            "en": "Planned theater never built"
+          },
+          {
+            "zh": "曾經舉辦歌舞大賽",
+            "en": "Hosted famous kabuki contest"
+          },
+          {
+            "zh": "歌舞伎演員故居集結",
+            "en": "Former kabuki actor residence"
+          },
+          {
+            "zh": "為了紀念歌舞伎宗師",
+            "en": "Honoring a kabuki master"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "二戰後重建計畫曾預計建設「菊座」劇院，最後因資金不足而作罷。",
+        "hint_en": "Post-war reconstruction planned to build the 'Kiku-za' kabuki theater, but financial constraints halted the project."
+      },
+      "culture_card": {
+        "zh": "二戰後此區進行振興復興，原計畫建設歌舞伎劇場並打造藝能街，因而取名「歌舞伎町」，後來雖劇院未興建，但名稱保留至今。",
+        "en": "During post-WWII reconstruction, plans to build a kabuki theater gave the district its name, which remained even after the plan was canceled."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東京鐵塔",
+        "en": "Tokyo Tower"
+      },
+      "area": {
+        "zh": "港區",
+        "en": "Minato"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東京鐵塔於 1958 年竣工，其頂端部分建材利用了特殊的廢鐵重熔再造。請問這些鋼鐵原料來自於哪裡的廢棄裝備？",
+        "q_en": "Completed in 1958, the top section of Tokyo Tower was built using recycled steel scrap. Where did this metal originally come from?",
+        "options": [
+          {
+            "zh": "韓戰的美軍美軍戰車",
+            "en": "US tanks from Korean War"
+          },
+          {
+            "zh": "二戰的日本軍艦",
+            "en": "WWII Japanese warships"
+          },
+          {
+            "zh": "舊新幹線鐵軌",
+            "en": "Retired Shinkansen rails"
+          },
+          {
+            "zh": "舊東京都電車軌道",
+            "en": "Defunct Tokyo tram tracks"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這些鋼鐵來自 1950 年代初期鄰近地區一場國際戰爭損壞的重型武器。",
+        "hint_en": "The steel came from damaged heavy military armor used in an Asian war during the early 1950s."
+      },
+      "culture_card": {
+        "zh": "東京鐵塔特別瞭望台以上的鋼鐵材料，約有 90 噸是回收韓戰中美軍美軍廢棄的 M4 薛曼戰車，因該批高品質美製鋼材質地十分堅固。",
+        "en": "Around 90 tons of steel used in Tokyo Tower's upper deck came from scrap US M4 Sherman tanks damaged during the Korean War."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "江戶前壽司",
+        "en": "Edomae Sushi"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "現今全球流行的「握壽司」（Edomae Sushi）起源於江戶時代的東京。當時這種飲食型態在街頭是以何種形式普及開來的？",
+        "q_en": "Modern Nigiri sushi originated in Edo-period Tokyo. In what format did this culinary icon first gain widespread popularity on local streets?",
+        "options": [
+          {
+            "zh": "立吞街頭屋台快餐",
+            "en": "Standing street-stall fast food"
+          },
+          {
+            "zh": "高級料亭專屬珍饈",
+            "en": "High-end ryokan delicacy"
+          },
+          {
+            "zh": "神社祭典獻祭神品",
+            "en": "Shinto festival offerings"
+          },
+          {
+            "zh": "武士階級的兵糧丸",
+            "en": "Samurai battle rations"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "江戶時代的居民生活節奏快，這種壽司就像現代的便當或速食一樣隨買隨吃。",
+        "hint_en": "Edo locals lived fast-paced lives, enjoying sushi as quick, convenient street food."
+      },
+      "culture_card": {
+        "zh": "19 世紀初，華屋與兵衛推廣握壽司，在街頭攤販（屋台）販售，將東京灣鮮魚醃漬後放在醋飯上，成為江戶勞動階級的速食首選。",
+        "en": "In the early 19th century, Hanaya Yohei popularized Nigiri sushi as affordable, quick street-stall food served to Edo's working class."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "兩國國技館",
+        "en": "Ryogoku Kokugikan"
+      },
+      "area": {
+        "zh": "墨田區",
+        "en": "Sumida"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在東京兩國國技館觀賞相撲比賽時，力士在上場前都會向土俵撒鹽。請問這個源自神道的儀式象徵著什麼歷史意義？",
+        "q_en": "During sumo matches at Ryogoku Kokugikan, wrestlers throw salt onto the ring before fighting. What Shinto meaning does this ritual hold?",
+        "options": [
+          {
+            "zh": "淨化土俵與驅邪神",
+            "en": "Purifying ring & expelling evil"
+          },
+          {
+            "zh": "向對手表達最高敬意",
+            "en": "Showing respect to opponent"
+          },
+          {
+            "zh": "祈求當年度農作物豐收",
+            "en": "Praying for bountiful harvest"
+          },
+          {
+            "zh": "增加腳底摩擦避免滑倒",
+            "en": "Increasing foot traction"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在神道信仰中，鹽具有清淨神聖場所與驅逐穢氣的作用。",
+        "hint_en": "In Shinto tradition, salt acts as a cleansing agent to purify sacred ground and ward off evil."
+      },
+      "culture_card": {
+        "zh": "相撲起源於向神明獻藝的神道儀式。撒鹽（清めの塩）意在淨化競技場地「土俵」、保佑力士不受傷，並祈求神明保佑比賽公正。",
+        "en": "Sumo evolved from Shinto rituals. Throwing salt purifies the ring (dohyo), wards off injury, and ensures a fair, sacred contest."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "神田明神",
+        "en": "Kanda Myojin"
+      },
+      "area": {
+        "zh": "千代田區",
+        "en": "Chiyoda"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東京三大祭之一的「神田祭」歷史悠久，在江戶時代享有極高特權。請問當時神田祭的神輿隊伍獲准進入哪裡繞境？",
+        "q_en": "Kanda Matsuri, one of Tokyo's top three festivals, enjoyed high prestige in the Edo period. Where was its procession granted permission to enter?",
+        "options": [
+          {
+            "zh": "江戶城內讓將軍觀覽",
+            "en": "Inside Edo Castle for Shogun"
+          },
+          {
+            "zh": "淺草寺主殿內部繞境",
+            "en": "Inside Senso-ji main hall"
+          },
+          {
+            "zh": "吉原遊廓進行祈福",
+            "en": "Yoshiwara pleasure district"
+          },
+          {
+            "zh": "上野寬永寺皇家御苑",
+            "en": "Kanei-ji Royal Garden"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這項特權使其獲得了「天下祭」的美名，能讓最高軍事統治者親自觀看。",
+        "hint_en": "This privilege earned it the title 'Tenka Matsuri' (Tenka Festival), watched by the top military ruler."
+      },
+      "culture_card": {
+        "zh": "神田祭與山王祭是江戶時代唯二允許神輿進入江戶城內、讓德川將軍與大奧正室親自觀賞的祭典，因此被尊稱為「天下祭」。",
+        "en": "Kanda Matsuri was one of only two festivals granted access to Edo Castle for the Shogun's personal viewing, earning the title 'Tenka Matsuri'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新宿御苑",
+        "en": "Shinjuku Gyoen"
+      },
+      "area": {
+        "zh": "新宿",
+        "en": "Shinjuku"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新宿御苑是東京著名的賞櫻名所，這座美麗公園在明治時代曾被政府規劃為何種用途的官營設施？",
+        "q_en": "Shinjuku Gyoen is a famous cherry blossom park in Tokyo. What official purpose did this site serve during the Meiji era?",
+        "options": [
+          {
+            "zh": "農業試驗場與植物園",
+            "en": "Agricultural station & garden"
+          },
+          {
+            "zh": "陸軍軍事訓練演習場",
+            "en": "Imperial Army training ground"
+          },
+          {
+            "zh": "外國使節專屬招待所",
+            "en": "Foreign diplomat guesthouse"
+          },
+          {
+            "zh": "皇室專用馬術練習場",
+            "en": "Royal equestrian arena"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時日本正積極引進西方農作物與園藝技術，該地肩負現代化農業研究任務。",
+        "hint_en": "Japan was introducing Western agricultural techniques, making this site a modernized farming research center."
+      },
+      "culture_card": {
+        "zh": "明治時代新宿御苑原為「內藤新宿試驗場」，引進西式果樹、蔬菜及溫室栽培技術，對日本近代農業與園藝發展影響深遠。",
+        "en": "In the Meiji era, Shinjuku Gyoen served as an experimental station pioneering Western fruit, vegetable, and greenhouse cultivation in Japan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "月島文字燒街",
+        "en": "Tsukishima Monja Street"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東京下町代表美食「文字燒」（Monjayaki）據傳源自物資匱乏的年代。請問當初小朋友是用粉漿在鐵板上做什麼而得名？",
+        "q_en": "Tokyo's traditional dish 'Monjayaki' originated in times of food scarcity. What did kids do with batter on hot irons that gave the dish its name?",
+        "options": [
+          {
+            "zh": "寫字繪畫兼當點心",
+            "en": "Writing letters as snacks"
+          },
+          {
+            "zh": "做造型玩具互相撿拾",
+            "en": "Making toy shapes to collect"
+          },
+          {
+            "zh": "壓印印章作為遊戲",
+            "en": "Stamping patterns for games"
+          },
+          {
+            "zh": "模仿將軍家紋標記",
+            "en": "Copying Shogun crests"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「Monja」一詞源自日文「Moji-yaki」（文字燒）的音變。",
+        "hint_en": "The name 'Monja' evolved phonetically from the Japanese phrase 'Moji-yaki' (letter baking)."
+      },
+      "culture_card": {
+        "zh": "明治末期至大正時代，物資缺乏，駄菓子店（零食店）的小孩拿稀釋的麵粉漿在鐵板上寫字（文字燒き）邊寫邊學字，熟了之後直接當零食吃。",
+        "en": "During times of scarcity, children at candy shops drew letters with runny flour batter on iron grills to practice writing before eating it."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "皇居二重橋",
+        "en": "Imperial Palace Nijubashi Bridge"
+      },
+      "area": {
+        "zh": "千代田區",
+        "en": "Chiyoda"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東京皇居外苑著名的「二重橋」是熱門地標。請問「二重橋」這個名稱在江戶時代的真實歷史由來為何？",
+        "q_en": "Nijubashi Bridge at the Tokyo Imperial Palace is an iconic site. What was the origin of its name ('Double Bridge') in the Edo era?",
+        "options": [
+          {
+            "zh": "木橋下方另加木架支撐",
+            "en": "Wooden base structure layered"
+          },
+          {
+            "zh": "由兩座完全一樣的橋組成",
+            "en": "Twin identical side-by-side bridges"
+          },
+          {
+            "zh": "上下分為兩層供通行",
+            "en": "Two-tiered bridge structure"
+          },
+          {
+            "zh": "皇室與將軍各走一橋",
+            "en": "Separate bridges for Emperor/Shogun"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時因為護城河太深，單層木橋結構無法承受重量，因此在下方加疊了木造橋樁底座。",
+        "hint_en": "Because the moat was deep, a secondary wooden support frame was built underneath the bridge structure."
+      },
+      "culture_card": {
+        "zh": "江戶時代興建該木橋時，因護城河極深，為了加固而先搭建了一層木頭框架底座，再於其上疊加橋面，呈現「兩層木架」結構，故稱二重橋。",
+        "en": "In the Edo period, the deep moat required a wooden support frame beneath the main bridge deck, creating a two-layered structure named Nijubashi."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "歌舞伎町",
+        "en": "Kabukicho"
+      },
+      "area": {
+        "zh": "新宿區",
+        "en": "Shinjuku"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新宿著名的「歌舞伎町」以繁華夜生活聞名，但你知道這個地名的由來嗎？二戰後當地原本計畫興建什麼建築，最後雖然沒蓋成卻保留了這個區名？",
+        "q_en": "Shinjuku's Kabukicho is famous for its nightlife. After WWII, what facility was originally planned to be built here, giving the area its name despite never being constructed?",
+        "options": [
+          {
+            "zh": "歌舞伎劇場",
+            "en": "Kabuki Theater"
+          },
+          {
+            "zh": "能劇大會堂",
+            "en": "Noh Concert Hall"
+          },
+          {
+            "zh": "皇家歌劇院",
+            "en": "Royal Opera House"
+          },
+          {
+            "zh": "傳統文樂座",
+            "en": "Bunraku Theater"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與一種日本傳統四大劇種之一的表演藝術同名。",
+        "hint_en": "It shares its name with one of Japan's major traditional performing arts."
+      },
+      "culture_card": {
+        "zh": "二戰後戰後復興計畫中，當地規劃興建一座「歌舞伎劇場」以振興文化，雖然後來因資金不足喊停，但「歌舞伎町」的地名已經確定並延用至今。",
+        "en": "During post-WWII reconstruction, plans were made to build a Kabuki theater to boost local culture. Although canceled due to financial issues, the name 'Kabukicho' remained."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "明治神宮",
+        "en": "Meiji Jingu"
+      },
+      "area": {
+        "zh": "澀谷區",
+        "en": "Shibuya"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明治神宮擁有佔地廣闊的林地，看似原始森林，其實這是一座精心設計的人工林。請問當時學者設計這座森林時，最核心的目標是什麼？",
+        "q_en": "Meiji Jingu features a vast forest that looks wild, but it is actually a meticulously designed artificial forest. What was the scholars' primary design goal for this forest?",
+        "options": [
+          {
+            "zh": "百年後能演替為自我循環的自然林",
+            "en": "Creating a self-sustaining natural forest over 100 years"
+          },
+          {
+            "zh": "專門栽培世界各地的稀有樹種",
+            "en": "Cultivating rare tree species from around the world"
+          },
+          {
+            "zh": "作為皇室專屬的冬日獵場",
+            "en": "Serving as an exclusive winter hunting ground for the imperial family"
+          },
+          {
+            "zh": "全數種植昂貴的日本高級檜木",
+            "en": "Planting exclusively expensive high-grade Japanese cypress"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "學者考量了東京的氣候與樹種演替，目標是不用人工干預也能永續生存。",
+        "hint_en": "Scholars calculated tree succession so the forest could sustain itself eternally without human intervention."
+      },
+      "culture_card": {
+        "zh": "1920年建立明治神宮時，林學家由日本各地與海外收集了約12萬株樹木。他們精心推算樹種競爭，預測百年後將演變為不需人工維護的永久天然林。",
+        "en": "When Meiji Jingu was built in 1920, foresters planted around 120,000 trees donated across Japan. They meticulously calculated species succession so it would become a self-sustaining forest."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東京鐵塔",
+        "en": "Tokyo Tower"
+      },
+      "area": {
+        "zh": "港區",
+        "en": "Minato"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東京鐵塔於 1958 年完工，高達 333 公尺。建造時為了節省鋼材並確保強度，塔頂部分的鋼材居然是廢物利用，請問這些鋼材來自何處？",
+        "q_en": "Completed in 1958, Tokyo Tower stands 333 meters tall. To save high-quality steel, the steel used for the upper part of the tower was recycled from what military source?",
+        "options": [
+          {
+            "zh": "韓戰中損壞的美軍戰車",
+            "en": "Damaged US military tanks from the Korean War"
+          },
+          {
+            "zh": "二戰解體的舊日本海軍艦艇",
+            "en": "Scrapped Imperial Japanese Navy warships from WWII"
+          },
+          {
+            "zh": "美軍退役的 B-29 轟炸機機身",
+            "en": "Decommissioned US B-29 bomber airframes"
+          },
+          {
+            "zh": "舊江戶城拆除的鐵門構件",
+            "en": "Recycled iron gate components from old Edo Castle"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "來自 1950 年代初期在朝鮮半島爆發的軍事衝突裝備。",
+        "hint_en": "It came from heavy military equipment used in the Korean Peninsula conflict in the early 1950s."
+      },
+      "culture_card": {
+        "zh": "1950年代建造東京鐵塔時正好缺鐵，加上韓戰結束後有大量美軍廢棄的M4中型戰車，因其特種鋼材品質極佳，被收購熔煉後用於建造鐵塔90公尺以上的塔頂結構。",
+        "en": "During Tokyo Tower's construction, steel was scarce. Scrapped US M4 Sherman tanks from the Korean War provided high-quality steel, which was melted down and used for the tower's top spire."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "淺草寺雷門",
+        "en": "Sensoji Kaminarimon Gate"
+      },
+      "area": {
+        "zh": "台東區",
+        "en": "Taito"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "淺草寺地標「雷門」掛著重達 700 公斤的巨型紅色大燈籠。1960 年雷門在重建時，是由哪一位日本知名企業創辦人全額資助捐贈此燈籠以祈求病癒？",
+        "q_en": "Sensoji's iconic Kaminarimon Gate features a massive 700kg red lantern. When reconstructed in 1960, which famous Japanese entrepreneur donated the lantern after recovering from illness?",
+        "options": [
+          {
+            "zh": "松下幸之助 (Panasonic)",
+            "en": "Konosuke Matsushita (Panasonic)"
+          },
+          {
+            "zh": "盛田昭夫 (Sony)",
+            "en": "Akio Morita (Sony)"
+          },
+          {
+            "zh": "豐田喜一郎 (Toyota)",
+            "en": "Kiichiro Toyota (Toyota)"
+          },
+          {
+            "zh": "本田宗一郎 (Honda)",
+            "en": "Soichiro Honda (Honda)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是日本「經營之神」，創立了松下電器。",
+        "hint_en": "He is revered as the 'God of Management' in Japan and founded Panasonic."
+      },
+      "culture_card": {
+        "zh": "雷門曾因火災燒毀失修長達近百年。1960年，松下電器創辦人松下幸之助因神經痛前往淺草寺祈願後康復，為表感謝而資助重建雷門與這盞標誌性的巨型燈籠。",
+        "en": "Kaminarimon remained destroyed by fire for nearly a century. In 1960, Panasonic founder Konosuke Matsushita prayed at Sensoji for knee relief and donated the restored gate and lantern upon recovery."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "月島文字燒",
+        "en": "Tsukishima Monjayaki"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東京平民美食「文字燒」（Monjayaki）源自明治時期的月島。當時物資匱乏，這種將麵糊鋪在鐵板上煎熟的食物，名稱由來與下列哪種傳統有關？",
+        "q_en": "The local street food 'Monjayaki' originated in Tsukishima during the Meiji era. Name-wise, what practice inspired the name 'Monja' when paper and ink were scarce?",
+        "options": [
+          {
+            "zh": "孩童用稀薄麵糊在鐵板上寫字學漢字",
+            "en": "Children writing kanji characters on hot iron plates to learn"
+          },
+          {
+            "zh": "店家在鐵板上寫出特價折扣文字",
+            "en": "Merchants spelling out discounted prices on griddles"
+          },
+          {
+            "zh": "寺廟僧侶發放刻有經文的祈福麵團",
+            "en": "Blessed dough stamped with scriptures distributed by monks"
+          },
+          {
+            "zh": "書法家在創作後將賸餘墨汁混入食材",
+            "en": "Calligraphers mixing leftover ink into griddle batters"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與兒童學習語文與寫字的動作有關。",
+        "hint_en": "It is related to children practicing reading and writing."
+      },
+      "culture_card": {
+        "zh": "明治時期物資匱乏，紙張與筆墨昂貴。柑仔店便將調稀的麵糊給小朋友，讓他們在熱鐵板上邊寫「文字（Monji）」練習寫字邊煎來吃，演變成現在的「Monjayaki」。",
+        "en": "In the Meiji era, paper was scarce. Penny candy stores gave diluted batter to kids, who drew characters ('Monji') on hot iron griddles to practice writing while eating, creating 'Monjayaki'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "江戶前壽司",
+        "en": "Edomae Sushi"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "現在被視為高檔日本料理代表的「江戶前握壽司」，在 19 世紀初的江戶時代，最初的形式與飲食文化定位為何？",
+        "q_en": "Now considered high-end dining, what was the original form and cultural status of 'Edomae Nigiri Sushi' in early 19th-century Edo?",
+        "options": [
+          {
+            "zh": "路邊攤販售的平民快速速食小吃",
+            "en": "Fast food served at casual street stalls"
+          },
+          {
+            "zh": "將軍城內專屬的宮廷御膳點心",
+            "en": "Court delicacy exclusive to the Shogun's palace"
+          },
+          {
+            "zh": "神社大典獻給神明的聖潔供品",
+            "en": "Sacred offerings used in Shinto temple rituals"
+          },
+          {
+            "zh": "水手在遠航時醃製的長期儲糧",
+            "en": "Preserved rations prepared by sailors for long voyages"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時握壽司尺寸極大，就像現代路邊攤買了立即站著吃完的速食。",
+        "hint_en": "Back then, sushi pieces were large and served like modern quick street bites."
+      },
+      "culture_card": {
+        "zh": "江戶前壽司誕生於江戶時代末期，當時是立食（站著吃）的路邊攤小吃。因為江戶單身男性多、步調快，醋飯搭配醃魚能防腐又方便快速補充體力，是當時的「速食」。",
+        "en": "Edomae sushi originated in late Edo as quick street food eaten standing up. Designed for busy bachelor workers, the vinegared rice and preserved fish acted as fast food for quick energy."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澀谷忠犬小八銅像",
+        "en": "Shibuya Hachiko Statue"
+      },
+      "area": {
+        "zh": "澀谷區",
+        "en": "Shibuya"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澀谷站前的「忠犬小八」銅像是熱門會合點。歷史上的秋田犬小八在主人（東京帝大教授上野英三郎）因病驟逝後，持續在澀谷車站等候主人回家長達多久？",
+        "q_en": "The Hachiko statue outside Shibuya Station is a famous meeting spot. How long did the real Akita dog Hachiko return to Shibuya Station every day after his master's sudden death?",
+        "options": [
+          {
+            "zh": "近 10 年",
+            "en": "Nearly 10 years"
+          },
+          {
+            "zh": "約 3 年",
+            "en": "About 3 years"
+          },
+          {
+            "zh": "約 1 年",
+            "en": "About 1 year"
+          },
+          {
+            "zh": "近 20 年",
+            "en": "Nearly 20 years"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "從小八主人 1925 年去世，一直等到了 1935 年小八過世。",
+        "hint_en": "Hachiko waited from his master's death in 1925 until his own death in 1935."
+      },
+      "culture_card": {
+        "zh": "上野教授於 1925 年在大學課堂上腦溢血猝逝。忠犬小八在此後的 9 年 9 個月裡，每天傍晚都會準時前往澀谷車站等待不會歸來的主人，直到 1935 年離世。",
+        "en": "Professor Ueno died suddenly in 1925. For the next 9 years and 9 months, Hachiko faithfully returned to Shibuya Station every single afternoon awaiting his master, until his own death in 1935."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "神田明神",
+        "en": "Kanda Myojin Shrine"
+      },
+      "area": {
+        "zh": "千代田區",
+        "en": "Chiyoda"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東京三大祭之一的「神田祭」歷史悠久。在江戶時代，神田祭與山王祭擁有極特殊的特權，神輿獲準進入江戶城內讓誰親自觀賞，因而被稱為「天下祭」？",
+        "q_en": "The historic Kanda Matsuri is one of Tokyo's three major festivals. In the Edo period, it had the rare privilege of entering Edo Castle for whom to view, earning it the name 'Tenka Matsuri'?",
+        "options": [
+          {
+            "zh": "德川幕府將軍",
+            "en": "Tokugawa Shogun"
+          },
+          {
+            "zh": "日本京都天皇",
+            "en": "Emperor of Japan"
+          },
+          {
+            "zh": "外國駐日使節",
+            "en": "Foreign Ambassadors"
+          },
+          {
+            "zh": "全國各大名藩主",
+            "en": "Feudal Daimyo Lords"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "江戶城是幕府最高統治者的居城。",
+        "hint_en": "Edo Castle was the residence of the supreme ruler of the Shogunate."
+      },
+      "culture_card": {
+        "zh": "神田祭被稱為「天下祭」，因為江戶時代德川幕府將軍不僅親自觀賞，神輿與山車更獲准直接繞行進入江戶城內接受將軍檢閱，這在當時是極高的尊榮。",
+        "en": "Kanda Matsuri was called 'Tenka Matsuri' (Festival of the Realm) because portable shrines were permitted inside Edo Castle to be viewed directly by the Tokugawa Shogun himself."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "兩國國技館",
+        "en": "Ryogoku Kokugikan"
+      },
+      "area": {
+        "zh": "墨田區",
+        "en": "Sumida"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "兩國是相撲文化的大本營，大相撲力士平時主要進食「相撲火鍋」（Chanko Nabe）。相撲界在選用火鍋肉類時，傳統上特別偏好雞肉，其歷史吉祥寓意為何？",
+        "q_en": "Ryogoku is the heart of Sumo culture. Sumo wrestlers traditionally prefer chicken over pork or beef in their Chanko Nabe stew. What is the traditional symbolic reason behind this preference?",
+        "options": [
+          {
+            "zh": "雞隻雙腳著地象徵力士在土俵上不敗倒地",
+            "en": "Chickens stand on two legs, symbolizing not being knocked down"
+          },
+          {
+            "zh": "牛肉與豬肉在古代神道教中被視為禁忌",
+            "en": "Beef and pork were considered taboos in ancient Shintoism"
+          },
+          {
+            "zh": "雞肉能提供相撲力士獨有的神聖力量",
+            "en": "Chicken meat was believed to grant divine Sumo power"
+          },
+          {
+            "zh": "江戶時代法律嚴格禁止飼養四腳陸棲牲畜",
+            "en": "Four-legged animals were illegal to raise in the Edo period"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "相撲比賽中，如果手按到地面（四隻腳著地）就代表輸了。",
+        "hint_en": "In a Sumo match, touching the ground with hands (like a 4-legged animal) means defeat."
+      },
+      "culture_card": {
+        "zh": "相撲比賽中只要手觸地（形成四腳著地）即判輸。雞是雙腳站立的動物，象徵「雙手絕不著地、永不敗倒」，因此在相撲賽事期間，火鍋特別偏好使用雞肉與雞肉丸。",
+        "en": "In Sumo, touching the ground with your hands (4-legged stance) means loss. Chickens walk on two legs, symbolizing 'never touching the ground in defeat', making chicken preferred during tournaments."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "皇居二重橋",
+        "en": "Imperial Palace Nijubashi Bridge"
+      },
+      "area": {
+        "zh": "千代田區",
+        "en": "Chiyoda"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "皇居著名的「二重橋」名稱深入人心。這座橋梁在江戶時代最初被稱為「二重橋」的真實建築歷史原因是什麼？",
+        "q_en": "Tokyo Imperial Palace features the famous 'Nijubashi' (Double Bridge). What was the original architectural reason for calling it 'Double Bridge' during the Edo period?",
+        "options": [
+          {
+            "zh": "護城河過深導致木橋底部加疊了一層木製橋架",
+            "en": "An extra wooden framework was built underneath due to the deep moat"
+          },
+          {
+            "zh": "橋梁是由兩座完全相同的拱橋平行並排組成",
+            "en": "The bridge was formed by two identical parallel arch bridges"
+          },
+          {
+            "zh": "橋面上設有上下兩層通行通道",
+            "en": "The original structure contained upper and lower traffic lanes"
+          },
+          {
+            "zh": "橋身與水倒影恰好形成完美的雙重橋影",
+            "en": "The bridge reflection in the water created a double image"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "因為壕溝太深，當時的建築技術必須打兩層木頭支架才能支撐。",
+        "hint_en": "Because the moat was too deep, carpenters had to build a double-layered wooden support structure."
+      },
+      "culture_card": {
+        "zh": "二重橋原名正門下橋。江戶時代因護城河水深、壕溝溝谷較深，建造單層木橋無法支撐，因此在木橋下方先加搭一層木製基架再疊上橋面，形成雙層構造，故名「二重橋」。",
+        "en": "Nijubashi was originally a wooden bridge. Because the moat was very deep, builders had to construct a double-layered wooden framework beneath to support it, giving it the nickname 'Double Bridge'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "淺草寺",
+        "en": "Senso-ji Temple"
+      },
+      "area": {
+        "zh": "淺草",
+        "en": "Asakusa"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名的淺草寺是東京都內最古老的寺院。根據傳說，這座寺廟是在西元七世紀時，因兩位漁夫在何條河流捕魚時撈獲觀音菩薩聖像而興建？",
+        "q_en": "Senso-ji is the oldest temple in Tokyo. According to legend, it was founded in the 7th century after two fishermen hauled a statue of Kannon out of which river?",
+        "options": [
+          {
+            "zh": "隅田川",
+            "en": "Sumida River"
+          },
+          {
+            "zh": "荒川",
+            "en": "Arakawa River"
+          },
+          {
+            "zh": "多摩川",
+            "en": "Tama River"
+          },
+          {
+            "zh": "神田川",
+            "en": "Kanda River"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這條河流貫穿東京東部，每年夏天都會舉辦極為著名的花火大會。",
+        "hint_en": "This river flows through eastern Tokyo and hosts a famous annual summer fireworks festival."
+      },
+      "culture_card": {
+        "zh": "西元628年，檜前濱成與竹成兄弟於隅田川捕魚時撈得聖觀音像，此為淺草寺之起源。雷門掛著的巨大紅燈籠已成為東京最著名的歷史文化地標之一。",
+        "en": "In 628 AD, brothers Hinokuma Hamanari and Takenari hauled a statue of Kannon from the Sumida River, marking the origin of Senso-ji. Its iconic Kaminarimon red lantern is now a global symbol of Tokyo."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "皇居",
+        "en": "Imperial Palace"
+      },
+      "area": {
+        "zh": "千代田",
+        "en": "Chiyoda"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1868年明治維新期間，德川幕府統治的政治中心「江戶」正式改名為「東京」。這個新名稱在字面上的意思是指哪一個地理方位的大都市？",
+        "q_en": "In 1868 during the Meiji Restoration, 'Edo', the political seat of the Tokugawa Shogunate, was renamed 'Tokyo'. What does this name literally mean?",
+        "options": [
+          {
+            "zh": "東方的京城",
+            "en": "Eastern Capital"
+          },
+          {
+            "zh": "東方的港口",
+            "en": "Eastern Port"
+          },
+          {
+            "zh": "東方的平原",
+            "en": "Eastern Plain"
+          },
+          {
+            "zh": "東方的軍鎮",
+            "en": "Eastern Garrison"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "相對於原本位於西邊的古都京都，這個新名稱強調了其作為東部首都的地位。",
+        "hint_en": "Compared to the ancient capital Kyoto in the west, this name emphasizes its status as the capital in the east."
+      },
+      "culture_card": {
+        "zh": "明治天皇將首都從京都遷往江戶後，將江戶城改為皇居，並命名為「東京」，意為「東方的京城」，象徵日本邁入現代化的新時代。",
+        "en": "When Emperor Meiji moved the capital from Kyoto to Edo, the Edo Castle became the Imperial Palace and the city was renamed 'Tokyo' (Eastern Capital), marking Japan's modernization."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "明治神宮",
+        "en": "Meiji Shrine"
+      },
+      "area": {
+        "zh": "原宿",
+        "en": "Harajuku"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明治神宮擁有一片極為茂密的森林，然而這並非天然原始林，而是百年前由日本各地獻木百萬株所人工造林的成果。這片人工林遵循何種理念設計？",
+        "q_en": "Meiji Shrine is surrounded by a dense forest. Rather than a natural virgin forest, it was artificially planted a century ago. What design philosophy guided this forest?",
+        "options": [
+          {
+            "zh": "永續自給自足的百年林",
+            "en": "Sustainable self-sustaining forest"
+          },
+          {
+            "zh": "幾何對稱的法式庭園",
+            "en": "Symmetrical French garden"
+          },
+          {
+            "zh": "每年定時剪修的盆栽林",
+            "en": "Annually pruned bonsai forest"
+          },
+          {
+            "zh": "專供皇家獵場的針葉林",
+            "en": "Imperial hunting coniferous forest"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "林木學者在建宮時即預測了樹種演替，目標是讓森林無需人工干預即可自然更新世代。",
+        "hint_en": "Foresters predicted ecological succession to ensure the forest could rejuvenate naturally without human intervention."
+      },
+      "culture_card": {
+        "zh": "明治神宮的森林於1920年建立，由當時頂尖林學家設計，從日本各地捐贈的樹木中挑選適應品種，經過百年發展已演變成能自我循環的完整天然森林體系。",
+        "en": "Created in 1920, the Meiji Shrine forest was designed by top foresters using donated trees from across Japan, engineered to evolve into a self-sustaining natural ecosystem over 100 years."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "江戶前壽司發源地",
+        "en": "Edomae Sushi Origin"
+      },
+      "area": {
+        "zh": "日本橋",
+        "en": "Nihonbashi"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "現今享譽全球的「握壽司」（江戶前壽司）起源於十九世紀的江戶（現東京）。當時這種飲食型態在社會上最初是以何種型態普及開來？",
+        "q_en": "Nigiri-zushi (Edomae sushi) originated in 19th-century Edo (Tokyo). How was this style of food initially popularized in society?",
+        "options": [
+          {
+            "zh": "路邊攤販售的速食",
+            "en": "Fast food sold at street stalls"
+          },
+          {
+            "zh": "宮廷貴族的晚宴高級菜",
+            "en": "High-end dishes at royal banquets"
+          },
+          {
+            "zh": "寺廟僧侶的素食精進料理",
+            "en": "Vegetarian temple cuisine"
+          },
+          {
+            "zh": "歌舞伎劇院的專屬便當",
+            "en": "Exclusive bento at Kabuki theaters"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時為了方便江戶城內忙碌的工人與商人快速用餐，壽司師傅在街頭擺設攤位捏製販售。",
+        "hint_en": "To serve busy laborers and merchants quickly in Edo, sushi chefs prepared and sold it at street stalls."
+      },
+      "culture_card": {
+        "zh": "江戶前壽司最初是路邊攤（屋台）販售的平民速食。利用東京灣（江戶前）捕獲的鮮魚經醋漬或醬油醃漬後，搭配醋飯捏成大塊壽司，方便顧客立吞快速食用。",
+        "en": "Edomae sushi began as affordable street food (yatai). Seafood caught in Tokyo Bay was preserved with vinegar or soy sauce and combined with seasoned rice for quick, standing-only meals."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "兩國國技館",
+        "en": "Ryogoku Kokugikan"
+      },
+      "area": {
+        "zh": "兩國",
+        "en": "Ryogoku"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於東京兩國的國技館是相撲比賽的聖地。相撲比賽開場時，力士向土俵上撒鹽的傳統動作，在神道教文化中具有什麼主要的象徵意義？",
+        "q_en": "Ryogoku Kokugikan is the sacred home of sumo wrestling. What is the primary symbolic meaning of sumo wrestlers throwing salt onto the ring (dohyo) before a match?",
+        "options": [
+          {
+            "zh": "驅邪與淨化土俵",
+            "en": "Exorcism and purification"
+          },
+          {
+            "zh": "增加鞋底摩擦力",
+            "en": "Increasing shoe friction"
+          },
+          {
+            "zh": "祈求農作豐收",
+            "en": "Praying for bountiful harvest"
+          },
+          {
+            "zh": "向對手致上敬意",
+            "en": "Showing respect to opponent"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "日本神道教儀式中，鹽被視為能夠驅除不祥、淨化場地的神聖物品。",
+        "hint_en": "In Shinto rituals, salt is regarded as a sacred element used to ward off evil spirits and purify spaces."
+      },
+      "culture_card": {
+        "zh": "相撲源自神道教的奉納神事，土俵上方懸掛著與神社相同的吊屋頂。力士撒鹽不僅是淨化場地與祈求比賽安全，也體現了相撲作為神聖宗教儀式的歷史根源。",
+        "en": "Sumo originated from Shinto rituals. The ring features a roof styled after Shinto shrines. Throwing salt purifies the ring and prays for safety, reflecting sumo's deep religious heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "波除神社",
+        "en": "Namiyoke Shrine"
+      },
+      "area": {
+        "zh": "築地",
+        "en": "Tsukiji"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "江戶時代填海造陸築地地區時，因風浪過大工程屢屢受挫，後來建造了一座神社祈求海浪平息後才順利完工。這座著名神社的名稱為何？",
+        "q_en": "During the land reclamation of Tsukiji in the Edo period, fierce waves repeatedly ruined construction. Which shrine was built to appease the waves, allowing work to finish?",
+        "options": [
+          {
+            "zh": "波除神社",
+            "en": "Namiyoke Shrine"
+          },
+          {
+            "zh": "海神神社",
+            "en": "Watatsumi Shrine"
+          },
+          {
+            "zh": "住吉神社",
+            "en": "Sumiyoshi Shrine"
+          },
+          {
+            "zh": "水水分神社",
+            "en": "Mikumari Shrine"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "神社名稱字面上的意思即為「擋避、消除怒濤巨浪」。",
+        "hint_en": "The name of this shrine literally translates to 'protection against waves'."
+      },
+      "culture_card": {
+        "zh": "1659年江戶幕府進行築地（字面意為填築土地）填海時巨浪不斷。在海中祭祀稻荷神後大浪隨即平息，因而得名「波除神社」，至今仍守護著當地災厄消除與商業繁榮。",
+        "en": "In 1659, heavy waves disrupted Tsukiji's reclamation. After enshrining Inari Kami, the sea calmed down, earning the shrine the name 'Namiyoke' (Wave-preventing). It remains a symbol of safety."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "忠犬八公像",
+        "en": "Hachiko Statue"
+      },
+      "area": {
+        "zh": "澀谷",
+        "en": "Shibuya"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澀谷車站前象徵忠誠的「忠犬八公」銅像，背後是一段感人的真實歷史故事。請問八公是一隻什麼品種的日本在地犬種？",
+        "q_en": "The iconic Hachiko statue outside Shibuya Station commemorates a heartwarming true story. What local Japanese breed was Hachiko?",
+        "options": [
+          {
+            "zh": "秋田犬",
+            "en": "Akita Inu"
+          },
+          {
+            "zh": "柴犬",
+            "en": "Shiba Inu"
+          },
+          {
+            "zh": "甲斐犬",
+            "en": "Kai Ken"
+          },
+          {
+            "zh": "紀州犬",
+            "en": "Kishu Ken"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種犬種起源於日本東北地區的秋田縣，體型較柴犬更為巨大。",
+        "hint_en": "This breed originates from Akita Prefecture in northeastern Japan and is larger than a Shiba Inu."
+      },
+      "culture_card": {
+        "zh": "忠犬八公是一隻秋田犬，在主人上野英三郎教授過世後，仍堅持每天前往澀谷車站等待主人下班長達近十年。其忠誠精神深受喜愛，成為澀谷地標與忠貞的代名詞。",
+        "en": "Hachiko was an Akita Inu who returned to Shibuya Station daily for nearly a decade waiting for his deceased owner, Professor Ueno. His loyalty captured hearts globally, making the statue a beloved landmark."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "神田神社（神田明神）",
+        "en": "Kanda Shrine"
+      },
+      "area": {
+        "zh": "神田",
+        "en": "Kanda"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "名列「江戶三大祭」之一的神田祭，在德川幕府時期擁有極高榮譽，神輿與神轎獲准進入江戶城內讓將軍觀賞。因此該祭典又被稱為什麼？",
+        "q_en": "The Kanda Matsuri, one of Edo's Three Great Festivals, held immense honor in the Tokugawa era as its procession entered Edo Castle for the Shogun. What title did it earn?",
+        "options": [
+          {
+            "zh": "天下祭",
+            "en": "Tenka Matsuri (World Festival)"
+          },
+          {
+            "zh": "宮中祭",
+            "en": "Imperial Court Festival"
+          },
+          {
+            "zh": "武士祭",
+            "en": "Samurai Festival"
+          },
+          {
+            "zh": "將軍勝祭",
+            "en": "Shogun Victory Festival"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「天下」在古代日本常指將軍所統治的國家與世間整體。",
+        "hint_en": "'Tenka' in feudal Japan referred to the realm or nation ruled by the Shogun."
+      },
+      "culture_card": {
+        "zh": "神田祭與山王祭是唯二獲准進入江戶城內讓將軍與大奧婦女觀賞的祭典，故被稱為「天下祭」。神田明神作為江戶總鎮守，至今仍深深影響著東京的民俗信仰與動漫次文化。",
+        "en": "Kanda Matsuri and Sanno Matsuri were the only festivals allowed into Edo Castle for the Shogun's viewing, earning the name 'Tenka Matsuri'. Kanda Shrine remains a spiritual pillar of Tokyo."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "歌舞伎町",
+        "en": "Kabukicho"
+      },
+      "area": {
+        "zh": "新宿",
+        "en": "Shinjuku"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東京著名的繁華街區「歌舞伎町」在二次大戰後進行復興規劃時，曾預計引進何種建築設施而命名，雖然該設施最終並未真正落成？",
+        "q_en": "Tokyo's famous entertainment district Kabukicho was named during post-WWII reconstruction planning for an intended facility that was ultimately never built. What was it?",
+        "options": [
+          {
+            "zh": "歌舞伎劇場",
+            "en": "Kabuki Theater"
+          },
+          {
+            "zh": "皇室歌劇院",
+            "en": "Royal Opera House"
+          },
+          {
+            "zh": "傳統文樂木偶座",
+            "en": "Bunraku Puppet Theater"
+          },
+          {
+            "zh": "帝國電影院",
+            "en": "Imperial Cinema"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "從地名中的「歌舞伎」三個字即可找到最直接的線索。",
+        "hint_en": "The answer is directly reflected in the word 'Kabuki' inside the district's name."
+      },
+      "culture_card": {
+        "zh": "二戰後，新宿這片土地規劃建造「菊座」歌舞伎劇場以吸引遊客，因而命名為歌舞伎町。雖然最後因資金問題劇場未興建，但該地名保留下來並演變為亞洲最大娛樂紅燈區之一。",
+        "en": "Post-WWII redevelopment plans aimed to build a famous Kabuki theater to revitalize Shinjuku, giving the area its name. Though financial issues canceled the theater, the name remained."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東京鐵塔",
+        "en": "Tokyo Tower"
+      },
+      "area": {
+        "zh": "港區",
+        "en": "Minato"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1958年竣工的東京鐵塔，其標誌性的紅白相間塗裝並非純粹為了美觀設計。這項顏色塗裝規定主要是為了符合哪一項法規要求？",
+        "q_en": "Completed in 1958, Tokyo Tower's iconic orange and white painted pattern was not purely for aesthetics. Which regulation mandated this color scheme?",
+        "options": [
+          {
+            "zh": "航空法規的飛行安全標示",
+            "en": "Aviation Law flight safety marking"
+          },
+          {
+            "zh": "海上航行警戒標準",
+            "en": "Maritime navigation alert standards"
+          },
+          {
+            "zh": "建築物抗震防火法規",
+            "en": "Earthquake and fire safety code"
+          },
+          {
+            "zh": "都市景觀色彩保護法",
+            "en": "Urban landscape color protection law"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "為了防止低空飛行的飛機在空中視覺不佳時誤撞高聳鐵塔。",
+        "hint_en": "It ensures high-visibility to prevent low-flying aircraft from colliding with the structure."
+      },
+      "culture_card": {
+        "zh": "東京鐵塔高332.9公尺，依據日本《航空法》規定，超過一定高度的高空建築物必須塗裝「國際橘（International Orange）」與白色相間塗料，以維護飛航安全。",
+        "en": "Standing 332.9 meters tall, Tokyo Tower is painted in alternating bands of 'International Orange' and white to comply with Japanese Aviation Law for safety and low-altitude flight visibility."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "淺草寺",
+        "en": "Senso-ji Temple"
+      },
+      "area": {
+        "zh": "台東區",
+        "en": "Taito Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "淺草寺是東京都內最古老的寺廟。傳說在西元628年，兩位漁夫在打撈漁網時無意間撈起了哪位神祇的神像，進而建寺供奉？",
+        "q_en": "Senso-ji is Tokyo's oldest temple. Legend has it that in 628 AD, two fishermen netted a statue of which deity, leading to the temple's founding?",
+        "options": [
+          {
+            "zh": "觀世音菩薩",
+            "en": "Kannon Bodhisattva"
+          },
+          {
+            "zh": "不動明王",
+            "en": "Fudo Myoo"
+          },
+          {
+            "zh": "阿彌陀如來",
+            "en": "Amida Nyorai"
+          },
+          {
+            "zh": "藥師如來",
+            "en": "Yakushi Nyorai"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：這尊聖像被稱為「淺草觀音」，目前為秘佛不對外公開。",
+        "hint_en": "Hint: The sacred statue is known as 'Asakusa Kannon' and remains hidden from public view."
+      },
+      "culture_card": {
+        "zh": "檜前兄弟在墨田川捕魚時撈獲觀音像，鄉司集會認證後改宅為寺，即為淺草寺之始。",
+        "en": "Two Hinokuma brothers netted a Kannon statue in the Sumida River, prompting a local chief to convert his home into a temple."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "皇居（舊江戶城）",
+        "en": "Imperial Palace (Edo Castle)"
+      },
+      "area": {
+        "zh": "千代田區",
+        "en": "Chiyoda Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西元1603年，哪位將軍成立了江戶幕府，並將江戶城打造成日本政經中心，奠定如今東京發展的基石？",
+        "q_en": "In 1603, which shogun established the Edo Shogunate and transformed Edo Castle into Japan's political center?",
+        "options": [
+          {
+            "zh": "德川家康",
+            "en": "Tokugawa Ieyasu"
+          },
+          {
+            "zh": "織田信長",
+            "en": "Oda Nobunaga"
+          },
+          {
+            "zh": "豐臣秀吉",
+            "en": "Toyotomi Hideyoshi"
+          },
+          {
+            "zh": "源賴朝",
+            "en": "Minamoto no Yoritomo"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：他是日本戰國三傑之一，開創了長達二百多年的和平時代。",
+        "hint_en": "Hint: One of the three great unifiers who founded the 250-year-long Pax Tokugawa."
+      },
+      "culture_card": {
+        "zh": "德川家康建立江戶幕府後進行大規模水利與城鎮建設，將水鄉澤國改造為全球巨型都市。",
+        "en": "Tokugawa Ieyasu built the Edo Shogunate, initiating land reclamation that turned a marshy town into modern Tokyo."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "明治神宮",
+        "en": "Meiji Jingu"
+      },
+      "area": {
+        "zh": "澀谷區",
+        "en": "Shibuya Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明治神宮擁有一片龐大的人工林。西元1920年建造這座神社森林時，數以萬計的樹木主要來源為何？",
+        "q_en": "Meiji Jingu features a massive man-made forest. What was the primary source of the tens of thousands of trees planted in 1920?",
+        "options": [
+          {
+            "zh": "由全日本及海外各地捐贈捐獻",
+            "en": "Donated from across Japan and overseas"
+          },
+          {
+            "zh": "完全由天皇御用林直接移植",
+            "en": "Transplanted entirely from royal forests"
+          },
+          {
+            "zh": "購買自歐洲進口的高級樹種",
+            "en": "Purchased from high-end European imports"
+          },
+          {
+            "zh": "由東京在地農民隨機種植",
+            "en": "Randomly planted by local Tokyo farmers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：建村時集結了來自全國與臺灣等地的約10萬株樹木，經精密設計演替而成。",
+        "hint_en": "Hint: Over 100,000 trees were donated from all over Japan and regions like Taiwan, designed to self-sustain."
+      },
+      "culture_card": {
+        "zh": "明治神宮的「鎮守之森」為100年前精心規劃的人工林，如今已自然演化為多樣性的原生森林生態。",
+        "en": "The forest at Meiji Jingu was engineered 100 years ago using donated trees to naturally evolve into a climax forest."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "築地場外市場",
+        "en": "Tsukiji Outer Market"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "現代常見的「握壽司（Edomae Sushi）」最早誕生於19世紀初的江戶。當時它主要以何種型態流行於街頭？",
+        "q_en": "Modern Nigiri Sushi originated in early 19th-century Edo. In what form did it first gain popular popularity on the streets?",
+        "options": [
+          {
+            "zh": "路邊攤快餐小吃",
+            "en": "Street-stall fast food"
+          },
+          {
+            "zh": "宮廷宴會頂級佳餚",
+            "en": "Royal court banquet dish"
+          },
+          {
+            "zh": "神社祭典專用祭品",
+            "en": "Shrine ritual sacred offer"
+          },
+          {
+            "zh": "長途旅行的保存乾糧",
+            "en": "Preserved food for long travels"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：江戶時代的握壽司份量較大，是忙碌庶民在攤位站著快速吃完的便利速食。",
+        "hint_en": "Hint: In the Edo period, sushi portions were twice as big and served as quick fast food for busy locals."
+      },
+      "culture_card": {
+        "zh": "江戶前壽司利用東京灣捕獲的鮮魚搭配醋飯，由路邊攤（屋台）快速提供，是現代速食概念的先驅。",
+        "en": "Edomae sushi combined fresh fish from Tokyo Bay with vinegared rice at street stalls, serving as an early fast food."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東京鐵塔",
+        "en": "Tokyo Tower"
+      },
+      "area": {
+        "zh": "港區",
+        "en": "Minato Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東京鐵塔於1958年竣工，其標誌性的紅白相間外觀，主要是基於以下哪項法令或考量？",
+        "q_en": "Completed in 1958, Tokyo Tower features iconic red and white stripes. What was the primary reason for this specific color scheme?",
+        "options": [
+          {
+            "zh": "航空法規的飛行安全規定",
+            "en": "Aviation safety regulatory laws"
+          },
+          {
+            "zh": "日本國旗紅白色彩的象徵",
+            "en": "Symbolism of the Japanese flag colors"
+          },
+          {
+            "zh": "防止鋼鐵鏽蝕的特殊顏料",
+            "en": "Special anti-corrosion chemical coating"
+          },
+          {
+            "zh": "江戶時代傳統建築色系傳承",
+            "en": "Inheritance of traditional Edo color themes"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：高聳建築物為了讓飛機駕駛員在空中能清楚識別，依法必須塗上國際橙與白色。",
+        "hint_en": "Hint: High-rise structures were legally required to be painted in international orange and white for aircraft visibility."
+      },
+      "culture_card": {
+        "zh": "東京鐵塔高332.6公尺，建造時使用了韓戰時期美軍坦克廢鐵，外觀紅白塗裝符合航空安全法規。",
+        "en": "Standing at 332.6 meters, Tokyo Tower used scrap metal from US tanks and was painted white and orange for aviation safety."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "兩國國技館",
+        "en": "Ryogoku Kokugikan"
+      },
+      "area": {
+        "zh": "墨田區",
+        "en": "Sumida Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "相撲是日本的傳統國技。在大相撲比賽開始前，力士向土俵撒鹽的動作具有什麼文化意涵？",
+        "q_en": "Sumo is Japan's national sport. Before a match begins, what is the cultural significance of wrestlers throwing salt onto the ring?",
+        "options": [
+          {
+            "zh": "淨化土俵與祈求平安",
+            "en": "Purifying the ring and praying for safety"
+          },
+          {
+            "zh": "增加腳底摩擦防滑",
+            "en": "Increasing shoe traction on dirt"
+          },
+          {
+            "zh": "向對手表達尊重挑釁",
+            "en": "Expressing provocation to opponents"
+          },
+          {
+            "zh": "向裁判致敬的儀式",
+            "en": "Paying ritual respect to the referee"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：相撲源自神道教祭祀儀式，撒鹽有驅邪、清淨聖地的宗教功能。",
+        "hint_en": "Hint: Rooted in Shinto rituals, throwing salt serves a religious purpose to ward off evil and purify sacred space."
+      },
+      "culture_card": {
+        "zh": "相撲最初是酬神儀式，土俵上方懸掛的神社屋頂形狀（吊屋根）與撒鹽儀式均深具神道教信仰色彩。",
+        "en": "Sumo began as a Shinto performance; the suspended roof over the ring and the salt-throwing ritual reflect Shinto traditions."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "月島文字燒街",
+        "en": "Tsukishima Monja Street"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東京老街名物「文字燒（Monjayaki）」名稱源自「文字（Moji）」，這項美食最早的起源背景為何？",
+        "q_en": "The classic Tokyo street food 'Monjayaki' takes its name from 'Moji' (letters). What was the original background of this dish?",
+        "options": [
+          {
+            "zh": "店家在鐵板寫字教小孩讀書兼做零食",
+            "en": "Shopkeepers taught kids letters on griddles while serving snacks"
+          },
+          {
+            "zh": "江戶宮廷御廚記載食譜的試吃品",
+            "en": "Tasting samples used by royal chefs writing recipes"
+          },
+          {
+            "zh": "傳統文人墨客聚會時的佐酒小菜",
+            "en": "Snacks served at gatherings of Edo-period literary scholars"
+          },
+          {
+            "zh": "明治時代軍隊宣傳政策的文字餅",
+            "en": "Text-printed crackers used for Meiji military propaganda"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：物資匱乏時代，柑仔店用稀薄麵糊在鐵板上勾勒字形教學，後來演變成在地美食。",
+        "hint_en": "Hint: In times of paper scarcity, candy shops drew letters on iron griddles with batter to teach kids while feeding them."
+      },
+      "culture_card": {
+        "zh": "文字燒起於物資匱乏的昭和初期，柑仔店老闆用麵糊在鐵板寫字教小朋友，水分多、邊吃邊刮是其最大特色。",
+        "en": "Monjayaki began in cheap candy shops where batter was drizzled onto griddles to spell letters for kids during hard times."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澀谷站八公銅像",
+        "en": "Hachiko Statue"
+      },
+      "area": {
+        "zh": "澀谷區",
+        "en": "Shibuya Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澀谷地標「忠犬八公像」背後有一段感人故事。秋田犬八公每天在澀谷車站等待主人下班，這項習慣在主人過世後持續了多久？",
+        "q_en": "The iconic Hachiko statue at Shibuya Station honors an Akita dog. How long did Hachiko continue waiting at the station after his master passed away?",
+        "options": [
+          {
+            "zh": "將近10年",
+            "en": "Nearly 10 years"
+          },
+          {
+            "zh": "約3個月",
+            "en": "About 3 months"
+          },
+          {
+            "zh": "約1年",
+            "en": "About 1 year"
+          },
+          {
+            "zh": "將近30年",
+            "en": "Nearly 30 years"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：從1925年東京帝國大學教授上野英三郎突發疾病去世，到1935年八公離世為止。",
+        "hint_en": "Hint: From Professor Ueno's sudden death in 1925 until Hachiko's own death in 1935."
+      },
+      "culture_card": {
+        "zh": "八公每天至澀谷站接送主人上野教授，主人驟逝後牠仍風雨無阻守候近十年，成為忠誠的象徵。",
+        "en": "Hachiko waited at Shibuya Station for nearly 10 years after Professor Ueno passed away, becoming a symbol of loyalty."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "神田神社",
+        "en": "Kanda Shrine"
+      },
+      "area": {
+        "zh": "千代田區",
+        "en": "Chiyoda Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "神田祭是東京三大祭典之一。在江戶時代，神田祭與山王祭是唯二獲准進入哪裡接受將軍檢閱的「天下祭」？",
+        "q_en": "Kanda Matsuri is one of Tokyo's top three festivals. In the Edo period, it was one of only two festivals allowed to enter where to be viewed by the Shogun?",
+        "options": [
+          {
+            "zh": "江戶城內",
+            "en": "Inside Edo Castle"
+          },
+          {
+            "zh": "淺草寺本堂",
+            "en": "Asakusa Temple Main Hall"
+          },
+          {
+            "zh": "增上寺靈廟",
+            "en": "Zojoji Temple Mausoleum"
+          },
+          {
+            "zh": "日光東照宮",
+            "en": "Nikko Toshogu Shrine"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：將軍在自己的居城親自觀賞神轎與山車隊伍，故稱為「天下祭」。",
+        "hint_en": "Hint: The Shogun personally viewed the procession inside his official residence, earning it the title 'Tenka Matsuri'."
+      },
+      "culture_card": {
+        "zh": "神田祭歷史超過數百年，因神轎隊伍能進入江戶城內讓德川將軍觀賞，因而擁有「天下祭」的尊稱。",
+        "en": "Kanda Matsuri was granted the prestigious title 'Tenka Matsuri' because its parade was allowed inside Edo Castle for the Shogun."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tok_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "歌舞伎町",
+        "en": "Kabukicho"
+      },
+      "area": {
+        "zh": "新宿區",
+        "en": "Shinjuku Ward"
+      },
+      "scene_img": "assets/tokyo/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新宿「歌舞伎町」如今是知名娛樂區，但當地其實完全沒有「歌舞伎劇場」。當初命名為「歌舞伎町」的歷史由來為何？",
+        "q_en": "Shinjuku's 'Kabukicho' is a famous entertainment district with no Kabuki theater. What is the historical origin of its name?",
+        "options": [
+          {
+            "zh": "戰後復興計畫曾預計引進歌舞伎座但最終未成",
+            "en": "Post-war reconstruction planned a Kabuki theater that was never built"
+          },
+          {
+            "zh": "江戶時代曾是歌舞伎大師的秘密排練場",
+            "en": "Secret rehearsal site for Edo-period Kabuki masters"
+          },
+          {
+            "zh": "明治政府為推廣國粹劇藝而設立的命名",
+            "en": "Named by Meiji government to promote national theater"
+          },
+          {
+            "zh": "為紀念初代歌舞伎演員市川團十郎的故居",
+            "en": "Commemorated the home of first Kabuki actor Ichikawa Danjuro"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：二戰後進行都市重建時，本想興建歌舞伎劇場打造文化街，後因資金短缺作罷，僅留其名。",
+        "hint_en": "Hint: Post-WWII reconstruction plans aimed to build a Kabuki theater, but financial issues canceled the build while keeping the name."
+      },
+      "culture_card": {
+        "zh": "二戰後當地人士規劃將燒毀的土地打造為歌舞伎劇場為中心的藝文區，雖然劇院計畫夭折，名稱卻沿用至今。",
+        "en": "Post-war planners envisioned a cultural district anchored by a Kabuki theater. The theater fell through, but the name stuck."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

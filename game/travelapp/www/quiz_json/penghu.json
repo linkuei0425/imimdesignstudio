@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "pen_hc029",
+    "pen_hc035",
+    "pen_hc030",
+    "pen_hc004",
+    "pen_hc049",
+    "pen_hc042",
+    "pen_hc003",
+    "pen_hc045",
+    "pen_hc046",
+    "pen_hc018",
+    "pen_hc033",
+    "pen_hc044",
+    "pen_hc001",
+    "pen_hc040",
+    "pen_hc017",
     "pen_372",
     "pen_312",
     "pen_213",
@@ -96,22 +111,7 @@
     "pen_025",
     "pen_292",
     "pen_484",
-    "pen_184",
-    "pen_363",
-    "pen_217",
-    "pen_040",
-    "pen_490",
-    "pen_034",
-    "pen_462",
-    "pen_288",
-    "pen_473",
-    "pen_039",
-    "pen_061",
-    "pen_339",
-    "pen_300",
-    "pen_001",
-    "pen_002",
-    "pen_003"
+    "pen_184"
   ],
   "spots": [
     {
@@ -30810,6 +30810,3056 @@
         "tip_zh": "容易排隊的店｜建議提早到場或安排在離峰時段吃",
         "tip_en": "Crowd pleaser · Earlier or later meal slots often feel more relaxed",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "pen_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖天后宮",
+        "en": "Penghu Tianhou Temple"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖天后宮是台灣歷史最悠久的媽祖廟，廟內保存了一塊台灣現存年代最早的碑石。請問這塊碑石與哪一個歷史事件或人物有關？",
+        "q_en": "Penghu Tianhou Temple is the oldest Mazu temple in Taiwan and houses Taiwan's oldest surviving stele. Which historical figure or event is this stele associated with?",
+        "options": [
+          {
+            "zh": "沈有容諭退荷蘭人",
+            "en": "Shen Yourong persuading the Dutch to retreat"
+          },
+          {
+            "zh": "鄭成功收復台灣",
+            "en": "Koxinga recovering Taiwan"
+          },
+          {
+            "zh": "施琅攻台勝利紀錄",
+            "en": "Shi Lang's victory monument"
+          },
+          {
+            "zh": "劉銘傳開山撫番",
+            "en": "Liu Mingchuan's indigenous governance"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該碑石刻於1604年，記載明朝大將勸退荷蘭將領韋麻郎的事蹟。",
+        "hint_en": "Carved in 1604, the stele records a Ming general convincing Dutch commander Wybrand van Warwijck to withdraw."
+      },
+      "culture_card": {
+        "zh": "「沈有容諭退紅毛番韋麻郎等碑」出土於1919年天后宮大修時，立於明朝萬曆三十二年（1604年），是台灣現存年代最久遠的石碑，見證了明朝與荷蘭在大航海時代的交鋒史。",
+        "en": "The 'Shen Yourong Stele' was uncovered during the 1919 renovation. Erected in 1604 (Ming Dynasty), it is Taiwan's oldest surviving stone tablet, recording the confrontation between Ming Dynasty forces and the Dutch VOC."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖菜宅與咾咕石牆",
+        "en": "Penghu Vegetable Houses (Cai Zhai)"
+      },
+      "area": {
+        "zh": "白沙鄉",
+        "en": "Baisha Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖農民常使用由珊瑚礁化石砌成的「咾咕石牆」包圍農田，這種特殊景觀被稱為「菜宅」。請問興建菜宅的主要目的為何？",
+        "q_en": "Local farmers build windbreak walls out of coral fossil stones around farmland, creating the 'Cai Zhai' landscape. What is the main purpose of these structures?",
+        "options": [
+          {
+            "zh": "抵擋強烈東北季風與鹹雨",
+            "en": "To block fierce winter northeast monsoons and salty rain"
+          },
+          {
+            "zh": "防止野生羊群闖入吃作物",
+            "en": "To prevent wild goats from destroying crops"
+          },
+          {
+            "zh": "標記私人土地與家族界線",
+            "en": "To mark private land boundaries between families"
+          },
+          {
+            "zh": "防止夏日海水倒灌淹沒農田",
+            "en": "To prevent summer ocean tides from flooding farmland"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "澎湖冬季氣候惡劣，風中夾帶海水鹽分會灼傷農作物。",
+        "hint_en": "Penghu's winter winds carry salty spray that burns tender agricultural crops."
+      },
+      "culture_card": {
+        "zh": "「菜宅」又稱「風牆」，是澎湖先民因應嚴酷自然環境的智慧結晶。利用珊瑚礁化石（咾咕石）或玄武岩砌築高牆，保護脆弱的蔬菜不受東北季風與鹽霧侵襲。",
+        "en": "Cai Zhai (Vegetable Houses) are traditional masonry enclosures built from fossilized coral (O-ko-chio) or basalt. They protect crops from salt-laden winter monsoon winds."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "四眼井",
+        "en": "Four-Eyed Well"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於馬公中央老街的「四眼井」已有數百年歷史。請問古人當初將原本的一口大井改鑿成四個井口，最主要的目的為何？",
+        "q_en": "Located on Magong Central Street, the Four-Eyed Well has hundreds of years of history. Why did ancestors construct four individual top openings over the single large well beneath?",
+        "options": [
+          {
+            "zh": "避免民眾爭相取水跌入井中",
+            "en": "To prevent overcrowding and accidents of people falling in"
+          },
+          {
+            "zh": "對應四方神獸以求風調雨順",
+            "en": "To align with the four mythical beasts for good weather"
+          },
+          {
+            "zh": "分流不同品質的飲用與洗滌水",
+            "en": "To separate drinking water from washing water"
+          },
+          {
+            "zh": "方便四個家族分別管理與收費",
+            "en": "To allow four prominent families to collect toll fees"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該井水質優良且水源充沛，古人考量眾人取水時的安全與秩序。",
+        "hint_en": "The spring was abundant; the design prioritized safety and order during busy water retrieval times."
+      },
+      "culture_card": {
+        "zh": "四眼井實際上底層是一口深寬的大井，因水量充沛，舊時居民頻繁取水。先民特意在井口覆蓋花崗岩石板並留出四個井口，既維護安全防止跌落，又可供多人同時汲水。",
+        "en": "The Four-Eyed Well covers one large underground spring with a granite slab featuring four openings. This design allowed multiple people to draw water simultaneously while preventing children or buckets from falling in."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖元宵乞龜文化",
+        "en": "Penghu Lantern Festival Turtle Begging Custom"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖在元宵節期間的熱鬧程度堪比過年，其中最著名的宗教民俗活動是「乞龜」。請問信徒向神明乞得祈福的龜製品後，隔年必須如何履約？",
+        "q_en": "Penghu's Lantern Festival is famous for the 'Turtle Begging' ritual. When devotees successfully petition the deities for a symbolic turtle, how must they fulfill their promise the next year?",
+        "options": [
+          {
+            "zh": "加倍或加量歸還給神明",
+            "en": "Return a turtle of larger size or greater weight"
+          },
+          {
+            "zh": "將龜製品放生至海中",
+            "en": "Release the crafted turtle into the sea"
+          },
+          {
+            "zh": "原物歸還並贈送香油錢",
+            "en": "Return the exact same turtle with a monetary donation"
+          },
+          {
+            "zh": "轉贈給鄰居分享福氣",
+            "en": "Pass the turtle on to a neighbor to share blessings"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種俗稱為「加倍奉還」的傳統象徵著歲歲豐收與感恩心意。",
+        "hint_en": "This tradition symbolizes gratitude and continuous prosperity by returning more than what was borrowed."
+      },
+      "culture_card": {
+        "zh": "澎湖元宵節有「乞龜」習俗，信徒聖擲膠杯向神明求取米龜、金龜或花生龜回家保平安。若來年願望實現，必須「加倍還願」，製作更大隻的龜歸還廟方，演變成澎湖特色慶典。",
+        "en": "During Lantern Festival, Penghu temples host 'Turtle Begging' (Qi Gui). Devotees take home crafted turtles made of rice, gold, or candy for luck, and are obligated to return a larger turtle the following year."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "七美雙心石滬",
+        "en": "Twin-Hearts Stone Weir"
+      },
+      "area": {
+        "zh": "七美鄉",
+        "en": "Qimei Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖七美著名的「雙心石滬」是先民智慧的結晶。請問這種石滬捕魚傳統技術，主要是利用哪種自然現象來困住魚群？",
+        "q_en": "The famous Twin-Hearts Stone Weir in Qimei is a masterpiece of traditional engineering. What natural phenomenon does this stone weir rely on to trap fish?",
+        "options": [
+          {
+            "zh": "潮汐漲退落差",
+            "en": "Tidal height difference between high and low tide"
+          },
+          {
+            "zh": "洋流水溫變化",
+            "en": "Changes in ocean current temperature"
+          },
+          {
+            "zh": "東北季風風向",
+            "en": "Direction of the northeast monsoon winds"
+          },
+          {
+            "zh": "夜間月光引誘",
+            "en": "Moonlight attraction during nighttime"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "魚群會在水深時游入，水退後因石牆阻擋而無法游回大海。",
+        "hint_en": "Fish swim into the trap during high tide and get trapped behind basalt walls as the tide recedes."
+      },
+      "culture_card": {
+        "zh": "石滬是澎湖傳統的陷阱漁法，先民利用玄武岩與珊瑚礁堆砌弧形石牆。潮水上漲時魚群游入石滬覓食，退潮時水位下降，魚群便被困在滬房內，等待漁民捕撈。",
+        "en": "Stone weirs (Shi Hu) are ancient tidal fishing traps built with basalt rocks. Fish enter the stone enclosures during high tide and become trapped as the water retreats during low tide."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "二崁聚落保存區",
+        "en": "Erkan Historical Village"
+      },
+      "area": {
+        "zh": "西嶼鄉",
+        "en": "Xiyu Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "走訪西嶼二崁聚落保存區，常能聞到獨特的「二崁傳香」。請問這種傳統手工香柱的主要原料包含了澎湖當地的哪種野生植物？",
+        "q_en": "Visiting the Erkan Historical Village, one often smells 'Erkan Incense'. Which local wild plant of Penghu is a key natural ingredient in this traditional handcrafted incense?",
+        "options": [
+          {
+            "zh": "艾草與山芙蓉",
+            "en": "Mugwort and Hibiscus taiwanensis"
+          },
+          {
+            "zh": "仙人掌與瓊麻",
+            "en": "Prickly pear cactus and Agave"
+          },
+          {
+            "zh": "蘆薈與海膽花",
+            "en": "Aloe vera and Sea urchin flower"
+          },
+          {
+            "zh": "榕樹葉與木棉花",
+            "en": "Banyan leaves and Kapok flowers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種植物常用於驅蚊避邪，結合澎湖野生山芙蓉與大白公草研磨而成。",
+        "hint_en": "Combined with local wild herbs, mugwort is traditionally used to repel mosquitoes and ward off evil."
+      },
+      "culture_card": {
+        "zh": "「二崁傳香」是二崁村落利用澎湖天然植物（如艾草、山芙蓉與大白公草）乾燥研磨成粉，以手工捏製成柱狀的天然薰香，早期用於驅蚊煞與淨化空氣，現為重要文化文創產品。",
+        "en": "Erkan Incense is a traditional eco-friendly repellent handcrafted from local sun-dried wild plants like mugwort and Hibiscus taiwanensis. It was historically burned to repel mosquitoes and purify living spaces."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西嶼西臺",
+        "en": "Xiyu Western Citadel"
+      },
+      "area": {
+        "zh": "西嶼鄉",
+        "en": "Xiyu Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西嶼西臺（魚翁島砲台）是澎湖保存最完整的清代海防砲台。請問這座砲台是在哪一場歷史戰役結束後，由清朝政府下令興建的？",
+        "q_en": "Xiyu Western Citadel is one of the best-preserved Qing Dynasty fortifications in Penghu. After which historical conflict did the Qing imperial court order its massive construction?",
+        "options": [
+          {
+            "zh": "中法戰爭（清法戰爭）",
+            "en": "Sino-French War"
+          },
+          {
+            "zh": "鴉片戰爭",
+            "en": "First Opium War"
+          },
+          {
+            "zh": "甲午戰爭",
+            "en": "First Sino-Japanese War"
+          },
+          {
+            "zh": "八國聯軍",
+            "en": "Boxer Rebellion"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該戰役期間法軍曾佔領澎湖，促使劉銘傳事後強化澎湖的海防設施。",
+        "hint_en": "French forces briefly occupied Penghu during this conflict, prompting Taiwan Governor Liu Mingchuan to rebuild coastal defenses."
+      },
+      "culture_card": {
+        "zh": "中法戰爭（1884-1885）期間，法軍孤拔率艦隊攻占澎湖。戰後台灣巡撫劉銘傳深知澎湖戰略地位重要，於1887年籌建西嶼西臺並配備阿姆斯壯大砲，成為防禦台灣海峽的重要堡壘。",
+        "en": "Following the French occupation of Penghu during the Sino-French War (1884–1885), Taiwan Governor Liu Mingchuan heavily fortified the islands, building the Xiyu Western Citadel in 1887 equipped with Armstrong breech-loading guns."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖風水信仰與石敢當",
+        "en": "Penghu Shigandang & Wind Relief Culture"
+      },
+      "area": {
+        "zh": "湖西鄉",
+        "en": "Huxi Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖群島各村落邊緣常可見到刻有「石敢當」或鎮風塔等石碑建物。請問這些裝置在在地民間傳統信仰中最主要的功能為何？",
+        "q_en": "Stone steles inscribed with 'Shigandang' or wind-repelling pagodas are commonly seen on the edges of villages across Penghu. What primary function do they serve in local folk beliefs?",
+        "options": [
+          {
+            "zh": "鎮風止煞與驅邪避凶",
+            "en": "Subduing fierce winds, evil spirits, and warding off bad luck"
+          },
+          {
+            "zh": "指引夜航船隻的燈塔",
+            "en": "Serving as lighthouses for night navigation"
+          },
+          {
+            "zh": "祈求航海豐收的祭壇",
+            "en": "Sacrificial altars praying for bountiful fish catches"
+          },
+          {
+            "zh": "記錄村落歷史的紀念碑",
+            "en": "Commemorative monuments recording village history"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "澎湖平坦無山陵掩蔽，冬季強風猛烈，先民藉由石碑信仰尋求心理寄託。",
+        "hint_en": "Penghu lacks mountain barriers, making it vulnerable to monsoon winds; these structures provide spiritual protection."
+      },
+      "culture_card": {
+        "zh": "澎湖地勢平坦缺少高山屏障，冬季東北季風肆虐。先民因恐懼風災與煞氣，在村落路口、海邊或巷弄設立「泰山石敢當」與「鎮風塔」，祈求神靈鎮壓強風、保佑聚落安寧。",
+        "en": "Due to Penghu's flat terrain, winter monsoons blow fiercely. Locals erected 'Shigandang' stone steles and wind-repelling pagodas at village entrances to ward off malevolent winds and evil spirits."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖仙人掌冰由來",
+        "en": "History of Penghu Cactus Ice"
+      },
+      "area": {
+        "zh": "通梁村",
+        "en": "Tongliang Village"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖著名的在地冰品「仙人掌冰」採用的紅仙人掌果實（金武扇仙人掌）。請問這種外來仙人掌品種最初是由誰引進澎湖栽種的？",
+        "q_en": "Penghu's signature 'Cactus Ice' is made from the red fruit of the Opuntia tuna (Prickly Pear). Who originally introduced this non-native cactus species to Penghu?",
+        "options": [
+          {
+            "zh": "荷蘭人",
+            "en": "The Dutch"
+          },
+          {
+            "zh": "西班牙人",
+            "en": "The Spanish"
+          },
+          {
+            "zh": "葡萄牙人",
+            "en": "The Portuguese"
+          },
+          {
+            "zh": "日本商人",
+            "en": "Japanese merchants"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在大航海時代，該歐洲國家將此植物引進作為綠籬與國防防禦用途。",
+        "hint_en": "During the Age of Discovery, this European colonial power introduced it to build natural defensive hedges."
+      },
+      "culture_card": {
+        "zh": "澎湖的「金武扇仙人掌」原產於北美洲與墨西哥，於17世紀大航海時代由荷蘭人引進澎湖。仙人掌因多刺且耐旱，最初用於聚落防衛綠籬，後來其鮮紅果實被研發成特色仙人掌冰。",
+        "en": "The Opuntia tuna cactus native to North America/Mexico was introduced to Penghu by the Dutch in the 17th century. Initially planted as a thorny military barrier, its vibrant red fruit later became the main ingredient for Penghu's famous cactus ice."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖風島特質與地理氣候",
+        "en": "Penghu Wind Island Climate"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖傳統居民在冬天常遭受強風鹽霧侵襲。請問造成澎湖冬季具備強勁風力與狹管地形效應的最主要氣候因素為何？",
+        "q_en": "Penghu experiences intense winds and salt fogs in winter. What primary climatic factor combined with the Taiwan Strait funnel effect causes this intense winter wind?",
+        "options": [
+          {
+            "zh": "臺灣海峽狹管效應與東北季風",
+            "en": "Taiwan Strait funneling effect and the Northeast Monsoon"
+          },
+          {
+            "zh": "太平洋西南氣流與颱風侵襲",
+            "en": "Pacific Southwest jet stream and typhoon strikes"
+          },
+          {
+            "zh": "蒙古冷高壓造成的陸風效應",
+            "en": "Land breeze effect caused by Mongolian Highs"
+          },
+          {
+            "zh": "南海季風與熱帶低氣壓交會",
+            "en": "Convergence of South China Sea monsoon and tropical depressions"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "臺灣本島中央山脈與福建武夷山脈夾峙，形成地形峽谷般的風口。",
+        "hint_en": "The mountain ranges of Taiwan and Fujian squeeze incoming winds through a narrow marine channel."
+      },
+      "culture_card": {
+        "zh": "澎湖冬季受東北季風影響劇烈，加上臺灣海峽兩岸山脈夾峙形成的「狹管效應」（Funnel effect），風速常達陣風八級以上。強風攜帶海水飛沫形成「鹹雨」，形塑了澎湖獨特的風土習慣與建築文化。",
+        "en": "Penghu's fierce winter weather is driven by the Northeast Monsoon accelerated by the 'wind tunnel effect' of the Taiwan Strait between Taiwan's Central Mountain Range and Fujian's Wuyi Mountains, heavily influencing local lifestyle and culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖天后宮",
+        "en": "Penghu Tianhou Temple"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖天后宮是全台灣歷史最悠久的媽祖廟。廟內珍藏著一塊立於 1604 年的石碑，記錄了明將沈有容成功勸退哪國人的事蹟？",
+        "q_en": "Penghu Tianhou Temple is the oldest Mazu temple in Taiwan. It houses a 1604 stele recording Ming General Shen Yourong successfully persuading which people to retreat?",
+        "options": [
+          {
+            "zh": "荷蘭人",
+            "en": "Dutch"
+          },
+          {
+            "zh": "西班牙人",
+            "en": "Spanish"
+          },
+          {
+            "zh": "葡萄牙人",
+            "en": "Portuguese"
+          },
+          {
+            "zh": "英國人",
+            "en": "British"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該事件發生於大航海時代，該國後來轉往台灣本島建立熱蘭遮城。",
+        "hint_en": "This event took place during the Age of Discovery. This group later moved to Taiwan mainland to build Fort Zeelandia."
+      },
+      "culture_card": {
+        "zh": "「沈有容諭退紅毛番韋麻郎等碑」是台灣現存最早的石碑。1604 年荷蘭將領韋麻郎率艦侵占澎湖，明朝水師將領沈有容親赴澎湖交涉，不費一兵一卒成功使荷軍撤退。",
+        "en": "The stele commemorating Shen Yourong's persuasion of the Dutch is Taiwan's oldest surviving stele. In 1604, Dutch commander Wijbrbrand van Warwijck occupied Penghu, but Ming commander Shen successfully negotiated their peaceful retreat."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "七美雙心石滬",
+        "en": "Twin-Hearts Stone Weir in Qimei"
+      },
+      "area": {
+        "zh": "七美鄉",
+        "en": "Qimei Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "七美島著名的「雙心石滬」是先民智慧的結晶。這種利用潮汐捕魚的石牆，主要使用了澎湖在地哪兩種玄武岩與玄武岩以外的石材砌築而成？",
+        "q_en": "The famous Twin-Hearts Stone Weir on Qimei Island showcases traditional wisdom. Built to trap fish using tides, it uses basalt and which other local material?",
+        "options": [
+          {
+            "zh": "咾咕石（珊瑚礁石）",
+            "en": "Coral stone (Laogu stone)"
+          },
+          {
+            "zh": "花崗岩",
+            "en": "Granite"
+          },
+          {
+            "zh": "大理石",
+            "en": "Marble"
+          },
+          {
+            "zh": "石灰岩",
+            "en": "Limestone"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是澎湖早期常見的天然建築資材，由死去的珊瑚礁鈣化堆積而成。",
+        "hint_en": "This natural building material common in early Penghu is formed from fossilized coral reefs."
+      },
+      "culture_card": {
+        "zh": "石滬是澎湖傳統的陷阱漁法，利用潮汐漲退將魚群困在石牆內。雙心石滬結合玄武岩與咾咕石（珊瑚礁石）堆砌，造型優美且展現了極高的石砌工藝技巧。",
+        "en": "Stone weirs are traditional fishing traps in Penghu using tides to trap fish. The Twin-Hearts Weir combines basalt and coral stone, creating a scenic and highly skilled architectural feat."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖元宵乞龜民俗",
+        "en": "Penghu Lantern Festival Turtle Begging"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖的元宵節比農曆新年更熱鬧，在地最具代表性的傳統宗教民俗活動是「乞龜」。民眾祈求各種材質的龜是為了獲得何種祝福？",
+        "q_en": "The Lantern Festival in Penghu is even livelier than Lunar New Year. The iconic religious custom is 'Turtle Begging'. What blessing do people pray for with these turtles?",
+        "options": [
+          {
+            "zh": "祈求平安與吉祥",
+            "en": "Pray for peace and fortune"
+          },
+          {
+            "zh": "祈求早生貴子",
+            "en": "Pray for children"
+          },
+          {
+            "zh": "祈求金榜題名",
+            "en": "Pray for academic success"
+          },
+          {
+            "zh": "祈求降雨豐收",
+            "en": "Pray for rain and harvest"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "龜在傳統文化中象徵長壽與祥瑞，信徒乞龜後隔年需加倍奉還。",
+        "hint_en": "Turtles symbolize longevity and luck. Devotees return a larger turtle the following year if their prayer is granted."
+      },
+      "culture_card": {
+        "zh": "「澎湖乞龜」與「北天燈、南蜂炮」齊名。信徒向神明擲筊祈求米龜、金龜等回家以求平安，隔年需還願奉還更大隻的龜，象徵歲歲平安、代代福澤。",
+        "en": "Penghu's Turtle Begging is a major Taiwan festival. Believers cast divination blocks to ask for rice or gold turtles for peace, returning a larger one the next year to express gratitude."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中央老街四眼井",
+        "en": "Four-Eyed Well in Central Street"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬公市中央老街的「四眼井」已有數百年歷史，當初將一個大井口改設為四個圓形井孔，其最主要的作用是什麼？",
+        "q_en": "The centuries-old Four-Eyed Well in Magong's Central Street has four openings over one large well. What was the main functional purpose of this design?",
+        "options": [
+          {
+            "zh": "防止汲水者跌落並維護秩序",
+            "en": "Prevent falling and keep order"
+          },
+          {
+            "zh": "區分飲用與洗滌水質",
+            "en": "Separate drinking and washing water"
+          },
+          {
+            "zh": "供四個不同家族私有",
+            "en": "Divide ownership among 4 families"
+          },
+          {
+            "zh": "作為風水鎮邪之用",
+            "en": "Serve as a Fengshui ward"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "原本的井口過大容易發生意外，且多個井孔可讓多人同時取水。",
+        "hint_en": "The original well mouth was too large, causing safety risks, while multiple openings allowed multiple people to draw water simultaneously."
+      },
+      "culture_card": {
+        "zh": "四眼井終年不涸，古時為居民重要水源。因原井口過大易生危險，且居民汲水常生紛爭，遂以花崗岩板覆蓋改設四個井孔，既安全又能供多人同時汲水。",
+        "en": "The Four-Eyed Well never ran dry and served as a vital water source. To prevent accidents and water disputes from a giant single opening, granite slabs with four openings were installed."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "二崁聚落保存區",
+        "en": "Erkan Historic Village"
+      },
+      "area": {
+        "zh": "西嶼鄉",
+        "en": "Xiyu Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖西嶼鄉的「二崁聚落」完整保留了閩南傳統建築群。其牆體結構大量採用在地特有的建築材料，除了玄武岩外還包括什麼？",
+        "q_en": "Erkan Village in Xiyu preserves Minnan traditional architecture. Beside basalt, which unique local material is heavily used in its wall structures?",
+        "options": [
+          {
+            "zh": "咾咕石",
+            "en": "Coral stone"
+          },
+          {
+            "zh": "紅磚",
+            "en": "Red brick"
+          },
+          {
+            "zh": "青泥瓦",
+            "en": "Blue roof tiles"
+          },
+          {
+            "zh": "木造榫接",
+            "en": "Wooden joints"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種澎湖傳統防風砌牆常用的多孔珊瑚礁石材。",
+        "hint_en": "This porous coral reef stone is traditionally used in Penghu for wind-resistant stone walls."
+      },
+      "culture_card": {
+        "zh": "二崁聚落是台灣首座傳統聚落保存區，全村皆姓陳。房屋以澎湖玄武岩與咾咕石砌成，牆面帶有白灰塗層與精美彩繪，展現極具海島特色的閩南民居風格。",
+        "en": "Erkan is Taiwan's first preserved traditional village, inhabited by the Chen clan. Houses built with local basalt and coral stone reflect distinctive island-style Minnan architecture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖菜宅文化",
+        "en": "Penghu Cai Zhai (Vegetables Houses)"
+      },
+      "area": {
+        "zh": "望安鄉",
+        "en": "Wang'an Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖田野間常能看見以石牆包圍農田的「菜宅」景觀。這種特殊農業建築的主要功能是為了抵擋澎湖冬天的何種自然環境考驗？",
+        "q_en": "In Penghu's fields, farms are often enclosed by stone walls called 'Cai Zhai'. What winter environmental harshness were these walls built to shield crops from?",
+        "options": [
+          {
+            "zh": "強烈的鹹風與東北季風",
+            "en": "Salty winds and northeast monsoons"
+          },
+          {
+            "zh": "夏季嚴重的豪雨水患",
+            "en": "Heavy summer floods"
+          },
+          {
+            "zh": "野生動物侵襲農作物",
+            "en": "Wild animal intrusions"
+          },
+          {
+            "zh": "烈日直射導致水分蒸發",
+            "en": "Direct intense sunlight"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "澎湖秋冬季節海風夾帶鹽分吹襲，會導致作物枯萎。",
+        "hint_en": "Penghu's winter sea winds carry high salt content, which can easily wither delicate crops."
+      },
+      "culture_card": {
+        "zh": "「菜宅」又稱「宅內」，是澎湖居民用咾咕石或玄武岩堆砌的防風牆，用以擋避冬季夾帶海水鹽分的強烈東北季風（鹹雨），保護農作物得以順利生長。",
+        "en": "Cai Zhai are windbreak stone walls built from coral or basalt. They protect crops from the severe, salt-laden northeast monsoons (salty rain) during Penghu's harsh winters."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鎖港南北石塔",
+        "en": "Suogang Stone Towers"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "鎖港石塔是澎湖極具特色的信仰建築。當地居民當初建造這對高達九層的石塔，最主要的風水信仰目的是什麼？",
+        "q_en": "The nine-story Suogang Stone Towers are iconic religious structures in Penghu. What was the primary Fengshui belief behind their construction?",
+        "options": [
+          {
+            "zh": "鎮風止煞與補地理風水之不足",
+            "en": "Subdue wind demons and fix Fengshui"
+          },
+          {
+            "zh": "作為航海導航的燈塔",
+            "en": "Serve as a navigation lighthouse"
+          },
+          {
+            "zh": "抵禦海盜入侵的防禦堡壘",
+            "en": "Defense fortress against pirates"
+          },
+          {
+            "zh": "紀念在地戰役犧牲的英雄",
+            "en": "Commemorate fallen local heroes"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "澎湖地形平坦且風勢強勁，居民習慣以石塔驅邪鎮煞、保佑村落安全。",
+        "hint_en": "Penghu's flat landscape suffers from fierce winds; villagers built stone towers to ward off evil spirits and balance spiritual energy."
+      },
+      "culture_card": {
+        "zh": "澎湖缺乏高山屏障，強風肆虐，古人常建石塔作為厭勝物。鎖港南北石塔高九層，取奇數陽數，用於鎮住沙丘消退的煞氣並補足村落地形風水缺陷。",
+        "en": "Lacking mountain shields, Penghu suffers fierce winds. Residents built stone towers for spiritual warding. The Suogang Towers (9 layers) were erected to stabilize local Fengshui energy."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖巡檢司遺蹟",
+        "en": "Penghu Inspectorate Commandery"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "歷史上中央政權首次在澎湖設立正式行政機構「澎湖巡檢司」，開創澎湖與台灣設治之先河，這是發生在歷史上的哪一個朝代？",
+        "q_en": "The first official government administrative office, 'Penghu Inspectorate', was established in Penghu, marking Taiwan's earliest governance. Under which Chinese dynasty did this occur?",
+        "options": [
+          {
+            "zh": "元朝",
+            "en": "Yuan Dynasty"
+          },
+          {
+            "zh": "宋朝",
+            "en": "Song Dynasty"
+          },
+          {
+            "zh": "明朝",
+            "en": "Ming Dynasty"
+          },
+          {
+            "zh": "清朝",
+            "en": "Qing Dynasty"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該朝代由蒙古族建立，於公元 1281 年（至元十八年）正式設治。",
+        "hint_en": "Established by the Mongols, this administration was officially set up in the year 1281."
+      },
+      "culture_card": {
+        "zh": "元世祖至元十八年（1281 年），元朝設澎湖巡檢司，隸屬福建泉州同安縣，這是中國歷史政權首次在澎湖群島建立官署與行政統治，比台灣本島早了數百年。",
+        "en": "In 1281, the Yuan Dynasty set up the Penghu Inspectorate under Fujian Province. This marked the very first official government entity established in the Penghu Archipelago."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖黑糖糕由來",
+        "en": "Origin of Penghu Brown Sugar Cake"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖知名的名產「黑糖糕」，其最早的製作技術與歷史由來，可以追溯到日治時期由哪裡的移民師傅傳入澎湖？",
+        "q_en": "Penghu's iconic souvenir, Brown Sugar Cake, traces its baking techniques back to the Japanese colonial era. From where did the master bakers originate?",
+        "options": [
+          {
+            "zh": "沖繩（琉球）",
+            "en": "Okinawa (Ryukyu)"
+          },
+          {
+            "zh": "鹿兒島",
+            "en": "Kagoshima"
+          },
+          {
+            "zh": "北海道",
+            "en": "Hokkaido"
+          },
+          {
+            "zh": "靜岡",
+            "en": "Shizuoka"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該地區同樣屬於島嶼氣候，盛產黑糖並以「琉球糕」著名。",
+        "hint_en": "This island region is famous for black sugar and was known for traditional Ryukyuan cakes."
+      },
+      "culture_card": {
+        "zh": "黑糖糕源自日治時期的沖繩移民。當時沖繩糕餅師傅在馬公開店製作「琉球糕」，澎湖學徒學成後加以改良，逐漸演變成今日口感軟Q、紅遍全台的在地特產。",
+        "en": "Penghu Brown Sugar Cake originated from Okinawan bakers during Japanese rule. Local apprentices adapted the 'Ryukyu cake' recipe into today's popular, chewy signature souvenir."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖海上花火節歷史",
+        "en": "Penghu International Fireworks Festival"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖最具代表性的觀光盛會「澎湖海上花火節」，當初於 2003 年首次舉辦的歷史契機與背景是什麼？",
+        "q_en": "The iconic Penghu International Fireworks Festival began in 2003. What historical event triggered the initiation of this massive festival?",
+        "options": [
+          {
+            "zh": "走出華航重大空難陰霾並振興觀光",
+            "en": "Revitalize tourism after air crash"
+          },
+          {
+            "zh": "慶祝澎湖跨海大橋通車",
+            "en": "Celebrate Penghu Great Bridge opening"
+          },
+          {
+            "zh": "紀念澎湖開港四百年歷史",
+            "en": "Commemorate 400 years of port opening"
+          },
+          {
+            "zh": "響應千禧年國際觀光年活動",
+            "en": "Respond to International Tourism Year"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "2002 年澎湖外海發生了華航 CI611 班機空難，嚴重打擊當地旅遊業。",
+        "hint_en": "In 2002, China Airlines Flight 611 crashed off Penghu, severely impacting the island's tourism industry."
+      },
+      "culture_card": {
+        "zh": "2002 年 5 月澎湖外海不幸發生華航 CI611 空難，致使觀光業陷入谷底。澎湖縣政府於次年（2003年）舉辦澎湖海上花火節以重建觀光信心，如今已成為台灣最成功的夏日盛會之一。",
+        "en": "Following the tragic 2002 China Airlines crash off Penghu, local tourism collapsed. The county launched the Fireworks Festival in 2003 to rebuild confidence, turning it into a famous annual event."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖天后宮",
+        "en": "Penghu Tianhou Temple"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖天后宮是全台灣歷史最悠久的媽祖廟，「馬公」這個地名就是由舊稱的何種俗稱演變而來的？",
+        "q_en": "Penghu Tianhou Temple is the oldest Mazu temple in Taiwan. The city name 'Magong' evolved from which historical name of this temple?",
+        "options": [
+          {
+            "zh": "娘媽宮",
+            "en": "Niangma Temple"
+          },
+          {
+            "zh": "天妃宮",
+            "en": "Tianfei Temple"
+          },
+          {
+            "zh": "開臺宮",
+            "en": "Kaitai Temple"
+          },
+          {
+            "zh": "靖海宮",
+            "en": "Jinghai Temple"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當地居民早期親切地稱呼媽祖為「娘媽」。",
+        "hint_en": "Local residents historically called Mazu affectionately as 'Niangma'."
+      },
+      "culture_card": {
+        "zh": "澎湖天后宮早期稱為「娘媽宮」，後簡稱「媽宮」，日治時期改音譯與同音字改名為「馬公」，即今馬公市地名之由來。",
+        "en": "Penghu Tianhou Temple was originally called 'Niangma Temple', later shortened to 'Magong', which eventually became the official place name of Magong City during the Japanese era."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沈有容諭退紅毛番碑",
+        "en": "Shen Yourong Stele"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖天后宮出土的「沈有容諭退紅毛番碑」是臺灣現存最早的石碑，請問碑文中的「紅毛番」是指當時試圖佔領澎湖的哪國人？",
+        "q_en": "The 'Shen Yourong Stele' unearthed at Penghu Tianhou Temple is the oldest stele in Taiwan. Who were the 'Red-haired Barbarians' referring to?",
+        "options": [
+          {
+            "zh": "荷蘭人",
+            "en": "Dutch"
+          },
+          {
+            "zh": "西班牙人",
+            "en": "Spanish"
+          },
+          {
+            "zh": "葡萄牙人",
+            "en": "Portuguese"
+          },
+          {
+            "zh": "英國人",
+            "en": "British"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "明朝將領沈有容於 1604 年前往澎湖交涉，成功勸退該歐洲強權。",
+        "hint_en": "Ming Commander Shen Yourong successfully negotiated the withdrawal of this European power in 1604."
+      },
+      "culture_card": {
+        "zh": "1604年荷蘭將領韋麻郎率艦侵佔澎湖，明朝派沈有容前往交涉，荷蘭人最終和平撤離。此碑於1919年天后宮大修時出土，為臺灣史重要文物。",
+        "en": "In 1604, Dutch commander Wijbrand van Warwijck occupied Penghu. Ming commander Shen Yourong successfully negotiated their peaceful retreat. This stele was unearthed in 1919."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "七美雙心石滬",
+        "en": "Twin-Hearts Stone Weir in Qimei"
+      },
+      "area": {
+        "zh": "七美鄉",
+        "en": "Qimei Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖傳統的「石滬」利用玄武岩與珊瑚礁石堆砌，其主要運作原理是利用以下哪種自然現象來捕魚？",
+        "q_en": "Penghu's traditional 'stone weirs' are built with basalt and coral rocks. Which natural phenomenon do they rely on to trap fish?",
+        "options": [
+          {
+            "zh": "潮汐漲退",
+            "en": "Tidal fluctuations"
+          },
+          {
+            "zh": "洋流方向",
+            "en": "Ocean currents"
+          },
+          {
+            "zh": "季風吹襲",
+            "en": "Monsoon winds"
+          },
+          {
+            "zh": "地熱升溫",
+            "en": "Geothermal heat"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "魚群在高水位時游入石滬，水退後便無法逃脫。",
+        "hint_en": "Fish swim into the weir at high tide and are trapped when the water recedes."
+      },
+      "culture_card": {
+        "zh": "石滬是澎湖先民利用潮潮差捕魚的智慧結晶，將魚群困於滬房內。七美的雙心石滬則是目前保存最完整且造型優美的石滬之一。",
+        "en": "Stone weirs are traditional traps exploiting tidal range. The Twin-Hearts Stone Weir in Qimei is one of the best preserved and most iconic examples."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖元宵乞龜",
+        "en": "Penghu Lantern Festival Turtle Begging"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖元宵節比過年還熱鬧，傳統民俗「乞龜」象徵祈福。若信徒今年向神明乞得一隻黃金龜，隔年必須如何還願？",
+        "q_en": "During Penghu's Lantern Festival, the traditional custom of 'Turtle Begging' is practiced. If a believer gets a gold turtle this year, how must they repay it next year?",
+        "options": [
+          {
+            "zh": "加量歸還",
+            "en": "Return a larger/heavier one"
+          },
+          {
+            "zh": "原樣歸還",
+            "en": "Return the exact same size"
+          },
+          {
+            "zh": "折現捐贈",
+            "en": "Donate in cash instead"
+          },
+          {
+            "zh": "免除歸還",
+            "en": "No return required"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "俗諺說「有乞有還，再乞不難」，且還願時通常要比原本的更大或更重。",
+        "hint_en": "Custom requires returning a slightly larger or heavier turtle as a token of gratitude for the blessing."
+      },
+      "culture_card": {
+        "zh": "澎湖元宵節「乞龜」活動歷史悠久，信徒向神明擲筊求龜（米龜、金龜等），隔年須「加重還願」，象徵財富與福氣世代累積。",
+        "en": "The 'Begging for Turtles' ritual during Lantern Festival involves asking Mazu for gold or rice turtles. Devotees return a larger one the following year to symbolise accumulating blessings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖菜宅與咾咕石",
+        "en": "Penghu Vegetable Houses and Coral Stone Walls"
+      },
+      "area": {
+        "zh": "望安鄉",
+        "en": "Wangan Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖傳統農田周圍常建有防風石牆（菜宅），主要使用的材料除了玄武岩外，還有哪種取材自海洋的天然石材？",
+        "q_en": "Traditional farmland in Penghu is surrounded by windbreak walls (Vegetable Houses). Besides basalt, which marine material was traditionally used to build them?",
+        "options": [
+          {
+            "zh": "咾咕石（珊瑚礁化石）",
+            "en": "Coral stone (Fossilized coral reef)"
+          },
+          {
+            "zh": "花崗岩",
+            "en": "Granite"
+          },
+          {
+            "zh": "大理石",
+            "en": "Marble"
+          },
+          {
+            "zh": "頁岩",
+            "en": "Shale"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種質地多孔、粗糙的化石石材，常見於舊式民宅與菜宅牆體。",
+        "hint_en": "A porous, rough fossilized stone harvested from dead coral reefs around the islands."
+      },
+      "culture_card": {
+        "zh": "澎湖東北季風強烈，先民堆砌「咾咕石」（珊瑚礁石灰岩）與玄武岩擋風保護農作物，形成獨特的「菜宅」農藝景觀。",
+        "en": "Due to harsh winter monsoons, villagers used coral stone (Ryukyu limestone) and basalt to build wall enclosures called 'Vegetable Houses'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖黑糖糕",
+        "en": "Penghu Brown Sugar Cake"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖著名特產「黑糖糕」最初是由日治時期的日本沖繩移民傳入，原本在當地民俗中主要充當何種用途的供品？",
+        "q_en": "Penghu's famous brown sugar cake was introduced by Japanese immigrants from Okinawa. What was its main original use in traditional customs?",
+        "options": [
+          {
+            "zh": "廟會與祭祀供品",
+            "en": "Temple festivals and rituals"
+          },
+          {
+            "zh": "婚禮聘禮",
+            "en": "Wedding dowry"
+          },
+          {
+            "zh": "滿月彌月禮",
+            "en": "Baby full-month gifts"
+          },
+          {
+            "zh": "中秋賞月點心",
+            "en": "Mid-Autumn snacks"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "原本稱為「琉球糕」，早期僅在特定節慶與拜拜祭祀時製作。",
+        "hint_en": "Originally known as 'Ryukyu Cake', it was primarily baked as an offering for religious rites and temple events."
+      },
+      "culture_card": {
+        "zh": "黑糖糕源自日治時期琉球糕餅師傅傳授的技藝，早期稱為「琉球糕」，是澎湖人祭拜神明與祖先的特定祭品，後來才發展為知名伴手禮。",
+        "en": "Brown sugar cake stems from Ryukyuan bakers during the Japanese colonial era. Originally a sacred offering for ancestral and temple rituals, it evolved into a beloved souvenir."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西嶼西臺",
+        "en": "Xiyu Western Fort"
+      },
+      "area": {
+        "zh": "西嶼鄉",
+        "en": "Xiyu Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "國定古蹟「西嶼西臺」是澎湖保存最完整的清代砲臺，該砲臺是在哪一場歷史戰役後，由臺灣巡撫劉銘傳籌建以加強海防的？",
+        "q_en": "The national historic site Xiyu Western Fort was rebuilt by Governor Liu Mingchuan to bolster coastal defense following which war?",
+        "options": [
+          {
+            "zh": "中法戰爭（清法戰爭）",
+            "en": "Sino-French War"
+          },
+          {
+            "zh": "甲午戰爭",
+            "en": "First Sino-Japanese War"
+          },
+          {
+            "zh": "鴉片戰爭",
+            "en": "Opium War"
+          },
+          {
+            "zh": "八國聯軍",
+            "en": "Boxer Rebellion"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該戰役期間法軍曾占領澎湖，促使清廷意識到澎湖戰略地位的重要性。",
+        "hint_en": "During this war, the French navy occupied Penghu, prompting the Qing court to fortify the islands."
+      },
+      "culture_card": {
+        "zh": "1885年中法戰爭澎湖失守，戰後清廷命劉銘傳加強海防，於西嶼興建西臺與東臺新式砲臺，配備阿姆斯壯大砲。",
+        "en": "After the Sino-French War (1884-1885) exposed Penghu's vulnerability, Qing Governor Liu Mingchuan built modern forts equipped with Armstrong guns on Xiyu."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "通樑古榕",
+        "en": "Tongliang Great Banyan Tree"
+      },
+      "area": {
+        "zh": "白沙鄉",
+        "en": "Baisha Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "白沙鄉通樑保安宮前著名的「通樑古榕」已有數百年歷史，傳說這棵龐大的榕樹群最初是由何種契機栽種下來的？",
+        "q_en": "The centuries-old Tongliang Great Banyan Tree in front of Bao-an Temple is famous for its vast canopy. How did it legendarily originate?",
+        "options": [
+          {
+            "zh": "商船漂流倖存的幼苗",
+            "en": "A sapling salvaged from a shipwreck"
+          },
+          {
+            "zh": "鄭成功親手種植",
+            "en": "Planted personally by Koxinga"
+          },
+          {
+            "zh": "荷蘭總督贈送的禮物",
+            "en": "A gift from a Dutch Governor"
+          },
+          {
+            "zh": "乾隆皇帝御賜的樹種",
+            "en": "Seeds bestowed by Emperor Qianlong"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "相傳清朝一艘商船在澎湖海域沉沒，居民救起船上盆栽並改植於廟前。",
+        "hint_en": "Legend says a merchant ship wrecked nearby in the Qing dynasty, and local villagers saved a potted sapling from the wreck."
+      },
+      "culture_card": {
+        "zh": "相傳清康熙年間一艘商船於通樑海域遇難，僅存一盆榕樹幼苗，由當地居民拾起並植於保安宮前，經數百年長成擁有近百條氣根的巨大樹冠。",
+        "en": "Legend holds that during the Qing Dynasty, a shipwrecked trader left a single surviving banyan potted plant. Villagers planted it near the temple, and it grew into nearly 100 aerial roots."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "二崁聚落",
+        "en": "Erkan Historical Village"
+      },
+      "area": {
+        "zh": "西嶼鄉",
+        "en": "Xiyu Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "二崁聚落是臺灣首創的傳統聚落保存區，此聚落的居民幾乎清一色姓陳，且建築牆面常鑲嵌與閩南褒歌文化相關的何種裝飾？",
+        "q_en": "Erkan Historical Village is Taiwan's first preserved historic village. Its villagers mostly share the surname Chen. What poetic local tradition is displayed on walls?",
+        "options": [
+          {
+            "zh": "二崁褒歌文創俚語",
+            "en": "Erkan Taiwanese Folk Verses (Bao-ge)"
+          },
+          {
+            "zh": "古典詩詞石雕",
+            "en": "Classical Chinese poem carvings"
+          },
+          {
+            "zh": "西方宗教聖經節錄",
+            "en": "Western Bible scripture excerpts"
+          },
+          {
+            "zh": "日本俳句陶瓷片",
+            "en": "Japanese Haiku ceramic tiles"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種用閩南語朗誦或吟唱的在地即興常民歌謠。",
+        "hint_en": "A traditional local improvised folk singing style recited in the Taiwanese/Hokkien dialect."
+      },
+      "culture_card": {
+        "zh": "二崁聚落以陳姓宗族為主，保留豐富的閩南古厝建築與「二崁褒歌」。褒歌是澎湖常民用閩南語創作的吟唱短詩，反映傳統庶民生活與情感。",
+        "en": "Erkan Village is a well-preserved single-clan (Chen) Minnan settlement famous for 'Bao-ge' folk verses, short improvised poems sung in Taiwanese Hokkien about daily life."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖石敢當與風塔",
+        "en": "Penghu Shigandang and Wind Towers"
+      },
+      "area": {
+        "zh": "湖西鄉",
+        "en": "Huxi Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖各村落路口或海岸邊立有極高密度的「石敢當」與「風塔」，其最主要的信仰功能是為了對抗澎湖哪種惡劣的自然環境？",
+        "q_en": "High concentrations of 'Shigandang' (stone tablets) and wind towers are placed across Penghu. What harsh environmental condition were they built to ward off?",
+        "options": [
+          {
+            "zh": "強烈的冬季東北季風",
+            "en": "Strong winter northeast monsoons"
+          },
+          {
+            "zh": "頻繁的地震災害",
+            "en": "Frequent earthquake damage"
+          },
+          {
+            "zh": "夏季嚴重的梅雨水患",
+            "en": "Severe summer plum rains"
+          },
+          {
+            "zh": "酷熱的夏日旱災",
+            "en": "Extreme summer droughts"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "每年秋冬襲來的強風挾帶鹽分（風煞），會摧毀作物與民宅。",
+        "hint_en": "The howling winds during autumn and winter carry salty spray that damages crops and spirits."
+      },
+      "culture_card": {
+        "zh": "澎湖秋冬強烈的東北季風夾帶鹹雨，稱為「風煞」。先民設置石敢當、風塔與風獅爺，希望透過神聖符碼鎮風止煞、祈求村落平安。",
+        "en": "Penghu's harsh winter northeast monsoons bring salty wind spray. Locals erected Shigandang stone steles, wind towers, and wind lion figures to ward off bad spirits and calm the winds."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖天后宮",
+        "en": "Penghu Tianhou Temple"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖天后宮是全台灣歷史最悠久的媽祖廟，廟內保存著一塊台灣現存最早的立碑「沈有容諭退紅毛番韋麻郎等碑」，請問當年的「紅毛番」是指哪國人？",
+        "q_en": "Penghu Tianhou Temple is the oldest Mazu temple in Taiwan. It houses Taiwan's oldest stele, 'Shen Yourong Repelling the Red-Haired Barbarians'. Who were the 'Red-Haired Barbarians'?",
+        "options": [
+          {
+            "zh": "荷蘭人",
+            "en": "The Dutch"
+          },
+          {
+            "zh": "西班牙人",
+            "en": "The Spanish"
+          },
+          {
+            "zh": "葡萄牙人",
+            "en": "The Portuguese"
+          },
+          {
+            "zh": "英國人",
+            "en": "The British"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1604年該國將領韋麻郎率艦佔領澎湖求商，後被明朝將領沈有容交涉勸退。",
+        "hint_en": "In 1604, commander Wybrand van Warwijck occupied Penghu for trade but was persuaded to leave by Ming commander Shen Yourong."
+      },
+      "culture_card": {
+        "zh": "「沈有容諭退紅毛番韋麻郎等碑」於1919年天后宮大修時在壇下出土，證實了1604年明朝將領沈有容不兵而退荷蘭將領韋麻郎的歷史事件，是台灣現存年代最早的碑刻歷史文物。",
+        "en": "Discovered in 1919, the stele commemorates Ming commander Shen Yourong peacefully persuading Dutch commander Wybrand van Warwijck to withdraw in 1604. It is the oldest surviving historical stone stele in Taiwan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "二崁聚落保存區",
+        "en": "Erkan Historical Village"
+      },
+      "area": {
+        "zh": "西嶼鄉",
+        "en": "Xiyu Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖二崁聚落保存了完整的閩南傳統古厝，當地居民為了防風與取材方便，常用何種特殊的在地海洋生物化石材料來興建房屋牆面？",
+        "q_en": "Erkan Historical Village preserves traditional Minnan architecture. To resist strong winds, local residents built walls using which unique fossilized marine material?",
+        "options": [
+          {
+            "zh": "咾咕石（珊瑚礁石灰岩）",
+            "en": "Coral Stone (Fossilized Coral Limestone)"
+          },
+          {
+            "zh": "貝殼砂",
+            "en": "Shell Sand"
+          },
+          {
+            "zh": "黑色玄武岩柱",
+            "en": "Basalt Column"
+          },
+          {
+            "zh": "珍珠母貝",
+            "en": "Mother of Pearl"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種材料是由海底珊瑚礁死亡堆積形成的石灰岩，質地多孔且能防風阻鹽。",
+        "hint_en": "This material consists of dead coral reef limestone, which is porous and excellent at blocking salt and wind."
+      },
+      "culture_card": {
+        "zh": "「咾咕石」是澎湖海域常見的珊瑚礁石灰岩。澎湖先民因海島木材缺乏且冬季季風強烈，採掘海邊的咾咕石與玄武岩做為主要建材，形成極具特色的海島民居建築文化。",
+        "en": "'Coral stone' (Laogu stone) comes from fossilized coral reefs. Lacking timber and facing severe winter monsoons, Penghu ancestors mined coral stone and basalt to build hardy island dwellings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖元宵乞龜",
+        "en": "Penghu Lantern Festival Begging Turtle"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖元宵節期間比過年還要熱鬧，各廟宇會舉辦傳統的「乞龜」活動。信徒向神明祈求由麵龜、黃金或米堆成的神龜，通常約定來年要如何歸還？",
+        "q_en": "During the Lantern Festival in Penghu, temples hold the 'Begging Turtle' event. When worshippers pray for turtle statues made of rice or gold, how do they return them the next year?",
+        "options": [
+          {
+            "zh": "加倍或加量奉還",
+            "en": "Return with extra interest or volume"
+          },
+          {
+            "zh": "原物照價買回",
+            "en": "Buy back at original price"
+          },
+          {
+            "zh": "無需歸還只需叩謝",
+            "en": "No return needed, only prayer"
+          },
+          {
+            "zh": "捐贈給其他廟宇",
+            "en": "Donate to other temples"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種向神明借貸福氣的制度，講求誠信與感恩，願望實現後需加碼歸還。",
+        "hint_en": "It functions as a spiritual credit system; after receiving divine blessings, one returns the loan with extra interest next year."
+      },
+      "culture_card": {
+        "zh": "澎湖有「元宵大於過年」的說法。乞龜文化代表祈求平安長壽，信徒聖擲聖筊得龜後，次年必須「加倍奉還」，使神龜逐年增大，從早期的花生龜、粉龜演變成今日重達數萬斤的米龜或黃金龜。",
+        "en": "In Penghu, Lantern Festival is celebrated even more grandly than Lunar New Year. Devotees win rice or gold turtles through divination blocks and must return larger ones the following year as gratitude."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西嶼西臺",
+        "en": "Xiyu Western Fort"
+      },
+      "area": {
+        "zh": "西嶼鄉",
+        "en": "Xiyu Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於西嶼鄉的清代古堡「西嶼西臺」，是中法戰爭後為了加強海防而興建的現代化砲台。請問當年主持興建這座砲台的清朝巡撫是哪一位歷史人物？",
+        "q_en": "Xiyu Western Fort was constructed after the Sino-French War to strengthen coastal defense. Which Qing Dynasty Governor led the construction of this fort?",
+        "options": [
+          {
+            "zh": "劉銘傳",
+            "en": "Liu Mingchuan"
+          },
+          {
+            "zh": "沈葆楨",
+            "en": "Shen Baozhen"
+          },
+          {
+            "zh": "丁日昌",
+            "en": "Ding Richang"
+          },
+          {
+            "zh": "藍鼎元",
+            "en": "Lan Dingyuan"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位官員也是台灣建省後的第一任台灣巡撫，大力推動台灣鐵路與洋務運動。",
+        "hint_en": "This official was also the first Governor of Taiwan Province, famous for modernizing Taiwan's railways and defenses."
+      },
+      "culture_card": {
+        "zh": "1885年中法戰爭爆發，法軍曾攻佔澎湖。戰後台灣巡撫劉銘傳積極籌防，聘請外國工程師在澎湖興建西嶼西臺等四座現代化砲台，配備阿姆斯壯大砲，拱衛澎湖海峽。",
+        "en": "After French forces occupied Penghu during the 1885 Sino-French War, Governor Liu Mingchuan hired foreign engineers to build modern forts like Xiyu Western Fort, equipped with Armstrong cannons."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "七美雙心石滬",
+        "en": "Twin-Hearts Stone Weir in Qimei"
+      },
+      "area": {
+        "zh": "七美鄉",
+        "en": "Qimei Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "七美島上著名的雙心石滬聞名遐邇，這種古老的陷阱漁法利用了何種自然現象，讓魚群在退潮時困於石牆圍成的滬房內，以便漁民捕撈？",
+        "q_en": "The famous Twin-Hearts Stone Weir in Qimei uses an ancient trapping technique. Which natural phenomenon traps fish inside the stone walls as the tide goes out?",
+        "options": [
+          {
+            "zh": "潮汐起伏變化",
+            "en": "Tidal fluctuation"
+          },
+          {
+            "zh": "洋流溫度差異",
+            "en": "Ocean current temperature difference"
+          },
+          {
+            "zh": "季風方向改變",
+            "en": "Monsoon direction change"
+          },
+          {
+            "zh": "太陽光照引誘",
+            "en": "Sunlight attraction"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "魚群在漲潮時游入石牆內覓食，退潮時海水位下降而出不去。",
+        "hint_en": "Fish swim over the submerged walls at high tide and get trapped as water recedes at low tide."
+      },
+      "culture_card": {
+        "zh": "石滬是澎湖先民智慧的結晶，利用玄武岩與咾咕石在潮間帶堆砌石牆。漲潮時魚群順著潮水游入，退潮時水面下降，魚群受困於「滬房」內，實現永續的無動力捕魚方式。",
+        "en": "Stone weirs are traditional intertidal fish traps built from basalt and coral stones. Fish enter with the high tide and become trapped inside the chambers when the tide ebbs."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鎖港石塔",
+        "en": "Suogang Stone Pagoda"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖因地勢平坦且東北季風強勁，許多聚落會建造「石塔」或「石圍」來鎮風止煞。位於馬公市的鎖港石塔共有九層，請問其主要信仰功能為何？",
+        "q_en": "Due to Penghu's flat terrain and harsh winter monsoons, villages built stone pagodas to ward off evil spirits. What is the primary spiritual purpose of the Suogang Stone Pagoda?",
+        "options": [
+          {
+            "zh": "補風水不足與鎮風止煞",
+            "en": "Fulfill Fengshui needs and ward off fierce winds/evil"
+          },
+          {
+            "zh": "作為海上航行的燈塔",
+            "en": "Function as a maritime lighthouse"
+          },
+          {
+            "zh": "存放高僧舍利的佛塔",
+            "en": "Store Buddhist relics"
+          },
+          {
+            "zh": "儲水防旱的宗教建築",
+            "en": "Store water against droughts"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "澎湖無高山遮蔽，東北季風猛烈，在地人建造石塔作為辟邪鎮煞的「石敢當」延伸。",
+        "hint_en": "Penghu has no mountains to shield strong winds; stone pagodas act as large-scale talisman structures to subdue spiritual and physical threats."
+      },
+      "culture_card": {
+        "zh": "澎湖地勢低平，缺乏天然屏障阻擋九降風。居民為了彌補地理風水的瑕疵、抵禦煞氣，發展出獨特的「鎮風石塔」文化。鎖港石塔分南北兩塔，為九層層疊玄武岩結構，具鎮風消災之意。",
+        "en": "Lacking mountains to block severe winter monsoons, Penghu locals built stone pagodas based on Fengshui principles. The Suogang Pagodas (North and South) were constructed to ward off strong winds and sinister forces."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "七美人塚",
+        "en": "Tomb of Seven Virgins"
+      },
+      "area": {
+        "zh": "七美鄉",
+        "en": "Qimei Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖七美島的島名源自於明朝末年的一段悲壯傳說「七美人塚」。相傳當時有七位女子為了抵抗侵擾的何種外敵，選擇投井自盡以保貞潔？",
+        "q_en": "The name of Qimei Island originates from the legend of the 'Tomb of Seven Virgins'. Which foreign invaders were the seven women resisting when they chose to jump into a well?",
+        "options": [
+          {
+            "zh": "倭寇（日本海盜）",
+            "en": "Wako (Japanese pirates)"
+          },
+          {
+            "zh": "紅毛番（荷蘭人）",
+            "en": "Red-haired Barbarians (Dutch)"
+          },
+          {
+            "zh": "法國海軍",
+            "en": "French Navy"
+          },
+          {
+            "zh": "清朝水師",
+            "en": "Qing Navy"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "明朝時期活躍於中國東南沿海的海盜群體。",
+        "hint_en": "A pirate group active along the southeastern coast of China during the Ming Dynasty."
+      },
+      "culture_card": {
+        "zh": "相傳明代嘉靖年間，倭寇入侵大嶼（今七美島），村內七位女子在山上割草時遇襲，為保貞潔集體投井自盡。後人填井立塚，塚旁長出七株四季常青的香花樹（香花楸），該島後來也改名為「七美島」。",
+        "en": "Legend has it that during the Ming Dynasty, seven local women jumped into a well to protect their chastity when Japanese pirates raided the island. Seven evergreen trees grew beside the tomb, inspiring the island's name, Qimei ('Seven Beauties')."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖黑糖糕",
+        "en": "Penghu Brown Sugar Cake"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖知名特產「黑糖糕」，其最早的製作技術是在日治時期由哪一個日本地區的糕餅師傅傳入澎湖，再經過在地改良而成為代表性美食？",
+        "q_en": "Penghu's signature treat, Brown Sugar Cake, originated during the Japanese rule. Baker masters from which Japanese prefecture introduced the original recipe to Penghu?",
+        "options": [
+          {
+            "zh": "沖繩縣",
+            "en": "Okinawa Prefecture"
+          },
+          {
+            "zh": "北海道",
+            "en": "Hokkaido"
+          },
+          {
+            "zh": "京都府",
+            "en": "Kyoto Prefecture"
+          },
+          {
+            "zh": "鹿兒島縣",
+            "en": "Kagoshima Prefecture"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該日本地區同樣位於南方、富含黑糖產業與海島文化。",
+        "hint_en": "This Japanese prefecture is also a southern island region renowned for its sugarcane and brown sugar."
+      },
+      "culture_card": {
+        "zh": "黑糖糕源自日治時期沖繩移民帶來的「琉球糕」（Ryukyu Rice Cake）。日本糕餅師傅在馬公開設餅鋪製作黑糖糕，最初用於祭祀與節慶，後來經澎湖在地業者改良口感，成為如今風靡全台的澎湖必買伴手禮。",
+        "en": "Penghu Brown Sugar Cake evolved from Okinawan traditional rice cakes brought by Japanese immigrants. Originally used for ritual offerings, local bakers refined the recipe into today's famous island souvenir."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖菜宅",
+        "en": "Penghu Vegetable Box (Caicai)"
+      },
+      "area": {
+        "zh": "望安鄉",
+        "en": "Wangan Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖農民為了在強烈的東北季風吹襲下保護農作物，會利用咾咕石或玄武岩堆砌成矮牆圍繞農田，這種獨特的農業景觀在在地稱為什麼？",
+        "q_en": "To protect crops from strong winter monsoons, Penghu farmers build low walls of coral stone or basalt around fields. What is this unique agricultural landscape called locally?",
+        "options": [
+          {
+            "zh": "菜宅（石牆菜園）",
+            "en": "Caicai (Vegetable Box / Stone Walled Garden)"
+          },
+          {
+            "zh": "石圍仔",
+            "en": "Shiweizai"
+          },
+          {
+            "zh": "防風堡",
+            "en": "Windproof Fort"
+          },
+          {
+            "zh": "風牆網",
+            "en": "Wind Net Wall"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種建築字面意思是「蔬菜的住宅」，為農作物遮風避鹽。",
+        "hint_en": "The literal meaning is 'house for vegetables', providing shelter against wind and airborne salt."
+      },
+      "culture_card": {
+        "zh": "「菜宅」又稱「宅內」，是澎湖應對嚴酷氣候的智慧。冬天東北季風挾帶鹹沙（鹽霧），農作極易枯死，農民因而在田地北面與西面堆砌咾咕石牆，營造微氣候區以保護花生、高粱與蔬菜成長。",
+        "en": "'Caicai' (Vegetable Houses) are stone-walled fields created to counter harsh winter winds and salt spray. Farmers build walls around plots to create microclimates for crops like peanuts and vegetables."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "四眼井",
+        "en": "Siyan Well (Four-Eyed Well)"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬公中央老街上的古蹟「四眼井」，開鑿於明代，因井口覆蓋開有四個圓孔的花崗岩石板而得名。請問當時設計四個井孔的主要目的是什麼？",
+        "q_en": "The historic Siyan Well in Magong Central Street was dug in the Ming Dynasty and features a granite cover with four holes. What was the main functional reason for four holes?",
+        "options": [
+          {
+            "zh": "避免民眾爭相汲水落井並維持秩序",
+            "en": "Prevent people from falling into the large opening and maintain order"
+          },
+          {
+            "zh": "方便過濾不同水質",
+            "en": "Filter different water qualities"
+          },
+          {
+            "zh": "代表四季平安的風水涵義",
+            "en": "Symbolize safety in four seasons via Fengshui"
+          },
+          {
+            "zh": "提供四個家族分別專用",
+            "en": "Provide exclusive access to four specific families"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這口井其實底層是同一個巨大的深水井，設四個孔能讓多人同時取水並防止安全意外。",
+        "hint_en": "It is actually one large cavernous well underneath; four small top openings allowed multiple users while preventing falls."
+      },
+      "culture_card": {
+        "zh": "四眼井（四穴井）構造十分特殊，下方為一口深廣的大井，井水終年不枯。為防止民眾取水時不慎墜落井中，且便於多人同時汲水避免爭執，先民特製帶有四個圓圓汲水孔的花崗岩石板覆蓋於井口。",
+        "en": "Siyan Well consists of a single large underground reservoir. Early locals covered it with a slab containing four separate holes to prevent people from falling in and to allow multiple residents to draw water simultaneously."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖天后宮",
+        "en": "Penghu Tianhou Temple"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖天后宮是全台灣歷史最悠久的媽祖廟，廟內保存了一塊台灣現存最早的碑刻。請問這塊石碑記載了哪一位明朝將領勸退荷蘭人的歷史事件？",
+        "q_en": "Penghu Tianhou Temple is Taiwan's oldest Mazu temple and houses Taiwan's oldest surviving stone stele. Which Ming Dynasty general's diplomatic victory over the Dutch is recorded on it?",
+        "options": [
+          {
+            "zh": "沈有容",
+            "en": "Shen Yourong"
+          },
+          {
+            "zh": "鄭成功",
+            "en": "Koxinga (Zheng Chenggong)"
+          },
+          {
+            "zh": "施琅",
+            "en": "Shi Lang"
+          },
+          {
+            "zh": "俞大猷",
+            "en": "Yu Dayou"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "碑文標題為「沈有容諭退紅毛番韋麻郎等」。",
+        "hint_en": "The inscription title reads 'Shen Yourong Repels the Red-Haired Barbarians'."
+      },
+      "culture_card": {
+        "zh": "『沈有容諭退紅毛番韋麻郎等』碑立於1604年，是臺灣現存年代最早的石碑。當時明朝將領沈有容親赴澎湖與荷蘭艦隊司令韋麻郎談判，成功不費一兵一卒使荷軍退兵。",
+        "en": "Erected in 1604, the 'Shen Yourong Stele' is the oldest stone tablet in Taiwan. It commemorates Ming commander Shen Yourong successfully persuading Dutch Commander Wybrand van Warwijck to withdraw without bloodshed."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖菜宅",
+        "en": "Penghu Caizhai (Vegetable Walls)"
+      },
+      "area": {
+        "zh": "湖西鄉",
+        "en": "Huxi Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖冬季強烈的東北季風夾帶鹹末（鹹雨），當地農民自古利用玄武岩或珊瑚礁石築起圍牆保護農作物。這種獨特的農業景觀稱為什麼？",
+        "q_en": "In winter, Penghu experiences harsh northeast monsoons with salty sea spray. Local farmers historically built stone walls from basalt or coral reef to protect crops. What is this unique landscape called?",
+        "options": [
+          {
+            "zh": "菜宅",
+            "en": "Caizhai (Vegetable Wall)"
+          },
+          {
+            "zh": "石滬",
+            "en": "Stone Weir"
+          },
+          {
+            "zh": "蜂巢牆",
+            "en": "Honeycomb Wall"
+          },
+          {
+            "zh": "防風林",
+            "en": "Windbreak Forest"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "字面意思為「給農作物住的住宅」。",
+        "hint_en": "The name literally translates to 'Houses for Vegetables'."
+      },
+      "culture_card": {
+        "zh": "「菜宅」又稱「宅內」，是澎湖先民因應嚴酷風鹹氣候所創造的常民智慧。農民使用當地質地多孔的硨磲石（咾咕石）或玄武岩堆砌防風牆，保護高粱、花生與蔬菜。",
+        "en": "Caizhai (Vegetable Walls) reflect local ecological wisdom. Farmers stack porous coral rocks (Lagu stones) or basalt rocks around small farming plots to shield crops like peanuts and sorghum from cold, salty winter winds."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖元宵乞龜習俗",
+        "en": "Penghu Lantern Festival Turtle Begging Custom"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖元宵節比春節還熱鬧，傳統宗教儀式中民眾會向神明祈求由平安米、麵線或黃金製成的吉祥物，隔年再加倍奉還。請問這種習俗稱為什麼？",
+        "q_en": "Lantern Festival in Penghu is even livelier than Lunar New Year. Believers ask deities for auspicious turtle figures made of rice, noodles, or gold, promising to return more the next year. What is this custom called?",
+        "options": [
+          {
+            "zh": "乞龜",
+            "en": "Turtle Begging (Qi Gui)"
+          },
+          {
+            "zh": "搶孤",
+            "en": "Grappling with Ghosts (Qiang Gu)"
+          },
+          {
+            "zh": "炸蜂炮",
+            "en": "Beehive Firecrackers"
+          },
+          {
+            "zh": "迎王船",
+            "en": "King Boat Ceremony"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "烏龜在閩南文化中代表長壽與靈性，儀式名稱包含「乞求」之意。",
+        "hint_en": "Turtles symbolize longevity in Minnan culture, and the name contains the word 'begging'."
+      },
+      "culture_card": {
+        "zh": "澎湖有「元宵大於年」的說法。「乞龜」代表向神明借取祥龜祈求平安，若求得必須在次年加倍還龜（加還）。如今龜體材質從早期米龜、花生龜演變至黃金龜與金錢龜，熱鬧非凡。",
+        "en": "In Penghu, the Lantern Festival is celebrated even more grandly than New Year's Day. 'Begging for Turtles' involves casting divination blocks to win rice or gold turtle models from gods for good luck, returning larger ones the following year."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "七美雙心石滬",
+        "en": "Qimei Twin-Heart Stone Weir"
+      },
+      "area": {
+        "zh": "七美鄉",
+        "en": "Qimei Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "七美島著名的「雙心石滬」是利用潮汐差捕魚的傳統陷阱。請問石滬建造時主要使用了當地哪兩種天然石頭堆砌而成？",
+        "q_en": "The Twin-Heart Stone Weir on Qimei Island is an ancient intertidal fish trap. Which two natural stone materials native to Penghu were stacked to build these stone weirs?",
+        "options": [
+          {
+            "zh": "玄武岩與珊瑚礁石",
+            "en": "Basalt and Coral Reef Stone"
+          },
+          {
+            "zh": "花崗岩與大理石",
+            "en": "Granite and Marble"
+          },
+          {
+            "zh": "安山岩與石灰岩",
+            "en": "Andesite and Limestone"
+          },
+          {
+            "zh": "砂岩與頁岩",
+            "en": "Sandstone and Shale"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "澎湖全境多黑色的火山岩，搭配海洋中常見的珊瑚鈣化結石。",
+        "hint_en": "Combine Penghu's dark volcanic rock with marine calcified coral rocks."
+      },
+      "culture_card": {
+        "zh": "石滬是新石器時代留存至今的潮間帶捕魚智慧。利用玄武岩沉重堅硬作為基底，搭配質地多孔且具黏合效果的珊瑚礁石（咾咕石）互相嵌合，無需水泥即可抵禦波浪沖刷。",
+        "en": "Stone weirs are ancient fishing traps built in tidal zones. Using heavy basalt for foundations combined with porous coral stones, fishermen created sturdy walls without cement to catch fish trapped by receding tides."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "四眼井",
+        "en": "Four-Eyed Well"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬公市中央老街有一口數百年歷史的「四眼井」，花崗岩井蓋上有四個汲水孔。請問當初設計成四個孔的主要歷史原因為何？",
+        "q_en": "Located in Magong Central Street, the historic Four-Eyed Well has a granite slab cover with four openings. What was the primary historical reason for constructing four holes over a single well?",
+        "options": [
+          {
+            "zh": "避免民眾汲水過久爭執與跌落",
+            "en": "To prevent water-fetching disputes and accidental falls"
+          },
+          {
+            "zh": "象徵四季平安與四方來財",
+            "en": "To symbolize four peaceful seasons and incoming wealth"
+          },
+          {
+            "zh": "分別為洗菜與飲用水專用",
+            "en": "To designate dedicated holes for drinking vs. washing"
+          },
+          {
+            "zh": "配合四大家族劃分用水權",
+            "en": "To divide water extraction rights among four major families"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "古時水資源珍貴、人口稠密，且井口過大容易發生意外。",
+        "hint_en": "Think about safety and efficiency when multiple households fetch water simultaneously."
+      },
+      "culture_card": {
+        "zh": "四眼井開鑿於明代，原為一口大深井。由於出水量極為豐富，為避免居民同時汲水發生擁擠爭執，並防範孩童不慎掉入井中，先民遂蓋上花崗石板，開鑿四個汲水孔供多人同時使用。",
+        "en": "Dug during the Ming Dynasty, the Four-Eyed Well originally was one wide, deep well with abundant groundwater. To stop residents from arguing while queuing and to prevent children from falling in, a stone slab with four holes was installed."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "二崁聚落保存區",
+        "en": "Erkan Historic Village"
+      },
+      "area": {
+        "zh": "西嶼鄉",
+        "en": "Xiyu Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西嶼鄉二崁聚落是台灣罕見的單一姓氏保存聚落。聚落建築多以澎湖玄武岩與硨磲石建造，請問該聚落全村居民多為何種姓氏？",
+        "q_en": "Erkan Village in Xiyu Township is a rare single-surname heritage village built with local basalt and coral stone. What is the predominant original surname shared by the villagers?",
+        "options": [
+          {
+            "zh": "陳姓",
+            "en": "Chen"
+          },
+          {
+            "zh": "林姓",
+            "en": "Lin"
+          },
+          {
+            "zh": "黃姓",
+            "en": "Huang"
+          },
+          {
+            "zh": "張姓",
+            "en": "Zhang"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "台灣第一大姓氏，二崁陳家古厝亦為當地代表性古蹟。",
+        "hint_en": "It is the most common surname in Taiwan; the Chen Family Clan House is a key landmark."
+      },
+      "culture_card": {
+        "zh": "二崁聚落始祖陳延益於明末清初從福建漳州遷居至此。聚落內皆為陳氏宗親，建築融合金門閩南式大厝風格與澎湖在地玄武岩、咾咕石材，是台灣第一個獲指定劃定的歷史聚落保存區。",
+        "en": "Founded by Chen Yan-yi in the 17th century, Erkan Village is inhabited almost exclusively by the Chen clan. The village features traditional Minnan architecture constructed from native basalt and coral limestone."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西嶼西臺",
+        "en": "Xiyu East Fort (Xitai Ancient Fortress)"
+      },
+      "area": {
+        "zh": "西嶼鄉",
+        "en": "Xiyu Township"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "清領時期為了防衛澎湖海疆，清朝巡撫劉銘傳於清法戰爭後修建了西嶼西臺。請問當時城門上由誰親自題字寫下「西嶼西臺」？",
+        "q_en": "To fortify Penghu's defenses after the Sino-French War, Qing Governor Liu Mingchuan ordered the reconstruction of the Xiyu Fortress. Who personally wrote the inscription 'Xiyu Xitai' above the fort entrance?",
+        "options": [
+          {
+            "zh": "李鴻章",
+            "en": "Li Hongzhang"
+          },
+          {
+            "zh": "劉銘傳",
+            "en": "Liu Mingchuan"
+          },
+          {
+            "zh": "沈抱真",
+            "en": "Shen Baozhen"
+          },
+          {
+            "zh": "光緒皇帝",
+            "en": "Emperor Guangxu"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "他也是台灣首任巡撫，推動台灣鐵路與現代化建設。",
+        "hint_en": "He was Taiwan's first Governor, responsible for railway development and modernization."
+      },
+      "culture_card": {
+        "zh": "西嶼西臺（西嶼古堡）建於1887年，由臺灣首任巡撫劉銘傳籌劃，聘請德國工程師設計。門額上「西嶼西臺」四字即為劉銘傳親筆所題。堡內設有完備的拱頂隧道與阿姆斯壯大砲砲座。",
+        "en": "Built in 1887 by Taiwan's first Governor, Liu Mingchuan, Xiyu Xitai Fortress was designed with European engineering assistance. Liu Mingchuan himself inscribed the four Chinese characters above the archway entrance."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖文石",
+        "en": "Penghu Wen-shi Stone"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖地質特殊，產有一種名為「文石」的珍貴礦物，其文理斑斕且世界僅澎湖與哪一個國家（地區）有產出高品質文石？",
+        "q_en": "Penghu produces a famous, beautifully patterned mineral known as 'Wen-shi' (Pentanstone). Besides Penghu, which other global location is recognized as the only major producer of fine quality Wen-shi?",
+        "options": [
+          {
+            "zh": "義大利西西里島",
+            "en": "Sicily, Italy"
+          },
+          {
+            "zh": "日本沖繩",
+            "en": "Okinawa, Japan"
+          },
+          {
+            "zh": "美國夏威夷",
+            "en": "Hawaii, USA"
+          },
+          {
+            "zh": "澳洲塔斯馬尼亞",
+            "en": "Tasmania, Australia"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "位於地中海最大的島嶼，同樣具備火山地質。",
+        "hint_en": "Located in the Mediterranean, this major Italian island shares volcanic geology."
+      },
+      "culture_card": {
+        "zh": "澎湖文石形成於玄武岩氣孔中，經碳酸鈣與多種礦物質長期沉澱結晶而成，紋理如同同心圓或美麗花紋。全世界僅臺灣澎湖與義大利西西里島為兩大優質產地，非常稀有珍貴。",
+        "en": "Penghu Wen-shi (Pentanstone) forms inside basalt cavities through mineral precipitation, creating vivid concentric patterns. High-grade deposits are extremely rare worldwide, found almost uniquely in Penghu and Sicily, Italy."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澎湖鹹餅",
+        "en": "Penghu Salty Biscuit"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澎湖名產「鹹餅」源自清代傳承至今的手藝，當初糕餅師傅加入胡椒粉與豬油調味，主要目的是為了抵抗澎湖何種氣候特性以延長保存？",
+        "q_en": "Penghu's famous Salty Biscuits stem from Qing Dynasty baking traditions using lard and pepper. Why were these specific ingredients used to withstand Penghu's natural climate and extend shelf life?",
+        "options": [
+          {
+            "zh": "潮濕與強風帶來的鹹氣",
+            "en": "To withstand high humidity and salty ocean winds"
+          },
+          {
+            "zh": "高溫酷熱致容易發酵",
+            "en": "To prevent rapid fermentation in extreme heat"
+          },
+          {
+            "zh": "強烈陽光暴曬致乾裂",
+            "en": "To keep biscuits from cracking in intense sun"
+          },
+          {
+            "zh": "冬季極度乾燥缺乏水分",
+            "en": "To compensate for extreme dryness in winter"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "海島四面環海，冬季強風帶有高鹽分與濕氣。",
+        "hint_en": "Island environments encounter high ocean moisture and airborne salt."
+      },
+      "culture_card": {
+        "zh": "澎湖鹹餅由清朝傳統胡椒餅演變而來。因海島環境空氣鹹濕，一般甜餅極易潮解變質。師傅以豬油烘焙、加入胡椒粉與蔥珠，使鹹餅能在無防腐劑下長時間保持酥脆不壞，成為代表性伴手禮。",
+        "en": "Evolving from Qing-era pepper pastries, Penghu Salty Biscuits were tailored for the island's humid, salty sea air. Using lard and pepper helped maintain crispness and prevent spoilage without chemical preservatives."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pen_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "風櫃洞",
+        "en": "Fenggui Cave"
+      },
+      "area": {
+        "zh": "馬公市",
+        "en": "Magong City"
+      },
+      "scene_img": "assets/penghu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬公風櫃里的「風櫃聽濤」聞名遐邇，因玄武岩節理經海水侵蝕形成海蝕溝與海蝕洞，潮水湧入時會發出巨響。請問古人稱此現象為哪種裝置？",
+        "q_en": "At Fenggui Cave in Magong, waves crashing into basalt blowholes force compressed air out with a loud roaring sound. What traditional mechanical device inspired the name 'Fenggui'?",
+        "options": [
+          {
+            "zh": "風櫃（風箱）",
+            "en": "Bellows (Fenggui)"
+          },
+          {
+            "zh": "水鼓",
+            "en": "Water Drum"
+          },
+          {
+            "zh": "雷公吼",
+            "en": "Thunder Roar"
+          },
+          {
+            "zh": "石風琴",
+            "en": "Stone Organ"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "打鐵舖或烹飪時用來往火爐裡推抽空氣鼓風的木盒裝置。",
+        "hint_en": "A wooden air-pumping tool used traditionally in blacksmith shops to blow air into furnaces."
+      },
+      "culture_card": {
+        "zh": "「風櫃」即為傳統打鐵抽風用的木製「風箱」。風櫃洞擁有柱狀玄武岩海蝕溝，頂端有細小的海蝕孔。當大潮來襲，海水湧入溝內壓縮空氣從孔洞噴出，發出如風箱鼓風般的如雷巨響，故名「風櫃」。",
+        "en": "'Fenggui' translates to traditional wooden bellows. The spot's basalt blowholes squeeze trapped air and seawater out under pressure during high tide, creating thunderous sounds mimicking working forge bellows."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

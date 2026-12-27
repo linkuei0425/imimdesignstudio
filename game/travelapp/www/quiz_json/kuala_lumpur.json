@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "kua_hc037",
+    "kua_hc027",
+    "kua_hc048",
+    "kua_hc032",
+    "kua_hc006",
+    "kua_hc042",
+    "kua_hc001",
+    "kua_hc013",
+    "kua_hc002",
+    "kua_hc018",
+    "kua_hc040",
+    "kua_hc003",
+    "kua_hc004",
+    "kua_hc026",
+    "kua_hc044",
     "kua_414",
     "kua_281",
     "kua_274",
@@ -96,22 +111,7 @@
     "kua_428",
     "kua_379",
     "kua_329",
-    "kua_113",
-    "kua_326",
-    "kua_324",
-    "kua_055",
-    "kua_362",
-    "kua_034",
-    "kua_046",
-    "kua_437",
-    "kua_155",
-    "kua_238",
-    "kua_275",
-    "kua_476",
-    "kua_087",
-    "kua_480",
-    "kua_333",
-    "kua_366"
+    "kua_113"
   ],
   "spots": [
     {
@@ -30858,6 +30858,3056 @@
         "tip_zh": "輕巧小點補給｜不用佔用正餐時間，適合當嘴饞或解暑點心",
         "tip_en": "Filling local meal · Works well as a main lunch or dinner stop in the area",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "kua_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鵝嘜河與巴生河交界處",
+        "en": "Klang and Gombak River Confluence"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "City Centre"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "「吉隆坡」（Kuala Lumpur）這座城市的名稱在馬來語中擁有非常具體的地理特徵意涵，請問其字面原意為何？",
+        "q_en": "What is the literal meaning of the name 'Kuala Lumpur' in the Malay language, reflecting its geographical origins?",
+        "options": [
+          {
+            "zh": "泥濘的河口",
+            "en": "Muddy confluence"
+          },
+          {
+            "zh": "黃金之山谷",
+            "en": "Golden valley"
+          },
+          {
+            "zh": "繁榮錫礦城",
+            "en": "Prosperous tin town"
+          },
+          {
+            "zh": "翠綠椰林平原",
+            "en": "Lush coconut plain"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座城市起源於鵝嘜河與巴生河兩條河流交會之處，早期因開採錫礦而開發。",
+        "hint_en": "The city originated at the junction of the Gombak and Klang rivers during the tin mining boom."
+      },
+      "culture_card": {
+        "zh": "吉隆坡（Kuala Lumpur）在馬來語中，「Kuala」意指兩河交會處或河口，「Lumpur」意為泥濘。19世紀中葉，探險家與華工在此泥濘交界處建立採礦營地，逐步發展為如今的馬來西亞首都。",
+        "en": "In Malay, 'Kuala' means river confluence and 'Lumpur' means mud. In the mid-19th century, tin miners established a camp at the muddy junction of the Klang and Gombak rivers, which eventually grew into Malaysia's modern capital."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仙四師爺廟",
+        "en": "Sin Sze Si Ya Temple"
+      },
+      "area": {
+        "zh": "茨廠街",
+        "en": "Petaling Street"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於吉隆坡市區的仙四師爺廟是當地最古老的道教廟宇，請問這座廟宇是由哪一位對吉隆坡早期開墾有重大貢獻的華人甲必丹所建立？",
+        "q_en": "Founded by an influential Chinese Kapitan who contributed significantly to early Kuala Lumpur, which leader built the Sin Sze Si Ya Temple?",
+        "options": [
+          {
+            "zh": "葉亞來",
+            "en": "Yap Ah Loy"
+          },
+          {
+            "zh": "鄭景貴",
+            "en": "Chung Keng Quee"
+          },
+          {
+            "zh": "陳嘉庚",
+            "en": "Tan Kah Kee"
+          },
+          {
+            "zh": "陸佑",
+            "en": "Loke Yew"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是第三任吉隆坡華人甲必丹，在內戰後重建了吉隆坡。",
+        "hint_en": "He was the third Kapitan Cina of Kuala Lumpur who rebuilt the town after the Selangor Civil War."
+      },
+      "culture_card": {
+        "zh": "仙四師爺廟建於1864年，由第三任華人甲必丹葉亞來倡建，用以供奉在內戰中指引他的仙師爺（盛明利）及四師爺（鐘炳臣）。這是吉隆坡最古老的華人廟宇，見證了早期的開墾歷史。",
+        "en": "Built in 1864 by Kapitan Yap Ah Loy, Sin Sze Si Ya Temple honours the patron deities Sheng Ming Li and Zhong Bing Chen who guided him during the Selangor Civil War. It remains the oldest Taoist temple in Kuala Lumpur."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國油雙峰塔",
+        "en": "Petronas Twin Towers"
+      },
+      "area": {
+        "zh": "城中城",
+        "en": "KLCC"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "世界聞名的吉隆坡雙峰塔，其外形與建築平面圖基底主要採用了哪一種傳統伊斯蘭文化的幾何圖案符號？",
+        "q_en": "The iconic design and floor plan of the Petronas Twin Towers are primarily based on which traditional Islamic geometric motif?",
+        "options": [
+          {
+            "zh": "八角星符號",
+            "en": "Eight-pointed star motif"
+          },
+          {
+            "zh": "六角雪花紋",
+            "en": "Hexagonal snowflake pattern"
+          },
+          {
+            "zh": "圓形圓頂花窗",
+            "en": "Circular rosette window"
+          },
+          {
+            "zh": "新月雙十字紋",
+            "en": "Crescent cross pattern"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該圖案在伊斯蘭藝術中稱為 Rub el Hizb，由兩個交錯的正方形組成。",
+        "hint_en": "The pattern is known as Rub el Hizb in Islamic art, composed of two intersecting squares."
+      },
+      "culture_card": {
+        "zh": "雙峰塔由建築師西薩·佩里（César Pelli）設計，其切面平面圖採用伊斯蘭經典的「八角星」（Rub el Hizb）圖案，象徵統一、和諧與穩定，將現代鋼筋水泥與馬來西亞的伊斯蘭文化信仰完美融合。",
+        "en": "Designed by architect César Pelli, the floor plan of the Petronas Twin Towers uses the Rub el Hizb (an eight-pointed star formed by two overlapping squares), symbolizing unity, harmony, and stability rooted in Islamic culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘇丹阿都沙末大廈",
+        "en": "Sultan Abdul Samad Building"
+      },
+      "area": {
+        "zh": "獨立廣場",
+        "en": "Merdeka Square"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "坐落於獨立廣場對面的蘇丹阿都沙末大廈結合了莫臥兒與摩爾風格，請問該建築在英國殖民時期主要作為何種用途？",
+        "q_en": "Facing Merdeka Square, the Sultan Abdul Samad Building features Indo-Saracenic architecture. What was its main purpose during British colonial rule?",
+        "options": [
+          {
+            "zh": "殖民政府行政總部",
+            "en": "Colonial administration office"
+          },
+          {
+            "zh": "皇家公共藏書閣",
+            "en": "Royal public library"
+          },
+          {
+            "zh": "英國總督私營官邸",
+            "en": "British Governor residence"
+          },
+          {
+            "zh": "馬來聯邦鐵路總站",
+            "en": "Federated Malay States railway HQ"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座大樓曾容納參政司辦公室，是當時英國殖民當局的權力核心。",
+        "hint_en": "It housed the offices of the British Resident-General and served as the center of colonial power."
+      },
+      "culture_card": {
+        "zh": "蘇丹阿都沙末大廈竣工於1897年，採用印度-撒拉遜（Indo-Saracenic）建築風格，融合莫臥兒與摩爾元素。殖民時期為英殖民政府行政總部（Secretariat），現為馬來西亞的重要歷史地標。",
+        "en": "Completed in 1897, the Sultan Abdul Samad Building showcases Indo-Saracenic architecture combining Mughal and Moorish elements. It served as the central colonial administration offices during British rule."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黑風洞",
+        "en": "Batu Caves"
+      },
+      "area": {
+        "zh": "鵝嘜",
+        "en": "Gombak"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "黑風洞是印度教在海外的重要聖地，每年大寶森節吸引大量信徒前往，請問黑風洞廣場入口立有哪位神祇的巨型金身雕像？",
+        "q_en": "Batu Caves is a major Hindu holy site overseas. During the Thaipusam festival, devotees gather near a giant golden statue of which Hindu deity at the entrance?",
+        "options": [
+          {
+            "zh": "姆魯卡神",
+            "en": "Lord Murugan"
+          },
+          {
+            "zh": "濕婆神",
+            "en": "Lord Shiva"
+          },
+          {
+            "zh": "毗濕奴神",
+            "en": "Lord Vishnu"
+          },
+          {
+            "zh": "象神梵天",
+            "en": "Lord Ganesha"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "祂是戰神，手握神槍（Vel），這尊金像是世界上最高的該神祇雕像。",
+        "hint_en": "He is the Hindu god of war, holding a divine spear (Vel), and this is the tallest statue of him in the world."
+      },
+      "culture_card": {
+        "zh": "黑風洞入口立有高達42.7公尺的姆魯卡神（Lord Murugan）金身巨像。每年1、2月的大寶森節（Thaipusam），數十萬信徒會背負稱為「Kavadi」的針座，踏上272階彩虹梯進入洞穴祈福贖罪。",
+        "en": "At the entrance stands a 42.7-meter golden statue of Lord Murugan. During the annual Thaipusam festival (Jan-Feb), over a million devotees visit Batu Caves, carrying 'Kavadi' frame structures up the 272 steps to fulfill vows."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "巴生肉骨茶起源地",
+        "en": "Origin of Bak Kut Teh"
+      },
+      "area": {
+        "zh": "吉隆坡周邊",
+        "en": "Greater Kuala Lumpur"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名的在地美食「肉骨茶」起源於吉隆坡附近的雪蘭莪巴生，請問早期華人移民發明這道補湯的主要背景原因為何？",
+        "q_en": "The famous dish 'Bak Kut Teh' originated in Klang near Kuala Lumpur. What was the main historical reason Chinese immigrants created this herbal soup?",
+        "options": [
+          {
+            "zh": "供碼頭苦力補充體力",
+            "en": "Nourishing port coolies"
+          },
+          {
+            "zh": "宮廷御醫傳承秘方",
+            "en": "Imperial court herbal recipe"
+          },
+          {
+            "zh": "慶祝農曆新年專用",
+            "en": "Lunar New Year celebration"
+          },
+          {
+            "zh": "廟會祭祀神明供品",
+            "en": "Temple sacrificial offering"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "早期搬運工人與苦力在碼頭進行重體力勞動，需要強身健體、祛濕補氣。",
+        "hint_en": "Early dock workers and coolies performed heavy physical labor and needed stamina and herbal nourishment."
+      },
+      "culture_card": {
+        "zh": "20世紀初，許多福建籍華人前往巴生港口當碼頭苦力。為應對繁重體力活與潮濕氣候，人們以豬骨與中藥材燉煮成湯，配飯食用以補氣祛濕，「肉骨茶」因而成為在地獨特的飲食文化遺產。",
+        "en": "In the early 20th century, Chinese coolies working at Klang docks boiled pork bones with traditional Chinese herbs to replenish stamina and combat damp weather. This nourishing broth became the iconic 'Bak Kut Teh'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中央藝術坊",
+        "en": "Central Market"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "City Centre"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "充滿裝飾藝術風格（Art Deco）的中央藝術坊，在1980年代改建為文化工藝品市場之前，最初在19世紀末是以什麼形式存在？",
+        "q_en": "Before being converted into a cultural craft market in the 1980s, what was the Art Deco Central Market originally used for in the late 19th century?",
+        "options": [
+          {
+            "zh": "傳統濕菜市場",
+            "en": "Traditional wet market"
+          },
+          {
+            "zh": "牲畜交易市場",
+            "en": "Livestock trading market"
+          },
+          {
+            "zh": "錫礦期貨交易所",
+            "en": "Tin futures exchange"
+          },
+          {
+            "zh": "海運貨物倉庫",
+            "en": "Maritime cargo warehouse"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這裡曾是居民購買新鮮蔬菜、肉類與海鮮的主要集散地。",
+        "hint_en": "It was originally a bustling daily market where locals bought fresh vegetables, meat, and seafood."
+      },
+      "culture_card": {
+        "zh": "中央藝術坊建於1888年，最初是吉隆坡主要的傳統濕菜市場（Wet Market）。1937年改建為現今的裝飾藝術風格建築，1980年代被保育並轉型為推廣馬來西亞工藝與藝術的文化中心。",
+        "en": "Founded in 1888, Central Market originally served as KL's primary wet market for fresh produce. Rebuilt in Art Deco style in 1937, it was saved from demolition in the 1980s and transformed into a hub for Malaysian arts and handicrafts."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "在地社交禮儀",
+        "en": "Local Social Etiquette"
+      },
+      "area": {
+        "zh": "吉隆坡全區",
+        "en": "Kuala Lumpur"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在馬來西亞與吉隆坡在地的傳統社交禮儀中，若要指引方向或指點事物，使用哪一種手勢被認為是最有禮貌且不冒犯的？",
+        "q_en": "In traditional local etiquette in Malaysia and Kuala Lumpur, which hand gesture is considered most polite when pointing at objects or directions?",
+        "options": [
+          {
+            "zh": "握拳並伸出右拇指",
+            "en": "Right thumb over folded fist"
+          },
+          {
+            "zh": "單指食指直接點指",
+            "en": "Pointing with index finger"
+          },
+          {
+            "zh": "食指與中指並攏",
+            "en": "Index and middle fingers together"
+          },
+          {
+            "zh": "張開手掌用左手",
+            "en": "Open palm with left hand"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "用食指指人被視為無禮，當地人習慣將四指收攏，以右手的特定手指作指引。",
+        "hint_en": "Pointing with the index finger is considered rude; locals tuck their fingers and use a specific digit of their right hand."
+      },
+      "culture_card": {
+        "zh": "在馬來西亞文化中，伸出食指指點人或物被視為缺乏教養與無禮。正確且有禮貌的做法是握緊右手拳頭，並將右拇指放在上方來指引方向。",
+        "en": "Pointing with the index finger is viewed as impolite in Malaysia. The respectful way to indicate a place, object, or person is by folding the right hand into a relaxed fist and pointing with the thumb resting on top."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "椰漿飯文化",
+        "en": "Nasi Lemak Culture"
+      },
+      "area": {
+        "zh": "吉隆坡全區",
+        "en": "Kuala Lumpur"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "被譽為馬來西亞國菜的「椰漿飯」（Nasi Lemak），傳統蒸煮米飯時除了加入椰漿之外，還必須添加哪一種香草葉以增添香氣？",
+        "q_en": "In making Nasi Lemak, Malaysia's iconic national dish, which fragrant leaf is essential alongside coconut milk when steaming the rice?",
+        "options": [
+          {
+            "zh": "斑蘭葉",
+            "en": "Pandan leaf"
+          },
+          {
+            "zh": "香茅葉",
+            "en": "Lemongrass leaf"
+          },
+          {
+            "zh": "薄荷葉",
+            "en": "Mint leaf"
+          },
+          {
+            "zh": "檸檬葉",
+            "en": "Kaffir lime leaf"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種葉子被稱為東南亞的香草（Vanilla），帶有淡淡的芋香與甜香。",
+        "hint_en": "Often dubbed the 'vanilla of Southeast Asia', this leaf imparts a sweet, nutty aroma to the rice."
+      },
+      "culture_card": {
+        "zh": "Nasi Lemak 在馬來語中字面意為「豐富脂香的飯」。傳統做法是將米飯浸泡在椰漿中，並打結加入斑蘭葉（Screwpine leaf）一同蒸煮，配上參巴醬（Sambal）、花生、江魚仔與黃瓜，是吉隆坡最受歡迎的早餐與美食代表。",
+        "en": "Nasi Lemak literally means 'fatty rice'. The rice is steeped in coconut milk and steamed with knotted pandan leaves, imparting a unique fragrance. Served with sambal, peanuts, anchovies, and boiled egg, it is Malaysia's beloved national dish."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "吉隆坡舊火車站",
+        "en": "Kuala Lumpur Railway Station"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "City Centre"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "建於1910年的吉隆坡舊火車站由建築師亞瑟·胡貝克設計，請問其拱門與穹頂融合東西方特色的外觀屬於哪一種經典建築風格？",
+        "q_en": "Built in 1910 and designed by architect Arthur Benison Hubback, the Old KL Railway Station is famous for which unique architectural style?",
+        "options": [
+          {
+            "zh": "摩爾復興式建築",
+            "en": "Moorish Revival style"
+          },
+          {
+            "zh": "巴洛克奢華風格",
+            "en": "Baroque style"
+          },
+          {
+            "zh": "哥德復興式尖頂",
+            "en": "Gothic Revival style"
+          },
+          {
+            "zh": "現代包浩斯風格",
+            "en": "Modern Bauhaus style"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種風格採用了伊斯蘭式的馬蹄形拱門、白色穹頂與尖塔，具有濃厚的北非與印度風格。",
+        "hint_en": "This style features horseshoe arches, white domes, and minarets inspired by North African and Indo-Islamic architecture."
+      },
+      "culture_card": {
+        "zh": "吉隆坡舊火車站於1910年啟用，由英殖民建築師亞瑟·胡貝克設計。其設計融合了摩爾復興式（Moorish Revival）與印度-撒拉遜風格，擁有美麗的馬蹄拱門與尖塔，被譽為全球最漂亮的火車站之一。",
+        "en": "Opened in 1910 and designed by British architect A.B. Hubback, the Old Kuala Lumpur Railway Station blends Neo-Moorish and Indo-Saracenic styles with elegant minarets and horseshoe arches, making it a stunning architectural landmark."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "吉隆坡開埠河口",
+        "en": "Kuala Lumpur River Confluence"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "City Centre"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "「吉隆坡」（Kuala Lumpur）這座城市名稱在馬來語中的字面原意是什麼？這與其早期開墾時的地理特徵息息相關。",
+        "q_en": "What does the name 'Kuala Lumpur' literally mean in the Malay language, reflecting its early geographical landscape?",
+        "options": [
+          {
+            "zh": "泥濘的河口",
+            "en": "Muddy Confluence"
+          },
+          {
+            "zh": "黃金山谷",
+            "en": "Golden Valley"
+          },
+          {
+            "zh": "繁華的市場",
+            "en": "Prosperous Market"
+          },
+          {
+            "zh": "錫礦之泉",
+            "en": "Tin Spring"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「Kuala」意指河口，「Lumpur」意指泥濘。",
+        "hint_en": "'Kuala' means estuary/confluence, and 'Lumpur' means mud."
+      },
+      "culture_card": {
+        "zh": "吉隆坡起源於19世紀中葉的錫礦開採，當時採礦者搭船抵達鵝嘜河與巴生河交會處，因而將此泥濘之處命名為「Kuala Lumpur」。",
+        "en": "Kuala Lumpur originated during the 19th-century tin mining boom, named 'Muddy Confluence' after the muddy intersection of the Gombak and Klang rivers."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仙四師爺廟",
+        "en": "Sin Sze Si Ya Temple"
+      },
+      "area": {
+        "zh": "茨廠街",
+        "en": "Chinatown (Petaling Street)"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "19世紀吉隆坡遭遇戰亂與火災時，哪一位客家籍華人甲必丹主持重建，並奠定吉隆坡發展為近代大都會的基礎？",
+        "q_en": "Which Chinese Kapitan led the reconstruction of Kuala Lumpur after war and fire in the 19th century, laying the city's modern foundation?",
+        "options": [
+          {
+            "zh": "葉亞來",
+            "en": "Yap Ah Loy"
+          },
+          {
+            "zh": "陸佑",
+            "en": "Loke Yew"
+          },
+          {
+            "zh": "陳嘉庚",
+            "en": "Tan Kah Kee"
+          },
+          {
+            "zh": "鄭景貴",
+            "en": "Chung Keng Quee"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他曾擔任吉隆坡第三任華人甲必丹，被譽為「吉隆坡開埠功臣」。",
+        "hint_en": "He served as the 3rd Chinese Kapitan and is regarded as the key founder of modern Kuala Lumpur."
+      },
+      "culture_card": {
+        "zh": "葉亞來在雪蘭莪內戰與火災後重整吉隆坡，修築道路、開辦醫院與學校，是吉隆坡能從礦區小鎮發展為大都會的核心關鍵人物。",
+        "en": "Yap Ah Loy rebuilt Kuala Lumpur after wars and fires, constructing roads, hospitals, and schools, paving the way for its metropolitan growth."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘇丹阿都沙末大廈",
+        "en": "Sultan Abdul Samad Building"
+      },
+      "area": {
+        "zh": "獨立廣場",
+        "en": "Merdeka Square"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於獨立廣場旁的「蘇丹阿都沙末大廈」建於英國殖民時期，其獨特的拱門與銅製圓頂結合了哪種建築風格？",
+        "q_en": "The Sultan Abdul Samad Building near Merdeka Square combines copper domes and arches in which classic architectural style?",
+        "options": [
+          {
+            "zh": "摩爾與摩兀兒復興風格",
+            "en": "Moorish and Mughal Revival"
+          },
+          {
+            "zh": "哥德式尖頂風格",
+            "en": "Gothic Revival"
+          },
+          {
+            "zh": "巴洛克奢華風格",
+            "en": "Baroque Style"
+          },
+          {
+            "zh": "現代極簡主義風格",
+            "en": "Modern Minimalist"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種風格融合了伊斯蘭圓頂拱門與英國殖民行政建築特色。",
+        "hint_en": "This style blends Islamic domes and arches with British colonial administrative architecture."
+      },
+      "culture_card": {
+        "zh": "蘇丹阿都沙末大廈建於1897年，採用摩爾與摩兀兒復興風格（Moorish/Mughal Revival），紅磚牆與亮眼銅頂鐘樓是吉隆坡最經典的殖民地標。",
+        "en": "Built in 1897, the building features Moorish and Mughal Revival styles with red bricks and copper domes, making it an iconic colonial landmark."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黑風洞",
+        "en": "Batu Caves"
+      },
+      "area": {
+        "zh": "鵝嘜區",
+        "en": "Gombak District"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "印度教徒每年在黑風洞舉辦的盛大節慶「大寶森節」，信徒常背負稱為何種結構的重物登階祈福？",
+        "q_en": "During the annual Hindu festival of Thaipusam at Batu Caves, what heavy ceremonial frame do devotees carry up the steps?",
+        "options": [
+          {
+            "zh": "卡瓦第（Kavadi）",
+            "en": "Kavadi"
+          },
+          {
+            "zh": "曼陀羅（Mandala）",
+            "en": "Mandala"
+          },
+          {
+            "zh": "神轎（Palanquin）",
+            "en": "Palanquin"
+          },
+          {
+            "zh": "蓮花座（Lotus Seat）",
+            "en": "Lotus Seat"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種裝飾華麗、附帶金屬鋼針刺體或架於肩上的贖罪祭架。",
+        "hint_en": "It is an elaborately decorated frame of metal or wood carried by devotees as a act of vow and penance."
+      },
+      "culture_card": {
+        "zh": "在大寶森節期間，印度教信徒會背負「卡瓦第」（Kavadi）贖罪或還願，攀爬272階彩色梯級進入黑風洞主洞獻祭給室建陀神（Lord Murugan）。",
+        "en": "During Thaipusam, Hindu devotees carry 'Kavadi' frames up 272 colorful steps to the main cavern as an act of penance and fulfillment of vows to Lord Murugan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "巴生肉骨茶發源地",
+        "en": "Klang Bak Kut Teh Origin Site"
+      },
+      "area": {
+        "zh": "巴生",
+        "en": "Klang"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬來西亞著名美食「肉骨茶」（Bak Kut Teh）最初起源於吉隆坡近郊的巴生港口，其最早創立的背景是什麼？",
+        "q_en": "What was the original background behind the creation of Bak Kut Teh, a famous dish originating near Klang port?",
+        "options": [
+          {
+            "zh": "苦力苦工補充體力的藥膳",
+            "en": "Herbal soup for coolies to boost energy"
+          },
+          {
+            "zh": "宮廷御廚流落民間的秘方",
+            "en": "Secret recipe from royal chefs"
+          },
+          {
+            "zh": "皇家國宴專用的養生湯品",
+            "en": "Wellness soup for royal banquets"
+          },
+          {
+            "zh": "節慶祭祀神明後的分食肉湯",
+            "en": "Sacrificial soup shared after festivals"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "早期華人碼頭工人從事高強度體力勞動，需要廉價且能滋補體力的湯品。",
+        "hint_en": "Early Chinese dockworkers performed heavy physical labor and needed an affordable medicinal soup to restore strength."
+      },
+      "culture_card": {
+        "zh": "20世紀初福建籍移民在巴生港口當苦力碼頭工人，利用當地的中藥材燉煮豬骨做為早餐補充體力，演變成今日享譽國際的肉骨茶美食。",
+        "en": "In the early 20th century, Fujianese coolie dockworkers in Klang brewed pork ribs with Chinese herbs for stamina, giving rise to the famous Bak Kut Teh."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中央藝術坊",
+        "en": "Central Market"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "City Centre"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於吉隆坡市中心的著名文化地標中央藝術坊（Pasar Seni），在1888年最初建成時的用途為何？",
+        "q_en": "What was the original purpose of the Central Market (Pasar Seni) when it was first built in 1888?",
+        "options": [
+          {
+            "zh": "傳統濕貨市場",
+            "en": "Traditional Wet Market"
+          },
+          {
+            "zh": "英國軍隊總部",
+            "en": "British Military HQ"
+          },
+          {
+            "zh": "市政廳議會廳",
+            "en": "City Council Hall"
+          },
+          {
+            "zh": "火車客運總站",
+            "en": "Railway Passenger Station"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這裡最初是市民買菜與生鮮食品的地方，後來才改建為工藝品與文化市場。",
+        "hint_en": "It was originally a place where locals bought fresh food and produce before transforming into an arts market."
+      },
+      "culture_card": {
+        "zh": "中央藝術坊建於1888年，早期是販售肉品蔬果的濕貨市場（Wet Market）。1980年代免於拆除命運，改建為粉藍色的裝飾藝術風格（Art Deco）手作文化集市。",
+        "en": "Built in 1888 as a traditional wet market, Central Market was saved from demolition in the 1980s and converted into an Art Deco hub for art and handicrafts."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國油雙峰塔",
+        "en": "Petronas Twin Towers"
+      },
+      "area": {
+        "zh": "吉隆坡城中城",
+        "en": "KLCC"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "舉世聞名的吉隆坡國油雙峰塔（Petronas Twin Towers），其樓層橫截面設計靈感源自何種伊斯蘭圖形？",
+        "q_en": "The floor plate design of the Petronas Twin Towers was inspired by which traditional Islamic geometric pattern?",
+        "options": [
+          {
+            "zh": "八角星形（Rub el Hizb）",
+            "en": "Eight-pointed star (Rub el Hizb)"
+          },
+          {
+            "zh": "新月與五角星",
+            "en": "Crescent and star"
+          },
+          {
+            "zh": "六角雪花紋",
+            "en": "Hexagonal snowflake"
+          },
+          {
+            "zh": "同心圓幾何陣",
+            "en": "Concentric circles"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一個由兩個重疊的正方形組成的八角星幾何圖案。",
+        "hint_en": "It is a geometric shape composed of two overlapping squares forming an eight-pointed star."
+      },
+      "culture_card": {
+        "zh": "雙峰塔樓層平面設計採用伊斯蘭教幾何符號「Rub el Hizb」（八角星），象徵和諧、秩序與統一，展現馬來西亞將伊斯蘭傳統融入當代建築的精神。",
+        "en": "The tower's floor design is based on the Rub el Hizb (an eight-pointed star), representing harmony and unity in Islamic culture integrated into modern design."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "獨立廣場",
+        "en": "Merdeka Square"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "City Centre"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1957年8月31日馬來亞宣佈獨立時，獨立廣場降下英國國旗並升起馬來亞國旗，該處擁有一項何種著名地理紀錄？",
+        "q_en": "When Malaya declared independence on August 31, 1957, what landmark feature was erected at Merdeka Square?",
+        "options": [
+          {
+            "zh": "世界上最高旗桿之一",
+            "en": "One of the tallest flagpoles in the world"
+          },
+          {
+            "zh": "亞洲最大石雕紀念碑",
+            "en": "Asia's largest stone monument"
+          },
+          {
+            "zh": "東南亞最古老鐘樓",
+            "en": "Southeast Asia's oldest clock tower"
+          },
+          {
+            "zh": "全球最大的噴泉廣場",
+            "en": "World's largest fountain square"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "廣場南側立有一根極高的高桿用來懸掛馬來西亞國旗。",
+        "hint_en": "A massive flag pole stands on the south side of the square to display the Malaysian flag."
+      },
+      "culture_card": {
+        "zh": "獨立廣場矗立著高達95.2公尺的旗桿，是世界上最高的旗桿之一。1957年8月31日午夜，英國國旗在此降下，象徵馬來亞脫離殖民統治正式獨立。",
+        "en": "Merdeka Square features a 95.2-meter flagpole, one of the tallest in the world, where the Union Jack was lowered and Malaya declared independence in 1957."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "吉隆坡在地禮儀",
+        "en": "Kuala Lumpur Local Etiquette"
+      },
+      "area": {
+        "zh": "吉隆坡全區",
+        "en": "All Kuala Lumpur"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在馬來西亞傳統文化中，若要在吉隆坡以手勢指引方向或指人，最符合在地禮貌的做法是什麼？",
+        "q_en": "In traditional Malaysian culture, what is the most polite hand gesture to point at someone or indicate directions?",
+        "options": [
+          {
+            "zh": "右握拳伸出拇指指引",
+            "en": "Point with the right thumb over a folded fist"
+          },
+          {
+            "zh": "單伸食指直指目標",
+            "en": "Point directly with index finger"
+          },
+          {
+            "zh": "雙手交叉置於胸前",
+            "en": "Cross arms over chest"
+          },
+          {
+            "zh": "左手伸出中指指引",
+            "en": "Point with left middle finger"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在傳統馬來文化中，單伸食指指人或方向被視為不禮貌。",
+        "hint_en": "In traditional Malay culture, pointing directly with an index finger is considered rude."
+      },
+      "culture_card": {
+        "zh": "在馬來西亞，用右手的拇指（四指握拳）指引方向或物品是最有禮貌的手勢；此外，遞送物品、握手或進食時均應優先使用右手。",
+        "en": "In Malaysia, pointing with the right thumb tucked over a closed fist is the polite standard; additionally, always use the right hand for giving or receiving items."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "佳密清真寺",
+        "en": "Masjid Jamek"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "City Centre"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "吉隆坡最古老且最具代表性的佳密清真寺（Masjid Jamek），坐落於哪兩條河流的匯流之處？",
+        "q_en": "The historical Masjid Jamek in Kuala Lumpur is located right at the confluence of which two rivers?",
+        "options": [
+          {
+            "zh": "鵝嘜河與巴生河",
+            "en": "Gombak River and Klang River"
+          },
+          {
+            "zh": "霹靂河與彭亨河",
+            "en": "Perak River and Pahang River"
+          },
+          {
+            "zh": "藍樟河與湄公河",
+            "en": "Langat River and Mekong River"
+          },
+          {
+            "zh": "砂拉越河與拉讓河",
+            "en": "Sarawak River and Rajang River"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這兩條河流也是吉隆坡「生命之河」（River of Life）景觀計畫的核心。",
+        "hint_en": "These two rivers form the centerpiece of Kuala Lumpur's 'River of Life' project."
+      },
+      "culture_card": {
+        "zh": "佳密清真寺於1909年落成，興建於鵝嘜河與巴生河交會的吉隆坡發源地，也是吉隆坡第一座磚造清真寺，充滿古典摩爾風格。",
+        "en": "Completed in 1909, Masjid Jamek sits at the confluence of the Gombak and Klang rivers—the historic birthplace of Kuala Lumpur—featuring Moorish design."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "吉隆坡三川交匯處",
+        "en": "Klang and Gombak Confluence"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "City Centre"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "吉隆坡（Kuala Lumpur）這個地名在馬來語中的字面意思是「泥濘的交匯口」。請問這個名稱最初是指哪兩條河流匯流處形成的泥濘地區？",
+        "q_en": "The name 'Kuala Lumpur' literally means 'muddy confluence' in Malay. Which two rivers meet at this original muddy intersection?",
+        "options": [
+          {
+            "zh": "巴生河與哥打河",
+            "en": "Klang & Kota Rivers"
+          },
+          {
+            "zh": "巴生河與鵝嘜河",
+            "en": "Klang & Gombak Rivers"
+          },
+          {
+            "zh": "霹靂河與鵝嘜河",
+            "en": "Perak & Gombak Rivers"
+          },
+          {
+            "zh": "馬六甲河與巴生河",
+            "en": "Melaka & Klang Rivers"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這座城市的發源地鄰近著名的佳密清真寺（Masjid Jamek）。",
+        "hint_en": "The birthplace of the city is located near the famous Masjid Jamek."
+      },
+      "culture_card": {
+        "zh": "19世紀中葉，採礦先驅沿著巴生河與鵝嘜河交匯處登陸開發錫礦，該泥濘河口因而得名 Kuala Lumpur，現今該交匯處旁建有著名的佳密清真寺。",
+        "en": "In the mid-19th century, tin miners landed at the confluence of the Klang and Gombak rivers. The muddy river mouth was named Kuala Lumpur, now site of Masjid Jamek."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "茨廠街",
+        "en": "Petaling Street"
+      },
+      "area": {
+        "zh": "華人街",
+        "en": "Chinatown"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "19世紀吉隆坡因錫礦採掘而興起，其中第三任華人甲必丹葉亞來功不可沒。請問茨廠街（Petaling Street）的「茨廠」最初是指經營哪種農作物加工廠？",
+        "q_en": "Kuala Lumpur grew due to tin mining in the 19th century. Petaling Street's Chinese name refers to a historic factory processing which crop?",
+        "options": [
+          {
+            "zh": "蔗糖加工廠",
+            "en": "Sugarcane Factory"
+          },
+          {
+            "zh": "木薯粉加工廠",
+            "en": "Tapioca Starch Factory"
+          },
+          {
+            "zh": "橡膠加工廠",
+            "en": "Rubber Processing Mill"
+          },
+          {
+            "zh": "棕櫚油加工廠",
+            "en": "Palm Oil Mill"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這種根莖類作物在當時被稱為「茨」，常用於製作澱粉。",
+        "hint_en": "This root vegetable crop was locally called 'Ci' and used for making starch."
+      },
+      "culture_card": {
+        "zh": "內戰後錫礦業受挫，葉亞來為安置追隨者，在今茨廠街一帶設立木薯粉廠（茨廠），因而得名。如今茨廠街已成為吉隆坡熱鬧的唐人街歷史核心。",
+        "en": "After civil war damaged tin mines, Yap Ah Loy built a tapioca starch factory on this street to sustain workers. Today, Petaling Street is the vibrant heart of Chinatown."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黑風洞",
+        "en": "Batu Caves"
+      },
+      "area": {
+        "zh": "雪蘭莪州邊界",
+        "en": "Selangor Border"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名的印度教聖地「黑風洞」擁有巨大的金色神像與彩虹階梯。請問這裡每年舉辦規模盛大的大寶森節（Thaipusam），主要供奉哪一位印度教神祇？",
+        "q_en": "The famous Hindu site Batu Caves features a giant golden statue. During the annual Thaipusam festival, which deity is primarily revered here?",
+        "options": [
+          {
+            "zh": "濕婆神",
+            "en": "Lord Shiva"
+          },
+          {
+            "zh": "毗濕奴神",
+            "en": "Lord Vishnu"
+          },
+          {
+            "zh": "室建陀 / 穆魯干神",
+            "en": "Lord Murugan"
+          },
+          {
+            "zh": "象頭神",
+            "en": "Lord Ganesha"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "洞口矗立著全球最高的這尊戰神金像，手持金矛。",
+        "hint_en": "The world's tallest golden statue of this Hindu God of War stands at the entrance."
+      },
+      "culture_card": {
+        "zh": "黑風洞是印度之外最重要的印度教聖地之一。洞口的穆魯干神像高達42.7公尺，每年大寶森節吸引數十萬信徒馱著「卡瓦第」（Kavadi）攀登272階梯祈福。",
+        "en": "Batu Caves is a major Hindu site outside India. Its 42.7m Lord Murugan statue draws hundreds of thousands carrying Kavadis up 272 steps during Thaipusam."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國油雙峰塔",
+        "en": "Petronas Twin Towers"
+      },
+      "area": {
+        "zh": "城中城",
+        "en": "KLCC"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "國油雙峰塔由建築師西薩·佩里設計，其平面幾何形狀源自伊斯蘭傳統圖騰。請問此建築基礎平面是由哪種幾何圖形交疊形成的「八角星」風格？",
+        "q_en": "Designed by César Pelli, the floor plan of Petronas Twin Towers stems from Islamic geometry. Which shapes overlap to form its 8-pointed star pattern?",
+        "options": [
+          {
+            "zh": "兩個正方形交錯",
+            "en": "Two overlapping squares"
+          },
+          {
+            "zh": "三個等邊三角形交錯",
+            "en": "Three overlapping triangles"
+          },
+          {
+            "zh": "兩個正圓形交錯",
+            "en": "Two overlapping circles"
+          },
+          {
+            "zh": "兩個正六邊形交錯",
+            "en": "Two overlapping hexagons"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個符號在伊斯蘭藝術中被稱為「Rub el Hizb」。",
+        "hint_en": "This geometric symbol is known in Islamic art as 'Rub el Hizb'."
+      },
+      "culture_card": {
+        "zh": "雙峰塔的平面圖基於伊斯蘭經典符號「Rub el Hizb」（由兩個旋轉45度的正方形交錯而成），象徵秩序與和諧，並結合圓弧凸角以適應現代辦公空間需求。",
+        "en": "The towers' cross-section is based on the Islamic 'Rub el Hizb' symbol—two overlapping squares rotated 45 degrees—symbolizing unity, harmony, and strength."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘇丹阿都沙末大廈",
+        "en": "Sultan Abdul Samad Building"
+      },
+      "area": {
+        "zh": "獨立廣場",
+        "en": "Merdeka Square"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "坐落於獨立廣場對面的蘇丹阿都沙末大廈建於英國殖民時期，結合了摩爾式與莫臥兒建築風格。請問這座建築著名的銅頂鐘樓設計靈感來自英國倫敦的哪座建築？",
+        "q_en": "Built during British rule, the Sultan Abdul Samad Building features Moorish architecture. Its copper-domed clock tower was inspired by which landmark in London?",
+        "options": [
+          {
+            "zh": "威斯敏斯特大本鐘",
+            "en": "Big Ben at Westminster"
+          },
+          {
+            "zh": "聖保羅大教堂",
+            "en": "St. Paul's Cathedral"
+          },
+          {
+            "zh": "倫敦塔橋",
+            "en": "Tower Bridge"
+          },
+          {
+            "zh": "皇家交易所",
+            "en": "Royal Exchange"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "它是英國最著名的地標時鐘建築。",
+        "hint_en": "It is Britain's most famous landmark clock tower."
+      },
+      "culture_card": {
+        "zh": "大廈落成於1897年，曾為英殖民政府行政中心。41.2公尺高的鐘樓被稱為「馬來西亞的大本鐘」，1957年8月31日馬來亞獨立宣告即在此處的獨立廣場舉行。",
+        "en": "Completed in 1897 as colonial administrative offices, its 41.2m clock tower is dubbed Malaysia's Big Ben. Merdeka Square out front hosted Malaysia's 1957 independence."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "巴生肉骨茶起源",
+        "en": "Bak Kut Teh Heritage"
+      },
+      "area": {
+        "zh": "大吉隆坡都會區",
+        "en": "Greater Kuala Lumpur"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "肉骨茶是吉隆坡與巴生一帶著名的華人飲食。這道用中藥材熬煮豬肉的湯品，最初是19世紀末哪一群移民為了補充體力與抗禦潮濕氣候而發明的？",
+        "q_en": "Bak Kut Teh is a iconic local Chinese dish. It was originally created by which group of 19th-century immigrants to build strength in humid weather?",
+        "options": [
+          {
+            "zh": "苦力碼頭工人",
+            "en": "Port Coolies & Laborers"
+          },
+          {
+            "zh": "宮廷御廚後裔",
+            "en": "Royal Chef Descendants"
+          },
+          {
+            "zh": "茶園採茶工人",
+            "en": "Tea Plantation Workers"
+          },
+          {
+            "zh": "海峽殖民地官員",
+            "en": "Straits Settlement Officials"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "發源地在巴生港口，勞動者需要在清晨進行重體力活。",
+        "hint_en": "Originating at Port Klang, these hard laborers needed early morning fuel for heavy lifting."
+      },
+      "culture_card": {
+        "zh": "早年福建籍苦力在巴生港口從事搬運重活，為了祛濕與補充體力，將藥材與殘餘豬骨熬湯配米飯食用。「茶」字源於創始人李文地暱稱「肉骨地」的閩南語諧音。",
+        "en": "Hokkien coolies at Port Klang boiled leftover pork bones with Chinese herbs to sustain hard manual labor. The 'Teh' comes from founder Lee Boon Teh's name in Hokkien."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國家清真寺",
+        "en": "National Mosque of Malaysia"
+      },
+      "area": {
+        "zh": "湖濱公園區",
+        "en": "Perdana Botanical Garden"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬來西亞國家清真寺（Masjid Negara）建於1965年，其獨特的現代主義摺傘狀主屋頂擁有16個尖角。請問這16角摺傘象徵著什麼歷史意義？",
+        "q_en": "Built in 1965, the National Mosque's main umbrella-like roof features 16 points. What historical symbolism do these 16 points represent?",
+        "options": [
+          {
+            "zh": "13個州與3個聯邦直轄區",
+            "en": "13 States & 3 Federal Territories"
+          },
+          {
+            "zh": "13個州與伊斯蘭三大聖地",
+            "en": "13 States & 3 Islamic Holy Sites"
+          },
+          {
+            "zh": "16位歷任國家元首",
+            "en": "16 Former Supreme Heads of State"
+          },
+          {
+            "zh": "可蘭經中的16章經文",
+            "en": "16 Surahs of the Quran"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與馬來西亞的行政區劃（州和直轄區）數量完全對應。",
+        "hint_en": "It corresponds directly to the total number of Malaysian states and federal territories."
+      },
+      "culture_card": {
+        "zh": "國家清真寺打破傳統阿拉伯圓頂樣式，採用開放雨傘設計。星形主屋頂的16個尖角象徵馬來西亞13個州與3個聯邦直轄區，收攏的傘狀宣禮塔則象徵熱帶氣候。",
+        "en": "Replacing traditional domes, its modern umbrella roof's 16 points symbolize Malaysia's 13 states and 3 federal territories, representing national unity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中央藝術坊",
+        "en": "Central Market"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "City Centre"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "現為手工藝品與藝術市集的「中央藝術坊」（Central Market），於1888年由英殖民政府興建。請問它在20世紀80年代轉型前，最初的功能是什麼？",
+        "q_en": "Built in 1888, Central Market is now a vibrant arts center. What was its original function before its architectural preservation in the 1980s?",
+        "options": [
+          {
+            "zh": "傳統菜市場（濕大巴剎）",
+            "en": "Traditional Wet Market"
+          },
+          {
+            "zh": "火車總站與貨運轉運站",
+            "en": "Central Railway Freight Hub"
+          },
+          {
+            "zh": "殖民地警察總部",
+            "en": "Colonial Police Headquarters"
+          },
+          {
+            "zh": "皇家煙草倉庫",
+            "en": "Royal Tobacco Warehouse"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當地人過去稱呼它為「大巴剎」（Wet Market）。",
+        "hint_en": "Locals historically called it 'Pasar Besar' (Big Market)."
+      },
+      "culture_card": {
+        "zh": "中央藝術坊最初是吉隆坡主要的生鮮濕菜市場。1980年代原定拆除，後在古蹟保育呼聲下保存並改建為Art Deco風格的馬來西亞文化與手工藝品集散地。",
+        "en": "Originally Kuala Lumpur's primary fresh wet market, it was saved from demolition in the 1980s and converted into an iconic Art Deco center for Malaysian handicrafts."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "在地文化與社交禮儀",
+        "en": "Local Cultural Etiquette"
+      },
+      "area": {
+        "zh": "全市區",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在吉隆坡參觀清真寺或與馬來族在地民眾互動時，根據當地傳統禮儀，傳遞物品、食物或指向他人時，應避免使用哪隻手以示尊重？",
+        "q_en": "When interacting with Malay locals or visiting mosques in KL, which hand should traditionally be avoided when passing items or food?",
+        "options": [
+          {
+            "zh": "右手",
+            "en": "Right hand"
+          },
+          {
+            "zh": "左手",
+            "en": "Left hand"
+          },
+          {
+            "zh": "雙手同時",
+            "en": "Both hands"
+          },
+          {
+            "zh": "慣用手",
+            "en": "Dominant hand"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "在伊斯蘭與傳統文化中，這隻手被視為用於個人衛生清潔。",
+        "hint_en": "In Islamic traditions, this hand is associated with personal bodily hygiene."
+      },
+      "culture_card": {
+        "zh": "在馬來文化與伊斯蘭傳統中，左手被視為不潔（用於個人衛生），因此遞交物品、進食或握手時應使用右手；若指引方向，通常使用右手大拇指而非食指。",
+        "en": "In Malay and Islamic culture, the left hand is reserved for bodily hygiene. Always use the right hand to hand over items or eat, and point with the right thumb."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "天后宮",
+        "en": "Thean Hou Temple"
+      },
+      "area": {
+        "zh": "樂聖嶺",
+        "en": "Robson Heights"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "佇立於樂聖嶺的吉隆坡天后宮是東南亞最具規模的廟宇之一。請問這座由海南會館籌建的廟宇，主要融合了哪三位神祇的信仰供奉？",
+        "q_en": "Perched on Robson Heights, Thean Hou Temple was built by the Hainanese community. Which three main deities are enshrined together in its main hall?",
+        "options": [
+          {
+            "zh": "天后媽祖、觀音菩薩、水尾聖娘",
+            "en": "Mazu, Guan Yin, Shui Wei Sheng Niang"
+          },
+          {
+            "zh": "天后媽祖、關聖帝君、城隍爺",
+            "en": "Mazu, Guan Yu, City God"
+          },
+          {
+            "zh": "觀音菩薩、保生大帝、玉皇大帝",
+            "en": "Guan Yin, Baosheng Emperor, Jade Emperor"
+          },
+          {
+            "zh": "水尾聖娘、九皇大帝、三山國王",
+            "en": "Shui Wei Sheng Niang, Nine Emperor Gods, Three Mountain Kings"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "除了航海守護神媽祖與佛教觀音外，還包含海南人獨特的水神信仰。",
+        "hint_en": "Besides Mazu and Guan Yin, it features a unique Hainanese water goddess."
+      },
+      "culture_card": {
+        "zh": "天后宮於1989年落成，融合儒釋道與海南傳統信仰。神龕中央供奉天后媽祖，左側為水尾聖娘（海南特色鄉土神），右側為觀音菩薩，展現多元民俗融合。",
+        "en": "Opened in 1989, Thean Hou Temple combines Buddhism, Taoism, and Confucianism, worshipping Tian Hou (Mazu), Goddess of Mercy (Guan Yin), and Hainan's Shui Wei Sheng Niang."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "生命之河",
+        "en": "River of Life"
+      },
+      "area": {
+        "zh": "吉隆坡市中心",
+        "en": "Kuala Lumpur City Centre"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "「吉隆坡」（Kuala Lumpur）這個地名在馬來語中有其特定的地理意義，反映了這座城市當初作為採錫礦聚落的發源過程。請問這個名稱的原意為何？",
+        "q_en": "The name \"Kuala Lumpur\" has a specific geographical meaning in Malay, reflecting its origin as a tin mining settlement. What does the name literally mean?",
+        "options": [
+          {
+            "zh": "泥濘的河口",
+            "en": "Muddy confluence"
+          },
+          {
+            "zh": "黃金山谷",
+            "en": "Golden valley"
+          },
+          {
+            "zh": "高聳的椰林",
+            "en": "Tall coconut grove"
+          },
+          {
+            "zh": "平靜的港灣",
+            "en": "Calm harbor"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「Kuala」意指兩河交匯之處，「Lumpur」則是形容泥沙淤積的狀態。",
+        "hint_en": "\"Kuala\" means a river confluence, while \"Lumpur\" describes muddy sediment."
+      },
+      "culture_card": {
+        "zh": "吉隆坡發源於巴生河（Klang River）與鵝嘜河（Gombak River）交匯之處。19世紀中葉，華人礦工與馬來首領在此建立採錫基地，因河口經常泥濘不堪而得名「Kuala Lumpur」（泥濘河口）。",
+        "en": "Kuala Lumpur originated at the confluence of the Klang and Gombak Rivers. In the mid-19th century, tin miners established a settlement here, naming it \"Kuala Lumpur\" (muddy confluence) due to the silty riverbanks."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雙峰塔",
+        "en": "Petronas Twin Towers"
+      },
+      "area": {
+        "zh": "城中城",
+        "en": "KLCC"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雙峰塔由建築師西薩·佩里設計，其平面圖的幾何圖形源自伊斯蘭傳統文化中的何種符號，象徵著秩序、和諧與圓滿？",
+        "q_en": "Designed by architect César Pelli, the floor plan of the Petronas Twin Towers is derived from which Islamic geometric symbol representing order and harmony?",
+        "options": [
+          {
+            "zh": "八角星（Rub el Hizb）",
+            "en": "Eight-pointed star (Rub el Hizb)"
+          },
+          {
+            "zh": "新月與五角星",
+            "en": "Crescent and star"
+          },
+          {
+            "zh": "阿拉伯蔓藤花紋",
+            "en": "Arabesque pattern"
+          },
+          {
+            "zh": "大衛之星",
+            "en": "Star of David"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "由兩個正方形錯開45度重疊而成，是伊斯蘭建築常用的古典幾何圖形。",
+        "hint_en": "Created by overlapping two squares at a 45-degree angle, a classic motif in Islamic architecture."
+      },
+      "culture_card": {
+        "zh": "雙峰塔的橫截面設計靈感來自伊斯蘭教傳統的八角星圖騰（Rub el Hizb）。建築師在此幾何基礎上加入半圓弧形，既符合現代辦公空間需求，又將馬來西亞的伊斯蘭文化精神融合於現代天際線中。",
+        "en": "The horizontal section of the Twin Towers is based on the Rub el Hizb, an Islamic eight-pointed star motif. Architect César Pelli added semicircular curves to the points to meet office space needs while honoring local Islamic culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黑風洞",
+        "en": "Batu Caves"
+      },
+      "area": {
+        "zh": "鵝嘜",
+        "en": "Gombak"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名的印度教聖地黑風洞每年舉辦盛大節慶，信徒會背負稱為「Kavadi」的贖罪架爬上階梯。請問這個節慶主要祭拜哪一位印度教神明？",
+        "q_en": "Batu Caves hosts a massive annual festival where devotees carry \"Kavadi\" up the stairs. Which Hindu deity is primarily worshipped during this festival?",
+        "options": [
+          {
+            "zh": "室建陀（戰神/穆魯幹）",
+            "en": "Lord Murugan (Kartikeya)"
+          },
+          {
+            "zh": "濕婆",
+            "en": "Lord Shiva"
+          },
+          {
+            "zh": "毗濕奴",
+            "en": "Lord Vishnu"
+          },
+          {
+            "zh": "象神葛尼沙",
+            "en": "Lord Ganesha"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "黑風洞入口處立有一尊高達42.7公尺的金光閃閃巨大神像，就是這位神明。",
+        "hint_en": "The towering 42.7-meter golden statue at the entrance of Batu Caves depicts this deity."
+      },
+      "culture_card": {
+        "zh": "黑風洞是坦米爾人海外最重要的印度教聖地之一。每年「大寶森節」（Thaipusam），數十萬信徒聚集於此，向戰神穆魯幹（Lord Murugan）祈福許願，信徒穿刺身體背負贖罪架爬上272階彩虹階梯，儀式極具震撼力。",
+        "en": "Batu Caves is one of the most important Tamil Hindu shrines outside India. During the annual Thaipusam festival, devotees carry Kavadi and climb the 272 colorful stairs to offer vows to Lord Murugan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘇丹阿都沙末大廈",
+        "en": "Sultan Abdul Samad Building"
+      },
+      "area": {
+        "zh": "獨立廣場",
+        "en": "Merdeka Square"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "蘇丹阿都沙末大廈融合了印度與伊斯蘭風格（摩爾復興式建築），在英國殖民時期扮演重要角色。請問它最初作為什麼用途興建？",
+        "q_en": "Combining Indo-Saracenic and Moorish revival styles, the Sultan Abdul Samad Building played a key role during the British era. What was its original purpose?",
+        "options": [
+          {
+            "zh": "英國殖民政府行政總部",
+            "en": "British colonial administrative offices"
+          },
+          {
+            "zh": "皇家鐵路總站",
+            "en": "Royal railway headquarters"
+          },
+          {
+            "zh": "馬來蘇丹私人宮殿",
+            "en": "Malay Sultan's private palace"
+          },
+          {
+            "zh": "中央郵政總局",
+            "en": "Central post office"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座於1897年落成的建築，曾長期作為英國掌管馬來聯邦事務的政務核心。",
+        "hint_en": "Completed in 1897, this landmark long served as the core administrative hub for British rule in Malaya."
+      },
+      "culture_card": {
+        "zh": "蘇丹阿都沙末大廈由英國建築師亞瑟·諾曼設計，採用紅磚與摩爾式拱門、銅製洋蔥頂，曾是英殖民政府行政總署（Secretariat Building）。其41公尺高的鐘樓被稱為吉隆坡的「大本鐘」。",
+        "en": "Designed by British architect A.C. Norman, the building features red brick, Moorish arches, and copper domes. It served as the Secretariat Building for the British administration, with a 41-meter clock tower often dubbed KL's Big Ben."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "巴生肉骨茶",
+        "en": "Klang Bak Kut Teh"
+      },
+      "area": {
+        "zh": "巴生 / 吉隆坡周邊",
+        "en": "Klang / KL Outer"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "巴生與吉隆坡地區享譽盛名的「肉骨茶」，相傳早期是由哪氣群移民勞工為補充體力，將中藥材與豬骨燉煮而演變出來的飲食文化？",
+        "q_en": "The famous \"Bak Kut Teh\" originated in the Klang and KL area. It was created by which group of immigrant workers who boiled herbs with pork bones for strength?",
+        "options": [
+          {
+            "zh": "苦力碼頭工人（華人）",
+            "en": "Coolie port workers (Chinese)"
+          },
+          {
+            "zh": "橡膠園割膠工（印度人）",
+            "en": "Rubber tappers (Indian)"
+          },
+          {
+            "zh": "採礦工程師（英國人）",
+            "en": "Mining engineers (British)"
+          },
+          {
+            "zh": "香料貿易商（阿拉伯人）",
+            "en": "Spice traders (Arab)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這道美食與早年在碼頭從事搬運重勞動的福建籍華人移民息息相關。",
+        "hint_en": "This dish is closely tied to Hokkien Chinese immigrants who performed hard manual labor at the docks."
+      },
+      "culture_card": {
+        "zh": "肉骨茶起源於20世紀初巴生港口一帶。當時來自福建的華人苦力在碼頭搬運貨物，體力消耗極大，遂用廉價的中藥材與豬骨熬湯配飯，以去濕補氣。「茶」字一說指配合去油膩的濃茶，另一說源於早期攤主名字「李文地」的「地」（與 Hokkien「茶」同音）。",
+        "en": "Bak Kut Teh originated in early 20th-century Port Klang. Hokkien coolies boiled leftover pork bones with Chinese herbs to sustain their hard labor. The term \"Teh\" (tea) refers to drinking Chinese tea to digest the rich broth or a pun on a founder's name."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "獨立廣場",
+        "en": "Merdeka Square"
+      },
+      "area": {
+        "zh": "獨立廣場",
+        "en": "Merdeka Square"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1957年8月31日午夜，英國米字旗在此處降下，馬來亞國旗首次升起。請問獨立廣場上用來紀念此歷史時刻的旗桿有何特色？",
+        "q_en": "On August 31, 1957, the Union Jack was lowered here and the Malayan flag raised. What is unique about the flagpole commemorating this event at Merdeka Square?",
+        "options": [
+          {
+            "zh": "曾是全球最高的獨立旗桿之一",
+            "en": "Once one of the world's tallest flagpoles"
+          },
+          {
+            "zh": "由整棵紅木雕刻而成",
+            "en": "Carved from a single redwood tree"
+          },
+          {
+            "zh": "旗桿頂端嵌有純金皇冠",
+            "en": "Topped with a pure gold crown"
+          },
+          {
+            "zh": "完全依靠水力機構升降",
+            "en": "Operated entirely by hydraulic power"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座旗桿高達 95.25 公尺，豎立在昔日的皇家雪蘭莪俱樂部草場上。",
+        "hint_en": "This flag pole stands at 95.25 meters tall, located on the former Royal Selangor Club padang."
+      },
+      "culture_card": {
+        "zh": "獨立廣場原為雪蘭莪俱樂部的草場（Padang）。1957年8月31日子夜，馬來西亞在此宣告獨立。廣場南端豎立了一座高達95.25公尺的旗桿，曾為全球最高獨立旗桿，象徵擺脫殖民統治、國家的屹立不搖。",
+        "en": "Merdeka Square was formerly the cricket pitch of the Royal Selangor Club. At midnight on August 31, 1957, the country declared independence here. A 95.25-meter flagpole—once the world's tallest—marks this monumental milestone."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國家皇宮",
+        "en": "National Palace (Istana Negara)"
+      },
+      "area": {
+        "zh": "泗岩沫",
+        "en": "Segambut"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬來西亞實行全球罕見的「輪流君主立憲制」。請問最高元首（Yang di-Pertuan Agong）是由哪一個群體的統治者每幾年輪流選出一次？",
+        "q_en": "Malaysia practices a rare system of rotational constitutional monarchy. The Supreme Head of State (Yang di-Pertuan Agong) is elected every how many years from among whom?",
+        "options": [
+          {
+            "zh": "9位州蘇丹/統治者，每5年輪任",
+            "en": "9 State Sultans/Rulers, every 5 years"
+          },
+          {
+            "zh": "13位州長，每4年輪任",
+            "en": "13 State Governors, every 4 years"
+          },
+          {
+            "zh": "7位聯邦部長，每6年輪任",
+            "en": "7 Federal Ministers, every 6 years"
+          },
+          {
+            "zh": "5位皇家衛隊長，每3年輪任",
+            "en": "5 Royal Guard Chiefs, every 3 years"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "馬來西亞有13個州，其中只有9個州擁有傳統的世襲馬來王室（蘇丹或嚴端）。",
+        "hint_en": "Out of 13 states, only 9 have hereditary Malay royal rulers (Sultans or Yamtuan Besar)."
+      },
+      "culture_card": {
+        "zh": "馬來西亞獨創「輪流君主制」，由9位擁有世襲王室的馬來州屬統治者組成「統治者會議」，每五年輪流選出一名最高元首（King）。吉隆坡的國家皇宮即為國家元首的正式官邸。",
+        "en": "Malaysia uniquely operates a rotational monarchy. The Conference of Rulers, consisting of 9 hereditary Malay sultans, elects the Yang di-Pertuan Agong (King) for a 5-year term. Istana Negara in KL serves as the King's official residence."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "傳統馬來餐廳",
+        "en": "Traditional Malay Dining"
+      },
+      "area": {
+        "zh": "甘榜峇魯",
+        "en": "Kampung Baru"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在吉隆坡體驗傳統馬來餐飲或進入當地家戶時，若習慣用手抓飯進食，根據在地文化與伊斯蘭禮儀，絕對必須使用哪一隻手？",
+        "q_en": "When enjoying traditional Malay cuisine by hand or visiting local homes in KL, which hand must strictly be used to eat according to Islamic etiquette?",
+        "options": [
+          {
+            "zh": "右手",
+            "en": "Right hand"
+          },
+          {
+            "zh": "左手",
+            "en": "Left hand"
+          },
+          {
+            "zh": "雙手並用",
+            "en": "Both hands together"
+          },
+          {
+            "zh": "視慣用手而定",
+            "en": "Whichever hand is dominant"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在伊斯蘭文化中，左手通常被視為處理不潔事務（如洗手洗腳）專用。",
+        "hint_en": "In Islamic custom, the left hand is reserved for personal hygiene and deemed unclean for food."
+      },
+      "culture_card": {
+        "zh": "在馬來西亞的傳統習慣中，用餐與遞交物品必須使用右手。因為在伊斯蘭文化中左手專用於個人衛生清潔，用左手抓飯或遞物給他人會被視為非常不禮貌的行為。",
+        "en": "In Malay culture and Islamic tradition, eating and passing items must be done with the right hand. The left hand is reserved for personal hygiene and using it for food or greeting is considered rude."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中央藝術坊",
+        "en": "Central Market"
+      },
+      "area": {
+        "zh": "吉隆坡市中心",
+        "en": "Kuala Lumpur City Centre"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於吉隆坡市中心著名的「中央藝術坊」（Central Market），於1888年啟用時最初的功能是什麼？現今則轉型為手工藝與文化中心。",
+        "q_en": "Opened in 1888, what was the original function of Kuala Lumpur's famous \"Central Market\" before its transformation into an arts and handicraft center?",
+        "options": [
+          {
+            "zh": "生鮮菜市場（Wet Market）",
+            "en": "Wet market"
+          },
+          {
+            "zh": "牲畜交易所",
+            "en": "Livestock exchange"
+          },
+          {
+            "zh": "火車報關行",
+            "en": "Railway customs office"
+          },
+          {
+            "zh": "皇家馬廄",
+            "en": "Royal stables"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "早期當地市民每天早上都會來這裡購買蔬菜、肉類與海鮮。",
+        "hint_en": "Local residents used to come here every morning to buy vegetables, meat, and seafood."
+      },
+      "culture_card": {
+        "zh": "中央藝術坊始建於1888年，最初為市民買菜的傳統菜市場（Wet Market）。1930年代改建為現今的裝飾風藝術（Art Deco）風格建築。1980年代免於拆遷命運，轉型為推廣馬來西亞傳統工藝（如蠟染Batik）與藝術的文化地標。",
+        "en": "Central Market opened in 1888 as a primary wet market for local citizens. Rebuilt in Art Deco style in 1937, it was saved from demolition in the 1980s and saved to become a vibrant showcase for Malaysian heritage, crafts, and batik."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "茨廠街",
+        "en": "Petaling Street"
+      },
+      "area": {
+        "zh": "唐人街",
+        "en": "Chinatown"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "吉隆坡唐人街「茨廠街」的名稱由來，與19世紀華人甲必丹葉亞來在此設立的某種加工廠有關。請問當時開辦的是什麼工廠？",
+        "q_en": "The Cantonese name of Petaling Street refers to a factory set up by Kapitan Yap Ah Loy in the 19th century. What type of factory was it?",
+        "options": [
+          {
+            "zh": "茨粉（木薯粉）廠",
+            "en": "Tapioca starch factory"
+          },
+          {
+            "zh": "捲煙廠",
+            "en": "Cigarette factory"
+          },
+          {
+            "zh": "錫礦冶煉廠",
+            "en": "Tin smelting factory"
+          },
+          {
+            "zh": "橡膠加工廠",
+            "en": "Rubber processing factory"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "廣東話中的「茨」指的是木薯（Tapioca），可以用來製作澱粉。",
+        "hint_en": "In Cantonese, \"茨\" refers to tapioca (cassava), used for manufacturing food starch."
+      },
+      "culture_card": {
+        "zh": "吉隆坡唐人街稱為「茨廠街」（Petaling Street）。1870年代內戰後，吉隆坡第三任華人甲必丹葉亞來為安置難民與振興經濟，在此開辦木薯粉（茨粉）加工廠，在地華人遂稱此街為「茨廠街」。",
+        "en": "Petaling Street's Cantonese name \"Chi Chong Kai\" means \"Tapioca Factory Street.\" After the 1870s civil war, Kapitan Yap Ah Loy built a tapioca starch mill here to re-employ refugees, giving the street its historic local name."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國油雙峰塔",
+        "en": "Petronas Twin Towers"
+      },
+      "area": {
+        "zh": "吉隆坡市中心",
+        "en": "KLCC"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "吉隆坡知名地標雙峰塔（Petronas Twin Towers）在建築平面設計上，採用了哪一種宗教與文化傳統的幾何圖形作為結構基礎？",
+        "q_en": "The architectural floor plan of the iconic Petronas Twin Towers in Kuala Lumpur was inspired by which religious and cultural geometric pattern?",
+        "options": [
+          {
+            "zh": "伊斯蘭傳統八角星圖案（Rub el Hizb）",
+            "en": "Islamic eight-pointed star (Rub el Hizb)"
+          },
+          {
+            "zh": "佛教的經典法輪圖案",
+            "en": "Buddhist Wheel of Law pattern"
+          },
+          {
+            "zh": "印度教的曼陀羅幾何圖形",
+            "en": "Hindu Mandala geometric pattern"
+          },
+          {
+            "zh": "基督教的哥德式十字圖形",
+            "en": "Christian Gothic cross design"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "建築師馬里奧·佩利（César Pelli）融合了馬來西亞國教的傳統藝術幾何元素。",
+        "hint_en": "Architect César Pelli integrated geometric elements from Malaysia's official religion."
+      },
+      "culture_card": {
+        "zh": "雙峰塔樓板平面設計取材於伊斯蘭傳統八角星圖案（Rub el Hizb），代表和諧與秩序；外觀則使用金屬與玻璃交織，展現傳統工藝與現代科技的融合。",
+        "en": "The floor plate of the Petronas Twin Towers is based on the Islamic Rub el Hizb symbol, representing harmony and stability, blending traditional Islamic art with modern technology."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黑風洞",
+        "en": "Batu Caves"
+      },
+      "area": {
+        "zh": "貢寶區",
+        "en": "Gombak"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年印度教盛事「大寶森節」期間，黑風洞會吸引數百萬信徒與遊客。請問洞穴入口前聳立的高達42.7公尺金色神像是哪一位神明？",
+        "q_en": "During the annual Hindu festival of Thaipusam, millions visit Batu Caves. Which Hindu deity is represented by the massive 42.7-meter golden statue at the entrance?",
+        "options": [
+          {
+            "zh": "室建陀（神馬路干 Lord Murugan）",
+            "en": "Lord Murugan"
+          },
+          {
+            "zh": "毀滅之神濕婆（Lord Shiva）",
+            "en": "Lord Shiva"
+          },
+          {
+            "zh": "保護之神毗濕奴（Lord Vishnu）",
+            "en": "Lord Vishnu"
+          },
+          {
+            "zh": "象頭神迦anesh（Lord Ganesha）",
+            "en": "Lord Ganesha"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "祂是戰神，也是濕婆神與雪山神女的次子，手持金矛。",
+        "hint_en": "He is the Hindu God of War, son of Shiva and Parvati, holding a golden spear (Vel)."
+      },
+      "culture_card": {
+        "zh": "黑風洞的神馬路干像於 2006 年揭幕，是全球最高的馬路干神像。每年大寶森節，信徒會馱著「卡瓦第」（Kavadi）攀爬 272 級彩虹階梯向祂祈福。",
+        "en": "Unveiled in 2006, the statue of Lord Murugan at Batu Caves is the tallest of its kind in the world. Devotees carry Kavadi up the 272 colorful steps during Thaipusam."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘇丹阿都沙末大廈",
+        "en": "Sultan Abdul Samad Building"
+      },
+      "area": {
+        "zh": "獨立廣場區",
+        "en": "Dataran Merdeka Area"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "建立於英國殖民時期的蘇丹阿都沙末大廈，以紅磚拱門與銅頂鐘樓著稱。請問該建築主要採用了哪一種融合印度與伊斯蘭特色的建築風格？",
+        "q_en": "Built during the British colonial era, the Sultan Abdul Samad Building features red bricks and copper domes. Which architectural style combining Indian and Islamic elements does it feature?",
+        "options": [
+          {
+            "zh": "印度薩拉森式（Indo-Saracenic / 摩爾復興式）",
+            "en": "Indo-Saracenic (Moorish Revival)"
+          },
+          {
+            "zh": "古希臘多立克柱式（Doric Order）",
+            "en": "Ancient Greek Doric Order"
+          },
+          {
+            "zh": "維多利亞哥德復興式（Gothic Revival）",
+            "en": "Victorian Gothic Revival"
+          },
+          {
+            "zh": "包浩斯現代主義風格（Bauhaus）",
+            "en": "Bauhaus Modernism"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種風格常被英國殖民政府用於英屬印度與馬來亞的公共建築設計。",
+        "hint_en": "This style was widely used by British colonial architects in British India and Malaya."
+      },
+      "culture_card": {
+        "zh": "印度薩拉森式（Indo-Saracenic）結合了莫臥兒帝國、摩爾人與歐洲哥德風格。大廈於1897年落成，曾為英國殖民行政中心，現為吉隆坡重要地標。",
+        "en": "Completed in 1897, the Indo-Saracenic design blends Mughal, Moorish, and Western Gothic styles. It served as the central colonial administration offices."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鵝嘜河與巴生河交匯處",
+        "en": "River of Life (Klang & Gombak Confluence)"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "City Centre"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "「Kuala Lumpur（吉隆坡）」在馬來語中的字面原意，與這座城市發源地的地理特徵息息相關。請問該名稱的真正含義是什麼？",
+        "q_en": "The Malay name 'Kuala Lumpur' directly describes the geographical features of the city's place of origin. What is its literal meaning?",
+        "options": [
+          {
+            "zh": "泥濘的河口（交匯處）",
+            "en": "Muddy confluence"
+          },
+          {
+            "zh": "黃金山谷之地",
+            "en": "Golden valley"
+          },
+          {
+            "zh": "清澈泉水花園",
+            "en": "Clear spring garden"
+          },
+          {
+            "zh": "高聳橡膠森林",
+            "en": "Tall rubber forest"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「Kuala」意為河口或兩河交匯處，「Lumpur」意為泥濘。",
+        "hint_en": "'Kuala' means river mouth or confluence, while 'Lumpur' means mud."
+      },
+      "culture_card": {
+        "zh": "19世紀中葉，採礦先驅在鵝嘜河（Gombak）與巴生河（Klang）的泥濘交匯處建立錫礦集散地，因而得名「Kuala Lumpur」（泥濘河口）。",
+        "en": "In the mid-19th century, miners established a tin trading post at the muddy junction of the Gombak and Klang rivers, giving birth to the name 'Kuala Lumpur'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "吉隆坡華埠與巴生美食文化",
+        "en": "Chinatown & Klang Culinary History"
+      },
+      "area": {
+        "zh": "茨廠街區",
+        "en": "Petaling Street Area"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬來西亞知名美食「肉骨茶」（Bak Kut Teh）起源於吉隆坡與巴生一帶。請問這道中藥材燉排骨湯品最初是為哪一群勞工補充體力？",
+        "q_en": "The famous Malaysian dish 'Bak Kut Teh' originated in the KL and Klang region. It was originally created to sustain which group of hard-working laborers?",
+        "options": [
+          {
+            "zh": "碼頭搬運工與採錫礦的苦力",
+            "en": "Port coolies and tin miners"
+          },
+          {
+            "zh": "皇室專屬的宮廷御廚與侍衛",
+            "en": "Royal court chefs and guards"
+          },
+          {
+            "zh": "鐵路建設的歐洲技師",
+            "en": "European railway engineers"
+          },
+          {
+            "zh": "茶園採茶的女性農民",
+            "en": "Female tea plantation workers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "早期下南洋的福建籍華人勞工在潮濕繁重的採礦與搬運環境下需要滋補身體。",
+        "hint_en": "Early Fujianese immigrants needed energy and medicinal herbs to endure heavy physical labor."
+      },
+      "culture_card": {
+        "zh": "肉骨茶由早期華人苦力引進，將豬骨與當歸、黨蔘等中藥材熬煮，搭配米飯與濃茶，既能去濕抗疲勞，又能提供重體力工作所需的能量。",
+        "en": "Bak Kut Teh was developed by early Chinese coolies who boiled pork bones with traditional herbs to ward off dampness and gain strength for backbreaking labor."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中央藝術坊",
+        "en": "Central Market"
+      },
+      "area": {
+        "zh": "藝術坊區",
+        "en": "Pasar Seni Area"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "建立於 1888 年的中央藝術坊（Central Market）如今是熱門的文化文創與手工藝品市集。請問這棟裝飾藝術風格建築最初的功能是什麼？",
+        "q_en": "Built in 1888, Central Market is now a thriving cultural craft hub. What was the original purpose of this landmark building?",
+        "options": [
+          {
+            "zh": "供應新鮮肉品蔬果的傳統菜市場（濕集市）",
+            "en": "A traditional wet market for fresh meat and produce"
+          },
+          {
+            "zh": "殖民政府專用的兵營與馬廄",
+            "en": "Colonial military barracks and stables"
+          },
+          {
+            "zh": "吉隆坡中央火車站客運總站",
+            "en": "Central railway passenger terminal"
+          },
+          {
+            "zh": "皇家印鈔廠與黃金交易所",
+            "en": "Royal mint and gold exchange"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "它曾是吉隆坡居民購買日常生鮮食材的主要場所，後於1980年代轉型。",
+        "hint_en": "It served as the primary venue for local residents to buy daily groceries before its 1980s conversion."
+      },
+      "culture_card": {
+        "zh": "中央藝術坊最初是由葉亞來時期的生鮮集市演變而來的傳統濕集市。1980 年代面臨拆除危機時被保存下來，轉型為展現馬來西亞多元手工藝與文化的中心。",
+        "en": "Originally a wet market established during Yap Ah Loy's era, Central Market was saved from demolition in the 1980s and converted into a heritage craft and art center."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仙四師爺廟",
+        "en": "Sin Sze Si Ya Temple"
+      },
+      "area": {
+        "zh": "茨廠街區",
+        "en": "Petaling Street Area"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "吉隆坡最古老的道教廟宇「仙四師爺廟」建立於1864年。請問是由哪一位對吉隆坡早期開墾、重建與安定有極大貢獻的華人甲必丹所創立？",
+        "q_en": "Founded in 1864, Sin Sze Si Ya Temple is the oldest Taoist temple in KL. Which prominent Chinese Kapitan founded it to express gratitude for spiritual guidance?",
+        "options": [
+          {
+            "zh": "葉亞來（Yap Ah Loy）",
+            "en": "Yap Ah Loy"
+          },
+          {
+            "zh": "陳嘉庚（Tan Kah Kee）",
+            "en": "Tan Kah Kee"
+          },
+          {
+            "zh": "陸佑（Loke Yew）",
+            "en": "Loke Yew"
+          },
+          {
+            "zh": "鄭景貴（Chung Keng Quee）",
+            "en": "Chung Keng Quee"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是第三任吉隆坡華人甲必丹，被譽為現代吉隆坡的開基功臣之一。",
+        "hint_en": "He was the 3rd Kapitan Cina of Kuala Lumpur, widely regarded as a founding father of modern KL."
+      },
+      "culture_card": {
+        "zh": "仙四師爺廟由甲必丹葉亞來興建，感念盛明利（仙師爺）與鍾炳來（四師爺）在雪蘭莪內戰期間的指引。廟宇至今仍保留完整的清代閩南建築特色。",
+        "en": "Built by Kapitan Yap Ah Loy, the temple honors two patron deities who helped him win the Selangor Civil War. It stands as KL's oldest Taoist sanctuary."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "吉隆坡在地生活禮儀",
+        "en": "Local Etiquette in Kuala Lumpur"
+      },
+      "area": {
+        "zh": "全市範圍",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在吉隆坡體驗在地馬來文化或傳統熟食攤時，若要遞交物品、付錢或直接用手抓食，使用哪一隻手被視為不禮貌與不合乎衛生習俗？",
+        "q_en": "When experiencing local Malay customs in Kuala Lumpur, using which hand to hand over items, pay money, or eat food is considered impolite?",
+        "options": [
+          {
+            "zh": "左手",
+            "en": "Left hand"
+          },
+          {
+            "zh": "右手",
+            "en": "Right hand"
+          },
+          {
+            "zh": "雙手同時",
+            "en": "Both hands simultaneously"
+          },
+          {
+            "zh": "僅用食指",
+            "en": "Index finger only"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在伊斯蘭與傳統文化中，這隻手傳統上被指定用於洗滌等個人衛生清潔場合。",
+        "hint_en": "In Islamic and traditional cultures, this hand is reserved for personal ablutions and body hygiene."
+      },
+      "culture_card": {
+        "zh": "馬來與伊斯蘭文化中，左手被視為不潔（用於個人衛生清潔），因此遞交禮物、找零錢或抓食飯菜時皆應使用右手，以示對對方的尊重。",
+        "en": "In Malay culture, the left hand is reserved for bathroom hygiene. Therefore, passing food, money, or gifts should always be done with the right hand as a sign of respect."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "獨立廣場歷史旗桿",
+        "en": "Dataran Merdeka Flagpole"
+      },
+      "area": {
+        "zh": "獨立廣場區",
+        "en": "Dataran Merdeka Area"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1957年8月31日國慶日，馬來亞國旗在此首次升起。請問位於獨立廣場南端、高達 95.2 公尺的旗桿在當時擁有何種世界紀錄？",
+        "q_en": "On August 31, 1957, the Malayan flag was raised here for independence. The 95.2-meter flagpole at the south of Dataran Merdeka held which world record?",
+        "options": [
+          {
+            "zh": "曾為世界上最高的旗桿",
+            "en": "Once the world's tallest flagpole"
+          },
+          {
+            "zh": "世界上最重的單體石造旗桿",
+            "en": "World's heaviest single-piece stone flagpole"
+          },
+          {
+            "zh": "全球唯一完全靠太陽能升降的旗桿",
+            "en": "World's only solar-powered automated flagpole"
+          },
+          {
+            "zh": "世界歷史上最古老的金屬旗桿",
+            "en": "World's oldest metallic flagpole in history"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座旗桿高95.2公尺（約312英尺），在建成後長年高居全球第一極頂。",
+        "hint_en": "Standing at 95.2 meters (312 feet), it claimed the top world record for height upon erection."
+      },
+      "culture_card": {
+        "zh": "1957年8月31日子夜，英國米字旗在此降下，馬來亞聯合邦國旗升起，標誌脫離英國殖民。廣場南端95.2公尺高的旗桿曾是全球最高的旗桿。",
+        "en": "At midnight on August 31, 1957, the Union Jack was lowered and the new Malayan flag raised. Its 95.2m flagpole was once recorded as the world's tallest."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kua_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "甘榜峇魯",
+        "en": "Kampung Baru"
+      },
+      "area": {
+        "zh": "甘榜峇魯區",
+        "en": "Kampung Baru"
+      },
+      "scene_img": "assets/kuala_lumpur/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於雙峰塔附近的「甘榜峇魯」在摩天大樓包圍下仍保留傳統高腳木屋風貌。這片土地早在 1899 年被劃定為特別區，主要目的是什麼？",
+        "q_en": "Surrounded by modern skyscrapers, Kampung Baru preserves traditional Malay stilt houses. Established as a reserved area in 1899, what was its primary founding goal?",
+        "options": [
+          {
+            "zh": "保留馬來農民社區的傳統生活型態與土地所有權",
+            "en": "Preserve Malay agricultural community lifestyle and land ownership"
+          },
+          {
+            "zh": "作為英國高官專用的避暑住宅區",
+            "en": "Serve as an exclusive hill resort for British officers"
+          },
+          {
+            "zh": "專門用於安置下南洋的華人錫礦礦工",
+            "en": "House incoming Chinese tin mining coolies"
+          },
+          {
+            "zh": "作為大規模熱帶橡膠試驗種植基地",
+            "en": "Establish a large-scale rubber plantation experiment ground"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "英殖民政府設立「馬來農業保留區」，以防市區迅速擴張吞併傳統村落。",
+        "hint_en": "The British administration created a 'Malay Agricultural Settlement' to safeguard village heritage."
+      },
+      "culture_card": {
+        "zh": "甘榜峇魯（Kampung Baru）於1899年被指定為馬來農業保留區。儘管地處吉隆坡黃金地段，居民依然保留傳統木造高腳屋與濃厚的馬來美食文化聚落。",
+        "en": "Designated as a Malay Agricultural Settlement in 1899, Kampung Baru remains a unique enclave of traditional Malay wooden stilt homes right in downtown KL."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

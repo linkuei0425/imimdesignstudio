@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "she_hc002",
+    "she_hc037",
+    "she_hc021",
+    "she_hc027",
+    "she_hc017",
+    "she_hc034",
+    "she_hc030",
+    "she_hc019",
+    "she_hc031",
+    "she_hc045",
+    "she_hc024",
+    "she_hc022",
+    "she_hc018",
+    "she_hc005",
+    "she_hc048",
     "she_152",
     "she_050",
     "she_109",
@@ -96,22 +111,7 @@
     "she_037",
     "she_312",
     "she_071",
-    "she_036",
-    "she_337",
-    "she_313",
-    "she_332",
-    "she_296",
-    "she_047",
-    "she_333",
-    "she_415",
-    "she_325",
-    "she_260",
-    "she_256",
-    "she_317",
-    "she_353",
-    "she_134",
-    "she_470",
-    "she_038"
+    "she_036"
   ],
   "spots": [
     {
@@ -30828,6 +30828,3056 @@
         "tip_zh": "適合正餐或分食｜點餐時可搭配一兩道招牌與解膩湯品或飲品",
         "tip_en": "Good anchor for lunch or dinner · Easy to combine with nearby sights",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "she_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南頭古城",
+        "en": "Nantou Ancient City"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於南山區的南頭古城曾是明清時期統治嶺南沿海的政治與軍事中心。請問這座古城在明代萬曆年間設立的縣治名稱為何？",
+        "q_en": "Nantou Ancient City in Nanshan was the administrative and military hub of the Lingnan coast during the Ming and Qing dynasties. What was the county name established here during the Ming Dynasty?",
+        "options": [
+          {
+            "zh": "新安縣",
+            "en": "Xin'an County"
+          },
+          {
+            "zh": "寶安縣",
+            "en": "Bao'an County"
+          },
+          {
+            "zh": "歸善縣",
+            "en": "Guishan County"
+          },
+          {
+            "zh": "東莞縣",
+            "en": "Dongguan County"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "名稱意為「革故鼎新、轉危為安」。",
+        "hint_en": "The name implies 'renewing the old and bringing peace.'"
+      },
+      "culture_card": {
+        "zh": "明萬曆元年（1573年）設新安縣，轄地包含今深圳與香港。南頭古城作為縣治所在地，是港深地區共同的历史文化根脈。",
+        "en": "Xin'an County was established in 1573 during the Ming Dynasty, covering modern Shenzhen and Hong Kong. Nantou Ancient City served as its capital, representing the shared cultural roots of the region."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "宋少帝陵",
+        "en": "Tomb of the Young Song Emperor"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "赤灣座落著深圳唯一的皇家陵園「宋少帝陵」。請問這位在崖門海戰後殉國、終葬於此的南宋末代皇帝是哪一位？",
+        "q_en": "Chiwan houses Shenzhen's only royal tomb, the Tomb of the Young Song Emperor. Which last emperor of the Southern Song Dynasty was buried here after the Battle of Yamen?",
+        "options": [
+          {
+            "zh": "宋帝昺 (趙昺)",
+            "en": "Emperor Bing of Song (Zhao Bing)"
+          },
+          {
+            "zh": "宋端宗 (趙昰)",
+            "en": "Emperor Duanzong of Song (Zhao Shi)"
+          },
+          {
+            "zh": "宋恭帝 (趙顯)",
+            "en": "Emperor Gong of Song (Zhao Xian)"
+          },
+          {
+            "zh": "宋度宗 (趙禥)",
+            "en": "Emperor Duzong of Song (Zhao Qi)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "年僅8歲時被大臣負背跳海殉國的幼帝。",
+        "hint_en": "The 8-year-old emperor whose minister jumped into the sea carrying him after defeat."
+      },
+      "culture_card": {
+        "zh": "西元1279年崖門海戰宋軍大敗，丞相陸秀夫背負8歲的宋帝昺投海殉國，後遺體漂流至赤灣由僧人收殮安葬，成為嶺南唯一的宋代帝陵。",
+        "en": "In 1279, after the Song forces lost the Battle of Yamen, Prime Minister Lu Xiufu jumped into the sea with 8-year-old Emperor Bing. His body washed ashore at Chiwan, creating the only Song royal tomb in Lingnan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鶴湖新居",
+        "en": "Crane Lake Fortified Hakka Village"
+      },
+      "area": {
+        "zh": "龍崗區",
+        "en": "Longgang District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於龍崗區的「鶴湖新居」是中國現存規模最大的客家圍屋之一。請問這種獨特的客家圍龍屋建築主要具備下列哪項防禦特徵？",
+        "q_en": "Crane Lake Fortified Hakka Village in Longgang is one of China's largest Hakka walled houses. Which architectural feature was primarily designed for defense?",
+        "options": [
+          {
+            "zh": "外圍高牆少窗且設射擊孔",
+            "en": "High outer walls with few windows and gun loops"
+          },
+          {
+            "zh": "屋頂鋪設金屬避雷針",
+            "en": "Metal lightning rods on the roofs"
+          },
+          {
+            "zh": "中央設有地下避難地道",
+            "en": "Underground escape tunnels in the center"
+          },
+          {
+            "zh": "護城河配備吊橋設施",
+            "en": "Moats equipped with drawbridges"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "客家人南遷後為抵禦外敵與土匪而發展出的堡壘式設計。",
+        "hint_en": "Fortress-like designs developed by Hakka migrants to ward off bandits and enemies."
+      },
+      "culture_card": {
+        "zh": "鶴湖新居建於清乾隆年間，由客家羅氏家族歷經三代建造。圍屋融合了住宅與防禦要塞功能，外牆厚實且僅留少量槍孔，展現客家民居的工藝與歷史價值。",
+        "en": "Built during the Qianlong period of the Qing Dynasty by the Luo family, Crane Lake Fortified Village integrates residential spaces with defensive works, featuring thick exterior walls and gun ports."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沙井蠔文化",
+        "en": "Shajing Oyster Culture"
+      },
+      "area": {
+        "zh": "寶安區",
+        "en": "Bao'an District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "寶安沙井養蠔歷史悠久，被譽為中國蠔鄉。當地養殖戶傳統上利用打碎的何種材料投海引誘幼蠔附著生長？",
+        "q_en": "Shajing in Bao'an has a long history of oyster farming. Traditionally, what material did local farmers place in the sea to attract young oysters to grow?",
+        "options": [
+          {
+            "zh": "瓦片與瓦缸碎片",
+            "en": "Broken roof tiles and earthenware"
+          },
+          {
+            "zh": "竹竿與麻繩網",
+            "en": "Bamboo poles and hemp nets"
+          },
+          {
+            "zh": "花崗岩石塊",
+            "en": "Granite stones"
+          },
+          {
+            "zh": "紅樹林樹枝",
+            "en": "Mangrove branches"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這項傳統技藝被稱為「插瓦養蠔」。",
+        "hint_en": "This traditional technique is known as 'tile-supported oyster cultivation.'"
+      },
+      "culture_card": {
+        "zh": "沙井養蠔源自宋代，已有上千年歷史。傳統的「插瓦養蠔」利用陶瓦碎片的微孔附著幼苗，開創了人工養蠔先河，沙井蠔亦成為省級非物質文化遺產。",
+        "en": "Shajing oyster farming dates back to the Song Dynasty. The traditional tile-supported method provided suitable porous surfaces for larvae, pioneering artificial oyster cultivation in China."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蛇口工業區",
+        "en": "Shekou Industrial Zone"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1979年在蛇口工業區創立時，提出的著名改革開放口號響徹全國。請問這句強調經濟效率的經典標語內容為何？",
+        "q_en": "When the Shekou Industrial Zone was established in 1979, a famous Reform and Opening-Up slogan echoed nationwide. What was this iconic motto?",
+        "options": [
+          {
+            "zh": "時間就是金錢，效率就是生命",
+            "en": "Time is Money, Efficiency is Life"
+          },
+          {
+            "zh": "空談誤國，實幹興邦",
+            "en": "Empty Talk Harms the Nation, Practical Work Builds It"
+          },
+          {
+            "zh": "敢為天下先，勇當排頭兵",
+            "en": "Dare to Be First, Lead the Charge"
+          },
+          {
+            "zh": "發展才是硬道理",
+            "en": "Development is the Absolute Principle"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "由招商局袁庚提出，立於蛇口時間廣場。",
+        "hint_en": "Proposed by Yuan Geng of China Merchants Group and erected at Shekou Time Square."
+      },
+      "culture_card": {
+        "zh": "「時間就是金錢，效率就是生命」由袁庚於1981年提出，打破了傳統思想藩籬，成為中國改革開放初期突破舊體制、追求現代化效率的精神標誌。",
+        "en": "Proposed by Yuan Geng in 1981, 'Time is Money, Efficiency is Life' broke traditional mindset constraints and became the symbolic slogan for China's early reform and modernization drive."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大芬油畫村",
+        "en": "Dafen Oil Painting Village"
+      },
+      "area": {
+        "zh": "龍崗區",
+        "en": "Longgang District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "龍崗區的大芬油畫村從落後客家村落轉變為全球知名油畫複製基地，起因於1980年代末哪位香港畫商帶領畫工入住？",
+        "q_en": "Dafen Oil Painting Village transformed from a rural village into a global oil painting reproduction center. Who was the Hong Kong art dealer who initiated this in the late 1980s?",
+        "options": [
+          {
+            "zh": "黃江",
+            "en": "Huang Jiang"
+          },
+          {
+            "zh": "陳逸飛",
+            "en": "Chen Yifei"
+          },
+          {
+            "zh": "吳冠中",
+            "en": "Wu Guanzhong"
+          },
+          {
+            "zh": "趙無極",
+            "en": "Zao Wou-Ki"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位畫商開創了大芬村流水線複製名畫的外銷商業模式。",
+        "hint_en": "This art dealer pioneered the assembly-line export business model for masterpiece replicas in Dafen."
+      },
+      "culture_card": {
+        "zh": "1989年香港畫商黃江來到大芬村租房招募畫工，以產業化模式批量複製世界名畫出口海外。全盛時期大芬村曾佔據全球油畫複製品市場三分之一以上的份額。",
+        "en": "In 1989, Hong Kong art dealer Huang Jiang set up workshops in Dafen to mass-produce oil painting replicas for export. At its peak, Dafen supplied over a third of the world's replica oil paintings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大鵬所城",
+        "en": "Dapeng Fortress"
+      },
+      "area": {
+        "zh": "大鵬新區",
+        "en": "Dapeng New District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明代設立的「大鵬所城」是用於防禦倭寇的海防要塞，深圳別稱「鵬城」即源於此。請問這座所城始建於明朝哪位皇帝時期？",
+        "q_en": "Dapeng Fortress was built in the Ming Dynasty as a coastal defense against pirates, giving Shenzhen its nickname 'Pengcheng'. During which emperor's reign was it built?",
+        "options": [
+          {
+            "zh": "明太祖 朱元璋",
+            "en": "Emperor Taizu (Zhu Yuanzhang)"
+          },
+          {
+            "zh": "明成祖 朱棣",
+            "en": "Emperor Chengzu (Zhu Di)"
+          },
+          {
+            "zh": "明世宗 朱厚熜",
+            "en": "Emperor Shizong (Zhu Houcong)"
+          },
+          {
+            "zh": "明神宗 朱翊鈞",
+            "en": "Emperor Shenzong (Zhu Yijun)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "明朝的開國皇帝，洪武年間下令修建。",
+        "hint_en": "The founding emperor of the Ming Dynasty, who ordered its construction during the Hongwu era."
+      },
+      "culture_card": {
+        "zh": "大鵬所城建於明洪武二十七年（1394年），全稱為「大鵬守禦千戶所城」。它曾是明清兩代嶺南海防軍事重鎮，鴉片戰爭時期著名的九龍海戰亦指揮於此。",
+        "en": "Built in 1394 during the Hongwu reign, Dapeng Fortress served as a vital naval defense stronghold. It played a significant role during the Ming and Qing dynasties, including commanding the Battle of Kowloon in 1839."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蓮花山公園",
+        "en": "Lianhuashan Park"
+      },
+      "area": {
+        "zh": "福田區",
+        "en": "Futian District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於蓮花山公園山頂的鄧小平銅像於2000年落成，其造型姿態設計象徵著什麼特殊的歷史與時代意涵？",
+        "q_en": "The bronze statue of Deng Xiaoping atop Lianhuashan Park was erected in 2000. What historical meaning does its specific posture convey?",
+        "options": [
+          {
+            "zh": "昂首闊步向前走行",
+            "en": "Striding forward briskly"
+          },
+          {
+            "zh": "手持規劃圖紙遠瞻",
+            "en": "Holding a blueprint looking ahead"
+          },
+          {
+            "zh": "坐姿手扶椅背思考",
+            "en": "Seated thoughtfully in a chair"
+          },
+          {
+            "zh": "揮手向廣大市民致意",
+            "en": "Waving hands to the public"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "象徵特區「改革開放步伐不停歇」的精神。",
+        "hint_en": "Symbolizes the spirit of 'never stopping the pace of reform and opening up.'"
+      },
+      "culture_card": {
+        "zh": "蓮花山山頂廣場佇立著高6米、重6噸的鄧小平銅像。這座銅像採用大步向前的動態造型，展現中國改革開放總設計師帶領特區邁向新世紀的精神風貌。",
+        "en": "Standing at the peak of Lianhuashan, the 6-meter-tall bronze statue depicts Deng Xiaoping striding forward, symbolizing Shenzhen's determination to press ahead with economic reform."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "客家擂茶文化",
+        "en": "Hakka Lei Cha Culture"
+      },
+      "area": {
+        "zh": "坪山區",
+        "en": "Pingshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "深圳坪山與龍崗地區保留了傳統客家「擂茶」文化。擂茶製作過程中，主要使用何種材質的缽與木棒研磨茶葉與配料？",
+        "q_en": "Pingshan and Longgang districts preserve traditional Hakka Lei Cha (Pounded Tea). What materials are traditionally used for the mortar and pestle to grind ingredients?",
+        "options": [
+          {
+            "zh": "陶製內壁溝紋缽與油茶木棒",
+            "en": "Grooved earthenware mortar and Camellia wood pestle"
+          },
+          {
+            "zh": "青花瓷缽與金屬研磨棒",
+            "en": "Blue-and-white porcelain mortar and metal rod"
+          },
+          {
+            "zh": "花崗岩石缽與竹製打磨棒",
+            "en": "Granite mortar and bamboo pestle"
+          },
+          {
+            "zh": "木製圓缽與大理石壓棒",
+            "en": "Wooden mortar and marble pestle"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "缽內有密集放射狀紋路，木棒常用兼具香氣與硬度的茶樹木。",
+        "hint_en": "The mortar has radiant inner grooves, and the pestle is made from aromatic tea tree wood."
+      },
+      "culture_card": {
+        "zh": "擂茶是客家先民南遷過程中研發的養生飲食。將茶葉、芝麻、花生等放入特製的陶製擂缽中，用油茶木棒（擂茶棍）搗磨成泥後沖入沸水，具有清熱解毒與補充體力之效。",
+        "en": "Lei Cha (Pounded Tea) is a traditional Hakka herbal tea. Ingredients like tea leaves, sesame, and peanuts are ground in a grooved ceramic mortar using a wooden pestle before adding hot water."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "深圳地名由來",
+        "en": "Origin of the Name Shenzhen"
+      },
+      "area": {
+        "zh": "福田區",
+        "en": "Futian District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "「深圳」一詞最早見於明代史籍。在粵方言與在地地名學中，「圳」這個字代表著下列哪一種地理特徵？",
+        "q_en": "The name 'Shenzhen' first appeared in Ming Dynasty records. In Cantonese and local place names, what does the character 'Zhen' (圳) represent?",
+        "options": [
+          {
+            "zh": "田間水溝或小溪",
+            "en": "Field ditch or deep rivulet"
+          },
+          {
+            "zh": "高聳陡峭的山嶺",
+            "en": "Steep mountain ridge"
+          },
+          {
+            "zh": "潮汐沖刷的沙洲",
+            "en": "Tidal sandbar"
+          },
+          {
+            "zh": "密布深邃的森林",
+            "en": "Dense deep forest"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與農田灌溉的水流通道有關。",
+        "hint_en": "Related to water channels used for agricultural irrigation."
+      },
+      "culture_card": {
+        "zh": "「圳」在嶺南方言語系中意為「田間水溝」。「深圳」因古時村莊旁有一條深邃的水溝（圳）而得名，明代萬曆年間始見記載，反映了古代農耕水利與地理特徵。",
+        "en": "In Lingnan dialects, 'Zhen' refers to farm drainage ditches or rivulets. Shenzhen was named after a deep stream next to the original village, first recorded during the Ming Dynasty."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大鵬所城",
+        "en": "Dapeng Fortress"
+      },
+      "area": {
+        "zh": "大鵬新區",
+        "en": "Dapeng New District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "深圳別稱「鵬城」源遠流長，這座建於明代洪武年間的海防要塞，曾為了防範海盜與外敵而建。請選出這座古城的正確名稱？",
+        "q_en": "Shenzhen is known as 'Pengcheng'. Which Ming Dynasty coastal defense fortress built in 1394 gave birth to this historical nickname?",
+        "options": [
+          {
+            "zh": "大鵬所城",
+            "en": "Dapeng Fortress"
+          },
+          {
+            "zh": "南頭古城",
+            "en": "Nantou Ancient City"
+          },
+          {
+            "zh": "赤灣炮台",
+            "en": "Chiwan Fort"
+          },
+          {
+            "zh": "虎門炮台",
+            "en": "Humen Fort"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座要塞位於大鵬半島，全稱為「大鵬守禦千戶所城」。",
+        "hint_en": "Located on the Dapeng Peninsula, its full name was Dapeng Defense Battalion."
+      },
+      "culture_card": {
+        "zh": "大鵬所城建於明洪武二十七年（1394年），是明清兩代華南沿海防禦倭寇與英軍的海防要塞。深圳的簡稱「鵬城」即起源於此。",
+        "en": "Built in 1394 during the Ming Dynasty, Dapeng Fortress served as a key naval defense outpost against pirates and foreign invaders. It is the origin of Shenzhen's nickname 'Pengcheng'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南頭古城",
+        "en": "Nantou Ancient City"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "被譽為「深港歷史之根」的南頭古城，自東晉設置新安縣管轄官署以來，曾是哪兩個現代城市的共同行政歷史中心？",
+        "q_en": "Known as the historical root of Shenzhen and Hong Kong, Nantou Ancient City served as the administrative center for which two modern cities?",
+        "options": [
+          {
+            "zh": "深圳與香港",
+            "en": "Shenzhen and Hong Kong"
+          },
+          {
+            "zh": "深圳與澳門",
+            "en": "Shenzhen and Macao"
+          },
+          {
+            "zh": "廣州與深圳",
+            "en": "Guangzhou and Shenzhen"
+          },
+          {
+            "zh": "東莞與香港",
+            "en": "Dongguan and Hong Kong"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在歷史上，香港地區長年隸屬於寶安（新安）縣管轄。",
+        "hint_en": "Historically, Hong Kong was under the jurisdiction of Bao'an (Xin'an) County."
+      },
+      "culture_card": {
+        "zh": "南頭古城歷經近1700年歷史，曾是新安縣治所在地。當時的管轄範圍涵蓋現今的深圳與香港全境，因此被稱為深港兩地共同的文化源頭。",
+        "en": "With nearly 1,700 years of history, Nantou Ancient City was the seat of Xin'an County, governing areas that encompass present-day Shenzhen and Hong Kong."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鶴湖新居",
+        "en": "Crane Lake Hakka Village"
+      },
+      "area": {
+        "zh": "龍崗區",
+        "en": "Longgang District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "深圳傳統移民文化中，客家圍屋是代表性建築。龍崗區的鶴湖新居防禦性能極佳，請問其建築外觀主要呈現何種典型結構？",
+        "q_en": "Hakka walled villages reflect local migrant history. What is the signature architectural layout of the famous Crane Lake Hakka Village in Longgang?",
+        "options": [
+          {
+            "zh": "方形圍籠屋",
+            "en": "Square Walled Fortified Village"
+          },
+          {
+            "zh": "圓形土樓",
+            "en": "Round Fujian Tulou"
+          },
+          {
+            "zh": "干欄式高腳樓",
+            "en": "Stilt House"
+          },
+          {
+            "zh": "傳統四合院",
+            "en": "Traditional Siheyuan"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "不同於福建的圓形土樓，深圳客家圍屋多以高牆與方正圍籠組成。",
+        "hint_en": "Unlike round Fujian Tulous, Shenzhen Hakka compounds are usually square with thick stone outer walls."
+      },
+      "culture_card": {
+        "zh": "鶴湖新居始建於清乾隆年間，是中國現存規模最大的客家民居建築群之一，集防禦、宗族居住與祭祀功能於一體，展現客家人堅韌的族群開墾史。",
+        "en": "Built during the Qianlong period of the Qing Dynasty, Crane Lake Village is one of China's largest Hakka fortified complexes, designed for family living, ancestral worship, and defense."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "宋少帝陵",
+        "en": "Song Shaodi Tomb"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在南山赤灣坐落著嶺南地區唯一的宋代皇帝陵墓，紀念南宋最後一位於崖山海戰後殉國的小皇帝。請問這位皇帝是誰？",
+        "q_en": "Located in Chiwan, Nanshan, the only Song Dynasty imperial tomb in Lingnan honors which last child emperor who died after the Battle of Yamen?",
+        "options": [
+          {
+            "zh": "宋少帝趙昺",
+            "en": "Emperor Bing of Song"
+          },
+          {
+            "zh": "宋端宗趙昰",
+            "en": "Emperor Shi of Song"
+          },
+          {
+            "zh": "宋徽宗趙佶",
+            "en": "Emperor Huizong of Song"
+          },
+          {
+            "zh": "宋高宗趙構",
+            "en": "Emperor Gaozong of Song"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "陸秀夫背負此位幼帝投海殉國，結束了南宋政權。",
+        "hint_en": "Prime Minister Lu Xiufu jumped into the sea carrying this young emperor on his back."
+      },
+      "culture_card": {
+        "zh": "南宋末年崖山海戰慘敗，丞相陸秀夫背負年僅8歲的少帝趙昺跳海殉國。後人於赤灣立陵紀念，成為深圳極具史詩悲壯色彩的古蹟。",
+        "en": "Following the defeat at the Battle of Yamen in 1279, 8-year-old Emperor Zhao Bing drowned in the ocean with Prime Minister Lu Xiufu. The tomb in Chiwan commemorates this tragic end of the Southern Song."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大芬油畫村",
+        "en": "Dafen Oil Painting Village"
+      },
+      "area": {
+        "zh": "龍崗區",
+        "en": "Longgang District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "深圳有一個從貧瘠城中村轉型為「世界油畫工廠」的傳奇社區，曾全球輸出無數名畫複製品。請問這個藝術村落名稱為何？",
+        "q_en": "Which famous urban village in Shenzhen transformed from a poor rural hamlet into a global hub for oil painting replicas and art production?",
+        "options": [
+          {
+            "zh": "大芬油畫村",
+            "en": "Dafen Oil Painting Village"
+          },
+          {
+            "zh": "觀瀾版畫村",
+            "en": "Guanlan Printmaking Village"
+          },
+          {
+            "zh": "華僑城創意園",
+            "en": "OCT Loft Art Zone"
+          },
+          {
+            "zh": "三聯水晶玉石村",
+            "en": "Sanlian Jade Village"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該村於1989年由香港畫商引進油畫複製產業而興起。",
+        "hint_en": "The industrial transformation began in 1989 when a Hong Kong art dealer established painting workshops here."
+      },
+      "culture_card": {
+        "zh": "大芬村曾創下全球三分之一西方油畫複製品出自此地的紀錄。如今已轉型為集原創藝術創作、畫廊展覽與文創產業於一身的當代藝術村鎮。",
+        "en": "Dafen once produced over one-third of the world's oil painting replicas. Today, it has evolved into a vibrant cultural hub combining original art creation, galleries, and design studios."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "海上世界明華輪",
+        "en": "Minghua Ship at Sea World"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "蛇口海上世界的核心地標「明華輪」原為法國豪華郵輪，停泊陸上後由哪位國家領導人親筆題詞「海上世界」而得名？",
+        "q_en": "The famous anchored vessel 'Minghua Ship' at Shekou Sea World received its written inscription 'Sea World' from which Chinese leader in 1984?",
+        "options": [
+          {
+            "zh": "鄧小平",
+            "en": "Deng Xiaoping"
+          },
+          {
+            "zh": "毛澤東",
+            "en": "Mao Zedong"
+          },
+          {
+            "zh": "周恩來",
+            "en": "Zhou Enlai"
+          },
+          {
+            "zh": "江澤民",
+            "en": "Jiang Zemin"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是推動中國改革開放與建立深圳經濟特區的總設計師。",
+        "hint_en": "He was the chief architect of China's Reform and Opening Up policies."
+      },
+      "culture_card": {
+        "zh": "1984年鄧小平視察蛇口時，登上停泊在岸上的明華輪並題寫「海上世界」四字。這艘郵輪見證了蛇口作為改革開放「第一聲炮響」之地的重要歷史地位。",
+        "en": "During his visit to Shekou in 1984, Deng Xiaoping boarded the retired French liner Minghua and inscribed 'Sea World', turning the ship into an iconic symbol of Shenzhen's economic opening."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "深圳國貿大廈",
+        "en": "Shenzhen Guomao Building"
+      },
+      "area": {
+        "zh": "羅湖區",
+        "en": "Luohu District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1980年代建設羅湖國貿大廈時，工人們締造了著名的「深圳速度」精神。請問當時這座摩天大樓平均幾天興建完工一層樓？",
+        "q_en": "During the construction of Guomao Building in the 1980s, the famous slogan 'Shenzhen Speed' was coined. How fast was one floor built on average?",
+        "options": [
+          {
+            "zh": "3天一層",
+            "en": "1 floor every 3 days"
+          },
+          {
+            "zh": "1天一層",
+            "en": "1 floor per day"
+          },
+          {
+            "zh": "7天一層",
+            "en": "1 floor every 7 days"
+          },
+          {
+            "zh": "10天一層",
+            "en": "1 floor every 10 days"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種極高效率的滑模施工技術寫下了中國建築史紀錄。",
+        "hint_en": "This revolutionary slipform construction record was hailed across the country."
+      },
+      "culture_card": {
+        "zh": "1984年深圳國貿大廈建設過程中，創下「三天一層樓」的全國紀錄，「深圳速度」自此成為特區高效率、敢為人先特質的代名詞。",
+        "en": "Built in 1984, the construction of the Shenzhen Guomao Building set a nationwide record of 'one floor every three days', establishing 'Shenzhen Speed' as a emblem of efficient development."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沙井蚝鄉",
+        "en": "Shajing Village"
+      },
+      "area": {
+        "zh": "寶安區",
+        "en": "Bao'an District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "寶安沙井擁有數百年養蚝歷史，是深圳最具代表性的非物質文化遺產之一。傳統沙井養蚝工藝主要採用哪種獨特方式讓蚝苗附著？",
+        "q_en": "Shajing in Bao'an has hundreds of years of oyster farming history. What traditional material was sunk into the seabed to cultivate oysters?",
+        "options": [
+          {
+            "zh": "插石與瓦片養蚝",
+            "en": "Sunken Stones and Tiles"
+          },
+          {
+            "zh": "竹竿吊養",
+            "en": "Bamboo Pole Hanging"
+          },
+          {
+            "zh": "塑膠浮球養殖",
+            "en": "Plastic Floating Buoys"
+          },
+          {
+            "zh": "鐵網籠養",
+            "en": "Iron Cage Culture"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "古代沙井蚝農利用石頭與舊瓦片投海沉江，誘使蚝苗附著生長。",
+        "hint_en": "Ancient oyster farmers lowered heavy granite stones and ceramic tiles onto the seabed for spat settlement."
+      },
+      "culture_card": {
+        "zh": "寶安沙井蚝養殖可追溯至宋代，蚝農採用「倒瓦立石」的獨特技藝。沙井蚝體大肉厚，衍生出蚝油、乾蚝等著名在地傳統美食文化。",
+        "en": "Shajing oyster farming dates back to the Song Dynasty. Farmers used sea-bed stone tiles to cultivate plump, flavorful oysters, laying the foundation for famous local delicacies like oyster sauce."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蓮花山公園",
+        "en": "Lianhuashan Park"
+      },
+      "area": {
+        "zh": "福田區",
+        "en": "Futian District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "深圳蓮花山公園每年秋季舉辦大型花展。請問象徵深圳熱烈奔放、頑強開拓精神的「深圳市花」是哪一種植物？",
+        "q_en": "Lianhuashan Park hosts an annual flower show featuring Shenzhen's official city flower. Which plant symbolises the city's vibrant and pioneering spirit?",
+        "options": [
+          {
+            "zh": "簕杜鵑（三角梅）",
+            "en": "Bougainvillea"
+          },
+          {
+            "zh": "木棉花",
+            "en": "Kapok Flower"
+          },
+          {
+            "zh": "紫荊花",
+            "en": "Bauhinia"
+          },
+          {
+            "zh": "桂花",
+            "en": "Sweet Osmanthus"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種植物生命力極強、苞片色彩鮮艷，在華南氣候下全年綻放。",
+        "hint_en": "This hardy plant features bright magenta bracts and blooms lushly in subtropical climates."
+      },
+      "culture_card": {
+        "zh": "簕杜鵑於1986年被評選為深圳市花。它生命力強健、花色絢麗，完美反映了深圳這座年輕移民城市堅韌不拔、熱情奔放的精神風貌。",
+        "en": "Selected as Shenzhen's city flower in 1986, the adaptable and vivid Bougainvillea represents the resilience and dynamic spirit of this modern migrant metropolis."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鹽田客家小鎮",
+        "en": "Yantian Hakka Town"
+      },
+      "area": {
+        "zh": "鹽田區",
+        "en": "Yantian District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "深圳本土原居民以客家人居多。客家人招待貴賓時，會將茶葉、芝麻、花生放入缽中擂碎沖泡，這道具代表性的文化飲品稱為？",
+        "q_en": "Indigenous Shenzhen villagers are predominantly Hakka. Which traditional beverage is served to guests by grinding tea leaves, sesame, and peanuts?",
+        "options": [
+          {
+            "zh": "客家擂茶",
+            "en": "Hakka Ground Tea (Lei Cha)"
+          },
+          {
+            "zh": "油茶",
+            "en": "Oil Tea"
+          },
+          {
+            "zh": "廣式涼茶",
+            "en": "Cantonese Herbal Tea"
+          },
+          {
+            "zh": "藏式酥油茶",
+            "en": "Tibetan Butter Tea"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "名稱中的「擂」字代表研磨、敲擊的意思。",
+        "hint_en": "The name contains the word 'Lei', which means to grind or pound using a pestle."
+      },
+      "culture_card": {
+        "zh": "客家擂茶是嶺南傳統客家飲食文化的瑰寶，將茶葉、炒花生、芝麻與藥草置於擂缽中磨成細粉後沖入沸水，口感香濃，兼具養生與招待佳客的禮儀意義。",
+        "en": "Hakka Lei Cha (Ground Tea) is a signature traditional dish. Ingredients like tea, peanuts, and sesame are ground into powder in a wooden bowl and steeped in boiling water, serving as a symbol of hospitality."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大鵬所城",
+        "en": "Dapeng Fortress"
+      },
+      "area": {
+        "zh": "龍崗區",
+        "en": "Longgang District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "深圳別稱「鵬城」源遠流長，其名稱最早可追溯至明朝成立的哪一座海防軍事要塞？這座古城至今仍完整保留了明清時期的城防格局與客家建築。",
+        "q_en": "Shenzhen's nickname 'Pengcheng' traces back to which Ming Dynasty coastal defense fortress, which still preserves its Ming-Qing military layout and Hakka architecture?",
+        "options": [
+          {
+            "zh": "大鵬所城",
+            "en": "Dapeng Fortress"
+          },
+          {
+            "zh": "南頭古城",
+            "en": "Nantou Ancient City"
+          },
+          {
+            "zh": "鳳凰古村",
+            "en": "Fenghuang Ancient Village"
+          },
+          {
+            "zh": "甘坑客家小鎮",
+            "en": "Gankeng Hakka Village"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "此要塞建於明洪武二十七年（1394年），為防範海盜與倭寇而設。",
+        "hint_en": "Built in 1394 during the Ming Dynasty, it was built to defend against pirates and invaders."
+      },
+      "culture_card": {
+        "zh": "大鵬所城全稱為「大鵬守禦千戶所城」，是明清時期嶺南地區重要的海防要塞。深圳簡稱「鵬」或別稱「鵬城」即源於此。城內保留有狹窄的青石板街巷與清代將軍府第。",
+        "en": "Dapeng Fortress was a vital naval defense stronghold during the Ming and Qing dynasties. Shenzhen's nickname 'Pengcheng' (City of the Roc) originates from this historic fortress."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "宋少帝陵",
+        "en": "Song Shaodi Tomb"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "深圳赤灣有一座嶺南地區唯一的宋代帝王陵墓，長眠於此的是南宋最後一位幼帝趙昺。請問他是在哪一場關鍵歷史戰役落敗後，由大臣陸秀夫背負跳海殉國？",
+        "q_en": "The Song Shaodi Tomb in Chiwan is the only Song Dynasty royal tomb in Lingnan. Which historical battle led Emperor Zhao Bing and minister Lu Xiufu to jump into the sea?",
+        "options": [
+          {
+            "zh": "崖門海戰",
+            "en": "Battle of Yamen"
+          },
+          {
+            "zh": "赤壁之戰",
+            "en": "Battle of Red Cliffs"
+          },
+          {
+            "zh": "鄱陽湖之戰",
+            "en": "Battle of Lake Poyang"
+          },
+          {
+            "zh": "采石之戰",
+            "en": "Battle of Caishi"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這場戰役發生於1279年，標誌著南宋的徹底覆滅與元朝的全面統一。",
+        "hint_en": "Occurred in 1279, this naval battle marked the final collapse of the Southern Song Dynasty."
+      },
+      "culture_card": {
+        "zh": "公元1279年，南宋在崖門海戰大敗，宰相陸秀夫背負年僅8歲的少帝趙昺跳海殉國，殘部遺體漂流至赤灣，由當地僧人收殮安葬，形成了今日的宋少帝陵。",
+        "en": "In 1279, after losing the Battle of Yamen, Prime Minister Lu Xiufu carried the 8-year-old Emperor Zhao Bing into the sea. The boy's body was recovered and buried at Chiwan by local monks."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蛇口工業區",
+        "en": "Shekou Industrial Zone"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1980年代改革開放初期，深圳蛇口提出了哪一句名揚全國的時代口號，打破了過去的思想束縛，成為中國近代經濟特區轉型與發展的精神標誌？",
+        "q_en": "In the early 1980s reform era, which famous slogan coined in Shekou, Shenzhen became a national symbol of China's economic special zone transformation?",
+        "options": [
+          {
+            "zh": "時間就是金錢，效率就是生命",
+            "en": "Time is money, efficiency is life"
+          },
+          {
+            "zh": "發展才是硬道理",
+            "en": "Development is the absolute principle"
+          },
+          {
+            "zh": "實事求是，大膽地試",
+            "en": "Seek truth from facts, dare to try"
+          },
+          {
+            "zh": "深圳速度，創造奇蹟",
+            "en": "Shenzhen speed creates miracles"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該口號由招商局蛇口工業區創辦人袁庚提出，強調市場效率與觀念革新。",
+        "hint_en": "Proposed by Yuan Geng, founder of the Shekou Industrial Zone, emphasizing market efficiency."
+      },
+      "culture_card": {
+        "zh": "1981年，袁庚在蛇口提出「時間就是金錢，效率就是生命」的口號。這句標語最初引發爭議，但隨後得到鄧小平讚許並立於蛇口街頭，成為中國改革開放的精神象徵。",
+        "en": "First raised in 1981 by Yuan Geng, 'Time is money, efficiency is life' broke traditional mindsets and served as the iconic slogan for China's reform and opening-up drive."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大芬油畫村",
+        "en": "Dafen Oil Painting Village"
+      },
+      "area": {
+        "zh": "龍崗區",
+        "en": "Longgang District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於龍崗區的大芬村原本是一座普通客家村落，但在1980年代末引進油畫複製產業後，曾一度大量輸出產品並佔據全球何種藝術市場極高的份額？",
+        "q_en": "Originally a humble Hakka village, Dafen Village transformed after introducing oil painting replication in the late 1980s, eventually supplying a massive share of which global art market?",
+        "options": [
+          {
+            "zh": "西洋油畫複製品",
+            "en": "Western replica oil paintings"
+          },
+          {
+            "zh": "古代水墨山水畫",
+            "en": "Ancient ink landscape paintings"
+          },
+          {
+            "zh": "宮廷青花瓷器",
+            "en": "Imperial blue-and-white porcelain"
+          },
+          {
+            "zh": "現代抽象雕塑",
+            "en": "Modern abstract sculptures"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "香港畫商黃江將畫工帶入村內，開啟了模仿梵谷、達文西等名家畫作的流水線生產。",
+        "hint_en": "Art dealer Huang Jiang brought painters here to mass-produce replicas of Van Gogh and Da Vinci."
+      },
+      "culture_card": {
+        "zh": "大芬油畫村被譽為「中國油畫第一村」。全盛時期，全球市場上數以百萬計的西方經典油畫複製作品，有超過半數出自這裡的畫師與畫工之手，現已轉型為原創藝術基地。",
+        "en": "Dafen Oil Painting Village was once dubbed the world's replica art capital, producing millions of commercial oil painting reproductions before shifting toward original fine art."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沙井古鎮",
+        "en": "Shajing Ancient Town"
+      },
+      "area": {
+        "zh": "寶安區",
+        "en": "Bao'an District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "深圳寶安沙井街道擁有上千年歷史的特色產業，當地居民利用瓦片沉海底人工養殖，孕育出遠近馳名的嶺南珍饈，請問這項傳統飲食文化的主角是什麼？",
+        "q_en": "Shajing in Bao'an District has a thousand-year-old tradition of using roof tiles submerged underwater to farm a famous Lingnan delicacy. What food is this?",
+        "options": [
+          {
+            "zh": "沙井蚝",
+            "en": "Shajing Oysters"
+          },
+          {
+            "zh": "基圍蝦",
+            "en": "Jiwei Prawns"
+          },
+          {
+            "zh": "光明乳鴿",
+            "en": "Guangming Pigeon"
+          },
+          {
+            "zh": "松崗臘鴨",
+            "en": "Songgang Cured Duck"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種海鮮體大肉厚、色澤乳白，常被製成蚝油或生蠔料理。",
+        "hint_en": "This seafood is large, plump, and milky-white, famously processed into oyster sauce or grilled."
+      },
+      "culture_card": {
+        "zh": "沙井養蚝始於宋代，是人工插瓦養蚝的發源地之一。沙井蚝因肥美體大、色澤潔白而聞名海外，「沙井蚝民俗」更已被列入省級非物質文化遺產名錄。",
+        "en": "Shajing oyster farming dates back to the Song Dynasty using tile-cultivation techniques. Shajing Oysters are famous across East Asia and celebrated as an intangible cultural heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "深圳國貿大廈",
+        "en": "Shenzhen International Trade Centre Building"
+      },
+      "area": {
+        "zh": "羅湖區",
+        "en": "Luohu District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1980年代建設深圳國貿大廈時，施工團隊採用滑模工藝創造了震驚全國的建築工程奇蹟，並誕生了「深圳速度」一詞。當時這座大樓創下幾天蓋一層樓的紀錄？",
+        "q_en": "During the construction of the Shenzhen Guomao Building in the 1980s, an engineering breakthrough birthed the phrase 'Shenzhen Speed'. How fast was one floor constructed?",
+        "options": [
+          {
+            "zh": "三天一層樓",
+            "en": "One floor every three days"
+          },
+          {
+            "zh": "一天一層樓",
+            "en": "One floor every day"
+          },
+          {
+            "zh": "七天一層樓",
+            "en": "One floor every seven days"
+          },
+          {
+            "zh": "十天一層樓",
+            "en": "One floor every ten days"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個數字成為形容特區高效率發展的代名詞。",
+        "hint_en": "This specific number became synonymous with the rapid efficiency of the special economic zone."
+      },
+      "culture_card": {
+        "zh": "深圳國貿大廈高53層，於1985年竣工。在建造過程中，工程團隊創下「三天一層樓」的紀錄，被譽為「深圳速度」的代表，象徵特區早期驚人的建設效率。",
+        "en": "Completed in 1985, the 53-story Guomao Building was constructed at a record rate of 'one floor every three days,' coining the famous term 'Shenzhen Speed.'"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "赤灣天后宮",
+        "en": "Chiwan Tianhou Temple"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "赤灣天后宮是嶺南地區規模最大的媽祖廟之一。相傳明朝哪位著名航海家率領艦隊下西洋前，曾專程至赤灣天后宮祈求海神保佑，並進行祭海與修繕大典？",
+        "q_en": "Chiwan Tianhou Temple is one of the largest Mazu temples in Lingnan. Legend says which famous Ming Dynasty explorer visited here to pray before his western voyages?",
+        "options": [
+          {
+            "zh": "鄭和",
+            "en": "Zheng He"
+          },
+          {
+            "zh": "戚繼光",
+            "en": "Qi Jiguang"
+          },
+          {
+            "zh": "王景弘",
+            "en": "Wang Jinghong"
+          },
+          {
+            "zh": "汪大淵",
+            "en": "Wang Dayuan"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是明成祖時期七下西洋的宦官航海家。",
+        "hint_en": "He was the Ming court eunuch admiral who led seven grand ocean expeditions."
+      },
+      "culture_card": {
+        "zh": "赤灣天后宮始建於宋代。明朝永樂年間，鄭和率領龐大艦隊下西洋時，赤灣為官兵祭海祈福的重要港口，明代朝廷亦曾撥款重修此廟，具備極高的官辦地位。",
+        "en": "Built during the Song Dynasty, Chiwan Tianhou Temple played a vital role in Ming maritime routes. Admiral Zheng He offered sacrifices to the sea goddess Mazu here before sailing west."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南頭古城",
+        "en": "Nantou Ancient City"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "被譽為「深港歷史之根」的南頭古城，在明清時期曾是哪一個行政縣治的所在地？當時該縣管轄範圍包含了如今的深圳全市以及香港大部分區域。",
+        "q_en": "Regarded as the historical root of Shenzhen and Hong Kong, Nantou Ancient City served as the seat of which historical county during the Ming and Qing dynasties?",
+        "options": [
+          {
+            "zh": "新安縣",
+            "en": "Xin'an County"
+          },
+          {
+            "zh": "東莞縣",
+            "en": "Dongguan County"
+          },
+          {
+            "zh": "香山縣",
+            "en": "Xiangshan County"
+          },
+          {
+            "zh": "歸善縣",
+            "en": "Guishan County"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "明萬曆元年（1573年）設縣，取「革故鼎新、轉危為安」之意。",
+        "hint_en": "Established in 1573, its name translates to 'renewing the old and bringing peace.'"
+      },
+      "culture_card": {
+        "zh": "南頭古城（又稱新安古城）始建於東晉東官郡城，明清時期為新安縣縣治所在地，轄區涵蓋今深圳與香港地區。城內至今保留縣衙、文廟與古城門等歷史遺蹟。",
+        "en": "Nantou Ancient City was the county seat of Xin'an County during the Ming and Qing eras, governing the areas of modern Shenzhen and Hong Kong, making it the cultural root of the region."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "甘坑客家小鎮",
+        "en": "Gankeng Hakka Village"
+      },
+      "area": {
+        "zh": "龍崗區",
+        "en": "Longgang District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "深圳傳統客家村落保留了獨特的宴客文化，每逢歲時節慶或婚喪喜慶，族人會將十多種食材層層堆疊於木盆中供眾人圍爐享用。這種象徵團圓的經典菜餚為何？",
+        "q_en": "Traditional Hakka villages in Shenzhen feature a unique banquet custom where multiple cooked ingredients are layered into a wooden basin to share. What is this dish called?",
+        "options": [
+          {
+            "zh": "客家盆菜",
+            "en": "Hakka Poon Choi"
+          },
+          {
+            "zh": "客家擂茶",
+            "en": "Hakka Lei Cha"
+          },
+          {
+            "zh": "釀豆腐",
+            "en": "Stuffed Tofu"
+          },
+          {
+            "zh": "梅菜扣肉",
+            "en": "Braised Pork with Preserved Mustard"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種菜餚用大型盆器盛裝，食材由下至上吸取湯汁精華。",
+        "hint_en": "Served in a large basin, rich broths seep through layers of seafood, poultry, and vegetables."
+      },
+      "culture_card": {
+        "zh": "「盆菜」是深圳與香港客家人的傳統飲食文化。將蘿蔔、香菇、豬肉、雞肉及海鮮等食材熟煮後按特定順序層層鋪設於盆中，象徵全族團圓、和睦相處。",
+        "en": "Poon Choi (Basin Feast) is a signature Hakka communal dish. Layered with vegetables, meats, and seafood in a large basin, it symbolizes togetherness and communal harmony during festivals."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "海上世界",
+        "en": "Sea World"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於蛇口「海上世界」核心區域的「明華輪」，原本是一艘法國製造的萬噸郵輪。1984年哪位國家領導人登船巡視並親筆題寫「海上世界」四字，使其成為地標？",
+        "q_en": "Centered in Shekou's Sea World, the ship 'Minghua' was originally a French liner. Which leader inspected the ship in 1984 and inscribed the characters 'Sea World'?",
+        "options": [
+          {
+            "zh": "鄧小平",
+            "en": "Deng Xiaoping"
+          },
+          {
+            "zh": "江澤民",
+            "en": "Jiang Zemin"
+          },
+          {
+            "zh": "周恩來",
+            "en": "Zhou Enlai"
+          },
+          {
+            "zh": "胡耀邦",
+            "en": "Hu Yaobang"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是中國改革開放的總設計師，曾於1984年與1992年兩次視察深圳特區。",
+        "hint_en": "He was the chief architect of China's Reform and Opening-Up, who conducted South Inspections."
+      },
+      "culture_card": {
+        "zh": "「明華輪」原為法國豪華郵輪「ANCEANCE」，後引進至蛇口作為海上旅遊酒店。1984年鄧小平登輪視察並題寫「海上世界」，開啟了蛇口國際化休閒商圈的發展歷史。",
+        "en": "The cruise ship 'Minghua' was anchored permanently in Shekou. In 1984, Deng Xiaoping stayed onboard and wrote the inscription 'Sea World' (海上世界), turning it into a landmark hub."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大鵬所城",
+        "en": "Dapeng Fortress"
+      },
+      "area": {
+        "zh": "大鵬新區",
+        "en": "Dapeng New District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "深圳別稱「鵬城」享譽中外，這個富有傳奇色彩的別名，源自於明朝在當地設立的哪一座防禦外敵入侵的沿海海防軍事要塞？",
+        "q_en": "Shenzhen's nickname 'Pengcheng' originates from a Ming Dynasty coastal defense fortress built to defend against foreign invaders. What is the name of this fortress?",
+        "options": [
+          {
+            "zh": "大鵬所城",
+            "en": "Dapeng Fortress"
+          },
+          {
+            "zh": "南頭古城",
+            "en": "Nantou Ancient City"
+          },
+          {
+            "zh": "赤灣炮台",
+            "en": "Chiwan Fort"
+          },
+          {
+            "zh": "沙井堡壘",
+            "en": "Shajing Fortress"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座古城建於明洪武二十七年（1394年），是明清兩代南方海防體系的重要軍事堡壘。",
+        "hint_en": "Built in 1394 during the Ming Dynasty, this site was a vital military stronghold for southern coastal defense."
+      },
+      "culture_card": {
+        "zh": "大鵬所城全稱「大鵬守禦千戶所城」，是明清時期對抗海盜與外敵的重要海防要塞，深圳因它而得名「鵬城」，城內保存著許多將領府邸與古街巷。",
+        "en": "Dapeng Fortress was a key naval garrison during the Ming and Qing dynasties. It gave Shenzhen its poetic moniker 'Pengcheng' (City of the Roc) and retains ancient general residences and granite streets."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "赤灣宋少帝陵",
+        "en": "Song Emperor Tomb in Chiwan"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在南山區赤灣有一座歷史悠久的陵園，埋葬著南宋最後一位年幼皇帝趙昺。請問這座陵園象徵著哪一段震撼人心的王朝滅亡歷史？",
+        "q_en": "Located in Chiwan, Nanshan District, lies the tomb of Zhao Bing, the last young emperor of the Southern Song Dynasty. Which historic collapse does it commemorate?",
+        "options": [
+          {
+            "zh": "崖山海戰",
+            "en": "Yashan Sea Battle"
+          },
+          {
+            "zh": "靖康之變",
+            "en": "Jingkang Incident"
+          },
+          {
+            "zh": "采石之戰",
+            "en": "Battle of Caishi"
+          },
+          {
+            "zh": "郾城之戰",
+            "en": "Battle of Yancheng"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這場海戰發生於1279年，宰相陸秀夫背負7歲的小皇帝跳海殉國，南宋由此徹底滅亡。",
+        "hint_en": "In 1279, Prime Minister Lu Xiufu leaped into the sea carrying the 7-year-old emperor, marking the end of the Southern Song Dynasty."
+      },
+      "culture_card": {
+        "zh": "宋少帝陵是廣東省內唯一的一座宋代皇帝陵墓。西元1279年崖山海戰陸秀夫負帝殉海後，少帝遺體漂至赤灣，被當地僧人收殮安葬，成為歷史興替的極佳見證。",
+        "en": "The Song Emperor Tomb is the only Song Dynasty royal tomb in Guangdong. After the tragic Naval Battle of Yashan in 1279, the young emperor's body washed ashore at Chiwan and was laid to rest by local monks."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南頭古城",
+        "en": "Nantou Ancient City"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "被譽為「深港歷史文化之根」的南頭古城，在明清時期曾是哪一個管轄包括今深圳與香港地區的官府衙門所在地？",
+        "q_en": "Known as the historical root of Shenzhen and Hong Kong, Nantou Ancient City served as the government seat for which historical county during the Ming and Qing dynasties?",
+        "options": [
+          {
+            "zh": "新安縣",
+            "en": "Xin'an County"
+          },
+          {
+            "zh": "南海縣",
+            "en": "Nanhai County"
+          },
+          {
+            "zh": "香山縣",
+            "en": "Xiangshan County"
+          },
+          {
+            "zh": "順德縣",
+            "en": "Shunde County"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該縣於明萬曆元年（1573年）設立，取「革故鼎新、轉危為安」之意。",
+        "hint_en": "Established in 1573 during the Ming Dynasty, its name carries the meaning of 'renewing the old and bringing peace out of crisis'."
+      },
+      "culture_card": {
+        "zh": "南頭古城（又稱新安古城）歷史可追溯至東晉，明清時期更是新安縣治所在地，管轄範疇涵蓋了今日的深圳與香港地區，是深港兩地同宗同源的文脈起點。",
+        "en": "Nantou Ancient City dates back over 1,700 years to the Eastern Jin Dynasty. As the historic seat of Xin'an County, it governed both modern Shenzhen and Hong Kong, marking the shared origins of the two cities."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鶴湖新居",
+        "en": "Crane Lake Fort"
+      },
+      "area": {
+        "zh": "龍崗區",
+        "en": "Longgang District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "龍崗區的鶴湖新居是中國現存最大的客家圍屋之一。這種將防禦設施與宗族聚居結合的典型建築形態，被稱為什麼？",
+        "q_en": "Crane Lake Fort in Longgang is one of China's largest Hakka enclosed houses. What is this unique fortified clan architectural style called in Hakka culture?",
+        "options": [
+          {
+            "zh": "客家圍屋",
+            "en": "Hakka Enclosed House"
+          },
+          {
+            "zh": "干欄式竹樓",
+            "en": "Ganlan Stilt House"
+          },
+          {
+            "zh": "徽派馬頭牆",
+            "en": "Huizhou Matou Wall"
+          },
+          {
+            "zh": "閩南大厝",
+            "en": "Southern Fujian Grand Mansion"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種建築外牆堅固厚重，內有祠堂與數百間房間，展現強烈的宗族團結與防衛功能。",
+        "hint_en": "Featuring thick defensive outer walls and inner ancestral halls, these structures housed hundreds of clan members for protection."
+      },
+      "culture_card": {
+        "zh": "鶴湖新居始建於清嘉慶年間，佔地達2.5萬平方米。客家圍屋反映了客家先民南遷過程中為抵禦匪患、凝聚宗族向心力而發展出的獨特防禦型民居智慧。",
+        "en": "Built during the Qing Dynasty, Crane Lake Fort spans 25,000 square meters. Hakka enclosed houses represent the defensive vernacular architecture developed by migrating Hakka clans to protect families and maintain unity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沙井蚝文化博物館",
+        "en": "Shajing Oyster Cultural Museum"
+      },
+      "area": {
+        "zh": "寶安區",
+        "en": "Bao'an District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "深圳寶安的「沙井蚝」擁有數百年養殖歷史。當地傳統養殖戶曾發明了一種利用天然石頭與瓦片誘捕與人工培育生蚝的特有技術，稱為什麼？",
+        "q_en": "Bao'an's Shajing oysters have centuries of farming history. What is the traditional technique invented by local farmers using stones and tiles to cultivate oysters called?",
+        "options": [
+          {
+            "zh": "插瓦養蚝",
+            "en": "Tile-planting Oyster Farming"
+          },
+          {
+            "zh": "網箱養殖",
+            "en": "Cage Aquaculture"
+          },
+          {
+            "zh": "深海浮筏",
+            "en": "Deep-sea Floating Raft"
+          },
+          {
+            "zh": "圍塘人工育苗",
+            "en": "Pond Artificial Breeding"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這項古老技術是將瓦片或石塊插立於灘塗泥沙中，吸引野生蚝苗附著生長。",
+        "hint_en": "This traditional method places clay tiles or stones upright in muddy tidal flats to attract wild oyster larvae."
+      },
+      "culture_card": {
+        "zh": "沙井養蚝史可追溯至宋代，是中國最早人工養蚝的地方之一。「插瓦養蚝」技術展現了沿海居民因地制宜的海洋智慧，使「沙井蚝」成為深圳最富盛名的傳統名產。",
+        "en": "Oyster farming in Shajing dates back to the Song Dynasty. The ancestral technique of tile-planting oyster farming reflects local marine wisdom, making Shajing oysters one of Shenzhen's most celebrated heritage delicacies."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "深圳國際貿易中心大廈",
+        "en": "Shenzhen International Trade Center Building"
+      },
+      "area": {
+        "zh": "羅湖區",
+        "en": "Luohu District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1980年代建設國貿大廈時，施工團隊開創了「三天一層樓」的建築傳奇，這一工期奇蹟在中國改革開放史上被稱作什麼著名口號？",
+        "q_en": "During the 1980s construction of the Guomao Building, the engineering team built 'one floor every three days.' What famous phrase in modern Chinese history did this birth?",
+        "options": [
+          {
+            "zh": "深圳速度",
+            "en": "Shenzhen Speed"
+          },
+          {
+            "zh": "特區奇蹟",
+            "en": "SEZ Miracle"
+          },
+          {
+            "zh": "南山效率",
+            "en": "Nanshan Efficiency"
+          },
+          {
+            "zh": "鵬城精神",
+            "en": "Pengcheng Spirit"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這四個字後來成為形容特區高效率發展與奮鬥精神的代名詞。",
+        "hint_en": "These four characters became the iconic phrase describing the high efficiency and rapid modern development of the SEZ."
+      },
+      "culture_card": {
+        "zh": "1985年竣工的國貿大廈曾是中國第一高樓，採用滑模施工技術締造了「三天一層樓」的記錄。「深圳速度」一詞由此誕生，成為象徵中國經濟特區飛速崛起的文化符號。",
+        "en": "Completed in 1985, the Guomao Building was once China's tallest skyscraper. Pioneering a rapid construction slipform system, it coined the legendary phrase 'Shenzhen Speed', symbolizing rapid modernization."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "地王大廈",
+        "en": "Diwang Building (Shun Hing Square)"
+      },
+      "area": {
+        "zh": "羅湖區",
+        "en": "Luohu District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於羅湖區的信興廣場高達384米，但當地民眾與遊客更習慣稱其為「地王大廈」。這個流行名稱的真正由來是什麼？",
+        "q_en": "Shun Hing Square in Luohu District stands at 384 meters, but locals widely refer to it as the 'Diwang (Land King) Building'. What is the true origin of this popular name?",
+        "options": [
+          {
+            "zh": "地塊投標單價創當時最高紀錄",
+            "en": "Land auction bid price set a national record"
+          },
+          {
+            "zh": "地基深度打破全國紀錄",
+            "en": "Foundation depth broke national records"
+          },
+          {
+            "zh": "建於深圳海拔最高的山腳",
+            "en": "Built at the foot of Shenzhen's highest peak"
+          },
+          {
+            "zh": "土地持有者為當時全國首富",
+            "en": "Landowner was China's wealthiest person at the time"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1992年該地塊拍賣時，競標價格居全國之冠，因而被媒體與大眾譽為「地王」。",
+        "hint_en": "When auctioned in 1992, the land parcel fetched the highest price per square meter in China at the time."
+      },
+      "culture_card": {
+        "zh": "信興廣場在1992年土地拍賣中以最高單價成交，被譽為「地王」，故大廈建起後被大眾簡稱為「地王大廈」。它曾是90年代亞洲第一高樓，也是深圳標誌性的摩天大樓之一。",
+        "en": "When the plot was auctioned in 1992, it broke national records for land price per square meter, earning the name 'Land King' (Diwang). Standing at 384m, it was Asia's tallest building in the mid-1990s."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "赤灣天后宮",
+        "en": "Chiwan Tin Hau Temple"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "赤灣天后宮在明代是海上絲綢之路的重要站點。明朝宮廷派出的大型遠洋船隊在出海前，常在此舉行盛大的「辭沙」祭海儀式，這支船隊由誰率領？",
+        "q_en": "Chiwan Tin Hau Temple was a key stop on the Maritime Silk Road. Before setting sail, Ming imperial fleets held grand sea rituals here. Who led these famous fleets?",
+        "options": [
+          {
+            "zh": "鄭和",
+            "en": "Zheng He"
+          },
+          {
+            "zh": "戚繼光",
+            "en": "Qi Jiguang"
+          },
+          {
+            "zh": "施琅",
+            "en": "Shi Lang"
+          },
+          {
+            "zh": "鄭成功",
+            "en": "Zheng Chenggong"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位明代著名太監兼航海家曾七下西洋，將中國與沿途國家的文化貿易交流推向頂峰。",
+        "hint_en": "This Ming Dynasty admiral led seven massive maritime expeditions across the Indian Ocean to East Africa."
+      },
+      "culture_card": {
+        "zh": "赤灣天后宮始建於宋代，明代鄭和下西洋時曾親臨赤灣祭拜媽祖（天后），並創立「辭沙」祭海大典。歷史上凡出使外國的官船途經赤灣，皆必須告祭天后，祈求航行平安。",
+        "en": "Chiwan Tin Hau Temple dates back to the Song Dynasty. Admiral Zheng He offered sacrifices to Mazu here before sailing abroad. Imperial envoys routinely stopped at Chiwan to perform rituals for safe sea voyages."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "錦繡中華民俗村",
+        "en": "Splendid China Folk Village"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1989年於深圳開業的「錦繡中華」，開創了中國現代主題公園的先河。該園區最主要的建築景觀特色是什麼？",
+        "q_en": "Opened in Shenzhen in 1989, Splendid China pioneered modern theme parks in China. What is the primary architectural landscape feature of this park?",
+        "options": [
+          {
+            "zh": "微縮中國名勝古蹟",
+            "en": "Miniature famous Chinese historic sites"
+          },
+          {
+            "zh": "全息投影虛擬景區",
+            "en": "Holographic virtual landscapes"
+          },
+          {
+            "zh": "全哥德式城堡建築群",
+            "en": "All-Gothic architectural castles"
+          },
+          {
+            "zh": "極限動態遊樂設施",
+            "en": "Extreme motion amusement rides"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座公園標榜「一步邁進歷史，一天遊遍中華」，將萬里長城與故宮等景點按比例縮小重現。",
+        "hint_en": "The park's motto was 'Explore China in one day', featuring scaled-down replicas of the Great Wall and Forbidden City."
+      },
+      "culture_card": {
+        "zh": "錦繡中華是中國第一座大型文化微縮景區，按1:15等比例濃縮重現了長城、故宮、兵馬俑等近百處華夏景點，引領了中國1990年代主題公園的風潮。",
+        "en": "Splendid China was China's first major cultural miniature park. Featuring 1:15 scale replicas of iconic heritage sites like the Great Wall and Terra Cotta Warriors, it revolutionized domestic tourism in the late 20th century."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蓮花山公園",
+        "en": "Lianhuashan Park"
+      },
+      "area": {
+        "zh": "福田區",
+        "en": "Futian District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於福田區蓮花山山頂廣場的知名青銅雕像，描繪了一位對深圳特區成立與發展起關鍵作用的歷史人物昂首邁步的姿態，請問他是誰？",
+        "q_en": "Atop the hill in Lianhuashan Park stands an iconic bronze statue depicting a crucial historical figure striding forward. Who does this landmark statue honor?",
+        "options": [
+          {
+            "zh": "鄧小平",
+            "en": "Deng Xiaoping"
+          },
+          {
+            "zh": "孫中山",
+            "en": "Sun Yat-sen"
+          },
+          {
+            "zh": "袁庚",
+            "en": "Yuan Geng"
+          },
+          {
+            "zh": "梁思成",
+            "en": "Liang Sicheng"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是中國改革開放的總設計師，1979年決定劃定深圳為經濟特區。",
+        "hint_en": "He is recognized as the Chief Architect of China's Reform and Opening-Up policy who designated Shenzhen as an SEZ in 1979."
+      },
+      "culture_card": {
+        "zh": "蓮花山山頂廣場立有6米高的鄧小平銅像，展現其健步前行的姿態。站在廣場可俯瞰福田中央商務區的繁華天際線，是感受深圳改革開放歷史變遷的象徵性地點。",
+        "en": "The 6-meter-tall bronze statue of Deng Xiaoping atop Lianhuashan Park depicts him striding confidently forward. The mountain summit offers panoramic skyline views over Futian CBD, symbolizing Shenzhen's economic transformation."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "深圳名稱由來",
+        "en": "Origin of Shenzhen Name"
+      },
+      "area": {
+        "zh": "寶安區",
+        "en": "Bao'an District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "「深圳」一詞最早出現在明朝史籍中。當時在地客家與廣府方言中，「圳」字主要用來形容什麼樣的地貌特徵？",
+        "q_en": "The name 'Shenzhen' first appeared in Ming Dynasty records. In the local dialect, what geographical feature does the character 'Zhen' describe?",
+        "options": [
+          {
+            "zh": "田邊深水溝",
+            "en": "Deep ditches between paddy fields"
+          },
+          {
+            "zh": "山脊高台",
+            "en": "High mountain ridges"
+          },
+          {
+            "zh": "沿海灘塗",
+            "en": "Coastal mudflats"
+          },
+          {
+            "zh": "密林深谷",
+            "en": "Dense forest valleys"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與南方農田水利灌溉系統有關，意指深水水溝。",
+        "hint_en": "It is related to southern farmland irrigation systems, meaning deep water ditches."
+      },
+      "culture_card": {
+        "zh": "「圳」在嶺南客家與廣府方言中意為水溝或水渠。「深圳」顧名思義就是「水溝深密之處」，反映了該地區早期的嶺南水鄉農耕地貌。",
+        "en": "In Lingnan dialects, 'Zhen' refers to water ditches or channels. 'Shenzhen' literally translates to 'deep ditches', reflecting its early agricultural, water-rich landscape."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南頭古城",
+        "en": "Nantou Ancient City"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "南頭古城被譽為「深港歷史之根」，在東晉時期曾設有東官郡治。請問這座古城在歷史上最初曾是哪種官營產業的行政中心？",
+        "q_en": "Known as the root of Shenzhen-Hong Kong history, Nantou Ancient City was established during the Eastern Jin Dynasty. What official industry was it initially the administrative center for?",
+        "options": [
+          {
+            "zh": "官營陶瓷產業",
+            "en": "Official ceramics industry"
+          },
+          {
+            "zh": "官營海鹽產業",
+            "en": "Official sea salt monopoly"
+          },
+          {
+            "zh": "官營絲綢產業",
+            "en": "Official silk production"
+          },
+          {
+            "zh": "官營珍珠採集",
+            "en": "Official pearl harvesting"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "漢代在當地設有「鹽官」，負責嶺南沿海鹽業管理。",
+        "hint_en": "A 'Salt Official' was stationed here during the Han Dynasty to manage coastal salt production."
+      },
+      "culture_card": {
+        "zh": "南頭古城前身為漢代的「鹽官」駐地與東晉的東官郡治，曾是古代深圳地區政治、經濟及海鹽官營專賣的核心行政中心。",
+        "en": "Formerly the site of Han Dynasty salt administration and Eastern Jin county government, Nantou Ancient City was the administrative hub for local politics and salt monopolies."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "赤灣天后宮",
+        "en": "Chiwan Tin Hau Temple"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於赤灣的天后宮在明代是海上絲綢之路的重要據點。傳說鄭和下西洋出海前，曾在此舉行何種特殊儀式以祈求航海平安？",
+        "q_en": "Located in Chiwan, the Tin Hau Temple was a key maritime Silk Road spot. Before voyages, what special ritual did Zheng He allegedly perform here to pray for safe sailing?",
+        "options": [
+          {
+            "zh": "投擲金幣入海",
+            "en": "Throwing gold coins into sea"
+          },
+          {
+            "zh": "點燃巨大天燈",
+            "en": "Lighting giant sky lanterns"
+          },
+          {
+            "zh": "祭海與辭沙儀式",
+            "en": "Sacrifice to the sea and 'Cisha' ritual"
+          },
+          {
+            "zh": "建造神舟模型",
+            "en": "Building symbolic boat models"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "包含向海灘與媽祖致敬祭拜的傳統航海祭典。",
+        "hint_en": "A traditional maritime ritual involving homage to the beach and Mazu."
+      },
+      "culture_card": {
+        "zh": "明代鄭和船隊出海前常至赤灣天后宮舉行「朝貢太妃」與「辭沙」祭海儀式，祈求天后保佑遠航平安，使該廟成為明代官方海航重要信仰中心。",
+        "en": "Zheng He's fleet visited Chiwan Tin Hau Temple for the 'Cisha' sea sacrifice ritual before voyaging, making it a key official maritime worship site during the Ming Dynasty."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鶴湖新居",
+        "en": "Crane Lake Fortified Hakka Village"
+      },
+      "area": {
+        "zh": "龍崗區",
+        "en": "Longgang District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "深圳龍崗區保留了多座巨大的客家圍屋，如鶴湖新居。這類建築的外牆極其厚實並設有槍眼，其核心防禦設計是為了抵禦什麼？",
+        "q_en": "Longgang District preserves large Hakka walled villages like Crane Lake Fortified Village. What was the main purpose of their thick outer walls and gun holes?",
+        "options": [
+          {
+            "zh": "抵禦颱風與海嘯",
+            "en": "Typhoon and tsunami protection"
+          },
+          {
+            "zh": "防範野生猛獸",
+            "en": "Protection from wild beasts"
+          },
+          {
+            "zh": "防止外國艦隊登陸",
+            "en": "Preventing foreign naval landings"
+          },
+          {
+            "zh": "抵禦海盜與土匪襲擊",
+            "en": "Defense against pirates and bandits"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "客家人遷徙至嶺南後，常與在地勢力及沿海賊寇發生衝突。",
+        "hint_en": "After migrating to Lingnan, Hakkas often faced conflicts with local bandits and pirates."
+      },
+      "culture_card": {
+        "zh": "客家圍屋是集家族聚居與軍事防禦於一體的城堡式建築。厚實的夯土牆、角樓與槍眼設計，旨在保護族人在動盪時代免受海盜與土匪騷擾。",
+        "en": "Hakka walled villages are castle-like compounds combining communal living and military defense. Thick rammed-earth walls and gun ports protected clans from pirates and bandits."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沙井街道",
+        "en": "Shajing Subdistrict"
+      },
+      "area": {
+        "zh": "寶安區",
+        "en": "Bao'an District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "寶安沙井擁有數百年養蚝歷史，是深圳傳統飲食文化名片。當地著名的傳統養殖技術「瓦片養蚝」最初是利用何種材料讓蚝苗附著？",
+        "q_en": "Shajing in Bao'an has centuries of oyster farming history. What traditional material was placed on the seabed for oyster larvae to attach to in 'tile oyster farming'?",
+        "options": [
+          {
+            "zh": "竹竿與木樁",
+            "en": "Bamboo sticks and wooden stakes"
+          },
+          {
+            "zh": "廢棄陶瓦與石頭",
+            "en": "Discarded roof tiles and stones"
+          },
+          {
+            "zh": "舊木船殘骸",
+            "en": "Sunken wooden boat wrecks"
+          },
+          {
+            "zh": "鐵絲網與麻繩",
+            "en": "Wire mesh and hemp ropes"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "利用建築剩餘材料或破碎陶瓷投放入海。",
+        "hint_en": "Using leftover construction materials or broken ceramic tiles dropped into the mud."
+      },
+      "culture_card": {
+        "zh": "沙井養蚝始於宋代，蚝民利用廢舊瓦片、石塊投入海底泥灘，使蚝苗自然附著生長。沙井蚝以體大肉嫩、色澤乳白而聞名遐邇。",
+        "en": "Shajing oyster farming began in the Song Dynasty. Farmers dropped ceramic tiles into mudflats for larvae adherence, yielding famous plump and creamy oysters."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國貿大廈",
+        "en": "International Trade Centre Building"
+      },
+      "area": {
+        "zh": "羅湖區",
+        "en": "Luohu District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1980年代建造羅湖國貿大廈時，施工團隊採用了先進的滑模技術，創下了著名的「深圳速度」。請問當時的建造速度是達到幾天一層樓？",
+        "q_en": "During the construction of the Luohu ITC Building in the 1980s, slipform technology created the famous 'Shenzhen Speed.' What was the construction rate achieved?",
+        "options": [
+          {
+            "zh": "三天一層樓",
+            "en": "Three days per floor"
+          },
+          {
+            "zh": "一天一層樓",
+            "en": "One day per floor"
+          },
+          {
+            "zh": "七天一層樓",
+            "en": "Seven days per floor"
+          },
+          {
+            "zh": "十天一層樓",
+            "en": "Ten days per floor"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個口號廣為流傳：「三天一層樓」。",
+        "hint_en": "The famous slogan associated with this feat is 'one floor every three days'."
+      },
+      "culture_card": {
+        "zh": "1983年建設深圳國貿大廈時創下「三天一層樓」的高效記錄，成為中國改革開放初期效率與特區精神的象徵，被稱為「深圳速度」。",
+        "en": "The construction of Shenzhen ITC in 1983 achieved a record of 'one floor every three days,' becoming the iconic symbol of efficiency and Reform and Opening-Up spirit."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "華強北",
+        "en": "Huaqiangbei"
+      },
+      "area": {
+        "zh": "福田區",
+        "en": "Futian District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "華強北被譽為「中國電子第一街」。在改革開放初期，這裡最初並不是繁忙的電子商場，而是屬於哪種類型的區域？",
+        "q_en": "Known as 'China's No.1 Electronics Street,' what type of zone was Huaqiangbei originally before becoming a major tech market?",
+        "options": [
+          {
+            "zh": "農田與養魚塘",
+            "en": "Farmlands and fish ponds"
+          },
+          {
+            "zh": "茶葉集散市場",
+            "en": "Tea distribution market"
+          },
+          {
+            "zh": "上步工業區廠房",
+            "en": "Shangbu Industrial Zone factories"
+          },
+          {
+            "zh": "傳統漁港碼頭",
+            "en": "Traditional fishing docks"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "早期以加工製造業為主的工業廠房聚集區。",
+        "hint_en": "It was initially a dense cluster of manufacturing and industrial factory buildings."
+      },
+      "culture_card": {
+        "zh": "華強北早期為「上步工業區」，主要設有電子工業廠房。1990年代後隨著配套零組件市場發展，逐漸轉型為全球最大的電子零件交易集散地。",
+        "en": "Huaqiangbei was originally part of the Shangbu Industrial Zone filled with factories. In the 1990s, it transformed into the world's largest electronics component market."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "錦繡中華民俗文化村",
+        "en": "Splendid China Folk Village"
+      },
+      "area": {
+        "zh": "南山區",
+        "en": "Nanshan District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1989年開業的「錦繡中華」創下了中國現代主題公園的先河。這座景區在設計之初的核心特色是什麼？",
+        "q_en": "Opened in 1989, Splendid China pioneered modern theme parks in China. What was its core architectural feature when designed?",
+        "options": [
+          {
+            "zh": "按比例縮小的中國名勝微縮景觀",
+            "en": "Proportional miniature replicas of Chinese landmarks"
+          },
+          {
+            "zh": "大型室內水上樂園",
+            "en": "Large indoor water park"
+          },
+          {
+            "zh": "全息投影與VR虛擬體驗",
+            "en": "Holographic VR virtual experience"
+          },
+          {
+            "zh": "歐式城堡與童話小鎮",
+            "en": "European castles and fairytale town"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "主打「一步邁進歷史，一日遊遍中國」的微型建築。",
+        "hint_en": "It featured micro-scale landmarks claiming 'Step into history in one step, travel China in one day.'"
+      },
+      "culture_card": {
+        "zh": "錦繡中華是中國首座特大型文化主題公園，將長城、兵馬俑、故宮等著名名勝古蹟依1:15等比例縮小重現，開創了中國文化旅遊產業的新模式。",
+        "en": "Splendid China was China's first major cultural theme park, replicating iconic landmarks like the Great Wall and Forbidden City at 1:15 scale, pioneering Chinese cultural tourism."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大鵬所城",
+        "en": "Dapeng Fortress"
+      },
+      "area": {
+        "zh": "大鵬新區",
+        "en": "Dapeng New District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明代建立的大鵬所城是深圳簡稱「鵬城」的由來。這座古堡在明清時期主要擔負著何種軍事防禦功能？",
+        "q_en": "Built in the Ming Dynasty, Dapeng Fortress gave Shenzhen its nickname 'Pengcheng.' What was its primary military function during Ming and Qing Dynasties?",
+        "options": [
+          {
+            "zh": "糧草邊防轉運站",
+            "en": "Grain supply transport station"
+          },
+          {
+            "zh": "抗擊倭寇與外敵的海防要塞",
+            "en": "Coastal defense fortress against pirates and invaders"
+          },
+          {
+            "zh": "皇室成員避暑行宮",
+            "en": "Royal summer palace retreat"
+          },
+          {
+            "zh": "陸路邊境貿易關卡",
+            "en": "Inland border trade checkpoint"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "建立於明洪武年間，防禦沿海倭寇襲擊。",
+        "hint_en": "Established in the Hongwu era of Ming Dynasty to defend against coastal pirates."
+      },
+      "culture_card": {
+        "zh": "大鵬所城全稱「大鵬守禦千戶所城」，建於1394年，是明清兩代嶺南重要的海防軍事堡壘，曾多次擊退倭寇與英軍侵略，深圳因而別稱「鵬城」。",
+        "en": "Built in 1394, Dapeng Fortress was a vital coastal military defense stronghold in Ming and Qing dynasties against pirates and British forces, giving Shenzhen the name 'Pengcheng'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "she_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大芬油畫村",
+        "en": "Dafen Oil Painting Village"
+      },
+      "area": {
+        "zh": "龍崗區",
+        "en": "Longgang District"
+      },
+      "scene_img": "assets/shenzhen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "深圳大芬油畫村從一個普通客家村落轉變為全球知名的油畫複製與創作基地。最初是由哪一位香港畫家帶領畫工在此設廠發跡的？",
+        "q_en": "Dafen Village transformed from a Hakka hamlet into a world-famous painting reproduction hub. Which Hong Kong painter first established art workshops here?",
+        "options": [
+          {
+            "zh": "趙無極",
+            "en": "Zao Wou-Ki"
+          },
+          {
+            "zh": "吳冠中",
+            "en": "Wu Guanzhong"
+          },
+          {
+            "zh": "朱德群",
+            "en": "Chu Teh-Chun"
+          },
+          {
+            "zh": "黃江",
+            "en": "Huang Jiang"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "1989年來到大芬村租房招募畫工設廠經營油畫出口。",
+        "hint_en": "He came to Dafen in 1989, renting houses to recruit painters for oil painting export."
+      },
+      "culture_card": {
+        "zh": "1989年香港畫商黃江來到大芬村租用民房招募畫工，進行世界名畫的油畫複製生產與外銷，進而將這個客家村落打造成享譽全球的「世界油畫工場」。",
+        "en": "In 1989, Hong Kong painter Huang Jiang brought oil painting reproduction business to Dafen Village, eventually turning this rural village into a global art mass-production hub."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

@@ -9,9 +9,24 @@
     "en": "Thailand"
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "ban_hc019",
+    "ban_hc027",
+    "ban_hc002",
+    "ban_hc041",
+    "ban_hc006",
+    "ban_hc031",
+    "ban_hc018",
+    "ban_hc007",
+    "ban_hc012",
+    "ban_hc044",
+    "ban_hc013",
+    "ban_hc037",
+    "ban_hc047",
+    "ban_hc030",
+    "ban_hc008",
     "ban_389",
     "ban_375",
     "ban_104",
@@ -96,22 +111,7 @@
     "ban_265",
     "ban_066",
     "ban_256",
-    "ban_129",
-    "ban_266",
-    "ban_497",
-    "ban_149",
-    "ban_167",
-    "ban_083",
-    "ban_480",
-    "ban_261",
-    "ban_337",
-    "ban_443",
-    "ban_089",
-    "ban_070",
-    "ban_379",
-    "ban_437",
-    "ban_348",
-    "ban_393"
+    "ban_129"
   ],
   "spots": [
     {
@@ -30899,6 +30899,3056 @@
         "tip_zh": "正餐時段好選擇｜可跟周邊順路景點排在同一區動線",
         "tip_en": "Solid meal stop · Adjust dish count, richness, and spice level to your group (Focus: noodles & broth)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "ban_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曼谷的官方全名長達百字，獲健力士世界紀錄認證為全球最長的地名。請問這個名字開頭的「Krung Thep」代表什麼意思？",
+        "q_en": "Bangkok's full ceremonial name is certified by Guinness World Records as the world's longest location name. What does the opening phrase 'Krung Thep' mean?",
+        "options": [
+          {
+            "zh": "天使之城",
+            "en": "City of Angels"
+          },
+          {
+            "zh": "偉大的河流",
+            "en": "Great River"
+          },
+          {
+            "zh": "永恆的國都",
+            "en": "Eternal Capital"
+          },
+          {
+            "zh": "繁華的商港",
+            "en": "Prosperous Port"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "泰國當地人平時稱呼曼谷時，通常只簡稱為這個由兩個字組成的詞彙。",
+        "hint_en": "Locals usually abbreviate Bangkok's name to just this two-word phrase."
+      },
+      "culture_card": {
+        "zh": "曼谷的泰文全名共有169個字母，意為「天使之城，偉大的神仙之都，永恆的寶石之城…」。當地人日常皆簡稱為「Krung Thep」（天使之城）。",
+        "en": "Bangkok's full ceremonial Thai name has 169 letters, translating to 'City of angels, great city of immortals...'. Locals shorten it to 'Krung Thep' in daily life."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "佇立於湄南河畔的鄭王廟（Wat Arun）主塔高聳入雲。請問其塔身表面所鑲嵌的彩瓷與陶瓷碎片，歷史上主要是從哪裡運來的？",
+        "q_en": "Wat Arun on the Chao Phraya River features a soaring central prang. Where did the colorful porcelain fragments embedded on its surface historically come from?",
+        "options": [
+          {
+            "zh": "中國商船的壓艙物",
+            "en": "Ballast from Chinese merchant ships"
+          },
+          {
+            "zh": "葡萄牙的貿易禮品",
+            "en": "Portuguese trade gifts"
+          },
+          {
+            "zh": "波斯帝國的貢品",
+            "en": "Persian tributes"
+          },
+          {
+            "zh": "日本流傳的陶藝",
+            "en": "Japanese pottery imports"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這些陶瓷原本是用來加重船隻重量以穩定船頭的防浪物品。",
+        "hint_en": "These ceramics were originally used to weigh down ships for stability during ocean voyages."
+      },
+      "culture_card": {
+        "zh": "佇立於湄南河畔的鄭王廟（Wat Arun）主塔高聳入雲。請問其塔身表面所鑲嵌的彩瓷與陶瓷碎片，歷史上主要是從哪裡運來的？",
+        "en": "Wat Arun on the Chao Phraya River features a soaring central prang. Where did the colorful porcelain fragments embedded on its surface historically come from?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於玉佛寺內的高僧與國王每年會為玉佛舉行三種季節的換衣儀式。請問這三種季節在泰國傳統曆法中分別是指什麼？",
+        "q_en": "In Wat Phra Kaew, the King performs a robe-changing ritual for the Emerald Buddha three times a year. Which three seasons do these robes represent in Thailand?",
+        "options": [
+          {
+            "zh": "熱季、雨季、涼季",
+            "en": "Hot, Rainy, and Cool seasons"
+          },
+          {
+            "zh": "春季、夏季、冬季",
+            "en": "Spring, Summer, and Winter"
+          },
+          {
+            "zh": "旱季、風季、霜季",
+            "en": "Dry, Windy, and Frost seasons"
+          },
+          {
+            "zh": "播種季、收穫季、休耕季",
+            "en": "Planting, Harvest, and Fallow seasons"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "泰國屬於熱帶季風氣候，一年分為三個氣候階段而無寒冬。",
+        "hint_en": "Thailand has a tropical monsoon climate divided into three distinct weather phases without a true winter."
+      },
+      "culture_card": {
+        "zh": "位於玉佛寺內的高僧與國王每年會為玉佛舉行三種季節的換衣儀式。請問這三種季節在泰國傳統曆法中分別是指什麼？",
+        "en": "In Wat Phra Kaew, the King performs a robe-changing ritual for the Emerald Buddha three times a year. Which three seasons do these robes represent in Thailand?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泰國潑水節（Songkran）是每年最熱鬧的慶典。請問「Songkran」這個詞彙源自梵文，原本代表著什麼樣的天文學意涵？",
+        "q_en": "Songkran is Thailand's celebrated traditional New Year festival. Originating from Sanskrit, what astronomical concept does the word 'Songkran' literally refer to?",
+        "options": [
+          {
+            "zh": "太陽進入白羊座/跨越",
+            "en": "Sun moving into Aries / Passage"
+          },
+          {
+            "zh": "月亮最盈滿的夜晚",
+            "en": "Night of the full moon"
+          },
+          {
+            "zh": "北極星位置的轉移",
+            "en": "Shift of the North Star"
+          },
+          {
+            "zh": "彗星劃過天際之刻",
+            "en": "Moment of a comet passing"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個字象徵著太陽運行至黃道十二宮的第一宮，代表舊年的結束與新年的開始。",
+        "hint_en": "It marks the movement of the sun into the first sign of the zodiac, signaling a fresh new year."
+      },
+      "culture_card": {
+        "zh": "泰國潑水節（Songkran）是每年最熱鬧的慶典。請問「Songkran」這個詞彙源自梵文，原本代表著什麼樣的天文學意涵？",
+        "en": "Songkran is Thailand's celebrated traditional New Year festival. Originating from Sanskrit, what astronomical concept does the word 'Songkran' literally refer to?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泰式炒金邊粉（Pad Thai）如今是著名美食，但在20世紀30年代推廣時，最主要的目的其實是為了推動什麼政策？",
+        "q_en": "Pad Thai is a world-famous dish, but when promoted heavily during the 1930s, what was the primary political goal behind popularizing it?",
+        "options": [
+          {
+            "zh": "建立國家認同與減少稻米消耗",
+            "en": "Fostering national identity and saving rice"
+          },
+          {
+            "zh": "吸引西方觀光客前來旅遊",
+            "en": "Attracting Western tourists"
+          },
+          {
+            "zh": "推廣中國潮州移民的麵食",
+            "en": "Promoting Teochew noodle culture"
+          },
+          {
+            "zh": "解決國內海鮮過剩問題",
+            "en": "Solving domestic seafood surplus"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時政府在總理鑾披汶的推動下，希望節約白米出口，同時形塑泰國專屬的料理特色。",
+        "hint_en": "The prime minister at the time wanted to conserve rice for export while shaping a unique national dish."
+      },
+      "culture_card": {
+        "zh": "泰式炒金邊粉（Pad Thai）如今是著名美食，但在20世紀30年代推廣時，最主要的目的其實是為了推動什麼政策？",
+        "en": "Pad Thai is a world-famous dish, but when promoted heavily during the 1930s, what was the primary political goal behind popularizing it?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在曼谷與泰國各地旅遊時，絕對不能隨意觸摸泰國人的頭部，即便是小孩子也不行。請問這是因為泰國文化認為頭部代表什麼？",
+        "q_en": "When traveling in Bangkok, one must never touch a local person's head, even a child's. Why is the head considered sacred in Thai cultural belief?",
+        "options": [
+          {
+            "zh": "靈魂所在與最高貴的部位",
+            "en": "The seat of the soul and highest sacred part"
+          },
+          {
+            "zh": "智慧來源與運勢的主宰",
+            "en": "Source of wisdom and fate master"
+          },
+          {
+            "zh": "祖先神靈附身的地點",
+            "en": "Place where ancestral spirits reside"
+          },
+          {
+            "zh": "國王權力延伸的象徵",
+            "en": "Symbol of royal authority extension"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "泰國佛教文化中，人體各部位有聖潔與不潔之分，頭部最尊貴，腳部最卑低。",
+        "hint_en": "Thai Buddhist tradition views the human body hierarchically: the head is sacred, while the feet are lowest."
+      },
+      "culture_card": {
+        "zh": "在曼谷與泰國各地旅遊時，絕對不能隨意觸摸泰國人的頭部，即便是小孩子也不行。請問這是因為泰國文化認為頭部代表什麼？",
+        "en": "When traveling in Bangkok, one must never touch a local person's head, even a child's. Why is the head considered sacred in Thai cultural belief?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曼谷市中心極具人氣的愛侶灣四面神（Erawan Shrine），當初興建的歷史起因是為了鎮壓哪種不幸事件？",
+        "q_en": "The popular Erawan Shrine in downtown Bangkok was originally erected in the 1950s for what specific historical reason?",
+        "options": [
+          {
+            "zh": "飯店施工過程中的連串意外",
+            "en": "A series of accidents during hotel construction"
+          },
+          {
+            "zh": "全市發生的嚴重傳染病流行",
+            "en": "A severe citywide plague epidemic"
+          },
+          {
+            "zh": "大罷工與商業爭端事件",
+            "en": "Major labor strikes and disputes"
+          },
+          {
+            "zh": "湄南河氾濫水災的祈福",
+            "en": "Prayers for river flooding relief"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座神壇位於君悅酒店旁，建造之初是為了化解工程期間的不順與工安傷亡。",
+        "hint_en": "Located near the Grand Hyatt, it was commissioned to ward off bad luck during construction of the hotel."
+      },
+      "culture_card": {
+        "zh": "曼谷市中心極具人氣的愛侶灣四面神（Erawan Shrine），當初興建的歷史起因是為了鎮壓哪種不幸事件？",
+        "en": "The popular Erawan Shrine in downtown Bangkok was originally erected in the 1950s for what specific historical reason?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曼谷耀華力路（Yaowarat Road）是唐人街的核心。這條街道在風水學設計上，刻意被規劃成哪種神獸的形狀以凝聚財氣？",
+        "q_en": "Yaowarat Road is the heart of Bangkok's Chinatown. In terms of local Feng Shui planning, what mythical creature's shape was the road designed to mimic?",
+        "options": [
+          {
+            "zh": "巨龍",
+            "en": "Dragon"
+          },
+          {
+            "zh": "鳳凰",
+            "en": "Phoenix"
+          },
+          {
+            "zh": "麒麟",
+            "en": "Qilin"
+          },
+          {
+            "zh": "瑞象",
+            "en": "Sacred Elephant"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這條彎曲的道路被視為該神獸的身軀，龍頭位於圓環，龍尾則延伸至另一端。",
+        "hint_en": "The winding road represents the body of this creature, with the head at the Wongwian 22 circle."
+      },
+      "culture_card": {
+        "zh": "曼谷耀華力路（Yaowarat Road）是唐人街的核心。這條街道在風水學設計上，刻意被規劃成哪種神獸的形狀以凝聚財氣？",
+        "en": "Yaowarat Road is the heart of Bangkok's Chinatown. In terms of local Feng Shui planning, what mythical creature's shape was the road designed to mimic?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泰國傳統宮廷面具舞「箜劇」（Khon），演出內容主要改編自泰國史詩《拉瑪堅》。請問該史詩取材自哪一部印度史詩？",
+        "q_en": "The traditional Thai masked dance 'Khon' tells stories primarily adapted from the national epic Ramakien. Which Indian epic is Ramakien derived from?",
+        "options": [
+          {
+            "zh": "《羅摩衍那》",
+            "en": "Ramayana"
+          },
+          {
+            "zh": "《摩訶婆羅多》",
+            "en": "Mahabharata"
+          },
+          {
+            "zh": "《摩奴法論》",
+            "en": "Manusmriti"
+          },
+          {
+            "zh": "《薄伽梵歌》",
+            "en": "Bhagavad Gita"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這部印度史詩講述羅摩王子（Rama）拯救妻子悉多（Sita）的故事。",
+        "hint_en": "This Indian epic recounts Prince Rama's quest to rescue his wife Sita from the demon king."
+      },
+      "culture_card": {
+        "zh": "泰國傳統宮廷面具舞「箜劇」（Khon），演出內容主要改編自泰國史詩《拉瑪堅》。請問該史詩取材自哪一部印度史詩？",
+        "en": "The traditional Thai masked dance 'Khon' tells stories primarily adapted from the national epic Ramakien. Which Indian epic is Ramakien derived from?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於蘇泰寺前的「大鞦韆」（Sao Ching Cha）歷史悠久，過去曾是婆羅門教哪一項危險且神聖的祭典場所？",
+        "q_en": "The historical Giant Swing in front of Wat Suthat was used for centuries during a dangerous Brahmanic ritual honoring which deity?",
+        "options": [
+          {
+            "zh": "濕婆神迎神儀式",
+            "en": "Shiva welcoming ceremony"
+          },
+          {
+            "zh": "梵天誕辰慶典",
+            "en": "Brahma birthday celebration"
+          },
+          {
+            "zh": "毘濕奴降臨祭典",
+            "en": "Vishnu descent ritual"
+          },
+          {
+            "zh": "象神祈福大典",
+            "en": "Ganesha blessing festival"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "表演者需盪高搶抓懸掛的金幣袋，由於多次釀成致命墜落意外，此祭典於1930年代被禁。",
+        "hint_en": "Participants swung high to catch bags of coins. The dangerous ritual was banned in the 1930s."
+      },
+      "culture_card": {
+        "zh": "位於蘇泰寺前的「大鞦韆」（Sao Ching Cha）歷史悠久，過去曾是婆羅門教哪一項危險且神聖的祭典場所？",
+        "en": "The historical Giant Swing in front of Wat Suthat was used for centuries during a dangerous Brahmanic ritual honoring which deity?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "考山路（Khao San Road）今日是全球背包客聖地，但在19世紀拉瑪五世時期建立時，「Khao San」原意是指什麼交易市場？",
+        "q_en": "Today Khao San Road is a world-famous backpacker hub. When established during King Rama V's reign, what did 'Khao San' literally refer to?",
+        "options": [
+          {
+            "zh": "碾米與大米交易市場",
+            "en": "Milled rice market"
+          },
+          {
+            "zh": "絲綢與香料集散地",
+            "en": "Silk and spice hub"
+          },
+          {
+            "zh": "柚木與建材交易市場",
+            "en": "Teak wood market"
+          },
+          {
+            "zh": "香蕉與熱帶水果市場",
+            "en": "Banana and tropical fruit market"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在泰語中，「Khao」意為米，這個地名反映了這裡曾是曼谷最重要的糧食貿易點。",
+        "hint_en": "In Thai, 'Khao' means rice; the road was named after its original identity as a major grain trading hub."
+      },
+      "culture_card": {
+        "zh": "考山路（Khao San Road）今日是全球背包客聖地，但在19世紀拉瑪五世時期建立時，「Khao San」原意是指什麼交易市場？",
+        "en": "Today Khao San Road is a world-famous backpacker hub. When established during King Rama V's reign, what did 'Khao San' literally refer to?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金·湯普森（Jim Thompson）在曼谷打造了融合傳統泰式木造建築的宅邸。請問他在二次大戰後對泰國何種產業復興有巨大貢獻？",
+        "q_en": "Jim Thompson built an iconic house blending traditional Thai teak architecture. What Thai industry did he dramatically revive after WWII?",
+        "options": [
+          {
+            "zh": "泰絲手工藝產業",
+            "en": "Thai silk handicraft"
+          },
+          {
+            "zh": "寶石切割與貿易",
+            "en": "Gem cutting and trade"
+          },
+          {
+            "zh": "橡膠加工業",
+            "en": "Rubber processing"
+          },
+          {
+            "zh": "柚木家具出口",
+            "en": "Teak furniture export"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位前美國情報官員將泰國傳統手織面料推向歐美頂級時裝與裝潢市場。",
+        "hint_en": "This former US officer introduced traditional hand-woven Thai fabrics to Western luxury markets."
+      },
+      "culture_card": {
+        "zh": "金·湯普森（Jim Thompson）在曼谷打造了融合傳統泰式木造建築的宅邸。請問他在二次大戰後對泰國何種產業復興有巨大貢獻？",
+        "en": "Jim Thompson built an iconic house blending traditional Thai teak architecture. What Thai industry did he dramatically revive after WWII?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "清晨在曼谷街頭常可見托缽布施（Tak Bat）。請問女性在進行布施時，遵守的極重要在地宗教禁忌是什麼？",
+        "q_en": "Morning alms-giving (Tak Bat) is a common sight in Bangkok. What is the crucial religious rule female devotees must follow when offering alms to monks?",
+        "options": [
+          {
+            "zh": "不得直接觸碰僧侶或其衣缽",
+            "en": "Must not directly touch the monk or his robe/bowl"
+          },
+          {
+            "zh": "布施時必須完全閉眼默禱",
+            "en": "Must keep eyes closed in silent prayer"
+          },
+          {
+            "zh": "只能提供素食不得給予葷食",
+            "en": "Must offer vegetarian food only"
+          },
+          {
+            "zh": "必須站在高於僧侶的位置",
+            "en": "Must stand at a higher elevation than the monk"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "小乘佛教戒律嚴格，女性若需遞交物品給僧侶，必須透過布巾或放置於桌盤上。",
+        "hint_en": "Monks are forbidden from physical contact with women; items must be placed on a cloth or tray."
+      },
+      "culture_card": {
+        "zh": "清晨在曼谷街頭常可見托缽布施（Tak Bat）。請問女性在進行布施時，遵守的極重要在地宗教禁忌是什麼？",
+        "en": "Morning alms-giving (Tak Bat) is a common sight in Bangkok. What is the crucial religious rule female devotees must follow when offering alms to monks?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曼谷曾被西方稱為「東方威尼斯」，這源自於早年全市密佈的運河網絡（Khlong）。請問當時闢建大量運河的主要防衛與經濟功能為何？",
+        "q_en": "Bangkok was once dubbed the 'Venice of the East' due to its vast canal network (Khlongs). What was the primary dual purpose of excavating these canals historically?",
+        "options": [
+          {
+            "zh": "水路運輸與城市防禦外敵",
+            "en": "Waterway transport and city defense against invaders"
+          },
+          {
+            "zh": "稻田灌溉與專供貴族賽艇",
+            "en": "Paddy irrigation and royal boat racing"
+          },
+          {
+            "zh": "排水防洪與淡水儲備功能",
+            "en": "Flood drainage and freshwater storage"
+          },
+          {
+            "zh": "海鹽運輸與洗滌衣物用途",
+            "en": "Sea salt transport and garment washing"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在陸路交通發展前，水道是曼谷主要的對外公路，外圍運河亦做為護城河。",
+        "hint_en": "Before paved roads existed, canals served as the primary highways and outer moat defenses."
+      },
+      "culture_card": {
+        "zh": "曼谷曾被西方稱為「東方威尼斯」，這源自於早年全市密佈的運河網絡（Khlong）。請問當時闢建大量運河的主要防衛與經濟功能為何？",
+        "en": "Bangkok was once dubbed the 'Venice of the East' due to its vast canal network (Khlongs). What was the primary dual purpose of excavating these canals historically?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在泰國文化與法律中，對皇室展現崇高敬意是極重要規範。請問在公共場所（如影院或車站）聽到哪首樂曲時所有人必須起立致敬？",
+        "q_en": "In Thailand, respecting the monarchy is both a cultural value and a legal obligation. When heard in public spaces like cinemas or train stations, which song requires everyone to stand up?",
+        "options": [
+          {
+            "zh": "《頌聖歌》（Phleng Sansoen Phra Barami）",
+            "en": "Phleng Sansoen Phra Barami (Royal Anthem)"
+          },
+          {
+            "zh": "《泰國國歌》（Phleng Chat Thai）",
+            "en": "Phleng Chat Thai (National Anthem)"
+          },
+          {
+            "zh": "《曼谷之歌》（Song of Bangkok）",
+            "en": "Song of Bangkok"
+          },
+          {
+            "zh": "《天佑吾王》（God Save the King）",
+            "en": "God Save the King"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "電影播放前會播放這首專門獻給泰王的曲目，全場所有人包含外國遊客皆須起立。",
+        "hint_en": "Played before movies start, this royal anthem honors the King and requires everyone present to stand."
+      },
+      "culture_card": {
+        "zh": "在泰國文化與法律中，對皇室展現崇高敬意是極重要規範。請問在公共場所（如影院或車站）聽到哪首樂曲時所有人必須起立致敬？",
+        "en": "In Thailand, respecting the monarchy is both a cultural value and a legal obligation. When heard in public spaces like cinemas or train stations, which song requires everyone to stand up?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泰國經典甜點芒果糯米飯（Khao Niao Mamuang），傳統上最盛行的食用季節為何？這與哪項泰國氣候與農採特徵密切相關？",
+        "q_en": "Mango Sticky Rice is a classic Thai dessert. Traditionally, during which season is it most popular to eat, coinciding with the prime harvest of sweet mangoes?",
+        "options": [
+          {
+            "zh": "夏季（約3月至5月芒果採收期）",
+            "en": "Hot season (March to May mango harvest)"
+          },
+          {
+            "zh": "涼季（約11月至1月特別豐收）",
+            "en": "Cool season (November to January harvest)"
+          },
+          {
+            "zh": "雨季（約6月至8月糯米成熟期）",
+            "en": "Rainy season (June to August glutinous rice harvest)"
+          },
+          {
+            "zh": "整個冬季期間",
+            "en": "Entire winter period"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個季節是泰國一年中最熱的時候，也是水蜜芒果（Nam Dok Mai）最為香甜多汁的時節。",
+        "hint_en": "This period is Thailand's hottest time of year, when Nam Dok Mai mangoes reach peak sweetness."
+      },
+      "culture_card": {
+        "zh": "泰國經典甜點芒果糯米飯（Khao Niao Mamuang），傳統上最盛行的食用季節為何？這與哪項泰國氣候與農採特徵密切相關？",
+        "en": "Mango Sticky Rice is a classic Thai dessert. Traditionally, during which season is it most popular to eat, coinciding with the prime harvest of sweet mangoes?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷",
+        "en": "Bangkok"
+      },
+      "area": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "臥佛寺（Wat Pho）擁有巨大的臥佛像。在臥佛長達5公尺的腳底板上，鑲嵌著108個精美的圖案，請問這些圖案是由什麼材質製作的？",
+        "q_en": "Wat Pho houses a famous giant Reclining Buddha. The feet of the Buddha feature 108 auspicious symbols made of what intricate material?",
+        "options": [
+          {
+            "zh": "貝殼螺鈿（珍珠母貝）",
+            "en": "Mother-of-pearl inlay"
+          },
+          {
+            "zh": "黃金箔片",
+            "en": "Gold leaf"
+          },
+          {
+            "zh": "翡翠玉石",
+            "en": "Jade stones"
+          },
+          {
+            "zh": "彩色琉璃",
+            "en": "Stained glass"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種工藝工序複雜，使用天然海洋貝殼切割拼貼出代表佛陀祥瑞徵兆的圖案。",
+        "hint_en": "This delicate craftsmanship uses natural iridescent seashell cuts to depict sacred Buddhist symbols."
+      },
+      "culture_card": {
+        "zh": "臥佛寺（Wat Pho）擁有巨大的臥佛像。在臥佛長達5公尺的腳底板上，鑲嵌著108個精美的圖案，請問這些圖案是由什麼材質製作的？",
+        "en": "Wat Pho houses a famous giant Reclining Buddha. The feet of the Buddha feature 108 auspicious symbols made of what intricate material?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大皇宮與玉佛寺",
+        "en": "Grand Palace & Wat Phra Kaew"
+      },
+      "area": {
+        "zh": "帕那空區",
+        "en": "Phra Nakhon"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曼谷的全稱被吉尼斯世界紀錄列為全球最長的地名。請問這個長達一百多個字母的官方名稱，開頭的第一個詞彙是什麼？",
+        "q_en": "Bangkok holds the Guinness World Record for the longest place name in the world. What is the very first word of its official ceremonial name?",
+        "options": [
+          {
+            "zh": "Krung Thep",
+            "en": "Krung Thep"
+          },
+          {
+            "zh": "Suvarnabhumi",
+            "en": "Suvarnabhumi"
+          },
+          {
+            "zh": "Ayutthaya",
+            "en": "Ayutthaya"
+          },
+          {
+            "zh": "Rattanakosin",
+            "en": "Rattanakosin"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "泰國本地人日常稱呼曼谷時也會使用這個開頭詞彙。",
+        "hint_en": "Locals commonly use this starting phrase as the everyday short name for Bangkok."
+      },
+      "culture_card": {
+        "zh": "曼谷全名為「天使之城，偉大的神仙之城，永恆的寶石之城...」，簡稱 Krung Thep Maha Nakhon，意為「天使之城」。",
+        "en": "Bangkok's full ceremonial name starts with 'Krung Thep Maha Nakhon', which translates to 'The City of Angels'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "玉佛寺",
+        "en": "Wat Phra Kaew"
+      },
+      "area": {
+        "zh": "帕那空區",
+        "en": "Phra Nakhon"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於玉佛寺的玉佛是泰國極為崇高的國寶。泰王每年會親自主持三次更換玉佛金衣的儀式，這項儀式象徵著什麼特別意義？",
+        "q_en": "The Emerald Buddha is Thailand's most sacred icon. The King personally changes its golden robes three times a year to signify what event?",
+        "options": [
+          {
+            "zh": "迎接收獲季節",
+            "en": "Welcoming harvest season"
+          },
+          {
+            "zh": "祈求三季順遂",
+            "en": "Blessing the three official seasons"
+          },
+          {
+            "zh": "慶祝泰王生日",
+            "en": "Celebrating the King's birthday"
+          },
+          {
+            "zh": "紀念曼谷建城",
+            "en": "Commemorating the founding of Bangkok"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "泰國氣候分為熱季、雨季與涼季三個主要季節。",
+        "hint_en": "Thailand experiences three main seasons: hot, rainy, and cool."
+      },
+      "culture_card": {
+        "zh": "泰國國王每年依三季（熱季、雨季、涼季）親自為玉佛更換金色錦衣，祈求國家風調雨順、國泰民安。",
+        "en": "The Royal Robe Changing Ceremony takes place thrice yearly for the hot, rainy, and cool seasons to pray for national prosperity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黎明寺（鄭王廟）",
+        "en": "Wat Arun"
+      },
+      "area": {
+        "zh": "曼谷艾區",
+        "en": "Bangkok Yai"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "黎明寺（Wat Arun）主塔表面嵌滿彩瓷與陶瓷片。請問這些瓷器歷史上主要來自何處，背後反映了當時怎樣的貿易背景？",
+        "q_en": "Wat Arun's iconic central prang is encrusted with colorful porcelain shards. Where did most of these porcelain pieces historically originate from?",
+        "options": [
+          {
+            "zh": "中國商船的壓艙物",
+            "en": "Ballast from Chinese merchant ships"
+          },
+          {
+            "zh": "歐洲外交官的贈禮",
+            "en": "Gifts from European diplomats"
+          },
+          {
+            "zh": "波斯商人的交易品",
+            "en": "Trade goods from Persian merchants"
+          },
+          {
+            "zh": "在地窯廠的特製品",
+            "en": "Custom ceramics from local kilns"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "19世紀泰國與清朝貿易頻繁，商船回程時需要重物穩定船身。",
+        "hint_en": "19th-century trade with Qing Dynasty China used broken ceramics to stabilize trading vessels."
+      },
+      "culture_card": {
+        "zh": "拉瑪三世時期重修黎明寺時，利用了大量來自中國清代貿易船隻的棄置陶瓷與壓艙碎瓷片作為牆面裝飾材料。",
+        "en": "King Rama III ordered the decoration of Wat Arun using broken Chinese porcelain originally used as ballast on merchant ships."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "考山路與全城街道",
+        "en": "Khao San Road & City Streets"
+      },
+      "area": {
+        "zh": "全曼谷",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泰國潑水節（Songkran）是慶祝泰國新年的重要傳統節日。在瘋狂狂歡之外，最傳統且具敬意的「淋水儀式」最初目的是什麼？",
+        "q_en": "Songkran celebrates the Thai New Year. Beyond street water fights, what was the primary purpose of the traditional water-pouring ritual?",
+        "options": [
+          {
+            "zh": "洗滌罪惡與祈福",
+            "en": "Washing away bad luck and seeking blessings"
+          },
+          {
+            "zh": "驅趕夏日的惡靈",
+            "en": "Warding off summer evil spirits"
+          },
+          {
+            "zh": "慶祝稻米收割完畢",
+            "en": "Celebrating the end of rice harvest"
+          },
+          {
+            "zh": "象徵與鄰國的和解",
+            "en": "Symbolizing peace with neighboring nations"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳統上會將泡過花香的水輕輕倒在長輩手上或佛像上。",
+        "hint_en": "Traditionally, scented water is gently poured over the hands of elders and Buddha statues."
+      },
+      "culture_card": {
+        "zh": "潑水節傳統儀式稱為「Rod Nam Dum Hua」，透過向長輩與佛像手心舀水淋灑，象徵洗淨過去一年的不幸並求得新年祝禱。",
+        "en": "The traditional Songkran ceremony involves pouring scented water on hands to cleanse away misfortune and show respect."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泰式炒河粉起源",
+        "en": "Origins of Pad Thai"
+      },
+      "area": {
+        "zh": "全曼谷",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泰式炒河粉（Pad Thai）如今代表泰國美食，但它其實是20世紀中葉由總理鑾披汶推廣的。請問當時推廣這道菜的核心目的為何？",
+        "q_en": "Pad Thai was promoted in the mid-20th century by Prime Minister Phibunsongkhram. What was the core purpose of promoting this dish?",
+        "options": [
+          {
+            "zh": "推廣國家認同與省米",
+            "en": "Fostering national identity and saving rice"
+          },
+          {
+            "zh": "吸引西方遊客觀光",
+            "en": "Attracting Western tourists"
+          },
+          {
+            "zh": "降低全民的糖分攝取",
+            "en": "Reducing national sugar intake"
+          },
+          {
+            "zh": "推廣外國進口小麥",
+            "en": "Promoting imported wheat flour"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時面臨二次大戰經濟危機與白米短缺，同時政府極力建立「泰國化」認同。",
+        "hint_en": "During WWII, rice was scarce, and the government sought to create a unified Thai national identity."
+      },
+      "culture_card": {
+        "zh": "二戰期間泰國米糧短缺，總理鑾披汶推廣使用米粉替代白米以節約糧食，並將其命名為 Pad Thai 塑造強烈的民族認同。",
+        "en": "Pad Thai was created during WWII to conserve whole rice grains and instill a sense of Thai nationalism."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "耀華力路（唐人街）",
+        "en": "Yaowarat Road (Chinatown)"
+      },
+      "area": {
+        "zh": "善見區",
+        "en": "Samphanthawong"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曼谷耀華力路（Chinatown）以密集的金行聞名。請問華人移民早期喜歡在耀華力路購買與儲存黃金，主要基於什麼歷史原因？",
+        "q_en": "Yaowarat Road is renowned for its high density of gold shops. Historically, why did Chinese immigrants prefer purchasing gold here?",
+        "options": [
+          {
+            "zh": "黃金為傳統避險資產",
+            "en": "Gold served as traditional financial security"
+          },
+          {
+            "zh": "泰王指定黃金免稅",
+            "en": "The King exempted gold from all taxes"
+          },
+          {
+            "zh": "專為外國旅客提供",
+            "en": "Shops catered exclusively to tourists"
+          },
+          {
+            "zh": "當時紙幣禁止交易",
+            "en": "Paper currency was banned at the time"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "早期移民移居海外時，需要易於攜帶且具高保值性的資產。",
+        "hint_en": "Early immigrants needed portable assets with stable value amidst economic uncertainty."
+      },
+      "culture_card": {
+        "zh": "耀華力路的金行標榜高純度（96.5%）金飾。華人移民習慣將儲蓄轉換為黃金保值，使這裡成為泰國最重要的黃金交易中心。",
+        "en": "Yaowarat became the center of Thailand's gold trade because high-purity gold offered security and wealth preservation for immigrant families."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "紅色巨型鞦韆",
+        "en": "The Giant Swing (Sao Ching Cha)"
+      },
+      "area": {
+        "zh": "帕那空區",
+        "en": "Phra Nakhon"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曼谷市區著名的「巨型鞦韆（Sao Ching Cha）」曾用於極具危險性的宗教儀式。請問該儀式源自於哪一個宗教的傳統慶典？",
+        "q_en": "The iconic Giant Swing in Bangkok was historically used in a dangerous religious ritual. Which religion did this ceremony originate from?",
+        "options": [
+          {
+            "zh": "印度教",
+            "en": "Hinduism"
+          },
+          {
+            "zh": "大乘佛教",
+            "en": "Mahayana Buddhism"
+          },
+          {
+            "zh": "上座部佛教",
+            "en": "Theravada Buddhism"
+          },
+          {
+            "zh": "伊斯蘭教",
+            "en": "Islam"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "儀式是為了祭祀濕婆神（Shiva）並慶祝創世神話。",
+        "hint_en": "The ritual paid homage to the god Shiva during the Triyampawai festival."
+      },
+      "culture_card": {
+        "zh": "巨型鞦韆原用於印度教的 Triyampawai 節慶，表演者需盪至高空用牙齒咬下竹竿上的錢袋。因極其危險，於1935年被政府正式禁止。",
+        "en": "The Giant Swing hosted a Brahmanic ceremony where men swung high to catch a bag of coins with their teeth. It was abolished in 1935 for safety."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "臥佛寺（帕徹獨彭大法寺）",
+        "en": "Wat Pho"
+      },
+      "area": {
+        "zh": "帕那空區",
+        "en": "Phra Nakhon"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "臥佛寺不僅擁有巨大的臥佛，更是泰國傳統醫學與按摩的發源地。請問寺內牆壁上的古老石刻與壁畫具有什麼獨特的文化地位？",
+        "q_en": "Wat Pho is known for its giant Reclining Buddha and traditional massage. What unique UNESCO status do its stone inscriptions hold?",
+        "options": [
+          {
+            "zh": "名列世界記憶名錄",
+            "en": "Inscribed in Memory of the World"
+          },
+          {
+            "zh": "紀錄古代星象運轉",
+            "en": "Recording ancient celestial motions"
+          },
+          {
+            "zh": "記載皇室秘密食譜",
+            "en": "Documenting secret royal recipes"
+          },
+          {
+            "zh": "標記曼谷地下水脈",
+            "en": "Mapping Bangkok's water channels"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "拉瑪三世將此寺打造為泰國第一所公開的開放式大學。",
+        "hint_en": "King Rama III intended the temple to serve as Thailand's first open university."
+      },
+      "culture_card": {
+        "zh": "臥佛寺保留了拉瑪三世時期刻於石碑上的傳統醫學、人體穴位與按摩圖譜，被聯合國教科文組織列入「世界記憶名錄」。",
+        "en": "Wat Pho's marble tablets detailing traditional medicine and massage techniques are recognized under UNESCO's Memory of the World program."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "愛侶灣四面佛",
+        "en": "Erawan Shrine"
+      },
+      "area": {
+        "zh": "巴吞旺區",
+        "en": "Pathum Wan"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曼谷市中心的愛侶灣四面佛香火鼎盛，請問這尊四面佛最初是在1950年代因何種原因而被建立於此地的？",
+        "q_en": "The Erawan Shrine is a world-famous worship site. For what specific reason was it originally established in the 1950s?",
+        "options": [
+          {
+            "zh": "鎮壓飯店施工不順",
+            "en": "To ward off bad luck during hotel construction"
+          },
+          {
+            "zh": "慶祝泰王登基大典",
+            "en": "To celebrate the King's coronation"
+          },
+          {
+            "zh": "祈求二次大戰結束",
+            "en": "To pray for the end of World War II"
+          },
+          {
+            "zh": "紀念古代興建的運河",
+            "en": "To commemorate an ancient canal creation"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "附近的飯店工程在興建過程中頻頻發生工人意外事故與事故延誤。",
+        "hint_en": "The adjacent Grand Hyatt Erawan construction suffered frequent fatal accidents and delays."
+      },
+      "culture_card": {
+        "zh": "1956年興建愛侶灣飯店時意外頻傳，聘請占星師建議後供奉梵天（四面佛）鎮煞，此後工程順利，四面佛亦成為靈驗的求財與許願聖地。",
+        "en": "Built in 1956 to dispel misfortunes plaguing the Erawan Hotel construction, the shrine to Brahma became world-famous for granting prayers."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "昭披耶河皇家船隊",
+        "en": "Royal Barge National Museum & River"
+      },
+      "area": {
+        "zh": "曼谷蓮區",
+        "en": "Bangkok Noi"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "昭披耶河上的「皇家船隊巡遊」是泰國最古老且壯觀的盛事之一。請問這項水上儀式歷史上主要在何種重大場合才會舉辦？",
+        "q_en": "The Royal Barge Procession on the Chao Phraya River is a rare sight. On which major occasions is this water ritual historically held?",
+        "options": [
+          {
+            "zh": "加冕或重大宗教慶典",
+            "en": "Royal coronations or major religious rites"
+          },
+          {
+            "zh": "每年水燈節的開幕",
+            "en": "Opening of the annual Loy Krathong festival"
+          },
+          {
+            "zh": "迎接外國商業船隊",
+            "en": "Welcoming foreign merchant fleets"
+          },
+          {
+            "zh": "慶祝旱季順利結束",
+            "en": "Celebrating the end of the dry season"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這不是每年舉辦的例行節日，只有在泰王的重要儀式時才會進行。",
+        "hint_en": "It is not an annual festival, but reserved for momentous royal events."
+      },
+      "culture_card": {
+        "zh": "皇家船隊巡遊起源於大城時代，由數十艘精美雕刻的金箔槳船組成，僅在國王加冕大典或供奉袈裟（Kathin）等極重要時刻舉行。",
+        "en": "Originating in the Ayutthaya period, the Royal Barge Procession features ornate golden barges reserved for national events like coronations."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金湯普森博物館",
+        "en": "Jim Thompson House"
+      },
+      "area": {
+        "zh": "巴吞旺區",
+        "en": "Pathum Wan"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名景點「金湯普森博物館」保存了精美的泰式木造建築。這位美國創辦人對泰國本土產業最大的歷史貢獻是什麼？",
+        "q_en": "The Jim Thompson House showcases traditional Thai architecture. What was the founder's main historical contribution to local Thai industry?",
+        "options": [
+          {
+            "zh": "復興泰國絲綢工業",
+            "en": "Reviving the Thai silk industry"
+          },
+          {
+            "zh": "引進西方近代繪畫",
+            "en": "Introducing modern Western painting"
+          },
+          {
+            "zh": "建立泰國首座博物館",
+            "en": "Establishing Thailand's first museum"
+          },
+          {
+            "zh": "推廣泰式水上市場",
+            "en": "Promoting Thai floating markets"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他讓一種在泰國幾近沒落的手工織品重新登上國際高訂時裝舞台。",
+        "hint_en": "He saved a declining traditional hand-woven textile industry and sold it globally."
+      },
+      "culture_card": {
+        "zh": "美國二戰情報官金·湯普森（Jim Thompson）退伍後留在曼谷，成功將傳統手工泰絲推向國際時裝界，並於1967年在金馬倫高原神秘失蹤。",
+        "en": "Jim Thompson revitalized the dying Thai silk craft, turning it into a global luxury brand before his mysterious disappearance in 1967."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "吞武里舊都歷史區域",
+        "en": "Thonburi Historic District"
+      },
+      "area": {
+        "zh": "吞武里區",
+        "en": "Thonburi"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在拉瑪一世將首都遷至昭披耶河東岸的曼谷之前，鄭昭國王（鄭王）曾在哪裡建立短暫的首都政權？",
+        "q_en": "Before King Rama I moved the capital to the eastern bank of the Chao Phraya River, where did King Taksin establish his brief capital?",
+        "options": [
+          {
+            "zh": "吞武里",
+            "en": "Thonburi"
+          },
+          {
+            "zh": "大城",
+            "en": "Ayutthaya"
+          },
+          {
+            "zh": "素可泰",
+            "en": "Sukhothai"
+          },
+          {
+            "zh": "清邁",
+            "en": "Chiang Mai"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該地位於昭披耶河西岸，現今已是曼谷市內的一個主要行政區。",
+        "hint_en": "It is located on the west bank of the Chao Phraya River and is now a district of Bangkok."
+      },
+      "culture_card": {
+        "zh": "1767年大城王朝滅亡後，鄭昭國王光復泰國並在昭披耶河西岸建立「吞武里王朝」，直到1782年拉瑪一世才遷都至東岸曼谷。",
+        "en": "After Ayutthaya fell in 1767, King Taksin established the Thonburi Kingdom on the west riverbank before the capital shifted to Bangkok in 1782."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "在地禮儀與文化禁忌",
+        "en": "Local Etiquette and Taboos"
+      },
+      "area": {
+        "zh": "全曼谷",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "走訪曼谷與泰國各地時，撫摸他人頭部是非常冒犯的行為。根據泰國傳統信仰，人們認為頭部具有何種特殊意義？",
+        "q_en": "Touching someone's head is considered extremely rude in Thailand. According to traditional beliefs, why is the head treated with such reverence?",
+        "options": [
+          {
+            "zh": "身體最神聖的部位",
+            "en": "The most sacred part of the body"
+          },
+          {
+            "zh": "靈魂進出體內的通道",
+            "en": "The passage for soul entry and exit"
+          },
+          {
+            "zh": "象徵社會階級的高低",
+            "en": "A symbol of social hierarchy level"
+          },
+          {
+            "zh": "容易傳播不良運勢",
+            "en": "A conductor of bad physical luck"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "泰國文化中對身體部位有階級之分，頭最高貴、腳最卑賤。",
+        "hint_en": "Thai culture views the body hierarchically; the head is the highest and purest part."
+      },
+      "culture_card": {
+        "zh": "在上座部佛教與泰國傳統信仰中，頭部是靈魂所在與最神聖之處，即使是可愛的小孩也不應隨意摸頭；反之腳則被認為最卑賤。",
+        "en": "In Thai culture, the head is sacred as the seat of the soul. Never touch anyone's head, nor point your feet at people or sacred items."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "水燈節慶典",
+        "en": "Loy Krathong Festival"
+      },
+      "area": {
+        "zh": "全曼谷",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泰國水燈節期間，民眾會將精緻的水燈放入河中漂流。請問這項傳統活動最主要的目的是向哪一位神祇表達謝意與歉意？",
+        "q_en": "During Loy Krathong, people float decorative krathongs down rivers. Who is the primary deity honored to ask for forgiveness and show gratitude?",
+        "options": [
+          {
+            "zh": "水神 Phra Mae Khongkha",
+            "en": "Water Goddess Phra Mae Khongkha"
+          },
+          {
+            "zh": "大地女神 Phra Mae Thorani",
+            "en": "Earth Goddess Phra Mae Thorani"
+          },
+          {
+            "zh": "風神 Phra Phai",
+            "en": "Wind God Phra Phai"
+          },
+          {
+            "zh": "太陽神 Phra Athit",
+            "en": "Sun God Phra Athit"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "感謝她一年來提供生命所需水源，並為污染河水的行為致歉。",
+        "hint_en": "The ritual expresses thanks for water usage and apologizes for polluting rivers."
+      },
+      "culture_card": {
+        "zh": "每年泰曆十二月滿月夜舉行的水燈節（Loy Krathong），民眾施放香蕉葉水燈給水神 Phra Mae Khongkha，祈求帶走厄運並感恩水恩。",
+        "en": "Loy Krathong takes place on the full moon of the 12th lunar month to thank Phra Mae Khongkha (Goddess of Water) and wash away bad luck."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷甜點飲食文化",
+        "en": "Bangkok Culinary Culture"
+      },
+      "area": {
+        "zh": "全曼谷",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "芒果糯米飯是曼谷最具代表性的甜點之一。請問傳統上這道美食最盛行的季節與哪一個自然氣候現象密不可分？",
+        "q_en": "Mango sticky rice is an iconic Thai dessert. Traditionally, its peak seasonal popularity is closely tied to which natural event?",
+        "options": [
+          {
+            "zh": "夏季芒果成熟盛產期",
+            "en": "Hot season mango harvesting peak"
+          },
+          {
+            "zh": "雨季稻米初次收割時",
+            "en": "Rainy season first rice harvest"
+          },
+          {
+            "zh": "涼季椰子產量最高期",
+            "en": "Cool season peak coconut yield"
+          },
+          {
+            "zh": "水燈節期間的豐收期",
+            "en": "Bumper harvest during Loy Krathong"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "每年四月至五月酷暑時期，正是金黃芒果最甜美多汁的時刻。",
+        "hint_en": "April to May marks the hottest months when golden mangoes are sweetest."
+      },
+      "culture_card": {
+        "zh": "傳統的芒果糯米飯（Khao Niew Mamuang）講究時令，在盛夏（3-5月）芒果最甘甜時搭配淋上濃郁椰漿與甜糯米飯享用。",
+        "en": "Traditional mango sticky rice reaches its peak during the hot dry months (March-May) when Thai mangoes are at their sweetest."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金山寺",
+        "en": "Wat Saket (Golden Mount)"
+      },
+      "area": {
+        "zh": "邦巴沙都拍區",
+        "en": "Pom Prap Sattru Phai"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金山寺（Wat Saket）的人造山丘頂部聳立著金色舍利塔。請問十九世紀建造時，為何必須以人工堆砌龐大的磚石山丘基座？",
+        "q_en": "Wat Saket features a golden chedi atop a man-made hill. Why was an artificial hill structure required during its 19th-century construction?",
+        "options": [
+          {
+            "zh": "曼谷地質鬆軟承重不足",
+            "en": "Bangkok's soft soil lacked load capacity"
+          },
+          {
+            "zh": "遵循高棉風格寺廟規制",
+            "en": "Adhering to traditional Khmer temple layout"
+          },
+          {
+            "zh": "防止沼澤洪水侵襲塔身",
+            "en": "Protecting the stupa from swamp floodwaters"
+          },
+          {
+            "zh": "防範敵軍砲火直接轟炸",
+            "en": "Shielding the site from enemy artillery"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "曼谷位於河口沖積平原，早期興建大型重型塔樓常發生坍塌。",
+        "hint_en": "Bangkok rests on soft alluvial soil, causing heavy brick structures to sink."
+      },
+      "culture_card": {
+        "zh": "拉瑪三世最初欲在曼谷軟泥地上建造大塔結果坍塌塌陷，拉瑪四世與五世改以數千根木樁與大磚石堆砌成人工山丘基座，才成功支撐金塔。",
+        "en": "Initial attempts to build a massive grand chedi collapsed due to Bangkok's soft soil. A fortified earth hill was engineered to support the structure."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金佛寺",
+        "en": "Wat Traimit"
+      },
+      "area": {
+        "zh": "善見區",
+        "en": "Samphanthawong"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "黃金佛寺（Wat Traimit）供奉著全球最大的金佛。請問這尊純金佛像在二十世紀中葉被意外發現前，曾長年以何種面貌隱藏？",
+        "q_en": "Wat Traimit houses the world's largest solid gold Buddha. How was this massive golden statue disguised before its discovery in the mid-20th century?",
+        "options": [
+          {
+            "zh": "包裹灰泥與石膏外膏",
+            "en": "Encased in a layer of plaster and stucco"
+          },
+          {
+            "zh": "藏於地下密室無人知",
+            "en": "Hidden inside an unknown underground vault"
+          },
+          {
+            "zh": "被漆成黑色木雕佛像",
+            "en": "Painted to resemble a dark wooden statue"
+          },
+          {
+            "zh": "沉沒於昭披耶河泥沙中",
+            "en": "Submerged in Chao Phraya River silt"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1955年搬運佛像時繩索斷裂掉落，外層破裂才露出內部閃耀的純金。",
+        "hint_en": "During a 1955 relocation, the heavy statue was dropped, cracking its outer shell."
+      },
+      "culture_card": {
+        "zh": "這尊重達5.5公噸的素可泰時期純金佛像，古代為防範緬甸軍隊掠奪而塗上灰泥與彩繪掩飾，直到1955年意外摔裂外殼才讓真金重見天日。",
+        "en": "The 5.5-ton solid gold Buddha was covered in plain plaster to hide it from invading armies, remaining undiscovered until a dropped accident in 1955."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "玉佛寺",
+        "en": "Wat Phra Kaew (Temple of the Emerald Buddha)"
+      },
+      "area": {
+        "zh": "老城區",
+        "en": "Old City (Rattanakosin)"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曼谷玉佛寺供奉的玉佛每年會由泰王親自主持更衣儀式。請問玉佛一年共會更換幾套對應不同季節的黃金法服？",
+        "q_en": "The Emerald Buddha in Bangkok undergoes a seasonal robing ceremony performed by the King. How many gold attire sets are changed per year?",
+        "options": [
+          {
+            "zh": "兩套（乾季、雨季）",
+            "en": "Two sets (Dry, Rainy)"
+          },
+          {
+            "zh": "三套（熱季、雨季、涼季）",
+            "en": "Three sets (Hot, Rainy, Cool)"
+          },
+          {
+            "zh": "四套（春、夏、秋、冬）",
+            "en": "Four sets (Spring, Summer, Autumn, Winter)"
+          },
+          {
+            "zh": "五套（依佛教節氣）",
+            "en": "Five sets (Buddhist solar terms)"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "泰國氣候主要劃分為熱季、雨季與涼季三個季節。",
+        "hint_en": "Thailand's climate is traditionally divided into hot, rainy, and cool seasons."
+      },
+      "culture_card": {
+        "zh": "玉佛更衣儀式是泰國極為重要的皇室傳統儀式，象徵著國家祈求國泰民安與四季順遂。更換的三套金衣分別代表熱季、雨季與涼季。",
+        "en": "The Emerald Buddha seasonal change ceremony is a vital royal ritual in Thailand, praying for prosperity and rain across the hot, rainy, and cool seasons."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鄭王廟",
+        "en": "Wat Arun (Temple of Dawn)"
+      },
+      "area": {
+        "zh": "吞武里區",
+        "en": "Thonburi"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "鄭王廟主塔表面鑲嵌著無數色彩斑斕的陶瓷碎片，請問這些瓷器碎片的原始主要來源為何？",
+        "q_en": "The main prang of Wat Arun is decorated with colorful porcelain pieces. What was the primary original source of these porcelain fragments?",
+        "options": [
+          {
+            "zh": "壓艙物帶來的中國瓷器",
+            "en": "Chinese porcelain used as ship ballast"
+          },
+          {
+            "zh": "本地高棉帝國遺留陶器",
+            "en": "Local Khmer Empire pottery"
+          },
+          {
+            "zh": "十七世紀荷蘭青花瓷",
+            "en": "17th-century Dutch Delftware"
+          },
+          {
+            "zh": "泰國大城王朝宮廷遺物",
+            "en": "Ayutthaya Kingdom court relics"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時中泰貿易頻繁，商船回航時需要重物維持船隻平衡。",
+        "hint_en": "Trade between Siam and China was brisk, and ships needed weight to balance during return voyages."
+      },
+      "culture_card": {
+        "zh": "拉瑪三世時期修建鄭王廟時，巧妙回收利用了從中國貿易船隻運來的破損瓷器與壓艙物，拼貼出充滿巴洛克與東方美學交融的塔身裝飾。",
+        "en": "During King Rama III's reign, broken Chinese porcelain brought over as ballast on trade ships was recycled to create Wat Arun's unique mosaic surfaces."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷城市歷史",
+        "en": "Bangkok City History"
+      },
+      "area": {
+        "zh": "老城區",
+        "en": "Old City (Rattanakosin)"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曼谷的全名是世界上最長的地名。請問這個建城時由拉瑪一世賜予的尊稱，開頭的第一個詞是什麼？",
+        "q_en": "Bangkok holds the Guinness record for the world's longest ceremonial city name. What is the very first word of this ceremonial name?",
+        "options": [
+          {
+            "zh": "Krung Thep",
+            "en": "Krung Thep"
+          },
+          {
+            "zh": "Siam Nakhon",
+            "en": "Siam Nakhon"
+          },
+          {
+            "zh": "Ayutthaya",
+            "en": "Ayutthaya"
+          },
+          {
+            "zh": "Thonburi",
+            "en": "Thonburi"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "泰國當地人對曼谷的日常簡稱就是這個詞，意為「天使之城」。",
+        "hint_en": "Locals call Bangkok by this short name, which means 'City of Angels'."
+      },
+      "culture_card": {
+        "zh": "曼谷的全稱長達169個英文字母，開頭為「Krung Thep Mahanakhon...」，意為「天使之城、偉大之城、永恆的寶石之城」。當地人平時簡稱為 Krung Thep。",
+        "en": "Bangkok's full ritual name contains 169 letters, starting with 'Krung Thep Mahanakhon...', meaning 'City of Angels, Great City of Immortals'. Locals shorten it to Krung Thep."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大皇宮與昭披耶河",
+        "en": "Grand Palace & Chao Phraya River"
+      },
+      "area": {
+        "zh": "老城區",
+        "en": "Old City (Rattanakosin)"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "十八世紀末，拉瑪一世將泰國首都從昭披耶河西岸的吞武里遷至東岸的曼谷，其最主要的軍事戰略考量為何？",
+        "q_en": "In the late 18th century, King Rama I moved the capital from Thonburi on the west bank to Bangkok on the east bank. What was the main military reason?",
+        "options": [
+          {
+            "zh": "東岸有河道作天然屏障防範緬甸",
+            "en": "The river provided a natural barrier against Burmese invasions"
+          },
+          {
+            "zh": "東岸土壤適合種植香米",
+            "en": "East bank soil was superior for jasmine rice cultivation"
+          },
+          {
+            "zh": "西岸曾遭遇嚴重海嘯侵襲",
+            "en": "The west bank suffered a devastating tsunami"
+          },
+          {
+            "zh": "避開西方殖民艦隊的炮轟",
+            "en": "To avoid artillery fire from Western colonial fleets"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時的主要外敵緬甸軍隊習慣從西面入侵。",
+        "hint_en": "The main threat at the time was the Burmese army invading from the west."
+      },
+      "culture_card": {
+        "zh": "1782年拉瑪一世建立扎克里王朝，考慮到西邊的緬甸威脅，將首都遷至昭披耶河東岸，利於利用寬闊的河道進行軍事防禦與建城。",
+        "en": "King Rama I founded the Chakri Dynasty in 1782 and moved the capital to the east bank of the Chao Phraya River to use the river as a natural moat against Burmese raids."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泰式炒河粉由來",
+        "en": "Pad Thai Origin"
+      },
+      "area": {
+        "zh": "全市區",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泰國國菜「泰式炒河粉（Pad Thai）」並非古老傳統菜餚，而是二十世紀中葉由哪位國家領導人推廣的？",
+        "q_en": "The iconic national dish 'Pad Thai' is not ancient; it was heavily promoted in the mid-20th century by which leader?",
+        "options": [
+          {
+            "zh": "鑾披汶·頌堪總理",
+            "en": "Field Marshal Plaek Phibunsongkhram"
+          },
+          {
+            "zh": "拉瑪五世朱拉隆功",
+            "en": "King Chulalongkorn (Rama V)"
+          },
+          {
+            "zh": "披耶帕雲總理",
+            "en": "Phraya Phahon Phonphayuhasena"
+          },
+          {
+            "zh": "拉瑪九世普密蓬",
+            "en": "King Bhumibol Adulyadej (Rama IX)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他在二戰時期實施泰國化政策，改變了泰國的國名與飲食習慣。",
+        "hint_en": "He led nation-building and Thai-nationalism efforts during WWII, renaming Siam to Thailand."
+      },
+      "culture_card": {
+        "zh": "二戰時期總理鑾披汶·頌堪為了推動泰國民族主義、減少大米消耗並改善國民營養，推廣了結合華人炒麵技術與泰式香料的「Pad Thai」。",
+        "en": "During WWII, Prime Minister Phibunsongkhram created Pad Thai to promote Thai nationalism and balance rice consumption by mixing Chinese stir-fry techniques with Thai flavors."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "臥佛寺",
+        "en": "Wat Pho"
+      },
+      "area": {
+        "zh": "老城區",
+        "en": "Old City (Rattanakosin)"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "臥佛寺除了巨大臥佛外，牆面刻有大量古法按摩與草藥經文，被聯合國教科文組織登錄為何種世界遺產？",
+        "q_en": "Besides the Reclining Buddha, Wat Pho features wall inscriptions of traditional massage. What UNESCO recognition did these receive?",
+        "options": [
+          {
+            "zh": "世界記憶計畫名錄",
+            "en": "Memory of the World Register"
+          },
+          {
+            "zh": "自然遺產保護名錄",
+            "en": "World Natural Heritage"
+          },
+          {
+            "zh": "瀕危文化遺產名錄",
+            "en": "List of Endangered Heritage"
+          },
+          {
+            "zh": "非物質口傳文學遺產",
+            "en": "Oral and Intangible Heritage"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這些石碑被視為泰國早期開放給民眾的「第一所大學與知識庫」。",
+        "hint_en": "These stone inscriptions served as Thailand's first open university for public knowledge."
+      },
+      "culture_card": {
+        "zh": "卧佛寺共有1431塊大理石刻碑，記錄了醫學、按摩、星象與文學知識，2011年獲聯合國教科文組織列入「世界記憶計畫名錄」。",
+        "en": "Wat Pho houses 1,431 marble inscriptions covering medical lore, astrology, and massage, recognized in 2011 on the UNESCO Memory of the World Register."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "曼谷大鞦韆",
+        "en": "The Giant Swing (Sao Ching Cha)"
+      },
+      "area": {
+        "zh": "老城區",
+        "en": "Old City (Rattanakosin)"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曼谷地標「大鞦韆」歷史上曾用於印度教婆羅門教的哪種祭典，因過程過於危險而在二十世紀中葉被禁止？",
+        "q_en": "The iconic Giant Swing in Bangkok was historically used for a Brahmin ritual. Why was it officially banned in the mid-20th century?",
+        "options": [
+          {
+            "zh": "飛天抓金幣儀式",
+            "en": "Swinging up to catch a pouch of coins ritual"
+          },
+          {
+            "zh": "太陽神祭火儀式",
+            "en": "Sun God fire ritual"
+          },
+          {
+            "zh": "恆河沐浴祈福儀式",
+            "en": "Ganges bath blessing ritual"
+          },
+          {
+            "zh": "高空踩高蹺儀式",
+            "en": "High stilt walking ceremony"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "表演者需在幾十公尺高的鞦韆上擺盪，用嘴咬住懸掛在竹竿上的錢袋。",
+        "hint_en": "Participants swung high into the air to grab a sack of money attached to a pole using their teeth."
+      },
+      "culture_card": {
+        "zh": "大鞦韆曾是婆羅門教 Triyampawai 祭典的核心場所。男子組隊在高度近25公尺的鞦韆上擺盪嘗試咬取金幣，由於屢次發生墜落死亡事故，於1935年停辦。",
+        "en": "The Giant Swing was built for the Brahmin Triyampawai ceremony. Men swung up to 25 meters high to catch coin bags with their teeth. It was banned in 1935 due to fatal accidents."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "耀華力路（唐人街）",
+        "en": "Yaowarat Road (Chinatown)"
+      },
+      "area": {
+        "zh": "唐人街區",
+        "en": "Chinatown"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曼谷唐人街的耀華力路（Yaowarat Road）在風水與都市規劃上，其彎曲的道路型態被象徵為何種神獸？",
+        "q_en": "In Chinese feng shui and local tradition, the winding shape of Bangkok's Yaowarat Road symbolizes which mythical creature?",
+        "options": [
+          {
+            "zh": "龍的身軀",
+            "en": "Body of a dragon"
+          },
+          {
+            "zh": "鳳凰翅膀",
+            "en": "Wings of a phoenix"
+          },
+          {
+            "zh": "麒麟之背",
+            "en": "Back of a Qilin"
+          },
+          {
+            "zh": "金龜之殼",
+            "en": "Shell of a golden turtle"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "路頭龍首在崇聖牌樓，路尾龍尾在華藍蓬火車站附近。",
+        "hint_en": "The head of the creature starts at the Royal Jubilee Gate and ends near Hua Lamphong Station."
+      },
+      "culture_card": {
+        "zh": "耀華力路開闢於拉瑪五世時期，整條商業街蜿蜒如龍，風水上稱為「龍道」，帶動了華人商號近百年的繁榮與財富累積。",
+        "en": "Paved during the reign of Rama V, Yaowarat Road winds like a dragon's body. Viewed as auspicious 'Dragon Vein' feng shui, it fueled decades of commercial wealth."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泰國在地禁忌",
+        "en": "Thai Cultural Taboos"
+      },
+      "area": {
+        "zh": "全市區",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在泰國傳統文化與宗教禁忌中，頭部被視為全身最神聖的部位。請問下列哪種行為在泰國文化中屬於嚴重失禮？",
+        "q_en": "In Thai culture, the head is sacred while feet are low. Which action is considered extremely disrespectful?",
+        "options": [
+          {
+            "zh": "隨意觸摸他人的頭部",
+            "en": "Touching someone's head casually"
+          },
+          {
+            "zh": "向僧侶合掌躬身問好",
+            "en": "Greeting a monk with a Wai gesture"
+          },
+          {
+            "zh": "進寺廟前主動脫鞋",
+            "en": "Removing shoes before entering a temple"
+          },
+          {
+            "zh": "在公共場所穿著長褲",
+            "en": "Wearing trousers in public spaces"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "泰國文化認為頭部是靈魂所在，即便對小孩也不宜隨便做出這個動作。",
+        "hint_en": "The head is seen as the seat of the soul; even patting a child's head is inappropriate."
+      },
+      "culture_card": {
+        "zh": "泰國文化中「頭尊腳卑」，頭部是神聖的，隨意摸他人的頭被視為大不敬；而腳部最不潔，切忌用腳指人或指向佛像與皇室肖像。",
+        "en": "Thai custom treats the head as sacred and feet as unclean. Touching someone's head is disrespectful, while pointing your feet at people or Buddha statues is forbidden."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金山寺",
+        "en": "Wat Saket (Golden Mount)"
+      },
+      "area": {
+        "zh": "老城區",
+        "en": "Old City (Rattanakosin)"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曼谷著名的金山寺（Wat Saket）座落於人工山丘上。當初建城初期興建失敗、土石坍塌的主要原因是什麼？",
+        "q_en": "Wat Saket's Golden Mount sits on an artificial hill. Why did the initial attempt to build a massive stupa fail and collapse?",
+        "options": [
+          {
+            "zh": "曼谷地質軟弱無法承受巨塔重量",
+            "en": "Bangkok's soft clay soil could not support the heavy weight"
+          },
+          {
+            "zh": "建造期間遭遇嚴重大地震",
+            "en": "A massive earthquake hit during construction"
+          },
+          {
+            "zh": "緬甸軍隊火燒破壞結構",
+            "en": "Burmese soldiers burned and damaged the structure"
+          },
+          {
+            "zh": "設計師算錯建築地基比例",
+            "en": "Architects miscalculated the foundation proportions"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "曼谷位於昭披耶河三角洲，地層多為鬆軟的泥炭土與黏土。",
+        "hint_en": "Bangkok is situated on a river delta with soft mud and clay subsoil."
+      },
+      "culture_card": {
+        "zh": "拉瑪三世原本想建造一座媲美大城王朝的巨型佛塔，但曼谷沼澤軟土無法支撐重壓而倒塌。後續拉瑪四世在塌陷的廢墟上築成山丘，才建成現今的金山寺。",
+        "en": "King Rama III attempted a giant stupa, but Bangkok's soft marshy soil collapsed under the weight. King Rama IV later reinforced the mound to create the Golden Mount we see today."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金·湯普森博物館",
+        "en": "Jim Thompson House"
+      },
+      "area": {
+        "zh": "暹羅區",
+        "en": "Siam"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "將泰絲推向國際的美國商人金·湯普森（Jim Thompson）在曼谷留下精美的泰式木屋，他最終的命運為何？",
+        "q_en": "American entrepreneur Jim Thompson revived the Thai silk industry. What was his mysterious ultimate fate?",
+        "options": [
+          {
+            "zh": "在馬來西亞金馬侖高原神秘失蹤",
+            "en": "Disappeared mysteriously in Cameron Highlands, Malaysia"
+          },
+          {
+            "zh": "返回美國後安詳離世",
+            "en": "Returned to the US and passed away peacefully"
+          },
+          {
+            "zh": "在昭披耶河搭船時意外墜河",
+            "en": "Accidentally drowned in the Chao Phraya River"
+          },
+          {
+            "zh": "留在曼谷繼承泰國王室爵位",
+            "en": "Remained in Bangkok receiving a royal noble title"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1967年他在鄰國度假散步時突然憑空消失，至今仍是歷史懸案。",
+        "hint_en": "He vanished without a trace while taking an afternoon walk on a holiday in 1967."
+      },
+      "culture_card": {
+        "zh": "金·湯普森曾是美國情報人員，戰後留在曼谷創立泰絲公司。1967年他在馬來西亞金馬侖高原散步時神秘失蹤，搜救無果，留下充滿傳奇色彩的泰絲帝國。",
+        "en": "Former US intelligence officer Jim Thompson revitalized Thai silk. In 1967, he vanished without a trace during a stroll in Malaysia's Cameron Highlands, leaving behind an unsolved enigma."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "愛侶灣四面佛",
+        "en": "Erawan Shrine (Phra Phrom)"
+      },
+      "area": {
+        "zh": "拉差阿帕森區",
+        "en": "Ratchaprasong"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曼谷市中心極具盛名的「愛侶灣四面佛」當初設立的最初歷史契機是什麼？",
+        "q_en": "What was the historical catalyst behind the establishment of the famous Erawan Shrine in central Bangkok?",
+        "options": [
+          {
+            "zh": "鎮壓飯店興建過程中的連續工安意外",
+            "en": "Warding off bad luck during accidents in hotel construction"
+          },
+          {
+            "zh": "紀念泰王拉瑪四世登基紀念",
+            "en": "Commemorating the coronation of King Rama IV"
+          },
+          {
+            "zh": "慶祝泰國與外國通商條約簽署",
+            "en": "Celebrating trade treaties with Western powers"
+          },
+          {
+            "zh": "祈求泰國遠離二戰戰火波及",
+            "en": "Praying to spare Thailand from World War II conflicts"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1950年代興建君悅飯店時災厄不斷，經占星師建議設壇供奉印度教梵天。",
+        "hint_en": "In the 1950s, frequent mishaps plagued the construction of the Erawan Hotel, prompting astrological advice."
+      },
+      "culture_card": {
+        "zh": "1956年愛侶灣飯店施工期間頻發事故與傷亡，興建方聽從占星術士建議供奉印度教大梵天（四面佛）以平息地靈，此後工程順利，香火延續至今。",
+        "en": "Built in 1956 to dispel mishaps during Erawan Hotel's construction, astrologers advised enshrining the Hindu god Brahma. Accidents stopped, turning it into a world-famous sacred site."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "水燈節由來",
+        "en": "Loy Krathong Festival"
+      },
+      "area": {
+        "zh": "昭披耶河沿岸",
+        "en": "Chao Phraya Riverfront"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年泰曆十二月十五日舉辦的水燈節（Loy Krathong），民眾施放水燈主要是為了向哪位神祇致敬與謝罪？",
+        "q_en": "During Loy Krathong, floating krathong baskets are released primarily to honor and ask forgiveness from which deity?",
+        "options": [
+          {
+            "zh": "水神河母（Phra Mae Khongkha）",
+            "en": "Goddess of Water (Phra Mae Khongkha)"
+          },
+          {
+            "zh": "大地女神（Phra Mae Thorani）",
+            "en": "Goddess of Earth (Phra Mae Thorani)"
+          },
+          {
+            "zh": "風神（Phra Phai）",
+            "en": "God of Wind (Phra Phai)"
+          },
+          {
+            "zh": "太陽神（Phra Athit）",
+            "en": "God of Sun (Phra Athit)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "感謝祂一年來提供人類生活用水，並為污染水資源表達歉意。",
+        "hint_en": "To thank her for providing life's water and apologize for polluting rivers."
+      },
+      "culture_card": {
+        "zh": "水燈節是泰國極具浪漫色彩的傳統節日。人們在香蕉葉製成的水燈上點燃蠟燭與鮮花放流河中，感謝水神河母的滋養並漂走過去一年的壞運。",
+        "en": "Loy Krathong features releasing banana-leaf lotus floats onto rivers to pay homage to Phra Mae Khongkha (Water Goddess), giving thanks and floating away bad fortune."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "皇家舟木博物館",
+        "en": "National Museum of Royal Barges"
+      },
+      "area": {
+        "zh": "吞武里區",
+        "en": "Thonburi"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泰國王室皇家舟木博物館展出多艘雕刻精美的皇家御舟。這些御舟主要用於哪種盛大的傳統皇家水上儀式？",
+        "q_en": "The Royal Barges Museum displays intricate royal vessels. What major grand ceremony are these barges primarily used for?",
+        "options": [
+          {
+            "zh": "解夏節獻供衣儀式（Kathin）",
+            "en": "Royal Kathin Robe Offering Ceremony"
+          },
+          {
+            "zh": "潑水節開海祈福儀式",
+            "en": "Songkran Sea Opening Blessing Ceremony"
+          },
+          {
+            "zh": "國王加冕二十週年慶典",
+            "en": "King's 20th Coronation Anniversary"
+          },
+          {
+            "zh": "戰勝緬甸軍隊紀念水祭",
+            "en": "Water Memorial for Victory over Myanmar"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "此儀式於安居期結束後進行，泰王會乘船前往寺廟向僧侶敬獻袈裟。",
+        "hint_en": "Held at the end of Buddhist Lent, the King travels by river to offer robes to monks."
+      },
+      "culture_card": {
+        "zh": "皇家舟木巡遊（Royal Barge Procession）是泰國最壯觀的古老儀式，由數十艘精雕細琢的御舟與數千名水手組成，主要在解夏節期間進行皇家供衣（Kathin）儀式。",
+        "en": "The Royal Barge Procession is an ancient ceremony featuring ornate gold-gilded barges and thousands of rowers, traditionally held during the Royal Kathin robe presentation."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南傳佛教僧侶規矩",
+        "en": "Theravada Monk Rules"
+      },
+      "area": {
+        "zh": "全市區",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在泰國南傳佛教規範中，女性在公共場所或大眾運輸工具上與僧侶互動時，必須嚴格遵守哪項戒律？",
+        "q_en": "According to Theravada Buddhist rules in Thailand, which interaction rule must women strictly follow regarding monks in public?",
+        "options": [
+          {
+            "zh": "不得直接肢體接觸或直接遞交物品",
+            "en": "No direct physical contact or direct hand-to-hand item exchange"
+          },
+          {
+            "zh": "不得與僧侶站在同一塊地板上",
+            "en": "Must not stand on the same floor level as a monk"
+          },
+          {
+            "zh": "必須全程戴上面紗遮蓋臉部",
+            "en": "Must wear a veil to cover their face at all times"
+          },
+          {
+            "zh": "不得在僧侶面前開口說話",
+            "en": "Must not speak or make sound in front of a monk"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在曼谷捷運或公車上，女性若要給僧侶物品，需放在桌上或由男性轉交。",
+        "hint_en": "On public transit, if a woman hands something to a monk, it must be placed down or passed via a man."
+      },
+      "culture_card": {
+        "zh": "泰國僧侶受持嚴格戒律，女性不得與僧侶有任何肢體碰觸。若要呈獻物品給僧侶，必須放在布巾或托盤上，由僧侶親自取用。",
+        "en": "Monks abide by strict precepts preventing bodily contact with women. Offerings from women must be placed on a yellow cloth or tray rather than handed directly."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "ban_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泰國宋干節（潑水節）",
+        "en": "Songkran Festival"
+      },
+      "area": {
+        "zh": "全市區",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/bangkok/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泰國潑水節（宋干節）演變為現代的大型狂歡前，傳統上潑水儀式最核心的文化寓意是什麼？",
+        "q_en": "Before Songkran became a nationwide water fight, what was the core traditional cultural meaning of pouring water?",
+        "options": [
+          {
+            "zh": "洗滌過去一年的厄運與表達敬意",
+            "en": "Washing away bad luck and showing respect to elders"
+          },
+          {
+            "zh": "慶祝稻米豐收與祈求降雨",
+            "en": "Celebrating rice harvest and praying for immediate rain"
+          },
+          {
+            "zh": "驅趕傳染病與避邪鎮煞",
+            "en": "Warding off epidemic diseases and evil spirits"
+          },
+          {
+            "zh": "展現年輕男女互相擇偶的勇氣",
+            "en": "Displaying courage for young courtship rituals"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳統上是用銀缽裝著添加香水的清水，輕灑在長輩的手心與佛像上。",
+        "hint_en": "Traditionally involved using silver bowls with scented water gently poured on elders' hands."
+      },
+      "culture_card": {
+        "zh": "「宋干」源自梵文意為「邁進」。泰國傳統新年期間，晚輩會用香水（Nam Ob）輕灑長輩手心祈福（Rod Nam Dam Hua），象徵洗淨過去不順、迎來吉祥新年。",
+        "en": "Songkran marks the Thai New Year. Traditionally, scented water is poured over the hands of elders (Rod Nam Dam Hua) to wash away misfortune and receive blessings for the new year."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

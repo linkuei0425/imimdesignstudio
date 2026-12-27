@@ -9,9 +9,24 @@
     "en": "Japan"
   },
   "theme_color": "#be123c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "fuk_hc021",
+    "fuk_hc015",
+    "fuk_hc033",
+    "fuk_hc031",
+    "fuk_hc006",
+    "fuk_hc041",
+    "fuk_hc011",
+    "fuk_hc007",
+    "fuk_hc010",
+    "fuk_hc020",
+    "fuk_hc045",
+    "fuk_hc049",
+    "fuk_hc005",
+    "fuk_hc025",
+    "fuk_hc019",
     "fuk_202",
     "fuk_342",
     "fuk_225",
@@ -96,22 +111,7 @@
     "fuk_147",
     "fuk_168",
     "fuk_321",
-    "fuk_336",
-    "fuk_065",
-    "fuk_099",
-    "fuk_303",
-    "fuk_151",
-    "fuk_157",
-    "fuk_178",
-    "fuk_112",
-    "fuk_232",
-    "fuk_201",
-    "fuk_361",
-    "fuk_250",
-    "fuk_037",
-    "fuk_144",
-    "fuk_344",
-    "fuk_341"
+    "fuk_336"
   ],
   "spots": [
     {
@@ -30857,6 +30857,3056 @@
         "tip_zh": "餐酒與夜食取向｜建議與同行旅伴一起分食，比較能多試幾道（亮點：麵食與湯底）",
         "tip_en": "Lively evening spot · Easy to pair with night strolls and share small plates (Focus: noodles & broth)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "fuk_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "櫛田神社",
+        "en": "Kushida Shrine"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "參加福岡傳統祭典「博多祇園山笠」的男士們，在祭典期間有個非常嚴格的飲食禁忌。請問他們在祭典期間絕對不能吃哪一種蔬菜？",
+        "q_en": "Men participating in Fukuoka's traditional festival 'Hakata Gion Yamakasa' must follow a strict dietary taboo. Which vegetable are they forbidden to eat during the event?",
+        "options": [
+          {
+            "zh": "小黃瓜",
+            "en": "Cucumber"
+          },
+          {
+            "zh": "白蘿蔔",
+            "en": "Daikon radish"
+          },
+          {
+            "zh": "茄子",
+            "en": "Eggplant"
+          },
+          {
+            "zh": "南瓜",
+            "en": "Pumpkin"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "切面圖案與櫛田神社的神紋「祇園守」極為相似。",
+        "hint_en": "The cross-section of this vegetable closely resembles Kushida Shrine's divine crest."
+      },
+      "culture_card": {
+        "zh": "小黃瓜切面與櫛田神社神紋「祇園守」相似，切開或食用被視為踩踏神明紋章，因此祭典期間吃小黃瓜被視為大不敬。",
+        "en": "Eating cucumbers is taboo during the festival because their cross-section resembles the shrine's sacred crest, which would be disrespectful to the deity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "太宰府天滿宮",
+        "en": "Dazaifu Tenmangu"
+      },
+      "area": {
+        "zh": "太宰府市",
+        "en": "Dazaifu City"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "太宰府天滿宮主祀學問之神菅原道真。傳說在他被貶官至太宰府時，京都家中的哪種植物因思念主人竟在一夜間飛到了福岡？",
+        "q_en": "Dazaifu Tenmangu enshrines the deity of learning, Sugawara no Michizane. Legend says when he was exiled, which plant flew from Kyoto to Fukuoka overnight out of longing?",
+        "options": [
+          {
+            "zh": "飛梅",
+            "en": "Flying Plum"
+          },
+          {
+            "zh": "飛櫻",
+            "en": "Flying Cherry"
+          },
+          {
+            "zh": "飛楓",
+            "en": "Flying Maple"
+          },
+          {
+            "zh": "飛松",
+            "en": "Flying Pine"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "神社內有著名的「飛梅傳說」，至今該梅樹仍每年最早開花。",
+        "hint_en": "The legendary 'Tobiume' tree on the shrine grounds is famous for blooming first every year."
+      },
+      "culture_card": {
+        "zh": "菅原道真酷愛梅花，創作過著名和歌。傳說京都宅邸的梅花因思念道真而一夜飛越千里至太宰府降落，稱為「飛梅傳說」。",
+        "en": "Sugawara no Michizane deeply loved plum blossoms. Legend states his beloved plum tree flew overnight from Kyoto to join him in exile at Dazaifu."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "長浜拉麵街",
+        "en": "Nagahama Ramen Street"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福岡博多拉麵聞名遐邇，其中「長濱拉麵」首創了可以追加麵條的機制。請問這個方便魚市場工人快速用餐的制度稱為什麼？",
+        "q_en": "Hakata Ramen is famous nationwide. Nagahama Ramen originated a popular system allowing diners to order extra noodles. What is this famous system called?",
+        "options": [
+          {
+            "zh": "替玉",
+            "en": "Kaidama"
+          },
+          {
+            "zh": "加麵",
+            "en": "Kamen"
+          },
+          {
+            "zh": "大盛",
+            "en": "Oomori"
+          },
+          {
+            "zh": "續湯",
+            "en": "Zokuyu"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "意指保留原本的湯頭，僅「替換/追加」一份煮好的麵條。",
+        "hint_en": "It means keeping your remaining broth and ordering a newly boiled portion of noodles."
+      },
+      "culture_card": {
+        "zh": "長濱拉麵起源於魚市場，為了讓忙碌的工人快速用餐，使用易熟的極細麵。因細麵份量少且易泡軟，故發明「替玉」（加麵）制度。",
+        "en": "Nagahama Ramen served busy fish market workers with fast-cooking thin noodles. To prevent noodles from getting soggy, the 'Kaidama' refill system was created."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "元寇防壘",
+        "en": "Genko Borui (Mongol Defense Wall)"
+      },
+      "area": {
+        "zh": "西區",
+        "en": "Nishi Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "鎌倉時代，元朝軍隊兩度進攻日本。為抵禦第二次入侵，鎌倉幕府沿著博多灣興建了長達數十公里的防衛建築。這座歷史遺跡稱為什麼？",
+        "q_en": "During the Kamakura period, Mongol forces invaded Japan twice. To defend against the second invasion, the Shogunate built long stone structures along Hakata Bay. What is this site called?",
+        "options": [
+          {
+            "zh": "元寇防壘",
+            "en": "Genko Borui"
+          },
+          {
+            "zh": "博多城牆",
+            "en": "Hakata Wall"
+          },
+          {
+            "zh": "筑前石垣",
+            "en": "Chikuzen Ishigaki"
+          },
+          {
+            "zh": "水城遺址",
+            "en": "Mizuki Ruins"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一座由石塊砌成的海岸防衛石壘遺跡。",
+        "hint_en": "This is a coastal defense stone wall built to block Mongol invaders."
+      },
+      "culture_card": {
+        "zh": "元寇防壘約長20公里，是1276年鎌倉幕府為防禦元軍再次登陸所建石牆，成功阻止了第二次元軍騎兵的攻勢，為日本國防史重要遺跡。",
+        "en": "Spanning 20km along Hakata Bay, Genko Borui was constructed in 1276 by the Shogunate and successfully repelled the second Mongol invasion force."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福岡城遺址",
+        "en": "Fukuoka Castle Ruins"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "戰國名將黑田長政興建福岡城時，將此地命名為「福岡」。請問「福岡」這個名字是源自於黑田家族祖先的哪一個故鄉地點？",
+        "q_en": "When warlord Kuroda Nagamasa built Fukuoka Castle, he named the area 'Fukuoka'. Where did the name 'Fukuoka' originate from in his family history?",
+        "options": [
+          {
+            "zh": "備前國福岡",
+            "en": "Bizen Province Fukuoka"
+          },
+          {
+            "zh": "尾張國福岡",
+            "en": "Owari Province Fukuoka"
+          },
+          {
+            "zh": "美濃國福岡",
+            "en": "Mino Province Fukuoka"
+          },
+          {
+            "zh": "薩摩國福岡",
+            "en": "Satsuma Province Fukuoka"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "位於現在的岡山縣境內，是黑田氏祖先發跡的舊地名。",
+        "hint_en": "Located in present-day Okayama Prefecture, where the Kuroda ancestral line originated."
+      },
+      "culture_card": {
+        "zh": "黑田長政建城前當地稱為「福崎」，後黑田長政將其改名為黑田氏發跡祖地「備前國福岡」（今岡山縣瀨戶內市），這便是福岡市名由來。",
+        "en": "Before building the castle, the area was named Fukusaki. Kuroda Nagamasa renamed it Fukuoka after Bizen Fukuoka (modern Okayama), his ancestral homeland."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鴻臚館遺址",
+        "en": "Korokan Ruins"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "飛鳥至平安時代，日本設有接待外國使節與遣唐使的迎賓館「鴻臚館」。請問日本目前唯一確認並挖掘出完整遺址的鴻臚館位於何處？",
+        "q_en": "From the Asuka to Heian periods, Japan operated state guesthouses called 'Korokan' for foreign envoys. Which location houses Japan's only excavated Korokan ruins?",
+        "options": [
+          {
+            "zh": "福岡（舞鶴公園內）",
+            "en": "Fukuoka (Maizuru Park)"
+          },
+          {
+            "zh": "京都（平安京遺址）",
+            "en": "Kyoto (Heian Palace)"
+          },
+          {
+            "zh": "奈良（平城宮跡）",
+            "en": "Nara (Heijo Palace)"
+          },
+          {
+            "zh": "大阪（難波宮跡）",
+            "en": "Osaka (Naniwa Palace)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該遺址位於福岡城跡（舞鶴公園）的平和台棒球場舊址下方。",
+        "hint_en": "Discovered underneath the former Heiwadai Baseball Stadium inside Maizuru Park."
+      },
+      "culture_card": {
+        "zh": "古代日本在平安京、難波與筑紫（福岡）設有三處鴻臚館，至今唯有福岡鴻臚館挖掘出遺跡與大量唐朝與新羅陶瓷器，證明福岡古至今都是外交要衝。",
+        "en": "Ancient Japan had three Korokan guesthouses; Fukuoka's is the only one physically excavated with rich diplomatic artifacts from Tang China and Silla."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東長寺",
+        "en": "Tochoji Temple"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "博多的「東長寺」是由唐朝求法歸國的弘法大師（空海）在密宗弘法中最先建立的寺院。寺內供奉著哪一座極具代表性的木造佛像？",
+        "q_en": "Tochoji Temple in Hakata was established by Kukai (Kobo Daishi) after returning from Tang China. What signature wooden statue is preserved inside this temple?",
+        "options": [
+          {
+            "zh": "福岡大佛",
+            "en": "Fukuoka Great Buddha"
+          },
+          {
+            "zh": "博多阿彌陀佛",
+            "en": "Hakata Amida Buddha"
+          },
+          {
+            "zh": "筑前藥師如來",
+            "en": "Chikuzen Yakushi"
+          },
+          {
+            "zh": "玄界灘觀音",
+            "en": "Genkainada Kannon"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是日本最大的木造坐像大佛，台座內部還有「地獄極樂巡禮」通道。",
+        "hint_en": "It is Japan's largest wooden seated Buddha statue, featuring a 'Hell and Heaven' passageway beneath."
+      },
+      "culture_card": {
+        "zh": "東長寺的「福岡大佛」高達10.8公尺，耗時近20年雕刻完成。佛像台座底下設有暗黑的「地獄極樂巡禮」通道，供信徒體驗摸索光明。",
+        "en": "Standing 10.8m tall, the Fukuoka Great Buddha at Tochoji took 20 years to carve, featuring an immersive pitch-black passage underneath depicting hell and heaven."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "博多座與傳統表演藝術",
+        "en": "Hakata-za and Traditional Performing Arts"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福岡傳統鄉土藝能「博多仁輪加」表演者會配戴極具特色半臉面具。請問這種面具最顯著的外貌特徵與演變出來的著名伴手禮包裝是什麼？",
+        "q_en": "Performers of Fukuoka's traditional art 'Hakata Niwaka' wear iconic half-face masks. What distinct facial expression is featured on these masks and famous local cookies?",
+        "options": [
+          {
+            "zh": "八字眉與垂眼",
+            "en": "Slanted brows and droopy eyes"
+          },
+          {
+            "zh": "憤怒的怒目圓睜",
+            "en": "Fierce glaring eyes"
+          },
+          {
+            "zh": "大笑張嘴",
+            "en": "Wide open laughing mouth"
+          },
+          {
+            "zh": "塗滿白粉的無表情",
+            "en": "Expressionless white makeup"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "面具帶著滑稽幽默的「八字眉」眼神，著名點心「東雲堂煎餅」即取以此形象。",
+        "hint_en": "The mask features humorous downward-sloping brows, famously used on 'Niwaka Senbei' cookies."
+      },
+      "culture_card": {
+        "zh": "「博多仁輪加」是即興幽默的喜劇表演，表演者配戴半臉的八字眉面具以隱匿身份並增添滑稽感，成為博多代表性的文化符號。",
+        "en": "Hakata Niwaka is an improvisational comedy art using a half-mask with humorous lowered eyebrows to preserve anonymity while delivering witty punchlines."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "博多內臟鍋",
+        "en": "Hakata Motsunabe"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福岡名物「內臟鍋（Motsunabe）」起源於二戰結束後的貧困時期。當時主要由哪一群勞工將牛羊內臟與韭菜放在鋁鍋中以醬油燉煮發展而來？",
+        "q_en": "Fukuoka's famous 'Motsunabe' originated during the post-WWII era. Which group of workers originally cooked offal with chives in aluminum pots to create this dish?",
+        "options": [
+          {
+            "zh": "炭礦工人與朝鮮半島移工",
+            "en": "Coal miners and Korean migrant workers"
+          },
+          {
+            "zh": "博多港碼頭搬運工",
+            "en": "Hakata Port dockworkers"
+          },
+          {
+            "zh": "魚市場拍賣員",
+            "en": "Fish market auctioneers"
+          },
+          {
+            "zh": "太宰府神社農民",
+            "en": "Dazaifu temple farmers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "福岡與筑豐地區曾擁有發達的煤礦業，勞工需要高熱量營養補充。",
+        "hint_en": "Fukuoka and the Chikuho region were major coal mining hubs where workers needed high-calorie meals."
+      },
+      "culture_card": {
+        "zh": "二戰後煤礦工人與韓裔移工利用便宜內臟搭配韭菜、醬油於鋁鍋烹煮，提供重體力勞動者高營養，後來演化為今日福岡最具代表性的美食。",
+        "en": "Post-WWII coal miners and Korean laborers cooked cheap offal with garlic chives in aluminum pots for stamina, birthing the beloved Hakata Motsunabe."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "博多與福岡的城市命名爭議",
+        "en": "Hakata vs Fukuoka Naming Controversy"
+      },
+      "area": {
+        "zh": "博多區與中央區",
+        "en": "Hakata and Chuo Wards"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1889年市制實行時，商人城鎮「博多」與武士城鎮「福岡」爭奪市名。最終投票結果平手，議長裁定市名為「福岡市」，但作為妥協，哪一個重大設施被命名為「博多」？",
+        "q_en": "In 1889, merchant town 'Hakata' and samurai town 'Fukuoka' competed for the new city's name. After a tie vote, 'Fukuoka' won; as a compromise, which major facility took the name 'Hakata'?",
+        "options": [
+          {
+            "zh": "主要鐵路車站",
+            "en": "Main Railway Station"
+          },
+          {
+            "zh": "主要國際機場",
+            "en": "Main International Airport"
+          },
+          {
+            "zh": "福岡市政府大樓",
+            "en": "Fukuoka City Hall"
+          },
+          {
+            "zh": "總守護神社",
+            "en": "Grand Tutelary Shrine"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "乘坐新幹線或JR列車抵達福岡時，停靠的終點站名字並非「福岡站」。",
+        "hint_en": "When taking the Shinkansen or JR train into the city, your arrival station is not named 'Fukuoka'."
+      },
+      "culture_card": {
+        "zh": "武士為主的福岡與商人為主的博多爭奪市名，最終投票13比13平手，議長裁定市名為「福岡市」，但將新建設的九州鐵路大站命名為「博多站」作為雙方妥協。",
+        "en": "To resolve a tied vote between samurai Fukuoka and merchant Hakata, the city took the name Fukuoka, while the main railway hub was named Hakata Station as a compromise."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "承天寺",
+        "en": "Joten-ji Temple"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "日本傳統麵食烏龍麵與蕎麥麵的製粉技術，傳聞是由宋朝歸國的聖一國師帶回博多。這座被視為「日本麵食發源地」並立有紀念碑的古剎是哪裡？",
+        "q_en": "Milling technology for Japanese udon and soba noodles was brought to Hakata by monk Shoichi Kokushi from Song China. Which ancient temple is honored as the birthplace of these noodles?",
+        "options": [
+          {
+            "zh": "承天寺",
+            "en": "Joten-ji Temple"
+          },
+          {
+            "zh": "東長寺",
+            "en": "Tocho-ji Temple"
+          },
+          {
+            "zh": "櫛田神社",
+            "en": "Kushida Shrine"
+          },
+          {
+            "zh": "住吉神社",
+            "en": "Sumiyoshi Shrine"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座寺廟位於博多站附近，境內立有「饂飩蕎麥發祥之地」石碑。",
+        "hint_en": "This temple near Hakata Station houses a stone monument marking the birthplace of udon and soba."
+      },
+      "culture_card": {
+        "zh": "承天寺建於 1242 年，開山祖師聖一國師自宋朝引進了麵粉水車磨坊技術，將烏龍麵、蕎麥麵及饅頭的製作法傳入日本，使博多成為日本麵食文化的發展樞紐。",
+        "en": "Founded in 1242, Joten-ji Temple's founder Shoichi Kokushi brought back flour milling technology from Song Dynasty China, introducing udon, soba, and manju making to Japan through Hakata."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "櫛田神社",
+        "en": "Kushida Shrine"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年七月舉辦的「博多祇園山笠」已有數百年歷史。這項壯觀的祭典最初起源於西元 1241 年，當時高僧聖一國師乘坐木台撒聖水，目的是為了祈求什麼？",
+        "q_en": "Held every July, the historic Hakata Gion Yamakasa festival originated in 1241 when monk Shoichi Kokushi was carried on a wooden platform to sprinkle holy water. What was its original purpose?",
+        "options": [
+          {
+            "zh": "驅除疫病與祈求平安",
+            "en": "Eradicate plague and pray for health"
+          },
+          {
+            "zh": "祈求航海安全與貿易",
+            "en": "Ensure safe maritime navigation"
+          },
+          {
+            "zh": "慶祝豐收與戰勝敵軍",
+            "en": "Celebrate harvest and victory"
+          },
+          {
+            "zh": "鎮壓火山噴發與地震",
+            "en": "Suppress volcanic eruptions"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時博多流行急性傳染病，灑聖水是為了清淨街區與禳災。",
+        "hint_en": "A severe epidemic was spreading in Hakata at the time, and holy water was sprinkled for purification."
+      },
+      "culture_card": {
+        "zh": "博多祇園山笠是櫛田神社的奉納神事，起源於聖一國師乘坐施餓鬼棚灑甘露水以祈求疫病退散。祭典最後一天清晨的「追山笠」更是熱血沸騰的博多夏日名物。",
+        "en": "The Hakata Gion Yamakasa festival originated as a ritual to ward off a plague. The climactic 'Oiyama' race on the final morning showcases heavy decorated floats carried at high speed through the streets."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "太宰府天滿宮",
+        "en": "Dazaifu Tenmangu"
+      },
+      "area": {
+        "zh": "太宰府市",
+        "en": "Dazaifu City"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "太宰府天滿宮供奉學問之神菅原道真。傳說他被貶官至博多時，因思念京城的梅花而作詩，隨後該梅花竟然一夜之間飛到了博多，這株傳奇梅花被稱作什麼？",
+        "q_en": "Dazaifu Tenmangu enshrines Sugawara no Michizane. Legend says when he was exiled, his beloved plum tree in Kyoto miraculously flew overnight to join him in Hakata. What is this legendary tree called?",
+        "options": [
+          {
+            "zh": "飛梅",
+            "en": "Tobiume (Flying Plum)"
+          },
+          {
+            "zh": "靈梅",
+            "en": "Reibai (Spiritual Plum)"
+          },
+          {
+            "zh": "神木梅",
+            "en": "Shinboku-bai (Sacred Plum)"
+          },
+          {
+            "zh": "夜飛梅",
+            "en": "Yatobi-bai (Night Flying Plum)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這株梅花位於天滿宮本殿右前方，每年總是比其他梅花早一步開花。",
+        "hint_en": "Located to the right of the main hall, this famous tree blooms earlier than all other plum trees each year."
+      },
+      "culture_card": {
+        "zh": "「飛梅」傳說是因菅原道真在京都寫下思念梅花的和歌，梅花深受感動而跨越千里飛至太宰府。現今本殿旁的「飛梅」被視為神木，也是太宰府天滿宮境內最早開花的梅樹。",
+        "en": "Legend has it that the 'Tobiume' (Flying Plum) flew from Kyoto to Dazaifu out of longing for its master, Sugawara no Michizane. Today, the sacred tree stands beside the main hall and is the first to bloom each spring."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "博多拉麵",
+        "en": "Hakata Ramen"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "現今聞名全球的濃稠白湯「博多豚骨拉麵」，其經典的乳白色濃湯最初竟然是一場意外！廚師在熬煮豬骨湯頭時發生了什麼事，才意外發明了白湯？",
+        "q_en": "Rich, milky-white tonkotsu broth from Hakata is famous worldwide, but its creation was actually an accident. What mistake did the chef make while boiling the pork bones to yield this signature soup?",
+        "options": [
+          {
+            "zh": "火勢過大導致長時間劇烈沸騰",
+            "en": "Overheated the broth causing intense boiling"
+          },
+          {
+            "zh": "忘記加蓋導致湯汁完全蒸乾",
+            "en": "Forgot the lid and evaporated the soup"
+          },
+          {
+            "zh": "錯加入大量牛奶與牛油調味",
+            "en": "Accidentally added milk and butter"
+          },
+          {
+            "zh": "誤將生豬骨與茶葉一起長時間燉煮",
+            "en": "Mistakenly stewed pork bones with tea"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "大火將水與豬骨油脂充分乳化，才讓清湯變成了乳白濃湯。",
+        "hint_en": "High heat caused the water and pork fat to emulsify intensely, turning a clear soup milky white."
+      },
+      "culture_card": {
+        "zh": "豚骨白湯源自久留米與博多的攤販意外。1947 年屋台「三九」創業者因外出過久，大火讓原本應保持清澈的豬骨湯持續劇烈沸騰，水與油脂乳化成乳白色，意外造就了極致濃醇的豚骨白湯。",
+        "en": "Tonkotsu white broth was born by accident in 1947 at a food stall when the chef left the pot unattended. High heat emulsified the pork bone fat and water into a rich, creamy white soup instead of a clear broth."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福岡城跡",
+        "en": "Fukuoka Castle Ruins"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "關原之戰後，黑田長政因戰功被封於筑前國並興建新城。他將這座城池與周邊地區命名為「福岡」，這個地名是為了紀念黑田家族的哪裡？",
+        "q_en": "After the Battle of Sekigahara, Kuroda Nagamasa built a new castle and named the area 'Fukuoka'. Where did this name come from to honor the Kuroda family's ancestral heritage?",
+        "options": [
+          {
+            "zh": "備前國的故鄉舊地名",
+            "en": "Ancestral hometown in Bizen Province"
+          },
+          {
+            "zh": "豐臣秀吉賜予的封號",
+            "en": "Title bestowed by Toyotomi Hideyoshi"
+          },
+          {
+            "zh": "京都御所的守衛門名",
+            "en": "Name of a Kyoto Imperial Guard gate"
+          },
+          {
+            "zh": "宋朝貿易商人的故鄉",
+            "en": "Hometown of Song Dynasty merchants"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "黑田氏的祖先發跡於今岡山縣一帶的「福岡莊」。",
+        "hint_en": "The Kuroda clan originated from Fukuoka Manor located in modern-day Okayama Prefecture."
+      },
+      "culture_card": {
+        "zh": "黑田官兵衛與黑田長政父子入主筑前國後，於福崎之地築城，並將該地改名為「福岡」，以此紀念其祖先發跡地「備前國福岡莊」（今岡山縣瀨戶內市），「福岡」之名由此誕生。",
+        "en": "Kuroda Nagamasa built his castle in Fukuzaki and renamed the domain 'Fukuoka' after his family's ancestral roots in Bizen Province (modern Okayama Prefecture), giving birth to the city's modern name."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "明太子發源地",
+        "en": "Birthplace of Karashi Mentaiko"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福岡名產「辛子明太子」是將鱈魚卵以辣椒醃漬的美味。這項名產的創始人川原俊夫，是在二戰後將哪一個國家的傳統醃漬鱈魚卵飲食引進並改良的？",
+        "q_en": "Hakata's spicy mentaiko (seasoned pollack roe) was created by Toshio Kawahara after WWII. Which country's traditional pickled fish roe dish inspired him to adapt it for Japanese tastes?",
+        "options": [
+          {
+            "zh": "韓國",
+            "en": "Korea"
+          },
+          {
+            "zh": "中國",
+            "en": "China"
+          },
+          {
+            "zh": "俄羅斯",
+            "en": "Russia"
+          },
+          {
+            "zh": "葡萄牙",
+            "en": "Portugal"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "川原俊夫童年曾生活於朝鮮半島，在那裡接觸到以辣椒醬醃漬的「明太」魚卵。",
+        "hint_en": "The founder spent his childhood on the Korean peninsula where he ate 'Myeongran-jeot'."
+      },
+      "culture_card": {
+        "zh": "「ふくや (Fukuya)」創辦人川原俊夫在二戰後重返博多，懷念幼時在釜山吃到的明太魚卵醃漬物（Myeongran-jeot），經過不斷試驗與調整辣度，於 1949 年研發出適合日本人口味的辛子明太子。",
+        "en": "Fukuya founder Toshio Kawahara spent his youth in Busan. After WWII, he adapted the Korean pickled pollack roe (myeongran-jeot) into 'Karashi Mentaiko', tailored specifically to Japanese culinary preferences."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東長寺",
+        "en": "Tocho-ji Temple"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東長寺由弘法大師空海於西元 806 年創建，是密宗真言宗傳入日本後最古老的寺院。寺內供奉的「福岡大佛」擁有日本最大的哪種材質木造坐佛像？",
+        "q_en": "Founded in 806 by Kobo Daishi (Kukai), Tocho-ji is the oldest Shingon temple in Japan. The famous 'Fukuoka Daibutsu' housed inside holds what record among wooden seated Buddhas in Japan?",
+        "options": [
+          {
+            "zh": "日本最大的木造檜木坐佛",
+            "en": "Japan's largest wooden seated Buddha"
+          },
+          {
+            "zh": "日本唯一的楠木金箔坐佛",
+            "en": "Japan's only camphor gold-leaf Buddha"
+          },
+          {
+            "zh": "日本最古老的黑檀木坐佛",
+            "en": "Japan's oldest ebony seated Buddha"
+          },
+          {
+            "zh": "日本最高的樟木塗漆坐佛",
+            "en": "Japan's tallest lacquered cypress Buddha"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這尊佛像高 10.8 公尺，耗時 4 年雕刻而成，全由單一品質極佳的木材雕鑿。",
+        "hint_en": "Standing 10.8 meters tall, this massive Buddha took four years to carve out of solid wood."
+      },
+      "culture_card": {
+        "zh": "東長寺的福岡大佛高 10.8 公尺、重 30 噸，是日本最大的木造坐佛。佛像台座內部設有「地獄極樂巡禮」通道，遊客可在全黑的廊道中摸索象徵通往極樂世界的佛環。",
+        "en": "The Fukuoka Daibutsu at Tocho-ji Temple stands 10.8 meters tall and weighs 30 tons, making it the largest wooden seated Buddha in Japan. Its pedestal houses a pitch-black passage representing the journey through hell to heaven."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "博多織",
+        "en": "Hakata Ori Silk"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福岡代表性的傳統工藝「博多織」厚實挺拔，常被用於製作武士的刀帶與腰帶。這種獨特的織造技術是鎌倉時代博多商人滿田彌三郎從哪裡引進的？",
+        "q_en": "Hakata Ori is a thick, durable silk fabric traditionally used for samurai obi sashes. From where did Hakata merchant Mitsuda Yasaburo import this weaving technique during the Kamakura period?",
+        "options": [
+          {
+            "zh": "中國宋朝",
+            "en": "Song Dynasty China"
+          },
+          {
+            "zh": "朝鮮半島",
+            "en": "Korean Peninsula"
+          },
+          {
+            "zh": "琉球王國",
+            "en": "Ryukyu Kingdom"
+          },
+          {
+            "zh": "荷蘭東印度公司",
+            "en": "Dutch East India Company"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他與聖一國師同赴渡海學習，帶回了多項先進的織造與工藝技術。",
+        "hint_en": "He traveled across the sea together with monk Shoichi Kokushi to study advanced crafts."
+      },
+      "culture_card": {
+        "zh": "西元 1241 年，博多商人滿田彌三郎隨聖一國師前往宋朝學習，學成歸國後將織錦技術結合在地特色，研發出使用粗緯線緊密敲打的「博多織」，其緊實度深受黑田藩主與武士階層青睞。",
+        "en": "In 1241, merchant Mitsuda Yasaburo traveled to Song China with monk Shoichi Kokushi. He returned with advanced textile techniques, creating 'Hakata Ori', a tightly woven silk favored by samurai for obi sashes."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "博多與福岡地名之爭",
+        "en": "Hakata vs Fukuoka City Name Controversy"
+      },
+      "area": {
+        "zh": "博多區 / 中央區",
+        "en": "Hakata / Chuo Wards"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明治時代設立新市名時，商人為主的「博多」與武士為主的「福岡」爭執不休。最終投票選出市名為「福岡市」，但為了平衡博多人的情緒，作出了什麼妥協？",
+        "q_en": "In the Meiji era, merchants in 'Hakata' and samurai in 'Fukuoka' clashed over the city's name. 'Fukuoka' won by vote, but what compromise was made to appease the people of Hakata?",
+        "options": [
+          {
+            "zh": "將中央鐵路車站命名為博多車站",
+            "en": "Named the main central train station Hakata Station"
+          },
+          {
+            "zh": "將國際機場命名為博多機場",
+            "en": "Named the international airport Hakata Airport"
+          },
+          {
+            "zh": "將港口命名為福岡博多新港",
+            "en": "Named the harbor Fukuoka-Hakata Port"
+          },
+          {
+            "zh": "將市政廳設立在博多區中心",
+            "en": "Located the city hall in the center of Hakata"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "搭乘新幹線前往福岡時，停靠的車站名稱至今仍保留了商業古都的名字。",
+        "hint_en": "When arriving via the Shinkansen, the terminal station bears the historical merchant city's name."
+      },
+      "culture_card": {
+        "zh": "1889 年實施市制時，福岡與博多雙方為市名僵持不下，最後以一票之差決定市名為「福岡市」。為了補償，九州鐵路公司將新通車的玄關車站命名為「博多車站」，形成了「都市叫福岡、車站叫博多」的獨特現象。",
+        "en": "In 1889, 'Fukuoka' won the vote for city naming by just one vote against 'Hakata'. As a compromise, the major rail gateway was named 'Hakata Station', creating the iconic dual-identity distinction used today."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "博多屋台",
+        "en": "Hakata Yatai Stalls"
+      },
+      "area": {
+        "zh": "博多區 / 天神",
+        "en": "Hakata / Tenjin"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "博多屋台是福岡獨特的夜間飲食文化。為了維護環境與衛生活動，屋台在營業規範上有極為嚴格的在地冷知識規定，下列何者為屋台的法定營業規則？",
+        "q_en": "Hakata Yatai (street food stalls) are an iconic night culture. Due to strict municipal sanitation and space regulations, which of the following is a legal operational rule for Yatai?",
+        "options": [
+          {
+            "zh": "每日營業結束後必須將攤位徹底拆卸拖離現場",
+            "en": "Must completely dismantle and haul away the stall daily"
+          },
+          {
+            "zh": "攤位可永久固定於人行道上無需每日搬移",
+            "en": "Stalls can be permanently fixed on sidewalk"
+          },
+          {
+            "zh": "只限販售預先包裝好的冷食不可使用明火",
+            "en": "Only pre-packaged cold food can be sold without open fire"
+          },
+          {
+            "zh": "顧客用餐時間強制限制在二十分鐘以內",
+            "en": "Customers are legally limited to 20 minutes dining time"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "屋台營業結束後，公共人行道必須還原成白天完全空曠的狀態。",
+        "hint_en": "After business hours, the public sidewalk must be fully restored to an empty state for daytime transit."
+      },
+      "culture_card": {
+        "zh": "博多屋台受福岡市嚴格規章管轄，每日傍晚推至人行道組裝營業，深夜收攤後必須將車體連同桌椅徹底拆卸並拖離現場，恢復公共人行步道淨空，展現極高的市容整理紀律。",
+        "en": "Hakata Yatai operate under strict city laws: vendors assemble their mobile stalls every evening and are legally required to completely dismantle and tow away everything after closing, leaving the sidewalk completely clear."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "櫛田神社",
+        "en": "Kushida Shrine"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年七月舉辦的博多祇園山笠祭期間，當地參與祭典的男丁會嚴格遵守一項飲食禁忌。請問他們在祭典期間絕對不能吃哪一種蔬菜？",
+        "q_en": "During the Hakata Gion Yamakasa festival in July, male participants strictly observe a local food taboo. Which vegetable are they forbidden to eat?",
+        "options": [
+          {
+            "zh": "小黃瓜",
+            "en": "Cucumber"
+          },
+          {
+            "zh": "白蘿蔔",
+            "en": "Daikon radish"
+          },
+          {
+            "zh": "茄子",
+            "en": "Eggplant"
+          },
+          {
+            "zh": "番茄",
+            "en": "Tomato"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "因為這種蔬菜切開後的斷面圖案與櫛田神社的神紋非常相似。",
+        "hint_en": "The cross-section pattern of this vegetable closely resembles the shrine crest of Kushida Shrine."
+      },
+      "culture_card": {
+        "zh": "小黃瓜切開後的切面圖案與櫛田神社主神祇園神的神紋（木瓜花紋）極為相似。為了表示對神明的敬意與避諱，參與山笠祭的抬轎人員在祭典期間絕不食用小黃瓜。",
+        "en": "The cross-section of a cucumber strongly resembles the mokko emblem of Kushida Shrine's deity. Out of respect, participants of the Yamakasa festival refrain from eating cucumber during the event."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "太宰府天滿宮",
+        "en": "Dazaifu Tenmangu"
+      },
+      "area": {
+        "zh": "太宰府市",
+        "en": "Dazaifu City"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "太宰府天滿宮供奉學問之神菅原道真。本殿前有一株著名的神木「飛梅」，傳說這株梅花是因為太過思念被迫從京都流放至九州的道真而做了什麼事？",
+        "q_en": "Dazaifu Tenmangu enshrines Sugawara no Michizane, the god of learning. Legend says the sacred 'Tobiume' plum tree did what out of longing for Michizane after his exile from Kyoto?",
+        "options": [
+          {
+            "zh": "一夜之間連夜飛翔至太宰府",
+            "en": "Flew overnight to Dazaifu"
+          },
+          {
+            "zh": "在冬天盛開出金色的花朵",
+            "en": "Bloomed golden flowers in winter"
+          },
+          {
+            "zh": "化身為白鶴指引道真的路",
+            "en": "Transformed into a crane to guide him"
+          },
+          {
+            "zh": "結出能治癒百病的神奇果實",
+            "en": "Bore magical fruits that heal illnesses"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳說這株梅花因思念主人，從京都連夜跨越千里飛到了九州太宰府落腳。",
+        "hint_en": "Legend says the plum tree missed its master so much that it flew overnight across Japan to land in Dazaifu."
+      },
+      "culture_card": {
+        "zh": "菅原道真被流放時寫下感懷梅花的和歌。傳說京都宅邸前的梅花因思念道真，竟在一夜之間「飛」越千里來到太宰府落腳，這株神木即為太宰府天滿宮著名的「飛梅」。",
+        "en": "When Sugawara no Michizane was exiled, he wrote a poem expressing his deep affection for his plum tree. Legend says the tree missed him so much that it flew overnight from Kyoto to Dazaifu to join him."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "博多拉麵街",
+        "en": "Hakata Ramen Street"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "如今聞名全球的九州濃醇「白湯豚骨拉麵」，其最初湯頭呈現乳白色濃稠狀的原因，其實源自於哪一次意外的烹飪失誤？",
+        "q_en": "Kyushu's famous rich, milky white tonkotsu ramen broth originated from which accidental cooking mistake?",
+        "options": [
+          {
+            "zh": "忘記關火導致豬骨長時間大火猛煮",
+            "en": "Forgetting to turn down the heat, boiling bones on high flame"
+          },
+          {
+            "zh": "誤將豆漿倒入熬煮多時的湯頭中",
+            "en": "Accidentally pouring soy milk into the soup broth"
+          },
+          {
+            "zh": "不小心添加了過量的白芝麻醬",
+            "en": "Accidentally adding too much white sesame paste"
+          },
+          {
+            "zh": "將麵粉當作鹽巴撒入湯鍋之中",
+            "en": "Mistaking flour for salt and adding it to the pot"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "屋台老闆外出辦事時，火候沒有控制好，大火把原本清澈的湯頭熬成了濃稠白湯。",
+        "hint_en": "A stall owner left the broth unmonitored over high heat, turning what should have been a clear soup into a milky white one."
+      },
+      "culture_card": {
+        "zh": "1947年久留米拉麵攤「三九」老闆外出時，母親不小心用強火長時間猛煮豬骨，使湯汁完全乳化變成濃稠白湯。試喝後發現味道異常濃郁美味，從此奠定九州豚骨白湯拉麵的基石。",
+        "en": "In 1947, the owner of food stall 'Sankyu' left his mother to tend the soup. She accidentally kept it at a high boil, emulsifying the pork bones into a milky white soup that tasted unexpectedly rich and delicious."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福岡城跡",
+        "en": "Fukuoka Castle Ruins"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "戰國名將黑田長政在興建福岡城時，將這座城市從舊名「莵原」改名為「福岡」。請問「福岡」這個地名是源自於何處？",
+        "q_en": "When Sengoku warlord Kuroda Nagamasa built Fukuoka Castle, he changed the area's name to 'Fukuoka'. Where did the name 'Fukuoka' originate from?",
+        "options": [
+          {
+            "zh": "黑田家族的祖籍發源地備前國福岡",
+            "en": "Bizen Fukuoka, the ancestral home of the Kuroda clan"
+          },
+          {
+            "zh": "祈求城池多福多壽的吉利祝詞",
+            "en": "An auspicious phrase wishing for wealth and luck"
+          },
+          {
+            "zh": "因建城於丘陵綠意盎然的草圃之上",
+            "en": "Built on a lush green grassy hill"
+          },
+          {
+            "zh": "豐臣秀吉賜予黑田家的封號名號",
+            "en": "A title bestowed by Toyotomi Hideyoshi"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "黑田家族祖先發跡於岡山縣（古稱備前國）的一個同名地名。",
+        "hint_en": "The Kuroda clan ancestors originated from a location of the same name in modern-day Okayama Prefecture."
+      },
+      "culture_card": {
+        "zh": "1600年關原之戰後黑田長政被封至筑前國。他在建造新城時，為了紀念黑田家族發跡的地方——備前國邑久郡福岡（今岡山縣瀨戶內市），便將新城與周邊地區命名為「福岡」。",
+        "en": "After the Battle of Sekigahara in 1600, Kuroda Nagamasa was granted Chikuzen Province. He named his new castle 'Fukuoka' after his clan's ancestral root, Fukuoka in Bizen Province (now Setouchi City, Okayama)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福岡明太子發祥地",
+        "en": "Birthplace of Karashi Mentaiko"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福岡名產「辛子明太子」（辣明太子）是日本代表性美食。請問這道美食創始人川原俊夫是參考了哪裡的傳統飲食文化後改良研發出來的？",
+        "q_en": "Fukuoka's specialty 'Karashi Mentaiko' is an iconic Japanese delicacy. Founder Toshio Kadohara adapted it based on the traditional food culture of which region?",
+        "options": [
+          {
+            "zh": "朝鮮半島的明太魚卵泡菜",
+            "en": "Korean peninsula's salted pollack roe kimchi"
+          },
+          {
+            "zh": "中華料理的醃製魚子醬",
+            "en": "Chinese pickled caviar"
+          },
+          {
+            "zh": "俄羅斯的鹽醃鱈魚子",
+            "en": "Russian salted cod roe"
+          },
+          {
+            "zh": "葡萄牙的風乾魚卵塊",
+            "en": "Portuguese cured fish roe"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "創始人在二戰前生活於釜山，深受當地醃製明太魚（黃線狹鱈）魚卵料理的啟發。",
+        "hint_en": "The founder lived in Busan before WWII and was inspired by local seasoned pollack roe dishes."
+      },
+      "culture_card": {
+        "zh": "明太子品牌「ふくや」(Fukuya) 創辦人川原俊夫二戰前於釜山生活，品嚐過朝鮮傳統的「明太」（Myeongtae，黃線狹鱈）醃魚卵。戰後他在博多創立店舖，調和日本人的口味研發出辛子明太子。",
+        "en": "Toshio Kadohara, founder of Fukuya, lived in Busan before WWII where he encountered Korean 'myeongtae' (pollack) roe kimchi. After returning to Hakata post-war, he adjusted the spices to suit Japanese tastes, creating Karashi Mentaiko."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東長寺",
+        "en": "Tochoji Temple"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東長寺是弘法大師空海從唐朝返國後建立的第一座真言密教寺院。寺內供奉著日本最大的木造坐像「福岡大佛」，大佛座台下方設有什麼特殊的體驗設施？",
+        "q_en": "Tochoji Temple was the first Shingon temple built by Kukai after returning from Tang China. Beneath its massive wooden seated Buddha statue, what special experience facility is located?",
+        "options": [
+          {
+            "zh": "地獄極樂巡禮黑暗通道",
+            "en": "Hell and Paradise Pilgrimage dark corridor"
+          },
+          {
+            "zh": "長達百米的抄寫經文長廊",
+            "en": "A 100-meter sutra copying hallway"
+          },
+          {
+            "zh": "珍藏唐朝佛經的地下藏經閣",
+            "en": "Underground repository for Tang Dynasty sutras"
+          },
+          {
+            "zh": "歷代黑田藩主的地下陵寢",
+            "en": "Underground mausoleum of Kuroda lords"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "參拜者需穿過漆黑一片的狹窄通道，摸索牆上的佛環以體驗從地獄走向極樂世界的過程。",
+        "hint_en": "Visitors walk through a pitch-black corridor, touching wall rings to symbolize passing from hell into paradise."
+      },
+      "culture_card": {
+        "zh": "東長寺大佛座台下方設有「地獄極樂巡禮」。遊客需在全黑通道中摸索前行，途中可觀賞地獄繪圖，並於漆黑中觸摸「佛之環」，象徵走過地獄光明重生進入極樂世界。",
+        "en": "Beneath the Great Buddha at Tochoji is the 'Hell and Paradise Tour'. Visitors walk through a pitch-black passage depicting hell scrolls, touching a ring on the wall in darkness to gain passage to paradise."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鴻臚館跡",
+        "en": "Korokan Ruins"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於福岡城跡內遺址的「鴻臚館」，在飛鳥時代至平安時代承擔著極為重要的國家功能。請問這座建築在當時的主要用途為何？",
+        "q_en": "Located within the Fukuoka Castle ruins, 'Korokan' served a vital national function from the Asuka to Heian periods. What was its primary use at that time?",
+        "options": [
+          {
+            "zh": "接待外國使節與遣唐使的迎賓館",
+            "en": "State guesthouse for foreign envoys and Japanese diplomats"
+          },
+          {
+            "zh": "儲備九州全境軍糧防禦的大型糧倉",
+            "en": "Granary for storing military rations across Kyushu"
+          },
+          {
+            "zh": "訓練水軍與船隻建造的皇家造船廠",
+            "en": "Royal shipyard for navy training and shipbuilding"
+          },
+          {
+            "zh": "流放朝廷重臣與皇室成員的監獄",
+            "en": "Prison for exiled court officials and royals"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這裡是古代日本對外交流的國際門戶，曾接待過新羅使節與唐朝商人。",
+        "hint_en": "This was ancient Japan's international gateway, accommodating Silla envoys and Tang merchants."
+      },
+      "culture_card": {
+        "zh": "鴻臚館是古代日本設於平安京、難波與筑紫（博多）的外交設施。博多的鴻臚館是唯一確認遺跡位置者，曾用於接待遣唐使、新羅使節及外國貿易商人，是古代門戶象徵。",
+        "en": "Korokan was an ancient state guesthouse for diplomacy and foreign trade during the Asuka-Heian periods. The site in Hakata is the only one with identified archaeological remains, used to host foreign envoys and merchants."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "博多水炊き發祥地",
+        "en": "Birthplace of Hakata Mizutaki"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福岡名物「水炊き」（雞肉水鍋）湯頭清甜濃郁。這道傳統料理的誕生，是創始人林平六在十九世紀末融合了哪兩種異國料理技術所發明？",
+        "q_en": "Hakata Mizutaki (chicken hot pot) features a rich, savory broth. Its creation in the late 19th century by Heiroku Hayashi combined cooking techniques from which two foreign cuisines?",
+        "options": [
+          {
+            "zh": "西洋濃湯與中式燉雞煲",
+            "en": "Western consommé and Chinese chicken soup"
+          },
+          {
+            "zh": "法式紅酒燉肉與印尼咖哩",
+            "en": "French beef bourguignon and Indonesian curry"
+          },
+          {
+            "zh": "泰式酸辣湯與日式天婦羅",
+            "en": "Thai Tom Yum and Japanese Tempura"
+          },
+          {
+            "zh": "韓式蔘雞湯與印度烤雞",
+            "en": "Korean Samgyetang and Indian Tandoori"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "創始人在長崎學習了西洋料理，並赴香港學習了中國菜濃湯熬製技巧。",
+        "hint_en": "The founder learned Western cuisine in Nagasaki and studied Chinese soup broth techniques in Hong Kong."
+      },
+      "culture_card": {
+        "zh": "1897年林平六在長崎學習西洋料理濃湯技巧，又前往香港學習中式煲湯，回到博多後將兩者融合，使用帶骨九州本地雞肉熬煮，研發出清爽卻濃郁的「水炊き」。",
+        "en": "In 1897, Heiroku Hayashi combined Western consommé techniques learned in Nagasaki with Chinese soup-making methods learned in Hong Kong, creating Hakata's iconic Mizutaki chicken hot pot."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "博多與福岡雙子城歷史",
+        "en": "Twin City History of Hakata and Fukuoka"
+      },
+      "area": {
+        "zh": "博多區與中央區",
+        "en": "Hakata Ward & Chuo Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明治時代日本實行市制時，商人城「博多」與武士城「福岡」曾為市名產生激烈爭執。最終投票決定城市名為「福岡市」，但作為補償與妥協，給予了博多什麼榮譽？",
+        "q_en": "During the Meiji period, the merchant town 'Hakata' and samurai town 'Fukuoka' disputed over the city name. 'Fukuoka' won by vote. As a compromise, what honor was given to Hakata?",
+        "options": [
+          {
+            "zh": "主要新幹線車站命名為「博多站」",
+            "en": "Naming the central Shinkansen railway station 'Hakata Station'"
+          },
+          {
+            "zh": "把祭典山笠改名為福岡山笠",
+            "en": "Renaming Yamakasa festival to Fukuoka Yamakasa"
+          },
+          {
+            "zh": "把博多港改名為福岡中央港",
+            "en": "Renaming Hakata Port to Fukuoka Central Port"
+          },
+          {
+            "zh": "任命博多商會會長為第一任市長",
+            "en": "Appointing the Hakata Chamber president as the first mayor"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "搭乘新幹線或火車抵達福岡市時，落腳的核心鐵路樞紐車站名稱並非福岡站。",
+        "hint_en": "When arriving in Fukuoka City by Shinkansen or rain, the core hub station is not called Fukuoka Station."
+      },
+      "culture_card": {
+        "zh": "1889年實行市制時，武士為主的福岡與商人為主的博多爭奪市名，投票同票後由議長裁定為「福岡市」。隨後在1890年開設九州鐵道車站時，將主要火車站命名為「博多站」以平衡雙方情緒。",
+        "en": "In 1889, samurai-dominated Fukuoka and merchant-dominated Hakata tied in voting for the city name, with the tiebreaker deciding 'Fukuoka City'. To compensate Hakata, the main railway station opened in 1890 was named 'Hakata Station'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "住吉神社",
+        "en": "Sumiyoshi Shrine"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "博多的「住吉神社」被視為全日本三大住吉神社之一。這座古代面向博多灣的神社，主要守護著古代出海航行的哪一群人，並因此被尊為該領域的守護神？",
+        "q_en": "Hakata's Sumiyoshi Shrine is considered one of Japan's three major Sumiyoshi shrines. Facing Hakata Bay in ancient times, which group of people did it primarily protect?",
+        "options": [
+          {
+            "zh": "航海員與海上貿易商旅",
+            "en": "Seafarers and maritime traders"
+          },
+          {
+            "zh": "採礦金屬的山林礦工",
+            "en": "Mountain miners"
+          },
+          {
+            "zh": "種植稻米與蔬菜的農夫",
+            "en": "Rice and vegetable farmers"
+          },
+          {
+            "zh": "專門製作博多織的織女",
+            "en": "Hakata Ori weavers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "神社供奉住吉三神（底筒男神、中筒男神、表筒男神），是古代海路交通安全的神祇。",
+        "hint_en": "The shrine honors the three Sumiyoshi deities, responsible for safety in maritime navigation."
+      },
+      "culture_card": {
+        "zh": "博多住吉神社是全日本兩千多座住吉神社中最古老的一座，古時廟宇直接臨海。神社主祀航海安全與水之神，古代遣韓使、遣唐使出海前皆會來此祈求海路平順平安。",
+        "en": "Hakata Sumiyoshi Shrine is recognized as the oldest among Japan's 2,000+ Sumiyoshi shrines. Located right by the bay in ancient times, sailors and diplomatic envoys prayed here for safe voyages before departing to Korea and China."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "櫛田神社",
+        "en": "Kushida Shrine"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在福岡著名的「博多祇園山笠」祭典期間，參與祭典的男丁會有嚴格的飲食禁忌。請問他們在此期間不能吃哪種蔬菜？",
+        "q_en": "During Fukuoka's famous Hakata Gion Yamakasa festival, male participants follow a strict dietary taboo. Which vegetable are they forbidden to eat?",
+        "options": [
+          {
+            "zh": "小黃瓜",
+            "en": "Cucumber"
+          },
+          {
+            "zh": "茄子",
+            "en": "Eggplant"
+          },
+          {
+            "zh": "白蘿蔔",
+            "en": "Daikon Radish"
+          },
+          {
+            "zh": "南瓜",
+            "en": "Pumpkin"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種蔬菜切開後的橫切面紋路，與櫛田神社的神紋「祇園守」非常相似。",
+        "hint_en": "The cross-section of this vegetable closely resembles the Gion Mamori crest of Kushida Shrine."
+      },
+      "culture_card": {
+        "zh": "博多祇園山笠祭典期間，男丁禁吃小黃瓜是因為其切面酷似主祭神祇園神的紋章，出於對神明的敬畏與尊重，若吃下肚會被視為「咬碎神紋」的不敬行為。",
+        "en": "During the Yamakasa festival, eating cucumbers is taboo because their cross-section resembles the sacred crest of Gion Shrine. Consuming it is symbolically seen as biting into the divine emblem."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "長濱拉麵街",
+        "en": "Nagahama Ramen Street"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福岡博多拉麵以極細的麵條與濃郁豚骨湯頭聞名。當初店家將麵條製作得極細，主要是為了滿足哪群顧客的需求？",
+        "q_en": "Hakata ramen is famous for its ultra-thin noodles. Why were these noodles originally made so thin by street stall vendors?",
+        "options": [
+          {
+            "zh": "魚市場工人",
+            "en": "Fish market workers"
+          },
+          {
+            "zh": "礦坑採礦工",
+            "en": "Coal miners"
+          },
+          {
+            "zh": "武士家族",
+            "en": "Samurai families"
+          },
+          {
+            "zh": "外國商人",
+            "en": "Foreign traders"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "長濱地區過去有著繁忙的中央批發市場，勞工們工作節奏極快。",
+        "hint_en": "The Nagahama area housed a busy wholesale market where workers had very little break time."
+      },
+      "culture_card": {
+        "zh": "極細麵條煮麵時間極短（僅需數十秒），能讓忙碌的魚市場工人迅速用餐；也因為細麵容易泡軟，衍生出「加麵（替玉）」與選擇麵條硬度的特有拉麵文化。",
+        "en": "Ultra-thin noodles cook in seconds, allowing busy fish market workers to eat quickly. Because thin noodles soften fast, the extra noodle refill ('Kaedama') custom was born."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "太宰府天滿宮",
+        "en": "Dazaifu Tenmangu"
+      },
+      "area": {
+        "zh": "太宰府市",
+        "en": "Dazaifu City"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "太宰府天滿宮供奉學問之神菅原道真。本殿前有一株傳說從京都飛來的神木「飛梅」，請問這株梅花開花時屬於什麼顏色？",
+        "q_en": "Dazaifu Tenmangu worships Sugawara no Michizane. The legendary tree 'Tobiume' reportedly flew from Kyoto. What color are its blossoms?",
+        "options": [
+          {
+            "zh": "白色",
+            "en": "White"
+          },
+          {
+            "zh": "粉紅色",
+            "en": "Pink"
+          },
+          {
+            "zh": "深紅色",
+            "en": "Deep Red"
+          },
+          {
+            "zh": "黃色",
+            "en": "Yellow"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "它是天滿宮內最早開花的品種，花瓣潔白無瑕。",
+        "hint_en": "It is the earliest blooming variety at the shrine, featuring pure spotless petals."
+      },
+      "culture_card": {
+        "zh": "傳說菅原道真被流放至太宰府時，他在京都宅邸所愛的梅花因思念主人，一夜之間「飛」到了太宰府。這株「飛梅」為白梅，每年總是率先綻放。",
+        "en": "Legend says when Sugawara no Michizane was exiled, his beloved plum tree in Kyoto flew to Dazaifu overnight out of longing. This white plum tree blooms first every year."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福岡城跡",
+        "en": "Fukuoka Castle Ruins"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "戰國名將黑田長政興建福岡城時，將此地命名為「福岡」。請問這個地名起源於黑田家族祖先的哪裡？",
+        "q_en": "When warlord Kuroda Nagamasa built Fukuoka Castle, he named the area 'Fukuoka'. Where did this name originate?",
+        "options": [
+          {
+            "zh": "備前國的故鄉舊名",
+            "en": "Ancestral home in Bizen"
+          },
+          {
+            "zh": "德川家康的賜名",
+            "en": "Name gifted by Ieyasu"
+          },
+          {
+            "zh": "豐臣秀吉的封地",
+            "en": "Hideyoshi's domain"
+          },
+          {
+            "zh": "京都的古老寺廟",
+            "en": "Ancient temple in Kyoto"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "黑田氏的祖籍地位於今天的岡山縣長船町一帶。",
+        "hint_en": "The Kuroda clan derived their roots from Osafune in modern-day Okayama Prefecture."
+      },
+      "culture_card": {
+        "zh": "黑田長政在關原之戰立功後封領筑前國，築城時為了不忘本，特別以黑田家發跡的備前國福岡庄（今岡山縣瀨戶內市）命名新城為「福岡城」。",
+        "en": "Granted Chikuzen Province after the Battle of Sekigahara, Kuroda Nagamasa named his new castle 'Fukuoka' after Fukuoka Manor in Bizen (Okayama), his clan's ancestral origin."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中洲",
+        "en": "Nakasu"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "歷史上那珂川劃分了兩大區域：東側是商人聚集的博多，西側則是武士居住的福岡。1889年合併設市時發生了什麼事？",
+        "q_en": "Historically, Naka River split the area: merchant town Hakata east, samurai town Fukuoka west. What happened during the 1889 city merger?",
+        "options": [
+          {
+            "zh": "市名定為福岡但車站名為博多",
+            "en": "City named Fukuoka, station named Hakata"
+          },
+          {
+            "zh": "市名與車站名皆定為博多",
+            "en": "Both named Hakata"
+          },
+          {
+            "zh": "市名定為博多但車站名為福岡",
+            "en": "City named Hakata, station named Fukuoka"
+          },
+          {
+            "zh": "採用兩者合稱「福岡博多市」",
+            "en": "Combined as Fukuoka-Hakata City"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "雙方爭執不下進行投票，市名以一票之差勝出，但鐵路車站則給予了對手的名字作為補償。",
+        "hint_en": "A vote took place; the city name won by one vote, but the main train station took the opponent's name as a compromise."
+      },
+      "culture_card": {
+        "zh": "1889年建市時，商界與武士階層對市名意見分歧。最終表決以「福岡市」勝出；作為妥協，新設的九州鐵路主車站則命名為「博多站」，形成市名與樞紐車站名不同的奇觀。",
+        "en": "During the 1889 city incorporation vote, 'Fukuoka' won by one vote. As a compromise with the merchant class, the central railway gateway was named 'Hakata Station'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東長寺",
+        "en": "Tochoji Temple"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "博多古剎東長寺由弘法大師空海於806年創建，是真言宗在日本最古老的寺院。寺內供奉的「福岡大佛」有何工藝特色？",
+        "q_en": "Founded by Kukai in 806, Tochoji Temple is the oldest Shingon temple in Japan. What is unique about its famous Fukuoka Daibutsu?",
+        "options": [
+          {
+            "zh": "日本最大的木造坐佛",
+            "en": "Japan's largest wooden seated Buddha"
+          },
+          {
+            "zh": "日本最古老的青銅立佛",
+            "en": "Japan's oldest bronze standing Buddha"
+          },
+          {
+            "zh": "由單一巨石雕刻而成",
+            "en": "Carved from a single monolith"
+          },
+          {
+            "zh": "全佛身塗滿黃金箔片",
+            "en": "Covered entirely in solid gold leaf"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這尊佛像高10.8公尺，重達30公噸，耗時16年以樟木雕刻完成。",
+        "hint_en": "Standing 10.8 meters tall and weighing 30 tons, it took 16 years to carve from camphor wood."
+      },
+      "culture_card": {
+        "zh": "東長寺的福岡大佛是日本最大的木造座像大佛，台座內部還設計了「地獄極樂巡禮」通道，遊客可以在完全漆黑的走廊中體驗摸黑尋找「極樂指環」的宗教儀式。",
+        "en": "The Fukuoka Daibutsu at Tochoji is Japan's largest seated wooden Buddha. Inside its pedestal lies a dark corridor representing a journey from hell to paradise."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "承天寺",
+        "en": "Jotenji Temple"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於博多的承天寺立有「烏龍麵蕎麥麵發源地」石碑。請問這項麵食製粉技術是由哪位僧人從中國宋朝引進日本的？",
+        "q_en": "Jotenji Temple houses a monument marking the birthplace of Udon and Soba noodles. Which monk brought flour-milling technology from Song Dynasty China?",
+        "options": [
+          {
+            "zh": "聖一國師 (圓爾)",
+            "en": "Shoichi Kokushi (Enni)"
+          },
+          {
+            "zh": "弘法大師 (空海)",
+            "en": "Kobo Daishi (Kukai)"
+          },
+          {
+            "zh": "鑑真和尚",
+            "en": "Ganjin"
+          },
+          {
+            "zh": "榮西禪師",
+            "en": "Eisai"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他也是博多祇園山笠祭典的創始開山祖師。",
+        "hint_en": "He is also celebrated as the founder who started the Hakata Gion Yamakasa festival tradition."
+      },
+      "culture_card": {
+        "zh": "1241年，高僧圓爾（聖一國師）從宋朝留學歸國，帶回了水力製粉技術圖樣，將麵粉加工法普及於日本，因此承天寺被視為日本烏龍麵、蕎麥麵與饅頭的發源地。",
+        "en": "In 1241, monk Enni returned from Song Dynasty China bringing watermill milling technology, which spread flour production across Japan, making Jotenji the recognized birthplace of Japanese noodles."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "水炊鍋名店街",
+        "en": "Mizutaki Restaurant District"
+      },
+      "area": {
+        "zh": "博多區",
+        "en": "Hakata Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福岡名物「水炊鍋」（博多水炊き）是清甜的雞湯火鍋。這道料理創始人林平四郎是在哪裡學習西方與中國烹飪技術後研發出來的？",
+        "q_en": "Hakata Mizutaki is a famous chicken hot pot. In which city did its creator, Heishiro Hayashida, study Western and Chinese cooking before inventing it?",
+        "options": [
+          {
+            "zh": "長崎",
+            "en": "Nagasaki"
+          },
+          {
+            "zh": "橫濱",
+            "en": "Yokohama"
+          },
+          {
+            "zh": "神戶",
+            "en": "Kobe"
+          },
+          {
+            "zh": "鹿兒島",
+            "en": "Kagoshima"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該城市在江戶時代是日本唯一對外開放的國際貿易港口。",
+        "hint_en": "This city was Japan's sole open international trade port during the Edo period's isolation."
+      },
+      "culture_card": {
+        "zh": "1897年，林平四郎在長崎向英國人宿舍學習法式雞清湯（Consommé），並融合中式烹調，回到博多後創立了將帶骨雞肉直接與水共煮、搭配橙醋享用的「水炊鍋」。",
+        "en": "In 1897, Heishiro Hayashida learned French consommé in Nagasaki and combined it with Chinese techniques to create Hakata Mizutaki, boiling bone-in chicken served with ponzu."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "天神屋台街",
+        "en": "Tenjin Yatai Street"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福岡是全日本極少數完好保留「屋台」（路邊攤）文化的現代大都市。請問屋台文化大規模興起的歷史背景為何？",
+        "q_en": "Fukuoka is one of the few Japanese cities preserving 'Yatai' (food stalls). What historic era sparked the widespread rise of yatai culture?",
+        "options": [
+          {
+            "zh": "二次大戰後的復興時期",
+            "en": "Post-WWII reconstruction era"
+          },
+          {
+            "zh": "江戶時代的參勤交代",
+            "en": "Edo period Sankin-kotai"
+          },
+          {
+            "zh": "明治維新的文明開化",
+            "en": "Meiji Restoration"
+          },
+          {
+            "zh": "昭和中期的東京奧運",
+            "en": "Mid-Showa Tokyo Olympics"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "戰後黑市物資短缺，簡易的移動式攤位成為庶民填飽肚子的重要場所。",
+        "hint_en": "Shortages after WWII led to mobile food stalls flourishing in black markets to feed citizens."
+      },
+      "culture_card": {
+        "zh": "二戰後日本物資匱乏，簡易木架搭起的屋台在街頭迅速普及。雖然日本各城在1964年奧運前夕因衛生法規多數廢除屋台，福岡卻透過地方立法將其作為重要飲食文化傳承至今。",
+        "en": "Post-WWII food shortages gave rise to street stalls nationwide. While most cities banned them before the 1964 Olympics for sanitation, Fukuoka enacted specific regulations to preserve them."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "志賀島",
+        "en": "Shikanoshima Island"
+      },
+      "area": {
+        "zh": "東區",
+        "en": "Higashi Ward"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1784年農夫在福岡志賀島發現國寶「漢委奴國王印」金印。請問這枚印章是中國哪一位皇帝賜予古日本奴國國王的？",
+        "q_en": "In 1784, a gold seal stamped 'King of Na of Han' was found on Shikanoshima. Which Chinese emperor bestowed this seal in 57 AD?",
+        "options": [
+          {
+            "zh": "漢光武帝",
+            "en": "Emperor Guangwu of Han"
+          },
+          {
+            "zh": "漢武帝",
+            "en": "Emperor Wu of Han"
+          },
+          {
+            "zh": "漢高祖",
+            "en": "Emperor Gaozu of Han"
+          },
+          {
+            "zh": "漢獻帝",
+            "en": "Emperor Xian of Han"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位皇帝是東漢王朝的開國皇帝。",
+        "hint_en": "This emperor was the founder of the Eastern Han Dynasty."
+      },
+      "culture_card": {
+        "zh": "據《後漢書》記載，建武中元二年（西元57年），倭奴國朝貢，漢光武帝劉秀賜予金印。這枚金印在志賀島被耕作的農夫意外挖出，證實了中日早期外交互動史。",
+        "en": "According to the Book of the Later Han, Emperor Guangwu bestowed this gold seal upon the King of Na in 57 AD. Its 1784 discovery on Shikanoshima proved early Sino-Japanese diplomacy."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "櫛田神社",
+        "en": "Kushida Shrine"
+      },
+      "area": {
+        "zh": "福岡",
+        "en": "Fukuoka"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名的「博多祇園山笠」祭典起源於 13 世紀。當時高僧聖一國師為了鎮壓瘟疫，進行了哪項舉動而演變成今日的抬山笠巡遊？",
+        "q_en": "The famous Hakata Gion Yamakasa festival originated in the 13th century. What action did the high priest Shoichi Kokushi take to quell a plague, starting this tradition?",
+        "options": [
+          {
+            "zh": "乘坐祈福轎子灑聖水",
+            "en": "Splashing holy water from a prayer seat"
+          },
+          {
+            "zh": "在街上發放御守",
+            "en": "Distributing amulets in the streets"
+          },
+          {
+            "zh": "於城門前焚燒香草",
+            "en": "Burning herbs at the city gate"
+          },
+          {
+            "zh": "沿街敲擊大太鼓",
+            "en": "Beating large drums along the road"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "高僧乘坐由民眾抬著的祈禱台（施餓鬼棚），沿途灑潑祈福之水。",
+        "hint_en": "The high priest was carried on a prayer platform while splashing blessed water along the way."
+      },
+      "culture_card": {
+        "zh": "西元1241年博多爆發疫病，聖一國師乘坐木台讓街坊抬著繞行，沿途撒潑祈福聖水驅除病魔，這被視為「博多祇園山笠」抬山笠巡遊的由來。",
+        "en": "In 1241, during a severe epidemic in Hakata, Shoichi Kokushi was carried around town on a platform while sprinkling holy water to drive away illness, giving birth to the Yamakasa festival."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "太宰府天滿宮",
+        "en": "Dazaifu Tenmangu"
+      },
+      "area": {
+        "zh": "福岡",
+        "en": "Fukuoka"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "太宰府天滿宮供奉學問之神菅原道真，境內著名的「飛梅」傳說是因何緣由從京都一夜之間飛來到福岡？",
+        "q_en": "Dazaifu Tenmangu honors Sugawara no Michizane. Legend says the famous 'Tobiume' plum tree flew overnight from Kyoto to Fukuoka due to what reason?",
+        "options": [
+          {
+            "zh": "思念被貶謫的主人",
+            "en": "Yearning for its exiled master"
+          },
+          {
+            "zh": "躲避京都的戰亂火災",
+            "en": "Escaping war and fires in Kyoto"
+          },
+          {
+            "zh": "受到神明力量召喚",
+            "en": "Summoned by divine power"
+          },
+          {
+            "zh": "跟隨求學學子的祈願",
+            "en": "Following the prayers of students"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "菅原道真被貶至太宰府前曾向庭院梅花詠詩告別，展現植物對主人的依戀。",
+        "hint_en": "Before being exiled, Michizane composed a poem bidding farewell to his plum tree, showing its devotion."
+      },
+      "culture_card": {
+        "zh": "菅原道真被迫離開京都時寫下悲傷的和歌向梅花告別。傳說這株梅花因極度思念主人，竟在一夜之間跨越千里飛到了太宰府，被譽為「飛梅傳說」。",
+        "en": "When Michizane was exiled from Kyoto, he composed a tearful poem for his beloved plum tree. Legend says the tree missed him so much it flew across Japan overnight to join him in Dazaifu."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "元寇防壘",
+        "en": "Genko Borui (Mongol Defense Wall)"
+      },
+      "area": {
+        "zh": "福岡",
+        "en": "Fukuoka"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "鎌倉時代元朝軍隊兩度侵略日本，鎌倉幕府在博多灣沿岸建造了長達數十公里的防禦工事。這座至今仍存殘蹟的構造物稱作什麼？",
+        "q_en": "During the Kamakura period, the Mongol Empire invaded twice. The Kamakura shogunate built a multi-kilometer defense line along Hakata Bay. What is this structure called?",
+        "options": [
+          {
+            "zh": "元寇防壘",
+            "en": "Genko Borui"
+          },
+          {
+            "zh": "舞鶴石垣",
+            "en": "Maizuru Stone Wall"
+          },
+          {
+            "zh": "筑前土壘",
+            "en": "Chikuzen Earth Wall"
+          },
+          {
+            "zh": "博多水城",
+            "en": "Hakata Water Castle"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一座專門用來防禦元朝（元寇）騎兵與船團登陸的石造防線。",
+        "hint_en": "It is a stone fortification built specifically to thwart Mongol cavalry and naval landings."
+      },
+      "culture_card": {
+        "zh": "1274年元日戰爭後，鎌倉幕府沿著博多灣建立了約20公里長、高約2公尺的石壘「元寇防壘」，成功在1281年第二次襲擊中阻止了蒙古大軍順利登陸。",
+        "en": "Following the 1274 Mongol invasion, the Kamakura shogunate built 'Genko Borui', a 20-kilometer stone wall along Hakata Bay that successfully thwarted the second Mongol landing in 1281."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "博多與福岡雙城歷史",
+        "en": "History of Hakata and Fukuoka Twin Cities"
+      },
+      "area": {
+        "zh": "福岡",
+        "en": "Fukuoka"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明治時代劃分行政區時，「武士之町」福岡與「商人之町」博多曾為市名爭執不休，最終以何種方式協調定案？",
+        "q_en": "During the Meiji period municipal merger, the samurai town Fukuoka and merchant town Hakata disputed over the city name. How was it resolved?",
+        "options": [
+          {
+            "zh": "市名定為福岡，車站定為博多",
+            "en": "City named Fukuoka, main station named Hakata"
+          },
+          {
+            "zh": "以公投抽籤決定市名",
+            "en": "Decided by lottery public vote"
+          },
+          {
+            "zh": "市名定為博多，車站定為福岡",
+            "en": "City named Hakata, main station named Fukuoka"
+          },
+          {
+            "zh": "由天皇親自下賜新市名",
+            "en": "Bestowed directly by the Emperor"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "市名採用了黑田家藩主帶來的新稱呼，而鐵路樞紐則保留了古老的商業港口舊名。",
+        "hint_en": "The city took the lord's domain name, while the major railway hub retained the ancient port's name."
+      },
+      "culture_card": {
+        "zh": "1889年設市時，行政市名投票同票，最終決定城市命名為「福岡市」，但將門戶鐵路大站命名為「博多站」，以此完美兼顧了武士城鎮與商業港鎮的歷史感情。",
+        "en": "In 1889, the merger vote ended in a tie. The compromise named the municipality 'Fukuoka City' while giving the central gateway railway hub the historical merchant name 'Hakata Station'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "博多拉麵發源地",
+        "en": "Hakata Ramen Birthplace"
+      },
+      "area": {
+        "zh": "福岡",
+        "en": "Fukuoka"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "今日濃郁乳白色的博多豚骨湯頭，據傳最初是因為屋台店主在烹煮豬骨時發生了哪種意外失誤而無意間發明的？",
+        "q_en": "The rich white tonkotsu broth of Hakata is said to have been invented accidentally when a food stall owner made what cooking mistake with pork bones?",
+        "options": [
+          {
+            "zh": "忘記關火導致持續大火滾煮",
+            "en": "Accidentally left the high heat on continuous boiling"
+          },
+          {
+            "zh": "誤加入過量米酒進行去腥",
+            "en": "Mistakenly added excess rice wine"
+          },
+          {
+            "zh": "將高湯放置過夜自然發酵",
+            "en": "Left broth overnight for natural fermentation"
+          },
+          {
+            "zh": "添加了過多的麵粉與油脂",
+            "en": "Added too much flour and lard"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "原本應該清澈的湯頭，因為過度加熱讓骨髓脂肪乳化變白。",
+        "hint_en": "Broth meant to be clear turned opaque because high heat emulsified the marrow fats."
+      },
+      "culture_card": {
+        "zh": "1947年久留米（後影響博多）攤販「三九」店主因離家辦事忘記關大火，將原本清湯豬骨煮到大沸騰，意外使脂肪與骨髓乳化成濃郁白湯，開啟了乳白豚骨拉麵的時代。",
+        "en": "In 1947, a food stall cook left his stove on high heat by mistake. The heavy boiling emulsified the pork marrow fats into a rich milky broth, pioneering modern Tonkotsu ramen."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "博多人形會館",
+        "en": "Hakata Ningyo Center"
+      },
+      "area": {
+        "zh": "福岡",
+        "en": "Fukuoka"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "名揚國際的福岡傳統工藝「博多人形」素燒黏土人形，起源於 17 世紀黑田長政築城時期，當時職人們主要使用何種材料進行雕塑？",
+        "q_en": "The world-famous unglazed clay craft 'Hakata Ningyo' originated in the 17th century during the construction of Fukuoka Castle. What primary material did artisans use?",
+        "options": [
+          {
+            "zh": "當地優質的高嶺土與泥土",
+            "en": "Local high-quality kaolin and clay"
+          },
+          {
+            "zh": "九州特產的樟木與檜木",
+            "en": "Camphor and cypress wood from Kyushu"
+          },
+          {
+            "zh": "佐賀的瓷土與石膏",
+            "en": "Porcelain clay and gypsum from Saga"
+          },
+          {
+            "zh": "海邊收集的貝殼粉末",
+            "en": "Crushed seashell powder from beaches"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "築城時挖出大量適合燒製瓦片與人形的細緻黏土。",
+        "hint_en": "Excavations during castle building yielded fine clay perfect for tiles and figurines."
+      },
+      "culture_card": {
+        "zh": "1600年黑田長政興建福岡城時，許多瓦師與職人聚集於此，發現當地優質黏土極適合捏塑。他們利用築城剩餘的黏土製作素燒玩偶，演變成如今精細彩繪的博多人形。",
+        "en": "When Kuroda Nagamasa built Fukuoka Castle in 1600, tile artisans used local fine clay to craft unglazed dolls, which evolved into today's delicately painted Hakata Ningyo clay figures."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福岡城跡",
+        "en": "Fukuoka Castle Ruins"
+      },
+      "area": {
+        "zh": "福岡",
+        "en": "Fukuoka"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福岡城由名將黑田官兵衛與黑田長政父子建造，因其優美的城郭造型與地勢，在歷史上又獲得了哪一個別稱？",
+        "q_en": "Fukuoka Castle was built by Kuroda Kanbei and his son Nagamasa. Due to its graceful shape and terrain, what alias did it historically acquire?",
+        "options": [
+          {
+            "zh": "舞鶴城",
+            "en": "Maizuru Castle"
+          },
+          {
+            "zh": "白鷺城",
+            "en": "Shiragiku Castle"
+          },
+          {
+            "zh": "錦鶴城",
+            "en": "Kinsaku Castle"
+          },
+          {
+            "zh": "青龍城",
+            "en": "Seiryu Castle"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座城堡俯瞰博多灣的形態姿態宛如一隻翩翩起舞的鶴。",
+        "hint_en": "The castle's shape overlooking the bay resembled a crane dancing in the air."
+      },
+      "culture_card": {
+        "zh": "福岡城築於福崎丘陵，因城堡輪廓與周邊水系交織的景致如優雅展翅的丹頂鶴，故自古又被雅稱為「舞鶴城」，現在城堡周邊公園亦命名為舞鶴公園。",
+        "en": "Built on Fukuzaki hill, Fukuoka Castle's layout was said to resemble a crane dancing gracefully over the waters, earning it the poetic name 'Maizuru (Dancing Crane) Castle'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "博多牛腸鍋歷史",
+        "en": "Hakata Motsunabe History"
+      },
+      "area": {
+        "zh": "福岡",
+        "en": "Fukuoka"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福岡在地名物「牛腸鍋（Motsunabe）」起源於第二次世界大戰後，當時人們如何利用原本被視為廢棄物的牛羊內臟創作這道料理？",
+        "q_en": "Fukuoka's famous dish Motsunabe originated after WWII. How did locals utilize discarded offal to create this iconic meal?",
+        "options": [
+          {
+            "zh": "用鋁鍋搭配韭菜與醬油燉煮",
+            "en": "Stewed with leeks and soy sauce in an aluminum pot"
+          },
+          {
+            "zh": "以石板與味噌進行大火火烤",
+            "en": "Grilled with miso on slate stones"
+          },
+          {
+            "zh": "放入竹筒內加入酒釀蒸煮",
+            "en": "Steamed in bamboo tubes with sweet wine"
+          },
+          {
+            "zh": "包裹高麗菜葉後進行醃漬",
+            "en": "Wrapped in cabbage leaves and pickled"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "戰後物資匱乏，當地煤礦工人將內臟與大量韭菜放入簡單的淺鋁鍋中熬煮。",
+        "hint_en": "In post-war scarcity, coal miners boiled offal with copious leeks in simple shallow aluminum pots."
+      },
+      "culture_card": {
+        "zh": "二戰後博多當地工人為了補充營養與熱量，將以往丟棄的牛羊內臟（Motsu）與大蒜、韭菜放入淺鋁鍋中以醬油味燉煮，這便是不受物資限制而誕生的庶民美食「牛腸鍋」。",
+        "en": "After WWII, local workers in Hakata cooked discarded beef offal with garlic and leeks in aluminum shallow pots with soy sauce, turning cheap nutritional ingredients into the beloved Motsunabe."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "太宰府水城跡",
+        "en": "Mizuki Fortress Ruins"
+      },
+      "area": {
+        "zh": "福岡",
+        "en": "Fukuoka"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "飛鳥時代白江口之戰後，大和朝廷為了防範唐朝與新羅聯軍進攻大宰府，在博多平野南方興建了哪種大規模國防防衛設施？",
+        "q_en": "After the Battle of Baekgang in the Asuka period, the Yamato court built what massive defense system south of Hakata Plain to block potential Tang-Silla invasion?",
+        "options": [
+          {
+            "zh": "結合壕溝與巨大土壘的水城",
+            "en": "Water castle combining moats and giant earthworks"
+          },
+          {
+            "zh": "全石造的海岸防禦城堡",
+            "en": "All-stone coastal defense castle"
+          },
+          {
+            "zh": "沿山脊延伸的長城結構",
+            "en": "Great Wall structure extending along ridges"
+          },
+          {
+            "zh": "設有箭樓的木造環溝防線",
+            "en": "Wooden ring trench with watchtowers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座設施引水注入壕溝，兼具防洪與阻絕外敵進入太宰府的功能。",
+        "hint_en": "This facility diverted river water into moats to create both a flood barrier and a military defense."
+      },
+      "culture_card": {
+        "zh": "公元664年日本在朝鮮半島的白江口之戰敗北，天智天皇深怕唐新聯軍侵略九州，便在大宰府前築起長約1.2公里的巨大土壘並引入河水形成「水城（Mizuki）」，作為防衛要塞。",
+        "en": "In 664 AD, following defeat at the Battle of Baekgang, Emperor Tenji constructed 'Mizuki', a 1.2 km earthwork with water-filled moats, to defend Dazaifu against potential invasion by Tang and Silla."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuk_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "櫛田神社禁忌",
+        "en": "Kushida Shrine Taboo"
+      },
+      "area": {
+        "zh": "福岡",
+        "en": "Fukuoka"
+      },
+      "scene_img": "assets/fukuoka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "參加博多祇園山笠祭典的男兒們在祭典期間有一項著名的飲食禁忌，他們絕對不能吃哪種食物，以免冒犯神明？",
+        "q_en": "Men participating in the Hakata Gion Yamakasa festival observe a famous dietary taboo during the event. What food must they strictly refrain from eating?",
+        "options": [
+          {
+            "zh": "黃瓜（切面紋路酷似神紋）",
+            "en": "Cucumbers (cross-section resembles shrine crest)"
+          },
+          {
+            "zh": "牛肉（會破壞祭祀純潔）",
+            "en": "Beef (disrupts ritual purity)"
+          },
+          {
+            "zh": "蘿蔔（象徵斷裂不吉利）",
+            "en": "Daikon radish (symbolizes severed ties)"
+          },
+          {
+            "zh": "大蒜（味重氣濁冒犯神明）",
+            "en": "Garlic (strong odor offends deities)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種蔬菜橫切面的圖案與櫛田神社的主神「祇園神紋」非常相似。",
+        "hint_en": "The cross-section pattern of this vegetable strongly resembles the shrine's divine crest."
+      },
+      "culture_card": {
+        "zh": "山笠祭典期間（7月1日-15日），參與者絕對禁食黃瓜。因為黃瓜切開後的切面圖案與祇園大明神（素盞鳴尊）的神紋「木瓜紋」極其相似，吃黃瓜被視為踩踏神紋的極大不敬。",
+        "en": "During the Yamakasa festival (July 1–15), participants refrain from eating cucumbers. The cross-section of a cucumber resembles the Gion shrine crest, so eating it is seen as stepping on the deity's emblem."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

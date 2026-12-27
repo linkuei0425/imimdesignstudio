@@ -9,9 +9,24 @@
     "en": "Vietnam"
   },
   "theme_color": "#0284c7",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "dan_hc034",
+    "dan_hc020",
+    "dan_hc005",
+    "dan_hc004",
+    "dan_hc026",
+    "dan_hc007",
+    "dan_hc022",
+    "dan_hc038",
+    "dan_hc018",
+    "dan_hc016",
+    "dan_hc024",
+    "dan_hc048",
+    "dan_hc050",
+    "dan_hc031",
+    "dan_hc041",
     "dan_397",
     "dan_470",
     "dan_018",
@@ -96,22 +111,7 @@
     "dan_240",
     "dan_119",
     "dan_126",
-    "dan_136",
-    "dan_192",
-    "dan_037",
-    "dan_063",
-    "dan_073",
-    "dan_085",
-    "dan_034",
-    "dan_214",
-    "dan_220",
-    "dan_437",
-    "dan_445",
-    "dan_100",
-    "dan_484",
-    "dan_066",
-    "dan_170",
-    "dan_320"
+    "dan_136"
   ],
   "spots": [
     {
@@ -30829,6 +30829,3056 @@
         "tip_zh": "夜間行程好搭｜逛完商圈或河岸後順路過來坐坐很對味（亮點：現流海味）",
         "tip_en": "Great for dinner, drinks, or evening unwind · Check hours and seating setup ahead (Focus: fresh seafood)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "dan_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港市中心「占婆雕刻博物館」保存全球最豐富的占婆王國文物。請問該博物館最早是在哪一個時期由法國遠東學院協助建立的？",
+        "q_en": "The Museum of Cham Sculpture in Da Nang holds the world's largest Champa collection. During which era was it founded with assistance from EFEO?",
+        "options": [
+          {
+            "zh": "20世紀初法國殖民時期",
+            "en": "Early 20th-century French colonial era"
+          },
+          {
+            "zh": "19世紀初阮朝建立時期",
+            "en": "Early 19th-century Nguyen Dynasty era"
+          },
+          {
+            "zh": "18世紀中葉西山朝時期",
+            "en": "Mid-18th-century Tay Son era"
+          },
+          {
+            "zh": "17世紀末明鄉人移民時期",
+            "en": "Late 17th-century Minh Huong migration era"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "博物館主體建於1915年，當時越南處於法國殖民統治時期。",
+        "hint_en": "The museum was founded in 1915 during the French colonial era."
+      },
+      "culture_card": {
+        "zh": "占婆文化深受印度教影響，博物館內展示了許多西元7至15世紀間的石雕神像與林迦（Linga）建築構件。",
+        "en": "Deeply influenced by Hinduism, the Champa culture is celebrated through stone deities and Linga architectural relics from the 7th to 15th centuries."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港著名的「五行山」是由五座大理石與石灰岩山峰組成。請問這五座山峰是以中國傳統哲學中的什麼概念來命名的？",
+        "q_en": "The famous Marble Mountains in Da Nang consist of five limestone peaks. Based on traditional philosophy, how were these peaks named by Emperor Minh Mang?",
+        "options": [
+          {
+            "zh": "五行（金木水火土）",
+            "en": "Five Elements (Metal, Wood, Water, Fire, Earth)"
+          },
+          {
+            "zh": "五常（仁義禮智信）",
+            "en": "Five Virtues (Benevolence, Righteousness, etc.)"
+          },
+          {
+            "zh": "五嶽（泰華衡恆嵩）",
+            "en": "Five Sacred Mountains"
+          },
+          {
+            "zh": "五音（宮商角徵羽）",
+            "en": "Five Musical Pentatonic Tones"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "阮朝明命帝根據金、木、水、火、土五種元素為這五座山峰命名。",
+        "hint_en": "Emperor Minh Mang named the five peaks after the elements: Metal, Wood, Water, Fire, and Earth."
+      },
+      "culture_card": {
+        "zh": "五行山蘊藏豐富大理石，歷史上曾是著名石雕村落，山中的天然洞穴內建有多座古老佛寺與神社。",
+        "en": "Rich in marble, the mountains host ancient stone-carving villages and historic Buddhist sanctuaries within natural caves."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "橫跨韓江的「龍橋」是峴港地標，週末夜晚有噴火與噴水秀。請問這座橋梁的金龍造型設計靈感源自越南哪一個歷史朝代？",
+        "q_en": "The iconic Dragon Bridge features weekend fire and water shows. Its golden dragon design is inspired by the art of which Vietnamese dynasty?",
+        "options": [
+          {
+            "zh": "李朝 (Ly Dynasty)",
+            "en": "Ly Dynasty"
+          },
+          {
+            "zh": "阮朝 (Nguyen Dynasty)",
+            "en": "Nguyen Dynasty"
+          },
+          {
+            "zh": "陳朝 (Tran Dynasty)",
+            "en": "Tran Dynasty"
+          },
+          {
+            "zh": "後黎朝 (Later Le Dynasty)",
+            "en": "Later Le Dynasty"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "造型靈感取自建都昇龍（今河內）的李朝飛龍姿態，象徵繁榮與昌盛。",
+        "hint_en": "The design references the flying dragon motif of the Ly Dynasty, symbolizing national prosperity."
+      },
+      "culture_card": {
+        "zh": "峴港龍橋於2013年完工，龍頭朝向東海（南中國海），象徵峴港面向世界與海洋發展的企圖心。",
+        "en": "Completed in 2013, the Dragon Bridge faces the sea, symbolizing Da Nang's forward-looking coastal ambition."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港與廣南省在地代表美食「廣南麵」（Mì Quảng），其麵條常呈現鮮黃色。請問傳統上是用什麼天然食材為麵條染色的？",
+        "q_en": "Mì Quảng is a signature noodle dish of Da Nang and Quang Nam. The yellow noodles are traditionally colored using which natural ingredient?",
+        "options": [
+          {
+            "zh": "薑黃 (Turmeric)",
+            "en": "Turmeric"
+          },
+          {
+            "zh": "藏紅花 (Saffron)",
+            "en": "Saffron"
+          },
+          {
+            "zh": "梔子花 (Gardenia)",
+            "en": "Gardenia fruit"
+          },
+          {
+            "zh": "黃胡椒 (Yellow Pepper)",
+            "en": "Yellow pepper"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當地人在磨製米漿時會加入薑黃粉或以薑黃油拌麵，賦予其招牌黃色。",
+        "hint_en": "Locals add turmeric powder to rice batter or toss noodles in turmeric oil for the iconic yellow hue."
+      },
+      "culture_card": {
+        "zh": "廣南麵高湯量極少，呈現濃郁醬汁感，食用時必備香菜、花生與香脆的芝麻米餅（Bánh tráng）。",
+        "en": "Unlike classic noodle soups, Mì Quảng uses very little concentrated broth and is topped with peanuts, fresh herbs, and rice crackers."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1858年法西聯軍發動攻勢登陸峴港。請問在法國殖民統治時期，峴港在西方地圖與文獻中通常被稱作什麼名字？",
+        "q_en": "In 1858, Franco-Spanish forces landed at Da Nang. During the French colonial period, by what name was Da Nang known in Western maps?",
+        "options": [
+          {
+            "zh": "陀礇 (Tourane)",
+            "en": "Tourane"
+          },
+          {
+            "zh": "西貢 (Saigon)",
+            "en": "Saigon"
+          },
+          {
+            "zh": "海防 (Haiphong)",
+            "en": "Haiphong"
+          },
+          {
+            "zh": "順化 (Hue)",
+            "en": "Hue"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "法國人將該港口命名為 Tourane（漢語常譯為陀礇），直到二次大戰後才恢復峴港之名。",
+        "hint_en": "The French colonial regime renamed the port Tourane, a moniker used until after World War II."
+      },
+      "culture_card": {
+        "zh": "峴港因擁有優越的天然深水港灣，自古即為中越南部的貿易樞紐與軍事重鎮，也是西方勢力首要進入的港口。",
+        "en": "As a natural deep-water port, Da Nang served historically as central Vietnam's trade gateway and strategic military location."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "山茶半島上的靈應寺屹立著全越南最高的白衣觀音菩薩像。請問這尊觀音像的朝向具有什麼保佑在地居民的宗教寓意？",
+        "q_en": "Son Tra Peninsula features the tallest Lady Buddha statue in Vietnam at Linh Ung Pagoda. Which direction does it face for spiritual protection?",
+        "options": [
+          {
+            "zh": "面向大海 (Facing the Ocean)",
+            "en": "Facing the ocean"
+          },
+          {
+            "zh": "面向西方極樂 (Facing the West)",
+            "en": "Facing the West"
+          },
+          {
+            "zh": "面向北方首都 (Facing the North)",
+            "en": "Facing the North"
+          },
+          {
+            "zh": "背對大海 (Back to the Ocean)",
+            "en": "Back to the ocean"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "觀音像面朝大海、背靠山茶半島，祈求守護出海漁民平安與抵禦颱風侵襲。",
+        "hint_en": "The statue faces out to sea with its back to the mountains, believed to shield fishermen and ward off coastal storms."
+      },
+      "culture_card": {
+        "zh": "靈應寺觀音像高達67公尺，內部共有17層，每一層皆供奉著不同姿態的佛像，是峴港最重要的信仰中心之一。",
+        "en": "Standing 67 meters tall with 17 interior levels housing unique Buddha figures, it is a primary spiritual sanctuary in Da Nang."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "建於法國殖民時期的峴港大教堂以粉紅色外牆著稱。請問因其屋頂尖塔立有一隻金屬風向雞，在地人常稱這座教堂為什麼？",
+        "q_en": "Built in the French era, Da Nang Cathedral features a pink exterior. Due to the metallic weathercock atop its spire, what local name is it given?",
+        "options": [
+          {
+            "zh": "公雞教堂 (Rooster Church)",
+            "en": "Rooster Church (Nhà thờ Con Gà)"
+          },
+          {
+            "zh": "天鵝教堂 (Swan Church)",
+            "en": "Swan Church"
+          },
+          {
+            "zh": "飛鷹教堂 (Eagle Church)",
+            "en": "Eagle Church"
+          },
+          {
+            "zh": "和平鴿教堂 (Dove Church)",
+            "en": "Dove Church"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "尖塔上的風向雞（Con Gà）是法國教堂建築特色，在地人因而俗稱「公雞教堂」。",
+        "hint_en": "The weathercock ('Con Gà' in Vietnamese) on the steeple led to its popular local name, the Rooster Church."
+      },
+      "culture_card": {
+        "zh": "峴港大教堂於1923年由法國神父設計興建，採用哥德式建築風格，是峴港市區唯一一座法國殖民時期建造的天主教教堂。",
+        "en": "Built in 1923 in Gothic style, this is the sole Catholic cathedral constructed in Da Nang during the French colonial era."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "知名景點「巴拿山」（Ba Na Hills）以黃金橋聞名。請問巴拿山最早是在20世紀初由誰開發為山頂避暑勝地的？",
+        "q_en": "Ba Na Hills is famous for its Golden Bridge. Who originally established Ba Na Hills as a high-altitude cool retreat in the early 20th century?",
+        "options": [
+          {
+            "zh": "法國殖民政府 (French Colonial Authorities)",
+            "en": "French Colonial Authorities"
+          },
+          {
+            "zh": "美軍駐越顧問 (US Military Advisory Group)",
+            "en": "US Military Advisory Group"
+          },
+          {
+            "zh": "日本駐屯軍 (Japanese Garrison Force)",
+            "en": "Japanese Garrison Force"
+          },
+          {
+            "zh": "阮朝皇室 (Nguyen Royal Family)",
+            "en": "Nguyen Royal Family"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1919年法國殖民政府為逃避平地酷熱，在此興建數百座別墅與療養院。",
+        "hint_en": "In 1919, French colonial authorities built resorts and villas here to escape the lowland heat."
+      },
+      "culture_card": {
+        "zh": "巴拿山海拔約1,487公尺，年均溫比平地低約10度，當年的法式建築遺跡如今轉型為熱門的歐風主題樂園。",
+        "en": "At 1,487 meters above sea level, Ba Na Hills stays 10°C cooler than the coast, evolving from French ruins into a French-themed resort."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在峴港傳統店家消費時，若遇到商家清晨剛開門進行「開市拜拜」儀式，在地商業文化中有何特別禁忌與禮節？",
+        "q_en": "When visiting Da Nang shops early morning during the 'Mở hàng' (opening) ritual, what local commercial taboo should customers observe?",
+        "options": [
+          {
+            "zh": "清晨第一位顧客若殺價過狠卻不買被視為不祥",
+            "en": "Aggressively haggling without buying as the first customer brings bad luck"
+          },
+          {
+            "zh": "開市期間第一位進店顧客必須為男性",
+            "en": "The very first customer of the morning must be male"
+          },
+          {
+            "zh": "清晨結帳禁止使用紙鈔付費只能用硬幣",
+            "en": "Morning payments can only be made in coins rather than cash notes"
+          },
+          {
+            "zh": "第一位顧客必須在店內跟著點燃三柱香",
+            "en": "The first customer is required to light three incense sticks with the owner"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "越南商家極看重每日第一筆交易（Mở hàng），若第一位客人議價許久最終不買，會被認為帶給店家整天壞運。",
+        "hint_en": "Vietnamese shopkeepers take the first deal ('Mở hàng') seriously; aggressive haggling without buying is thought to spoil luck for the day."
+      },
+      "culture_card": {
+        "zh": "中越商家開門前常燒香拜財神（Thần Tài）與土神（Ông Địa），若作為當天首位顧客，迅速且順利的成交被視為雙方互相祝福的好兆頭。",
+        "en": "Merchants worship the Wealth and Earth Gods daily. A smooth first deal of the day is considered a blessing for both buyer and seller."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "橫跨韓江的「韓江橋」（Han River Bridge）於2000年通車。請問這座橋梁在越南橋樑工程史上擁有什麼獨一無二的設計？",
+        "q_en": "The Han River Bridge opened in 2000. What unique structural engineering design does this bridge hold in Vietnamese bridge history?",
+        "options": [
+          {
+            "zh": "越南第一座可旋轉開合的橋樑",
+            "en": "Vietnam's first swing bridge (rotates for shipping)"
+          },
+          {
+            "zh": "越南第一座雙層鋼索懸索橋",
+            "en": "Vietnam's first double-decker cable-stayed bridge"
+          },
+          {
+            "zh": "越南第一座海底穿隧玻璃橋",
+            "en": "Vietnam's first underwater glass tunnel bridge"
+          },
+          {
+            "zh": "越南第一座全竹構景觀步道橋",
+            "en": "Vietnam's first all-bamboo pedestrian bridge"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "韓江橋的中段橋面在深夜可以旋轉90度，開闢航道供大型貨輪通行。",
+        "hint_en": "The center span of the bridge rotates 90 degrees on its axis at night to allow shipping traffic through."
+      },
+      "culture_card": {
+        "zh": "韓江旋轉橋是由峴港全體市民自籌部分資金與政府共同建成的，不僅解決港口交通問題，更是在地市民凝聚力與現代化的象徵。",
+        "en": "Co-funded by Da Nang citizens and local government, this swing bridge serves as a monument to modern civic pride and local unity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "占婆雕刻博物館",
+        "en": "Museum of Cham Sculpture"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於峴港市區的占婆雕刻博物館是全球收藏占婆王國文物最豐富的地方。請問這座博物館最早是由哪國學者構想並協助創建的？",
+        "q_en": "Located in Da Nang, the Museum of Cham Sculpture holds the world's largest collection of Champa artifacts. Which country's scholars originally conceived and established it?",
+        "options": [
+          {
+            "zh": "法國",
+            "en": "France"
+          },
+          {
+            "zh": "中國",
+            "en": "China"
+          },
+          {
+            "zh": "日本",
+            "en": "Japan"
+          },
+          {
+            "zh": "英國",
+            "en": "United Kingdom"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座博物館興建於 20 世紀初殖民時期，由遠東學院（EFEO）參與策劃。",
+        "hint_en": "The museum was built during the early 20th-century colonial period with help from the EFEO."
+      },
+      "culture_card": {
+        "zh": "占婆雕刻博物館於 1915 年由法國遠東學院（EFEO）創立，館內收藏了 4 至 14 世紀占婆王國繁榮時期的砂岩雕刻藝術品，是研究印度教與佛教在東南亞傳播的重要遺跡。",
+        "en": "Founded in 1915 by the École française d'Extrême-Orient (EFEO), the museum houses sandstone sculptures from the Champa Kingdom (4th–14th centuries), documenting the region's Hindu and Buddhist heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "五行山",
+        "en": "Marble Mountains"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港著名景點五行山是由五座石灰岩與大理石山峰組成。請問「五行山」這個名稱是由阮朝哪一位皇帝依據東方五行學說所親自賜名的？",
+        "q_en": "The famous Marble Mountains in Da Nang consist of five limestone hills. Which Nguyen Dynasty emperor named them based on the Five Elements philosophy?",
+        "options": [
+          {
+            "zh": "明命帝",
+            "en": "Emperor Minh Mang"
+          },
+          {
+            "zh": "嘉隆帝",
+            "en": "Emperor Gia Long"
+          },
+          {
+            "zh": "嗣德帝",
+            "en": "Emperor Tu Duc"
+          },
+          {
+            "zh": "保大帝",
+            "en": "Emperor Bao Dai"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位皇帝是阮朝第二位君主，曾多次親臨此地並為五座山峰命名為金、木、水、火、土。",
+        "hint_en": "The second emperor of the Nguyen Dynasty visited the area and named the peaks after Metal, Wood, Water, Fire, and Earth."
+      },
+      "culture_card": {
+        "zh": "五行山（Ngu Hanh Son）由金、木、水、火、土五座山峰組成，1825 年明命帝巡視此地時依據陰陽五行命名。山中有多座天然溶洞與古老寺廟，如玄空洞與靈應寺。",
+        "en": "The Marble Mountains (Ngu Hanh Son) represent the five elements. Emperor Minh Mang named them in 1825. The peaks contain natural caves and ancient pagodas such as Huyen Khong Cave and Linh Ung Pagoda."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "龍橋",
+        "en": "Dragon Bridge"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港地標龍橋在週末夜晚會有精彩的水火秀表演。這座巨龍造型的大橋橫跨韓江，請問其龍頭的方向是朝向哪裡，象徵面向大海？",
+        "q_en": "Da Nang's iconic Dragon Bridge features a fire and water show on weekend nights. Facing towards the sea, in which direction does the dragon head point?",
+        "options": [
+          {
+            "zh": "東方（東海/南海）",
+            "en": "East (East Sea / South China Sea)"
+          },
+          {
+            "zh": "西方（內陸山區）",
+            "en": "West (Inland Mountains)"
+          },
+          {
+            "zh": "南方（會安古鎮）",
+            "en": "South (Hoi An Ancient Town)"
+          },
+          {
+            "zh": "北方（順化皇城）",
+            "en": "North (Hue Imperial City)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "巨龍象徵峴港飛向海洋與國際舞台，龍頭面向太陽升起的方向。",
+        "hint_en": "The dragon symbolizes Da Nang soaring out toward the open ocean and international waters."
+      },
+      "culture_card": {
+        "zh": "龍橋於 2013 年建城 38 週年時通車，設計靈感來自李朝的龍形圖騰。全長 666 公尺，龍頭面向東方的東海，每逢週六、日晚間 9 點會定時表演噴火與噴水，吸引無數遊客觀賞。",
+        "en": "Opened in 2013 on the city's liberation 38th anniversary, Dragon Bridge spans 666 meters with a dragon modeled after the Ly Dynasty style. Its head points east toward the sea, performing fire and water spouts at 9 PM on weekends."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港地名由來",
+        "en": "Etymology of Da Nang"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "「峴港（Da Nang）」這個地名並非源自京族語，而是來自古占婆語的「Da Nak」。請問「Da Nak」在古占婆語中代表什麼意思？",
+        "q_en": "The name 'Da Nang' is not of Kinh (Vietnamese) origin, but comes from the ancient Cham word 'Da Nak'. What does 'Da Nak' mean in the Cham language?",
+        "options": [
+          {
+            "zh": "大河口",
+            "en": "Big river mouth"
+          },
+          {
+            "zh": "五彩山",
+            "en": "Five-colored mountain"
+          },
+          {
+            "zh": "黃金海岸",
+            "en": "Golden coast"
+          },
+          {
+            "zh": "風暴之港",
+            "en": "Stormy harbor"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與韓江（Han River）注入海洋的地理位置有關。",
+        "hint_en": "It relates to the geographical feature of the Han River flowing into the bay."
+      },
+      "culture_card": {
+        "zh": "峴港（Đà Nẵng）的名字源自占語「Da Nak」，意為「大河口」或「大水會合之處」，指韓江注入峴港灣的地方。在西方殖民時期，這座城市也曾被稱為「沱灢」（Tourane）。",
+        "en": "The name 'Đà Nẵng' derives from the Cham word 'Da Nak', meaning 'big river opening' referring to the estuary of the Han River. During the French colonial period, the city was widely known as Tourane."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廣南麵飲食文化",
+        "en": "Mi Quang Food Culture"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣南麵（Mì Quảng）是峴港與廣南省代表美食。相較於一般北越湯粉，廣南麵在食用時有一個顯著的傳統特徵，請問是哪一項？",
+        "q_en": "Mi Quang is a signature dish of Da Nang and Quang Nam. Compared to Northern Pho, what is a traditional serving characteristic of Mi Quang?",
+        "options": [
+          {
+            "zh": "湯汁極少並搭配烤米餅",
+            "en": "Served with very little broth and rice crackers"
+          },
+          {
+            "zh": "完全使用全素食材製作",
+            "en": "Made strictly with vegetarian ingredients"
+          },
+          {
+            "zh": "麵條必須放入竹筒蒸熟",
+            "en": "Noodles must be steamed inside bamboo tubes"
+          },
+          {
+            "zh": "只能冷吃不加油佐料",
+            "en": "Eaten cold with no oil or seasonings"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "廣南麵並非滿滿一碗湯，而是以濃縮醬汁浸潤，並會附上一塊香脆的胡麻花生烤米餅（Bánh tráng）。",
+        "hint_en": "It is not a full soup dish; it uses a shallow layer of intense broth and is accompanied by crunchy rice crackers."
+      },
+      "culture_card": {
+        "zh": "廣南麵（Mì Quảng）使用薑黃染黃的寬米麵，配料包含豬肉、蝦、花生、生菜與濃縮高湯。最大的特色是湯汁極少且濃郁，吃的時候會捏碎香脆的芝麻烤米餅拌入麵中增添口感。",
+        "en": "Mi Quang features turmeric-tinted flat rice noodles served with pork, shrimp, peanuts, fresh herbs, and a shallow layer of rich broth. It is traditionally served with crispy sesame rice crackers (Bánh tráng) crushed over the noodles."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "山茶半島靈應寺",
+        "en": "Linh Ung Pagoda on Son Tra Peninsula"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "山茶半島上的靈應寺立有巨大的觀世音菩薩像（觀音佛像）。在地居民堅信這座面海的觀音像興建後，為峴港帶來了哪種超自然庇佑？",
+        "q_en": "The Linh Ung Pagoda on Son Tra Peninsula features a massive Lady Buddha statue facing the sea. What blessing do locals believe she brings to Da Nang?",
+        "options": [
+          {
+            "zh": "減少颱風侵襲與海嘯災害",
+            "en": "Protecting the city from typhoons and storm surges"
+          },
+          {
+            "zh": "帶來源源不絕的黃金礦脈",
+            "en": "Bringing endless golden ore deposits"
+          },
+          {
+            "zh": "保佑當地居民長生不老",
+            "en": "Granting immortality to local residents"
+          },
+          {
+            "zh": "阻止寒流降臨中越地區",
+            "en": "Preventing cold surges from reaching Central Vietnam"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "中越沿海常受氣候災害影響，這座高 67 公尺的觀音像面向大海鎮守海港。",
+        "hint_en": "Central Vietnam is vulnerable to marine weather disasters; the 67m tall statue stands watch over the sea."
+      },
+      "culture_card": {
+        "zh": "山茶半島靈應寺擁有全越南最高的白色觀音像（高 67 公尺）。當地傳說觀音菩薩面向大海能化解海上風浪，自從佛像竣工以來，峴港確實顯著減少了強烈颱風直撲的災情，成為漁民與市民的信仰寄託。",
+        "en": "Linh Ung Pagoda features Vietnam's tallest Lady Buddha statue (67m). Locals credit the statue facing the sea with diverting major typhoons away from Da Nang, making it a powerful spiritual symbol for local fishermen."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "巴拿山",
+        "en": "Ba Na Hills"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名的巴拿山避暑勝地如今以黃金橋聞名，但在 20 世紀初它最早是由法國殖民政府建立的。請問當時建立巴拿山的主要用途是什麼？",
+        "q_en": "The famous Ba Na Hills resort was originally established in the early 20th century by French colonists. What was its primary original purpose?",
+        "options": [
+          {
+            "zh": "法國官員與軍隊的避暑休養所",
+            "en": "A hill station resort for French officials and military"
+          },
+          {
+            "zh": "開采大理石與鐵礦的基地",
+            "en": "A base for mining marble and iron ore"
+          },
+          {
+            "zh": "關押政治犯的嚴密監獄",
+            "en": "A high-security prison for political captives"
+          },
+          {
+            "zh": "栽種高山咖啡與茶葉的農場",
+            "en": "A farm for growing highland coffee and tea"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "巴拿山海拔近 1500 公尺，氣候涼爽，是為了逃避平原熾熱氣候而設。",
+        "hint_en": "Situated at nearly 1,500m elevation, it offered escape from the tropical heat below."
+      },
+      "culture_card": {
+        "zh": "巴拿山（Ba Na Hills）於 1919 年由法國殖民當局開發，建造了上百座別墅與度假設施，作為法國官員在夏季避暑的山莊。現今則被改造為融合法式城堡、花園與黃金橋（Golden Bridge）的主題度假區。",
+        "en": "Ba Na Hills was founded in 1919 by French colonists as a hill station resort to escape the coastal heat. Today it has been transformed into a mountain complex featuring French-style villages and the famous Golden Bridge."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "嫩水石雕村",
+        "en": "Non Nuoc Stone Carving Village"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於五行山腳下的嫩水石雕村有數百年歷史。為了保護五行山的天然景觀與生態，近年越南政府對該村實施了哪項重大政策變化？",
+        "q_en": "Located at the foot of Marble Mountains, Non Nuoc Village has a centuries-old history. What major policy change did the Vietnamese government implement to protect the mountains?",
+        "options": [
+          {
+            "zh": "禁止從五行山直接採掘石材",
+            "en": "Banning local marble extraction directly from Marble Mountains"
+          },
+          {
+            "zh": "強制所有石雕師傅改用塑膠",
+            "en": "Forcing all artisans to switch to plastic materials"
+          },
+          {
+            "zh": "將所有石雕廠遷至河內市",
+            "en": "Relocating all stone factories to Hanoi"
+          },
+          {
+            "zh": "禁止公開銷售任何石雕藝術品",
+            "en": "Prohibiting public sales of all stone artwork"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "現在雕刻師傅所使用的原石大多從其他省份（如清化省）或國外進口，不再就地採石。",
+        "hint_en": "Artisans now must import raw marble from other provinces or countries rather than quarrying the mountain."
+      },
+      "culture_card": {
+        "zh": "嫩水石雕村（Non Nuoc）起源於 18 世紀末，過去以採集五行山大理石進行雕刻聞名。為了永續保護國家級遺跡五行山，政府已全面嚴禁在山體開採石材，現今石雕原料皆改由外部省份引進。",
+        "en": "Non Nuoc Stone Carving Village dates back to the late 18th century. To preserve the historic landscape, local marble quarrying directly from the Marble Mountains was completely banned, requiring marble to be brought from elsewhere."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港餐桌禮儀",
+        "en": "Da Nang Dining Etiquette"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在峴港與越南各地用餐時，將筷子垂直插在米飯中央被視為相當不吉利的行為。請問這是因為這種插法會讓人聯想到什麼場合？",
+        "q_en": "In Da Nang and across Vietnam, sticking chopsticks vertically into a bowl of rice is considered bad luck. Why is this action avoided?",
+        "options": [
+          {
+            "zh": "祭祀死者時插香的祭拜儀式",
+            "en": "Incense burnt during funeral rites for the deceased"
+          },
+          {
+            "zh": "古代軍隊出征前的誓師典禮",
+            "en": "An ancient army swear-in ceremony before battle"
+          },
+          {
+            "zh": "漁民出海捕魚的祈福儀式",
+            "en": "Fishermen's prayer rituals before heading to sea"
+          },
+          {
+            "zh": "建築物動土時的基柱奠基",
+            "en": "Piling foundation pillars during construction"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種做法在東亞與東南亞漢化文化圈中均為禁忌，象徵給死者獻香。",
+        "hint_en": "This practice resembles incense sticks stuck into an altar bowl during ancestor worship."
+      },
+      "culture_card": {
+        "zh": "在越南文化中，將筷子直立插在飯碗中間極為忌諱，因為這看起來就像在祭壇上為亡者插香（Cúng cơm）。用餐時若暫時不用筷子，應平放在碗邊或專用筷架上。",
+        "en": "Sticking chopsticks straight up in a rice bowl resembles incense burning at an altar during funeral rites (Cúng cơm). To show good manners in Vietnam, always lay chopsticks flat across the bowl or on a rest."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "美溪沙灘",
+        "en": "My Khe Beach"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港的美溪沙灘曾被富比士雜誌評為世界最美沙灘之一。在越戰期間，美軍常稱呼這片沙灘為哪個暱稱，並在此設立度假營區？",
+        "q_en": "My Khe Beach was rated one of the world's most beautiful beaches. During the Vietnam War, what nickname did US soldiers give to this beach area where R&R centers were set up?",
+        "options": [
+          {
+            "zh": "中國沙灘（China Beach）",
+            "en": "China Beach"
+          },
+          {
+            "zh": "太陽沙灘（Sun Beach）",
+            "en": "Sun Beach"
+          },
+          {
+            "zh": "黃金沙灘（Gold Beach）",
+            "en": "Gold Beach"
+          },
+          {
+            "zh": "珍珠沙灘（Pearl Beach）",
+            "en": "Pearl Beach"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "美軍當時將這片綿延海岸稱為「China Beach」，並在美劇中以此名稱躍上國際螢幕。",
+        "hint_en": "US troops popularized the name 'China Beach', which later became the title of a famous American TV drama."
+      },
+      "culture_card": {
+        "zh": "美溪沙灘（My Khe Beach）綿延數公里，越戰時期美軍將此地及周邊海岸稱為「中國沙灘（China Beach）」，並作為休養與恢復戰力（R&R）的基地。如今已轉型為國際知名的濱海度假勝地。",
+        "en": "During the Vietnam War, US servicemen referred to My Khe and adjacent shores as 'China Beach', establishing Rest & Recuperation (R&R) facilities there. Today it is recognized globally as a luxury resort coast."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "龍橋",
+        "en": "Dragon Bridge"
+      },
+      "area": {
+        "zh": "海洲郡",
+        "en": "Hai Chau District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港著名的地標「龍橋」橫跨瀚江，其獨特的金龍造型深受古老神話影響。請問這座橋梁在每週末晚間最著名的特色表演是什麼？",
+        "q_en": "The famous Dragon Bridge over the Han River in Da Nang is inspired by ancient folklore. What is its most famous weekend night performance?",
+        "options": [
+          {
+            "zh": "吐火與噴水",
+            "en": "Breathing fire and water"
+          },
+          {
+            "zh": "燈光音樂水舞",
+            "en": "Light and music fountain show"
+          },
+          {
+            "zh": "高空煙火秀",
+            "en": "High-altitude fireworks display"
+          },
+          {
+            "zh": "傳統舞龍舞獅",
+            "en": "Traditional dragon and lion dance"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種表演會由龍頭直接噴出兩種元素，象徵繁榮與祥瑞。",
+        "hint_en": "The dragon head directly releases two elements, symbolizing prosperity and good fortune."
+      },
+      "culture_card": {
+        "zh": "龍橋於2013年通車，龍身造型靈感來自李朝時期（Ly Dynasty）的越南龍圖騰。每週六、日晚間九點，龍頭會進行吐火與噴水表演，吸引大批民眾與遊客觀賞。",
+        "en": "Opened in 2013, the Dragon Bridge design is inspired by the Ly Dynasty dragon symbol. Every Saturday and Sunday at 9 PM, the dragon head breathes fire and water, attracting massive crowds of locals and tourists."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "五行山",
+        "en": "Marble Mountains"
+      },
+      "area": {
+        "zh": "五行山區",
+        "en": "Ngu Hanh Son District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港「五行山」由五座石灰岩與大理石山峰組成。請問這五座山峰是在19世紀由哪一位越南阮朝皇帝根據中國五行學說來命名？",
+        "q_en": "The Marble Mountains consist of five limestone and marble hills. Which 19th-century Nguyen Dynasty emperor named them after the Five Elements?",
+        "options": [
+          {
+            "zh": "明命帝",
+            "en": "Emperor Minh Mang"
+          },
+          {
+            "zh": "嘉隆帝",
+            "en": "Emperor Gia Long"
+          },
+          {
+            "zh": "嗣德帝",
+            "en": "Emperor Tu Duc"
+          },
+          {
+            "zh": "保大帝",
+            "en": "Emperor Bao Dai"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位皇帝是阮朝第二位君主，曾大力推行儒家思想並進行帝國行政改革。",
+        "hint_en": "This second emperor of the Nguyen Dynasty strongly promoted Confucianism and imperial reforms."
+      },
+      "culture_card": {
+        "zh": "五行山（Ngu Hanh Son）原名「玉屏山」，1837年阮朝明命帝（Minh Mang）親臨此地，依金、木、水、火、土五行學說將五座山峰分別命名為金山、木山、水山、火山與土山。",
+        "en": "Originally named Jade Screen Mountains, Emperor Minh Mang of the Nguyen Dynasty renamed the five peaks in 1837 after the Five Elements: Metal, Wood, Water, Fire, and Earth."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港大教堂",
+        "en": "Da Nang Cathedral"
+      },
+      "area": {
+        "zh": "海洲郡",
+        "en": "Hai Chau District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "興建於法治時期的峴港大教堂以粉紅色外觀聞名，當地人常稱它為「雞教堂」。請問這個別名的由來是因為建築頂端設有什麼？",
+        "q_en": "Da Nang Cathedral is famous for its pink exterior and is locally called the 'Rooster Church.' What is installed at the top of the spire that gave it this name?",
+        "options": [
+          {
+            "zh": "風向雞金屬雕像",
+            "en": "Metal weathercock wind vane"
+          },
+          {
+            "zh": "公雞圖騰花窗玻璃",
+            "en": "Rooster stained glass window"
+          },
+          {
+            "zh": "雞蛋形狀的十字架",
+            "en": "Egg-shaped top cross"
+          },
+          {
+            "zh": "紀念雄雞的石雕壁畫",
+            "en": "Rooster stone relief mural"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "屋頂避雷針下方設有一個會隨風旋轉的合金公雞風向標。",
+        "hint_en": "Below the lightning rod on the spire sits an alloy weathercock that turns with the wind."
+      },
+      "culture_card": {
+        "zh": "峴港大教堂建造於1923年，是法國殖民時期在峴港興建的天主教堂。鐘樓頂端安裝了一隻合金製成的風向雞，兼具指示風向與警戒警醒的天主教象徵意義，故在地人暱稱「雞教堂」（Nhà thờ Con Gà）。",
+        "en": "Built in 1923 during the French colonial era, a metal weathercock sits atop its bell tower as a weather vane and a Catholic symbol of repentance, earning it the local nickname 'Rooster Church' (Nhà thờ Con Gà)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "占婆雕刻博物館",
+        "en": "Museum of Cham Sculpture"
+      },
+      "area": {
+        "zh": "海洲郡",
+        "en": "Hai Chau District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港占婆雕刻博物館是全球收藏 Cham 帝國文物最豐富的博物館。請問 Cham 帝國在歷史上主要信仰哪一種宗教並影響其雕刻藝術？",
+        "q_en": "The Museum of Cham Sculpture holds the world's largest Champa artifact collection. Which religion mainly influenced Champa history and sculpture art?",
+        "options": [
+          {
+            "zh": "印度教與佛教",
+            "en": "Hinduism and Buddhism"
+          },
+          {
+            "zh": "伊斯蘭教與天主教",
+            "en": "Islam and Catholicism"
+          },
+          {
+            "zh": "道教與神道教",
+            "en": "Taoism and Shinto"
+          },
+          {
+            "zh": "東正教與猶太教",
+            "en": "Eastern Orthodoxy and Judaism"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "館內雕刻許多濕婆神（Shiva）、梵天（Brahma）與舞空天女（Apsara）的神像。",
+        "hint_en": "Exhibits feature many statues of Shiva, Brahma, and Apsara dancers."
+      },
+      "culture_card": {
+        "zh": "占婆王國（Champa）曾統治越南中南部數百年，深受印度文化與印度教影響，後期亦融入佛教元素。博物館由法國遠東學院（EFEO）創立於1915年，完整呈現7至15世紀占婆砂岩雕刻精華。",
+        "en": "The Champa Kingdom ruled central/southern Vietnam for centuries, heavily influenced by Indian culture, Hinduism, and later Mahayana Buddhism. Founded by the French EFEO in 1915, the museum displays 7th to 15th-century sandstone carvings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廣南麵",
+        "en": "Mi Quang"
+      },
+      "area": {
+        "zh": "峴港全區",
+        "en": "Da Nang City-wide"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣南麵（Mì Quảng）是峴港與廣南省代表美食。相較於傳統越式河粉（Phở），廣南麵在食用方式與高湯份量上有何顯著特色？",
+        "q_en": "Mi Quang is a famous noodle dish from Da Nang and Quang Nam. Compared to traditional Pho, what is its distinct characteristic regarding broth and serving style?",
+        "options": [
+          {
+            "zh": "高湯極少並配米餅",
+            "en": "Very little broth and served with rice crackers"
+          },
+          {
+            "zh": "湯汁濃郁且淹沒麵條",
+            "en": "Rich broth fully submerging the noodles"
+          },
+          {
+            "zh": "完全不加高湯純乾拌",
+            "en": "Completely dry without any broth"
+          },
+          {
+            "zh": "使用冷高湯冰鎮食用",
+            "en": "Served cold with chilled broth"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "它不是大碗滿滿的湯麵，高湯僅浸潤麵條底部，且一定要捏碎香脆烤米餅搭配吃。",
+        "hint_en": "It is not a soup bowl; the concentrated broth barely covers the noodles, served with crispy sesame rice crackers."
+      },
+      "culture_card": {
+        "zh": "廣南麵（Mì Quảng）源自廣南地區，特徵是黃色或白色的寬米麵條，配上極少量的濃郁高湯、蝦仁、肉片、花生、新鮮香草與烤芝麻米餅（Bánh tráng）。傳統上高湯僅作提味，不似 Pho 為湯麵形式。",
+        "en": "Mi Quang features wide turmeric-yellow or white rice noodles, topped with pork, shrimp, peanuts, fresh herbs, and crispy sesame rice crackers, served with only a small ladle of concentrated flavorful broth."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "山茶半島靈應寺",
+        "en": "Linh Ung Pagoda (Son Tra)"
+      },
+      "area": {
+        "zh": "山茶郡",
+        "en": "Son Tra District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "山茶半島上的靈應寺擁有全越南最高的白色觀音像。這尊巨大觀音像面向大海，在在地信仰中被認為主要具有什麼神聖功能？",
+        "q_en": "The Linh Ung Pagoda on Son Tra Peninsula features Vietnam's tallest Lady Buddha statue facing the sea. What is her main sacred role in local belief?",
+        "options": [
+          {
+            "zh": "庇佑漁民與抵禦颱風",
+            "en": "Protecting fishermen and averting typhoons"
+          },
+          {
+            "zh": "祈求商業貿易興隆",
+            "en": "Blessing commercial trade prosperity"
+          },
+          {
+            "zh": "守護帝王陵寢安全",
+            "en": "Guarding royal tombs and imperial security"
+          },
+          {
+            "zh": "祈求農作物產量豐收",
+            "en": "Praying for abundant crop harvests"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "峴港為沿海港市，這尊高67公尺的觀音像面向南海保佑航海平安。",
+        "hint_en": "Da Nang is a coastal region, and the 67-meter statue looks out to sea to safeguard maritime traffic."
+      },
+      "culture_card": {
+        "zh": "山茶半島靈應寺於2010年竣工，高67公尺的觀音佛像背靠山茶山、面向大洋。當地漁民堅信觀音菩薩能庇佑船隻出海平安，並在每年雨季化解襲擊峴港的暴風雨與颱風。",
+        "en": "Completed in 2010, the 67-meter Lady Buddha at Son Tra's Linh Ung Pagoda faces the sea. Local fishermen believe she protects vessels and deflects severe typhoons away from Da Nang."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "巴拿山",
+        "en": "Ba Na Hills"
+      },
+      "area": {
+        "zh": "和榮縣",
+        "en": "Hoa Vang District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "現今熱門景點「巴拿山」擁有一座法式小鎮與佛手橋。請問這座山丘最初在20世紀初期是由法國殖民者開發作為何種用途？",
+        "q_en": "Ba Na Hills today is famous for its French Village and Golden Bridge. What was its original purpose when developed by French colonists in the early 20th century?",
+        "options": [
+          {
+            "zh": "避暑山莊度假勝地",
+            "en": "Summer hill resort"
+          },
+          {
+            "zh": "軍事防衛重鎮與砲台",
+            "en": "Military defense stronghold"
+          },
+          {
+            "zh": "橡膠與茶葉種殖基地",
+            "en": "Rubber and tea plantation"
+          },
+          {
+            "zh": "金礦與煤礦採掘場",
+            "en": "Gold and coal mining field"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "海拔近1500公尺的山上氣候涼爽，是法國官員逃離熱帶酷熱的理想場所。",
+        "hint_en": "At 1,487m elevation, the cool mountain climate was ideal for French officials escaping tropical heat."
+      },
+      "culture_card": {
+        "zh": "1919年法國殖民官員發現巴拿山氣候宜人，便將其開發為避暑勝地（Hill station），興建數百座法式別墅、飯店與網球場。隨後因戰爭廢棄，直到近代才重新轉型為主題樂園與觀光地標。",
+        "en": "In 1919, French colonizers designated Ba Na Hills as a cooler summer resort, building villas, hotels, and sports courts. After years of abandonment due to war, it was redeveloped into today's famous tourism complex."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "瀚江",
+        "en": "Han River"
+      },
+      "area": {
+        "zh": "海洲郡與山茶郡交界",
+        "en": "Hai Chau & Son Tra Districts"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港（Da Nang）的名字源自古占婆語（Chamic language）的「Danak」。請問這個古老詞彙原始含義是指什麼地理特徵？",
+        "q_en": "The name 'Da Nang' originates from the ancient Chamic word 'Danak.' What geographical feature did this ancient word originally refer to?",
+        "options": [
+          {
+            "zh": "大江河口",
+            "en": "Large river opening"
+          },
+          {
+            "zh": "神聖五指山",
+            "en": "Sacred five-finger mountain"
+          },
+          {
+            "zh": "黑色珊瑚礁",
+            "en": "Black coral reef"
+          },
+          {
+            "zh": "平坦沙灘地",
+            "en": "Flat sandy beach"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個名稱與貫穿城市並注入海洋的瀚江（Han River）水系密切相關。",
+        "hint_en": "The name is closely tied to the water body of the Han River flowing into the sea."
+      },
+      "culture_card": {
+        "zh": "峴港「Da Nang」名稱源自古占婆語「Danak」，意為「大江河口」，指瀚江注入峴港灣的位置。在明朝與越南阮朝時期，該地亦曾被稱為「沱瀯」（Cửa Hàn）或法國人稱呼的「Tourane」。",
+        "en": "The name 'Da Nang' derives from the Cham word 'Danak', meaning 'opening of a large river' (referring to the Han River estuary). Historically, it was also known as Cua Han or Tourane during the French era."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南烏魚露村",
+        "en": "Nam O Fish Sauce Village"
+      },
+      "area": {
+        "zh": "蓮昭郡",
+        "en": "Lien Chieu District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港南烏（Nam O）魚露村擁有數百年歷史，曾是獻給越南皇室的貢品。請問該村落傳統釀造魚露時最核心選用的魚種為何？",
+        "q_en": "Nam O Fish Sauce Village in Da Nang has a centuries-old history of making royal tributes. Which specific fish species is traditionally used as the main ingredient?",
+        "options": [
+          {
+            "zh": "黑背鯷魚",
+            "en": "Black anchovy"
+          },
+          {
+            "zh": "淡水鯰魚",
+            "en": "Freshwater catfish"
+          },
+          {
+            "zh": "深海鮭魚",
+            "en": "Deep-sea salmon"
+          },
+          {
+            "zh": "沿海飛魚",
+            "en": "Coastal flying fish"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種在每年農曆三月出產的小型海洋魚類（Cá cơm than）。",
+        "hint_en": "It is a small species of anchovy (Cá cơm than) harvested around the third lunar month."
+      },
+      "culture_card": {
+        "zh": "南烏（Nam O）魚露村起源於19世紀初，以純手工釀造聞名。傳統製法專門選用每年三月捕撈的「黑背鯷魚」（Cá cơm than）與海鹽，在高木桶中自然發酵長達12至15個月，其風味濃郁曾為阮朝皇室貢品。",
+        "en": "Founded in the early 19th century, Nam O village crafts fish sauce exclusively using black anchovies (Cá cơm than) caught in March and sea salt, aged naturally in wooden vats for 12-15 months. It was once a tribute to the royal court."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "𡛤水石雕村",
+        "en": "Non Nuoc Stone Carving Village"
+      },
+      "area": {
+        "zh": "五行山區",
+        "en": "Ngu Hanh Son District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於五行山腳下的𡛤水（Non Nuoc）石雕村具有數百年歷史。古代石匠最初是用何種在地天然石材進行精細彫刻而聞名？",
+        "q_en": "Located at the foot of Marble Mountains, Non Nuoc Stone Carving Village has centuries of history. What local natural stone was originally used by craftsmen?",
+        "options": [
+          {
+            "zh": "五行山大理石",
+            "en": "Marble Mountains marble"
+          },
+          {
+            "zh": "火山黑玄武岩",
+            "en": "Volcanic black basalt"
+          },
+          {
+            "zh": "紅砂岩石塊",
+            "en": "Red sandstone blocks"
+          },
+          {
+            "zh": "河床花崗岩",
+            "en": "Riverbed granite"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "此石材與當地「五行山」的英譯名稱相同，因質地細緻色彩豐富而出名。",
+        "hint_en": "The material matches the English name of the mountain range it originates from."
+      },
+      "culture_card": {
+        "zh": "𡛤水石雕村成立於18世紀末，由來自清化省的石匠開創。早期石匠直接開採五行山的大理石製作佛像與藝術品。現今為保護五行山地質結構，已全面禁止採石，雕刻原石皆改從越南其他省份引進。",
+        "en": "Established in the late 18th century, Non Nuoc village craftsmen originally mined marble directly from the Marble Mountains. Today, local quarrying is banned to conserve the natural monument, and stone is sourced from neighboring provinces."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "龍橋",
+        "en": "Dragon Bridge"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "橫跨韓江的峴港著名地標「龍橋」，其黃色巨龍造型象徵李朝的繁榮。請問這座大橋在每週六、日晚上會進行什麼標誌性的現場表演？",
+        "q_en": "Da Nang's iconic Dragon Bridge spanning the Han River symbolizes prosperity. What signature live performance does it feature every Saturday and Sunday evening?",
+        "options": [
+          {
+            "zh": "噴火與噴水秀",
+            "en": "Fire and water breathing show"
+          },
+          {
+            "zh": "燈光與傳統雷射秀",
+            "en": "Light and laser projection show"
+          },
+          {
+            "zh": "煙火與高空特技秀",
+            "en": "Fireworks and acrobatics display"
+          },
+          {
+            "zh": "水上木偶劇表演",
+            "en": "Water puppet theater performance"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這項表演結合了兩種相反元素，巨龍龍口會先後吐出震撼元素。",
+        "hint_en": "The performance combines two opposing elements emitted directly from the dragon's head."
+      },
+      "culture_card": {
+        "zh": "龍橋於2013年通車，長達666公尺。每到週末晚上9點，龍頭會先吐火三次，接著噴出大量水霧，吸引無數遊客觀看，是峴港現代建設與傳統信仰結合的象徵。",
+        "en": "Opened in 2013, the 666-meter Dragon Bridge features a weekend show at 9 PM where the dragon head breathes fire three times followed by misting water, symbolizing Da Nang's modern growth."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "五行山",
+        "en": "Marble Mountains"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港著名的「五行山」是由五座石灰岩與大理石山峰組成。請問歷史上是越南阮朝的哪一位皇帝依據東方五行學說為其正式命名的？",
+        "q_en": "The Marble Mountains consist of five limestone and marble hills. Which Nguyen Dynasty emperor officially named them based on the Five Elements theory?",
+        "options": [
+          {
+            "zh": "明命帝",
+            "en": "Emperor Minh Mang"
+          },
+          {
+            "zh": "嘉隆帝",
+            "en": "Emperor Gia Long"
+          },
+          {
+            "zh": "嗣德帝",
+            "en": "Emperor Tu Duc"
+          },
+          {
+            "zh": "保大帝",
+            "en": "Emperor Bao Dai"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是阮朝第二位皇帝，以推行漢化政策與建設順化皇城聞名。",
+        "hint_en": "He was the second emperor of the Nguyen Dynasty, known for his Sinicization policies."
+      },
+      "culture_card": {
+        "zh": "五行山（Ngu Hanh Son）由金、木、水、火、土五座山峰組成。阮朝明命帝於19世紀依五行學說命名。山中天然洞穴藏有諸多佛像與寺廟，如靈應寺與玄空洞。",
+        "en": "The Marble Mountains represent Metal, Wood, Water, Fire, and Earth. Named by Emperor Minh Mang in the 19th century, the cluster features natural caves housing Buddhist shrines."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "佔婆雕刻博物館",
+        "en": "Museum of Cham Sculpture"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於峴港的佔婆雕刻博物館收藏了世界上最豐富的佔婆王國文物。請問該博物館最初是在20世紀初由哪一個機構或國家協助建立的？",
+        "q_en": "The Museum of Cham Sculpture holds the world's finest collection of Champa artifacts. Which nation or institution helped establish it in the early 20th century?",
+        "options": [
+          {
+            "zh": "法國遠東學院",
+            "en": "French School of the Asian Far East"
+          },
+          {
+            "zh": "英國皇家地理學會",
+            "en": "Royal Geographical Society"
+          },
+          {
+            "zh": "荷蘭東印度公司",
+            "en": "Dutch East India Company"
+          },
+          {
+            "zh": "美國史密森尼學會",
+            "en": "Smithsonian Institution"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該機構是法領印度支那時期成立的著名考古與東方學學術機構（EFEO）。",
+        "hint_en": "It was a famous French archaeological institute established during Indochina period (EFEO)."
+      },
+      "culture_card": {
+        "zh": "佔婆雕刻博物館成立於1915年，由法國遠東學院（EFEO）協助興建，典藏了7世紀至15世紀佔婆文明的印度教與佛教砂岩雕刻作品，展現了美山聖地等遺址的精湛工藝。",
+        "en": "Established in 1915 by the French School of the Asian Far East (EFEO), the museum preserves sandstone sculptures from the 7th to 15th centuries, representing Champa's Hindu and Buddhist heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廣南米粉",
+        "en": "Mi Quang"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港代表性美食「廣南米粉」（Mì Quảng），其麵條常呈現鮮豔的黃色，且高湯極少。請問麵條的黃色主要來自於加入哪種天然食材？",
+        "q_en": "Mi Quang is an iconic dish in Da Nang featuring yellow noodles and concentrated broth. What natural ingredient gives the noodles their yellow color?",
+        "options": [
+          {
+            "zh": "薑黃",
+            "en": "Turmeric"
+          },
+          {
+            "zh": "藏紅花",
+            "en": "Saffron"
+          },
+          {
+            "zh": "胡蘿蔔汁",
+            "en": "Carrot juice"
+          },
+          {
+            "zh": "蛋黃粉",
+            "en": "Egg yolk powder"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種黃色香料在東南亞料理中極為常見，常用於咖哩與抗氧化調味。",
+        "hint_en": "This yellow spice is commonly used in Southeast Asian cuisine for coloring and flavor."
+      },
+      "culture_card": {
+        "zh": "廣南米粉源自廣南省（含峴港與會安），特點是扁平米粉加入薑黃染色，搭配少量的濃郁高湯、花生、烤米餅及新鮮生菜，是中越傳統勞動階級補充體力的代表飲食。",
+        "en": "Originating from Quang Nam region, Mi Quang consists of flat rice noodles tinted with turmeric, served with minimal rich broth, crushed peanuts, rice crackers, and fresh herbs."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "山茶半島靈應寺",
+        "en": "Linh Ung Pagoda on Son Tra Peninsula"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "山茶半島上的靈應寺立有一座高達67公尺的白衣觀音聖像。根據在地傳說與信仰，興建這座觀音像最初的主要宗教與社會目的是什麼？",
+        "q_en": "The Linh Ung Pagoda on Son Tra Peninsula features a 67-meter white Lady Buddha statue. According to local belief, what was the primary purpose of building it?",
+        "options": [
+          {
+            "zh": "庇佑漁民與抵禦颱風侵襲",
+            "en": "Protect fishermen and ward off typhoons"
+          },
+          {
+            "zh": "祈求農作物豐收與雨水充足",
+            "en": "Pray for bountiful harvests and rain"
+          },
+          {
+            "zh": "紀念古戰場陣亡的將士",
+            "en": "Commemorate fallen soldiers from battle"
+          },
+          {
+            "zh": "鎮壓山中的邪靈與野獸",
+            "en": "Suppress evil spirits in the mountains"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "峴港常受南海氣候影響，這座觀音像面向大海保護沿海居民安全。",
+        "hint_en": "Da Nang often faces coastal storms; the statue faces the sea to guard coastal residents."
+      },
+      "culture_card": {
+        "zh": "山茶半島靈應寺的大佛像高67公尺，面朝大海。峴港漁民相信觀音顯靈能庇佑出海平安，並在風暴季節抵禦颱風直接侵襲峴港市區，是當地重要的海洋精神寄託。",
+        "en": "Standing 67 meters tall, the Lady Buddha at Son Tra Peninsula faces the sea. Local fishermen believe she wards off disastrous typhoons and keeps mariners safe at sea."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "巴拿山",
+        "en": "Ba Na Hills"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港著名的避暑勝地巴拿山（Ba Na Hills），現以佛手橋聞名。請問該地最早是在20世紀初由誰開發作為躲避炎熱酷暑的度假山城？",
+        "q_en": "Ba Na Hills is a famous resort town known for the Golden Bridge. Who originally developed it in the early 20th century as a cool mountain getaway?",
+        "options": [
+          {
+            "zh": "法國殖民政府官員",
+            "en": "French colonial authorities"
+          },
+          {
+            "zh": "阮朝皇室貴族",
+            "en": "Nguyen Dynasty royal family"
+          },
+          {
+            "zh": "中國華商貿易商會",
+            "en": "Chinese merchant guild"
+          },
+          {
+            "zh": "葡萄牙天主教傳教士",
+            "en": "Portuguese Catholic missionaries"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "越南許多山城（如大叻、沙壩）最初皆由此西方殖民者作為避暑勝地而興建。",
+        "hint_en": "Like Da Lat and Sapa, this mountain station was founded by Western colonizers."
+      },
+      "culture_card": {
+        "zh": "巴拿山於1919年由法國殖民當局發現並闢為避暑山莊，山上海拔約1,480公尺，氣候涼爽。現今重建了法式村莊風格建築，並設有獲得世界紀錄的長途單線纜車系統。",
+        "en": "Founded in 1919 by French colonists as a high-altitude retreat, Ba Na Hills sits at nearly 1,500m elevation. It now features a replica French Village and world-record cable cars."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港大教堂",
+        "en": "Da Nang Cathedral"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "建於1923年的哥德式建築粉紅教堂「峴港大教堂」，當地人常稱其為「公雞教堂」。請問這個別名的由來是因為頂端立有什麼物件？",
+        "q_en": "Built in 1923, the pink Da Nang Cathedral is locally known as the 'Rooster Church.' What feature on top of its spire gave it this nickname?",
+        "options": [
+          {
+            "zh": "風向標上的銅製公雞",
+            "en": "A bronze rooster weather vane"
+          },
+          {
+            "zh": "避雷針上的公雞雕刻",
+            "en": "A rooster carving on the lightning rod"
+          },
+          {
+            "zh": "大鐘上的公雞圖騰",
+            "en": "A rooster emblem on the main bell"
+          },
+          {
+            "zh": "十字架基座的公雞浮雕",
+            "en": "A rooster relief on the cross base"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一座可以隨風轉動、用來指示風向的裝置。",
+        "hint_en": "It is a rooftop instrument that rotates to indicate wind direction."
+      },
+      "culture_card": {
+        "zh": "峴港大教堂（Nhà thờ Con Gà）建造於法國殖民時期，主塔頂端有一隻合金製的公雞風向標。在天主教文化中，公雞象徵警醒與悔改（源自聖經彼得三次雞叫認主典故）。",
+        "en": "Locally named 'Nhà thờ Con Gà', the cathedral features a weather vane in the shape of a rooster on its spire, symbolizing vigilance and repentance in Catholic tradition."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "海雲關",
+        "en": "Hai Van Pass"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "海雲關位於峴港與順化之間，自古以來是極為重要的軍事關隘。請問歷史上海雲關曾是哪兩個古代文明或政權的地理與文化分界線？",
+        "q_en": "Located between Da Nang and Hue, Hai Van Pass was historically a vital military pass. Which two ancient realms or powers did it serve as a boundary between?",
+        "options": [
+          {
+            "zh": "大越國與佔婆王國",
+            "en": "Dai Viet and Champa Kingdom"
+          },
+          {
+            "zh": "高棉帝國與大越國",
+            "en": "Khmer Empire and Dai Viet"
+          },
+          {
+            "zh": "扶南王國與佔婆王國",
+            "en": "Funan Kingdom and Champa Kingdom"
+          },
+          {
+            "zh": "暹羅王國與南掌王國",
+            "en": "Siam Kingdom and Lan Xang"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "北方為京族為主體的越族政權，南方則是信仰印度教為主的海洋王國。",
+        "hint_en": "The northern ethnic Viet kingdom vs. the southern Hindu maritime kingdom."
+      },
+      "culture_card": {
+        "zh": "海雲關標高496公尺，名列「天下第一雄關」。歷史上它是北方大越（Đại Việt）與南方印度化文明佔婆（Champa）的天然國界，也是南北氣候的天然分水嶺。",
+        "en": "Perched at 496m, Hai Van Pass was the historical border separating the northern Dai Viet kingdom from the southern Hindu-influenced Champa Kingdom, as well as a major climate divide."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鯨魚祠與鯨魚節",
+        "en": "Whale Temple and Festival"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港沿海漁村保有獨特的「鯨魚神」（Cá Ông）信仰。當漁民在海上發現擱淺死亡的鯨魚時，傳統上會採取什麼極具敬意的處置方式？",
+        "q_en": "Coastal fishing villages in Da Nang practice unique Whale God (Ca Ong) worship. How do traditional fishermen respectfully handle a stranded dead whale?",
+        "options": [
+          {
+            "zh": "舉行隆重葬禮並建祠供奉骨骸",
+            "en": "Hold a grand funeral and enshrine bones"
+          },
+          {
+            "zh": "將鯨骨雕刻成護身符隨身佩戴",
+            "en": "Carve whale bones into protective amulets"
+          },
+          {
+            "zh": "將其海葬送回大海深處",
+            "en": "Perform a sea burial returning it to ocean"
+          },
+          {
+            "zh": "將鯨肉分送全村以求神恩",
+            "en": "Distribute whale meat to villagers for blessings"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "漁民尊稱鯨魚為「翁魚」（Lord Whale），視為海神化身並進行神聖土葬與奉祀。",
+        "hint_en": "Fishermen address whales as 'Lord Whale', providing sacred burials for their remains."
+      },
+      "culture_card": {
+        "zh": "中越沿海漁民視鯨魚為拯救海上遇難船隻的神靈「Cá Ông」。發現死亡鯨魚的漁夫需擔任「孝子」為其主持隆重葬禮，埋葬數年後將遺骨迎入鯨魚廟（Lăng Ông）永久供奉。",
+        "en": "Central Vietnamese mariners revere whales as 'Cá Ông' (Lord Whale). Fishermen who spot a deceased whale act as chief mourners, holding elaborate funerals and enshrining the bones in dedicated temples."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "韓江市場",
+        "en": "Han Market"
+      },
+      "area": {
+        "zh": "峴港",
+        "en": "Da Nang"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "韓江市場是峴港歷史悠久的貿易中心。請問在1940年代法國殖民時期之前，該市場最初是以什麼樣的型態與地點進行交易的？",
+        "q_en": "Han Market is a historic trade center in Da Nang. Prior to the French colonial construction in the 1940s, how did traders originally conduct business here?",
+        "options": [
+          {
+            "zh": "河畔船隻與沿岸露天集市",
+            "en": "Riverside boat trading and open-air stalls"
+          },
+          {
+            "zh": "木造室內交易所",
+            "en": "Indoor wooden exchange building"
+          },
+          {
+            "zh": "磚造城堡式商場",
+            "en": "Brick castle-style commercial hub"
+          },
+          {
+            "zh": "寺廟廟會臨時攤位",
+            "en": "Temporary market stalls during temple fairs"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該市場緊鄰韓江，早期高度仰賴水路貨運與碼頭駁運。",
+        "hint_en": "Situated next to the Han River, early trade relied heavily on water transportation."
+      },
+      "culture_card": {
+        "zh": "韓江市場自19世紀起即為峴港重要商埠。最早是船隻停靠韓江邊進行農漁產品交換的露天水上集市。直到1940年代法治時期才建造了兩層樓的室內市場建築。",
+        "en": "Trading at Han Market dates back to the 19th century as an open-air riverfront market where boats docked to exchange produce. French authorities constructed the modern indoor hall in the 1940s."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "占婆雕刻博物館",
+        "en": "Museum of Cham Sculpture"
+      },
+      "area": {
+        "zh": "海洲郡",
+        "en": "Hai Chau District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港占婆雕刻博物館典藏了全球最豐富的占婆王國藝術品。這座建築最初是由哪一個國家於20世紀初協助規劃興建的？",
+        "q_en": "The Museum of Cham Sculpture in Da Nang houses the world's largest collection of Cham art. Which country assisted in planning and constructing this museum in the early 20th century?",
+        "options": [
+          {
+            "zh": "法國",
+            "en": "France"
+          },
+          {
+            "zh": "美國",
+            "en": "United States"
+          },
+          {
+            "zh": "日本",
+            "en": "Japan"
+          },
+          {
+            "zh": "中國",
+            "en": "China"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該館建於法國殖民時期，由法國遠東學院（EFEO）參與發起與設計。",
+        "hint_en": "The museum was established during the colonial era with involvement from the French School of the Asian Far East (EFEO)."
+      },
+      "culture_card": {
+        "zh": "占婆王國（Champa）曾統治越南中南部數百年。法國遠東學院於1915年設立此館，完整保存了極具歷史價值的砂岩雕刻藝術。",
+        "en": "The Champa Kingdom ruled central and southern Vietnam for centuries. The French School of the Asian Far East built this museum in 1915 to preserve valuable sandstone sculptures."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "五行山",
+        "en": "Marble Mountains"
+      },
+      "area": {
+        "zh": "五行山郡",
+        "en": "Ngu Hanh Son District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港著名的「五行山」由五座石灰岩與大理石山峰組成。請問這五座山峰是依據越南阮朝哪一位皇帝以東方五行理論命名的？",
+        "q_en": "Da Nang's famous Marble Mountains consist of five limestone peaks. Which Nguyen Dynasty emperor named these peaks based on the Five Eastern Elements?",
+        "options": [
+          {
+            "zh": "嘉隆帝",
+            "en": "Emperor Gia Long"
+          },
+          {
+            "zh": "明命帝",
+            "en": "Emperor Minh Mang"
+          },
+          {
+            "zh": "嗣德帝",
+            "en": "Emperor Tu Duc"
+          },
+          {
+            "zh": "保大帝",
+            "en": "Emperor Bao Dai"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這位皇帝是阮朝第二位君主，曾於19世紀初親自造訪此地並頒布命名。",
+        "hint_en": "He was the second emperor of the Nguyen Dynasty who visited the area in the early 19th century and officially named the mountains."
+      },
+      "culture_card": {
+        "zh": "五行山分別代表金、木、水、火、土。明命帝於1825年巡視時賜名，山中藏有眾多天然溶洞與古老佛寺。",
+        "en": "The five hills represent Metal, Wood, Water, Fire, and Earth. Emperor Minh Mang named them in 1825; they contain numerous natural caves and ancient Buddhist sanctuaries."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "龍橋",
+        "en": "Dragon Bridge"
+      },
+      "area": {
+        "zh": "海洲郡",
+        "en": "Hai Chau District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港龍橋造型靈感取自越南李朝的龍圖騰。請問龍橋設計成「金龍東向」朝向瀚江出口，在在地文化中象徵著什麼寓意？",
+        "q_en": "The design of Da Nang's Dragon Bridge is inspired by the Ly Dynasty's dragon motif. Facing east towards the sea, what symbolic meaning does it hold in local culture?",
+        "options": [
+          {
+            "zh": "紀念歷史戰役勝利",
+            "en": "Commemorating historical battle victories"
+          },
+          {
+            "zh": "鎮壓瀚江水患",
+            "en": "Suppressing Han River floods"
+          },
+          {
+            "zh": "飛向海洋與經濟繁榮",
+            "en": "Soaring towards the sea and economic prosperity"
+          },
+          {
+            "zh": "祈求農作物豐收",
+            "en": "Praying for bountiful agricultural harvests"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "金龍面向東海，象徵峴港擺脫貧困、走向現代國際與海洋貿易的企圖心。",
+        "hint_en": "The golden dragon facing the East Sea symbolizes Da Nang's ambition for modern international growth and maritime trade."
+      },
+      "culture_card": {
+        "zh": "龍橋於2013年峴港解放紀念日通車，造型靈感來自李朝龍圖騰，週末夜間的噴火噴水秀更成為峴港的重要地標盛事。",
+        "en": "Opened on Da Nang's liberation anniversary in 2013, the bridge's design recalls Ly Dynasty art, featuring weekend fire and water shows that attract huge crowds."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "山茶半島靈應寺",
+        "en": "Linh Ung Pagoda on Son Tra Peninsula"
+      },
+      "area": {
+        "zh": "山茶郡",
+        "en": "Son Tra District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "山茶半島靈應寺擁有一座高達67公尺的全白觀音像。當地漁民與居民虔誠信仰這尊觀音像，相信祂主要能發揮何種神聖庇佑？",
+        "q_en": "The Linh Ung Pagoda on Son Tra Peninsula features a 67-meter white Lady Buddha statue. What primary divine protection do local fishermen and residents believe she provides?",
+        "options": [
+          {
+            "zh": "抵禦颱風與守護出海安全",
+            "en": "Shielding from typhoons and keeping fishermen safe"
+          },
+          {
+            "zh": "賜予學子考試順利",
+            "en": "Granting academic success for students"
+          },
+          {
+            "zh": "求取商業談判成功",
+            "en": "Ensuring success in business negotiations"
+          },
+          {
+            "zh": "招財進寶與家族延續",
+            "en": "Attracting wealth and family lineage continuity"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "山茶半島位於峴港東北側，這尊面向大海的觀音被認為能庇佑沿海少受風暴侵襲。",
+        "hint_en": "Located on the northeast peninsula facing the sea, Lady Buddha is believed to protect the coastal city from devastating typhoons."
+      },
+      "culture_card": {
+        "zh": "這尊觀音像內部共17層，為越南最高觀音像。傳說寺廟建成後，峴港受強烈颱風直襲的頻率顯著下降，成為在地漁民的精神寄託。",
+        "en": "Standing 67 meters tall with 17 interior stories, it is Vietnam's tallest Buddha statue. Locals deeply believe her presence wards off destructive storms."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港大教堂",
+        "en": "Da Nang Cathedral"
+      },
+      "area": {
+        "zh": "海洲郡",
+        "en": "Hai Chau District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港大教堂以粉紅色哥德式建築聞名，在地人常稱其為「雞教堂」。請問這個特殊的在地別名是源自於建築上的哪個細節？",
+        "q_en": "Da Nang Cathedral, famous for its pink Gothic architecture, is locally nicknamed the 'Rooster Church.' Which architectural detail gave rise to this unique nickname?",
+        "options": [
+          {
+            "zh": "大門兩側的公雞石雕",
+            "en": "Rooster stone sculptures flanking the entrance"
+          },
+          {
+            "zh": "花窗玻璃上的公雞圖騰",
+            "en": "Rooster motifs on stained glass windows"
+          },
+          {
+            "zh": "鐘樓內部的公雞形銅鐘",
+            "en": "A rooster-shaped bronze bell inside the tower"
+          },
+          {
+            "zh": "主塔頂端的風向雞雕像",
+            "en": "The weathercock statue atop the main spire"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "注意看教堂最高處的天主教堂尖塔，頂端有一隻作為風向標的金屬公雞。",
+        "hint_en": "Look at the highest point of the main steeple; there is a metal rooster functioning as a weather vane."
+      },
+      "culture_card": {
+        "zh": "峴港大教堂建於1923年法國殖民時期，塔頂的公雞風向標具有聖經彼得三次認主的警示含義，是峴港唯一的法國殖民時代天主教堂。",
+        "en": "Built in 1923 during French rule, the cathedral features a weathercock on its spire referencing Saint Peter's betrayal, making it a key colonial landmark."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廣南麵",
+        "en": "Mi Quang Noodles"
+      },
+      "area": {
+        "zh": "峴港市區",
+        "en": "Da Nang City Center"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣南麵（Mì Quảng）是峴港與廣南省代表性美食。相較於河內或胡志明市的湯麵，廣南麵在食用與湯頭呈現上有何獨特文化特色？",
+        "q_en": "Mi Quang is a signature dish of Da Nang and Quang Nam. Compared to soup noodles in Hanoi or Ho Chi Minh City, what is its unique culinary tradition?",
+        "options": [
+          {
+            "zh": "湯汁極少且濃郁如醬汁",
+            "en": "Very little, highly concentrated broth like sauce"
+          },
+          {
+            "zh": "必須完全食用冷湯底",
+            "en": "Must be eaten completely with cold broth"
+          },
+          {
+            "zh": "僅使用牛肉與純白高湯",
+            "en": "Uses exclusively beef and clear white stock"
+          },
+          {
+            "zh": "食用時不可加任何生菜",
+            "en": "Eaten strictly without any fresh herbs or vegetables"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這道菜介於乾拌麵與湯麵之間，高湯僅浸潤麵條底部，常搭配米餅一同享用。",
+        "hint_en": "It sits between a dry and soup noodle dish; the flavorful broth only wets the bottom of the bowl and is served with rice crackers."
+      },
+      "culture_card": {
+        "zh": "廣南麵使用加入薑黃色澤的寬米麵，高湯極為濃縮，淋量僅蓋過麵底。食用時加入花生、米餅與大量新鮮生菜，展現中部農村實用飲食智慧。",
+        "en": "Featuring wide turmeric-tinted noodles, Mi Quang uses a shallow ladle of intense broth, topped with peanuts, sesame rice crackers, and fresh greens."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "巴拿山",
+        "en": "Ba Na Hills"
+      },
+      "area": {
+        "zh": "和榮縣",
+        "en": "Hoa Vang District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "現今為熱門度假勝地的巴拿山，在20世紀初法國殖民時期，最初建立這座山頭聚落的主要歷史功能是什麼？",
+        "q_en": "Today a popular resort, what was the primary historical function of Ba Na Hills when it was first established by French colonists in the early 20th century?",
+        "options": [
+          {
+            "zh": "軍事要塞與防禦碉堡",
+            "en": "A military fortress and defense bunker"
+          },
+          {
+            "zh": "法國官員避暑與療養勝地",
+            "en": "A hill station and sanatorium for French officials"
+          },
+          {
+            "zh": "開採鐵礦與橡膠農場",
+            "en": "An iron mining center and rubber plantation"
+          },
+          {
+            "zh": "監禁政治犯的秘密監獄",
+            "en": "A secret prison for political detainees"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "巴拿山海拔約1,400公尺，氣候涼爽，是法國人在炎熱越南氣候下尋求涼爽的勝地。",
+        "hint_en": "Located 1,400 meters above sea level with a cool climate, French settlers developed it as a hill station to escape tropical heat."
+      },
+      "culture_card": {
+        "zh": "1919年法國殖民當局將巴拿山開發為避暑勝地，興建了數百座法式別墅與療養院。如今這裡重現了法式村莊風格，成為峴港地標。",
+        "en": "In 1919, French colonizers established a hill station here with hundreds of villas and sanatoriums to escape the heat, inspiring today's French Village."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "𡵌水石雕村",
+        "en": "Non Nuoc Stone Carving Village"
+      },
+      "area": {
+        "zh": "五行山郡",
+        "en": "Ngu Hanh Son District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於五行山腳下的𡵌水石雕村擁有數百年歷史。為了保護五行山自然景觀，當地現代石雕工藝材料發生了什麼轉變？",
+        "q_en": "Located at the base of Marble Mountains, Non Nuoc Village has a centuries-old carving tradition. To protect the mountains, how has raw material sourcing evolved?",
+        "options": [
+          {
+            "zh": "禁止採掘五行山石改由外省進口",
+            "en": "Mining Marble Mountains was banned, importing stone instead"
+          },
+          {
+            "zh": "全面改用人工水泥與塑膠模具",
+            "en": "Switched entirely to artificial cement and plastic molds"
+          },
+          {
+            "zh": "僅能使用瀚江河底的海底沉積石",
+            "en": "Restricted strictly to riverbed sediment from the Han River"
+          },
+          {
+            "zh": "停產大型雕像改做小型木雕",
+            "en": "Ceased large statues to focus exclusively on wood carvings"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "為防止生態毀壞與山體崩塌，政府已嚴格禁止直接挖鑿五行山本身的石頭。",
+        "hint_en": "To prevent environmental damage, local authorities banned quarrying stone directly from the Marble Mountains themselves."
+      },
+      "culture_card": {
+        "zh": "𡵌水石雕村始於18世紀，已被列為國家無形文化資產。雖然傳統來自五行山大理石，現今工匠均使用自清化省或國外進口的石材進行精細創作。",
+        "en": "Originating in the 18th century, this national intangible heritage craft now uses marble imported from other provinces or overseas to preserve the local natural site."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "峴港求魚節",
+        "en": "Cau Ngu Festival"
+      },
+      "area": {
+        "zh": "清溪郡",
+        "en": "Thanh Khe District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港沿海漁村每年會舉辦隆重的「求魚節」（Lễ hội Cầu Ngư）。漁民在節慶中祭拜被尊稱為「翁魚」（Cá Ông）的哪種海洋生物？",
+        "q_en": "Coastal fishing villages in Da Nang hold the grand Cau Ngu Festival annually. Which marine creature, venerated as 'Ca Ong', is worshipped in this tradition?",
+        "options": [
+          {
+            "zh": "巨型綠蠵龜",
+            "en": "Giant green sea turtles"
+          },
+          {
+            "zh": "鬼蝠魟",
+            "en": "Manta rays"
+          },
+          {
+            "zh": "鯨魚與海豚",
+            "en": "Whales and dolphins"
+          },
+          {
+            "zh": "雙髻鯊",
+            "en": "Hammerhead sharks"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "這種生物在海上風浪大時經常陪伴船隻，被越南中部漁民奉為救難的神靈守護者。",
+        "hint_en": "Considered guardians of the sea, these large mammals are believed to save fishermen during dangerous storms."
+      },
+      "culture_card": {
+        "zh": "越南中部漁民將鯨魚尊稱為「翁魚」（Cá Ông，意為鯨魚爺爺）。若有鯨魚擱淺死亡，漁民會為其舉行隆重安葬儀式並建祠供奉，求魚節正是此信仰的展現。",
+        "en": "Central Vietnamese fishermen revere whales as 'Ca Ong' (Lord Whale). Dead stranded whales are given elaborate funeral rituals and shrines, honored during Cau Ngu."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "dan_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "瀚江旋轉橋",
+        "en": "Han River Swing Bridge"
+      },
+      "area": {
+        "zh": "海洲郡",
+        "en": "Hai Chau District"
+      },
+      "scene_img": "assets/danang/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "峴港瀚江上的「瀚江橋」是越南第一座可旋轉的橋樑。請問當初設計這座橋樑中軸能夠旋轉90度的最主要實用功能是什麼？",
+        "q_en": "The Han River Bridge is Vietnam's first swing bridge. What was the primary practical function of designing its central span to rotate 90 degrees?",
+        "options": [
+          {
+            "zh": "調節豪雨期間的瀚江水流",
+            "en": "Regulating Han River flow during heavy rains"
+          },
+          {
+            "zh": "讓大型商船夜間通過河道",
+            "en": "Allowing large cargo ships to pass at night"
+          },
+          {
+            "zh": "作為極端颱風時的避風洩洪設施",
+            "en": "Functioning as a flood release gate during typhoons"
+          },
+          {
+            "zh": "僅供週末觀光燈光秀表演",
+            "en": "Serving strictly as a weekend light show performance"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "在半夜特定時間，橋面會旋轉開來，打開河道供航道上的船隻穿過。",
+        "hint_en": "Late at night, the middle section rotates to clear the river passage for maritime vessel traffic."
+      },
+      "culture_card": {
+        "zh": "瀚江大橋建於1998至2000年間，由峴港市民捐款籌建，象徵市民凝聚力。午夜旋轉90度是為了讓大型船舶駛入港口，現已成為獨特的深夜景觀。",
+        "en": "Built around 2000 funded largely by local donations, the bridge rotates 90 degrees around midnight to let cargo shipping pass, remaining a unique symbol of Da Nang."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

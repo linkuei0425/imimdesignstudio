@@ -9,9 +9,24 @@
     "en": "China"
   },
   "theme_color": "#991b1b",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "hon_hc042",
+    "hon_hc037",
+    "hon_hc034",
+    "hon_hc047",
+    "hon_hc001",
+    "hon_hc028",
+    "hon_hc017",
+    "hon_hc023",
+    "hon_hc009",
+    "hon_hc004",
+    "hon_hc024",
+    "hon_hc019",
+    "hon_hc029",
+    "hon_hc006",
+    "hon_hc016",
     "hon_450",
     "hon_470",
     "hon_499",
@@ -96,22 +111,7 @@
     "hon_415",
     "hon_210",
     "hon_153",
-    "hon_403",
-    "hon_411",
-    "hon_006",
-    "hon_429",
-    "hon_150",
-    "hon_434",
-    "hon_097",
-    "hon_346",
-    "hon_371",
-    "hon_447",
-    "hon_005",
-    "hon_423",
-    "hon_322",
-    "hon_125",
-    "hon_341",
-    "hon_273"
+    "hon_403"
   ],
   "spots": [
     {
@@ -30803,6 +30803,3056 @@
         "tip_zh": "份量與飽足感較足｜建議先抓好食量再加點配菜或主食",
         "tip_en": "Suited for a full meal or sharing · Pair mains with a refreshing drink or soup (Focus: noodles & broth)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "hon_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "長洲玉虛宮與北帝廟",
+        "en": "Pak Tai Temple, Cheung Chau"
+      },
+      "area": {
+        "zh": "離島區",
+        "en": "Islands District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "長洲每年舉辦著名的「太平清醮」，其中「搶包山」活動聞名遐邇。這項歷史悠久的傳統民俗節慶，最初舉辦的最主要歷史宗教育空背景是什麼？",
+        "q_en": "Cheung Chau holds the famous Bun Festival every year featuring the 'bun scrambling' event. What was the original historical and religious background of this tradition?",
+        "options": [
+          {
+            "zh": "祭祀海神祈求航海平安",
+            "en": "To pray to the sea goddess for smooth sailing"
+          },
+          {
+            "zh": "驅除瘟疫與祭奠孤魂野鬼",
+            "en": "To dispel a plague and appease wandering spirits"
+          },
+          {
+            "zh": "慶祝清朝軍事戰役勝利",
+            "en": "To celebrate a Qing dynasty military victory"
+          },
+          {
+            "zh": "祈求農作物秋季大豐收",
+            "en": "To pray for a bountiful autumn harvest"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "與19世紀末長洲爆發的一場嚴重傳染病有關，居民請來北帝神像巡遊以求平安。",
+        "hint_en": "It relates to a severe plague outbreak in the late 19th century; locals paraded Pak Tai to pray for protection."
+      },
+      "culture_card": {
+        "zh": "長洲太平清醮於2011年列入國家級非物質文化遺產。清朝光緒年間長洲發生瘟疫，居民請來北帝坐鎮並設醮酬神、發放平安包賑濟孤魂，隨後疫情平息，這項習俗遂延續至今。",
+        "en": "Inscribed as national intangible cultural heritage in 2011, the Cheung Chau Bun Festival originated in the Qing dynasty after a plague ended when residents paraded Pak Tai and distributed safety buns to wandering spirits."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘭芳園",
+        "en": "Lan Fong Yuen"
+      },
+      "area": {
+        "zh": "中西區",
+        "en": "Central and Western District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "港式飲食文化代表「絲襪奶茶」聞名海外，但其實調製過程並未真正使用絲襪。請問這個獨特名稱的由來是什麼？",
+        "q_en": "Hong Kong-style 'Silk Stocking Milk Tea' is world-famous, but real silk stockings are not used. What is the true origin of this iconic name?",
+        "options": [
+          {
+            "zh": "棉質濾茶袋經重複沖泡染成棕色酷似絲襪",
+            "en": "Cotton filter bags dyed brown from tea leaves resembled silk stockings"
+          },
+          {
+            "zh": "創辦人最初確實使用妻子舊絲襪作為過濾網",
+            "en": "The founder originally used his wife's old stockings as tea strainers"
+          },
+          {
+            "zh": "奶茶口感極度滑順如絲襪質地而得名",
+            "en": "It was named for its silky smooth texture akin to stockings"
+          },
+          {
+            "zh": "殖民時期為吸引外籍客商設計的營銷名稱",
+            "en": "A marketing name designed to attract foreign traders during colonial times"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "觀察長年使用布袋沖泡香濃紅茶後的顏色變化與形狀。",
+        "hint_en": "Look at the color and shape of cotton bags after repeated brewing of strong black tea."
+      },
+      "culture_card": {
+        "zh": "港式絲襪奶茶創始於中環蘭芳園。師傅將數種紅茶放入特製細密棉布袋中反覆拉茶，布袋長年被茶汁浸染成深褐色，外觀宛如婦女絲襪，顧客笑稱其為「絲襪奶茶」，成為香港非物質文化遺產。",
+        "en": "Invented at Lan Fong Yuen, the tea is brewed through a dense cotton bag. Over time, tea stains turn the bag dark brown, resembling a silk stocking. The nickname stuck and became a hallmark of HK food culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鵝頸橋",
+        "en": "Canal Road Flyover"
+      },
+      "area": {
+        "zh": "灣仔區",
+        "en": "Wan Chai District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "香港灣仔鵝頸橋下常見阿婆拿舊鞋「打小人」。這項民間巫術傳統儀式中，拜祭儀式通常會使用紙老虎，其主要的作用為何？",
+        "q_en": "Under the Canal Road Flyover, practitioners use shoes for 'Villain Hitting'. In this traditional folk ritual, what is the primary purpose of using a paper tiger?",
+        "options": [
+          {
+            "zh": "象徵打人者如老虎般勇猛頑強",
+            "en": "Symbolizes the hitter's tiger-like courage"
+          },
+          {
+            "zh": "鎮壓並威嚇小人使其不敢作惡",
+            "en": "Intimidates and suppresses evil rivals"
+          },
+          {
+            "zh": "以豬肉餵食紙老虎以塞住惡人嘴舌",
+            "en": "Feeds pork to the paper tiger to block malicious tongues"
+          },
+          {
+            "zh": "代表被懲罰的小人最終化身為老虎",
+            "en": "Represents the punished villain turning into a tiger"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "儀式中有「祭白虎」環節，會用肥豬肉抹在紙老虎嘴上。",
+        "hint_en": "In the 'Sacrifice to White Tiger' step, lard/pork is smeared on the paper tiger's mouth."
+      },
+      "culture_card": {
+        "zh": "打小人是粵港地區的傳統巫術習俗，驚蟄日最為盛行。鵝頸橋因地形處於陰陽交界三叉路口被視為最佳地點。儀式包含祭白虎，即用豬肉塞住紙老虎嘴巴，象徵讓小人無處張口傷人。",
+        "en": "Villain Hitting is a traditional Cantonese practice most popular during Jingzhe. Canal Road Flyover's intersection is deemed ideal. Sacrificing pork to a paper tiger symbolizes sealing bad mouths to prevent harm."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "嗇色園黃大仙祠",
+        "en": "Sik Sik Yuen Wong Tai Sin Temple"
+      },
+      "area": {
+        "zh": "黃大仙區",
+        "en": "Wong Tai Sin District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名的黃大仙祠以「有求必應」著稱，香火鼎盛。該廟宇在宗教信仰結構上，展現了香港極具特色的哪一種宗教融合現象？",
+        "q_en": "Wong Tai Sin Temple is renowned for granting wishes. In terms of religious architecture and belief, what unique Hong Kong religious syncretism does it represent?",
+        "options": [
+          {
+            "zh": "儒、釋、道三教合一",
+            "en": "Integration of Confucianism, Buddhism, and Taoism"
+          },
+          {
+            "zh": "道教與伊斯蘭教結合",
+            "en": "Combination of Taoism and Islam"
+          },
+          {
+            "zh": "佛教與天主教共同祭祀",
+            "en": "Joint worship of Buddhism and Catholicism"
+          },
+          {
+            "zh": "神道教與本土民間信仰",
+            "en": "Shintoism and local folk beliefs"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "祠內除供奉赤松黃大仙（道教）外，亦供奉觀音（佛教）與孔子（儒家）。",
+        "hint_en": "Besides Taoist Wong Tai Sin, the complex also honors Guanyin (Buddhism) and Confucius (Confucianism)."
+      },
+      "culture_card": {
+        "zh": "黃大仙祠由嗇色園管理，崇奉「三教同源」（道教赤松子、佛教觀音菩薩、儒家孔聖先師）。廟宇建築揉合傳統中國宮殿特色，每年農曆新年吸引大量信眾爭相頭炷香。",
+        "en": "Managed by Sik Sik Yuen, Wong Tai Sin Temple blends Taoism, Buddhism, and Confucianism. Its traditional Chinese palace architecture attracts huge crowds offering first incense sticks at Lunar New Year."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "九龍寨城公園",
+        "en": "Kowloon Walled City Park"
+      },
+      "area": {
+        "zh": "九龍城區",
+        "en": "Kowloon City District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "歷史上的「九龍寨城」曾是世界人口密度最高的地方，並形成獨特的「三不管」地帶。請問這個「三不管」歷史成因與哪項國際條約有關？",
+        "q_en": "Historically, Kowloon Walled City was the world's most densely populated enclave, creating a 'three-no-man's-land'. Which historical treaty caused this unique status?",
+        "options": [
+          {
+            "zh": "《南京條約》劃界不設防",
+            "en": "Treaty of Nanking leaving borders undefended"
+          },
+          {
+            "zh": "《展拓香港界址專條》保留清朝官署轄權",
+            "en": "Convention for the Extension of Hong Kong Territory retaining Qing jurisdiction"
+          },
+          {
+            "zh": "《北京條約》將寨城割讓給英國",
+            "en": "Convention of Peking ceding the Walled City to Britain"
+          },
+          {
+            "zh": "《中英聯合聲明》設立特別行政區",
+            "en": "Sino-British Joint Declaration creating the SAR"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "1898年簽署租借新界條約時，特別註明清朝官吏仍可駐紮於寨城內。",
+        "hint_en": "When Britain leased the New Territories in 1898, a clause allowed Qing officials to stay in the city."
+      },
+      "culture_card": {
+        "zh": "1898年《展拓香港界址專條》租借新界時，清朝堅持保留九龍寨城管轄權。後因中英爭議導致雙方皆無法有效執法，形成「香港政府不敢管、英國政府不想管、中國政府不能管」的傳奇真空區。",
+        "en": "The 1898 convention leased the New Territories but retained Qing jurisdiction over the Walled City. Diplomatic disputes left it a legal vacuum where neither British nor Chinese authorities exercised direct rule."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "香港滙豐總行大樓與中銀大廈",
+        "en": "HSBC Main Building & Bank of China Tower"
+      },
+      "area": {
+        "zh": "中西區",
+        "en": "Central and Western District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1980年代中銀大廈竣工後因外觀似三稜鋼刀引起風水爭議。當時鄰近的香港滙豐總行大樓為抵擋煞氣，在頂樓特別採取了什麼建築風水設置？",
+        "q_en": "When the Bank of China Tower opened in the 1980s, its sharp knife-like shape sparked Feng Shui debate. How did the nearby HSBC Building respond on its roof?",
+        "options": [
+          {
+            "zh": "懸掛大型金屬八卦鏡化解煞氣",
+            "en": "Hung a giant metal Bagua mirror"
+          },
+          {
+            "zh": "安裝兩台形似大砲的擦窗機吊臂正對中銀",
+            "en": "Installed two maintenance cranes resembling cannons pointing at BOC"
+          },
+          {
+            "zh": "種植一排高大的竹林以柔克剛",
+            "en": "Planted a high bamboo barrier"
+          },
+          {
+            "zh": "建造一座大型噴泉池以水化刀煞",
+            "en": "Built a large fountain pool to neutralize the blade"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "滙豐在大樓頂端安裝了看似防空武器的維修設施。",
+        "hint_en": "HSBC installed maintenance gear on its roof that strikingly resembles anti-aircraft artillery."
+      },
+      "culture_card": {
+        "zh": "中銀大廈銳利的幾何刀刃外型被傳統風水視為煞氣直衝周邊。滙豐總行大樓隨後在頂樓加裝兩台長達17公尺的鋼鐵擦窗吊臂，型態極似高射砲正對中銀，成為香港商業區津津樂道的風水傳奇。",
+        "en": "The sharp triangular edges of BOC Tower were viewed as Feng Shui 'blades'. HSBC installed two 17-meter maintenance cranes on its roof, pointing like cannons toward BOC to counteract the perceived negative energy."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "港式茶餐廳",
+        "en": "Hong Kong Cha Chaan Teng"
+      },
+      "area": {
+        "zh": "全香港",
+        "en": "Territory-wide"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "菠蘿包是香港極具代表性的平民美食，但傳統菠蘿包內完全沒有菠蘿（鳳梨）。請問這款麵包當初被命名為「菠蘿包」的原因是什麼？",
+        "q_en": "Pineapple bun is an iconic Hong Kong treat, yet traditional versions contain no pineapple. What was the origin of its name?",
+        "options": [
+          {
+            "zh": "早期烘焙時會加入鳳梨濃縮汁提味",
+            "en": "Pineapple juice was added during early recipe baking"
+          },
+          {
+            "zh": "頂層砂糖酥皮烘烤裂開後狀似菠蘿外皮",
+            "en": "The baked sugary crust cracks to resemble pineapple skin"
+          },
+          {
+            "zh": "早年由外國傳教士從台灣引進的譯名",
+            "en": "It was translated from a recipe introduced by missionaries from Taiwan"
+          },
+          {
+            "zh": "麵包外觀形狀圓潤金黃似整顆菠蘿果實",
+            "en": "Its round golden shape resembled a whole pineapple fruit"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "觀察麵包頂部那層特製酥皮經過烘烤膨脹後的紋路變化。",
+        "hint_en": "Observe the pattern on the sweet crispy topping after it expands during baking."
+      },
+      "culture_card": {
+        "zh": "菠蘿包源於1960年代香港冰室。麵包師傅在普通餐包上覆蓋由砂糖、豬油、麵粉及雞蛋製成的酥皮，經烘烤後酥皮表面自然破裂呈凹凸凹陷的網狀紋路，酷似菠蘿外皮而得名，現已列入香港非物質文化遺產。",
+        "en": "Originating in 1960s bing sutts, bakers topped plain buns with a lard and sugar paste. Baking caused the crust to crack into a checkered golden pattern resembling pineapple skin, giving the famous bun its name."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大澳水鄉",
+        "en": "Tai O Fishing Village"
+      },
+      "area": {
+        "zh": "離島區",
+        "en": "Islands District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大澳被譽為「香港威尼斯」，以獨特的「棚屋」景色聞名。這種興建在水上的木製高腳房屋，最初是哪一個傳統族群為了適應水上生活而建造的？",
+        "q_en": "Known as the 'Venice of Hong Kong', Tai O is famous for stilt houses (Pang Uk). Which traditional seafaring community originally built them?",
+        "options": [
+          {
+            "zh": "客家族群",
+            "en": "Hakka people"
+          },
+          {
+            "zh": "蛑民（水上人）",
+            "en": "Tanka (boat people)"
+          },
+          {
+            "zh": "圍頭族群",
+            "en": "Weitou people"
+          },
+          {
+            "zh": "鶴佬族群",
+            "en": "Hoklo people"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "香港四大原住族群之一，傳統上以船為家、不習慣陸地生活。",
+        "hint_en": "One of Hong Kong's four indigenous groups, traditionally living on boats rather than mainland soil."
+      },
+      "culture_card": {
+        "zh": "蛑民（水上人）世代居住於漁船上，因認為陸上生活缺乏安全感，便在河涌交錯的水岸用坤甸木與鐵皮搭起高腳「棚屋」。棚屋戶戶相連，構成了大澳最具特色的漁村文化景觀。",
+        "en": "The Tanka (boat people) spent generations living on vessels. When settling near shores, they built Pang Uk—elevated wooden stilt houses over water channels—creating Tai O's distinctive architectural heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "天星小輪",
+        "en": "Star Ferry"
+      },
+      "area": {
+        "zh": "中西區 / 油尖旺區",
+        "en": "Central & Western / Yau Tsim Mong District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "穿梭維多利亞港的天星小輪歷史逾百年。其前身「九龍渡海小輪公司」由波斯商人吉布利創立，請問當時船隊名稱全部皆以什麼字眼命名？",
+        "q_en": "Operating across Victoria Harbour for over a century, Star Ferry was founded by a Parsi businessman. What common word was used to name every ferry in the fleet?",
+        "options": [
+          {
+            "zh": "「星」字（如晨星、天星）",
+            "en": "'Star' (e.g., Morning Star)"
+          },
+          {
+            "zh": "「海」字（如海龍、海風）",
+            "en": "'Sea' (e.g., Sea Dragon)"
+          },
+          {
+            "zh": "「維」字（如維多利亞、維港）",
+            "en": "'Vic' (e.g., Victoria)"
+          },
+          {
+            "zh": "「港」字（如香港、九龍）",
+            "en": "'Port' (e.g., Hong Kong)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "創辦人吉布利熱愛詩歌，其靈感源自詩句「閃耀之星」。公司名稱亦由此而來。",
+        "hint_en": "Founder Dorabjee Naoroji Mithaiwala was inspired by poetry about shining stars."
+      },
+      "culture_card": {
+        "zh": "1888年波斯商人吉布利創辦渡輪服務，首艘蒸汽小輪命名為「曉星號」（Morning Star）。隨後增加的渡輪船名全數帶有「星」字（如金星、銀星）。1898年九龍倉收購後正式命名為「天星小輪公司」。",
+        "en": "Founded in 1888 by Parsi merchant Dorabjee Naoroji Mithaiwala, the service began with the steamboat 'Morning Star'. All subsequent vessels included the word 'Star', leading to the company's official name in 1898."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西貢海鮮街",
+        "en": "Sai Kung Seafood Street"
+      },
+      "area": {
+        "zh": "西貢區",
+        "en": "Sai Kung District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在香港傳統漁民文化與餐桌禁忌中，品嚐整條蒸魚時切忌將魚身翻面（翻魚）。請問這項禁忌背後的傳統迷信隱喻是什麼？",
+        "q_en": "In traditional Hong Kong dining etiquette rooted in maritime heritage, one must never flip a whole cooked fish. What is the symbolic taboo behind this?",
+        "options": [
+          {
+            "zh": "翻魚象徵漁船在海上翻覆沉沒",
+            "en": "Flipping symbolizes a capsized fishing boat at sea"
+          },
+          {
+            "zh": "翻魚代表招致家庭不和與夫妻反目",
+            "en": "Flipping represents domestic disharmony"
+          },
+          {
+            "zh": "翻魚會破壞魚骨結構與肉質風味",
+            "en": "Flipping ruins the bone structure and meat flavor"
+          },
+          {
+            "zh": "翻魚暗示對廚師烹飪技術不滿",
+            "en": "Flipping signals insult to the chef's culinary skills"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "漁民靠海吃海，最忌諱與海上船隻意外有關的動作與言語。",
+        "hint_en": "Fishermen relies heavily on sea safety, tabooing actions associated with boat accidents."
+      },
+      "culture_card": {
+        "zh": "香港由漁村發展而來，飲食文化深受水上人影響。吃蒸魚時將魚翻過來（翻魚），「翻」字與「翻船」諧音聯想，被視為極不吉利。正確吃法是用筷子將魚骨挑起，繼續吃底下的魚肉。",
+        "en": "Originating from local fishing communities, flipping a steamed fish is associated with 'flipping a boat' (capsizing). To get to the bottom half, diners remove the backbone instead of flipping the fish."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "長洲玉虛宮",
+        "en": "Cheung Chau Yuk Hui Temple"
+      },
+      "area": {
+        "zh": "長洲",
+        "en": "Cheung Chau"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "長洲每年舉辦的「太平清醮」名揚海外，這項盛大的傳統節慶最早起源於清朝末年，當初當地居民舉辦此祭典的主要目的為何？",
+        "q_en": "The Cheung Chau Jiao Festival is famous worldwide. Originating in the late Qing dynasty, what was the primary purpose of holding this ritual initially?",
+        "options": [
+          {
+            "zh": "驅逐瘟疫與祭祀孤魂",
+            "en": "Dispel plague and appease spirits"
+          },
+          {
+            "zh": "慶祝漁穫豐收",
+            "en": "Celebrate a bountiful fish harvest"
+          },
+          {
+            "zh": "紀念天后娘娘誕辰",
+            "en": "Commemorate the birthday of Tin Hau"
+          },
+          {
+            "zh": "祈求航海貿易順利",
+            "en": "Pray for smooth maritime trade"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "清朝末年長洲曾爆發嚴重的傳染病，居民向 Pak Tai（北帝）祈求平安。",
+        "hint_en": "A severe epidemic broke out in Cheung Chau in the late Qing dynasty, leading residents to pray to Pak Tai."
+      },
+      "culture_card": {
+        "zh": "長洲太平清醮於2011年列入國家級非物質文化遺產。除了著名的「搶包山」活動，祭典期間全島居民會恪守齋戒，展現對神明與傳統文化的敬畏。",
+        "en": "Listed as a national intangible cultural heritage in 2011, the festival features the famous Bun Scramble. Island residents observe a strict vegetarian diet during the festival."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鵝頸橋",
+        "en": "Canal Road Flyover"
+      },
+      "area": {
+        "zh": "銅鑼灣",
+        "en": "Causeway Bay"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於銅鑼灣鵝頸橋下的「打小人」是香港著名的無形文化資產。請問民間傳統中，哪一個節氣被認為是實施打小人儀式的最佳時機？",
+        "q_en": "'Villain hitting' under the Canal Road Flyover is a famous intangible heritage of Hong Kong. Which solar term is traditionally considered the best time for this ritual?",
+        "options": [
+          {
+            "zh": "驚蟄",
+            "en": "Jingzhe (Awakening of Insects)"
+          },
+          {
+            "zh": "立春",
+            "en": "Lichun (Beginning of Spring)"
+          },
+          {
+            "zh": "清明",
+            "en": "Qingming (Tomb Sweeping Day)"
+          },
+          {
+            "zh": "冬至",
+            "en": "Dongzhi (Winter Solstice)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個節氣象徵萬物復甦、害蟲萌動，因此民間會在特別這天祭白虎、驅趕小人。",
+        "hint_en": "This solar term symbolizes the awakening of insects and harmful pests, making it the ideal time to ward off villains."
+      },
+      "culture_card": {
+        "zh": "「打小人」由拜神婆主持，以舊鞋拍打紙人象徵驅走厄運。鵝頸橋因三叉路口煞氣重，被認為是驅煞打小人的最佳風水寶地。",
+        "en": "Conducted by villain hitters using old shoes to beat paper figures, this ritual aims to expel bad luck. The intersection under Canal Road Flyover is considered geographically ideal for releasing negative energy."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "嗇色園黃大仙祠",
+        "en": "Sik Sik Yuen Wong Tai Sin Temple"
+      },
+      "area": {
+        "zh": "黃大仙",
+        "en": "Wong Tai Sin"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "嗇色園黃大仙祠是香港香火最鼎盛的廟宇之一，其宗教特色為「三教融合」。請問這「三教」是指哪三個宗教？",
+        "q_en": "Sik Sik Yuen Wong Tai Sin Temple is one of Hong Kong's most popular temples, famous for blending three religions. Which three religions are they?",
+        "options": [
+          {
+            "zh": "儒、釋、道",
+            "en": "Confucianism, Buddhism, Taoism"
+          },
+          {
+            "zh": "道、釋、回",
+            "en": "Taoism, Buddhism, Islam"
+          },
+          {
+            "zh": "儒、道、景",
+            "en": "Confucianism, Taoism, Nestorianism"
+          },
+          {
+            "zh": "釋、道、基督",
+            "en": "Buddhism, Taoism, Christianity"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "黃大仙主奉道教仙人，但也同時供奉孔子（儒）與觀音（釋）。",
+        "hint_en": "While primarily a Taoist deity shrine, the temple also enshrines Confucius and Guanyin."
+      },
+      "culture_card": {
+        "zh": "黃大仙祠崇奉儒、釋、道三教，以「有求必應」聞名。每年農曆除夕夜，大批信眾會爭相搶插「頭炷香」，祈求新的一年萬事順遂。",
+        "en": "Embracing Confucianism, Buddhism, and Taoism, the temple is famed for granting wishes. On Chinese New Year's Eve, devotees gather to offer the first incense stick for good fortune."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘭芳園",
+        "en": "Lan Fong Yuen"
+      },
+      "area": {
+        "zh": "中環",
+        "en": "Central"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "香港獨特的非物質文化遺產「港式絲襪奶茶」，其名稱中的「絲襪」並非真的使用絲襪沖泡，而是因為什麼原因而得名？",
+        "q_en": "Hong Kong-style 'Silk Stocking Milk Tea' is a local intangible heritage. Why is it named after 'silk stockings' when no actual stockings are used?",
+        "options": [
+          {
+            "zh": "棉質茶袋被紅茶染色後形似絲襪",
+            "en": "The cotton filter bag gets stained by red tea, resembling silk stockings"
+          },
+          {
+            "zh": "最初創業者使用絲襪作為濾網",
+            "en": "The founder originally used actual nylon stockings as a tea filter"
+          },
+          {
+            "zh": "奶茶口感滑順如絲襪般細致",
+            "en": "The texture of the milk tea is as smooth as silk stockings"
+          },
+          {
+            "zh": "為了吸引外籍顧客的宣傳口號",
+            "en": "It was a marketing slogan created to attract foreign visitors"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "沖泡過程中，長期過濾紅茶葉的白棉布袋會變色。",
+        "hint_en": "During the brewing process, the white cotton cloth filter bag gets deeply stained by black tea leaves."
+      },
+      "culture_card": {
+        "zh": "1952年創立的蘭芳園首創拉茶手法與特製棉堡茶袋。經反覆拉沖的港式奶茶口感濃郁香滑，成為大排檔與茶餐廳的代表性飲食文化。",
+        "en": "Founded in 1952, Lan Fong Yuen pioneered using customized cotton filter bags. Repeated pulling creates a rich, smooth milk tea, an icon of local Cha Chaan Teng culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "九龍寨城公園",
+        "en": "Kowloon Walled City Park"
+      },
+      "area": {
+        "zh": "九龍城",
+        "en": "Kowloon City"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "已拆除的九龍寨城曾是世界上人口密度最高的地方，在英治時期因歷史特殊原因形成「三不管」地帶。請問這「三不管」不包含以下何者？",
+        "q_en": "The demolished Kowloon Walled City was once the most densely populated place on Earth, known as a 'three-no-man's-land'. Which authority is NOT part of the 'three'?",
+        "options": [
+          {
+            "zh": "聯合國不管",
+            "en": "United Nations doesn't govern"
+          },
+          {
+            "zh": "香港政府不管",
+            "en": "Hong Kong government doesn't govern"
+          },
+          {
+            "zh": "英國政府不管",
+            "en": "British government doesn't govern"
+          },
+          {
+            "zh": "中國政府不管",
+            "en": "Chinese government doesn't govern"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「三不管」指的是香港、英國與中國三大主權或行政主體皆無實際管轄權。",
+        "hint_en": "The three bodies refer to Hong Kong, Britain, and China, none of which exercised effective control."
+      },
+      "culture_card": {
+        "zh": "九龍寨城原為清朝衙門，1898年租借新界時被保留為清朝飛地。因管轄權爭議，演變成港府不敢管、英國不想管、中國不能管的奇特高密度連體建築群。",
+        "en": "Originally a Qing military outpost, it remained a Chinese enclave after 1898. Jurisdictional disputes created a unique lawless enclave until its demolition in 1993."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大澳水鄉",
+        "en": "Tai O Fishing Village"
+      },
+      "area": {
+        "zh": "大嶼山",
+        "en": "Lantau Island"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大澳被譽為「香港威尼斯」，當地水上人家興建於水面上的特色建築「棚屋」，最初主要是由哪一個傳統族群所建造？",
+        "q_en": "Tai O is known as the 'Venice of Hong Kong'. Which traditional ethnic group originally built the iconic water stilt houses (Pang Ue) here?",
+        "options": [
+          {
+            "zh": "躉家（水上人）",
+            "en": "Tanka (Water People)"
+          },
+          {
+            "zh": "客家人",
+            "en": "Hakka"
+          },
+          {
+            "zh": "圍頭人",
+            "en": "Weitou"
+          },
+          {
+            "zh": "福佬人",
+            "en": "Hoklo"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個族群世代以海為家、住於船艇，後來在岸邊搭建高架木屋定居。",
+        "hint_en": "This group historically lived on boats at sea before building elevated wooden houses along the shore."
+      },
+      "culture_card": {
+        "zh": "躉家人（水上人）因習慣水上生活，搭建以葵葉與木柱支撐的「棚屋」。這些交織在水道上的建築，完整的保留了香港早期漁村的歷史風貌。",
+        "en": "The Tanka people built wooden stilt houses over water ways. These interconnected structures preserve the architectural heritage of Hong Kong's early fishing communities."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "天星碼頭",
+        "en": "Star Ferry Pier"
+      },
+      "area": {
+        "zh": "尖沙咀",
+        "en": "Tsim Sha Tsui"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "穿梭維多利亞港的天星小輪歷史悠久，其前身「九龍渡海小輪公司」在1888年創立時，創辦人密泰韋拉（Dorabjee Naorojee）是來自哪裡的商人？",
+        "q_en": "The iconic Star Ferry crosses Victoria Harbour. When founded in 1888 as the Kowloon Ferry Company, what was the origin of its founder, Dorabjee Naorojee?",
+        "options": [
+          {
+            "zh": "波斯（帕西人）",
+            "en": "Persian (Parsi)"
+          },
+          {
+            "zh": "英國",
+            "en": "British"
+          },
+          {
+            "zh": "印度",
+            "en": "Indian"
+          },
+          {
+            "zh": "葡萄牙",
+            "en": "Portuguese"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位創辦人是來自孟買的帕西族（Parsi）拜火教商人。",
+        "hint_en": "The founder was a Parsi (Zoroastrian) merchant who originated from Mumbai."
+      },
+      "culture_card": {
+        "zh": "帕西商人密泰韋拉以木製蒸汽船開創渡輪服務。天星小輪見證維港百年變遷，至今仍被《國家地理》評為「人生50個必到景點」之一。",
+        "en": "Parsi businessman Dorabjee Naorojee started ferry operations with a wooden steamboat. Today, Star Ferry is celebrated worldwide as a classic travel experience."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "香港電車",
+        "en": "Hong Kong Tramways"
+      },
+      "area": {
+        "zh": "港島",
+        "en": "Hong Kong Island"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "俗稱「叮叮」的香港電車自1904年起通車，是全球現存唯一全數採用雙層電車的系統。請問香港電車的軌道僅鋪設於哪個區域？",
+        "q_en": "Operating since 1904, Hong Kong Tramways (Ding Ding) is the world's only fully double-decker tram fleet. On which area are its tracks exclusively laid?",
+        "options": [
+          {
+            "zh": "香港島",
+            "en": "Hong Kong Island"
+          },
+          {
+            "zh": "九龍半島",
+            "en": "Kowloon Peninsula"
+          },
+          {
+            "zh": "新界",
+            "en": "New Territories"
+          },
+          {
+            "zh": "大嶼山",
+            "en": "Lantau Island"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這條路線沿著北部海岸線行駛，貫穿堅尼地城至筲箕灣。",
+        "hint_en": "The tramline runs along the northern coast from Kennedy Town to Shau Kei Wan."
+      },
+      "culture_card": {
+        "zh": "「叮叮」車因車頭警告聲響得名，百多年來行駛於香港島北部。電車軌道幾乎沿著早期的海岸線延伸，亦可作為觀察香港填海造陸歷史的活化石。",
+        "en": "Nicknamed 'Ding Ding' for its warning bell, the system operates along the northern shore of Hong Kong Island, roughly tracing the island's historical coastline."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "陸羽茶室",
+        "en": "Luk Yu Tea House"
+      },
+      "area": {
+        "zh": "中環",
+        "en": "Central"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在香港茶樓飲茶時，當別人幫忙倒茶，可以用食指與中指輕敲桌面表達謝意。請問這個「扣茶禮」俗套典故與哪一位歷史皇帝有關？",
+        "q_en": "When someone pours tea for you in Hong Kong, tapping two fingers on the table shows thanks. This 'tea tapping' gesture is associated with which historical emperor?",
+        "options": [
+          {
+            "zh": "乾隆帝",
+            "en": "Emperor Qianlong"
+          },
+          {
+            "zh": "康熙帝",
+            "en": "Emperor Kangxi"
+          },
+          {
+            "zh": "漢武帝",
+            "en": "Emperor Wu of Han"
+          },
+          {
+            "zh": "唐太宗",
+            "en": "Emperor Taizong of Tang"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳說這位清朝皇帝微服私訪江南時，曾親自為隨從倒茶。",
+        "hint_en": "Legend says this Qing emperor traveled in disguise to Jiangnan and personally poured tea for his servants."
+      },
+      "culture_card": {
+        "zh": "相傳乾隆微服出巡倒茶時，隨從不敢當面行三跪九叩大禮，遂以手指彎曲叩擊桌面代表跪拜謝恩。這項習慣演變為今日飲茶獨特的「扣茶禮」。",
+        "en": "To avoid revealing Emperor Qianlong's identity during incognito trips, servants bent their fingers to tap the table, simulating kowtowing to express gratitude for poured tea."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "赤柱美利樓",
+        "en": "Murray House, Stanley"
+      },
+      "area": {
+        "zh": "赤柱",
+        "en": "Stanley"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "赤柱著名的維多利亞式建築「美利樓」，原本建造於中環，後因土地開發而被完整拆卸拆編碼，最終在哪裡重組復建？",
+        "q_en": "The iconic Victorian Murray House was originally built in Central. After being dismantled piece by piece, where was it relocated and reassembled?",
+        "options": [
+          {
+            "zh": "赤柱",
+            "en": "Stanley"
+          },
+          {
+            "zh": "尖沙咀",
+            "en": "Tsim Sha Tsui"
+          },
+          {
+            "zh": "西貢",
+            "en": "Sai Kung"
+          },
+          {
+            "zh": "荃灣",
+            "en": "Tsuen Wan"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這棟殖民時期兵房建築現在位於港島南區的知名海濱小鎮。",
+        "hint_en": "This colonial army officers' quarters now sits at a popular seaside town in Southern District."
+      },
+      "culture_card": {
+        "zh": "美利樓建於1844年，原為中環美利兵房。1982年因興建中國銀行大廈而拆卸，3000多塊花崗岩經編號保存，於1998年在赤柱海傍成功重組復建。",
+        "en": "Built in 1844, Murray House was dismantled in 1982 to make way for the Bank of China Tower. Over 3,000 granite stones were cataloged and relocated to Stanley in 1998."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "長洲玉虛宮",
+        "en": "Yuk Hui Temple, Cheung Chau"
+      },
+      "area": {
+        "zh": "離島區",
+        "en": "Islands District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "長洲每年舉辦的「太平清醮」名揚海外。請問這項祭典最初是在19世紀晚期為了祈求神明驅除哪種災害或疫病而發起的？",
+        "q_en": "The Cheung Chau Bun Festival is world-famous. For what purpose was this religious festival originally held in the late 19th century?",
+        "options": [
+          {
+            "zh": "瘟疫與海盜",
+            "en": "Plague and pirates"
+          },
+          {
+            "zh": "旱災與蝗災",
+            "en": "Drought and locusts"
+          },
+          {
+            "zh": "地震與火災",
+            "en": "Earthquakes and fires"
+          },
+          {
+            "zh": "風暴與飢荒",
+            "en": "Storms and famine"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當年長洲爆發嚴重傳染病，居民迎請北帝神像巡遊以驅除邪祟。",
+        "hint_en": "The island suffered a severe epidemic, prompting locals to parade Pak Tai to drive away evil spirits."
+      },
+      "culture_card": {
+        "zh": "長洲太平清醮最初為祈求北帝壓制瘟疫與海盜騷擾，如今已列入國家級非物質文化遺產，其中「搶包山」最為著名。",
+        "en": "Originally held to ward off plague and pirates, the Cheung Chau Bun Festival is now an Intangible Cultural Heritage famous for 'Bun Scrambling'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中環蘭芳園",
+        "en": "Lan Fong Yuen, Central"
+      },
+      "area": {
+        "zh": "中西區",
+        "en": "Central and Western District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馳名中外的港式「絲襪奶茶」風味獨特。請問「絲襪」這個暱稱最初是源自於製作過程中的哪一個特殊特徵？",
+        "q_en": "Hong Kong's famous 'Pantyhose Milk Tea' has a unique flavor. Where did the nickname 'pantyhose' originally come from?",
+        "options": [
+          {
+            "zh": "棉布濾袋染色",
+            "en": "Stained cotton filter bag"
+          },
+          {
+            "zh": "使用尼龍絲襪",
+            "en": "Using real nylon pantyhose"
+          },
+          {
+            "zh": "包裝圖案設計",
+            "en": "Packaging graphics design"
+          },
+          {
+            "zh": "店員穿着打扮",
+            "en": "Uniform of the staff"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "濾袋經反覆拉茶染色後呈現深褐色，形狀與顏色極像女性絲襪。",
+        "hint_en": "Repeated tea staining turned the white cotton filter bag brown, resembling a woman's stocking."
+      },
+      "culture_card": {
+        "zh": "絲襪奶茶並非用絲襪沖泡，而是因為白棉布茶袋被紅茶長時間浸染變茶褐色，遠看像絲襪而得名。",
+        "en": "Pantyhose milk tea isn't brewed with real stockings; the name comes from white cotton filter bags stained brown by tea leaves."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "灣仔鵝頸橋",
+        "en": "Canal Road Flyover, Wan Chai"
+      },
+      "area": {
+        "zh": "灣仔區",
+        "en": "Wan Chai District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "香港民間傳統民間巫術「打小人」常在灣仔鵝頸橋下進行。請問傳統上一年之中哪一個節氣是「打小人」的最佳時機？",
+        "q_en": "The traditional folk ritual of 'Villain Hitting' is often seen under Canal Road Flyover. Which solar term is traditionally the peak time for this?",
+        "options": [
+          {
+            "zh": "驚蟄",
+            "en": "Jingzhe (Awakening of Insects)"
+          },
+          {
+            "zh": "立春",
+            "en": "Lichun (Beginning of Spring)"
+          },
+          {
+            "zh": "清明",
+            "en": "Qingming (Tomb Sweeping)"
+          },
+          {
+            "zh": "冬至",
+            "en": "Dongzhi (Winter Solstice)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個節氣象徵萬物甦醒，包括害蟲與民間所說的「小人」都會開始活動。",
+        "hint_en": "This solar term signifies insects and bad fortune awakening, making it the best time to suppress them."
+      },
+      "culture_card": {
+        "zh": "「驚蟄」萬物萌動，害蟲與小人出沒，民間會在此日以舊鞋拍打紙小人，祈求驅趕霉運、祈福辟邪。",
+        "en": "During Jingzhe (Awakening of Insects), locals use shoes to beat paper figurines to expel bad luck and evil influences."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "九龍寨城公園",
+        "en": "Kowloon Walled City Park"
+      },
+      "area": {
+        "zh": "九龍城區",
+        "en": "Kowloon City District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曾被譽為「罪惡之城」的九龍寨城在歷史上長期處於「三不管」狀態。請問這裡所說的「三不管」包含了下列哪三個政權或機構？",
+        "q_en": "The Kowloon Walled City was historically famous as a 'Triple Unregulated' zone. Which three authorities did this refer to?",
+        "options": [
+          {
+            "zh": "中英港三方",
+            "en": "China, UK, HK"
+          },
+          {
+            "zh": "美英法三國",
+            "en": "US, UK, France"
+          },
+          {
+            "zh": "港督警察黑道",
+            "en": "Governor, Police, Triads"
+          },
+          {
+            "zh": "廣東新界九龍",
+            "en": "Guangdong, NT, Kowloon"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "指中國政府、英國政府與香港殖民地政府皆因外交協定尷尬而放任不管。",
+        "hint_en": "Refers to the Chinese government, British government, and Hong Kong colonial government exercising no control."
+      },
+      "culture_card": {
+        "zh": "1898年《展拓香港界址專條》保留清朝在寨城內的管轄權，後來英中雙方爭執導致清朝（中國）、英國與港英政府皆不管，形成特有歷史空間。",
+        "en": "Under the 1898 treaty, Qing China retained jurisdiction inside the Walled City, creating a legal loophole where China, Britain, and HK colonial government exercised no control."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "深水埗大排檔",
+        "en": "Sham Shui Po Dai Pai Dong"
+      },
+      "area": {
+        "zh": "深水埗區",
+        "en": "Sham Shui Po District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "港式街頭飲食文化「大排檔」名稱遠近馳名。請問「大排檔」這個名字最初是因為攤商擁有哪一種特定的營業特徵而得名？",
+        "q_en": "The iconic Hong Kong street food culture 'Dai Pai Dong' is famous. Where did this specific name originally originate from?",
+        "options": [
+          {
+            "zh": "掛有大型營業執照",
+            "en": "Large fixed-pitch license"
+          },
+          {
+            "zh": "攤位排成一排",
+            "en": "Stalls lined up in a row"
+          },
+          {
+            "zh": "菜單份量特別大",
+            "en": "Extra-large portion sizes"
+          },
+          {
+            "zh": "店面排隊人潮多",
+            "en": "Long queues of customers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "二戰後港英政府頒發給殉職公務員家屬的熟食執照，紙張規格比一般小販牌照大。",
+        "hint_en": "Post-WWII government-issued food licenses were larger paper certificates framed and displayed prominently."
+      },
+      "culture_card": {
+        "zh": "二戰後港英政府發放大型固定攤位熟食牌照（俗稱大牌），牌照必須掛在顯眼處，「大牌檔」名稱因而誕生。",
+        "en": "Post-WWII Hong Kong issued larger paper licenses ('big license') framed at food stalls, giving rise to the term 'Dai Pai Dong'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "灣仔藍屋",
+        "en": "Blue House, Wan Chai"
+      },
+      "area": {
+        "zh": "灣仔區",
+        "en": "Wan Chai District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "灣仔著名歷史建築「藍屋」外牆呈鮮豔藍色。請問這棟戰前唐樓當初被刷成藍色的主要原因是什麼？",
+        "q_en": "The historical landmark 'Blue House' in Wan Chai is painted bright blue. Why was it painted blue originally during its 1990s renovation?",
+        "options": [
+          {
+            "zh": "地政署僅剩藍色油漆",
+            "en": "Only blue paint left in storage"
+          },
+          {
+            "zh": "水務署要求標示防護",
+            "en": "Water Supplies Dept requirement"
+          },
+          {
+            "zh": "傳統風水避邪考量",
+            "en": "Traditional Feng Shui preference"
+          },
+          {
+            "zh": "英國水手懷念海洋",
+            "en": "Nostalgia of British sailors"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1990年代政府維修外牆時，物料供應庫中剛好只有這種顏色的油漆。",
+        "hint_en": "When repainting in the 1990s, the Water Supplies/Government storehouse coincidentally only had blue paint left."
+      },
+      "culture_card": {
+        "zh": "藍屋於1920年代興建，1990年代政府修繕外牆時，因物料庫恰好只剩藍色油漆，意外打造出這座極具特色的藍色唐樓。",
+        "en": "Built in the 1920s, the Blue House got its famous exterior color by coincidence in the 1990s when government painters only had blue paint available."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "摩羅上街",
+        "en": "Upper Lascar Row (Cat Street)"
+      },
+      "area": {
+        "zh": "中西區",
+        "en": "Central and Western District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "香港著名的古董街「摩羅上街」又被稱為「貓街」。請問「貓街」這個別稱的由來與下列何者有直接關係？",
+        "q_en": "The famous antique street 'Upper Lascar Row' is also known as 'Cat Street'. What is the origin of the nickname 'Cat Street'?",
+        "options": [
+          {
+            "zh": "交易盜竊所得的鼠貨",
+            "en": "Trading stolen goods (rat goods)"
+          },
+          {
+            "zh": "當地流浪貓數量眾多",
+            "en": "Large population of stray cats"
+          },
+          {
+            "zh": "商家養貓招財鎮店",
+            "en": "Shopkeepers keeping lucky cats"
+          },
+          {
+            "zh": "清代貓皮交易集中地",
+            "en": "Qing dynasty cat fur market"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "廣東話將二手盜竊贓物稱為「鼠貨」，而買這些贓物的人就被稱為……",
+        "hint_en": "Cantonese slang calls stolen goods 'rat goods', making the buyers who stealthily deal with them 'cats'."
+      },
+      "culture_card": {
+        "zh": "昔日此處許多地攤私下出售盜竊得來的「鼠貨」（贓物），買家像貓一樣偷偷尋寶，因而得名「貓街」。",
+        "en": "Historically, vendors sold stolen goods known as 'rat goods' here. Buyers stealthily purchasing them were likened to cats catching rats."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大澳水鄉",
+        "en": "Tai O Fishing Village"
+      },
+      "area": {
+        "zh": "離島區",
+        "en": "Islands District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大澳被譽為「香港威尼斯」，其標誌性的水上建築「棚屋」最早是由哪一個特色族群建在水邊潮間帶上的？",
+        "q_en": "Known as the 'Venice of Hong Kong', Tai O features iconic stilt houses. Which ethnic group originally built them over the tidal flats?",
+        "options": [
+          {
+            "zh": "蜑家人（水上人）",
+            "en": "Tanka people (Boat people)"
+          },
+          {
+            "zh": "客家移民",
+            "en": "Hakka immigrants"
+          },
+          {
+            "zh": "圍頭人",
+            "en": "Waitau people"
+          },
+          {
+            "zh": "潮州商人",
+            "en": "Teochew merchants"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個族群世代以海為家，居住在船上，後來在岸邊築起支柱登陸定居。",
+        "hint_en": "This ethnic community traditionally lived on boats and later built stilted homes when settling near land."
+      },
+      "culture_card": {
+        "zh": "蜑家人（水上人）因習慣船居生活，在上岸定居時以木柱與鐵皮搭起連綿的棚屋，形成了大澳獨特的水鄉風景。",
+        "en": "Tanka boat people, accustomed to living on water, constructed wooden stilt houses along the riverbanks, forming Tai O's signature landscape."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "嗇色園黃大仙祠",
+        "en": "Sik Sik Yuen Wong Tai Sin Temple"
+      },
+      "area": {
+        "zh": "黃大仙區",
+        "en": "Wong Tai Sin District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "參拜黃大仙祠是許多遊客與在地人的傳統。請問黃大仙信仰在宗教體系上主要融合了哪「三教」的教義特色？",
+        "q_en": "Visiting Wong Tai Sin Temple is a famous local practice. Which three religions/philosophies are combined in its doctrines?",
+        "options": [
+          {
+            "zh": "儒、釋、道",
+            "en": "Confucianism, Buddhism, Taoism"
+          },
+          {
+            "zh": "道、天、伊斯蘭",
+            "en": "Taoism, Catholic, Islam"
+          },
+          {
+            "zh": "釋、道、景教",
+            "en": "Buddhism, Taoism, Nestorian"
+          },
+          {
+            "zh": "儒、道、神道",
+            "en": "Confucianism, Taoism, Shinto"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "嗇色園崇奉「普濟勸善」，主張儒家崇禮、佛教慈悲與道家修真相結合。",
+        "hint_en": "Sik Sik Yuen promotes 'To preach benevolence', combining morals, compassion, and Taoist practice."
+      },
+      "culture_card": {
+        "zh": "黃大仙祠管理機構「嗇色園」秉持「三教同源」理念，奉祀道教黃大仙之餘，亦融匯儒家與佛教思想。",
+        "en": "Managed by Sik Sik Yuen, Wong Tai Sin Temple embodies 'Three Religions in One', integrating Confucianism, Buddhism, and Taoism."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "尖沙咀天星碼頭",
+        "en": "Tsim Sha Tsui Star Ferry Pier"
+      },
+      "area": {
+        "zh": "油尖旺區",
+        "en": "Yau Tsim Mong District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "天星小輪跨越維多利亞港已有逾百年歷史。請問天星小輪船身經典的「綠白」雙色配色最初象徵著什麼？",
+        "q_en": "The Star Ferry has crossed Victoria Harbour for over a century. What did its classic green-and-white color scheme originally represent?",
+        "options": [
+          {
+            "zh": "綠水與白雲",
+            "en": "Green water and white clouds"
+          },
+          {
+            "zh": "英軍陸軍軍服",
+            "en": "British Army uniforms"
+          },
+          {
+            "zh": "皇家海軍標誌",
+            "en": "Royal Navy insignia"
+          },
+          {
+            "zh": "茶葉與白銀",
+            "en": "Tea leaves and silver"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "上半部塗成白色代表天空的雲朵，下半部綠色代表維多利亞港的海水。",
+        "hint_en": "The upper white section represents clouds, while the lower green section represents the seawater of the harbor."
+      },
+      "culture_card": {
+        "zh": "天星小輪自1898年創立以來，船身採用上白下綠的雙色設計，象徵白雲與碧海，是香港經典的視覺符號之一。",
+        "en": "Operating since 1898, Star Ferry features a white top (clouds) and green bottom (sea), becoming an iconic symbol of Hong Kong."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "長洲玉虛宮與北帝廟",
+        "en": "Pak Tai Temple, Cheung Chau"
+      },
+      "area": {
+        "zh": "離島區",
+        "en": "Islands District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年農曆五月舉行的長洲太平清醮以「搶包山」聞名。這項延續百年的傳統民俗祭典，最初設立的主要歷史宗教目的為何？",
+        "q_en": "Held annually around the fifth lunar month, the Cheung Chau Bun Festival is famous for bun-scrambling. What was its original historical religious purpose?",
+        "options": [
+          {
+            "zh": "驅除瘟疫與祭祀孤魂",
+            "en": "Expelling plagues and appeasing ghosts"
+          },
+          {
+            "zh": "祈求航海貿易順利",
+            "en": "Praying for smooth maritime trade"
+          },
+          {
+            "zh": "慶祝皇帝誕辰與大赦",
+            "en": "Celebrating imperial birthdays"
+          },
+          {
+            "zh": "紀念抵抗外敵的將領",
+            "en": "Commemorating anti-invasion generals"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "清朝光緒年間長洲發生嚴重災厄，居民迎請北帝神像巡遊以求平安。",
+        "hint_en": "In the Qing Dynasty, a severe pestilence struck Cheung Chau, prompting residents to parade Pak Tai's image to seek peace."
+      },
+      "culture_card": {
+        "zh": "長洲太平清醮源於19世紀末驅除瘟疫的儀式，清醮期間全島居民會實行素食。平安包印有「平安」二字，祈求健康順遂。",
+        "en": "The Cheung Chau Bun Festival originated in the late 19th century to ward off plagues. Island residents observe a vegetarian diet during the event, and 'Ping On' buns symbolize safety and health."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中環蘭芳園與舊街市",
+        "en": "Lan Fong Yuen & Central Market"
+      },
+      "area": {
+        "zh": "中西區",
+        "en": "Central and Western District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "港式茶餐廳靈魂「絲襪奶茶」並非真的用絲襪沖泡。這項結合英式紅茶與在地特色的飲品，其名稱源於何種製作工具？",
+        "q_en": "Hong Kong's famous 'Silk Stocking Milk Tea' isn't brewed with pantyhose. What tool gave this iconic British-adapted drink its name?",
+        "options": [
+          {
+            "zh": "染成茶色的棉布過濾袋",
+            "en": "Tea-stained cotton filter bags"
+          },
+          {
+            "zh": "古代宮廷使用的絲綢網",
+            "en": "Ancient court silk nets"
+          },
+          {
+            "zh": "船員拋棄的尼龍魚網",
+            "en": "Discarded nylon fishing nets"
+          },
+          {
+            "zh": "印度進口的細亞麻布",
+            "en": "Fine linen imported from India"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "反覆拉茶後，原本白色的布袋吸附茶漬變得棕紅，極像女性絲襪。",
+        "hint_en": "Repeated tea pulling stains the white cloth bag brown, making it closely resemble a pair of pantyhose."
+      },
+      "culture_card": {
+        "zh": "港式奶茶融合英式下午茶文化與平民大排檔智慧，創作者使用特製棉布袋拉茶使口感滑順，已列入香港非物質文化遺產。",
+        "en": "Combining British afternoon tea with local open-air food stall wisdom, silk stocking milk tea uses cotton filter bags for extra smoothness. It is recognized as Hong Kong Intangible Cultural Heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "九龍寨城公園",
+        "en": "Kowloon Walled City Park"
+      },
+      "area": {
+        "zh": "九龍城區",
+        "en": "Kowloon City District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "歷史上被稱為「三不管地帶」的九龍寨城，在英治時期能維持清朝外交割據地位，主要源於1898年簽署的哪份條約條款？",
+        "q_en": "Known historically as a 'tri-no-man's-land,' the Kowloon Walled City maintained Qing diplomatic status under British rule due to which 1898 treaty?",
+        "options": [
+          {
+            "zh": "展拓香港界址專條",
+            "en": "Convention for the Extension of Hong Kong Territory"
+          },
+          {
+            "zh": "南京條約",
+            "en": "Treaty of Nanking"
+          },
+          {
+            "zh": "北京條約",
+            "en": "Convention of Peking"
+          },
+          {
+            "zh": "穿鼻草約",
+            "en": "Convention of Chuenpi"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該條約租借新界99年，但保留了清朝官員在寨城內的管轄權。",
+        "hint_en": "The treaty leased the New Territories for 99 years while reserving Qing official jurisdiction within the Walled City."
+      },
+      "culture_card": {
+        "zh": "歷史上被稱為「三不管地帶」的九龍寨城，在英治時期能維持清朝外交割據地位，主要源於1898年簽署的哪份條約條款？",
+        "en": "Known historically as a 'tri-no-man's-land,' the Kowloon Walled City maintained Qing diplomatic status under British rule due to which 1898 treaty?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "銅鑼灣天后廟",
+        "en": "Tin Hau Temple, Causeway Bay"
+      },
+      "area": {
+        "zh": "灣仔區",
+        "en": "Wan Chai District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "銅鑼灣天后廟最初建於海邊，現今卻深處內陸地區。這種建築位置與海岸線顯著分離的現象，主要反映了香港何種歷史發展？",
+        "q_en": "The Causeway Bay Tin Hau Temple was originally on the coast but is now inland. This spatial disconnect mainly reflects what aspect of Hong Kong history?",
+        "options": [
+          {
+            "zh": "大規模的填海造地工程",
+            "en": "Large-scale land reclamation projects"
+          },
+          {
+            "zh": "地震導致的地殼上升",
+            "en": "Tectonic uplift caused by earthquakes"
+          },
+          {
+            "zh": "避風塘防波堤的拆除",
+            "en": "Dismantling of typhoon shelter breakwaters"
+          },
+          {
+            "zh": "河流泥沙的天然堆積",
+            "en": "Natural river siltation accumulation"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "自19世紀中葉起，香港維多利亞港兩岸持續擴展陸地面積。",
+        "hint_en": "Since the mid-19th century, Hong Kong has continuously expanded land area along Victoria Harbour."
+      },
+      "culture_card": {
+        "zh": "天后（媽祖）是華南漁民的守護神。香港許多沿海天后廟因百多年來的填海造地工程而「移入內陸」，成為記錄港島地形演變的活歷史標記。",
+        "en": "Tin Hau (Mazu) is the deity of fisherfolk. Many coastal Tin Hau temples in Hong Kong are now inland due to over a century of land reclamation, serving as markers of changing topography."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "灣仔鵝頸橋",
+        "en": "Canal Road Flyover (Ngo Keng Kiu)"
+      },
+      "area": {
+        "zh": "灣仔區",
+        "en": "Wan Chai District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "灣仔鵝頸橋下傳統的民間巫術民俗「打小人」，在二十四節氣中的哪一天生意最為興旺、吸引最多民眾與遊客前往體驗？",
+        "q_en": "The traditional folk ritual of 'Villain Hitting' under Canal Road Flyover sees its peak traffic on which of the 24 solar terms?",
+        "options": [
+          {
+            "zh": "驚蟄",
+            "en": "Jingzhe (Awakening of Insects)"
+          },
+          {
+            "zh": "立春",
+            "en": "Lichun (Beginning of Spring)"
+          },
+          {
+            "zh": "清明",
+            "en": "Qingming (Tomb Sweeping Day)"
+          },
+          {
+            "zh": "冬至",
+            "en": "Dongzhi (Winter Solstice)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "古人認為春雷初響、萬物復甦之際，害蟲與小人也會開始出來活動。",
+        "hint_en": "Ancient tradition holds that when spring thunder awakens hibernating insects, malicious people also become active."
+      },
+      "culture_card": {
+        "zh": "鵝頸橋下的「打小人」由神婆主持，用舊鞋鞋底敲打紙小人以宣洩情緒、驅趕厄運。橋下形成的煞氣與三叉路口被認為是祭拜最佳地點。",
+        "en": "'Villain Hitting' under Ngo Keng Kiu is performed by elderly ritualists beating paper villains with shoes to dispel bad luck. The intersection's unique Feng Shui is deemed ideal for this ritual."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "淺水灣舊酒店建築群",
+        "en": "The Repulse Bay"
+      },
+      "area": {
+        "zh": "南區",
+        "en": "Southern District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "香港許多沿海摩天大樓（如淺水灣前酒店大樓）中央會特地留出大型空洞。在在地傳統風水建築學中，這個空洞的作用為何？",
+        "q_en": "Many coastal skyscrapers in Hong Kong feature a large hollow opening in the middle. In local Feng Shui architectural traditions, what is its purpose?",
+        "options": [
+          {
+            "zh": "讓山中神龍通往大海飲水",
+            "en": "Allowing mountain dragons to travel to the sea to drink"
+          },
+          {
+            "zh": "減輕颱風強風對結構的壓力",
+            "en": "Reducing typhoon wind pressure on the structure"
+          },
+          {
+            "zh": "符合殖民時期的採光法規",
+            "en": "Complying with colonial lighting regulations"
+          },
+          {
+            "zh": "提供直升機緊急穿越通道",
+            "en": "Providing emergency helicopter passage"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "風水學認為山脈是龍脈所在，建築不能阻擋靈氣與神獸的流動。",
+        "hint_en": "Feng Shui posits mountains house dragon energy; buildings must not block the flow of spiritual energy to water."
+      },
+      "culture_card": {
+        "zh": "香港建築界常結合風水考量。「龍門」（Dragon Gates）設計旨在讓居住於山上的龍能暢通無阻地飛往大海，避免破壞地脈風水與財運。",
+        "en": "Hong Kong architecture frequently integrates Feng Shui. 'Dragon Gates' design allows dragon energy from mountains to pass unblocked to the sea, maintaining prosperity and harmony."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "宋王臺花園",
+        "en": "Sung Wong Toi Garden"
+      },
+      "area": {
+        "zh": "九龍城區",
+        "en": "Kowloon City District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "九龍城聖山遺址上的紀念石碑「宋王臺」，背後記錄了南宋末年哪一段悲壯的王朝變遷歷史？",
+        "q_en": "The 'Sung Wong Toi' memorial stone at Sacred Hill in Kowloon City commemorates which tragic dynastic transition at the end of the Southern Song Dynasty?",
+        "options": [
+          {
+            "zh": "幼主逃避元軍南下避難",
+            "en": "Young emperors fleeing south from Yuan forces"
+          },
+          {
+            "zh": "宋軍遠征南海擊敗外族",
+            "en": "Song army defeating foreign invaders in South China Sea"
+          },
+          {
+            "zh": "宋太祖開國時巡視嶺南",
+            "en": "Emperor Taizu inspecting Lingnan upon founding the dynasty"
+          },
+          {
+            "zh": "宋朝開埠建立港口貿易",
+            "en": "Song Dynasty establishing port trade in Hong Kong"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "宋端宗與宋帝昺兩位幼帝曾在香港沿海一帶駐蹕以躲避蒙古大軍。",
+        "hint_en": "Child emperors Emperor Duanzong and Emperor Bing took refuge along Hong Kong's coast while fleeing Mongol armies."
+      },
+      "culture_card": {
+        "zh": "公元1277年前後，南宋朝廷遭元軍逼迫南逃至香港地區，並於九龍城一帶設立行宮。岩石刻有「宋王臺」三字，二戰期間遭到損毀後搬遷重立。",
+        "en": "Around 1277 AD, the Southern Song imperial court fled south to Hong Kong from Yuan forces. The stone inscription 'Sung Wong Toi' marks their temporary refuge site."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "銅鑼灣避風塘",
+        "en": "Causeway Bay Typhoon Shelter"
+      },
+      "area": {
+        "zh": "灣仔區",
+        "en": "Wan Chai District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "香港著名美食「避風塘炒蟹」源自獨特的避風塘水上飲食文化。這道料理主要與過去生活在艇上的哪一個在地族群歷史密切相關？",
+        "q_en": "Hong Kong's 'Typhoon Shelter Crab' stems from a unique floating culinary culture. It is closely linked to the history of which local water-dwelling ethnic group?",
+        "options": [
+          {
+            "zh": "蜑民（水上人家）",
+            "en": "Tanka (boat people)"
+          },
+          {
+            "zh": "客家人",
+            "en": "Hakka people"
+          },
+          {
+            "zh": "圍頭人",
+            "en": "Weitou people"
+          },
+          {
+            "zh": "福佬人",
+            "en": "Hoklo people"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個族群傳統上以船為家、不踏陸地，擁有獨特的海上生活習俗與飲食方式。",
+        "hint_en": "This group traditionally lived entirely on boats and developed unique maritime culinary traditions."
+      },
+      "culture_card": {
+        "zh": "蜑家人（水上人家）是香港最古老的在地族群之一。避風塘料理以大量蒜蓉、豆豉與辣椒炒製海鮮，展現了昔日水上人家的避風塘艇仔餐飲特色。",
+        "en": "The Tanka people are among Hong Kong's earliest inhabitants. Typhoon Shelter cuisine uses intense garlic, fermented black beans, and chili, reflecting vibrant boat-community food culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大坑蓮花宮",
+        "en": "Lin Fa Kung, Tai Hang"
+      },
+      "area": {
+        "zh": "灣仔區",
+        "en": "Wan Chai District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "名列國家級非物質文化遺產的「大坑舞火龍」，每年中秋節期間舉辦。這項以插滿香枝的火龍巡遊傳統，起初是為了消除何種危機？",
+        "q_en": "Listed as an Intangible Cultural Heritage, the Tai Hang Fire Dragon Dance takes place at Mid-Autumn. What crisis was this joss-stick dragon ritual created to stop?",
+        "options": [
+          {
+            "zh": "村民遭受的鼠疫與災禍",
+            "en": "Plague and misfortune affecting villagers"
+          },
+          {
+            "zh": "持續數月的嚴重旱災",
+            "en": "A severe drought lasting several months"
+          },
+          {
+            "zh": "襲擊村落的猖獗海盜",
+            "en": "Rampant pirates attacking the village"
+          },
+          {
+            "zh": "摧毀家園的強烈颱風",
+            "en": "A devastating typhoon destroying homes"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1880年大坑村遭逢疾疫與颱風，長老獲神明指點製作火龍游街以求解厄。",
+        "hint_en": "In 1880, Tai Hang suffered plague and storm; elders made a fiery dragon to parade and drive away sickness."
+      },
+      "culture_card": {
+        "zh": "大坑舞火龍長達67公尺，龍身插滿數萬枝點燃的線香。這項儀式源自1880年大坑村民以硫磺香氣驅趕鼠疫的歷史典故，延續至今已逾百年。",
+        "en": "The 67-meter Tai Hang Fire Dragon is studded with thousands of burning incense sticks. Originating in 1880 to dispel plague with burning sulfur, the tradition continues today."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大嶼山昂坪與新界地區",
+        "en": "Ngong Ping, Lantau & New Territories"
+      },
+      "area": {
+        "zh": "離島區與新界",
+        "en": "Islands District & New Territories"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "香港的的士（出租車）劃分為紅、綠、藍三種顏色。其中專門服務於大嶼山地區、不得越界經營的是哪一種顏色的的士？",
+        "q_en": "Hong Kong taxis are color-coded red, green, and blue. Which color taxi operates exclusively on Lantau Island and cannot cross regional boundaries?",
+        "options": [
+          {
+            "zh": "藍色的士",
+            "en": "Blue taxi"
+          },
+          {
+            "zh": "綠色的士",
+            "en": "Green taxi"
+          },
+          {
+            "zh": "紅色的士",
+            "en": "Red taxi"
+          },
+          {
+            "zh": "黃色的士",
+            "en": "Yellow taxi"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "紅色的士通行全港（除大嶼山部分區域），綠色的士服務新界，大嶼山則使用另一種海藍顏色。",
+        "hint_en": "Red operates almost everywhere, Green serves the New Territories, and another distinct ocean color serves Lantau."
+      },
+      "culture_card": {
+        "zh": "香港於1970至1980年代為平衡不同區域營運成本與交通需求，實施的士分區制度：市區為紅色、新界為綠色、大嶼山為藍色，數量最稀少。",
+        "en": "Hong Kong introduced color-coded taxi zoning in the 1970s-80s for balanced regional transport: Red for Urban, Green for New Territories, and Blue (rarest) exclusively for Lantau Island."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "太平山頂",
+        "en": "Victoria Peak"
+      },
+      "area": {
+        "zh": "中西區",
+        "en": "Central and Western District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "19世紀末香港山頂纜車通車後，當時頭廂的第一排座位被法律規定專門保留給哪一位特定人物乘坐？",
+        "q_en": "When the Peak Tram opened in the late 19th century, who was legally entitled to reserved front-row seats in the first class carriage?",
+        "options": [
+          {
+            "zh": "香港總督",
+            "en": "Governor of Hong Kong"
+          },
+          {
+            "zh": "英國國王",
+            "en": "King of the UK"
+          },
+          {
+            "zh": "怡和洋行大班",
+            "en": "Jardine Matheson Taipan"
+          },
+          {
+            "zh": "匯豐銀行總經理",
+            "en": "HSBC General Manager"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "代表英國王室在香港實行殖民統治最高權力者。",
+        "hint_en": "The highest authority representing the British Crown in colonial Hong Kong."
+      },
+      "culture_card": {
+        "zh": "1888年山頂纜車通車時，法律規定第一排頭等座位專供香港總督與其夫人乘坐，該座位背面更設有專屬銅牌標示。",
+        "en": "When the Peak Tram opened in 1888, legislation reserved the first row of first-class seats for the Governor of Hong Kong and his wife, marked with a brass plaque."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "長洲玉虛宮",
+        "en": "Yuk Hui Temple, Cheung Chau"
+      },
+      "area": {
+        "zh": "離島區",
+        "en": "Islands District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "長洲太平清醮期間發放的「平安包」，傳統上印有「平安」二字，請問其麵皮最初是什麼顏色的？",
+        "q_en": "During the Cheung Chau Bun Festival, 'Ping An Buns' are distributed to bring blessings. What was the traditional color of the bun skin?",
+        "options": [
+          {
+            "zh": "白色",
+            "en": "White"
+          },
+          {
+            "zh": "黃色",
+            "en": "Yellow"
+          },
+          {
+            "zh": "紅色",
+            "en": "Red"
+          },
+          {
+            "zh": "綠色",
+            "en": "Green"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "由麵粉發酵蒸熟後的自然顏色，上面再蓋上紅色的平安印章。",
+        "hint_en": "The natural color of steamed flour dough, stamped with red ink."
+      },
+      "culture_card": {
+        "zh": "平安包傳統採用白色蒸包，上面蓋上紅色的「平安」印章，象徵驅除疫症、保佑合家平安，近年也衍生出紫薯與麻糬等多種新口味。",
+        "en": "Ping An Buns are traditionally white steamed buns stamped with red characters for 'Ping An' (peace and safety), originally made to ward off evil spirits and epidemics."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中環蘭芳園",
+        "en": "Lan Fong Yuen, Central"
+      },
+      "area": {
+        "zh": "中西區",
+        "en": "Central and Western District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "港式傳統「絲襪奶茶」遠近馳名，請問「絲襪」這一稱呼的真正由來是什麼？",
+        "q_en": "Hong Kong-style 'Silk Stocking Milk Tea' is world-famous. What is the real origin of the name 'Silk Stocking'?",
+        "options": [
+          {
+            "zh": "白布茶袋經多次沖泡染色像絲襪",
+            "en": "White cloth bags turned tea-colored through repeated brewing"
+          },
+          {
+            "zh": "最初真的使用女性尼龍絲襪過濾",
+            "en": "Actual nylon stockings were used originally"
+          },
+          {
+            "zh": "奶茶口感順滑如絲綢般細緻",
+            "en": "The tea texture feels as smooth as fine silk"
+          },
+          {
+            "zh": "創辦人使用絲綢布料縫製茶袋",
+            "en": "The founder sewed tea bags from pure silk cloth"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與茶袋經年累月被紅茶沖刷浸染後的顏色有關。",
+        "hint_en": "Related to the color of the cotton tea bag after absorbing black tea over time."
+      },
+      "culture_card": {
+        "zh": "蘭芳園創辦人林木河先生改用特製棉布袋拉茶，白布袋經茶葉多次沖泡拉拉浸染色澤變深，顧客戲稱為「絲襪奶茶」，並非真的使用絲襪。",
+        "en": "The founder of Lan Fong Yuen used cotton bags to strain tea. As the white bags absorbed deep tea stains over time, customers playfully dubbed it 'Silk Stocking Milk Tea.'"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "屏山文物徑",
+        "en": "Ping Shan Heritage Trail"
+      },
+      "area": {
+        "zh": "元朗區",
+        "en": "Yuen Long District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "香港新界原居民傳統美食「盆菜」，傳說最早起源於南宋末年哪一位皇帝逃難至香港新界時的故事？",
+        "q_en": "'Poon Choi' (basin feast) is a classic local dish. According to legend, which imperial dynasty's emperor inspired its creation while fleeing south to Hong Kong?",
+        "options": [
+          {
+            "zh": "南宋帝昺",
+            "en": "Emperor Bing of Song"
+          },
+          {
+            "zh": "唐太宗",
+            "en": "Emperor Taizong of Tang"
+          },
+          {
+            "zh": "明太祖",
+            "en": "Emperor Taizu of Ming"
+          },
+          {
+            "zh": "清高宗",
+            "en": "Emperor Gaozong of Qing"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "宋朝最後一位皇帝，當時村民倉卒間用木盆盛裝各式菜餚招待君臣。",
+        "hint_en": "The last emperor of the Song Dynasty, served food layered in wooden washbasins by local villagers."
+      },
+      "culture_card": {
+        "zh": "相傳南宋末年幼帝宋帝昺逃難至香港新界，村民倉卒間找不到大量精緻碗碟，便將現成珍貴食材層層疊放在木盆中款待皇帝，演變為今日的盆菜文化。",
+        "en": "Legend holds that when the young Emperor Bing of Song fled to the New Territories, villagers gathered food in wooden basins to serve the royal retinue, giving rise to Poon Choi."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "怡和午炮",
+        "en": "Jardine Matheson Noon Day Gun"
+      },
+      "area": {
+        "zh": "灣仔區",
+        "en": "Wan Chai District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於銅鑼灣的怡和午炮每天正午都會鳴炮一次。請問這項維持逾百年的傳統最初是因為什麼原因而演變來的？",
+        "q_en": "The Noon Day Gun in Causeway Bay is fired every day at 12:00 PM. What caused the origin of this century-old practice?",
+        "options": [
+          {
+            "zh": "私放禮炮鳴迎大班遭海軍罰每日鳴炮報時",
+            "en": "Penalized by Royal Navy for unofficial gun salutes"
+          },
+          {
+            "zh": "預報颱風與強降雨侵襲的警示訊號",
+            "en": "Warning signal for incoming typhoons and heavy rain"
+          },
+          {
+            "zh": "紀念維多利亞女王登基的週年慶典",
+            "en": "Anniversary celebration for Queen Victoria's coronation"
+          },
+          {
+            "zh": "為維多利亞港出航商船作導航對時",
+            "en": "Time-synchronization service for harbor ships"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "怡和洋行曾私自鳴炮歡迎高層，被英軍認為僭越權限而發出的特殊處罰。",
+        "hint_en": "Jardine Matheson fired salutes for its executives, which offended the Royal Navy Senior Naval Officer."
+      },
+      "culture_card": {
+        "zh": "19世紀怡和洋行私自鳴禮炮迎接大班抵港，英軍高層認為此舉過於僭越，命令怡和必須每日正午鳴炮一響作為報時補償，這項習慣延續至今。",
+        "en": "In the 19th century, Jardines fired illegal gun salutes for its arriving general manager. The Royal Navy penalized them by demanding they fire a daily noon gun to serve as a time signal."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鵝頸橋",
+        "en": "Canal Road Flyover"
+      },
+      "area": {
+        "zh": "灣仔區",
+        "en": "Wan Chai District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "香港灣仔鵝頸橋下以「打小人」民俗聞名，請問每年哪一個二十四節氣是打小人最盛行、人潮最多的日子？",
+        "q_en": "The area under Canal Road Flyover is famous for 'Villain Hitting'. On which of the 24 solar terms is this folk ritual most popular and busiest?",
+        "options": [
+          {
+            "zh": "驚蟄",
+            "en": "Jingzhe (Awakening of Insects)"
+          },
+          {
+            "zh": "立春",
+            "en": "Lichun (Beginning of Spring)"
+          },
+          {
+            "zh": "夏至",
+            "en": "Xiazhi (Summer Solstice)"
+          },
+          {
+            "zh": "冬至",
+            "en": "Dongzhi (Winter Solstice)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "春天萬物復甦、害蟲與小人開始出來活動的節氣。",
+        "hint_en": "The spring term when insects awaken and sinister forces are believed to become active."
+      },
+      "culture_card": {
+        "zh": "傳統認為「驚蟄」萬物萌芽害蟲出動，也是小人活躍之時。民眾會找拜神婆用舊鞋鞋底敲打紙人，藉此祭白虎、驅趕小人與厄運。",
+        "en": "During Jingzhe (Awakening of Insects), traditional beliefs state that harmful pests and malicious spirits emerge. Practitioners use old shoes to beat paper puppets to ward off bad luck."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "赤柱美利樓",
+        "en": "Murray House, Stanley"
+      },
+      "area": {
+        "zh": "南區",
+        "en": "Southern District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於赤柱的殖民地建築「美利樓」原本座落於中環，請問這棟百年建築是透過何種方式遷移至赤柱重建的？",
+        "q_en": "The colonial-era Murray House in Stanley was originally built in Central. How was this historic building relocated to Stanley?",
+        "options": [
+          {
+            "zh": "解體拆卸三千多塊花崗岩石磚標號後重組",
+            "en": "Dismantled into 3,000+ numbered granite blocks and rebuilt"
+          },
+          {
+            "zh": "整體利用巨型拖船從海上運送至赤柱海岸",
+            "en": "Towed whole by giant barges along the coast to Stanley"
+          },
+          {
+            "zh": "依照原圖紙在赤柱使用全新材料完全複製",
+            "en": "Replicated using modern materials based on original drawings"
+          },
+          {
+            "zh": "切分成四大塊結構經陸路特種車輛運送",
+            "en": "Cut into 4 massive sections and moved by heavy vehicles"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1980年代中環拆卸時，將花崗岩石塊編號儲存，十多年後才在赤柱重新拼合。",
+        "hint_en": "Over 3,000 granite stones were cataloged, stored, and reassembled years later in Stanley."
+      },
+      "culture_card": {
+        "zh": "美利樓建於1844年，原為中環英軍軍營。1982年因興建中銀大廈拆卸，港府將3,000多塊花崗岩編號保存，於1998年在赤柱「如積木般」重新拼合復建。",
+        "en": "Built in 1844 in Central as British officers' quarters, Murray House was dismantled in 1982 to make way for the Bank of China Tower. Over 3,000 numbered granite blocks were reconstructed in Stanley in 1998."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "維多利亞城界碑",
+        "en": "Victoria City Boundary Stones"
+      },
+      "area": {
+        "zh": "中西區",
+        "en": "Central and Western District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1903年香港政府設立了多塊花崗岩「維多利亞城界碑」，請問這些界碑在歷史上的主要作用是什麼？",
+        "q_en": "In 1903, the Hong Kong government installed several granite 'Victoria City Boundary Stones.' What was their primary historical purpose?",
+        "options": [
+          {
+            "zh": "標示當時開埠初期四環九約的都市法律邊界",
+            "en": "Marking legal urban limits of the early Victoria City"
+          },
+          {
+            "zh": "做為英軍與清朝軍隊在香港島的軍事分界線",
+            "en": "Defining military border between British and Qing forces"
+          },
+          {
+            "zh": "記錄維多利亞港歷年填海造陸的海岸線推進",
+            "en": "Recording coastline changes from land reclamation"
+          },
+          {
+            "zh": "劃分英籍居民與華人居民各自的專屬居住區",
+            "en": "Dividing exclusive residential zones for British vs Chinese"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "界定早期香港城區（四環九約）適用城市法例與賦稅的範圍。",
+        "hint_en": "Delimited the territorial boundary of the early capital city Victoria where city bylaws applied."
+      },
+      "culture_card": {
+        "zh": "1903年港府在港島樹立花崗岩界碑，明確劃定維多利亞城（包含西環、上環、中環、灣仔等四環）的法定邊界，目前仍存留數塊供人憑弔。",
+        "en": "Erected in 1903, these granite boundary markers officially defined the city limits of Victoria City (covering Sai Wan, Sheung Wan, Central, and Wan Chai) for municipal administration."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大澳水鄉",
+        "en": "Tai O Fishing Village"
+      },
+      "area": {
+        "zh": "離島區",
+        "en": "Islands District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大澳傳統高腳屋「棚屋」是由哪一個在水上生活、歷史悠久的族群所興建與居住的？",
+        "q_en": "The traditional stilt houses ('Pang Uk') in Tai O were historically built and inhabited by which coastal ethnic group?",
+        "options": [
+          {
+            "zh": "蜑家人（水上人）",
+            "en": "Tanka people (Boat people)"
+          },
+          {
+            "zh": "客家人",
+            "en": "Hakka people"
+          },
+          {
+            "zh": "圍頭人",
+            "en": "Weitou people"
+          },
+          {
+            "zh": "福佬人",
+            "en": "Hoklo people"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "長期居住於艇仔上、後來上岸築棚居住的捕魚族群。",
+        "hint_en": "A seafaring fishing population who traditionally lived on boats before building stilt houses on mudflats."
+      },
+      "culture_card": {
+        "zh": "大澳棚屋由蜑家人（水上人）興建。蜑家人世代以海為家，因認為陸地不穩，便在水道兩旁以木柱搭起陸上棚屋，形成了「香港威尼斯」的水鄉景致。",
+        "en": "Tai O's stilt houses were built by the Tanka people (boat dwellers). Living by fishing, they constructed wood-and-tin stilt structures over tidal flats, creating Hong Kong's iconic water village."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hon_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "嗇色園黃大仙祠",
+        "en": "Sik Sik Yuen Wong Tai Sin Temple"
+      },
+      "area": {
+        "zh": "黃大仙區",
+        "en": "Wong Tai Sin District"
+      },
+      "scene_img": "assets/hongkong/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名廟宇「黃大仙祠」香火鼎盛，請問該廟宇在宗教信仰上的獨特特色是什麼？",
+        "q_en": "Wong Tai Sin Temple is renowned for its bustling incense and worshipers. What is its unique religious characteristic?",
+        "options": [
+          {
+            "zh": "崇奉道教、佛教與儒教三教合一",
+            "en": "Combines Taoism, Buddhism, and Confucianism"
+          },
+          {
+            "zh": "僅供奉天后娘娘與觀音菩薩",
+            "en": "Exclusively dedicated to Tin Hau and Guanyin"
+          },
+          {
+            "zh": "香港唯一完全不開放求籤的道觀",
+            "en": "The only Taoist shrine that prohibits fortune-telling"
+          },
+          {
+            "zh": "歷史上由天主教修會興建的民間廟宇",
+            "en": "A temple historically built by Catholic missionaries"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "同時供奉黃大仙（道）、觀音（佛）與孔子（儒）。",
+        "hint_en": "It worships Master Wong Tai Sin (Taoist), Guanyin (Buddhist), and Confucius (Confucian) together."
+      },
+      "culture_card": {
+        "zh": "嗇色園黃大仙祠雖以道教主神黃大仙為主，但同時供奉觀音菩薩（佛）與孔聖先師（儒），體現了香港信仰「三教合一、包容並蓄」的文化特色。",
+        "en": "Managed by Sik Sik Yuen, Wong Tai Sin Temple fuses Taoism, Buddhism, and Confucianism, housing deities like Wong Tai Sin, Guanyin, and Confucius in one harmonic complex."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

@@ -9,9 +9,24 @@
     "en": "South Korea"
   },
   "theme_color": "#1d4ed8",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "bus_hc041",
+    "bus_hc010",
+    "bus_hc003",
+    "bus_hc017",
+    "bus_hc038",
+    "bus_hc014",
+    "bus_hc020",
+    "bus_hc031",
+    "bus_hc015",
+    "bus_hc026",
+    "bus_hc042",
+    "bus_hc025",
+    "bus_hc023",
+    "bus_hc016",
+    "bus_hc037",
     "bus_328",
     "bus_239",
     "bus_425",
@@ -96,22 +111,7 @@
     "bus_052",
     "bus_277",
     "bus_067",
-    "bus_097",
-    "bus_309",
-    "bus_134",
-    "bus_069",
-    "bus_406",
-    "bus_257",
-    "bus_078",
-    "bus_420",
-    "bus_081",
-    "bus_085",
-    "bus_143",
-    "bus_340",
-    "bus_412",
-    "bus_165",
-    "bus_341",
-    "bus_196"
+    "bus_097"
   ],
   "spots": [
     {
@@ -30849,6 +30849,3056 @@
         "tip_zh": "適合當作行程中繼站｜份量輕巧，不會影響下一餐胃口",
         "tip_en": "Light walk-and-eat snack · Great for a quick bite without taking up a full meal slot (Focus: grilled & crispy bites)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "bus_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西面豬肉湯飯街",
+        "en": "Seomyeon Dwaeji Gukbap Alley"
+      },
+      "area": {
+        "zh": "釜山廣域市釜山鎮區",
+        "en": "Busanjin-gu, Busan"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山經典名菜「豬肉湯飯」盛行於韓戰時期。當時逃難至釜山的避難民物資匱乏，遂將美軍基地或市場剩餘的哪些食材熬煮成湯？",
+        "q_en": "Busan's famous Pork Soup Rice became popular during the Korean War. What discarded pork parts did refugees use to make broth due to food shortages?",
+        "options": [
+          {
+            "zh": "豬骨與內臟",
+            "en": "Pork bones and offal"
+          },
+          {
+            "zh": "豬耳朵與蹄膀",
+            "en": "Pork ears and hocks"
+          },
+          {
+            "zh": "純豬肉里肌",
+            "en": "Pure pork tenderloin"
+          },
+          {
+            "zh": "醃製豬松阪",
+            "en": "Marinated pork jowl"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "避難民善用廉價且富有高熱量的剩餘內臟與骨頭熬湯。",
+        "hint_en": "Refugees made soup from cheap, high-calorie leftover bones and organs."
+      },
+      "culture_card": {
+        "zh": "韓戰期間，數百萬避難民湧入釜山。豬肉湯飯象徵著困頓時期運用有限食材創造的堅韌飲食文化。",
+        "en": "During the Korean War, refugees created Dwaeji Gukbap using discarded pork bones and offal, symbolizing resilience through food."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "甘川文化村",
+        "en": "Gamcheon Culture Village"
+      },
+      "area": {
+        "zh": "釜山廣域市沙下區",
+        "en": "Saha-gu, Busan"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "甘川文化村被譽為釜山的聖托里尼，其獨特的階梯式坡道建築群，最初是在韓戰時期由哪一個宗教團體的避難民集體興建而成？",
+        "q_en": "Known as the Santorini of Busan, Gamcheon Culture Village was originally built along steep slopes by refugees from which religious group during the Korean War?",
+        "options": [
+          {
+            "zh": "太極道",
+            "en": "Taegeukdo"
+          },
+          {
+            "zh": "天主教",
+            "en": "Catholicism"
+          },
+          {
+            "zh": "曹溪宗",
+            "en": "Jogye Order"
+          },
+          {
+            "zh": "圓佛教",
+            "en": "Won Buddhism"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個新興宗教團體主張陰陽和合與太極思想。",
+        "hint_en": "This new religious movement incorporates Yin-Yang and Taegeuk philosophy."
+      },
+      "culture_card": {
+        "zh": "1950年代太極道信徒於此聚居建立村落，房屋以不遮擋後方鄰居採光為原則興建，後經藝術改造煥發新生。",
+        "en": "Founded by Taegeukdo believers in the 1950s, houses were built step-by-step to avoid blocking sunlight for neighbors behind them."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "海東龍宮寺",
+        "en": "Haedong Yonggungsa Temple"
+      },
+      "area": {
+        "zh": "釜山廣域市機張郡",
+        "en": "Gijang-gun, Busan"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "韓國絕大多數古剎皆位於深山之中，但海東龍宮寺卻極為罕見地建於海岸崖壁上。這座高麗時代由懶翁大師創建的寺廟主要供奉哪尊神佛？",
+        "q_en": "While most traditional Korean temples are nestled in deep mountains, Haedong Yonggungsa is uniquely built on a coastal cliff. Which deity is primarily worshipped here?",
+        "options": [
+          {
+            "zh": "觀世音菩薩",
+            "en": "Avalokiteshvara (Gwanseum-bosal)"
+          },
+          {
+            "zh": "藥師佛",
+            "en": "Bhaisajyaguru"
+          },
+          {
+            "zh": "地藏王菩薩",
+            "en": "Ksitigarbha"
+          },
+          {
+            "zh": "文殊菩薩",
+            "en": "Manjushri"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "相傳在此虔誠祈禱，這尊象徵大慈大悲的海邊菩薩便會在夢中顯靈應驗。",
+        "hint_en": "Legend says if you pray sincerely here, this compassionate deity of the sea will grant your wish."
+      },
+      "culture_card": {
+        "zh": "海東龍宮寺建於1376年，傳說大師因夢見海上龍神顯靈而建寺，是韓國極少數坐落於海邊臨海崖壁上的佛寺。",
+        "en": "Built in 1376 by Master Naong after dreaming of the Sea Dragon King, it is a rare coastal temple dedicated to the Goddess of Mercy."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "臨時首都紀念館",
+        "en": "Provisional Capital Memorial Hall"
+      },
+      "area": {
+        "zh": "釜山廣域市西區",
+        "en": "Seo-gu, Busan"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "韓戰期間，釜山扮演了極其關鍵的角色。在漢城（今首爾）陷落後，釜山曾作為大韓民國的「戰時臨時首都」長達多少天？",
+        "q_en": "During the Korean War, Busan played a vital role after Seoul fell. For roughly how many days did Busan serve as South Korea's war-time provisional capital?",
+        "options": [
+          {
+            "zh": "1023天",
+            "en": "1,023 days"
+          },
+          {
+            "zh": "500天",
+            "en": "500 days"
+          },
+          {
+            "zh": "100天",
+            "en": "100 days"
+          },
+          {
+            "zh": "2000天",
+            "en": "2,000 days"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "時間長達將近三年（分成兩個階段），超過一千天。",
+        "hint_en": "The total duration lasted nearly three years (in two periods), exceeding 1,000 days."
+      },
+      "culture_card": {
+        "zh": "1950至1953年間，釜山曾兩度成為韓國臨時首都共1023天，慶尚南道知事官邸也被用作李承晚總統的臨時總統府。",
+        "en": "Busan served as South Korea's temporary capital twice between 1950 and 1953 for 1,023 days, housing President Rhee Syngman."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "釜山小麥麵街",
+        "en": "Busan Milmyeon Street"
+      },
+      "area": {
+        "zh": "釜山廣域市釜山鎮區",
+        "en": "Busanjin-gu, Busan"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山傳統美食「小麥麵 (Milmyeon)」是冷麵的變體。當時北韓避難民因無法取得傳統冷麵的主原料蕎麥，遂改用美軍援助的哪種物資製作？",
+        "q_en": "Busan's signature dish Milmyeon is a variation of cold noodles. Due to a shortage of buckwheat during the Korean War, refugees substituted it with which US aid supplies?",
+        "options": [
+          {
+            "zh": "麵粉",
+            "en": "Wheat flour"
+          },
+          {
+            "zh": "馬鈴薯澱粉",
+            "en": "Potato starch"
+          },
+          {
+            "zh": "玉米粉",
+            "en": "Cornmeal"
+          },
+          {
+            "zh": "白米粉",
+            "en": "Rice flour"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "名稱中的「Mil (밀)」在韓語中代表小麥。",
+        "hint_en": "The word 'Mil' in Milmyeon literally means wheat in Korean."
+      },
+      "culture_card": {
+        "zh": "來自咸鏡道的避難民利用美軍發放的援助麵粉取代蕎麥製作冷麵，麵條更具彈性，發展出釜山獨有的小麥麵飲食文化。",
+        "en": "Hamgyong refugees created Milmyeon using flour from US military aid instead of buckwheat, crafting a staple Busan noodle dish."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "影島大橋",
+        "en": "Yeongdodaegyo Bridge"
+      },
+      "area": {
+        "zh": "釜山廣域市影島區",
+        "en": "Yeongdo-gu, Busan"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "建成於日治時期（1934年）的影島大橋是韓國首座單臂開合式跳開橋。韓戰避難潮期間，這座大橋為何會成為戰亂中離散家人約定相見的地標？",
+        "q_en": "Built in 1934, Yeongdodaegyo was Korea's first bascule drawbridge. Why did it become the famous meeting point for families separated during the Korean War?",
+        "options": [
+          {
+            "zh": "地標顯眼且開合橋景觀獨一無二",
+            "en": "Prominent landmark with a unique lifting mechanism"
+          },
+          {
+            "zh": "橋下設有官方登記庇護所",
+            "en": "Official refugee registry was located under the bridge"
+          },
+          {
+            "zh": "當時唯一連接海島與陸地的鐵路",
+            "en": "It was the only railway connecting to the mainland"
+          },
+          {
+            "zh": "橋頭是美軍發放物資的唯一地點",
+            "en": "It was the sole location where US supplies were distributed"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "大橋每日舉起讓船隻通過的獨特景象眾人皆知，成為避難民失散時最容易約定的集合點。",
+        "hint_en": "The daily bridge opening spectacle made it an easily identifiable meeting marker for displaced refugees."
+      },
+      "culture_card": {
+        "zh": "韓戰時期離散親人常約定「在影島大橋底下見面」，橋邊因此聚集許多占卜師與尋人告示，乘載著深厚的歷史記憶。",
+        "en": "'Meet under Yeongdo Bridge' became a common phrase for displaced families, making the bridge a symbol of reunion and nostalgia."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "梵魚寺",
+        "en": "Beomeosa Temple"
+      },
+      "area": {
+        "zh": "釜山廣域市金井區",
+        "en": "Geumjeong-gu, Busan"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新羅文武王時期（678年）義湘大師創建了梵魚寺。傳說金井山山頂金魚井的「黃金魚」從天而降，這座名剎建造的初衷主要是為了抵禦哪裡的外敵？",
+        "q_en": "Founded in 678 AD by Master Uisang during the Silla Dynasty, Beomeosa Temple is linked to the golden fish legend of Mt. Geumjeong. What foreign invaders was it built to ward off?",
+        "options": [
+          {
+            "zh": "日本倭寇",
+            "en": "Japanese invaders (Wokou)"
+          },
+          {
+            "zh": "契丹軍隊",
+            "en": "Khitan army"
+          },
+          {
+            "zh": "蒙古大軍",
+            "en": "Mongol forces"
+          },
+          {
+            "zh": "女真部落",
+            "en": "Jurchen tribes"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "釜山位於韓國東南海口，歷史上首當其衝面對來自對馬海峽方向的敵寇。",
+        "hint_en": "Busan's southeastern coastal location made it vulnerable to invaders coming across the Tsushima Strait."
+      },
+      "culture_card": {
+        "zh": "義湘大師奉文武王之命興建梵魚寺，期望藉由華嚴宗佛法神力鎮護國家，抵禦經常騷擾沿海地區的日本倭寇。",
+        "en": "King Munmu commissioned Master Uisang to build Beomeosa to invoke divine protection against Japanese pirate invasions along the coast."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札嘎其市場",
+        "en": "Jagalchi Market"
+      },
+      "area": {
+        "zh": "釜山廣域市中區",
+        "en": "Jung-gu, Busan"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "札嘎其市場是韓國最大的水產市場，「札嘎其 (Jagalchi)」這個地名由來，在釜山在地方言中最初是指哪種地貌特徵？",
+        "q_en": "Jagalchi Market is Korea's largest seafood market. What physical geographic feature does the word 'Jagalchi' originally refer to in the local dialect?",
+        "options": [
+          {
+            "zh": "鵝卵石（礫石）海灘",
+            "en": "Gravel/pebble beach"
+          },
+          {
+            "zh": "泥濘泥灘",
+            "en": "Mudflat"
+          },
+          {
+            "zh": "花崗岩礁石",
+            "en": "Granite reef"
+          },
+          {
+            "zh": "紅樹林沼澤",
+            "en": "Mangrove swamp"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「Jagal (자갈)」在韓語中代表小石子或礫石。",
+        "hint_en": "'Jagal' in Korean means gravel or pebbles."
+      },
+      "culture_card": {
+        "zh": "「札嘎其」源於早期市場周邊鋪滿鵝卵石（자갈）的海灘。韓戰後婦女們在此賣魚養家，稱作「札嘎其阿珠媽」，象徵韓國女性堅韌的生命力。",
+        "en": "'Jagalchi' derives from 'jagal' (pebbles), referring to the ancient pebble beach. Hardworking market women earned the revered nickname 'Jagalchi Ajumma'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "BIFF 廣場",
+        "en": "BIFF Square"
+      },
+      "area": {
+        "zh": "釜山廣域市中區",
+        "en": "Jung-gu, Busan"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山被譽為韓國的電影之都。日治時期韓國首座常設電影院「幸館」在釜山成立，而 BIFF 廣場地面留有許多國際名導手印，其起源於哪個著名影展？",
+        "q_en": "Busan is known as Korea's film capital. Historical movie houses thrived here. Ground handprints at BIFF Square pay homage to cinema, established alongside which famous event?",
+        "options": [
+          {
+            "zh": "釜山國際影展",
+            "en": "Busan International Film Festival"
+          },
+          {
+            "zh": "大鐘獎影展",
+            "en": "Daejong Film Awards"
+          },
+          {
+            "zh": "青龍電影獎",
+            "en": "Blue Dragon Film Awards"
+          },
+          {
+            "zh": "全州國際影展",
+            "en": "Jeonju International Film Festival"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "創立於1996年，簡稱為 BIFF 的亞洲頂級影展。",
+        "hint_en": "Founded in 1996, it is Asia's premier film festival abbreviated as BIFF."
+      },
+      "culture_card": {
+        "zh": "1996年首屆釜山國際影展舉辦後，南浦洞的舊影院街改建為 BIFF 廣場，保留侯孝賢、張藝謀等大師手印，見證韓國電影史。",
+        "en": "Established during the 1st BIFF in 1996, the handprint alley in Nampo-dong celebrates world-renowned directors like Hou Hsiao-hsien and Zhang Yimou."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "40階梯文化觀光主題街",
+        "en": "40 Steps Cultural Street"
+      },
+      "area": {
+        "zh": "釜山廣域市中區",
+        "en": "Jung-gu, Busan"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於中央洞的「40階梯」是韓戰時期的歷史現場。當時逃難至此的避難民在階梯附近形成了物資交換市場，並以哪個極具時代特色的爆米花器具聲響聞名？",
+        "q_en": "The 40 Steps in Jung-gu is a Korean War heritage site. Refugees gathered here to trade goods, accompanied by the iconic loud bang of which street food vendor machine?",
+        "options": [
+          {
+            "zh": "爆米香機 (Ppongtwigi)",
+            "en": "Puffed grain pressure cannon (Ppongtwigi)"
+          },
+          {
+            "zh": "烤魷魚轉盤",
+            "en": "Squid roaster wheel"
+          },
+          {
+            "zh": "麥芽糖切割刀",
+            "en": "Taffy shears"
+          },
+          {
+            "zh": "炒銀杏金屬籠",
+            "en": "Ginkgo roaster cage"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當壓力閥開啟時會發出「碰！」一聲巨響並冒出濃煙，提供便宜高熱量的米香零食。",
+        "hint_en": "Opening the pressure valve made a loud 'Pop!' sound (Ppong!), producing puffed rice snacks for poor refugees."
+      },
+      "culture_card": {
+        "zh": "40階梯是避難民興建木板房、發放美軍救援物資與販售爆米香（뻥튀기）的歷史地標，象徵韓戰時期的艱辛與希望。",
+        "en": "The 40 Steps was a central hub for war refugees trading goods and listening for the loud pop of 'Ppongtwigi' (puffed grain) vendors."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "草梁洞",
+        "en": "Choryang-dong"
+      },
+      "area": {
+        "zh": "東區",
+        "en": "Dong-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山代表性美食「小麥麵（Milmyeon）」是在哪一個歷史時期，因物資匱乏而利用美軍援助的麵粉所開發出來的料理？",
+        "q_en": "During which historical period was Busan's signature dish 'Milmyeon' created using U.S. aid flour due to ingredient shortages?",
+        "options": [
+          {
+            "zh": "韓戰期間",
+            "en": "Korean War period"
+          },
+          {
+            "zh": "日治時期",
+            "en": "Japanese colonial rule"
+          },
+          {
+            "zh": "朝鮮王朝初期",
+            "en": "Early Joseon Dynasty"
+          },
+          {
+            "zh": "大韓帝國時期",
+            "en": "Korean Empire period"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時北韓難民南下釜山，因缺乏製作冷麵原料的高粱與蕎麥而發明此替換料理。",
+        "hint_en": "Refugees who fled south to Busan invented this dish substituting traditional buckwheat with flour aid."
+      },
+      "culture_card": {
+        "zh": "韓戰時期釜山聚集了大量避難民，因缺乏製作咸興冷麵的原料蕎麥與番薯澱粉，難民便利用美軍援助的小麥麵粉摻入少許澱粉，製作出口感柔軟且價格親民的小麥麵，成為釜山獨有的歷史飲食文化。",
+        "en": "During the Korean War, refugees in Busan faced shortages of buckwheat starch for traditional cold noodles. They utilized wheat flour provided by US military aid to create softer, affordable wheat noodles (Milmyeon), which became a signature Busan dish."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "臨時首都紀念館",
+        "en": "Provisional Capital Memorial Hall"
+      },
+      "area": {
+        "zh": "西區",
+        "en": "Seo-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在 1950 年爆發的韓戰期間，釜山曾扮演了什麼樣關鍵的政治角色，並因此留下許多相關的歷史遺蹟與移民文化？",
+        "q_en": "During the Korean War that broke out in 1950, what crucial political role did Busan play, leaving behind many historical relics?",
+        "options": [
+          {
+            "zh": "大韓民國戰時臨時首都",
+            "en": "Wartime provisional capital of ROK"
+          },
+          {
+            "zh": "獨立軍海外總司令部",
+            "en": "Overseas HQ of Independence Army"
+          },
+          {
+            "zh": "中立國駐軍中樞基地",
+            "en": "Neutral nation garrison base"
+          },
+          {
+            "zh": "聯合國臨時總部所在地",
+            "en": "UN temporary headquarters"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "漢城（今首爾）失守後，韓國政府將行政中樞南遷至釜山長達一千多天。",
+        "hint_en": "After Seoul fell, the South Korean government relocated its administrative hub to Busan for over 1,000 days."
+      },
+      "culture_card": {
+        "zh": "1950年至1953年韓戰期間，釜山曾兩度作為大韓民國的戰時臨時首都（共約1,023天）。慶尚南道知事官邸被用作總統官邸（現為臨時首都紀念館），大量避難民與政府機構集結於此，深刻改變了釜山的都市型態與飲食文化。",
+        "en": "During the Korean War (1950-1953), Busan served twice as South Korea's wartime provisional capital for 1,023 days. The Gyeongnam Governor's Residence served as the Presidential Residence, bringing a massive influx of refugees and shaping Busan's modern identity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "甘川文化村",
+        "en": "Gamcheon Culture Village"
+      },
+      "area": {
+        "zh": "沙下區",
+        "en": "Saha-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "被譽為「釜山馬丘比丘」的甘川文化村，其階梯式彩色房屋最早是在 1950 年代由哪一群人聚居而逐漸形成的落戶地區？",
+        "q_en": "Known as the 'Machu Picchu of Busan', who originally built the stepped colorful houses in Gamcheon Culture Village in the 1950s?",
+        "options": [
+          {
+            "zh": "韓戰避難民與太極道信徒",
+            "en": "Korean War refugees & Taegukdo followers"
+          },
+          {
+            "zh": "外國貿易商與外籍水手",
+            "en": "Foreign merchants & sailors"
+          },
+          {
+            "zh": "宮廷退役的皇室侍衛",
+            "en": "Retired royal court guards"
+          },
+          {
+            "zh": "日治時期外移的鹽田工人",
+            "en": "Colonial period salt flat workers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這裡原是新興宗教團體與避難人群在山坡上搭建板房生活的水泥山城。",
+        "hint_en": "It began as a hillside shantytown established by a new religious movement and war refugees."
+      },
+      "culture_card": {
+        "zh": "甘川文化村的前身是 1950 年代韓戰爆發後，避難民與新興宗教「太極道」信徒在陡峭山坡上建起的板棚村落。居民秉持「不遮擋後方房屋視線」的默契，沿著等高線興建梯田狀房屋，2009年經藝術改造後轉型為熱門景點。",
+        "en": "Gamcheon Culture Village originated in the 1950s as a refugee settlement and headquarters for the Taegukdo religious community. Houses were built step-by-step along the mountain contour so no home blocked the view of the one behind it, later transformed by art projects in 2009."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "影島大橋",
+        "en": "Yeongdodaegyo Bridge"
+      },
+      "area": {
+        "zh": "影島區",
+        "en": "Yeongdo-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "影島大橋是韓國第一座開合式立交橋。在韓戰期間，這座橋樑在離散親友之間扮演了什麼樣的特殊歷史意義？",
+        "q_en": "As Korea's first bascule bridge, what special historical significance did Yeongdodaegyo Bridge hold for separated families during the Korean War?",
+        "options": [
+          {
+            "zh": "戰亂中失散親人約定重逢的地點",
+            "en": "A promised spot for lost relatives to meet"
+          },
+          {
+            "zh": "避難民向聯合國遞交請願書的地點",
+            "en": "Place to submit petitions to the UN"
+          },
+          {
+            "zh": "美軍唯一指定發放援助物資的據點",
+            "en": "Sole US aid distribution hub"
+          },
+          {
+            "zh": "兩韓簽署停戰協定的秘密談判地",
+            "en": "Secret truce negotiation site"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時逃難民眾常高喊：「如果失散了，就在這座橋下見！」",
+        "hint_en": "Refugees often said, 'If we get separated, let us meet under this bridge!'"
+      },
+      "culture_card": {
+        "zh": "1934年通車的影島大橋是韓國首座單臂開合橋。韓戰爆發時，南下的避難民將這座地標視為最後希望，約定「失散後在影島大橋下相見」。橋下周邊因此聚集了無數占卜攤位與尋親告示，成為韓國現代史中離散陣痛的代表符號。",
+        "en": "Opened in 1934, Yeongdodaegyo was South Korea's first bascule bridge. During the Korean War, fleeing families agreed to meet under the bridge if separated. The area beneath it became filled with fortune tellers and missing person notices, symbolizing war reunion."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "海東龍宮寺",
+        "en": "Haedong Yonggungsa Temple"
+      },
+      "area": {
+        "zh": "機張郡",
+        "en": "Gijang-gun"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "韓國大多數傳統佛寺都建造於深山之中，但高麗時代高僧懶翁和尚於 1376 年創建的海東龍宮寺，其最大的建築地理特色為何？",
+        "q_en": "While most traditional Korean temples are built in deep mountains, what is the unique geographical feature of Haedong Yonggungsa, founded in 1376?",
+        "options": [
+          {
+            "zh": "依崖而建直接臨海",
+            "en": "Built directly on coastal cliffs"
+          },
+          {
+            "zh": "建造於火山噴發口內",
+            "en": "Constructed inside a volcanic crater"
+          },
+          {
+            "zh": "完全興建於人工湖中央",
+            "en": "Built entirely in an artificial lake"
+          },
+          {
+            "zh": "隱蔽於天然喀斯特溶洞中",
+            "en": "Hidden within a natural cave"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座寺廟以「大海、龍王與觀音信仰」結合為名，波浪聲清晰可聞。",
+        "hint_en": "This temple combines faith in the Ocean, Dragon King, and Avalokiteshvara, right by the breaking waves."
+      },
+      "culture_card": {
+        "zh": "韓國多數古剎坐落於深山，海東龍宮寺則是極少數直接築於海岸岩石上的佛寺。由高麗王師懶翁和尚創立，傳說在夢中見觀音菩薩顯靈於東海龍頭之上而選址於此，形成獨特的海洋觀音信仰與壯麗的海岸景觀。",
+        "en": "Unlike most Korean temples nestled in mountains, Haedong Yonggungsa sits on rocky coastal cliffs. Founded by Great Monk Naong in 1376 after a dream of the Avalokiteshvara Bodhisattva appearing at the East Sea, it offers a rare seaside spiritual sanctuary."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "草梁倭館遺址",
+        "en": "Choryang Waegan Site"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "朝鮮王朝時期，釜山曾設立專門處理對日貿易與外交事務的特區「倭館」（Waegan），其中最著名的「草梁倭館」具有什麼樣的歷史地位？",
+        "q_en": "During the Joseon Dynasty, Busan hosted 'Waegan' (Japanese Enclaves) for trade and diplomacy. What historical status did Choryang Waegan hold?",
+        "options": [
+          {
+            "zh": "朝鮮唯一許可以人居留的日貿易專區",
+            "en": "Only official Japanese trading enclave in Joseon"
+          },
+          {
+            "zh": "東亞最大的海盜防禦要塞基地",
+            "en": "East Asia's largest anti-pirate fortress"
+          },
+          {
+            "zh": "明朝使節團長期駐紮的官方行館",
+            "en": "Official lodge for Ming Dynasty envoys"
+          },
+          {
+            "zh": "清朝與朝鮮共同設立的海關總署",
+            "en": "Joint Qing-Joseon customs headquarters"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是朝鮮實施鎖國閉關政策期間，唯一開放給日本對馬藩商人居住與貿易的地方。",
+        "hint_en": "It was the exclusive compound where Japanese merchants were permitted to reside and trade during Joseon's seclusion era."
+      },
+      "culture_card": {
+        "zh": "「倭館」是朝鮮王朝劃給日本人的居住與貿易特區。1678年遷至草梁的「草梁倭館」占地超過10萬坪，設有裁判廳、開市集會所與商館，是當時朝鮮封閉體制下唯一的對日官方外交與貿易樞紐。",
+        "en": "Waegan were designated enclaves for Japanese residence and trade during Joseon. Established in 1678, Choryang Waegan spanned over 330,000 square meters, serving as the single official diplomatic and commercial gateway between Joseon Korea and Tokugawa Japan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札嘎其市場",
+        "en": "Jagalchi Market"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山著名水產市場「札嘎其市場」（Jagalchi）的名字由來為何？同時現場堅毅奮鬥的魚販女性被尊稱為「札嘎其阿姨」。",
+        "q_en": "What is the origin of the name of Busan's famous 'Jagalchi Market', where hard-working female fishmongers are known as 'Jagalchi Ajumma'?",
+        "options": [
+          {
+            "zh": "源自建市前海岸遍佈的砂礫（Jagal）",
+            "en": "Derived from beach gravel (Jagal) before construction"
+          },
+          {
+            "zh": "源自朝鮮時代水軍大將的稱號",
+            "en": "Named after a Joseon naval general"
+          },
+          {
+            "zh": "源自韓戰時期美軍物資倉庫的代號",
+            "en": "Coded name for US war material warehouse"
+          },
+          {
+            "zh": "源自當地獨有的深海巨型大鱈魚",
+            "en": "Named after a local giant codfish"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "韓文中的「Jagal」指的是海灘上的鵝卵石與小礫石。",
+        "hint_en": "In Korean, 'Jagal' refers to gravel or pebbles found along the shore."
+      },
+      "culture_card": {
+        "zh": "「札嘎其（Jagalchi）」一詞源於此地填海造陸前遍佈海岸的砂礫（Jagal）與小魚（Chi）。韓戰後，許多失去丈夫的女性在此販售捕獲的水產挑起家計，展現出極強的韌性，她們被親切稱為「札嘎其阿姨（Jagalchi Ajumma）」，成為釜山女性精神的代表。",
+        "en": "The name 'Jagalchi' stems from 'Jagal' (gravel) that originally covered the shoreline. After the Korean War, widowed women began selling fish here to sustain their families. These resilient female fishmongers, known as 'Jagalchi Ajumma', symbolize Busan's spirit."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "聯合國紀念公園",
+        "en": "UN Memorial Cemetery"
+      },
+      "area": {
+        "zh": "南區",
+        "en": "Nam-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於釜山南區的「聯合國紀念公園」（UN Memorial Cemetery），在全球所有與聯合國相關的歷史遺蹟中，擁有什麼唯一的特殊地位？",
+        "q_en": "Located in Nam-gu, Busan, what unique distinction does the UN Memorial Cemetery hold among all UN-related historical sites worldwide?",
+        "options": [
+          {
+            "zh": "世界上唯一一座聯合國管理的墓園",
+            "en": "World's only UN-administered cemetery"
+          },
+          {
+            "zh": "全球唯一的聯合國維和部隊訓練總部",
+            "en": "Only global UN Peacekeeping training HQ"
+          },
+          {
+            "zh": "韓戰期間聯合國安理會簽署聲明之地",
+            "en": "Site where UN Security Council signed declarations"
+          },
+          {
+            "zh": "聯合國歷史上唯一的海外軍事博物館",
+            "en": "UN's only overseas military museum"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這裡安葬著韓戰期間參戰的聯合國軍陣亡將士，由聯合國國際委員會管轄。",
+        "hint_en": "It honors UN soldiers who gave their lives during the Korean War and is managed by an international committee."
+      },
+      "culture_card": {
+        "zh": "建立於1951年的釜山聯合國紀念公園，是全球唯一一座由聯合國直接設立並管理（現由11個參戰國組成的委員會維運）的墓園。園內安葬了來自11個國家的兩千多名韓戰聯軍將士，象徵著世界和平與跨國人道主義夥伴關係。",
+        "en": "Established in 1951, the UN Memorial Cemetery in Busan is the world's only cemetery managed by the UN (now overseen by a commission of 11 participating nations). It buries over 2,300 fallen soldiers from 11 countries who fought in the Korean War."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東萊區",
+        "en": "Dongnae-gu"
+      },
+      "area": {
+        "zh": "東萊區",
+        "en": "Dongnae-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山著名傳統料理「東萊蔥餅」（Dongnae Pajeon），在朝鮮王朝時期曾因其豐富的海鮮與特產小蔥，具有什麼樣的宮廷文化背景？",
+        "q_en": "What court culture background did Busan's traditional 'Dongnae Pajeon' have during the Joseon Dynasty due to its rich seafood and local green onions?",
+        "options": [
+          {
+            "zh": "作為獻給朝鮮國王的進貢佳餚",
+            "en": "Tribute dish presented to Joseon kings"
+          },
+          {
+            "zh": "宮廷祭祀水神時專用的祭品",
+            "en": "Ritual food dedicated to the Water God"
+          },
+          {
+            "zh": "皇帝頒發給戰功將領的賞賜御宴",
+            "en": "Royal banquet dish awarded to generals"
+          },
+          {
+            "zh": "成均館儒生考前必吃的祈福食品",
+            "en": "Blessing food for Sungkyunkwan scholars"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "地方官員常將這道結合當地特產小蔥與新鮮海味煎炸的料理呈獻給宮廷。",
+        "hint_en": "Local magistrates regularly presented this dish combining local scallions and seafood to the Royal Palace."
+      },
+      "culture_card": {
+        "zh": "東萊（今釜山東萊區）古時為釜山的行政中心。東萊蔥餅使用當地土壤栽培的甜美小蔥，搭配機張與海雲臺的新鮮海產，麵糊以鯷魚高湯調製，在朝鮮時代曾是東萊府使獻給朝鮮國王的進貢名菜。",
+        "en": "Dongnae was the traditional center of Busan. Dongnae Pajeon uses sweet tender scallions grown in local soil combined with coastal seafood and anchovy broth. During the Joseon Dynasty, it was regularly presented as a royal tribute to the Korean Kings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東萊邑城",
+        "en": "Dongnae Eupseong"
+      },
+      "area": {
+        "zh": "東萊區",
+        "en": "Dongnae-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在 1592 年壬辰倭亂爆發初期，釜山東萊邑城守將宋象賢面對日軍威脅時留下名言「戰死易，假道難」，展現了什麼樣的歷史精神？",
+        "q_en": "During the 1592 Imjin War, what historic spirit was shown by Song Sang-hyeon at Dongnae Eupseong when he declared 'To die in battle is easy; to yield the way is hard'?",
+        "options": [
+          {
+            "zh": "誓死抵抗侵略的愛國忠烈精神",
+            "en": "Patriotic loyalty resisting invasion till death"
+          },
+          {
+            "zh": "放棄抵抗保留戰力的談判策略",
+            "en": "Negotiation strategy to preserve military power"
+          },
+          {
+            "zh": "聯同明軍實施遠程反攻的戰術",
+            "en": "Joint counter-offensive tactical move"
+          },
+          {
+            "zh": "轉移陣地保護城內平民的避難決定",
+            "en": "Relocation decision to protect civilians"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當日軍要求「假道入明」（借路進攻明朝）時，宋象賢府使堅決拒絕降服。",
+        "hint_en": "When Japanese forces demanded passage to attack Ming China, Magistrate Song refused to surrender."
+      },
+      "culture_card": {
+        "zh": "1592年壬辰倭亂爆發，日軍進攻東萊邑城，提出「戰則戰矣，不戰則假道」（要戰便戰，不戰則借道）。東萊府使宋象賢寫下「戰死易，假道難」投木牌給城外日軍，最終率領全城官民戰至最後一人，成為韓國忠烈精神的經典歷史範例。",
+        "en": "In 1592 during the Imjin War, Japanese forces demanded passage through Dongnae Eupseong. Magistrate Song Sang-hyeon threw down a wooden board reading 'To die in battle is easy; to yield the way is hard' and fought to the death, becoming a national icon of loyalty."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西面豬肉湯飯街",
+        "en": "Seomyeon Dwaeji Gukbap Alley"
+      },
+      "area": {
+        "zh": "釜山鎮區",
+        "en": "Busanjin-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山著名美食「豬肉湯飯」在韓戰期間流行開來。當時逃難至釜山的難民，利用何種材料熬煮成濃郁湯底？",
+        "q_en": "Busan's famous dish Dwaeji Gukbap became popular during the Korean War. What ingredients did refugees use to make its rich broth?",
+        "options": [
+          {
+            "zh": "牛骨與牛雜",
+            "en": "Beef bones and tripe"
+          },
+          {
+            "zh": "美軍剩餘豬骨與內臟",
+            "en": "Pork bones and offal"
+          },
+          {
+            "zh": "進口羊肉與香料",
+            "en": "Imported lamb and spices"
+          },
+          {
+            "zh": "雞骨與乾海帶",
+            "en": "Chicken bones and kelp"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "難民物資匱乏，遂將美軍或市場拋棄的豬骨與內臟善加利用熬湯充飢。",
+        "hint_en": "Refugees made use of cheap or discarded pork bones and offal during times of food scarcity."
+      },
+      "culture_card": {
+        "zh": "豬肉湯飯是釜山代表性庶民飲食，源於韓戰時期難民將廢棄豬骨與肉碎熬湯充飢，展現出釜山人在困境中的強韌生命力與飲食智慧。",
+        "en": "Dwaeji Gukbap originated during the Korean War when refugees used discarded pork bones and offal to create a hearty, affordable meal, becoming a modern Busan classic."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "草梁小麥麵",
+        "en": "Choryang Milmyeon"
+      },
+      "area": {
+        "zh": "東區",
+        "en": "Dong-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山地道小吃「小麥麵」與傳統北韓冷麵最大的不同，在於麵條原料改用了美軍援助的哪種物資？",
+        "q_en": "How does Busan's specialty Milmyeon fundamentally differ from traditional Northern cold noodles in terms of main ingredients?",
+        "options": [
+          {
+            "zh": "麵粉",
+            "en": "Wheat flour"
+          },
+          {
+            "zh": "綠豆粉",
+            "en": "Mung bean flour"
+          },
+          {
+            "zh": "馬鈴薯澱粉",
+            "en": "Potato starch"
+          },
+          {
+            "zh": "純米粉",
+            "en": "Pure rice flour"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "韓戰時期釜山缺乏蕎麥，難民便使用美軍援助的麵粉製作麵條。",
+        "hint_en": "Due to a shortage of buckwheat during the war, refugees substituted it with relief wheat flour."
+      },
+      "culture_card": {
+        "zh": "小麥麵是韓戰產物。北部難民逃至釜山後，因缺乏製作冷麵的主料蕎麥，改用美軍救濟的麵粉做麵，衍生出釜山獨特的麵食文化與高CP值特色美食。",
+        "en": "Milmyeon was born during the Korean War when Northern refugees substituted scarce buckwheat with relief wheat flour provided by US aid forces."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "甘川文化村",
+        "en": "Gamcheon Culture Village"
+      },
+      "area": {
+        "zh": "沙下區",
+        "en": "Saha-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "被稱為「韓國馬丘比丘」的甘川文化村，其最初的階梯式聚落形態是由哪一個宗教團體的信徒與韓戰難民所建立？",
+        "q_en": "Gamcheon Culture Village, known as the 'Machu Picchu of Korea', was originally built by refugees and followers of which group?",
+        "options": [
+          {
+            "zh": "太極道",
+            "en": "Taegeukdo"
+          },
+          {
+            "zh": "新天地",
+            "en": "Shincheonji"
+          },
+          {
+            "zh": "圓佛教",
+            "en": "Won Buddhism"
+          },
+          {
+            "zh": "曹溪宗",
+            "en": "Jogye Order"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1950年代新興本土宗教「太極道」信徒聚居於此山坡地建房落腳。",
+        "hint_en": "Followers of the native Korean religious movement Taegeukdo settled here on the mountainside in the 1950s."
+      },
+      "culture_card": {
+        "zh": "甘川文化村始於1950年代太極道信徒與韓戰難民的共同集居。沿山坡興建的階梯式房屋與迷宮巷弄，經現代藝術改造計畫後成為國際熱門景點。",
+        "en": "Gamcheon originated in the 1950s as a refugee settlement for Taegeukdo believers, later transformed into a vibrant village through artistic urban renewal."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "海東龍宮寺",
+        "en": "Haedong Yonggungsa Temple"
+      },
+      "area": {
+        "zh": "機張郡",
+        "en": "Gijang-gun"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "海東龍宮寺建造於高麗時代（1376年），它在韓國眾多千年古剎中最大的地理建築特色是什麼？",
+        "q_en": "Built in 1376 during the Goryeo Dynasty, what is the most distinctive geographic setting of Haedong Yonggungsa Temple?",
+        "options": [
+          {
+            "zh": "依陡峭海岸峭壁而建",
+            "en": "Built on a coastal cliff"
+          },
+          {
+            "zh": "隱匿於深山樹林內",
+            "en": "Hidden deep in mountain forests"
+          },
+          {
+            "zh": "興建於湖心人工島上",
+            "en": "Built on an artificial island"
+          },
+          {
+            "zh": "建於火山噴發口邊緣",
+            "en": "Located inside a volcanic crater"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "韓國大多數傳統寺廟建於深山中，這座寺廟則緊鄰蔚藍的大海與岩岸。",
+        "hint_en": "Unlike most Korean temples hidden in mountains, this temple directly overlooks the sea."
+      },
+      "culture_card": {
+        "zh": "海東龍宮寺由懶翁大師於1376年創立。韓國傳統寺廟大多依山而建，而龍宮寺則是極少數座落於海岸懸崖邊的觀音道場，景色宏偉絕倫。",
+        "en": "Haedong Yonggungsa Temple is one of the rare temples in South Korea situated along the coastline, whereas most traditional temples are situated deep in mountains."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "釜山臨時首都紀念館",
+        "en": "Provisional Capital Memorial Hall"
+      },
+      "area": {
+        "zh": "西區",
+        "en": "Seo-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "韓戰期間，釜山曾兩度擔綱大韓民國的「戰時臨時首都」。當時的總統官邸如今被保存為哪一座歷史紀念館？",
+        "q_en": "During the Korean War, Busan served twice as the wartime temporary capital. What is the former presidential residence now preserved as?",
+        "options": [
+          {
+            "zh": "臨時首都紀念館",
+            "en": "Provisional Capital Memorial Hall"
+          },
+          {
+            "zh": "釜山近代歷史館",
+            "en": "Busan Modern History Museum"
+          },
+          {
+            "zh": "40階梯文化館",
+            "en": "40 Steps Cultural Center"
+          },
+          {
+            "zh": "慶南道廳本館",
+            "en": "Gyeongnam Provincial Office"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該建築曾是慶尚南道知事官邸，在李承晚總統時期作為戰時總統官邸使用。",
+        "hint_en": "It served as President Rhee Syngman's official office and residence during the wartime period."
+      },
+      "culture_card": {
+        "zh": "1950至1953年韓戰期間，釜山承載了大韓民國政府與數十萬難民，該紀念館原為慶南知事官邸，見證了韓國戰時政治與政權轉捩點。",
+        "en": "Busan acted as South Korea's provisional capital during the Korean War. The building served as President Syngman Rhee’s official wartime residence."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "影島大橋",
+        "en": "Yeongdodaegyo Bridge"
+      },
+      "area": {
+        "zh": "影島區",
+        "en": "Yeongdo-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "影島大橋是韓國第一座開合式立交橋。韓戰時期，失散的戰亂難民約定在該橋下的何處碰面尋親？",
+        "q_en": "Yeongdodaegyo was South Korea's first bascule bridge. Where under the bridge did refugees arrange to meet separated loved ones?",
+        "options": [
+          {
+            "zh": "占卜巷附近（影島橋下）",
+            "en": "Near the fortune-teller alley"
+          },
+          {
+            "zh": "影島水產市場門口",
+            "en": "Yeongdo Fish Market entrance"
+          },
+          {
+            "zh": "影島燈塔展望台",
+            "en": "Yeongdo Lighthouse observatory"
+          },
+          {
+            "zh": "絕影海岸散步道",
+            "en": "Jeoryeong Coastal Walk"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時橋下聚集了大量占卜師，難民常在此算命詢問親人生死並進行尋親。",
+        "hint_en": "Fortune-tellers gathered under the bridge, where desperate families sought answers about missing kin."
+      },
+      "culture_card": {
+        "zh": "1934年通車的影島大橋是釜山地標。韓戰時難民流傳「在影島大橋下見」的約定，橋下因而聚集許多尋親算命攤，帶有濃厚歷史傷痕記憶。",
+        "en": "Built in 1934, Yeongdodaegyo Bridge was an iconic meeting point where refugees sought lost family members and consulted fortune-tellers during the Korean War."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札嘎其市場",
+        "en": "Jagalchi Market"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山著名的「札嘎其市場」地名由來，與當地早期海岸地形上的何種天然地形特徵有關？",
+        "q_en": "What geographical feature of the original coastline gave rise to the name of Busan's famous Jagalchi Market?",
+        "options": [
+          {
+            "zh": "鵝卵石（Jagal）",
+            "en": "Gravel/pebbles (Jagal)"
+          },
+          {
+            "zh": "紅樹林泥灘",
+            "en": "Mangrove mudflats"
+          },
+          {
+            "zh": "白色沙灘",
+            "en": "White sand beach"
+          },
+          {
+            "zh": "黑火山岩",
+            "en": "Black volcanic rocks"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "韓語方言中「Jagal」指的是小石頭或鵝卵石，過去此處遍佈海邊碎石。",
+        "hint_en": "In Korean dialect, 'Jagal' refers to small gravel or pebbles."
+      },
+      "culture_card": {
+        "zh": "「札嘎其」源自韓語「鵝卵石（Jagal）」，因早期市場周邊全是礫石海灘。韓戰後多由堅韌的女性（札嘎其大媽）經營攤位，發展為韓國最大水產市場。",
+        "en": "The name Jagalchi originates from 'jagal' (gravel), referencing the pebbly beach where the market formed. It is famous for its resilient female vendors (Jagalchi Ajumma)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "梵魚寺",
+        "en": "Beomeosa Temple"
+      },
+      "area": {
+        "zh": "金井區",
+        "en": "Geumjeong-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新羅文武王時期（678年）義湘大師創建的梵魚寺，其名字「梵魚」源自於金井山頂傳說中的何種神秘景象？",
+        "q_en": "Founded in 678 AD by Monk Uisang, what legendary sight on Geumjeongsan Mountain inspired the name 'Beomeosa' (Heavenly Fish Temple)?",
+        "options": [
+          {
+            "zh": "金色水井中游躍的天魚",
+            "en": "Golden fish swimming in a golden well"
+          },
+          {
+            "zh": "深山夜空出現的魚形極光",
+            "en": "Fish-shaped aurora in the mountain sky"
+          },
+          {
+            "zh": "瀑布中逆流而上的鯉魚",
+            "en": "Carp swimming upstream a waterfall"
+          },
+          {
+            "zh": "巨石上自然形成的魚形紋路",
+            "en": "Fish-shaped pattern on a giant rock"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳說山頂有一座金色的井，井水終年不枯，水中有泛著金光的梵天之魚。",
+        "hint_en": "Legend says a heavenly golden fish descended to play in a golden spring atop the mountain."
+      },
+      "culture_card": {
+        "zh": "「梵魚寺」意為「梵天金魚游憩之寺」。傳說金井山頂有一巨石，上面有泛著金光的水井，天上的金魚乘著黃雲下凡游於井中，故得此佛門名剎之名。",
+        "en": "Beomeosa means 'Nirvana Fish Temple', named after a myth of a golden fish descending from the heavens to swim in a spring atop Geumjeongsan Mountain."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "BIFF廣場",
+        "en": "BIFF Square"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山創辦了亞洲極具影響力的「釜山國際影展（BIFF）」，使得釜山獲聯合國教科文組織（UNESCO）指定為哪種創意城市？",
+        "q_en": "Home to the prestigious Busan International Film Festival, Busan was designated by UNESCO as a Creative City of what?",
+        "options": [
+          {
+            "zh": "電影之都",
+            "en": "City of Film"
+          },
+          {
+            "zh": "設計之都",
+            "en": "City of Design"
+          },
+          {
+            "zh": "音樂之都",
+            "en": "City of Music"
+          },
+          {
+            "zh": "美食之都",
+            "en": "City of Gastronomy"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "自1996年舉辦首屆國際影展以來，釜山已成為亞洲影視產業的核心樞紐。",
+        "hint_en": "The city has been Asia's premier hub for movie festivals since launching BIFF in 1996."
+      },
+      "culture_card": {
+        "zh": "釜山國際影展（BIFF）始於1996年，為亞洲最重要的影展之一。2014年釜山獲選為聯合國教科文組織「電影之都（City of Film）」，展現豐富的影像文化與藝術底蘊。",
+        "en": "Busan was designated a UNESCO Creative City of Film in 2014, reflecting its status as Asia's movie hub built by the Busan International Film Festival."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東萊蔥餅街",
+        "en": "Dongnae Pajeon Street"
+      },
+      "area": {
+        "zh": "東萊區",
+        "en": "Dongnae-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山歷史悠久的名菜「東萊蔥餅」，在朝鮮時代曾是進獻給哪一個階層的頂級宮廷料理與地方貢品？",
+        "q_en": "Historically, the famous Dongnae Pajeon (scallion pancake) of Busan was served as a regional tribute to which group during the Joseon Dynasty?",
+        "options": [
+          {
+            "zh": "朝鮮國王與宮廷",
+            "en": "The Joseon King and royal court"
+          },
+          {
+            "zh": "外國駐韓使節",
+            "en": "Foreign envoys"
+          },
+          {
+            "zh": "東萊城守城將士",
+            "en": "Dongnae Fortress garrison guards"
+          },
+          {
+            "zh": "寺廟僧侶團隊",
+            "en": "Buddhist monks"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這道蔥餅使用東萊特產小蔥與豐富海鮮、鯷魚高湯麵糊煎製，專供君王品嚐。",
+        "hint_en": "Made with premium local scallions and fresh seafood, it was presented to the monarch as tribute."
+      },
+      "culture_card": {
+        "zh": "東萊蔥餅使用當地栽種的軟嫩小蔥、鮮蝦蛤蜊與米粉麵糊煎製，朝鮮時代東萊府使每年春季都會將此美味進貢給國王品嚐，是傳承數百年的經典名菜。",
+        "en": "Dongnae Pajeon is a refined Korean pancake made with tender local spring onions and fresh seafood, historically presented as a delicacy to Joseon Dynasty kings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "甘川文化村",
+        "en": "Gamcheon Culture Village"
+      },
+      "area": {
+        "zh": "沙下區",
+        "en": "Saha-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "甘川文化村如今以色彩繽紛的山城建築聞名，但其最初是在 1950 年代韓戰期間，由哪一群特定移民與宗教信徒避難時所建立的聚落？",
+        "q_en": "Gamcheon Culture Village is famous for its colorful hillside houses. During the 1950s Korean War, which group of refugees and religious followers originally built this settlement?",
+        "options": [
+          {
+            "zh": "太極道信徒與戰爭難民",
+            "en": "Taegeukdo followers and refugees"
+          },
+          {
+            "zh": "天主教海外傳教團隊",
+            "en": "Catholic overseas missionaries"
+          },
+          {
+            "zh": "日本殖民時期漁民",
+            "en": "Japanese colonial fishermen"
+          },
+          {
+            "zh": "華僑商販與工匠團隊",
+            "en": "Chinese merchants and artisans"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該新興宗教信仰以太極圖案為標誌，強調勤儉與修身。",
+        "hint_en": "This modern religious group featured the Taegeuk symbol and emphasized diligence and self-cultivation."
+      },
+      "culture_card": {
+        "zh": "甘川文化村起源於韓戰時期避難至釜山的太極道信徒與難民。他們順應山勢興建階梯式房屋，如今經都市再生計畫改造為熱門藝術村。",
+        "en": "Gamcheon Culture Village originated during the Korean War when Taegeukdo refugees built terraced houses along the steep mountain slopes, later transformed into an art village through urban regeneration."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "釜山豬肉湯飯",
+        "en": "Busan Dwaeji Gukbap"
+      },
+      "area": {
+        "zh": "釜山鎮區",
+        "en": "Busanjin-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山代表性美食「豬肉湯飯」的誕生與韓戰歷史密切相關。當時避難至釜山的難民，是用何種食材熬煮出這種滋補湯頭？",
+        "q_en": "Busan's signature dish, Dwaeji Gukbap (Pork Soup), is closely tied to the Korean War. How did refugees in Busan originally create this rich soup base?",
+        "options": [
+          {
+            "zh": "宮廷剩下的牛肉殘渣",
+            "en": "Beef scraps from the royal court"
+          },
+          {
+            "zh": "韓戰美軍與難民利用的豬骨內臟",
+            "en": "Pig bones and offal utilized by refugees during the war"
+          },
+          {
+            "zh": "進口的外國冷凍豬腳",
+            "en": "Imported frozen pork trotters"
+          },
+          {
+            "zh": "本地特產的野生山豬肉",
+            "en": "Locally hunted wild boar meat"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "物質匱乏的難民利用美軍營區或屠宰場剩餘的豬部位熬湯。",
+        "hint_en": "Improvised during food shortages using discarded pork parts from U.S. military bases or butchers."
+      },
+      "culture_card": {
+        "zh": "韓戰期間物資匱乏，避難至釜山的難民收集美軍營區或屠宰場剩餘的豬骨與內臟熬煮成湯，演變成今日釜山最具代表性的靈魂美食「豬肉湯飯」。",
+        "en": "During the Korean War, refugees in Busan made soup out of discarded pig bones and offal, which eventually evolved into Busan's iconic comfort food, Dwaeji Gukbap."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "海東龍宮寺",
+        "en": "Haedong Yonggungsa Temple"
+      },
+      "area": {
+        "zh": "機張郡",
+        "en": "Gijang-gun"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "韓國絕大多數古刹均位於深山之中，但建立於高麗王朝時期（1376年）的海東龍宮寺卻極為罕見地位於何種地理環境？",
+        "q_en": "Most ancient Buddhist temples in Korea are hidden deep in the mountains. Founded in 1376 during the Goryeo Dynasty, where is Haedong Yonggungsa unusually located?",
+        "options": [
+          {
+            "zh": "火山噴發口旁",
+            "en": "Beside a volcanic crater"
+          },
+          {
+            "zh": "地下天然溶洞",
+            "en": "Inside a natural underground cave"
+          },
+          {
+            "zh": "海岸峭壁之上",
+            "en": "Along coastal cliffs"
+          },
+          {
+            "zh": "湖泊中央小島",
+            "en": "On an island in the middle of a lake"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "寺廟建築面向浩瀚的東海，以觀音菩薩信仰與海景聞名。",
+        "hint_en": "The temple faces the vast East Sea, renowned for Avalokiteshvara devotion and ocean views."
+      },
+      "culture_card": {
+        "zh": "由懶翁大師於 1376 年興建的海東龍宮寺是韓國少數建於海岸岩石上的佛寺。信仰認為在此誠心祈禱，觀音菩薩會在夢中現身並實現願望。",
+        "en": "Built in 1376 by Master Naong, Haedong Yonggungsa is one of Korea's rare seaside temples. Legend says sincerer prayers here will be answered through dreams."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "臨時首都紀念館",
+        "en": "Provisional Capital Memorial Hall"
+      },
+      "area": {
+        "zh": "西區",
+        "en": "Seo-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "韓戰期間（1950–1953年），韓國政府曾將何處指定為臨時首都，使釜山成為當時韓國政治、經濟與文化的絕對中心？",
+        "q_en": "During the Korean War (1950–1953), which city served as the provisional capital of South Korea, turning it into the nation's political and cultural hub?",
+        "options": [
+          {
+            "zh": "釜山",
+            "en": "Busan"
+          },
+          {
+            "zh": "仁川",
+            "en": "Incheon"
+          },
+          {
+            "zh": "大邱",
+            "en": "Daegu"
+          },
+          {
+            "zh": "光州",
+            "en": "Gwangju"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座城市未被北韓軍隊攻佔，成為當時韓戰最後的防衛堡壘。",
+        "hint_en": "This city was never occupied by North Korean forces, serving as the ultimate stronghold."
+      },
+      "culture_card": {
+        "zh": "韓戰爆發後，首爾迅速失守，釜山成為大韓民國的「臨時首都」長達 1,000 多天。當時慶尚南道知事官邸也被用作總統官邸（今臨時首都紀念館）。",
+        "en": "Following the fall of Seoul in the Korean War, Busan served as South Korea's provisional capital for over 1,000 days. The Gyeongnam Governor's Residence served as the Presidential residence."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札嘎其市場",
+        "en": "Jagalchi Market"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名的「札嘎其魚市場」名稱源自於當地的地理特徵。在市場興建之前，這片區域原本覆蓋著什麼自然景觀？",
+        "q_en": "The famous Jagalchi Market takes its name from local geographical features. Before the market was built, what natural feature covered this area?",
+        "options": [
+          {
+            "zh": "紅樹林沼澤濕地",
+            "en": "Mangrove wetlands"
+          },
+          {
+            "zh": "黑沙火山海岸",
+            "en": "Black sand volcanic coast"
+          },
+          {
+            "zh": "花崗岩巨石陣",
+            "en": "Granite boulder formations"
+          },
+          {
+            "zh": "鵝卵石（札嘎）海灘",
+            "en": "Gravel/Pebble (Jagal) beach"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "韓文中的「Jagal」指的是海邊常見的小圓石。",
+        "hint_en": "'Jagal' in Korean refers to small rounded stones found along shores."
+      },
+      "culture_card": {
+        "zh": "「札嘎其（Jagalchi）」名稱來自韓語中的「札嘎（Jagal，意為鵝卵石）」，因市場興建前此處為滿是礫石的海灘。韓戰後多由女性賣魚養家，形成知名的「札嘎其嫂子（Jagalchi Ajumma）」文化。",
+        "en": "Jagalchi comes from 'Jagal' (gravel/pebbles), referring to the original rocky beach. Post-war, hard-working female vendors gave rise to the legendary 'Jagalchi Ajumma' culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "草梁小麥麵條街",
+        "en": "Choryang Milmyeon Street"
+      },
+      "area": {
+        "zh": "東區",
+        "en": "Dong-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山特有的「小麥麵（Milmyeon）」是韓戰期間發展出的美食。當時北部避難難民因缺乏平壤冷麵的主原料蕎麥，改用美軍援助的何種物資製作？",
+        "q_en": "Busan's unique 'Milmyeon' developed during the Korean War. Northerner refugees lacking buckwheat for traditional cold noodles substituted it with what U.S. aid supply?",
+        "options": [
+          {
+            "zh": "馬鈴薯澱粉",
+            "en": "Potato starch"
+          },
+          {
+            "zh": "美軍援助的麵粉",
+            "en": "U.S. aid wheat flour"
+          },
+          {
+            "zh": "玉米粉",
+            "en": "Cornmeal"
+          },
+          {
+            "zh": "稻米粉",
+            "en": "Rice flour"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這種原料是當時美軍救濟品的主要物資，常用於製作麵包與麵條。",
+        "hint_en": "This staple raw ingredient was a major item in U.S. relief supplies for bread and noodles."
+      },
+      "culture_card": {
+        "zh": "來自咸鏡道與平安道的北方難民避難至釜山後想念家鄉冷麵，但因缺乏蕎麥，便利用美軍援助的麵粉摻入少許澱粉製成麵條，開創出釜山獨特的「小麥麵」。",
+        "en": "Northern refugees missed their homeland cold noodles, but lacking buckwheat, they used U.S. relief wheat flour mixed with starch to invent Busan's iconic Milmyeon."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "影島大橋",
+        "en": "Yeongdodaegyo Bridge"
+      },
+      "area": {
+        "zh": "影島區",
+        "en": "Yeongdo-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "影島大橋是韓國第一座開合式立交橋。在韓戰失散的家庭之間，曾流行哪一句話，使其成為尋找至親的象徵地點？",
+        "q_en": "Yeongdodaegyo Bridge is Korea's first bascule bridge. During the Korean War, what common phrase made it a symbolic meeting place for separated family members?",
+        "options": [
+          {
+            "zh": "影島大橋下見",
+            "en": "Meet under Yeongdodaegyo Bridge"
+          },
+          {
+            "zh": "漢江大橋旁等",
+            "en": "Wait by Hangang Bridge"
+          },
+          {
+            "zh": "南大門前相聚",
+            "en": "Gather in front of Namdaemun"
+          },
+          {
+            "zh": "漢拏山頂會合",
+            "en": "Reunite at Mount Halla"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這條橋樑是當時連繫陸地與島嶼的鮮明標誌物。",
+        "hint_en": "This landmark bridge was the most unmistakable beacon connecting the mainland to the island."
+      },
+      "culture_card": {
+        "zh": "1934 年通車的影島大橋是韓國首座單臂開合橋。韓戰期間逃難失散的人們常約定「在影島大橋下見面」，讓此處充滿悲歡離合的現代史記憶。",
+        "en": "Opened in 1934, Yeongdodaegyo Bridge was Korea's first bascule drawbridge. During the war, 'Meet under Yeongdodaegyo Bridge' became a promise for refugees seeking lost kin."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東萊蔥餅街",
+        "en": "Dongnae Pajeon Street"
+      },
+      "area": {
+        "zh": "東萊區",
+        "en": "Dongnae-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山傳統名菜「東萊蔥餅」自朝鮮王朝時期便極負盛名。這道佳餚在當時主要作為獻給哪一位人物的進貢珍品？",
+        "q_en": "Busan's traditional dish 'Dongnae Pajeon' gained fame during the Joseon Dynasty. To whom was this dish primarily offered as a royal tribute?",
+        "options": [
+          {
+            "zh": "明朝皇帝",
+            "en": "Ming Dynasty Emperor"
+          },
+          {
+            "zh": "日本使節",
+            "en": "Japanese envoys"
+          },
+          {
+            "zh": "朝鮮國王",
+            "en": "The Joseon King"
+          },
+          {
+            "zh": "地方官員",
+            "en": "Local governors"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "這道精緻美味包含鮮蝦、海鮮與優質小蔥，被呈獻給國家最高統治者。",
+        "hint_en": "This delicacy featuring fresh seafood and scallions was presented to the nation's supreme ruler."
+      },
+      "culture_card": {
+        "zh": "東萊府的小蔥與沿海海鮮品質極佳，東萊府使自朝鮮王朝起便將「東萊蔥餅」作為進貢給朝鮮國王的御用宮廷佳餚，其特色是以米漿與豐富海鮮煎至柔軟香濃。",
+        "en": "Blessed with sweet local scallions and ocean catches, Dongnae magistrates presented 'Dongnae Pajeon' as a royal tribute to the Joseon Kings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "梵魚寺",
+        "en": "Beomeosa Temple"
+      },
+      "area": {
+        "zh": "金井區",
+        "en": "Geumjeong-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山千年古剎「梵魚寺」位於金井山，其名字中的「梵魚」源自於一個創始傳說，指的是何種神奇現象？",
+        "q_en": "Busan's ancient Beomeosa Temple is located on Mt. Geumjeongsan. The name 'Beomeosa' comes from a founding legend describing what miraculous phenomenon?",
+        "options": [
+          {
+            "zh": "金魚乘五彩雲降落金井之中",
+            "en": "Golden fish descending from heaven on colorful clouds into a golden well"
+          },
+          {
+            "zh": "巨龍化為石魚守護佛寺",
+            "en": "Giant dragon turning into a stone fish to guard the temple"
+          },
+          {
+            "zh": "神龜背負佛經爬上山頂",
+            "en": "Sacred turtle carrying scriptures to the mountain peak"
+          },
+          {
+            "zh": "白鶴啣金魚指引建寺位置",
+            "en": "White crane bringing a golden fish to mark the building site"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「梵」代表梵天/天界，「魚」指金色神魚，與山頂金井池有關。",
+        "hint_en": "'Beom' means heavenly/Brahma, and 'Eo' means golden fish descending into a spring."
+      },
+      "culture_card": {
+        "zh": "傳說金井山頂有一口金光閃耀的水井（金井），一條金色神魚乘著五彩雲朵從梵天降落池中悠遊，「梵魚寺」之名便由此而來，建於新羅文武王時期。",
+        "en": "Legend says a golden fish came down from heaven riding purple clouds to swim in a golden well atop Mt. Geumjeongsan, inspiring the name Beomeosa ('Heavenly Fish Temple')."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "草梁故事路",
+        "en": "Choryang Ibagu-gil"
+      },
+      "area": {
+        "zh": "東區",
+        "en": "Dong-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "草梁故事路著名的「168階梯」折射出釜山地形特徵與近代史。這條陡峭階梯在過去主要扮演何種生活功能？",
+        "q_en": "The famous 168 Stairs on Choryang Ibagu-gil reflect Busan's unique terrain and modern history. What primary vital role did these steep stairs play in the past?",
+        "options": [
+          {
+            "zh": "朝鮮時期祭天儀式的聖道",
+            "en": "Sacred ritual trail for heaven worship during Joseon era"
+          },
+          {
+            "zh": "山頂居民運送物資與水井採水的必經之路",
+            "en": "Essential route for hill residents to carry supplies and well water"
+          },
+          {
+            "zh": "宮廷衛兵巡視海防的哨道",
+            "en": "Patrol path for royal guards monitoring naval defense"
+          },
+          {
+            "zh": "日治時期鐵道工人專用通道",
+            "en": "Exclusive passageway for railway workers under Japanese rule"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "在山坡地居住的居民，每天必須經由此路搬運生活必需品與水壺。",
+        "hint_en": "Residents living on the hillside had to climb these steps daily to haul water and goods."
+      },
+      "culture_card": {
+        "zh": "168階梯是連結釜山山頂板屋村與港區的最快通道。過去沒有自來水時，居民必須辛苦挑著水桶登階，如今已設立免費單軌列車供老人與遊客乘坐。",
+        "en": "The 168 Stairs connected mountain shantytowns to the port. Before tap water existed, locals carried heavy water buckets up these stairs daily. Today a free monorail runs alongside it."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "臨時首都紀念館",
+        "en": "Provisional Capital Memorial Hall"
+      },
+      "area": {
+        "zh": "西區",
+        "en": "Seo-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "韓戰期間，釜山曾作為韓國的臨時首都長達一千多天。當時總統李承晚的官邸現已改建為哪座紀念館？",
+        "q_en": "During the Korean War, Busan served as South Korea's provisional capital for over 1,000 days. President Rhee Syngman's residence is now which memorial hall?",
+        "options": [
+          {
+            "zh": "臨時首都紀念館",
+            "en": "Provisional Capital Memorial Hall"
+          },
+          {
+            "zh": "釜山現代歷史館",
+            "en": "Busan Modern History Museum"
+          },
+          {
+            "zh": "影島歷史館",
+            "en": "Yeongdo History Museum"
+          },
+          {
+            "zh": "朝鮮戰爭平和館",
+            "en": "Korean War Peace Museum"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座建築原為慶尚南道知事官邸，在戰爭期間成為國家最高權力核心。",
+        "hint_en": "This building originally served as the Gyeongsangnam-do governor's residence before becoming the nation's executive center."
+      },
+      "culture_card": {
+        "zh": "1950年至1953年韓戰期間，漢城（今首爾）淪陷，釜山成為韓國的臨時首都。總統李承晚在此指揮國政與軍事，此處記錄了韓國現代史關鍵的1023天。",
+        "en": "During the Korean War (1950–1953), after Seoul fell, Busan served as the provisional capital. President Rhee Syngman directed state affairs here for 1,023 pivotal days."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "水營區美食街",
+        "en": "Suyeong-gu Food Street"
+      },
+      "area": {
+        "zh": "水營區",
+        "en": "Suyeong-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山代表美食「小麥冷麵」源於韓戰時期。當時北方避難者因缺乏馬鈴薯澱粉，改用美軍援助的何種物資製作冷麵？",
+        "q_en": "Busan's famous dish Milmyeon originated during the Korean War. Lacking potato starch, refugees from the North used which US aid material to make noodles?",
+        "options": [
+          {
+            "zh": "麵粉",
+            "en": "Wheat flour"
+          },
+          {
+            "zh": "玉米粉",
+            "en": "Corn flour"
+          },
+          {
+            "zh": "綠豆粉",
+            "en": "Mung bean flour"
+          },
+          {
+            "zh": "地瓜粉",
+            "en": "Sweet potato starch"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "美軍當時大量發放這種美援主食物資，麵條呈現黃色且嚼勁獨特。",
+        "hint_en": "US aid provided large quantities of this staple flour, giving the noodles a unique yellowish tint and chewy texture."
+      },
+      "culture_card": {
+        "zh": "來自咸鏡道的避難者將北方冷麵作法結合美軍援助的麵粉，揉入黃梔子或韓藥材，創造出獨屬於釜山的高性價比避難美食「小麥冷麵」。",
+        "en": "Refugees from Hamgyong Province adapted northern cold noodle recipes using US-supplied wheat flour, creating Milmyeon, Busan's unique and hearty wartime dish."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "甘川洞文化村",
+        "en": "Gamcheon Culture Village"
+      },
+      "area": {
+        "zh": "沙下區",
+        "en": "Saha-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "甘川洞文化村今日以彩繪山城聞名，但其最初是在 1950 年代由哪一群特定宗教信仰的避難者所建立的聚落？",
+        "q_en": "Gamcheon Culture Village is famous for its colorful houses, but in the 1950s it was established as a settlement by refugees of which specific religious faith?",
+        "options": [
+          {
+            "zh": "太極道教徒",
+            "en": "Taegeukdo believers"
+          },
+          {
+            "zh": "日本神道教徒",
+            "en": "Shinto followers"
+          },
+          {
+            "zh": "東正教徒",
+            "en": "Eastern Orthodox Christians"
+          },
+          {
+            "zh": "天主教修士",
+            "en": "Catholic Monks"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該教派結合了儒釋道與韓國本土思想，居民依據梯田地形有秩序地建屋。",
+        "hint_en": "This Korean new religious movement combined traditional philosophies, laying out homes along hillside terraces without blocking views."
+      },
+      "culture_card": {
+        "zh": "甘川洞最初是「太極道」信徒與韓戰避難者共同建造的階梯式聚落。居民遵守「不遮擋後方房屋視線」的原則興建房屋，形成了今日特殊的山城景觀。",
+        "en": "Gamcheon was built by Taegeukdo believers and refugees. Homes were constructed along natural contours without blocking the view of houses behind them, creating its iconic terraced landscape."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "海東龍宮寺",
+        "en": "Haedong Yonggungsa Temple"
+      },
+      "area": {
+        "zh": "機張郡",
+        "en": "Gijang-gun"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "海東龍宮寺建於 1376 年的高麗時代。與韓國大多數建於深山中的古剎不同，這座寺廟最大的地理建築特色是什麼？",
+        "q_en": "Haedong Yonggungsa Temple was founded in 1376. Unlike most ancient Korean temples set deep in mountains, what is its iconic geographical feature?",
+        "options": [
+          {
+            "zh": "依崖而建面向大海",
+            "en": "Built on coastal cliffs facing the sea"
+          },
+          {
+            "zh": "建於天然洞窟內部",
+            "en": "Built inside a natural cave"
+          },
+          {
+            "zh": "完全由巨石砌成",
+            "en": "Constructed entirely of megaliths"
+          },
+          {
+            "zh": "建於湖泊中央人工島",
+            "en": "Built on an artificial lake island"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "它是韓國少數緊鄰太平洋海岸線的海邊佛寺。",
+        "hint_en": "It is one of the rare temples in Korea located right along the open sea coastline."
+      },
+      "culture_card": {
+        "zh": "高麗大覺國師懶翁和尚夢見觀世音菩薩於海邊顯靈而出資興建。韓國民間相信，在此寺誠心祈禱者至少能得到觀音菩薩實現一個願望。",
+        "en": "Founded by Master Naong during the Goryeo Dynasty after a dream of Guanyin by the sea, local tradition holds that praying here will grant at least one sincere wish."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札嘎其市場",
+        "en": "Jagalchi Market"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "韓國最大的水產市場「札嘎其市場」，名稱中的「札嘎其（Jagalchi）」在當地慶尚道方言中最初是指什麼地理特徵？",
+        "q_en": "Korea's largest seafood market, Jagalchi Market, gets its name from 'Jagalchi'. What geographical feature did this local dialect term originally refer to?",
+        "options": [
+          {
+            "zh": "鵝卵石海灘",
+            "en": "Gravel/pebble beach"
+          },
+          {
+            "zh": "深水泥灘",
+            "en": "Deep mudflat"
+          },
+          {
+            "zh": "海蝕崖",
+            "en": "Sea erosion cliff"
+          },
+          {
+            "zh": "天然珊瑚礁",
+            "en": "Natural coral reef"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這裡在填海造陸前，是一片佈滿圓潤小石頭的海灘。",
+        "hint_en": "Before coastal land reclamation, the shoreline was covered with smooth, rounded stones."
+      },
+      "culture_card": {
+        "zh": "「Jagal」在慶尚道方言意為鵝卵石，「chi」指場所。韓戰期間女販在此集結賣魚，「札嘎其大嬸（Jagalchi Ajumma）」成為堅韌釜山女性的代名詞。",
+        "en": "'Jagal' means pebbles and 'chi' means market/place in Gyeongsang dialect. Female fishmongers here became famous as 'Jagalchi Ajumma', symbolizing resilient Korean women."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "影島大橋",
+        "en": "Yeongdodaegyo Bridge"
+      },
+      "area": {
+        "zh": "影島區",
+        "en": "Yeongdo-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "建成於 1934 年的影島大橋是韓國第一座單葉開合式立交橋。這座橋樑當初設計成可向上升起，主要是為了滿足什麼需求？",
+        "q_en": "Opened in 1934, Yeongdodaegyo Bridge was Korea's first bascule drawbridge. Why was it designed to lift open?",
+        "options": [
+          {
+            "zh": "讓大型船隻通過港道",
+            "en": "To allow large ships to pass through"
+          },
+          {
+            "zh": "防範敵軍戰艦入侵",
+            "en": "To block invading enemy warships"
+          },
+          {
+            "zh": "展示日治時期工業科技",
+            "en": "To showcase colonial engineering"
+          },
+          {
+            "zh": "每年定期進行祭典表演",
+            "en": "For annual ceremonial performances"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "連繫釜山陸地與影島之間，港口航道繁忙需要讓高桅桿或大型船舶穿行。",
+        "hint_en": "Connecting the mainland to Yeongdo Island, the busy maritime channel required clearance for large vessels."
+      },
+      "culture_card": {
+        "zh": "影島大橋是韓國首座開合橋。韓戰期間，失散的避難民常約定「在影島大橋下相見」，使這座橋成為承載無數離別與重逢歷史淚水的地標。",
+        "en": "As Korea's first drawbridge, Yeongdodaegyo became a landmark of emotional wartime reunions, where separated families pledged to meet 'under Yeongdo Bridge'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西面豬肉湯飯街",
+        "en": "Seomyeon Dwaeji Gukbap Street"
+      },
+      "area": {
+        "zh": "釜山鎮區",
+        "en": "Busanjin-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山名菜「豬肉湯飯」的普及與韓戰息息相關。當時避難民物資匱乏，便利用美軍廢棄或剩餘的什麼豬肉部位熬煮濃湯？",
+        "q_en": "The popularity of Busan's Dwaeji Gukbap is linked to the Korean War. Facing food scarcity, refugees used which discarded pork parts from US military camps to boil soup?",
+        "options": [
+          {
+            "zh": "豬骨與內臟",
+            "en": "Pork bones and offal"
+          },
+          {
+            "zh": "豬頭皮與豬耳",
+            "en": "Pig scalp and ears"
+          },
+          {
+            "zh": "豬蹄與豬尾",
+            "en": "Pig trotters and tail"
+          },
+          {
+            "zh": "豬皮與背脂",
+            "en": "Pork skin and back fat"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "避難民將美軍不常食用的骨頭與內臟長時間熬煮出乳白色高湯。",
+        "hint_en": "Refugees simmered bones and offal—unwanted parts by US troops—into a rich milky white broth."
+      },
+      "culture_card": {
+        "zh": "韓戰時期物資極度匱乏，釜山避難民取得美軍部隊剩下的豬骨與內臟，加入米飯長時間熬煮，演變成兼具營養與飽足感、今日風靡全韓的釜山代表美食。",
+        "en": "During the Korean War, refugees scavenged discarded pork bones and offal from military bases to brew hearty broth with rice, giving birth to Busan's iconic Dwaeji Gukbap."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "40階梯文化觀光主題街",
+        "en": "40 Steps Cultural Street"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山中央洞的「40階梯」在韓戰期間扮演了極為重要的歷史角色。當時這裡是避難民從事何種活動的核心地點？",
+        "q_en": "The 40 Steps in Jung-gu played a historic role during the Korean War. What primary activity took place here for refugees?",
+        "options": [
+          {
+            "zh": "尋找失散家人與黑市交易",
+            "en": "Reuniting separated families and black market trading"
+          },
+          {
+            "zh": "舉行軍備升旗典禮",
+            "en": "Military flag-raising ceremonies"
+          },
+          {
+            "zh": "辦理出境避難簽證",
+            "en": "Processing refugee exit visas"
+          },
+          {
+            "zh": "領取國際紅十字會救濟糧",
+            "en": "Distributing Red Cross food aid"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這裡是靠近釜山港與港口碼頭的交通樞紐，也是避難民貼尋人啟事的地方。",
+        "hint_en": "Located near the port and train station, it was where refugees posted missing-person notices and traded supplies."
+      },
+      "culture_card": {
+        "zh": "40階梯連結了山坡上的避難所與港口碼頭。戰時避難民在此貼條找尋親人、販賣救濟物資，是韓國悲壯戰爭史中代表悲歡離合與生存韌性的重要舞台。",
+        "en": "Connecting hillside shanties with the harbor, the 40 Steps became the ultimate hub for posting notices of missing relatives and trading goods during the Korean War."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "BIFF廣場",
+        "en": "BIFF Square"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山南浦洞的 BIFF 廣場是釜山國際影展發源地。1996 年首屆影展舉辦時，該影展創下了韓國影壇的哪項歷史紀錄？",
+        "q_en": "BIFF Square in Nampo-dong is the birthplace of the Busan International Film Festival. When founded in 1996, what historical milestone did it achieve?",
+        "options": [
+          {
+            "zh": "韓國第一個國際性影展",
+            "en": "Korea's first international film festival"
+          },
+          {
+            "zh": "韓國第一個完全免費影展",
+            "en": "Korea's first completely free film festival"
+          },
+          {
+            "zh": "韓國第一個專映紀錄片的影展",
+            "en": "Korea's first documentary-only festival"
+          },
+          {
+            "zh": "韓國第一個由政府全額資助影展",
+            "en": "Korea's first fully government-funded festival"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座影展成功將釜山打造成亞洲最重要的電影樞紐城市。",
+        "hint_en": "This festival successfully established Busan as Asia's primary cinema hub."
+      },
+      "culture_card": {
+        "zh": "1996年舉辦的「釜山國際影展（BIFF）」是韓國史上第一個國際影展。南浦洞影院街因而煥發新生，地面留下許多如侯孝賢、黑澤明等大師的手印銅板。",
+        "en": "Launched in 1996, BIFF was South Korea's first international film festival. Its home in Nampo-dong features brass handprints of master directors embedded in the pavement."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "bus_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "草梁故事路",
+        "en": "Choryang Ibagu-gil"
+      },
+      "area": {
+        "zh": "東區",
+        "en": "Dong-gu"
+      },
+      "scene_img": "assets/busan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釜山草梁故事路保留了開港與避難時代的生活痕跡。名稱中的「Ibagu (이바구)」在慶尚道方言中代表什麼意思？",
+        "q_en": "Choryang Ibagu-gil preserves the heritage of Busan's port opening and refugee era. What does 'Ibagu' mean in the local Gyeongsang dialect?",
+        "options": [
+          {
+            "zh": "故事／對話",
+            "en": "Story / Dialogue"
+          },
+          {
+            "zh": "山谷／風采",
+            "en": "Valley / Scenery"
+          },
+          {
+            "zh": "台階／梯田",
+            "en": "Stairs / Terraces"
+          },
+          {
+            "zh": "港口／船隻",
+            "en": "Port / Ships"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這條路意指「講述草梁地區老一輩歷史記憶與生活點滴的地方」。",
+        "hint_en": "The name translates to a path filled with local tales, memories, and conversations from older generations."
+      },
+      "culture_card": {
+        "zh": "「이바구 (Ibagu)」為慶尚道方言的「故事」。這條路線貫穿168階梯、舊百濟醫院等景點，將日治開港、韓戰避難至1970年代工業興起的人文記憶串聯起來。",
+        "en": "'Ibagu' is the Gyeongsang dialect word for 'stories'. The route features 168 Stairs and the Old Baekje Hospital, weaving together stories from Busan's modern history."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

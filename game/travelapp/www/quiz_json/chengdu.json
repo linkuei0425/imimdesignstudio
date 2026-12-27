@@ -9,9 +9,24 @@
     "en": "China"
   },
   "theme_color": "#b91c1c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "che_hc025",
+    "che_hc011",
+    "che_hc028",
+    "che_hc020",
+    "che_hc004",
+    "che_hc043",
+    "che_hc006",
+    "che_hc046",
+    "che_hc036",
+    "che_hc009",
+    "che_hc019",
+    "che_hc040",
+    "che_hc044",
+    "che_hc001",
+    "che_hc029",
     "che_430",
     "che_414",
     "che_020",
@@ -96,22 +111,7 @@
     "che_202",
     "che_075",
     "che_197",
-    "che_373",
-    "che_207",
-    "che_436",
-    "che_040",
-    "che_328",
-    "che_052",
-    "che_153",
-    "che_477",
-    "che_034",
-    "che_097",
-    "che_273",
-    "che_069",
-    "che_252",
-    "che_105",
-    "che_175",
-    "che_255"
+    "che_373"
   ],
   "spots": [
     {
@@ -30824,6 +30824,3056 @@
         "tip_zh": "道地餐食路線｜建議依口味濃淡、辣度與同行人數調整份量",
         "tip_en": "Filling local meal · Works well as a main lunch or dinner stop in the area",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "che_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "武侯祠",
+        "en": "Wuhou Shrine"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都武侯祠是中國唯一的君臣合祀祠廟，請問這裡除了紀念蜀漢丞相諸葛亮之外，主要還合祀了三國時期蜀漢的哪一位開國帝王？",
+        "q_en": "Wuhou Shrine in Chengdu is China's only temple honoring both a monarch and his minister. Besides Prime Minister Zhuge Liang, which founding emperor of Shu Han is enshrined here?",
+        "options": [
+          {
+            "zh": "劉備",
+            "en": "Liu Bei"
+          },
+          {
+            "zh": "曹操",
+            "en": "Cao Cao"
+          },
+          {
+            "zh": "孫權",
+            "en": "Sun Quan"
+          },
+          {
+            "zh": "劉禪",
+            "en": "Liu Shan"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是三國時期蜀漢的建立者，曾與諸葛亮留下「三顧茅廬」的佳話。",
+        "hint_en": "He was the founder of Shu Han who famously visited Zhuge Liang three times to recruit him."
+      },
+      "culture_card": {
+        "zh": "武侯祠肇始於公元223年修建劉備惠陵之時，後與諸葛亮祠堂合併。雖然官方名稱為「漢昭烈廟」，但因諸葛亮在民間聲望極高，人們習慣稱之為「武侯祠」。",
+        "en": "Wuhou Shrine originated in 223 AD during the construction of Liu Bei's tomb. Although officially named Han Zhaolie Temple after Emperor Liu Bei, locals call it Wuhou Shrine due to Zhuge Liang's immense popularity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "錦里 ancient street",
+        "en": "Jinli Ancient Street"
+      },
+      "area": {
+        "zh": "武侯區",
+        "en": "Wuhou District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都自古享有「錦官城」的美譽，這個別稱起源於漢代政府在此設置了專門管理哪種珍貴織物織造與交易的官方機構？",
+        "q_en": "Chengdu has long been known as the 'Brocade City'. This nickname originated in the Han Dynasty when the government established an official office to manage the production of which luxury textile?",
+        "options": [
+          {
+            "zh": "雲錦",
+            "en": "Yun Brocade"
+          },
+          {
+            "zh": "蜀錦",
+            "en": "Shu Brocade"
+          },
+          {
+            "zh": "宋錦",
+            "en": "Song Brocade"
+          },
+          {
+            "zh": "緙絲",
+            "en": "Kesi Silk"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這是中國四大名錦之一，以色彩鮮豔、紋樣精美著稱，成都的「錦江」也因此得名。",
+        "hint_en": "It is one of China's Four Famous Brocades, known for vibrant colors. Chengdu's Jinjiang River was named after it."
+      },
+      "culture_card": {
+        "zh": "秦漢時期成都的織錦業極為發達，漢朝政府專門設立「錦官」來管理織錦產業，並築「錦官城」。蜀錦作為絲綢之路的重要商品，遠銷中亞與歐洲。",
+        "en": "During the Qin and Han Dynasties, Chengdu's brocade industry flourished. The Han government appointed a 'Brocade Officer' (Jinguan) and built a dedicated walled area, giving Chengdu its nickname 'Brocade City'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "杜甫草堂",
+        "en": "Du Fu Thatched Cottage"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "唐代大詩人杜甫為了躲避安史之亂來到成都避難，並在此創作了數百首傳世詩篇。請問他當時居住並於後世重建的著名住宅現今稱作什麼？",
+        "q_en": "During the Tang Dynasty, the famous poet Du Fu fled to Chengdu to escape the An Lushan Rebellion. What is the name of the famous rebuilt residence where he lived and wrote hundreds of poems?",
+        "options": [
+          {
+            "zh": "杜甫草堂",
+            "en": "Du Fu Thatched Cottage"
+          },
+          {
+            "zh": "茅屋采風集",
+            "en": "Maowu Gathering"
+          },
+          {
+            "zh": "詩仙居",
+            "en": "Poet Immortal Residence"
+          },
+          {
+            "zh": "浣花別院",
+            "en": "Huanhua Villa"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座建築位於浣花溪畔，杜甫曾在此寫下著名詩作《茅屋為秋風所破歌》。",
+        "hint_en": "Located near Huanhua Brook, Du Fu wrote his famous poem 'My Thatched Hut Was Spoiled by the Autumn Wind' here."
+      },
+      "culture_card": {
+        "zh": "公元759年杜甫流寓成都，在友人的資助下於浣花溪畔蓋起草堂。他在這裡住了將近四年，寫下《蜀相》、《春夜喜雨》等240餘首詩作，此處成為中國文學史上的聖地。",
+        "en": "In 759 AD, Du Fu arrived in Chengdu and built a thatched cottage with help from friends. He lived here for nearly four years and composed over 240 iconic poems, making it a sacred site in Chinese literature."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "椒子街（交子紀念地）",
+        "en": "Jiaozi Heritage Site"
+      },
+      "area": {
+        "zh": "錦江區",
+        "en": "Jinjiang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北宋時期，成都商人為了解決鐵錢過於沉重且不便攜帶的問題，共同發行了世界上最早的紙幣，請問這種紙幣在當時被稱作什麼？",
+        "q_en": "During the Northern Song Dynasty, Chengdu merchants jointly issued the world's earliest paper currency to solve the inconvenience of heavy iron coins. What was this currency called?",
+        "options": [
+          {
+            "zh": "寶鈔",
+            "en": "Baochao"
+          },
+          {
+            "zh": "飛錢",
+            "en": "Feiqian"
+          },
+          {
+            "zh": "交子",
+            "en": "Jiaozi"
+          },
+          {
+            "zh": "銀票",
+            "en": "Yinpiao"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "這個名稱意為「交合兌換的憑證」，後來宋朝政府將其收歸官辦。",
+        "hint_en": "The name means 'a certificate of exchange', which was later officially taken over by the Song government."
+      },
+      "culture_card": {
+        "zh": "四川因缺乏銅礦而主要使用鐵錢，交易一匹帛需搬運上百斤鐵錢。北宋天聖元年（1023年），政府在成都設立「益州交子務」，正式發行官交子，標誌著人類紙幣歷史的開端。",
+        "en": "Sichuan lacked copper and relied heavily on heavy iron coins, making commerce cumbersome. In 1023 AD, the Northern Song government established the Official Jiaozi Bureau in Chengdu, ushering in the world's first official paper currency."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "陳麻婆豆腐總店",
+        "en": "Chen Mapo Tofu Restaurant"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "川菜以「麻辣」聞名世界，但辣椒其實是明末清初才傳入四川。請問歷史上哪一次大規模的人口移民潮深刻改變了四川的飲食文化？",
+        "q_en": "Sichuan cuisine is world-famous for its spicy flavor, but chili peppers were only introduced in the late Ming Dynasty. Which historical mass migration movement profoundly shaped Sichuan's food culture?",
+        "options": [
+          {
+            "zh": "衣冠南渡",
+            "en": "Yiguan Nandu"
+          },
+          {
+            "zh": "湖廣填四川",
+            "en": "Huguang Fills Sichuan"
+          },
+          {
+            "zh": "闖關東",
+            "en": "Chuang Guandong"
+          },
+          {
+            "zh": "走西口",
+            "en": "Zou Xikou"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "清朝初期為了恢復明末戰亂後四川空虛的人口，從湖廣（今湖南、湖北）等省分大規模遷入移民。",
+        "hint_en": "In the early Qing Dynasty, the government relocated massive populations from Hunan and Hubei to repopulate devastated Sichuan."
+      },
+      "culture_card": {
+        "zh": "明末清初戰亂導致四川人口驟減。清廷發起「湖廣填四川」，數百萬來自湖廣、廣東、福建等地的移民帶來了各自的食材與烹飪技術（包括美洲傳入的辣椒），融合成今日豐富的川菜體系。",
+        "en": "Wars in the late Ming left Sichuan severely depopulated. The Qing government's 'Huguang Fills Sichuan' campaign brought millions of migrants who introduced new ingredients—including chili peppers—creating modern Sichuan cuisine."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "青羊宮",
+        "en": "Qingyang Palace"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "青羊宮被譽為「川西第一道觀」，三清殿前供奉著兩隻青銅羊。其中一隻形象十分特殊，它實際上集結了十二生肖的特徵，請問這隻羊有幾隻角？",
+        "q_en": "Qingyang Palace is known as the top Taoist temple in western Sichuan. In front of Sanqing Hall stand two bronze goats. One peculiar goat actually combines features of all 12 zodiac animals. How many horns does it have?",
+        "options": [
+          {
+            "zh": "單角",
+            "en": "Single Horn"
+          },
+          {
+            "zh": "雙角",
+            "en": "Two Horns"
+          },
+          {
+            "zh": "三角",
+            "en": "Three Horns"
+          },
+          {
+            "zh": "無角",
+            "en": "No Horns"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這隻神奇的青銅羊擁有鼠耳朵、牛鼻、虎爪、兔背、龍角（單角）等生肖特徵。",
+        "hint_en": "This mythical bronze goat features mouse ears, a bull nose, tiger paws, and a single dragon-like horn."
+      },
+      "culture_card": {
+        "zh": "青羊宮內獨角青銅羊鑄造於清代雍正年間，相傳為太上老君的化身。其外貌神奇，結合了鼠耳、牛鼻、虎爪、兔背、龍角、蛇尾、馬嘴、羊鬍、猴頭、雞眼、狗肚、豬臀等十二生肖特徵。",
+        "en": "Cast during the Yongzheng reign of the Qing Dynasty, the single-horned bronze goat is believed to be an incarnation of Taishang Laojun. It intricately incorporates body parts from all twelve Chinese zodiac animals."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "寬窄巷子",
+        "en": "Kuanzhai Alley"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "寬窄巷子由寬巷子、窄巷子和井巷子組成，這裡曾是清代八旗軍隊及其家屬的駐防區域。請問當時這片保留北方四合院風格的區域被稱作什麼城？",
+        "q_en": "Kuanzhai Alley consists of Wide, Narrow, and Jing Alleys, which served as a garrison for Qing Dynasty Banner troops. What was this area, featuring northern courtyard architecture, called back then?",
+        "options": [
+          {
+            "zh": "皇城",
+            "en": "Huangcheng"
+          },
+          {
+            "zh": "錦城",
+            "en": "Jincheng"
+          },
+          {
+            "zh": "少城",
+            "en": "Shaocheng"
+          },
+          {
+            "zh": "羊城",
+            "en": "Yangcheng"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "這座「城中城」始建於公元前三世紀，清代將其改建為滿蒙八旗兵營。",
+        "hint_en": "This 'city within a city' was originally built in the 3rd century BC and repurposed as a Qing military quarter."
+      },
+      "culture_card": {
+        "zh": "清康熙五十七年（1718年），清廷為鞏固邊防，在成都大城西側修建「滿城」（又稱少城），供八旗兵丁居住。寬窄巷子即是少城格局完整保留至今的街區，融合了北方四合院與川西民居風格。",
+        "en": "In 1718, the Qing court constructed Shaocheng (Manchu City) to quarter Eight Banners soldiers. Kuanzhai Alley is the remaining preserved section of Shaocheng, showcasing a blend of Northern Courtyards and Western Sichuan architecture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金沙遺址博物館",
+        "en": "Jinsha Site Museum"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都金沙遺址出土了大量古蜀文明珍貴文物，其中哪一件薄金箔圖案因為展現了古蜀人對太陽的崇拜，而被選為「中國文化遺產」的標誌？",
+        "q_en": "The Jinsha Site in Chengdu yielded precious artifacts of Ancient Shu culture. Which gold leaf item was chosen as the official logo of 'China Cultural Heritage' for depicting sun worship?",
+        "options": [
+          {
+            "zh": "太陽神鳥金飾",
+            "en": "Sun Divine Bird Gold Foil"
+          },
+          {
+            "zh": "青銅立人像",
+            "en": "Standing Bronze Figure"
+          },
+          {
+            "zh": "黃金面具",
+            "en": "Gold Mask"
+          },
+          {
+            "zh": "玉琮",
+            "en": "Jade Cong"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該文物圖案中央為十二條旋轉的太陽光芒，外圈有四隻逆時針飛行的神鳥。",
+        "hint_en": "The pattern features 12 inner rays of sun and 4 divine birds flying counterclockwise around the edge."
+      },
+      "culture_card": {
+        "zh": "「太陽神鳥金飾」於2001年在金沙遺址出土，厚度僅0.02厘米。其四鳥繞日飛行的圖案構圖精美，象徵光明與循環，2005年被國家文物局採納為中國文化遺產標誌。",
+        "en": "Unearthed in 2001, the 0.02cm thin 'Sun Divine Bird' gold foil depicts four birds circling a 12-ray sun. Demonstrating exquisite ancient craftsmanship, it was adopted as the official China Cultural Heritage emblem in 2005."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "人民公園鶴鳴茶社",
+        "en": "Heming Tea House in People's Park"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都人追求「慢生活」，在鶴鳴茶社等老茶館中，常能看到專業師傅使用震子與竹簽為客人提供耳朵清潔與放鬆服務。請問這種傳統民俗體驗稱為什麼？",
+        "q_en": "Chengdu locals embrace a relaxed lifestyle. In old tea houses like Heming, specialized practitioners use tuning forks and bamboo sticks to clean ears. What is this traditional local craft called?",
+        "options": [
+          {
+            "zh": "刮痧",
+            "en": "Guasha (Scraping)"
+          },
+          {
+            "zh": "采耳",
+            "en": "Caier (Ear Cleaning)"
+          },
+          {
+            "zh": "拔罐",
+            "en": "Cupping"
+          },
+          {
+            "zh": "修腳",
+            "en": "Pedicure"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這是一項結合清潔與舒壓的傳統技藝，藝人被稱為「舒耳郎」。",
+        "hint_en": "It is a traditional craft combining ear cleaning and relaxation, performed by skilled artisans."
+      },
+      "culture_card": {
+        "zh": "「采耳」是成都茶館文化的重要組成部分。師傅手持數十種細小工具（如鵝毛棒、鑷子、震子），透過精細操作刺激耳道神經，給予客人極致的放鬆體驗，已被列入非物質文化遺產。",
+        "en": "'Caier' (Ear Cleaning) is a vital part of Chengdu's tea house culture. Artisans use intricate tools such as goose feathers, tweezers, and tuning forks to gently clean ears, offering a relaxing experience recognized as intangible cultural heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "成都古城牆遺址",
+        "en": "Ancient Chengdu City Wall Site"
+      },
+      "area": {
+        "zh": "錦江區",
+        "en": "Jinjiang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "五代十國時期，後蜀皇帝孟昶為了美化成都城牆，下令在城頭遍植何種植物，使得四十里城牆如錦繡般盛開，成都因而獲得了「芙蓉城」的美稱？",
+        "q_en": "During the Five Dynasties and Ten Kingdoms period, Emperor Meng Chang of Later Shu ordered a specific flower planted atop the city walls. Chengdu thus earned the nickname 'City of Hibiscus'. What flower was it?",
+        "options": [
+          {
+            "zh": "牡丹",
+            "en": "Peony"
+          },
+          {
+            "zh": "木芙蓉",
+            "en": "Cotton Rose (Hibiscus mutabilis)"
+          },
+          {
+            "zh": "臘梅",
+            "en": "Wintercanth"
+          },
+          {
+            "zh": "杜鵑",
+            "en": "Azalea"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這種植物秋季開花，色彩多變，如今也是成都的市花。",
+        "hint_en": "This plant blooms in autumn with color-changing flowers and is now the official city flower of Chengdu."
+      },
+      "culture_card": {
+        "zh": "公元十世紀，後蜀皇帝孟昶為迎合寵妃花蕊夫人，命百姓在成都四十里城牆上種滿木芙蓉。每到金秋時節，花開滿城如錦繡，「芙蓉城」（簡稱「蓉城」）之名便沿用至今。",
+        "en": "In the 10th century, Emperor Meng Chang ordered Cotton Rose (Hibiscus) planted along 40 miles of Chengdu's walls to please his beloved Concubine Huarui. The autumn blooms gave Chengdu its lasting moniker 'Rongcheng' (City of Hibiscus)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "成都武侯祠",
+        "en": "Wuhou Shrine"
+      },
+      "area": {
+        "zh": "武侯區",
+        "en": "Wuhou District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都武侯祠是中國唯一的哪一種特殊宗教與歷史建築格局？這打破了古代傳統祭祀建築的君臣禮制規範。",
+        "q_en": "Chengdu Wuhou Shrine is the only temple in China with what unique architectural and historical setup that breaks traditional royal norms?",
+        "options": [
+          {
+            "zh": "君臣合祀祠堂",
+            "en": "Joint Shrine for Ruler and Minister"
+          },
+          {
+            "zh": "佛道共榮寺廟",
+            "en": "Combined Buddhist-Taoist Temple"
+          },
+          {
+            "zh": "文武雙全官會",
+            "en": "Literary and Military Guild"
+          },
+          {
+            "zh": "皇室專用陵寢",
+            "en": "Exclusive Imperial Tomb"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這裡同時供奉了蜀漢皇帝劉備與丞相諸葛亮。",
+        "hint_en": "It honors both Emperor Liu Bei and Prime Minister Zhuge Liang of Shu Han."
+      },
+      "culture_card": {
+        "zh": "武侯祠肇始於公元223年建劉備惠陵時，後來將祭祀諸葛亮的祠堂併入，形成罕見的「君臣合祀」祠廟。",
+        "en": "Founded in 223 AD alongside Liu Bei's tomb, it later incorporated Zhuge Liang's shrine, forming a rare joint worship site for ruler and minister."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北宋交子遺址",
+        "en": "Site of Northern Song Jiaozi"
+      },
+      "area": {
+        "zh": "錦江區",
+        "en": "Jinjiang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北宋時期在成都誕生的「交子」，在世界金融與貨幣發展史中創下了哪一項著名的歷史紀錄？",
+        "q_en": "Created in Chengdu during the Northern Song Dynasty, what historical record did 'Jiaozi' set in global financial history?",
+        "options": [
+          {
+            "zh": "世界上最早的紙幣",
+            "en": "World's earliest paper money"
+          },
+          {
+            "zh": "亞洲首創的金本位制",
+            "en": "Asia's first gold standard system"
+          },
+          {
+            "zh": "最早的跨國銀行支票",
+            "en": "Earliest international bank check"
+          },
+          {
+            "zh": "中國首款塑膠鈔票",
+            "en": "China's first polymer banknote"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時四川因鐵錢笨重交易不便而發明此紙製貨幣。",
+        "hint_en": "It was invented because heavy iron coins were inconvenient for trade in Sichuan."
+      },
+      "culture_card": {
+        "zh": "宋仁宗天聖元年（1023年），官府在成都設交子務，發行「官交子」，成為世界上最早由政府發行的紙幣。",
+        "en": "In 1023 AD, the Northern Song government established the Jiaozi Office in Chengdu, issuing the world's earliest government-backed paper currency."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金沙遺址博物館",
+        "en": "Jinsha Site Museum"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都金沙遺址出土的哪一件古蜀國黃金文物，於2005年被選定為「中國文化遺產」的標誌圖案？",
+        "q_en": "Which ancient Shu gold artifact excavated from the Jinsha Site in Chengdu was chosen in 2005 as the official symbol of Chinese Cultural Heritage?",
+        "options": [
+          {
+            "zh": "太陽神鳥金飾",
+            "en": "Sun Divine Bird Gold Foil"
+          },
+          {
+            "zh": "黃金面具",
+            "en": "Golden Mask"
+          },
+          {
+            "zh": "蛙形金箔",
+            "en": "Frog-shaped Gold Foil"
+          },
+          {
+            "zh": "金冠帶",
+            "en": "Golden Crown Band"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "圖案由四隻逆時針飛行的神鳥與十二條旋轉太陽光芒組成。",
+        "hint_en": "The design features four birds flying counterclockwise around twelve sun rays."
+      },
+      "culture_card": {
+        "zh": "「太陽神鳥金飾」含金量高達94.2%，展現了商周時期古蜀先民高超的金屬加工工藝與太陽崇拜信仰。",
+        "en": "Containing 94.2% pure gold, the Sun Divine Bird gold foil showcases ancient Shu craftsmanship and sun worship during the Shang-Zhou period."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "成都古城牆與芙蓉故事",
+        "en": "Chengdu Ancient City Wall & Hibiscus Legend"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都別稱「蓉城」（芙蓉城）的歷史典故，與五代十國時期後蜀皇帝孟昶的哪一項舉措直接相關？",
+        "q_en": "The nickname of Chengdu, 'City of Hibiscus' (Rongcheng), originates from which action taken by Emperor Meng Chang of the Later Shu?",
+        "options": [
+          {
+            "zh": "命人在城牆上遍植芙蓉花",
+            "en": "Ordering hibiscus planted all over city walls"
+          },
+          {
+            "zh": "以芙蓉花浸酒款待各國使節",
+            "en": "Serving hibiscus-infused wine to envoys"
+          },
+          {
+            "zh": "規定芙蓉花為皇室專用徽記",
+            "en": "Designating hibiscus as royal crest"
+          },
+          {
+            "zh": "引芙蓉江水環繞整座成都城",
+            "en": "Diverting Hibiscus River to encircle Chengdu"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳説花開四十里，成都因而得到「芙蓉城」的美名。",
+        "hint_en": "Legend says blossoms stretched for 40 li, earning Chengdu the poetic title."
+      },
+      "culture_card": {
+        "zh": "後蜀後主孟昶為了美化成都，命令百姓在城牆頂上遍植木芙蓉，九月花開時滿城錦繡，「芙蓉城」名稱由此沿用至今。",
+        "en": "Emperor Meng Chang of Later Shu ordered hibiscus planted along the city walls. When blooming in autumn, the city was carpeted in flowers, giving Chengdu its enduring name."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "寬窄巷子",
+        "en": "Kuanzhai Alley"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都熱門景點「寬窄巷子」保留了清代哪種獨特的建築與軍事駐紮聚落風格？",
+        "q_en": "What unique Qing Dynasty architectural and military settlement style is preserved in Chengdu's Kuanzhai Alley?",
+        "options": [
+          {
+            "zh": "北方胡同與八旗滿城構造",
+            "en": "Northern Hutong and Eight Banners Quarter"
+          },
+          {
+            "zh": "嶺南騎樓與海防堡壘構造",
+            "en": "Lingnan Arcade and Coastal Fort Style"
+          },
+          {
+            "zh": "江南水鄉與漕運碼頭構造",
+            "en": "Water Town and Canal Port Architecture"
+          },
+          {
+            "zh": "閩南土樓與防匪寨堡構造",
+            "en": "Tulou and Anti-Bandit Fortress Style"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "清朝康熙年間曾在此建立「少城」，供駐防八旗兵丁及其家眷居住。",
+        "hint_en": "Emperor Kangxi established the 'Shaocheng' here for Eight Banners troops and families."
+      },
+      "culture_card": {
+        "zh": "寬窄巷子是由寬巷子、窄巷子和井巷子平行排列組成，是清朝駐防成都的八旗軍眷聚居區，為北方四合院與川西民居融合的獨特建築群。",
+        "en": "Comprising Kuan, Zhai, and Jing alleys, this area housed Qing Dynasty Eight Banners military families, featuring a rare blend of northern courtyards and western Sichuan architecture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "都江堰水利工程",
+        "en": "Dujiangyan Irrigation System"
+      },
+      "area": {
+        "zh": "都江堰市",
+        "en": "Dujiangyan City"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "戰國時期秦國蜀郡太守李冰父子主持興建的都江堰，最著名的無壩引水工藝原則是什麼？",
+        "q_en": "Built by Li Bing and his son during the Warring States period, what is the key principle of Dujiangyan's famous damless water diversion system?",
+        "options": [
+          {
+            "zh": "乘勢利導、因時制宜",
+            "en": "Guide water according to topography and season"
+          },
+          {
+            "zh": "築高牆截斷水流",
+            "en": "Build high dams to cut off river flow"
+          },
+          {
+            "zh": "利用水輪泵人工抽水",
+            "en": "Use water wheels to pump water manually"
+          },
+          {
+            "zh": "挖掘深谷改道黃河",
+            "en": "Dig deep canyons to divert the Yellow River"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "古人利用「魚嘴」、「飛沙堰」與「寶瓶口」協同運作分流治水。",
+        "hint_en": "Ancient engineers used Yuzui, Feishayan, and Baopingkou to automatically control flood and irrigation."
+      },
+      "culture_card": {
+        "zh": "都江堰至今已有兩千多年歷史，利用地勢自然分流防洪灌溉，使成都平原成為不知饑饉的「天府之國」。",
+        "en": "Operating for over 2,000 years without a dam, Dujiangyan channels water naturally for flood control and irrigation, turning the Chengdu Plain into the 'Land of Abundance.'"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "杜甫草堂",
+        "en": "Du Fu Thatched Cottage"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "唐代詩聖杜甫為躲避哪一場戰亂來到成都避難，並在此創作了數百首傳世詩篇？",
+        "q_en": "Tang Dynasty Saint of Poetry Du Fu fled to Chengdu to take refuge from which major war, writing hundreds of famous poems here?",
+        "options": [
+          {
+            "zh": "安史之亂",
+            "en": "An Lushan Rebellion"
+          },
+          {
+            "zh": "三藩之亂",
+            "en": "Rebellion of the Three Feudatories"
+          },
+          {
+            "zh": "靖康之禍",
+            "en": "Jingkang Incident"
+          },
+          {
+            "zh": "黃巢之亂",
+            "en": "Huang Chao Rebellion"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "發生於唐玄宗天寶年間，由安祿山與史思明發動的叛亂。",
+        "hint_en": "A major rebellion launched by An Lushan and Shi Siming during Emperor Xuanzong's reign."
+      },
+      "culture_card": {
+        "zh": "公元759年杜甫因安史之亂流亡至成都，在友人的資助下於浣花溪畔蓋建草堂，在此住了四年，寫下《茅屋為秋風所破歌》等名篇。",
+        "en": "Du Fu arrived in Chengdu in 759 AD due to the An Lushan Rebellion. He built a cottage by Huanhua Stream and wrote famous poems like 'Song of the Autumn Wind Tearing the Thatched Roof'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "青羊宮",
+        "en": "Qingyang Gong (Green Ram Monastery)"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都著名的道教宮觀青羊宮內，有一對清代鑄造的銅羊，其中單角銅羊奇特之處為何？",
+        "q_en": "In Chengdu's famous Taoist temple Qingyang Gong, what is unique about the single-horned bronze goat cast in the Qing Dynasty?",
+        "options": [
+          {
+            "zh": "身軀融合了十二生肖的特徵",
+            "en": "Combines features of all 12 Chinese zodiac animals"
+          },
+          {
+            "zh": "背上刻有完整道德經全文",
+            "en": "Engraved with full Tao Te Ching text on its back"
+          },
+          {
+            "zh": "腹部內部藏有宋代金屬符籤",
+            "en": "Contains Song dynasty metal talismans inside"
+          },
+          {
+            "zh": "底座能隨四季變化自行轉動",
+            "en": "Rotates automatically with changing seasons"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "仔細觀察這隻獨角怪羊，能找到鼠耳、牛脊、虎爪、兔背、龍角等十二種動物部位。",
+        "hint_en": "Look closely: it features a mouse ear, ox spine, tiger paws, dragon horns, combining 12 animals."
+      },
+      "culture_card": {
+        "zh": "青羊宮被譽為「川西第一道觀」，三清殿前的單角青銅羊形狀奇特，集鼠耳、牛脊、虎爪、兔背、龍角、蛇尾、馬嘴、羊鬚、猴頸、雞眼、狗臀、豬肚於一體。",
+        "en": "Known as the primary Taoist temple in Western Sichuan, the single-horned bronze goat integrates physical features from all 12 Chinese zodiac animals into one creature."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "湖廣填四川移民史與川菜發展",
+        "en": "Huguang Fills Sichuan Migration & Sichuan Cuisine"
+      },
+      "area": {
+        "zh": "錦江區",
+        "en": "Jinjiang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明末清初成都經歷戰亂後人口銳減，清廷發動「湖廣填四川」大移民，這對現代川菜的形成產生了什麼關鍵影響？",
+        "q_en": "After severe depopulation in Chengdu in the late Ming dynasty, Qing authorities launched the 'Huguang Fills Sichuan' migration. How did this impact Sichuan cuisine?",
+        "options": [
+          {
+            "zh": "引入辣椒與多省食材融合成麻辣風味",
+            "en": "Introduced chili peppers and combined multi-provincial flavors into numbing-spicy cuisine"
+          },
+          {
+            "zh": "將川菜完全轉化為甜味的粵菜風格",
+            "en": "Transformed Sichuan food entirely into sweet Cantonese style"
+          },
+          {
+            "zh": "禁止使用肉類而全面推廣素膳飲食",
+            "en": "Banned meat consumption and promoted vegetarian diets"
+          },
+          {
+            "zh": "引進日式手作拉麵與濃湯燉煮技術",
+            "en": "Introduced Japanese-style handmade noodle and broth techniques"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "美洲作物的引進與湖廣各地移民的烹飪習慣在四川大融和。",
+        "hint_en": "American crops were introduced and culinary habits of immigrants merged in Sichuan."
+      },
+      "culture_card": {
+        "zh": "「湖廣填四川」帶來大量外省移民，同時引進美洲傳入的辣椒與花椒結合，形成了現代川菜「尚滋味、好辛香」與麻辣多變的獨特風味系統。",
+        "en": "The massive migration brought people across China together with American chili peppers, combining them with local Sichuan peppercorns to forge modern Sichuan's signature numbing-spicy food culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鶴鳴茶社與川西茶文化",
+        "en": "Heming Tea House & Western Sichuan Tea Culture"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在成都老茶館體驗傳統「蓋碗茶」時，若將茶蓋面朝上斜靠在茶托旁，在在地茶館隱語中代表什麼意思？",
+        "q_en": "In a traditional Chengdu teahouse, what does placing the gaiwan lid face-up leaning against the saucer represent in local teahouse sign language?",
+        "options": [
+          {
+            "zh": "需要店家幫忙添加熱水",
+            "en": "Requesting a hot water refill from staff"
+          },
+          {
+            "zh": "暗示結帳離座不再飲茶",
+            "en": "Signaling check-out and leaving the table"
+          },
+          {
+            "zh": "表示茶水品質不佳要求退換",
+            "en": "Complaining about bad tea quality for replacement"
+          },
+          {
+            "zh": "招呼掏耳師前來提供服務",
+            "en": "Calling the ear-cleaner over for service"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "茶客無需大聲呼喊，堂倌看見茶蓋如此擺放便會上前續水。",
+        "hint_en": "Customers don't need to yell; tea waiters see this setup and come over to add hot water."
+      },
+      "culture_card": {
+        "zh": "成都蓋碗茶由茶碗、茶蓋、茶托三件套組成（俗稱「三才碗」）。斜靠蓋子代表「續水」，若將蓋子扣於桌上則代表「暫時離開，請勿收碗」。",
+        "en": "Chengdu gaiwan tea uses a 3-piece set symbolizing heaven, earth, and man. Leaning the lid face-up signals a water refill, while leaving it upside down on the table means 'stepping away briefly'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "武侯祠",
+        "en": "Wuhou Shrine"
+      },
+      "area": {
+        "zh": "成都市武侯區",
+        "en": "Wuhou District, Chengdu"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都武侯祠是中國唯一一座君臣合祀的祠廟。這座著名的古蹟除了紀念三國時期蜀漢丞相諸葛亮外，還合祀了哪一位蜀漢帝王？",
+        "q_en": "Chengdu Wuhou Shrine is China's only temple dedicated to both a emperor and his minister. Besides Zhuge Liang, which Shu Han emperor is enshrined here?",
+        "options": [
+          {
+            "zh": "昭烈帝劉備",
+            "en": "Emperor Zhaolie (Liu Bei)"
+          },
+          {
+            "zh": "魏武帝曹操",
+            "en": "Emperor Wu of Wei (Cao Cao)"
+          },
+          {
+            "zh": "吳大帝孫權",
+            "en": "Emperor Da of Wu (Sun Quan)"
+          },
+          {
+            "zh": "後主劉禪",
+            "en": "Liu Shan (Second Emperor)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位帝王與諸葛亮有著「三顧茅廬」與「桃園三結義」的傳奇歷史典故。",
+        "hint_en": "This emperor is famous for his legendary stories with Zhuge Liang, including visiting his cottage three times."
+      },
+      "culture_card": {
+        "zh": "武侯祠建於公元223年修建劉備惠陵時，最初君臣祠廟分立。明初整合為一，因諸葛亮在民間威望極高，人們習慣統稱為「武侯祠」。",
+        "en": "Built in 223 AD alongside Liu Bei's tomb, the emperor and minister shrines were initially separate. Merged in the Ming Dynasty, it retained the name Wuhou Shrine due to Zhuge Liang's immense popularity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金沙遺址博物館",
+        "en": "Jinsha Site Museum"
+      },
+      "area": {
+        "zh": "成都市青羊區",
+        "en": "Qingyang District, Chengdu"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都金沙遺址出土的「太陽神鳥金飾」展現古蜀國極高工藝。這幅極具代表性的金箔圖案，後來被選為哪一個機構的官方標誌？",
+        "q_en": "The Sun Divine Bird gold foil unearthed from Chengdu's Jinsha Site shows exquisite ancient Shu craftsmanship. What official emblem did it become?",
+        "options": [
+          {
+            "zh": "中國文化遺產標誌",
+            "en": "China Cultural Heritage Logo"
+          },
+          {
+            "zh": "國家博物館館徽",
+            "en": "National Museum Emblem"
+          },
+          {
+            "zh": "北京奧運會會徽",
+            "en": "Beijing Olympics Emblem"
+          },
+          {
+            "zh": "中國郵政集團標誌",
+            "en": "China Post Official Logo"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該標誌象徵著國家對歷史文化遺產保護與傳承的高度重視。",
+        "hint_en": "This official symbol represents the national protection and heritage of historical culture."
+      },
+      "culture_card": {
+        "zh": "太陽神鳥金飾含金量高達94.2%，厚度僅0.02厘米。四鳥繞日飛翔的圖案體現古蜀人對太陽與生命的崇拜，於2005年獲選為中國文化遺產標誌。",
+        "en": "With 94.2% gold purity and 0.02 cm thickness, the four birds flying around the sun reflect ancient Shu worship of life and sun. It became China's Cultural Heritage logo in 2005."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "都江堰水利工程",
+        "en": "Dujiangyan Irrigation System"
+      },
+      "area": {
+        "zh": "成都市都江堰市",
+        "en": "Dujiangyan City, Chengdu"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "公元前三世紀，秦國蜀郡太守李冰父子主持修建了都江堰水利工程。這項無壩引水工程讓成都平原獲得了下列哪一個歷史美譽？",
+        "q_en": "In the 3rd century BC, Governor Li Bing built the Dujiangyan Irrigation System. This damless system earned the Chengdu Plain which famous nickname?",
+        "options": [
+          {
+            "zh": "天府之國",
+            "en": "Land of Abundance"
+          },
+          {
+            "zh": "魚米之鄉",
+            "en": "Land of Fish and Rice"
+          },
+          {
+            "zh": "塞上江南",
+            "en": "Jiangnan Beyond the Great Wall"
+          },
+          {
+            "zh": "西南明珠",
+            "en": "Pearl of the Southwest"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個稱呼意指天然物產極為豐富、水旱從人、不知饑饉的大地。",
+        "hint_en": "This title refers to a fertile land free from flood and drought, blessed with natural riches."
+      },
+      "culture_card": {
+        "zh": "公元前三世紀，秦國蜀郡太守李冰父子主持修建了都江堰水利工程。這項無壩引水工程讓成都平原獲得了下列哪一個歷史美譽？",
+        "en": "In the 3rd century BC, Governor Li Bing built the Dujiangyan Irrigation System. This damless system earned the Chengdu Plain which famous nickname?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "杜甫草堂",
+        "en": "Du Fu Thatched Cottage"
+      },
+      "area": {
+        "zh": "成都市青羊區",
+        "en": "Qingyang District, Chengdu"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "唐代詩聖杜甫為躲避哪一場戰亂而流亡四川成都？他在當地友人資助下修建草堂定居，並在此創作了數百首傳世名篇。",
+        "q_en": "Which major war forced the famous Tang Dynasty poet Du Fu to flee to Chengdu, where he built his famous thatched cottage and wrote hundreds of poems?",
+        "options": [
+          {
+            "zh": "安史之亂",
+            "en": "An Lushan Rebellion"
+          },
+          {
+            "zh": "黃巢之亂",
+            "en": "Huang Chao Rebellion"
+          },
+          {
+            "zh": "朱泚之亂",
+            "en": "Zhu Ci Rebellion"
+          },
+          {
+            "zh": "靖康之變",
+            "en": "Jingkang Incident"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這場發生於唐玄宗時期的兵變，是唐朝由盛轉衰的重大歷史轉折點。",
+        "hint_en": "This rebellion during Emperor Xuanzong's reign was a major turning point that led to the decline of the Tang Dynasty."
+      },
+      "culture_card": {
+        "zh": "唐代詩聖杜甫為躲避哪一場戰亂而流亡四川成都？他在當地友人資助下修建草堂定居，並在此創作了數百首傳世名篇。",
+        "en": "Which major war forced the famous Tang Dynasty poet Du Fu to flee to Chengdu, where he built his famous thatched cottage and wrote hundreds of poems?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "陳麻婆豆腐總店",
+        "en": "Chen Mapo Tofu"
+      },
+      "area": {
+        "zh": "成都市青羊區",
+        "en": "Qingyang District, Chengdu"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名川菜「麻婆豆腐」創始於清同治年間的成都萬福橋頭。請問這道傳統名菜名稱中的「麻婆」最初是指創始人的什麼特徵？",
+        "q_en": "The famous Sichuan dish 'Mapo Tofu' originated in Chengdu during the Qing Dynasty. What did 'Mapo' originally refer to regarding the creator?",
+        "options": [
+          {
+            "zh": "臉上有麻子",
+            "en": "Pockmarks on her face"
+          },
+          {
+            "zh": "喜歡吃麻辣",
+            "en": "Love for numbing spice"
+          },
+          {
+            "zh": "本姓為麻氏",
+            "en": "Her maiden surname was Ma"
+          },
+          {
+            "zh": "來自麻城縣",
+            "en": "Hailing from Macheng County"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個名稱源自於闆娘面部的生理外貌特徵與其夫家的姓氏組合。",
+        "hint_en": "The name combines a physical feature on the proprietress's face with her husband's family status."
+      },
+      "culture_card": {
+        "zh": "著名川菜「麻婆豆腐」創始於清同治年間的成都萬福橋頭。請問這道傳統名菜名稱中的「麻婆」最初是指創始人的什麼特徵？",
+        "en": "The famous Sichuan dish 'Mapo Tofu' originated in Chengdu during the Qing Dynasty. What did 'Mapo' originally refer to regarding the creator?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "寬窄巷子",
+        "en": "Kuanzhai Alley"
+      },
+      "area": {
+        "zh": "成都市青羊區",
+        "en": "Qingyang District, Chengdu"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都寬窄巷子保留了清代北方胡同風格建築群。歷史上，這裡曾是清朝政府為哪一種軍隊及其家眷所修建的「滿城」居住區？",
+        "q_en": "Chengdu's Kuanzhai Alley preserves Northern Hutong-style architecture. Historically, it was part of the 'Manchu City' built for which military force?",
+        "options": [
+          {
+            "zh": "八旗軍",
+            "en": "Eight Banners Army"
+          },
+          {
+            "zh": "綠營軍",
+            "en": "Green Standard Army"
+          },
+          {
+            "zh": "湘軍",
+            "en": "Xiang Army"
+          },
+          {
+            "zh": "淮軍",
+            "en": "Huai Army"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是清朝時期由滿洲、蒙古、漢軍組成的核心軍事制度與軍隊結構。",
+        "hint_en": "This represents the elite military administrative framework of the Qing Dynasty, consisting of Manchu, Mongol, and Han divisions."
+      },
+      "culture_card": {
+        "zh": "成都寬窄巷子保留了清代北方胡同風格建築群。歷史上，這裡曾是清朝政府為哪一種軍隊及其家眷所修建的「滿城」居住區？",
+        "en": "Chengdu's Kuanzhai Alley preserves Northern Hutong-style architecture. Historically, it was part of the 'Manchu City' built for which military force?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "青羊宮",
+        "en": "Qingyang Palace"
+      },
+      "area": {
+        "zh": "成都市青羊區",
+        "en": "Qingyang District, Chengdu"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都青羊宮被譽為川西第一道觀。觀內三清殿前供奉著兩隻青銅羊，其中奇特的「單角銅羊」實際上融合了十二生肖幾種動物特徵？",
+        "q_en": "Qingyang Palace is a famous Taoist temple in Chengdu. The unique single-horned bronze goat in front of the Sanqing Hall actually combines features of how many zodiac animals?",
+        "options": [
+          {
+            "zh": "12種",
+            "en": "12 animals"
+          },
+          {
+            "zh": "8種",
+            "en": "8 animals"
+          },
+          {
+            "zh": "5種",
+            "en": "5 animals"
+          },
+          {
+            "zh": "3種",
+            "en": "3 animals"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這隻神獸包含了鼠耳、牛身、虎爪、兔背、龍角等所有傳統生肖元素。",
+        "hint_en": "This mythical beast combines bodily parts from all members of the traditional Chinese zodiac."
+      },
+      "culture_card": {
+        "zh": "成都青羊宮被譽為川西第一道觀。觀內三清殿前供奉著兩隻青銅羊，其中奇特的「單角銅羊」實際上融合了十二生肖幾種動物特徵？",
+        "en": "Qingyang Palace is a famous Taoist temple in Chengdu. The unique single-horned bronze goat in front of the Sanqing Hall actually combines features of how many zodiac animals?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鶴鳴茶社",
+        "en": "Heming Teahouse"
+      },
+      "area": {
+        "zh": "成都市青羊區",
+        "en": "Qingyang District, Chengdu"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都茶館文化深厚，喝蓋碗茶有許多隱藏規矩。在傳統茶館中，若客人將茶蓋面朝上斜靠在茶托旁邊，主要代表什麼隱涵意思？",
+        "q_en": "Chengdu has a rich teahouse culture with cover-bowl tea. What does it traditionally mean if a guest places the tea lid facing up leaning against the saucer?",
+        "options": [
+          {
+            "zh": "暫時離開會再回來",
+            "en": "Temporarily stepping away, will return"
+          },
+          {
+            "zh": "暗示店家準備結帳",
+            "en": "Signaling for the check"
+          },
+          {
+            "zh": "茶水太燙需要涼卻",
+            "en": "Tea is too hot and cooling down"
+          },
+          {
+            "zh": "品質不好要求換茶",
+            "en": "Complaining about tea quality"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種肢體語言，告訴跑堂留座與留茶，不必收走茶具。",
+        "hint_en": "It is silent etiquette telling the waiter to keep the seat and tea without clearing the table."
+      },
+      "culture_card": {
+        "zh": "成都茶館文化深厚，喝蓋碗茶有許多隱藏規矩。在傳統茶館中，若客人將茶蓋面朝上斜靠在茶托旁邊，主要代表什麼隱涵意思？",
+        "en": "Chengdu has a rich teahouse culture with cover-bowl tea. What does it traditionally mean if a guest places the tea lid facing up leaning against the saucer?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蜀風雅韻劇院",
+        "en": "Shufeng Yayun Opera House"
+      },
+      "area": {
+        "zh": "成都市青羊區",
+        "en": "Qingyang District, Chengdu"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "川劇絕活「變臉」享譽中外。根據民俗學者考證，這項神奇的表演藝術最早起源於古代四川先民在面對什麼情境時的生存技巧？",
+        "q_en": "Sichuan Opera's 'Face Changing' is world-famous. According to scholars, what situational survival skill did ancient ancestors originally invent it for?",
+        "options": [
+          {
+            "zh": "嚇退猛獸保全自己",
+            "en": "Scaring off wild beasts for survival"
+          },
+          {
+            "zh": "祭祀神明祈求豐收",
+            "en": "Sacrificing to gods for harvest"
+          },
+          {
+            "zh": "宮廷娛樂歡慶佳節",
+            "en": "Court entertainment for festivals"
+          },
+          {
+            "zh": "戰場偽裝威懾敵軍",
+            "en": "Battlefield camouflage to intimidate enemies"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "古代先民走進深山密林時，以此改變臉部色彩塗鴉來抵禦自然威脅。",
+        "hint_en": "Ancient humans painted or altered their face colors in dense forests to fend off natural dangerous animals."
+      },
+      "culture_card": {
+        "zh": "川劇絕活「變臉」享譽中外。根據民俗學者考證，這項神奇的表演藝術最早起源於古代四川先民在面對什麼情境時的生存技巧？",
+        "en": "Sichuan Opera's 'Face Changing' is world-famous. According to scholars, what situational survival skill did ancient ancestors originally invent it for?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "春熙路歷史商圈",
+        "en": "Chunxi Road Historic Commercial Area"
+      },
+      "area": {
+        "zh": "成都市錦江區",
+        "en": "Jinjiang District, Chengdu"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北宋時期，成都商人為了方便大額交易與攜帶，共同印製並發行了世界上最早的紙幣。請問這種歷史悠久的紙幣在當時被稱作什麼？",
+        "q_en": "During the Northern Song Dynasty, Chengdu merchants created the world's earliest paper money to facilitate trade. What was this historic currency called?",
+        "options": [
+          {
+            "zh": "交子",
+            "en": "Jiaozi"
+          },
+          {
+            "zh": "會子",
+            "en": "Huizi"
+          },
+          {
+            "zh": "寶鈔",
+            "en": "Baochao"
+          },
+          {
+            "zh": "飛錢",
+            "en": "Feiqian"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "此紙幣名稱源於四川方言中「合券交換、交合相換」的意思。",
+        "hint_en": "The name stems from a local term referring to exchange bills or notes used in trade."
+      },
+      "culture_card": {
+        "zh": "北宋時期，成都商人為了方便大額交易與攜帶，共同印製並發行了世界上最早的紙幣。請問這種歷史悠久的紙幣在當時被稱作什麼？",
+        "en": "During the Northern Song Dynasty, Chengdu merchants created the world's earliest paper money to facilitate trade. What was this historic currency called?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "成都",
+        "en": "Chengdu"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都自古有「錦官城」之稱，這個稱呼最早源於哪一個歷史時期，當時官方在此設立專門管理蜀錦生產與貿易的官署？",
+        "q_en": "Chengdu is historically known as the 'Brocade City'. During which historical period did the official office managing Shu brocade production first originate?",
+        "options": [
+          {
+            "zh": "西漢時期",
+            "en": "Western Han Dynasty"
+          },
+          {
+            "zh": "三國蜀漢",
+            "en": "Shu Han (Three Kingdoms)"
+          },
+          {
+            "zh": "唐朝時期",
+            "en": "Tang Dynasty"
+          },
+          {
+            "zh": "北宋時期",
+            "en": "Northern Song Dynasty"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "漢武帝時期在此設錦官統管蜀錦織造。",
+        "hint_en": "The official brocade management office was established under Emperor Wu of Western Han."
+      },
+      "culture_card": {
+        "zh": "蜀錦歷史悠久，西漢時期朝廷在成都設立「錦官」管理織錦事務，成都因而得名「錦官城」，蜀錦也成為古代絲綢之路的主要貿易商品之一。",
+        "en": "Shu brocade has a long history. During the Western Han Dynasty, the imperial court set up the 'Jin Official' in Chengdu to manage brocade weaving, giving the city its legendary name 'Brocade City'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "成都",
+        "en": "Chengdu"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北宋時期成都誕生了世界上最早的紙幣，用以替代沉重的鐵錢與銅錢。這種世界上最早的紙幣在當時被稱作什麼？",
+        "q_en": "During the Northern Song Dynasty, Chengdu birthed the world's earliest paper money to replace heavy iron and copper coins. What was this currency called?",
+        "options": [
+          {
+            "zh": "交子",
+            "en": "Jiaozi"
+          },
+          {
+            "zh": "會子",
+            "en": "Huizi"
+          },
+          {
+            "zh": "寶鈔",
+            "en": "Baochao"
+          },
+          {
+            "zh": "飛錢",
+            "en": "Feiqian"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "最初由北宋成都十六家富商聯合發行。",
+        "hint_en": "It was originally issued jointly by sixteen wealthy merchants in Northern Song Chengdu."
+      },
+      "culture_card": {
+        "zh": "北宋時期四川地區多使用鐵錢，交易極為沉重不便，成都商人遂聯合發行信用票券「交子」，後由朝廷官營，成為世界金融史上最早的紙幣發行紀錄。",
+        "en": "Due to the inconvenience of heavy iron coins in Song dynasty Sichuan, merchants created 'Jiaozi' banknotes, which later became official and marked the earliest paper currency in human history."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "成都",
+        "en": "Chengdu"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "四川名菜「麻婆豆腐」創始於清朝同治年間的成都北門。請寫出這道菜名稱中的「麻婆」最初指的是什麼樣的人物？",
+        "q_en": "The famous Sichuan dish 'Mapo Tofu' was created during the Tongzhi era of the Qing Dynasty in Chengdu. What does 'Mapo' originally refer to?",
+        "options": [
+          {
+            "zh": "臉上有麻子的老闆娘",
+            "en": "A pockmarked female shopkeeper"
+          },
+          {
+            "zh": "擅長花椒麻味的老婦",
+            "en": "An elderly woman skilled in Sichuan peppercorn"
+          },
+          {
+            "zh": "麻巷店鋪的創始阿嬤",
+            "en": "A grandmother from Ma Alley"
+          },
+          {
+            "zh": "專做麻辣豆腐的婆婆",
+            "en": "A grandmother making spicy tofu"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "指創始人陳劉氏的面部容貌特徵。",
+        "hint_en": "It refers to the facial features of the original cook, Mrs. Chen."
+      },
+      "culture_card": {
+        "zh": "麻婆豆腐由清代成都北郊陳興盛飯鋪的老闆娘陳劉氏所創。因她臉上有微麻（天花痕跡），人們便稱她為「陳麻婆」，她研發的牛肉末燒豆腐也因而被稱為「麻婆豆腐」。",
+        "en": "Created by Mrs. Chen (Chen Liushi) in Qing Chengdu, the dish was named 'Mapo Tofu' because Mrs. Chen had facial pockmarks ('Ma'), and 'Po' means elderly woman."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "成都",
+        "en": "Chengdu"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都武侯祠是中國唯一的「君臣合祀」祠廟，請問這裡除了祭祀蜀漢丞相諸葛亮外，還合祀了哪一位蜀漢君主？",
+        "q_en": "Chengdu Wuhou Shrine is China's only temple honoring both a monarch and his ministers. Besides Chancellor Zhuge Liang, which monarch is worshipped here?",
+        "options": [
+          {
+            "zh": "劉備",
+            "en": "Liu Bei"
+          },
+          {
+            "zh": "劉禪",
+            "en": "Liu Shan"
+          },
+          {
+            "zh": "曹操",
+            "en": "Cao Cao"
+          },
+          {
+            "zh": "孫權",
+            "en": "Sun Quan"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "蜀漢開國皇帝，與諸葛亮有三顧茅廬與托孤之情。",
+        "hint_en": "The founding emperor of Shu Han who visited Zhuge Liang three times."
+      },
+      "culture_card": {
+        "zh": "武侯祠原為劉備的昭烈廟，明代初年重建時將諸葛亮祠與劉備廟合併，形成如今「君臣合祀」的罕見格局，也是全國最負盛名的三國歷史遺蹟。",
+        "en": "Originally Zhaolie Temple for Emperor Liu Bei, the site was combined with Zhuge Liang's shrine in the Ming Dynasty, creating a rare unified shrine for both emperor and ministers."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "成都",
+        "en": "Chengdu"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "戰國時期秦國蜀郡太守李冰父子主持修建了都江堰。都江堰工程中用來自動分流岷江水量的關鍵魚嘴建築被稱為？",
+        "q_en": "Built during the Warring States period by Li Bing, Dujiangyan regulates the Min River. What is the key water-dividing structure called?",
+        "options": [
+          {
+            "zh": "魚嘴分水堤",
+            "en": "Yuzui Water-Dividing Dike"
+          },
+          {
+            "zh": "寶瓶口",
+            "en": "Baopingkou"
+          },
+          {
+            "zh": "飛沙堰",
+            "en": "Feishaye"
+          },
+          {
+            "zh": "安瀾索橋",
+            "en": "Anlan Suspension Bridge"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "因這座分水堤尖銳的前端形狀酷似魚的頭部而得名。",
+        "hint_en": "Named after its sharp front edge which resembles the head of a fish."
+      },
+      "culture_card": {
+        "zh": "都江堰的「魚嘴」將岷江分為內江與外江，內江用於灌溉，外江用於排洪，實現了四六分水與無壩引水的古老工程智慧，使成都平原成為天府之國。",
+        "en": "The 'Yuzui' (Fish Mouth) dike splits the Min River into inner and outer streams for irrigation and flood discharge without dams, turning Chengdu Plain into the 'Land of Abundance'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "成都",
+        "en": "Chengdu"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "清初成都因戰亂人口銳減，政府發起長達百年的移民運動，使成都飲食與文化大幅融合，這場大規模移民潮被稱作什麼？",
+        "q_en": "In the early Qing Dynasty, Chengdu's population severely dropped due to war, prompting a century-long migration movement. What was this wave called?",
+        "options": [
+          {
+            "zh": "湖廣填四川",
+            "en": "Huguang Fills Sichuan"
+          },
+          {
+            "zh": "走西口",
+            "en": "Zou Xikou"
+          },
+          {
+            "zh": "闖關東",
+            "en": "Chuang Guandong"
+          },
+          {
+            "zh": "下南洋",
+            "en": "Xia Nanyang"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "指大量湖廣等外省移民遷入四川地區。",
+        "hint_en": "Refers to mass migration from Huguang and other provinces into Sichuan."
+      },
+      "culture_card": {
+        "zh": "明末清初戰亂使四川人口劇減，康熙帝頒布政策推動「湖廣填四川」，來自湖廣、廣東、福建等地的移民帶來了辣椒栽培與各地飲食習慣，重塑了當代川菜與成都文化。",
+        "en": "The 'Huguang Fills Sichuan' movement brought millions of immigrants from central and southern China to repopulate Sichuan, introducing chili peppers and shaping modern Sichuan cuisine."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "成都",
+        "en": "Chengdu"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都別稱「蓉城」，源於後蜀後主孟昶曾下令在成都城牆上遍植哪一種花卉，每逢花開時節滿城錦繡？",
+        "q_en": "Chengdu is nicknamed 'Rongcheng' (City of Hibiscus). This dates back to Meng Chang of Latter Shu, who ordered which flower planted along the city walls?",
+        "options": [
+          {
+            "zh": "木芙蓉",
+            "en": "Cotton Rose / Hibiscus"
+          },
+          {
+            "zh": "牡丹花",
+            "en": "Peony"
+          },
+          {
+            "zh": "海棠花",
+            "en": "Begonia"
+          },
+          {
+            "zh": "山茶花",
+            "en": "Camellia"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "一種秋季開花的錦葵科木本植物。",
+        "hint_en": "A species of autumn-blooming shrub in the mallow family."
+      },
+      "culture_card": {
+        "zh": "五代十國時期，後蜀皇帝孟昶為了美化成都，命令工匠在四十里城牆上遍植木芙蓉。九月花開時「四十里如錦繡」，成都因而得名「蓉城」，芙蓉花也成為成都市花。",
+        "en": "In the 10th century, Emperor Meng Chang of Latter Shu ordered Hibiscus flowers planted across forty li of city walls. The breathtaking autumn bloom earned Chengdu the moniker 'Rongcheng'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "成都",
+        "en": "Chengdu"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都著名的「寬窄巷子」保留了清代少城建築格局，請問這片區域最初是用來安置哪一種特殊人群的居住營房？",
+        "q_en": "Chengdu's famous Kuanzhai Alley preserves the Qing Dynasty Shaocheng grid layout. Who was this area originally built to house?",
+        "options": [
+          {
+            "zh": "八旗官兵及其家屬",
+            "en": "Eight Banners soldiers and families"
+          },
+          {
+            "zh": "蜀錦織造工匠",
+            "en": "Shu Brocade weavers"
+          },
+          {
+            "zh": "外省進貢商人",
+            "en": "Merchants from other provinces"
+          },
+          {
+            "zh": "西方傳教士",
+            "en": "Western missionaries"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "清朝廷平定准噶爾後駐紮成都的滿蒙武力力量。",
+        "hint_en": "Manchu and Mongol troops garrisoned in Chengdu during the Qing Dynasty."
+      },
+      "culture_card": {
+        "zh": "清康熙年間在成都興建「滿城」（少城），作為八旗官兵駐紮專區。寬巷子、窄巷子與井巷子即為當時滿城內的四合院胡同與營房遺存，融合了北方四合院與川西民居風格。",
+        "en": "Kuanzhai Alley formed the core of 'Shaocheng' (Manchu City), built in 1718 for Qing Eight Banners garrisons. It fuses Northern Chinese courtyard style with Western Sichuan residential design."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "成都",
+        "en": "Chengdu"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在傳統成都茶館喝蓋碗茶時，茶客若將茶蓋面朝上「斜靠在茶托與茶碗之間」，暗含的傳統暗號行為代表什麼意思？",
+        "q_en": "In traditional Chengdu teahouse etiquette, placing the tea lid tilted against the saucer and bowl signifies which implied code?",
+        "options": [
+          {
+            "zh": "暫時離開會再返回",
+            "en": "Leaving temporarily and returning"
+          },
+          {
+            "zh": "結帳買單",
+            "en": "Asking for the bill"
+          },
+          {
+            "zh": "需要免費加水",
+            "en": "Requesting free refill"
+          },
+          {
+            "zh": "此茶品質太差",
+            "en": "Complaining about quality"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "告訴茶博士（堂倌）人只是去辦事，不要收拾茶具。",
+        "hint_en": "Signals to the teahouse staff not to clear the table while step away."
+      },
+      "culture_card": {
+        "zh": "成都蓋碗茶文化有一套獨特的肢體語言：茶蓋斜靠茶託表示「人暫時離開，茶具留著」；茶蓋扣在茶碗上代表「喝完結帳」；茶蓋半開立於碗邊則表示「需要續水」。",
+        "en": "Chengdu Gaiwan tea customs use lid positions as silent codes: tilting the lid against the saucer means 'brb, don't clear table'; closing it fully means 'done/check please'; propping it open means 'refill water'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "成都",
+        "en": "Chengdu"
+      },
+      "area": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都市徽與中國文化遺產標誌的核心圖案，來自成都金沙遺址出土的哪一件古蜀國黃金珍寶？",
+        "q_en": "Chengdu's city emblem and the Official Symbol of Chinese Cultural Heritage are derived from which gold artifact excavated at the Jinsha site?",
+        "options": [
+          {
+            "zh": "太陽神鳥金飾",
+            "en": "Sun Divine Bird Gold Foil"
+          },
+          {
+            "zh": "青銅大立人像",
+            "en": "Bronze Giant Standing Figure"
+          },
+          {
+            "zh": "黃金面具",
+            "en": "Gold Mask"
+          },
+          {
+            "zh": "商周玉琮",
+            "en": "Jade Cong"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "圖案為四隻神鳥逆時針圍繞十二道太陽光芒飛翔。",
+        "hint_en": "Features four divine birds flying counterclockwise around a 12-rayed sun."
+      },
+      "culture_card": {
+        "zh": "2001年成都金沙遺址出土的「太陽神鳥金飾」，含金量高達94.2%，精美呈現了古蜀人對太陽與鳥神崇拜的超凡工藝，被選定為中國文化遺產標誌與成都市徽圖案。",
+        "en": "Excavated at Jinsha in 2001, the 'Sun Divine Bird' gold artifact represents Ancient Shu sun worship. Its exquisite design was adopted as the official national symbol of Chinese Cultural Heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "交子公園",
+        "en": "Jiaozi Park"
+      },
+      "area": {
+        "zh": "高新區",
+        "en": "Gaoxin District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都在北宋時期誕生了世界上最早的紙幣，當時的商家為了解決鐵錢沉重且不便攜帶的問題而聯合發行。請問這種世界上最早的紙幣名稱是什麼？",
+        "q_en": "During the Northern Song Dynasty, Chengdu produced the world's earliest paper currency to solve the weight issue of iron coins. What was this paper money called?",
+        "options": [
+          {
+            "zh": "交子",
+            "en": "Jiaozi"
+          },
+          {
+            "zh": "飛錢",
+            "en": "Feiqian"
+          },
+          {
+            "zh": "會子",
+            "en": "Huizi"
+          },
+          {
+            "zh": "寶鈔",
+            "en": "Baochao"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個名稱有交合、兌換的意思，也是現代成都許多公園與地標的命名由來。",
+        "hint_en": "The name implies exchange and trade, and now inspires names of modern landmarks in Chengdu."
+      },
+      "culture_card": {
+        "zh": "北宋仁宗天聖元年（1023年），官府在成都設「益州交子務」，正式發行官交子。這是人類金融史上紙幣的起源，比歐洲早了六百年左右。",
+        "en": "In 1023 AD, the Song government established the Jiaozi Bureau in Chengdu to issue official paper money, marking the birth of paper currency—around 600 years earlier than in Europe."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "都江堰水利工程",
+        "en": "Dujiangyan Irrigation System"
+      },
+      "area": {
+        "zh": "都江堰市",
+        "en": "Dujiangyan City"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "戰國時期秦國蜀郡太守李冰父子主持修建了都江堰水利工程，使成都平原成為「天府之國」。請問都江堰用於將岷江一分為二的分水堤防叫作什麼？",
+        "q_en": "In the Warring States period, Li Bing built the Dujiangyan Irrigation System. What is the name of the watershed dam that divides the Min River into inner and outer streams?",
+        "options": [
+          {
+            "zh": "魚嘴",
+            "en": "Yuzui (Fish Mouth)"
+          },
+          {
+            "zh": "飛沙堰",
+            "en": "Feishayan"
+          },
+          {
+            "zh": "寶瓶口",
+            "en": "Baopingkou"
+          },
+          {
+            "zh": "伏龍觀",
+            "en": "Fulong Temple"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該結構因形似某種水生動物的頭部器官而得名。",
+        "hint_en": "This structure gets its name from its shape resembling a aquatic animal's mouth."
+      },
+      "culture_card": {
+        "zh": "都江堰三大主體工程為：魚嘴分水堤（分流）、飛沙堰（溢洪排沙）、寶瓶口（引水入渠）。其無壩引水技術至今仍有效地灌溉成都平原數百萬畝良田。",
+        "en": "Dujiangyan's three core structures are Yuzui (water division), Feishayan (flood relief and sand discharge), and Baopingkou (water intake). It remains the world's oldest functional non-dam irrigation system."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "成都武侯祠",
+        "en": "Chengdu Wuhou Shrine"
+      },
+      "area": {
+        "zh": "武侯區",
+        "en": "Wuhou District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都武侯祠是中國唯一一座君臣合祀的祠廟。雖然主殿祭祀的是蜀漢皇帝劉備，但為何民眾習慣以諸葛亮的官爵「武侯」來稱呼這座祠廟？",
+        "q_en": "Chengdu Wuhou Shrine is China's only temple dedicated to both an emperor and his minister. Although the main hall honors Emperor Liu Bei, why is it named after Zhuge Liang's title 'Wuhou'?",
+        "options": [
+          {
+            "zh": "諸葛亮聲望遠高於劉備",
+            "en": "Zhuge Liang had far higher prestige among people"
+          },
+          {
+            "zh": "劉備遺言要求改名",
+            "en": "Liu Bei requested the name in his will"
+          },
+          {
+            "zh": "宋代皇帝下詔更名",
+            "en": "Song emperor ordered the rename"
+          },
+          {
+            "zh": "諸葛亮後人資助重建",
+            "en": "Zhuge Liang's descendants funded rebuilding"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "百姓對諸葛亮「鞠躬盡瘁」的精神極為敬仰，民間習慣凌駕了官方名稱。",
+        "hint_en": "The public had immense respect for Zhuge Liang's loyalty and wisdom, eclipsing official designation."
+      },
+      "culture_card": {
+        "zh": "武侯祠原名「漢昭烈廟」（祭祀劉備），但諸葛亮在民間聲望極高，人們將劉備廟與諸葛亮祠合稱為武侯祠，形成罕見的「君臣合祀、主次並存」文化現象。",
+        "en": "Originally named Zhaolie Temple (honoring Liu Bei), popular devotion to Zhuge Liang (Martial Marquis) was so great that the combined temple naturally took his title in popular parlance."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金沙遺址博物館",
+        "en": "Jinsha Site Museum"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "2001年在成都出土的古蜀國金沙遺址中，發現了一件精美的黃金飾品，後來成為「中國文化遺產」的標誌圖案。請問這件國寶級文物叫什麼名字？",
+        "q_en": "Unearthed in Chengdu in 2001, a gold artifact from the Ancient Shu Jinsha Site became the official emblem of Chinese Cultural Heritage. What is this artifact called?",
+        "options": [
+          {
+            "zh": "太陽神鳥金飾",
+            "en": "Sun and Immortal Birds Gold Ornament"
+          },
+          {
+            "zh": "青銅立人像",
+            "en": "Bronze Standing Figure"
+          },
+          {
+            "zh": "黃金面具",
+            "en": "Gold Mask"
+          },
+          {
+            "zh": "玉邊璋",
+            "en": "Jade Zhang"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "圖案由四隻逆時針飛翔的鳥與中央十二道旋轉光芒組成。",
+        "hint_en": "The pattern features four birds flying counter-clockwise around twelve rotating sun rays."
+      },
+      "culture_card": {
+        "zh": "「太陽神鳥金飾」含金量高達94.2%，厚度僅0.02公分，圖案象徵古蜀人對太陽與四季輪轉的崇拜。2005年被選定為中國文化遺產標誌。",
+        "en": "The 'Sun and Immortal Birds Gold Ornament' is 94.2% pure gold and 0.02 cm thin. Representing solar worship and the 12 months, it was adopted as the official symbol of Chinese Cultural Heritage in 2005."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "杜甫草堂",
+        "en": "Du Fu Thatched Cottage"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "唐代大詩人杜甫為了躲避安史之亂來到成都，在友人嚴武的幫助下修建了草堂居住。請問他在成都草堂居住期間創作了哪一句描寫成都錦江風光的名句？",
+        "q_en": "Tang Dynasty poet Du Fu fled to Chengdu during the An Lushan Rebellion and built a thatched cottage. Which famous line describing Chengdu's scenery did he write during his stay?",
+        "options": [
+          {
+            "zh": "門泊東吳萬里船",
+            "en": "Ships from Wu anchored at my door"
+          },
+          {
+            "zh": "蜀道之難難於上青天",
+            "en": "Hard is the road to Shu"
+          },
+          {
+            "zh": "晴川歷歷漢陽樹",
+            "en": "Hanyang trees stand clear in sunny weather"
+          },
+          {
+            "zh": "朝辭白帝彩雲間",
+            "en": "Leaving Baidi at dawn amidst colorful clouds"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "出自著名絕句「兩個黃鸝鳴翠柳，一行白鷺上青天」。",
+        "hint_en": "It comes from the poem starting with 'Two golden orioles sing in the green willows...'"
+      },
+      "culture_card": {
+        "zh": "杜甫在成都草堂生活了近四年，創作詩歌240餘首。「窗含西嶺千秋雪，門泊東吳萬里船」精確描繪了當時成都錦江水運昌隆、遠眺雪山的壯麗景色。",
+        "en": "Du Fu lived at the cottage for nearly four years, writing over 240 poems. His lines captured Chengdu's vibrant river trade and stunning views of distant snow-capped mountains."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "青城山",
+        "en": "Mount Qingcheng"
+      },
+      "area": {
+        "zh": "都江堰市",
+        "en": "Dujiangyan City"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都近郊的青城山自古享有「青城天下幽」的美譽，更是中國四大道教名山之一。請問東漢時期在哪位道教創始人於此開創了「正一道（天師道）」？",
+        "q_en": "Mount Qingcheng near Chengdu is famous for its serene beauty and as a Taoist cradle. Which Taoist founder established the Way of the Celestial Masters (Zhengyi Dao) here in the Eastern Han?",
+        "options": [
+          {
+            "zh": "張道陵",
+            "en": "Zhang Daoling"
+          },
+          {
+            "zh": "葛洪",
+            "en": "Ge Hong"
+          },
+          {
+            "zh": "丘處機",
+            "en": "Qiu Chuji"
+          },
+          {
+            "zh": "張三豐",
+            "en": "Zhang Sanfeng"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "尊稱為「張天師」，也是道教組織化發展的核心人物。",
+        "hint_en": "Revered as Celestial Master Zhang, he organized Taoism into a formal institution."
+      },
+      "culture_card": {
+        "zh": "東漢順帝時期，張道陵在青城山結廬傳道，創立五斗米道（後稱天師道/正一道），青城山因而被奉為中國本土宗教道教的發源地之一。",
+        "en": "During the Eastern Han Dynasty, Zhang Daoling founded the Way of the Celestial Masters on Mount Qingcheng, establishing it as one of the major birthplaces of institutional Taoism."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鶴鳴茶館（人民公園）",
+        "en": "Heming Teahouse (People's Park)"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在成都老茶館喝蓋碗茶有許多隱藏的茶具暗語。若茶客暫時離開座位但想保留茶位，不讓小二收拾茶具，通常會將茶蓋放在茶碗的哪個位置？",
+        "q_en": "Drinking Gaiwan tea in Chengdu comes with secret teahouse signals. If a customer temporarily leaves their table and wants to save their seat, where do they place the tea lid?",
+        "options": [
+          {
+            "zh": "放在竹椅面上",
+            "en": "On the bamboo chair seat"
+          },
+          {
+            "zh": "扣在茶碗上方",
+            "en": "Covered flat on the tea bowl"
+          },
+          {
+            "zh": "豎立放在桌中央",
+            "en": "Stood upright in table center"
+          },
+          {
+            "zh": "靠在茶托旁邊",
+            "en": "Leaned beside the saucer"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "茶客會把茶蓋放在坐具上，表示「人暫離，位仍在」。",
+        "hint_en": "The lid goes on the furniture you sit on, signaling 'temporarily away'."
+      },
+      "culture_card": {
+        "zh": "成都茶館文化源遠流長。蓋碗茶擺放有講究：蓋放在椅面上代表「人走暫離開，不要收碗」；蓋朝上靠茶托代表「需要加水」；蓋反扣碗上代表「結帳走人」。",
+        "en": "Chengdu teahouse etiquette uses lid placement: lid on the chair means 'saving seat'; lid leaned on saucer means 'refill water'; inverted lid on bowl means 'ready for the bill'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "寬窄巷子",
+        "en": "Kuanzhai Alley"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明末清初四川因戰亂人口驟減，清朝政府推行了大規模的移民政策，使得大量湖廣等地居民遷入成都，這項深刻影響現代成都方言與飲食文化的大移民稱為什麼？",
+        "q_en": "After heavy population loss in the late Ming and early Qing dynasties, the government initiated a massive migration policy bringing settlers to Chengdu. What was this event called?",
+        "options": [
+          {
+            "zh": "湖廣填四川",
+            "en": "Huguang Fills Sichuan"
+          },
+          {
+            "zh": "衣冠南渡",
+            "en": "Yiguan Nandu"
+          },
+          {
+            "zh": "走西口",
+            "en": "Zou Xikou"
+          },
+          {
+            "zh": "闖關東",
+            "en": "Chuang Guandong"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "名稱包含來源地「湖南、湖北、廣東、廣西」的統稱與目的地「四川」。",
+        "hint_en": "The phrase contains regional terms for Hunan/Hubei/Guangdong and the destination Sichuan."
+      },
+      "culture_card": {
+        "zh": "「湖廣填四川」是清初康熙年間發起的人口大遷徙。來自湖北、湖南、廣東、福建等省的移民重塑了成都的人口結構，形成了今日獨特的川菜系（結合各地食材與辣椒）與西南官話。",
+        "en": "'Huguang Fills Sichuan' was a massive Qing dynasty repopulation policy. Immigrants from central and southern China reshaped Chengdu's lineage, dialect, and spicy culinary traditions."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蜀風雅韻劇院",
+        "en": "Shufeng Yayun Sichuan Opera House"
+      },
+      "area": {
+        "zh": "青羊區",
+        "en": "Qingyang District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "川劇是四川傳統文化瑰寶，其中「變臉」更是獨樹一幟的絕技。傳說古人創作變臉最初是為了在面對猛獸時達到何種目的，後來才演變為表現角色內心情緒的表演？",
+        "q_en": "Sichuan Opera's 'Face-Changing' is a unique performing art. Legend says ancestors originally invented mask-changing facing wild animals for what purpose before it evolved into emotional drama?",
+        "options": [
+          {
+            "zh": "嚇退猛獸保全性命",
+            "en": "To frighten wild beasts for survival"
+          },
+          {
+            "zh": "吸引猛獸進行獵捕",
+            "en": "To lure beasts for hunting"
+          },
+          {
+            "zh": "與同伴進行隱蔽通訊",
+            "en": "To signal companions secretly"
+          },
+          {
+            "zh": "進行宗教祭祀祈福",
+            "en": "For religious ritual blessings"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "利用瞬間改變臉部色彩與形貌，使捕食者感到驚恐不敢攻擊。",
+        "hint_en": "By abruptly altering facial appearances to startle predators into fleeing."
+      },
+      "culture_card": {
+        "zh": "據傳古人遇到猛獸時，用草木灰、泥土或獸血在臉上抹出不同圖案以嚇退猛獸。川劇藝術家將此技巧融入戲曲，發展出抹臉、吹臉、扯臉等絕技，被列為國家二級機密保護。",
+        "en": "Legend has it ancestors painted their faces to scare off beasts. Sichuan Opera refined this into techniques like wiping, blowing powder, and pulling layers, guarded as a national secret skill."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "che_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "錦里古街與錦江",
+        "en": "Jinli Ancient Street & Jinjiang River"
+      },
+      "area": {
+        "zh": "武侯區",
+        "en": "Wuhou District"
+      },
+      "scene_img": "assets/chengdu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "成都自古有「錦官城」或「錦城」的美譽。三國時期蜀漢朝廷在此設立專門管理織錦的事務官，並將織好的優質蜀錦放在哪條河流中洗滌以使其色彩更加鮮豔？",
+        "q_en": "Chengdu is historically nicknamed the 'Brocade City'. During the Three Kingdoms era, Shu Han officials placed woven Shu brocades into which river to wash them to enhance their vibrant colors?",
+        "options": [
+          {
+            "zh": "錦江",
+            "en": "Jinjiang River"
+          },
+          {
+            "zh": "岷江",
+            "en": "Min River"
+          },
+          {
+            "zh": "沱江",
+            "en": "Tuo River"
+          },
+          {
+            "zh": "嘉陵江",
+            "en": "Jialing River"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這條河貫穿成都市區，名稱直接帶有這種昂貴絲織品的字眼。",
+        "hint_en": "This main river flowing through Chengdu shares its name directly with brocade."
+      },
+      "culture_card": {
+        "zh": "蜀錦為中國四大名錦之一。三國時期蜀漢設「錦官」統籌織錦以籌措軍費。因成都城南河流的水質獨特，洗滌後的蜀錦鮮艷奪目，該河遂得名「錦江」，成都亦稱「錦官城」。",
+        "en": "Shu Brocade was a vital trade good funding Shu Han's military. The unique minerals in the southern river made washed brocades exceptionally vibrant, giving rise to the river name 'Jinjiang' and nickname 'Brocade City'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

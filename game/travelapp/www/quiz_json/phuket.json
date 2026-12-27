@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "phu_hc007",
+    "phu_hc038",
+    "phu_hc043",
+    "phu_hc019",
+    "phu_hc034",
+    "phu_hc039",
+    "phu_hc015",
+    "phu_hc037",
+    "phu_hc042",
+    "phu_hc046",
+    "phu_hc009",
+    "phu_hc003",
+    "phu_hc036",
+    "phu_hc030",
+    "phu_hc028",
     "phu_485",
     "phu_238",
     "phu_417",
@@ -96,22 +111,7 @@
     "phu_082",
     "phu_450",
     "phu_001",
-    "phu_416",
-    "phu_376",
-    "phu_300",
-    "phu_373",
-    "phu_404",
-    "phu_436",
-    "phu_200",
-    "phu_344",
-    "phu_405",
-    "phu_251",
-    "phu_459",
-    "phu_112",
-    "phu_221",
-    "phu_282",
-    "phu_423",
-    "phu_002"
+    "phu_416"
   ],
   "spots": [
     {
@@ -30816,6 +30816,3056 @@
         "tip_zh": "正餐時段好選擇｜可跟周邊順路景點排在同一區動線（亮點：現流海味）",
         "tip_en": "Heartier dining option · Pace your ordering so you have room for sides or mains (Focus: fresh seafood)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "phu_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉老城",
+        "en": "Phuket Old Town"
+      },
+      "area": {
+        "zh": "普吉老城區",
+        "en": "Phuket Old Town"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "走在普吉老城區的街道上，常能看到融合歐洲巴洛克風格與中國傳統裝飾的獨特建築。這種反映19世紀錫礦熱潮與福建移民歷史的建築風格被稱為什麼？",
+        "q_en": "Walking through Phuket Old Town, visitors can see unique buildings blending European Baroque and Chinese elements. What is this architectural style from the 19th-century tin mining era called?",
+        "options": [
+          {
+            "zh": "中葡式建築",
+            "en": "Sino-Portuguese"
+          },
+          {
+            "zh": "哥德式建築",
+            "en": "Gothic style"
+          },
+          {
+            "zh": "高棉式建築",
+            "en": "Khmer style"
+          },
+          {
+            "zh": "泰北蘭納式",
+            "en": "Lanna style"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "結合了華人移民與葡萄牙貿易商人的風格名稱。",
+        "hint_en": "It combines terms related to Chinese immigrants and Portuguese traders."
+      },
+      "culture_card": {
+        "zh": "中葡式建築（Sino-Portuguese Architecture）是19世紀錫礦鼎盛時期，福建華商與歐洲建築師共同塑造的特色街屋，特色為窄面深進與連廊店屋（Shophouse）。",
+        "en": "Sino-Portuguese architecture emerged during the 19th-century tin boom, featuring narrow shophouses with continuous arcades built by Hokkien merchants and European influence."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉九皇大帝廟",
+        "en": "Phuket Vegetarian Festival Temples"
+      },
+      "area": {
+        "zh": "普吉市",
+        "en": "Phuket Town"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島每年農曆九月舉辦的「素食節」極具特色，起乩者（Ma Song）會進行穿刺儀式。請問這個盛大節慶最早起源於歷史上的哪一個族群與事件？",
+        "q_en": "The Phuket Vegetarian Festival features extreme piercing rituals by mediums (Ma Song). Which group's historical event led to the origin of this festival?",
+        "options": [
+          {
+            "zh": "巡迴演出的中國粵劇戲班",
+            "en": "A visiting Chinese opera troupe"
+          },
+          {
+            "zh": "葡萄牙航海貿易商隊",
+            "en": "Portuguese trading fleets"
+          },
+          {
+            "zh": "暹羅大城王朝的皇家軍隊",
+            "en": "Ayutthaya royal army"
+          },
+          {
+            "zh": "來自印度的石礦採掘工人",
+            "en": "Indian stone quarry miners"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1825年來到普吉島表演、不幸罹患瘧疾後靠吃素康復的表演團體。",
+        "hint_en": "A performing group that visited in 1825 and recovered from malaria by keeping a strict vegetarian diet."
+      },
+      "culture_card": {
+        "zh": "1825年一隻中國粵劇團在普吉採礦區表演時爆發流行病，劇員堅持素食並祈求九皇大帝後神奇康復，演變為如今全島茹素九天與儀式性乩童穿刺的知名節慶。",
+        "en": "In 1825, a visiting Chinese opera troupe cured themselves of malaria through a strict vegetarian diet and prayers to Nine Emperor Gods, inspiring the annual 9-day festival."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "英雄紀念碑",
+        "en": "Heroines Monument"
+      },
+      "area": {
+        "zh": "他朗區",
+        "en": "Thalang"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島他朗區有一座著名的雙女英雄紀念碑（Thao Thep Krasattri & Thao Si Sunthon）。請問這兩位姊妹在1785年因何事蹟而被封為泰國民族英雄？",
+        "q_en": "The Heroines Monument honors two sisters, Thao Thep Krasattri and Thao Si Sunthon. For what heroic deed in 1785 were they revered as Thai national heroines?",
+        "options": [
+          {
+            "zh": "率領婦女假扮男兵擊退緬甸入侵",
+            "en": "Disguising women as soldiers to defeat Burmese invaders"
+          },
+          {
+            "zh": "抵抗西方列強殖民並簽署和平條約",
+            "en": "Resisting European colonization via peace treaties"
+          },
+          {
+            "zh": "平定錫礦暴動並重建島上秩序",
+            "en": "Quelling tin mining riots to restore order"
+          },
+          {
+            "zh": "建立普吉島史上第一個獨立王國",
+            "en": "Establishing the first independent kingdom in Phuket"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時丈夫剛過世，她們智取緬甸軍隊，讓敵軍以為守軍兵力充足。",
+        "hint_en": "They tricked the Burmese army into believing the fort was heavily guarded by dressing local women as men."
+      },
+      "culture_card": {
+        "zh": "1785年緬甸大舉入侵，他朗總督剛去世，其妻詹（Chan）與妹妹慕（Mook）動員全島婦女女扮男裝偽裝大軍，成功堅守一個月擊退緬甸軍，獲拉瑪一世冊封爵位。",
+        "en": "In 1785, Chan and her sister Mook dressed local women as male soldiers to trick the besieging Burmese army into retreating, earning high noble titles from King Rama I."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泰華博物館",
+        "en": "Thai Hua Museum"
+      },
+      "area": {
+        "zh": "普吉老城區",
+        "en": "Phuket Old Town"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島在19世紀曾是東南亞重要的錫礦產地，吸引大量華人移民。這些華人與在地泰國女子通婚後所產生的混血後代與文化，被稱作什麼？",
+        "q_en": "During the 19th-century tin mining boom, many Chinese male immigrants settled in Phuket and intermarried with local Thai women. What is this unique culture called?",
+        "options": [
+          {
+            "zh": "峇峇娘惹（Baba-Nyonya）",
+            "en": "Baba-Nyonya (Peranakan)"
+          },
+          {
+            "zh": "卡倫族（Karen）",
+            "en": "Karen culture"
+          },
+          {
+            "zh": "摩肯族（Moken）",
+            "en": "Moken culture"
+          },
+          {
+            "zh": "亞齊人（Acehnese）",
+            "en": "Acehnese culture"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這詞彙在馬六甲、檳城與普吉島等地通用，代表海峽華人文化。",
+        "hint_en": "This term refers to Straits Chinese descendants found in Malacca, Penang, and Phuket."
+      },
+      "culture_card": {
+        "zh": "普吉島的「峇峇娘惹」（Baba-Nyonya / Peranakan）主要由福建籍華人與泰國人融合而成，其飲食、服飾（如Kebaya）與建築皆融會了閩南、泰國與殖民地風格。",
+        "en": "Phuket's Baba-Nyonya (Peranakan) community stems from Hokkien Chinese men marrying Thai women, leaving a legacy of unique cuisine, Kebaya attire, and blended architecture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "查龍寺",
+        "en": "Wat Chalong"
+      },
+      "area": {
+        "zh": "查龍",
+        "en": "Chalong"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島規模最大的寺廟「查龍寺」供奉著高僧龍婆詹（Luang Phor Cham）。這位高僧在1876年因何事蹟而深受當地居民與泰王拉瑪五世的崇敬？",
+        "q_en": "Wat Chalong is Phuket's largest temple. Why did its respected monk, Luang Phor Cham, earn profound reverence from locals and King Rama V in 1876?",
+        "options": [
+          {
+            "zh": "製作符布協助平定華工天地會暴動",
+            "en": "Providing sacred amulets to help suppress Ang Yee coolie rebellions"
+          },
+          {
+            "zh": "興建普吉島第一座免費醫院與學校",
+            "en": "Building Phuket's first free hospital and school"
+          },
+          {
+            "zh": "成功向英法列強談判保住島嶼主權",
+            "en": "Negotiating with European powers to protect island sovereignty"
+          },
+          {
+            "zh": "預測並救出暴風雨中的數百名漁民",
+            "en": "Predicting a violent storm and saving hundreds of fishermen"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與1876年華工秘密幫派（洪門/天地會 Ang Yee）起的民變有關。",
+        "hint_en": "It was related to the 1876 Chinese coolie secret society (Ang Yee) rebellion."
+      },
+      "culture_card": {
+        "zh": "1876年普吉島發生華工秘密幫派（洪門/Ang Yee）暴動，龍婆詹分發印有白布符咒的符布給村民與衛隊，賦予精神支持並成功平息動亂，因而獲封高僧。",
+        "en": "During the 1876 Ang Yee coolie rebellion, Luang Phor Cham distributed sacred cloth talismans that gave locals the morale and protection to restore peace to the island."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉飲食遺產",
+        "en": "Phuket Heritage Cuisine"
+      },
+      "area": {
+        "zh": "普吉市",
+        "en": "Phuket Town"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "到普吉島必嚐的經典峇峇名菜「Moo Hong」（洪肉/五花肉），其醬油、黑糖與大蒜香料燉煮的烹調手法，演變自中國哪一個省份的傳統家常菜？",
+        "q_en": "\"Moo Hong\" (braised pork belly) is a famous Phuket Baba dish cooked with soy sauce, garlic, and black pepper. Which Chinese province's cuisine did this dish originate from?",
+        "options": [
+          {
+            "zh": "福建省",
+            "en": "Fujian Province"
+          },
+          {
+            "zh": "四川省",
+            "en": "Sichuan Province"
+          },
+          {
+            "zh": "雲南省",
+            "en": "Yunnan Province"
+          },
+          {
+            "zh": "山東省",
+            "en": "Shandong Province"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "普吉島早期華工絕大多數來自這個沿海省份，講閩南語。",
+        "hint_en": "Most early Chinese immigrants in Phuket came from this coastal province speaking Minnan dialect."
+      },
+      "culture_card": {
+        "zh": "普吉島的「Moo Hong」（紅燒五花肉）傳承自福建同安/泉州一帶的封肉做法，不加五香粉而強調醬油、蒜頭與黑胡椒的慢火燉煮，展現在地化的閩南風味。",
+        "en": "Moo Hong originated from Fujian braised pork recipes brought by Hokkien immigrants, adapted over time with abundant local black pepper and garlic."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "拉威海邊吉普賽村",
+        "en": "Sea Gypsy Village - Rawai"
+      },
+      "area": {
+        "zh": "拉威",
+        "en": "Rawai"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "居住在普吉島拉威海灘的「海上吉普賽人」（Urak Lawoi），每年五月與十一月會舉行「放船節」（Loy Ruea），這個傳統儀式的主要目的是什麼？",
+        "q_en": "The Urak Lawoi \"Sea Gypsies\" of Rawai Beach hold the \"Loy Ruea\" (Floating Boat) festival twice a year. What is the main purpose of this traditional ceremony?",
+        "options": [
+          {
+            "zh": "製作小木船放海流以驅邪並祈求海上平安",
+            "en": "Floating small wooden boats to drive away bad luck and bless seafarers"
+          },
+          {
+            "zh": "慶祝魚群洄遊並挑選年度新任部落首領",
+            "en": "Celebrating fish migration and electing a new tribal chief"
+          },
+          {
+            "zh": "向暹羅國王表達忠誠並繳納年度珍珠稅",
+            "en": "Demonstrating loyalty to the Siamese King with annual pearl taxes"
+          },
+          {
+            "zh": "紀念最早從印度跨海來到普吉島的祖先",
+            "en": "Commemorating ancestors who sailed to Phuket from India"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與泰國水燈節類似，但使用的是手工製作的小木船，將厄運送走。",
+        "hint_en": "Similar to Loy Krathong, they carve small wooden boats to carry away bad luck."
+      },
+      "culture_card": {
+        "zh": "烏拉克拉沃伊人（Urak Lawoi）會在滿月夜製作木船，放入指甲、頭髮與小麵偶後推入大海，象徵送走疾病與不良運氣，並祈求海神保佑海上捕魚安全。",
+        "en": "During Loy Ruea, the Urak Lawoi launch handcrafted wooden boats carrying hair, fingernail clippings, and doll figures to cast off bad luck and pray for protection at sea."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉大佛",
+        "en": "Phuket Big Buddha"
+      },
+      "area": {
+        "zh": "納克爾德山",
+        "en": "Nakkerd Hill"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "坐落於納克爾德山頂的「普吉大佛」高45公尺，從南部海岸皆清晰可見。請問這尊大佛表面鋪滿了來自哪裡的何種珍貴材質？",
+        "q_en": "Perched on Nakkerd Hill, the 45-meter-tall Phuket Big Buddha is visible from afar. What material covers the surface of this impressive statue?",
+        "options": [
+          {
+            "zh": "來自緬甸的白色大理石",
+            "en": "White Burmese marble"
+          },
+          {
+            "zh": "來自中國的金箔貼片",
+            "en": "Chinese gold leaf"
+          },
+          {
+            "zh": "來自義大利的花崗岩",
+            "en": "Italian granite"
+          },
+          {
+            "zh": "來自泰國本土的青銅",
+            "en": "Local Thai bronze"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種石材來自泰國鄰國，在陽光下閃耀著潔白純淨的光澤。",
+        "hint_en": "This natural white stone comes from Thailand's neighboring country to the west."
+      },
+      "culture_card": {
+        "zh": "普吉大佛正式名稱為「Phra Ming Mongkol Enakiri」，全尊雕像外表貼滿了來自緬甸的白大理石，在陽光下熠熠生輝，為著名的和平象徵。",
+        "en": "Officially named Phra Ming Mongkol Enakiri, the giant seated Buddha is adorned with Burmese white jade marble tiles that glitter under the sunlight."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "神仙半島",
+        "en": "Promthep Cape"
+      },
+      "area": {
+        "zh": "拉威",
+        "en": "Rawai"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島最南端的「神仙半島」（Promthep Cape）是著名觀夕景點。在泰語中「Phromthep」意思是指哪一位印度教神祇的半島？",
+        "q_en": "Promthep Cape at Phuket's southernmost tip is famous for sunsets. In Thai, which Hindu deity does the name \"Phromthep\" refer to?",
+        "options": [
+          {
+            "zh": "梵天（大梵天王/四面佛）",
+            "en": "Brahma (Four-Faced God)"
+          },
+          {
+            "zh": "濕婆神（破壞神）",
+            "en": "Shiva"
+          },
+          {
+            "zh": "毗濕奴（保護神）",
+            "en": "Vishnu"
+          },
+          {
+            "zh": "象神（Ganesha）",
+            "en": "Ganesha"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "泰國人俗稱的「四面佛」，創世之神。",
+        "hint_en": "Known commonly in Thailand as the Four-Faced God, the creator deity."
+      },
+      "culture_card": {
+        "zh": "「Phrom」源自梵語的 Brahma（梵天/四面佛），「Thep」意為神靈。神仙半島早期是航海水手向梵天祈求航海安全之地，岬角上至今設有一座供奉數百隻木雕象的梵天神壇。",
+        "en": "\"Phrom\" derives from Brahma, and \"Thep\" means god. Historically, mariners prayed here to Lord Brahma for safe navigation; a shrine surrounded by elephant statues stands there today."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉峇峇博物館",
+        "en": "Phuket Peranakan Museum"
+      },
+      "area": {
+        "zh": "普吉市",
+        "en": "Phuket Town"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島至今仍保留獨特的「峇峇婚禮」文化。在新娘服飾中，最顯著的特色是身穿稱為「Kebaya」的刺繡長衫，並頭戴由何種材質精緻雕琢的重型皇冠？",
+        "q_en": "Phuket preserves the unique \"Baba Wedding\" tradition. Along with the Kebaya dress, what elaborate accessory does the bride traditionally wear on her head?",
+        "options": [
+          {
+            "zh": "手工打造的金屬金銀冠（Yun Ting）",
+            "en": "Handcrafted gold/silver crown (Yun Ting)"
+          },
+          {
+            "zh": "新鮮孔雀羽毛編織的高帽",
+            "en": "Tall hat woven from peacock feathers"
+          },
+          {
+            "zh": "純白珍珠與海螺雕刻的頭飾",
+            "en": "Headpiece carved from pearls and seashells"
+          },
+          {
+            "zh": "彩色玻璃與陶瓷拼貼的鳳冠",
+            "en": "Phoenix crown inlaid with colored glass and ceramics"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "由金匠或銀匠精心打造的貴重金屬花冠（稱作「韻頂/Yun Ting」）。",
+        "hint_en": "Precious metal floral crown handcrafted by goldsmiths/silversmiths, called \"Yun Ting\"."
+      },
+      "culture_card": {
+        "zh": "普吉峇峇新娘會身穿龍鳳刺繡的 Kebaya，頭戴重達數公斤、由金銀細工打造的「韻頂（Yun Ting）」金冠。這項傳統展現了昔日採礦家族的富貴榮華與中泰文化交融。",
+        "en": "A Baba bride wears a lavishly embroidered Kebaya and an ornate gold/silver crown called \"Yun Ting\", symbolizing the wealth of tin-mining families and blended heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉老城區",
+        "en": "Phuket Old Town"
+      },
+      "area": {
+        "zh": "普吉市區",
+        "en": "Phuket Town"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉老城區的建築融合了中國傳統風格與西方殖民特色，形成了著名的「中葡式建築」（Sino-Portuguese）。這種特殊建築風格的形成，主要源於 19 世紀當地的哪項繁榮產業吸引大量華人移民與貿易？",
+        "q_en": "Phuket Old Town's famous Sino-Portuguese architecture blends Chinese and European elements. This unique style developed in the 19th century primarily due to which booming local industry that attracted Chinese immigrants and traders?",
+        "options": [
+          {
+            "zh": "錫礦採掘與貿易",
+            "en": "Tin mining and trade"
+          },
+          {
+            "zh": "香料栽培與出口",
+            "en": "Spice cultivation and export"
+          },
+          {
+            "zh": "珍珠養殖與加工",
+            "en": "Pearl farming and processing"
+          },
+          {
+            "zh": "柚木砍伐與建造",
+            "en": "Teak logging and construction"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "19世紀普吉島吸引大量福建華工前來開採這種金屬礦產。",
+        "hint_en": "In the 19th century, Phuket attracted many Hokkien immigrants to mine this valuable metal."
+      },
+      "culture_card": {
+        "zh": "19世紀普吉島因錫礦熱潮吸引大量華人移民與歐洲商人，雙方將中國傳統門頭與歐式拱廊相結合，形成了獨特的中葡式（Sino-Portuguese）街屋建築文化。",
+        "en": "The 19th-century tin mining boom brought Chinese immigrants and European traders to Phuket. Their fusion of Chinese ornate doorways and European arcades created the unique Sino-Portuguese shop-house architecture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "內生宮（水井口內生宮）",
+        "en": "Jui Tui Shrine"
+      },
+      "area": {
+        "zh": "普吉市區",
+        "en": "Phuket Town"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年農曆九月初一至九月初九，普吉島會舉辦盛大的「九皇齋節」。這項融合起乩與刺穿面頰等震撼儀式的傳統節慶，最早起因於 19 世紀當地華人劇團發生了什麼事件？",
+        "q_en": "Every year during the ninth lunar month, Phuket holds the grand Vegetarian Festival featuring intense rituals. What event involving a visiting Chinese opera troupe in the 19th century originally sparked this annual tradition?",
+        "options": [
+          {
+            "zh": "劇團集體染病後靠服齋祈福康復",
+            "en": "The troupe recovered from a fatal epidemic by adhering to a strict vegetarian diet"
+          },
+          {
+            "zh": "劇團遭受海盜襲擊獲神明搭救",
+            "en": "The troupe was rescued by deities after being attacked by pirates"
+          },
+          {
+            "zh": "劇團演出時突發大火無人傷亡",
+            "en": "The troupe miraculously survived a major theater fire unhurt"
+          },
+          {
+            "zh": "劇團發現了藏有佛像的神秘山洞",
+            "en": "The troupe discovered a hidden cave containing sacred Buddha statues"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與當時瘧疾/流行病爆發及全素飲食祈求神明庇佑有關。",
+        "hint_en": "It relates to an epidemic outbreak and eating a strict vegetarian diet to invoke divine healing."
+      },
+      "culture_card": {
+        "zh": "1825年巡迴至普吉的華人戲班集體染上瘧疾，隨後遵循九皇大帝信仰實施素食與祈禱後奇蹟康復，此後演變為普吉島一年一度洗滌心靈與祈求平安的九皇齋節。",
+        "en": "In 1825, a visiting opera troupe fell ill with malaria. By adopting a strict vegetarian diet and praying to the Nine Emperor Gods, they miraculously recovered, giving rise to Phuket's annual Vegetarian Festival."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "兩姓女英雄紀念碑",
+        "en": "Heroines Monument"
+      },
+      "area": {
+        "zh": "他朗區",
+        "en": "Thalang"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於普吉島主要幹道圓環的「兩姓女英雄紀念碑」，是為了紀念詹（Chan）與穆（Mook）兩姐妹。她們在 1785 年採取的哪項智謀成功擊退了緬甸軍隊的入侵？",
+        "q_en": "The Heroines Monument in Phuket honors the sisters Chan and Mook. What clever strategy did they use in 1785 to successfully repel the invading Burmese forces?",
+        "options": [
+          {
+            "zh": "將當地女性號召偽裝成男兵製造大軍假象",
+            "en": "Disguising local women as male soldiers to create the illusion of a massive army"
+          },
+          {
+            "zh": "利用地勢在大海中引爆火藥炸毀敵船",
+            "en": "Detonating gunpowder in the sea to destroy the enemy fleet"
+          },
+          {
+            "zh": "聯合歐洲遠征軍提供火砲支援圍剿",
+            "en": "Partnering with European forces to provide artillery support"
+          },
+          {
+            "zh": "派遣刺客潛入敵營刺殺緬甸指揮官",
+            "en": "Sending assassins into the enemy camp to eliminate commanders"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "她們利用兵不厭詐的智謀，讓敵軍誤以為守軍數量極多而退兵。",
+        "hint_en": "They used deception to make the enemy believe the fort was defended by a huge force."
+      },
+      "culture_card": {
+        "zh": "1785年緬甸入侵普吉島（當時稱他朗），總督去世後，其遺孀詹與妹妹穆動員全島婦女穿上男裝假扮士兵巡邏，緬甸軍因忌憚守軍龐大而撤退，兩人因而被拉瑪一世冊封為英雄。",
+        "en": "In 1785, after the governor died during a Burmese siege, his widow Chan and her sister Mook dressed local women as male soldiers. Deceived into thinking the defense was huge, the Burmese withdrew."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉泰華博物館",
+        "en": "Phuket Thai Hua Museum"
+      },
+      "area": {
+        "zh": "普吉市區",
+        "en": "Phuket Town"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島的「峇峇娘惹」（Peranakan / Baba Nyonya）文化是當地重要的文化遺產。這群擁有獨特服飾與飲食習慣的族群，其歷史背景起源於下列何者？",
+        "q_en": "The Peranakan (Baba Nyonya) culture is a vital part of Phuket's heritage. Which of the following best describes the historical origin of this unique cultural group?",
+        "options": [
+          {
+            "zh": "中國福建男性移民與當地泰國女性通婚的後代",
+            "en": "Descendants of male Hokkien Chinese immigrants who intermarried with local Thai women"
+          },
+          {
+            "zh": "葡萄牙水手與馬來半島女性結合的後裔",
+            "en": "Descendants of Portuguese sailors who married women from the Malay Peninsula"
+          },
+          {
+            "zh": "印度商人與泰國皇家貴族聯姻的子孫",
+            "en": "Offspring of Indian merchants marrying Thai royal nobility"
+          },
+          {
+            "zh": "法國傳教士在普吉島所收養的孤兒族群",
+            "en": "Communities formed by French missionaries adopting local orphans"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種跨文化融合源於華人礦工落腳當地並娶本地女性為妻。",
+        "hint_en": "This cultural blend stems from Chinese miners settling down and marrying local women."
+      },
+      "culture_card": {
+        "zh": "19世紀前往普吉採礦的福建男性華工，在當地娶泰國女子為妻，其後代被稱為「峇峇」（男性）與「娘惹」（女性），融合了中國傳統與泰國在地飲食、語言及服飾文化。",
+        "en": "Hokkien Chinese immigrants working in tin mines married local Thai women. Their descendants, known as Baba (male) and Nyonya (female), created a unique synthesis of Chinese and Thai customs."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉老城區傳統餐館",
+        "en": "Phuket Old Town Local Restaurants"
+      },
+      "area": {
+        "zh": "普吉市區",
+        "en": "Phuket Town"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島傳統名菜「Moo Hong」（普吉燉五花肉），口感濃郁鹹甜且帶有豐富的大蒜與黑胡椒香氣。這道在地特色美食主要源自於哪一個移民族群的飲食文化演變？",
+        "q_en": "The famous traditional Phuket dish 'Moo Hong' (braised pork belly) features a rich, sweet-savory flavor infused with garlic and black pepper. Which immigrant group introduced the roots of this dish?",
+        "options": [
+          {
+            "zh": "福建移民",
+            "en": "Hokkien immigrants"
+          },
+          {
+            "zh": "潮州移民",
+            "en": "Teochew immigrants"
+          },
+          {
+            "zh": "海南移民",
+            "en": "Hainan immigrants"
+          },
+          {
+            "zh": "廣府移民",
+            "en": "Cantonese immigrants"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該族群也是普吉島開採錫礦與建造老城區的主要華人移民。",
+        "hint_en": "This group also formed the majority of Chinese tin miners and shop-owners in Old Town."
+      },
+      "culture_card": {
+        "zh": "Moo Hong 演化自中國福建傳統的紅燒肉與封肉，福建移民來到普吉後加入了當地的黑胡椒、大蒜與椰糖燉煮，成為峇峇娘惹家庭與普吉經典的宴客名菜。",
+        "en": "Moo Hong evolved from traditional Hokkien braised pork. Chinese settlers adapted the recipe using local black pepper, garlic, and palm sugar, turning it into a cornerstone of Phuket Baba cuisine."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "查龍寺",
+        "en": "Wat Chalong"
+      },
+      "area": {
+        "zh": "查龍區",
+        "en": "Chalong"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島著名的查龍寺（Wat Chalong）香火鼎盛，寺內供奉的龍婆莊（Luang Pho Chiam）大師在 19 世紀受到當地居民極度尊崇，主要是因為他在何種歷史事件中扮演了精神領袖與救助角色？",
+        "q_en": "Wat Chalong is Phuket's most revered temple. Luang Pho Chiam, its legendary abbot, earned deep respect in the 19th century primarily for his spiritual and relief role during which historical event?",
+        "options": [
+          {
+            "zh": "平息華工幫派（天地會/洪門）暴動與提供庇護",
+            "en": "Providing refuge and counsel during the Chinese coolie/secret society rebellion"
+          },
+          {
+            "zh": "成功預測大地震並帶領村民避難",
+            "en": "Predicting a major earthquake and guiding villagers to safety"
+          },
+          {
+            "zh": "擊退入侵島嶼的海盜集團",
+            "en": "Leading villagers to defend the island against pirate raids"
+          },
+          {
+            "zh": "治癒全島肆虐的鼠疫疫情",
+            "en": "Curing a devastating plague that swept across the island"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與當時開礦華工組織（昂怡/Ang Yee）引發的動亂有關。",
+        "hint_en": "It relates to unrest caused by Chinese secret societies (Ang Yee) among tin miners."
+      },
+      "culture_card": {
+        "zh": "1876年普吉島發生華工幫派「昂怡」暴動，龍婆莊大師以佛法化解衝突，並發放印有符咒的布條與草藥給受傷民眾，成為普吉島居民心中至高無上的精神守護者。",
+        "en": "During the 1876 Ang Yee (Chinese secret society) rebellion, Abbot Luang Pho Chiam offered sanctuary, herbal medicine, and blessed cloths to victims, earning immortal reverence as Phuket's guardian priest."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉大佛",
+        "en": "Big Buddha Phuket"
+      },
+      "area": {
+        "zh": "查龍區",
+        "en": "Chalong"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "屹立於納克赫德山頂的「普吉大佛」（Big Buddha），是普吉島的地標之一。這尊高達 45 公尺的巨大坐佛雕像，其外表主要是由何種珍貴材料所鑲嵌砌成？",
+        "q_en": "Standing atop Nakkerd Hill, the 45-meter-tall Big Buddha is one of Phuket's famous landmarks. What material covers the outer surface of this massive seated Buddha statue?",
+        "options": [
+          {
+            "zh": "來自緬甸的白色大理石",
+            "en": "Burmese white jade marble"
+          },
+          {
+            "zh": "泰國本土產的純金金箔",
+            "en": "Pure gold leaf from Central Thailand"
+          },
+          {
+            "zh": "印度進口的青銅合金",
+            "en": "Imported Indian bronze alloy"
+          },
+          {
+            "zh": "普吉在地生產的白色瓷磚",
+            "en": "Locally produced white ceramic tiles"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在陽光照射下會發出耀眼的白色光芒，來自鄰國緬甸。",
+        "hint_en": "It glistens bright white in the sun and was imported from neighboring Myanmar."
+      },
+      "culture_card": {
+        "zh": "普吉大佛官方名稱為 Phra Phutta Ming Mongkol Akenakiri，全佛像由數萬塊來自緬甸的白色大理石（White Jade Marble）貼面而成，象徵著和平與純潔。",
+        "en": "Officially named Phra Phutta Ming Mongkol Akenakiri, this 45-meter statue is layered with thousands of individual Burmese white marble tiles that shine brilliantly in sunlight, symbolizing peace."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "帕通寺（金佛寺）",
+        "en": "Wat Phra Thong"
+      },
+      "area": {
+        "zh": "他朗區",
+        "en": "Thalang"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島的「帕通寺」（Wat Phra Thong）以一尊半埋於地底的金佛像聞名。根據在地傳說與傳奇故事，這尊佛像為何始終維持半埋狀態？",
+        "q_en": "Wat Phra Thong is famous for its half-buried golden Buddha statue. According to local legends, why has the statue remained partially buried beneath the ground?",
+        "options": [
+          {
+            "zh": "任何企圖將完整佛像挖掘出土的人都會遭受詛咒與厄運",
+            "en": "Anyone who attempts to fully excavate the statue suffers a curse and misfortune"
+          },
+          {
+            "zh": "佛像過於沉重導致古代工匠無法完全挖出",
+            "en": "The statue was too heavy for ancient workers to lift completely out"
+          },
+          {
+            "zh": "為了防止外敵入侵時被搶走而故意埋入",
+            "en": "It was intentionally buried halfway to prevent theft during foreign invasions"
+          },
+          {
+            "zh": "地底水脈湧出導致挖掘工作永遠無法完成",
+            "en": "Underground springs constantly flood the site whenever digging begins"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳說中曾有牧童將牛繩繫於佛像突出的螺髻上而暴斃，挖掘者亦遭大蜂襲擊。",
+        "hint_en": "Legend tells of a boy who tied his buffalo to the buried top-knot and fell ill, while diggers were attacked by hornets."
+      },
+      "culture_card": {
+        "zh": "帕通寺（金佛寺）的佛像僅露出頭部與肩部。傳說曾有少年將水牛綁在凸出的佛頂上隨後猝死，後人多次試圖開挖均遭蜂群或怪病襲擊，最終決定就地興建寺廟供奉半埋佛像。",
+        "en": "Wat Phra Thong houses a statue with only its head and shoulders protruding. Legend holds that attempts to dig it up brought attacks by hornets and mysterious illnesses, prompting locals to build a temple over it."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉在地傳統小吃",
+        "en": "Phuket Hokkien Noodle Stalls"
+      },
+      "area": {
+        "zh": "普吉市區",
+        "en": "Phuket Town"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島著名的在地麵食「普吉福建麵」（Phuket Hokkien Mee），與東南亞其他地區的乾炒福建麵有所不同。下列何者是正宗普吉黃麵最具特色的烹飪特徵與配料？",
+        "q_en": "Phuket Hokkien Mee differs notably from the dry-fried versions found elsewhere in Southeast Asia. Which of the following best describes the signature cooking style and key topping of authentic Phuket Hokkien Mee?",
+        "options": [
+          {
+            "zh": "使用濃郁高湯半炒半煮並加入半熟溫泉蛋",
+            "en": "Braised in rich seafood broth with a soft-poached egg on top"
+          },
+          {
+            "zh": "使用乾炒方式並淋上極辣的馬來盞醬",
+            "en": "Dry-stir-fried with extra spicy belacan sambal paste"
+          },
+          {
+            "zh": "加入椰奶與紅咖哩湯底配上炸豆腐",
+            "en": "Served in a coconut red curry soup with deep-fried tofu"
+          },
+          {
+            "zh": "用芭蕉葉包裹後炭烤至麵條微焦",
+            "en": "Wrapped in banana leaves and charcoal-grilled until crispy"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "它不是乾炒也不是湯麵，而是帶有濃郁醬汁並會在麵頂打入一顆鮮蛋。",
+        "hint_en": "It is moist with rich gravy rather than dry, traditionally served with a raw/poached egg on top."
+      },
+      "culture_card": {
+        "zh": "普吉福建麵選用粗黃麵條，與海鮮、豬腩肉和豬油渣在大火中用高湯「半炒半燉」，使麵條吸滿鮮美湯汁，起鍋前打入一顆半熟蛋攪拌，口感極為滑順濃厚。",
+        "en": "Phuket Hokkien Mee features thick yellow noodles braised in rich seafood stock with pork and lard. It is uniquely topped with a soft poached egg, creating a creamy texture when mixed into the dark gravy."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉礦業博物館",
+        "en": "Phuket Mining Museum"
+      },
+      "area": {
+        "zh": "卡圖區",
+        "en": "Kathu"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於卡圖區的普吉礦業博物館，建有壯觀的中葡風格建築與舊採礦模擬場景。19 世紀普吉島的採礦熱潮主要採用了哪一種技術，極大地改變了當地的地理景觀？",
+        "q_en": "The Phuket Mining Museum in Kathu showcases the island's 19th-century mining heritage. Which primary technology transformed Phuket's landscapes during the tin rush?",
+        "options": [
+          {
+            "zh": "水力沖採與水上吸泥船（Hydraulic & Dredging）",
+            "en": "Hydraulic monitor jets and bucket dredges"
+          },
+          {
+            "zh": "露天炸藥爆破深井採礦法",
+            "en": "Open-pit dynamite blasting deep-shaft mining"
+          },
+          {
+            "zh": "地底高溫熔煉高壓挖掘法",
+            "en": "Underground high-pressure thermal smelting"
+          },
+          {
+            "zh": "手搖篩網淘金式純人工洗採",
+            "en": "Manual hand-sifting gold-pan style washing"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "利用強大水流沖刷礦泥，並配合大型吸泥船在湖泊與河流中運作。",
+        "hint_en": "High-pressure water hoses washed down soil, while huge floating dredges processed the mud."
+      },
+      "culture_card": {
+        "zh": "19世紀末引進的水上採礦吸泥船（Tin Dredge）與水力沖採技術，使普吉島成為當時全球重要的錫產地。採礦留下的諸多巨坑，如今許多已演變為高級度假村（如拉古納 Laguna）的人工湖景。",
+        "en": "The introduction of hydraulic jets and giant floating bucket dredges made Phuket a global tin titan. Many vast mining pits were later repurposed into scenic lagoon resorts, such as Laguna Phuket."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "瑞推ศาลเจ้าจุ้ยตุ่ย",
+        "en": "Jui Tui Shrine"
+      },
+      "area": {
+        "zh": "普吉老城",
+        "en": "Old Phuket Town"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島每年舉辦的「九皇勝會」（素食節）聞名遐邇。請問這項盛大的宗教傳統，最早是由哪一群移民將道教信仰與戒律帶入當地的？",
+        "q_en": "The famous Phuket Vegetarian Festival is celebrated annually. Which group of immigrants originally brought these Taoist traditions and dietary rituals to the island?",
+        "options": [
+          {
+            "zh": "福建錫礦華工",
+            "en": "Hokkien tin miners"
+          },
+          {
+            "zh": "波斯香料商人",
+            "en": "Persian spice traders"
+          },
+          {
+            "zh": "葡萄牙水手",
+            "en": "Portuguese sailors"
+          },
+          {
+            "zh": "印度淡米爾商人",
+            "en": "Tamil Indian merchants"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "19世紀普吉島因哪種礦產吸引了大量來自中國南方的勞工前往開採？",
+        "hint_en": "Which mineral boom drew a large number of Southern Chinese laborers to Phuket in the 19th century?"
+      },
+      "culture_card": {
+        "zh": "普吉素食節（九皇勝會）始於19世紀，當時來採錫礦的福建華工流行瘧疾，後藉由供奉九皇大帝與持齋戒律成功平息疫情。此後這項結合道教信仰與神乩穿刺儀式的祭典便成為普吉最重要的文化盛事。",
+        "en": "The Phuket Vegetarian Festival originated in the 19th century when Hokkien tin miners practiced a strict vegetarian diet and prayed to the Nine Emperor Gods during an epidemic, curing the sick. It has evolved into a major ritual featuring spirit mediums and severe body piercings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "兩英雄女霸紀念碑",
+        "en": "Heroines Monument"
+      },
+      "area": {
+        "zh": "塔朗區",
+        "en": "Thalang District"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島地標「兩大女英雄紀念碑」立於路口中央。請問這兩位姊妹（Chan與Mook）在1785年因擊退了哪一個外敵的入侵而成為歷史傳奇？",
+        "q_en": "The Heroines Monument honors sisters Chan and Mook. Which invading force did they famously rally the islanders to defeat in 1785?",
+        "options": [
+          {
+            "zh": "緬甸軍隊",
+            "en": "Burmese army"
+          },
+          {
+            "zh": "荷蘭東印度公司",
+            "en": "Dutch East India Company"
+          },
+          {
+            "zh": "暹羅中央軍",
+            "en": "Siamese royal army"
+          },
+          {
+            "zh": "大英帝國艦隊",
+            "en": "British Royal Navy"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這支軍隊是暹羅（泰國）在阿瑜陀耶王朝與吞武里王朝時期最主要的對立強權。",
+        "hint_en": "This neighboring kingdom was Siam's main regional rival during the Ayutthaya and Thonburi periods."
+      },
+      "culture_card": {
+        "zh": "1785年緬甸大軍入侵普吉島（當時稱Thalang），女總督Chan與其妹Mook在丈夫過世後化悲憤為力量，號召全島婦女女扮男裝偽裝成大軍，成功擊退緬軍。泰王拉瑪一世隨後封她們為Thao Thep Kasattri與Thao Sri Sunthon。",
+        "en": "In 1785, sisters Chan and Mook gathered local women and disguised them as soldiers to scare away the invading Burmese army after a month-long siege. King Rama I bestowed royal titles upon both heroines for saving the island."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉老街中葡式建築",
+        "en": "Sino-Portuguese Architecture"
+      },
+      "area": {
+        "zh": "普吉老城",
+        "en": "Old Phuket Town"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "走在普吉老城區，常會看見結合拱門、騎樓與彩繪花磚的街屋建築。這種獨特的建築風格在當地歷史上被稱作什麼？",
+        "q_en": "Strolling through Old Phuket Town, visitors see shophouses with arches and colorful tiles. What is this unique architectural style called?",
+        "options": [
+          {
+            "zh": "中葡式建築",
+            "en": "Sino-Portuguese style"
+          },
+          {
+            "zh": "哥德復興式",
+            "en": "Gothic Revival style"
+          },
+          {
+            "zh": "巴洛克宮廷式",
+            "en": "Baroque Court style"
+          },
+          {
+            "zh": "傳統高腳屋",
+            "en": "Traditional Stilt style"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種風格融合了中國傳統元素與來自歐洲海航大國的殖民建築影響。",
+        "hint_en": "This style combines Chinese elements with colonial building trends brought by European maritime traders."
+      },
+      "culture_card": {
+        "zh": "19世紀末的錫礦榮景讓普吉島與馬來亞檳城貿易頻繁。歐洲工程師與華人富商將西方殖民地拱門花磚與中國傳統木雕騎樓相結合，打造出獨一無二的「中葡式建築」（Sino-Portuguese Style），成為老城區的標誌景象。",
+        "en": "Driven by the tin mining boom, rich merchants built shophouses blending Chinese architectural layouts and wooden carvings with Western colonial arches and tiles, creating Phuket's famous Sino-Portuguese aesthetic."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泰華博物館",
+        "en": "Thai Hua Museum"
+      },
+      "area": {
+        "zh": "普吉老城",
+        "en": "Old Phuket Town"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島上華裔移民與在地泰國人通婚後形成的混血後裔族群，擁有獨特的飲食、服飾與婚禮習俗，這個文化族群被稱作什麼？",
+        "q_en": "Descendants of Chinese immigrants who intermarried with local Thais developed a unique culture with distinct cuisine and dress. What are they called?",
+        "options": [
+          {
+            "zh": "普吉峇峇（Baba-Nyonya）",
+            "en": "Phuket Baba (Peranakan)"
+          },
+          {
+            "zh": "摩肯海上吉普賽",
+            "en": "Moken Sea Gypsies"
+          },
+          {
+            "zh": "阿卡族（Akha）",
+            "en": "Akha People"
+          },
+          {
+            "zh": "米南加保族",
+            "en": "Minangkabau People"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個詞彙也廣泛用於形容馬來西亞檳城與馬六甲的海峽華人混血後裔。",
+        "hint_en": "This term is also widely used for Straits Chinese heritage groups in Penang and Malacca."
+      },
+      "culture_card": {
+        "zh": "「普吉峇峇」（Phuket Baba）是指早期中國移民（多為福建籍）與泰國女子通婚的後代。他們保留了華人的祭祖傳統與泰國的信仰，融合出精緻的峇峇娘惹服飾（Kebaya）與融合料理，每年還會舉辦盛大的老城區峇峇集體婚禮。",
+        "en": "Phuket Baba refers to the Peranakan culture resulting from intermarriages between Chinese settlers and indigenous Thais. Their distinct heritage lives on in traditional Kebaya attire, unique Peranakan culinary arts, and vibrant annual wedding festivals."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "查龍寺",
+        "en": "Wat Chalong"
+      },
+      "area": {
+        "zh": "查龍區",
+        "en": "Chalong"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島規模最大的查龍寺中，供奉著高僧龍婆沖（Luang Phor Cham）。他在1876年因協助調停了哪一場地方危機而深受尊崇？",
+        "q_en": "At Wat Chalong, the revered monk Luang Phor Cham is honored. For resolving which local crisis in 1876 did he earn widespread veneration?",
+        "options": [
+          {
+            "zh": "華工天地會（洪門）暴動",
+            "en": "Chinese secret society (Ang Yee) rebellion"
+          },
+          {
+            "zh": "海盜封鎖港口事件",
+            "en": "Pirate harbor blockade"
+          },
+          {
+            "zh": "霍亂大流行抗疫",
+            "en": "Cholera epidemic containment"
+          },
+          {
+            "zh": "暹羅王位繼承戰爭",
+            "en": "Siamese succession war"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時因礦場經營與幫派利益衝突，發動反抗的地方秘密組織又稱「洪門」或「昂怡」。",
+        "hint_en": "The violent uprising was led by rival Chinese secret societies over tin mining rights."
+      },
+      "culture_card": {
+        "zh": "1876年普吉島發生華人礦工祕密結社（昂怡/Ang Yee）暴動。查龍寺主持高僧龍婆沖以草藥救治受傷民眾與農民，並頒發印有符咒的布條撫慰人心，成功協助平息動亂。泰王拉瑪五世因此特別賜予他崇高僧爵。",
+        "en": "During the 1876 Ang Yee rebellion by Chinese tin mining coolies, Abbot Luang Phor Cham offered medical refuge and protective talismans to locals, helping restore peace. King Rama V personally rewarded him with high royal ecclesiastical rank."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "老城區飲食街",
+        "en": "Phuket Town Culinary Heritage"
+      },
+      "area": {
+        "zh": "普吉老城",
+        "en": "Old Phuket Town"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉名菜「Moo Hong」（泰南紅燒肉）口感肥而不膩、甜鹹交織。這道經典美食是由哪個中國省份的移民帶入並在地化演變而來的？",
+        "q_en": "The classic local dish \"Moo Hong\" (braised pork belly) is sweet and savory. Which Chinese province did the original recipe come from via early immigrants?",
+        "options": [
+          {
+            "zh": "福建省",
+            "en": "Fujian Province"
+          },
+          {
+            "zh": "四川省",
+            "en": "Sichuan Province"
+          },
+          {
+            "zh": "雲南省",
+            "en": "Yunnan Province"
+          },
+          {
+            "zh": "山東省",
+            "en": "Shandong Province"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個省份以同安封肉與滷肉聞名，也是普吉島最大華人移民祖籍地。",
+        "hint_en": "This southeastern coastal province is famous for stewed pork dishes and was the homeland of most Phuket Chinese."
+      },
+      "culture_card": {
+        "zh": "Moo Hong（หมูฮ้อง）改編自福建傳統的封肉與醬油滷肉。福建移民將三層肉加入黑醬油、蒜頭、黑胡椒與胡荽根慢火燉煮，不加五香粉，呈現出鹹甜濃郁、帶有泰南香料風味的獨特地方名菜。",
+        "en": "Moo Hong is a southern Thai-Peranakan pork belly stew derived from Hokkien braised pork. It is slow-cooked with soy sauce, garlic, pepper, and coriander roots, resulting in a rich, melt-in-your-mouth comfort food distinct from central Thai cuisine."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "拉威海灘吉普賽村",
+        "en": "Rawai Sea Gypsy Village"
+      },
+      "area": {
+        "zh": "拉威區",
+        "en": "Rawai"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "居住在拉威海灘的「摩肯人」（Moken）被稱為海上吉普賽人。他們每年會舉辦「放船節」（Loy Ruea），這項儀式的核心目的為何？",
+        "q_en": "The Moken people of Rawai Beach host the annual \"Loy Ruea\" (Floating Boat) festival. What is the primary purpose of this ritual?",
+        "options": [
+          {
+            "zh": "驅逐厄運並向海神祈福",
+            "en": "Cast away bad luck and pray to ocean spirits"
+          },
+          {
+            "zh": "慶祝泰曆新年的到來",
+            "en": "Celebrate Songkran New Year"
+          },
+          {
+            "zh": "招募年輕船員出海",
+            "en": "Recruit young sailors"
+          },
+          {
+            "zh": "感謝泰國國王賜予土地",
+            "en": "Thank the Thai King for land"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "摩肯人是傳統的游居航海民族，儀式中會製造小木船載著指甲與頭髮漂向大海。",
+        "hint_en": "These semi-nomadic sea people launch hand-crafted wooden boat models containing hair and fingernails into the open sea."
+      },
+      "culture_card": {
+        "zh": "摩肯族（Moken / Chao Lay）是安達曼海的原住民。每年五月與十一月的滿月夜，他們會製作精緻的「Loy Ruea」木船，放入村民的指甲與頭髮，隨潮水送走疾病與厄運，並祈求海神保佑海上捕魚安全。",
+        "en": "The Moken sea gypsies perform the twice-yearly Loy Ruea festival by building ceremonial wooden boats filled with symbolic offerings to ward off evil spirits, heal sickness, and ask ancestral sea spirits for protection."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "塔朗國家博物館",
+        "en": "Thalang National Museum"
+      },
+      "area": {
+        "zh": "普吉全島",
+        "en": "Phuket Island"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島在西方古地圖上曾被標註為「Junk Ceylon」（昂齊隆）。請問「Phuket」這個現用名字最早衍生自馬來語中的哪個詞彙？",
+        "q_en": "Phuket was historically marked as \"Junk Ceylon\" on Western maps. What Malay word is the modern name \"Phuket\" originally derived from?",
+        "options": [
+          {
+            "zh": "Bukit（山丘）",
+            "en": "Bukit (Hill)"
+          },
+          {
+            "zh": "Laut（海洋）",
+            "en": "Laut (Sea)"
+          },
+          {
+            "zh": "Pulau（島嶼）",
+            "en": "Pulau (Island)"
+          },
+          {
+            "zh": "Pasir（沙灘）",
+            "en": "Pasir (Beach)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個馬來語單字意思是「山丘」，形容該島從海面上遠眺時高聳的地貌。",
+        "hint_en": "This Malay word means 'hill', describing how the mountainous island looks from the sea."
+      },
+      "culture_card": {
+        "zh": "普吉島舊稱「Thalang」（塔朗），西方水手則稱其為「Junk Ceylon」（源自馬來語Ujong Salang，意為薩浪角）。現名「Phuket」源自馬來語的「Bukit」，意為「山丘」，反映出這座島嶼多山聳立的地形特徵。",
+        "en": "Phuket was known as Junk Ceylon on Portuguese and Dutch charts. The modern name Phuket stems from the Malay word 'Bukit', meaning hill, which accurately describes the topographically mountainous terrain seen when approaching the island by sea."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉大佛",
+        "en": "Phuket Big Buddha"
+      },
+      "area": {
+        "zh": "卡倫區",
+        "en": "Karon"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "坐落於普吉島山頂的「普吉大佛」高達45公尺。這尊宏偉的坐佛全身表面主要採用了哪一種材料進行鋪嵌飾面？",
+        "q_en": "The 45-meter-tall Phuket Big Buddha sits atop Nakkerd Hill. What material covers the outer surface of this iconic statue?",
+        "options": [
+          {
+            "zh": "緬甸白色大理石",
+            "en": "Burmese white marble"
+          },
+          {
+            "zh": "泰國金箔貼片",
+            "en": "Thai gold leaf"
+          },
+          {
+            "zh": "清邁青瓷磚",
+            "en": "Chiang Mai celadon tiles"
+          },
+          {
+            "zh": "吳哥窟灰色砂岩",
+            "en": "Angkor gray sandstone"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種半透明的白色石材來自泰國北部鄰國，陽光照射下會發出耀眼白光。",
+        "hint_en": "This translucent white natural stone was imported from Thailand's northwestern neighbor."
+      },
+      "culture_card": {
+        "zh": "位於納克德山頂（Nakkerd Hill）的普吉大佛全名為「Phra Ming Mongkol Enakiri」。佛像高45公尺，基座寬25公尺，全身覆蓋了多達數千片來自緬甸的白色大理石磚（Jade Marble），象徵純潔與和平。",
+        "en": "The official name of the Phuket Big Buddha is Phra Ming Mongkol Enakiri. Built with reinforced concrete, the impressive 45-meter statue is layered with thousands of small white Burmese marble tiles that glisten brilliantly under the sunlight."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "他朗路",
+        "en": "Thalang Road"
+      },
+      "area": {
+        "zh": "普吉老城",
+        "en": "Old Phuket Town"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉老城區的「他朗路」（Thalang Road）在夜市期間會進行車輛管制。請問這條街道在歷史上最早是因為哪項產業的發達而建立繁榮的？",
+        "q_en": "Thalang Road in Old Phuket Town is famous for its night market. Historically, which booming industry originally led to the prosperity of this street?",
+        "options": [
+          {
+            "zh": "錫礦開採與貿易",
+            "en": "Tin mining and trading"
+          },
+          {
+            "zh": "橡膠割膠加工",
+            "en": "Rubber harvesting"
+          },
+          {
+            "zh": "珍珠養殖業",
+            "en": "Pearl farming"
+          },
+          {
+            "zh": "蔗糖出口業",
+            "en": "Sugar exports"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "19世紀泰國國王允許外國資本開採此重金屬礦產，使普吉島成為國際貿易樞紐。",
+        "hint_en": "This heavy metal mineral was heavily excavated in 19th-century Phuket, driving its economic boom."
+      },
+      "culture_card": {
+        "zh": "他朗路（Thalang Road）是普吉島最古老的商業街區。19世紀普吉島為全球重要錫礦產地，這條街集結了礦主總部、洋行、錢莊與藥鋪。現今電纜已全部地下化，完美保留了當年的歷史建築與繁榮脈絡。",
+        "en": "Thalang Road served as the commercial nerve center during Phuket's 19th-century tin rush. Wealthy mining tycoons established exchange offices and trade houses here, leaving behind the well-preserved heritage streetscape enjoyed today."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉老城",
+        "en": "Phuket Old Town"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉老街區保留了大量獨特的中葡式建築（Sino-Portuguese）。這座城市在 19 世紀盛極一時的發展，主要歸功於哪種礦業資源的開採？",
+        "q_en": "Phuket Old Town features unique Sino-Portuguese architecture. The 19th-century boom of this city was primarily driven by the mining of which natural resource?",
+        "options": [
+          {
+            "zh": "天然黃金",
+            "en": "Gold"
+          },
+          {
+            "zh": "錫礦",
+            "en": "Tin"
+          },
+          {
+            "zh": "銅礦",
+            "en": "Copper"
+          },
+          {
+            "zh": "石油與天然氣",
+            "en": "Petroleum & Gas"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這種金屬過去常用於製作合金與金屬容器，吸引了大量的福建華工前往普吉開採。",
+        "hint_en": "This metal was widely used for alloys and food containers, attracting thousands of Hokkien miners to Phuket."
+      },
+      "culture_card": {
+        "zh": "19世紀普吉島因錫礦開採而致富，吸引大量西方礦業公司與中國華工。華商將歐洲巴洛克風與中國傳統店屋結合，形成了如今獨特的中葡式建築（Sino-Portuguese architecture）風貌。",
+        "en": "Phuket's 19th-century tin mining boom attracted Western mining firms and Chinese laborers. Wealthy Chinese merchants combined European Baroque flourishes with Chinese shophouse layouts, creating the signature Sino-Portuguese architecture seen today."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "巾幗英雄紀念碑",
+        "en": "Two Heroines Monument"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島地標巾幗英雄紀念碑立有兩位女性雕像。她們在 1785 年因帶領當地居民成功擊退哪個國家的入侵而成為泰國歷史英雄？",
+        "q_en": "The Two Heroines Monument depicts two courageous women in Thai history. In 1785, they led local residents to successfully repel an invasion from which country?",
+        "options": [
+          {
+            "zh": "緬甸",
+            "en": "Burma (Myanmar)"
+          },
+          {
+            "zh": "高棉",
+            "en": "Khmer"
+          },
+          {
+            "zh": "法國",
+            "en": "France"
+          },
+          {
+            "zh": "英國",
+            "en": "Britain"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這兩位姊妹（Thao Thep Krasattri 與 Thao Si Sunthon）在夫婿過世後指揮防禦，抗擊泰國傳統的鄰國強敵。",
+        "hint_en": "Sisters Thao Thep Krasattri and Thao Si Sunthon took charge of the island's defense against Thailand's traditional neighboring rival."
+      },
+      "culture_card": {
+        "zh": "1785年緬軍入侵普吉島（當時稱他朗 Thalang），總督剛好離世。總督夫人 Chan 與其妹 Mook 動員婦女偽裝成男兵加強防線，經歷一個多月圍城後成功逼退緬軍，拉瑪一世因而封她們為英雄爵位。",
+        "en": "During the Burmese invasion of 1785, Lady Chan (widow of the governor) and her sister Lady Mook rallied locals and disguised women as male soldiers. After a month-long siege, the Burmese retreated, and King Rama I awarded them heroic titles."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉九皇勝會",
+        "en": "Phuket Vegetarian Festival"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年農曆九月舉辦的普吉九皇齋節是當地盛事。這項融合道教信仰與神明附身儀式的慶典，最初是由哪裡的移民帶入普吉島的？",
+        "q_en": "Held annually in the 9th lunar month, the Phuket Vegetarian Festival features Taoist rites and spirit mediumship. Which immigrant community originally introduced this tradition?",
+        "options": [
+          {
+            "zh": "潮州移民",
+            "en": "Teochew immigrants"
+          },
+          {
+            "zh": "福建移民",
+            "en": "Hokkien immigrants"
+          },
+          {
+            "zh": "廣東客家移民",
+            "en": "Hakka immigrants"
+          },
+          {
+            "zh": "海南移民",
+            "en": "Hainan immigrants"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "普吉島大多數早期華工與商人來自中國東南沿海的這個語系族群，連當地飲食也深受其影響。",
+        "hint_en": "Most early Chinese miners and merchants in Phuket hailed from this southeastern Chinese linguistic group."
+      },
+      "culture_card": {
+        "zh": "1825年甲塗區（Kathu）爆發瘧疾，來自中國福建的戲班倡導奉祀九皇大帝並嚴守清齋，疫情隨之平息。此後演變為普吉島最具代表性的文化慶典「九皇勝會」，期間包含神乩穿孔與過火路等儀式。",
+        "en": "In 1825, during an epidemic in Kathu, an visiting opera troupe from Hokkien, China, observed a strict vegetarian diet and prayed to the Nine Emperor Gods, ending the sickness. This birthed the island's famous festival featuring spirit mediums (Ma Song)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "查龍寺",
+        "en": "Wat Chalong"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島規模最大的查龍寺中，高僧龍波湛（Luang Pho Chaem）深受敬仰。他在 1876 年曾協助調解並以草藥救治哪起事件中的傷患？",
+        "q_en": "At Wat Chalong, Abbot Luang Pho Chaem is deeply revered for helping mediate and heal the injured in 1876 during which major historic event?",
+        "options": [
+          {
+            "zh": "華工錫礦暴動（金興利之亂）",
+            "en": "Coolie Tin Miners Uprising"
+          },
+          {
+            "zh": "第二次世界大戰盟軍空襲",
+            "en": "WWII Allied Air Raid"
+          },
+          {
+            "zh": "泰緬邊境戰爭",
+            "en": "Thai-Burmese Border War"
+          },
+          {
+            "zh": "海嘯災後救援",
+            "en": "Tsunami Relief Effort"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "事件源於當地下層採礦工人因為勞工權益與秘密幫會派系衝突而發起的集體抗爭。",
+        "hint_en": "The event was caused by secret society conflicts and grievances among overworked tin mining coolies."
+      },
+      "culture_card": {
+        "zh": "1876年普吉島爆發華人礦工（金興利秘密會社）反抗官方與派系械鬥。查龍寺住持龍波湛（Luang Pho Chaem）發放印有符咒的布條保護村民，並運用草藥救治雙方傷患，其威德促成和平，獲得拉瑪五世頒贈尊號。",
+        "en": "During the 1876 Chinese coolie rebellion, Abbot Luang Pho Chaem offered shelter, holy cloth talismans, and herbal medicine to victims. His moral influence helped restore peace, earning him royal recognition from King Rama V."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泰國峇峇娘惹文化",
+        "en": "Peranakan Baba Culture"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉華人與在地泰國人通婚產生的後裔稱為峇峇娘惹（Baba Nyonya）。他們每年在普吉老城舉辦的集體傳統婚禮，新娘多穿著何種傳統服飾？",
+        "q_en": "Descendants of Chinese immigrants and local Thais are known as Baba Nyonya. What traditional attire do brides traditionally wear during their collective wedding in Phuket?",
+        "options": [
+          {
+            "zh": "泰式筒裙（Sinh）",
+            "en": "Thai Sinh"
+          },
+          {
+            "zh": "芭雅服（Kebaya）",
+            "en": "Kebaya"
+          },
+          {
+            "zh": "韓服（Hanbok）",
+            "en": "Hanbok"
+          },
+          {
+            "zh": "奧黛（Ao Dai）",
+            "en": "Ao Dai"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這是一種融合了東南亞馬來風格與中國精緻繡花的手工剪裁蕾絲上衣搭配紗籠裙。",
+        "hint_en": "This tailored lace top with intricate embroidery paired with a sarong combines Southeast Asian and Chinese aesthetics."
+      },
+      "culture_card": {
+        "zh": "普吉島的峇峇文化（Peranakan/Baba）融合了福建華人與泰國南方的生活習慣。每年舉辦的「峇峇團體婚禮」中，新娘會穿上蕾絲花邊的芭雅服（Kebaya），佩戴精美的金飾與頭飾，展現獨特的跨文化美學。",
+        "en": "Phuket's Baba Peranakan culture fuses Hokkien and Southern Thai traditions. During the annual Baba Mass Wedding in Phuket Old Town, brides wear exquisite lace Kebaya dresses and elaborate gold jewelry, showcasing this rich cross-cultural heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "拉威海灘莫肯人",
+        "en": "Rawai Sea Gypsies (Moken)"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "居住在普吉島拉威（Rawai）區的莫肯人（Moken）被稱為海上吉普賽人。他們傳統上不仰賴現代曆法，而是根據什麼自然現象來判斷遷徙與捕魚時機？",
+        "q_en": "The Moken people residing in Rawai, Phuket, are known as Sea Gypsies. Traditionally, instead of modern calendars, they rely on what natural phenomenon to guide migration and fishing?",
+        "options": [
+          {
+            "zh": "火山噴發週期",
+            "en": "Volcanic eruption cycles"
+          },
+          {
+            "zh": "潮汐與月相",
+            "en": "Tides and moon phases"
+          },
+          {
+            "zh": "沙漠季風",
+            "en": "Desert monsoons"
+          },
+          {
+            "zh": "降雪預報",
+            "en": "Snowfall forecasts"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "他們的生命與海洋密不可分，觀察水流漲退與夜空星球的變化是其生存智慧。",
+        "hint_en": "Their lives are deeply tied to the ocean, relying on water levels and celestial observations."
+      },
+      "culture_card": {
+        "zh": "莫肯人（Moken）是安達曼海上的半遊牧民族，具備卓越的水下視力與潛水能力。他們沒有書面文字，透過口傳歌謠傳承海洋知識，並依據潮汐與月亮盈虧決定生活步調與祭祀儀式。",
+        "en": "The Moken are semi-nomadic sea dwellers in the Andaman Sea with exceptional diving abilities. Lacking a written language, they transmit maritime knowledge via oral folklore, steering their lives strictly by ocean tides and lunar phases."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉傳統福建麵",
+        "en": "Phuket Hokkien Noodles"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島獨特的飲食文化受福建移民極深影響。當地招牌普吉福建麵（Mee Hokkien）盛碗後，傳統上常會搭配哪種特徵的蛋類一同食用？",
+        "q_en": "Influenced by Hokkien immigrants, Phuket's local cuisine features signature Phuket Hokkien Noodles. What key egg style is traditionally added on top of the yellow noodles?",
+        "options": [
+          {
+            "zh": "水煮半熟蛋（Onsen/Soft-boiled egg）",
+            "en": "Soft-boiled / Poached egg"
+          },
+          {
+            "zh": "皮蛋",
+            "en": "Century egg"
+          },
+          {
+            "zh": "鹹鴨蛋黃",
+            "en": "Salted egg yolk"
+          },
+          {
+            "zh": "鐵蛋",
+            "en": "Iron egg"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "劃破蛋黃後，濃郁濃稠的黃金蛋汁會與大火炒香的濃醬黃麵混合在一起。",
+        "hint_en": "Breaking the runny yolk coats the thick yellow noodles stirred in savory dark gravy."
+      },
+      "culture_card": {
+        "zh": "普吉福建麵（Mee Hokkien）使用較粗的黃油麵，加入海鮮、豬肉與青菜用大火黑醬汁熱炒，最後打入一顆半熟水煮蛋。食用時將蛋液拌入熱麵中，更增添香濃滑順的口感，是普吉島最出名的華人傳統小吃。",
+        "en": "Phuket Hokkien Noodles feature thick yellow egg noodles stir-fried with seafood, pork, and dark soy sauce, topped with a soft-boiled egg. Mixing the runny yolk into the hot noodles creates a rich, creamy texture unique to Phuket's culinary tradition."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "甲塗採礦博物館",
+        "en": "Kathu Mining Museum"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島在 20 世紀初曾是東南亞重要的錫礦出口地。當時採礦業引進哪種工藝技術，進一步塑造了普吉島的地形景觀與水道結構？",
+        "q_en": "In the early 20th century, Phuket was a major Asian tin exporter. Which mining technique was extensively used, significantly shaping Phuket's landscape and waterways?",
+        "options": [
+          {
+            "zh": "深海鑽探",
+            "en": "Deep-sea drilling"
+          },
+          {
+            "zh": "水力沖採與抽砂採礦",
+            "en": "Hydraulic mining & dredging"
+          },
+          {
+            "zh": "梯田式農墾",
+            "en": "Terraced farming"
+          },
+          {
+            "zh": "地下鹽礦開採",
+            "en": "Underground salt mining"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "利用強大水柱沖刷山泥，再以幫浦與採砂船分離金屬礦石。",
+        "hint_en": "Using powerful water jets to wash away soil and dredges to separate tin minerals from gravel."
+      },
+      "culture_card": {
+        "zh": "20世紀初，普吉島引進水力採礦（Hydraulic Mining）與採砂船（Tin Dredge），大幅開採錫礦。這不僅改寫了普吉島的經濟史，採礦留下的許多巨大礦坑在今日都被改造為知名度假村中的景觀湖泊（如 Laguna 區）。",
+        "en": "In the early 1900s, hydraulic mining and tin dredges revolutionized Phuket's tin production. This industrial era shaped the island's geography; many former mining pits have been transformed into luxury resort lagoons today (such as Laguna Phuket)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "九皇齋節禁忌",
+        "en": "Vegetarian Festival Etiquette"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在參與普吉島九皇齋節期間，信徒除了全程吃素外，依照當地傳統習俗，參加慶典與進入神廟時應穿著何種顏色的衣服以示潔淨？",
+        "q_en": "During the Phuket Vegetarian Festival, besides adhering to a strict vegan diet, what color clothing are devotees traditionally expected to wear when visiting shrines?",
+        "options": [
+          {
+            "zh": "純白色",
+            "en": "Pure White"
+          },
+          {
+            "zh": "鮮紅色",
+            "en": "Bright Red"
+          },
+          {
+            "zh": "黑色",
+            "en": "Black"
+          },
+          {
+            "zh": "黃金色",
+            "en": "Golden Yellow"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種顏色代表身心靈的純潔無瑕，街上數以萬計的民眾會在節慶期間統一穿著。",
+        "hint_en": "This color symbolizes purity of mind and body; thousands of attendees dress in it throughout the event."
+      },
+      "culture_card": {
+        "zh": "九皇齋節（Vegetarian Festival）期間，參與者須守「十戒」，包括禁食肉類酒精、維持身心潔淨。穿著「純白衣褲」象徵心靈清淨與對神的敬意。此外，懷孕婦女或服喪者依俗需避免參加起乩儀式以防衝煞。",
+        "en": "Devotees during the Vegetarian Festival observe ten religious rules, including total abstinence from meat and alcohol. Wearing all-white clothing signifies inner purity and respect for the deities. Pregnant women and those in mourning traditionally abstain from attending."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉大佛",
+        "en": "Big Buddha Phuket"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "坐落於普吉島山頂的普吉大佛（Phra Phutta Ming Mongkol Akenakiri）外表覆蓋著何種天然材質，在陽光下會閃耀璀璨白光？",
+        "q_en": "Sitting atop Nakkerd Hill, the Big Buddha of Phuket is covered with which natural material that sparkles white under the sunlight?",
+        "options": [
+          {
+            "zh": "白色緬甸大理石",
+            "en": "White Burmese marble"
+          },
+          {
+            "zh": "白色象牙瓷磚",
+            "en": "White ivory tiles"
+          },
+          {
+            "zh": "天然漢白玉石膏",
+            "en": "Natural alabaster plaster"
+          },
+          {
+            "zh": "白銀箔片",
+            "en": "Silver leaf"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種來自鄰國的名貴白色石材被切割成千上萬塊小磚，貼滿這尊高達45公尺的坐佛。",
+        "hint_en": "This precious stone imported from neighboring Myanmar was cut into small tiles to cover the 45-meter statue."
+      },
+      "culture_card": {
+        "zh": "高45公尺的普吉大佛建於納克爾德山（Nakkerd Hill）山頂，正式名稱意為「山頂上吉祥幸福的佛陀」。佛身全數由緬甸白大理石板拼貼而成，象徵和平與希望，已成為普吉島現代最重要的佛教信仰地標之一。",
+        "en": "The 45-meter-tall Big Buddha on Nakkerd Hill is officially named Phra Phutta Ming Mongkol Akenakiri. Layered with shimmering white Burmese marble tiles, it represents peace and hope, standing as one of Phuket's most key modern spiritual landmarks."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉老城",
+        "en": "Old Phuket Town"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉老城的街道散發著濃厚的懷舊風情，其特色「中葡式建築」（Sino-Portuguese）融合了歐式拱廊與閩南雕花。請問此地區在19世紀因何種礦業繁榮，進而吸引大量華裔移民定居？",
+        "q_en": "Old Phuket Town features Sino-Portuguese architecture combining European arcades and Hokkien carvings. Which 19th-century mining industry brought wealth and Chinese immigrants to the region?",
+        "options": [
+          {
+            "zh": "錫礦開採",
+            "en": "Tin mining"
+          },
+          {
+            "zh": "黃金採掘",
+            "en": "Gold mining"
+          },
+          {
+            "zh": "石油探勘",
+            "en": "Oil exploration"
+          },
+          {
+            "zh": "銅礦冶煉",
+            "en": "Copper smelting"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種金屬在當時用於製作罐頭與合金，使普吉島成為國際貿易樞紐。",
+        "hint_en": "This metal was widely used for canning and alloys, turning Phuket into a major trading hub."
+      },
+      "culture_card": {
+        "zh": "19世紀普吉島錫礦大開發，吸引數萬名福建華工前來。發財致富的礦主結合了歐洲 Colonial 建築風格與華人建築元素，打造出獨特的「中葡式」店屋（Shophouse）。",
+        "en": "The 19th-century tin mining boom attracted thousands of Hokkien Chinese immigrants. Wealthy mine owners built unique Sino-Portuguese shophouses blending European colonial style with Chinese motifs."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "網寮斗母宮",
+        "en": "Bang Neow Shrine"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島每年陰曆九月舉行的「素食節」（Vegetarian Festival）名揚國際，期間乩童會進行起乩與穿刺儀式。請問這個為期九天的盛大慶典，主要是在敬拜哪位或哪組神明？",
+        "q_en": "Phuket's annual Vegetarian Festival is famous for its extreme medium rituals and street processions. Which deities are primarily honored during this nine-day festival in the ninth lunar month?",
+        "options": [
+          {
+            "zh": "九皇大帝",
+            "en": "Nine Emperor Gods"
+          },
+          {
+            "zh": "四面佛",
+            "en": "Four-Faced Buddha"
+          },
+          {
+            "zh": "象神",
+            "en": "Ganesha"
+          },
+          {
+            "zh": "玉皇大帝",
+            "en": "Jade Emperor"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "民間信仰中代表北斗七星與左輔右弼九位神明。",
+        "hint_en": "These deities represent the Big Dipper constellation in Chinese Taoist folklore."
+      },
+      "culture_card": {
+        "zh": "普吉島素食節（九皇勝會）源於1825年前來表演的中國粵劇團。當時劇團人員患上瘧疾，靠著戒肉吃素與祈求九皇大帝而神奇康復，此後便演變成全島最重要的宗教盛事。",
+        "en": "The Phuket Vegetarian Festival originated in 1825 when a visiting Chinese opera troupe fell ill with malaria. They recovered after adopting a strict vegetarian diet and praying to the Nine Emperor Gods."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉女英雄紀念碑",
+        "en": "Two Heroines Monument"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "聳立於普吉島交通要道的「兩女英雄紀念碑」，雕刻著詹夫人（Thao Thep Krasattri）與龍夫人。請問這兩位巾帼英雄在1785年因何項歷史事蹟而被世人永恆銘記？",
+        "q_en": "The Two Heroines Monument depicts Lady Chan and Lady Mook. For which historic achievement in 1785 are these two brave sisters-in-law permanently honored in Phuket?",
+        "options": [
+          {
+            "zh": "率領居民擊退緬甸軍隊入侵",
+            "en": "Leading locals to repel a Burmese invasion"
+          },
+          {
+            "zh": "開闢普吉島第一條商業航線",
+            "en": "Opening Phuket's first commercial sea route"
+          },
+          {
+            "zh": "發起錫礦工人權益抗爭運動",
+            "en": "Organizing tin miners' labor protests"
+          },
+          {
+            "zh": "成功抵抗西方列強的殖民占領",
+            "en": "Resisting Western colonial forces"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "她們讓島上女性偽裝成男兵，成功施展空城計嚇退敵軍。",
+        "hint_en": "They ordered local women to disguise themselves as male soldiers to trick the besieging army."
+      },
+      "culture_card": {
+        "zh": "1785年緬甸大軍包圍普吉島（當時稱塔朗）。剛喪夫的詹夫人與妹妹龍夫人召集全島女性女扮男裝巡邏城牆，製造兵力充足假象，最終成功防守一個月並擊退緬甸軍。",
+        "en": "In 1785, during a Burmese invasion, Lady Chan and her sister Lady Mook rallied islanders and had local women disguise themselves as soldiers on the walls, successfully bluffing and driving off the invaders."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "查龍寺",
+        "en": "Wat Chalong"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "查龍寺（Wat Chalong）是普吉島規模最大且最受尊崇的泰式寺廟。寺內供奉的龍婆瞻（Luang Pho Chaem）大師，曾在1876年何種事件中以草藥與聖物救治眾人而名聲大噪？",
+        "q_en": "Wat Chalong is Phuket's most revered temple. For what 1876 event did the revered monk Luang Pho Chaem gain fame by healing injured locals with herbal medicine and sacred amulets?",
+        "options": [
+          {
+            "zh": "華工錫礦叛亂事件",
+            "en": "Chinese tin miners' rebellion"
+          },
+          {
+            "zh": "全島霍亂大流行",
+            "en": "Island-wide cholera epidemic"
+          },
+          {
+            "zh": "抗擊英軍登陸衝突",
+            "en": "Conflict against British landing"
+          },
+          {
+            "zh": "大地震與海嘯救災",
+            "en": "Earthquake and tsunami relief"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該事件與當時華人秘密幫會（安親會）動亂有關。",
+        "hint_en": "The event involved an uprising by secret Chinese miner societies (Ang Yi)."
+      },
+      "culture_card": {
+        "zh": "1876年普吉島爆發華工錫礦暴動（安親會起事），龍婆瞻高僧發放帶有辟邪符咒的布條給村民防身，並以草藥救治傷員，帶領村民抵禦暴動，獲得泰皇拉瑪五世頒賜聖號。",
+        "en": "During the 1876 Chinese tin miners' secret society uprising, Luang Pho Chaem gave magical cloths and herbal medicine to help villagers defend themselves, earning national acclaim and royal honors from King Rama V."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉大佛",
+        "en": "Phuket Big Buddha"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉大佛（Big Buddha）高達45公尺，屹立於阿平山頂，可俯瞰全島海景。這尊巍峨巨大且在陽光下閃耀潔白光芒的坐佛，其外表主要是覆蓋了何種天然材質？",
+        "q_en": "Perched on Nakkerd Hill, the 45-meter-tall Phuket Big Buddha overlooks the island. What natural material covers its glowing white exterior surface?",
+        "options": [
+          {
+            "zh": "緬甸白玉大理石",
+            "en": "Burmese white jade marble"
+          },
+          {
+            "zh": "希臘漢白玉石膏",
+            "en": "Greek white alabaster plaster"
+          },
+          {
+            "zh": "泰國本土白石灰",
+            "en": "Local Thai white limestone"
+          },
+          {
+            "zh": "白色陶瓷馬賽克",
+            "en": "White ceramic mosaic tiles"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種來自鄰國的天然石材切成數千片小方塊貼覆在佛像表面。",
+        "hint_en": "Thousands of small slabs of this natural stone imported from a neighboring country cover the statue."
+      },
+      "culture_card": {
+        "zh": "普吉大佛正式名稱為「Phra Ming Mongkol Enakiri」，完全由民眾捐款興建。佛像外表鋪滿來自緬甸的潔白大理石（White Jade Marble），在陽光下熠熠生輝，象徵純潔與希望。",
+        "en": "Officially named Phra Ming Mongkol Enakiri, the giant seated Buddha was built purely on public donations. Its surface is layered with shimmering white jade marble slabs imported from Myanmar."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉峇峇娘惹博物館",
+        "en": "Phuket Baba Museum"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島的傳統美食受華裔移民文化影響深遠，其中一道代表性名菜「Moo Hong」（普吉爌肉）源自福建菜系。請問這道傳統美味的主要烹調特色與食材是什麼？",
+        "q_en": "Phuket cuisine is heavily influenced by Chinese immigrants. What is the signature feature of 'Moo Hong', a traditional local dish of Hokkien origin?",
+        "options": [
+          {
+            "zh": "大蒜與黑胡椒燉煮五花肉",
+            "en": "Pork belly braised with garlic and black pepper"
+          },
+          {
+            "zh": "酸辣檸檬汁蒸泰國紅條魚",
+            "en": "Steamed snapper with sour chili lemon sauce"
+          },
+          {
+            "zh": "椰奶咖哩燉煮香草去骨雞",
+            "en": "Chicken stewed in coconut curry and herbs"
+          },
+          {
+            "zh": "甜辣醬拌炒海鮮與河粉",
+            "en": "Seafood stir-fried with sweet chili and noodles"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一道慢火燉煮、帶有濃郁醬油與大蒜香氣的豬肉料理。",
+        "hint_en": "It is a slow-cooked pork belly dish infused with rich soy sauce and dark pepper aromatics."
+      },
+      "culture_card": {
+        "zh": "「峇峇娘惹」（Baba-Nyonya）是華人與本地泰人通婚的後裔。普吉爌肉（Moo Hong）與泰國常見的滷肉不同，它不加五香粉，而是使用大量大蒜、黑胡椒、芫荽根與黑醬油將五花肉燉至入口即化。",
+        "en": "Moo Hong is a signature Phuket Baba-Peranakan dish. Unlike standard Thai stewed pork, it omits five-spice powder and instead slow-braises pork belly with garlic, black pepper, cilantro root, and dark soy sauce."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "拉威海民村",
+        "en": "Rawai Sea Gypsy Village"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島南端的拉威海灘居住著被稱為「莫肯人」（Moken）的海洋游牧民族。請問他們在泰文中通常被統稱為「Chao Le」，這個詞彙的字面原意是什麼？",
+        "q_en": "The Moken indigenous seafaring nomads reside near Rawai Beach in Phuket. In Thai, they are commonly called 'Chao Le'. What does this term literally mean?",
+        "options": [
+          {
+            "zh": "海洋之民",
+            "en": "People of the Sea"
+          },
+          {
+            "zh": "森林之子",
+            "en": "Children of the Forest"
+          },
+          {
+            "zh": "島嶼守護者",
+            "en": "Guardians of the Island"
+          },
+          {
+            "zh": "風之旅人",
+            "en": "Wanderers of the Wind"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "泰文「Chao」指人，「Le」指大海。",
+        "hint_en": "In the Thai language, 'Chao' means people and 'Le' means sea."
+      },
+      "culture_card": {
+        "zh": "「Chao Le」（海上吉普賽人 / 海洋之民）包含莫肯族（Moken）等原住民。他們擁有獨特的語言、宗教與超凡的水下視力，長年以船為家，近幾十年才逐漸在拉威等地定居落腳。",
+        "en": "Chao Le (Sea Gypsies/People of the Sea) includes tribes like the Moken. Historically living aboard boats with extraordinary free-diving capabilities, many have settled in permanent villages like Rawai."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "塔朗歷史博物館",
+        "en": "Thalang National Museum"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島（Phuket）之名源自馬來語「Bukit」，意為「山丘」。請問在19世紀以前，這座島嶼在泰國歷史上更為著名的古老名稱為何？",
+        "q_en": "The name 'Phuket' derives from the Malay word 'Bukit', meaning hill. What was the island's primary historic name prior to the 19th century?",
+        "options": [
+          {
+            "zh": "塔朗",
+            "en": "Thalang"
+          },
+          {
+            "zh": "阿育陀耶",
+            "en": "Ayutthaya"
+          },
+          {
+            "zh": "蘭納",
+            "en": "Lanna"
+          },
+          {
+            "zh": "素可泰",
+            "en": "Sukhothai"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個古名至今仍是普吉島北部一個行政區（District）的名稱。",
+        "hint_en": "This ancient name is still used today for a northern district on the island."
+      },
+      "culture_card": {
+        "zh": "普吉島古代被稱為「Thalang」（塔朗），源自馬來語的「Tanjung Salang」（沙浪角）。早期這座島嶼以塔朗城為政治中心，直到錫礦開採重心南移，才逐漸以「Phuket」之名廣為人知。",
+        "en": "Phuket was historically known as 'Thalang', derived from the Malay 'Tanjung Salang'. Thalang was the administrative center until tin mining shifted economic focus southward, popularizing the name Phuket."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金佛寺",
+        "en": "Wat Phra Thong"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島古老的金佛寺（Wat Phra Thong）內供奉著一尊充滿神秘傳說的神聖佛像。請問這尊佛像在視覺外觀上有何最為顯著且特殊的歷史特徵？",
+        "q_en": "Wat Phra Thong houses a legendary sacred Buddha statue. What visually unique feature sets this ancient statue apart from others in Thailand?",
+        "options": [
+          {
+            "zh": "佛像僅上半身露出地面",
+            "en": "Only the upper half emerges from the ground"
+          },
+          {
+            "zh": "佛像全身由純綠翡翠雕成",
+            "en": "Carved entirely from pure green jade"
+          },
+          {
+            "zh": "佛像呈現罕見的臥姿造型",
+            "en": "Sculpted in a rare reclining posture"
+          },
+          {
+            "zh": "佛像頭頂鑲嵌巨大紅寶石",
+            "en": "Embedded with a giant ruby on top"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳說嘗試將整尊佛像挖出地面的企圖都會招致厄運。",
+        "hint_en": "Legend says that anyone who attempts to excavate the entire statue suffers a curse."
+      },
+      "culture_card": {
+        "zh": "金佛寺的「半埋金佛」（Luang Pho Phra Thong）是普吉島最神秘的佛像。相傳曾有牧童與侵略者嘗試挖掘下半身卻遭遇蜂群攻擊或暴斃，後人便順應神意，僅就露出的上半身建寺供奉。",
+        "en": "Wat Phra Thong features a half-buried golden Buddha bust. Local legend tells of mystical misfortunes striking anyone who tried to dig it up, leading monks to build the temple around the exposed top half."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "phu_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普吉九皇大帝廟宇",
+        "en": "Phuket Vegetarian Shrines"
+      },
+      "area": {
+        "zh": "普吉島",
+        "en": "Phuket"
+      },
+      "scene_img": "assets/phuket/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普吉島素食節期間，參與儀式的信徒與乩童必須嚴格恪守傳統戒律。請問下列何者屬於該節慶期間被視為會破壞神聖潔淨的重大在地禁忌？",
+        "q_en": "During the Phuket Vegetarian Festival, participants must follow strict purity rituals. Which of the following is considered a major taboo during the event?",
+        "options": [
+          {
+            "zh": "身孕或服喪期間參加儀式",
+            "en": "Attending ceremonies while pregnant or in mourning"
+          },
+          {
+            "zh": "在廟宇範圍內穿著白色服飾",
+            "en": "Wearing white clothing inside the shrine grounds"
+          },
+          {
+            "zh": "於慶典期間使用香燭供奉神明",
+            "en": "Offering incense sticks to deities during festival"
+          },
+          {
+            "zh": "隨身攜帶金屬製的日常用品",
+            "en": "Carrying metal objects for daily personal use"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在傳統觀念中，孕婦與服喪者的氣場被視為不宜參與淨化儀式。",
+        "hint_en": "Traditional beliefs consider pregnancy and grief states spiritually sensitive and incompatible with purifying rituals."
+      },
+      "culture_card": {
+        "zh": "普吉素食節強調「身心靈潔淨」（Jia Chai）。10大戒律中明確規定：孕婦與處於服喪期的民眾不得參加儀式或進入廟宇，以維持祭典場域的精神純潔；信徒則必須全程穿著白衣以示虔誠。",
+        "en": "The Phuket Vegetarian Festival demands strict purity (Jia Chai). Key taboos prohibit pregnant women or mourning individuals from attending shrine rituals, while devotees must wear white clothing to ensure spiritual cleanliness."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

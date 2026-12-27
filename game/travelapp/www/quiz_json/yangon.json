@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "yan_hc017",
+    "yan_hc048",
+    "yan_hc042",
+    "yan_hc023",
+    "yan_hc020",
+    "yan_hc015",
+    "yan_hc050",
+    "yan_hc014",
+    "yan_hc007",
+    "yan_hc030",
+    "yan_hc046",
+    "yan_hc032",
+    "yan_hc038",
+    "yan_hc003",
+    "yan_hc043",
     "yan_414",
     "yan_008",
     "yan_221",
@@ -96,22 +111,7 @@
     "yan_381",
     "yan_261",
     "yan_087",
-    "yan_235",
-    "yan_025",
-    "yan_073",
-    "yan_346",
-    "yan_118",
-    "yan_332",
-    "yan_060",
-    "yan_351",
-    "yan_001",
-    "yan_002",
-    "yan_003",
-    "yan_004",
-    "yan_005",
-    "yan_007",
-    "yan_009",
-    "yan_011"
+    "yan_235"
   ],
   "spots": [
     {
@@ -30843,6 +30843,3056 @@
         "tip_zh": "輕巧小點補給｜不用佔用正餐時間，適合當嘴饞或解暑點心（亮點：現流海味）",
         "tip_en": "Solid meal stop · Adjust dish count, richness, and spice level to your group (Focus: fresh seafood)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "yan_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光大金塔",
+        "en": "Shwedagon Pagoda"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光大金塔是緬甸最神聖的佛教聖地之一。根據在地傳說，這座偉大的金色寶塔內部供奉了哪位聖人的八根頭髮舍利？",
+        "q_en": "Shwedagon Pagoda is one of Myanmar's most sacred Buddhist sites. According to local legend, which holy figure's eight hair relics are enshrined inside this golden pagoda?",
+        "options": [
+          {
+            "zh": "釋迦牟尼佛",
+            "en": "Gautama Buddha"
+          },
+          {
+            "zh": "阿育王",
+            "en": "King Ashoka"
+          },
+          {
+            "zh": "達摩祖師",
+            "en": "Bodhidharma"
+          },
+          {
+            "zh": "目犍連尊者",
+            "en": "Maudgalyayana"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳說由兩位商人兄弟把佛陀贈予的髮舍利帶回緬甸並建塔供奉。",
+        "hint_en": "Legend states that two merchant brothers brought hair given directly by the Buddha back to Myanmar."
+      },
+      "culture_card": {
+        "zh": "仰光大金塔塔高約99公尺，塔頂鑲嵌了數千顆鑽石與寶石。相傳由塔波和布利兩兄弟將釋迦牟尼佛的八根頭髮帶回仰光建塔供奉，至今已有兩千多年歷史。",
+        "en": "Shwedagon Pagoda stands nearly 99 meters tall, crowned with thousands of diamonds and rubies. Legend attributes its origin to two brothers, Tapussa and Bhallika, who brought eight hairs of Gautama Buddha to Yangon."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光市區",
+        "en": "Downtown Yangon"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "走在仰光街頭，常看到當地居民在臉頰塗抹黃白色的天然膏體「特納卡」（Thanaka）。這種傳統防曬美膚膏是由什麼材料磨製而成？",
+        "q_en": "Walking through Yangon, you often see locals wearing a yellowish-white paste called Thanaka on their cheeks. What natural material is ground to make this traditional skincare paste?",
+        "options": [
+          {
+            "zh": "黃香楝樹皮",
+            "en": "Thanaka tree bark"
+          },
+          {
+            "zh": "椰子油與薑黃",
+            "en": "Coconut oil and turmeric"
+          },
+          {
+            "zh": "火山泥與珍珠粉",
+            "en": "Volcanic mud and pearl powder"
+          },
+          {
+            "zh": "米粉與檀香粉",
+            "en": "Rice flour and sandalwood"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是將特定樹木的樹皮放在圓形石板上加水研磨產生的自然藥膏。",
+        "hint_en": "It is produced by grinding the bark of specific trees with water on a circular stone slab."
+      },
+      "culture_card": {
+        "zh": "「特納卡」（Thanaka）是緬甸傳統天然美容與防曬法寶，由黃香楝樹皮磨粉加水調成。當地人不論男女老幼都喜歡塗抹在臉上，具有清涼消暑、防曬與收斂毛孔的功效。",
+        "en": "Thanaka is a traditional Myanmar cosmetic paste made by grinding the bark of Thanaka trees with water. Worn by men, women, and children, it cools the skin, shields against the sun, and acts as a natural astringent."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘇雷塔",
+        "en": "Sule Pagoda"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於仰光市中心的蘇雷塔擁有逾兩千年歷史。在19世紀英國殖民時期，這座八角形佛塔被賦予了什麼特殊的都市規劃角色？",
+        "q_en": "Located in central Yangon, Sule Pagoda has over 2,000 years of history. What special urban planning role was assigned to this octagonal pagoda during British colonial rule?",
+        "options": [
+          {
+            "zh": "作為仰光棋盤式街道網格的中心基準點",
+            "en": "The central benchmark for Yangon's grid street plan"
+          },
+          {
+            "zh": "作為總督府前方唯一的護城河要塞堡壘",
+            "en": "The sole moat fortress guarding the Governor's Palace"
+          },
+          {
+            "zh": "作為英國皇家郵政總局的頂樓鐘樓基座",
+            "en": "The base of the General Post Office clock tower"
+          },
+          {
+            "zh": "作為全城最高地標兼防空監視預警塔",
+            "en": "The city's primary air-defense observation center"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "英國工程師在中世紀圓環周圍規劃了放射狀與棋盤狀的殖民地街道。",
+        "hint_en": "British engineers redesigned Yangon's downtown streets into a grid with this pagoda at the exact hub."
+      },
+      "culture_card": {
+        "zh": "蘇雷塔（Sule Pagoda）不僅是神聖的八角形佛塔，也是仰光現代城市發展的核心。1850年代英殖民政府進行市區重劃時，以蘇雷塔為中心打造了仰光市區著名的棋盤狀街道格局。",
+        "en": "Sule Pagoda is not only a sacred octagonal stupa but also the geometric center of modern Yangon. In the 1850s, British urban planners designed downtown's grid layout radiating around this historic pagoda."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光傳統茶館",
+        "en": "Traditional Yangon Tea Shops"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "魚湯米粉（Mohinga）被譽為緬甸國菜，更是仰光人最經典的早餐選擇。這道料理濃郁鮮美的湯頭主要以哪種水產熬製而成？",
+        "q_en": "Mohinga is widely considered Myanmar's national dish and a staple breakfast in Yangon. What main aquatic ingredients are used to brew its signature savory broth?",
+        "options": [
+          {
+            "zh": "淡水鯰魚與香茅薑黃",
+            "en": "Freshwater catfish, lemongrass, and turmeric"
+          },
+          {
+            "zh": "深海鮭魚與大蒜辣椒",
+            "en": "Deep-sea salmon, garlic, and chili"
+          },
+          {
+            "zh": "醃漬黃魚與椰奶咖哩",
+            "en": "Salted yellow croaker and coconut curry"
+          },
+          {
+            "zh": "鮮甜鱈魚與胡椒高湯",
+            "en": "Fresh cod and black pepper stock"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種常見的淡水無鱗魚，搭合香茅、芭蕉樹心與香料燉煮成鮮濃魚湯。",
+        "hint_en": "It uses common scaleless freshwater fish simmered with lemongrass, banana stem, and local spices."
+      },
+      "culture_card": {
+        "zh": "魚湯米粉（Mohinga）是緬甸最經典的民俗美食，將淡水鯰魚與香茅、薑黃、炒米粉及芭蕉樹心一同熬煮成濃湯，淋上米粉並撒上炸豆餅與水煮蛋，是仰光茶館文化的靈魂所在。",
+        "en": "Mohinga is Myanmar's representative dish, featuring rice noodles in a hearty catfish broth flavored with lemongrass, turmeric, and banana stem. It is an essential component of Yangon's vibrant tea shop culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "喬達基臥佛寺",
+        "en": "Chaukhtatgyi Buddha Temple"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光喬達基臥佛寺內供奉著巨型臥佛，其腳底刻有108個繁複的格子圖案。這些圖案在緬甸佛教文化中代表著什麼意涵？",
+        "q_en": "Chaukhtatgyi Temple houses a massive reclining Buddha with 108 intricate grid patterns carved on its soles. What do these symbols represent in Myanmar's Buddhist culture?",
+        "options": [
+          {
+            "zh": "三界中的108種形象與佛陀超脫的境界",
+            "en": "108 attributes representing the Three Realms transcended by Buddha"
+          },
+          {
+            "zh": "古緬甸王朝歷代國王的功績與紀念銘文",
+            "en": "Historical achievements of ancient Myanmar kings"
+          },
+          {
+            "zh": "仰光古城與週邊108個歷史村落分布圖",
+            "en": "A geographical map of 108 historic villages around Yangon"
+          },
+          {
+            "zh": "佛陀前世經歷過的108次本生轉世故事",
+            "en": "The 108 Jataka tales of the Buddha's previous reincarnations"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "包含欲界、色界與無色界的萬物圖象，象徵佛陀已遠離塵世輪迴。",
+        "hint_en": "The symbols represent the world's entities across the three realms from which Buddha is liberated."
+      },
+      "culture_card": {
+        "zh": "喬達基臥佛長達65公尺，其腳底紅底金字的108個圖樣分成三界（欲界、色界、無色界），象徵佛陀已超越世間萬物與生死輪迴，是緬甸佛教藝術的極致展現。",
+        "en": "The 65-meter reclining Buddha at Chaukhtatgyi features 108 symbols on its soles representing the Three Realms of existence. This artwork symbolizes the Buddha's transcendence over all worldly rebirths."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "史特蘭酒店",
+        "en": "The Strand Hotel"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "坐落於仰光河畔的史特蘭酒店（The Strand）是東南亞最具代表性的殖民風奢華酒店之一。這座歷史建築最初是由哪組著名企業家兄弟興建的？",
+        "q_en": "Located along the Yangon River, The Strand is one of Southeast Asia's most famous colonial-era luxury hotels. Which famous hotelier brothers originally founded it in 1901?",
+        "options": [
+          {
+            "zh": "薩基斯兄弟（Sarkies Brothers）",
+            "en": "Sarkies Brothers"
+          },
+          {
+            "zh": "萊佛士兄弟（Raffles Brothers）",
+            "en": "Raffles Brothers"
+          },
+          {
+            "zh": "庫克兄弟（Cook Brothers）",
+            "en": "Cook Brothers"
+          },
+          {
+            "zh": "吉普林兄弟（Kipling Brothers）",
+            "en": "Kipling Brothers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這幾位亞美尼亞籍兄弟檔還創辦了新加坡萊佛士酒店與檳城E&O酒店。",
+        "hint_en": "These Armenian brothers also founded Raffles Hotel in Singapore and E&O Hotel in Penang."
+      },
+      "culture_card": {
+        "zh": "仰光史特蘭酒店於1901年開幕，由傳奇的亞美尼亞籍薩基斯兄弟（Sarkies Brothers）創立。建築充滿維多利亞殖民風情，曾接待過吉普林、毛姆等文壇巨擘，見證了仰光百年的滄桑史。",
+        "en": "Opened in 1901 by the Armenian Sarkies Brothers—who also built Singapore's Raffles Hotel—The Strand is a triumph of Victorian colonial design, hosting literary figures like Rudyard Kipling and Somerset Maugham."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "昂山市場",
+        "en": "Bogyoke Aung San Market"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在仰光日常生活中，男女老少皆習慣穿著名為「籠基」（Longyi）的傳統筒裙。請問男性與女性所穿著的籠基在在地名稱上有何區別？",
+        "q_en": "In daily Yangon life, people of all genders wear traditional tubular sarongs called Longyi. How are the male and female versions of Longyi distinguished in local language?",
+        "options": [
+          {
+            "zh": "男穿 Paso，女穿 Htamain",
+            "en": "Paso for men, Htamain for women"
+          },
+          {
+            "zh": "男穿 Htamain，女穿 Paso",
+            "en": "Htamain for men, Paso for women"
+          },
+          {
+            "zh": "男穿 Longyi，女穿 Sari",
+            "en": "Longyi for men, Sari for women"
+          },
+          {
+            "zh": "男穿 Sarong，女穿 Yukata",
+            "en": "Sarong for men, Yukata for women"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "男性的傳統打結方式在前方繫球，女性則折疊拉至腰側塞入。",
+        "hint_en": "Men tie the cloth in a central front knot, while women fold and tuck it around the side of the waist."
+      },
+      "culture_card": {
+        "zh": "「籠基」（Longyi）是緬甸下身筒裙的總稱。傳統上男性穿著的樣式稱為「帕蘇」（Paso），多為暗色條紋格子；女性穿著的稱為「塔曼」（Htamain），色彩繽紛且常帶有精美繡花。",
+        "en": "Longyi is the generic term for Myanmar's cylindrical skirts. Men wear a 'Paso', typically styled with check or stripe patterns tied in front, while women wear a 'Htamain', featuring colorful floral embroideries tucked at the waist."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "昂山市場",
+        "en": "Bogyoke Aung San Market"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光知名的歷史購物地標「昂山市場」建於1926年，擁有鵝卵石街道與殖民建築風貌。這座市場在緬甸獨立前原本是以哪位英國官員的名字命名的？",
+        "q_en": "Built in 1926 with cobblestone streets and colonial architecture, Bogyoke Aung San Market is a major shopping landmark. What British official was it named after prior to independence?",
+        "options": [
+          {
+            "zh": "史考特（Scott Market）",
+            "en": "Scott Market"
+          },
+          {
+            "zh": "史特蘭（Strand Market）",
+            "en": "Strand Market"
+          },
+          {
+            "zh": "克爾遜（Curzon Market）",
+            "en": "Curzon Market"
+          },
+          {
+            "zh": "華爾萊（Wellesley Market）",
+            "en": "Wellesley Market"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "以當時的仰光市政專員 Gavin Scott 的姓氏命名。",
+        "hint_en": "Named after Mr. Gavin Scott, the Municipal Commissioner of Rangoon at the time."
+      },
+      "culture_card": {
+        "zh": "昂山市場前身為「史考特市場」（Scott Market），建於英殖民時期的1926年。1948年緬甸獨立後，為了紀念獨立之父昂山將軍（Bogyoke Aung San）而改為現名，內部聚集數百間翡翠寶石與工藝品店。",
+        "en": "Originally opened in 1926 as Scott Market (after Municipal Commissioner Gavin Scott), the site was renamed after Myanmar's independence leader General Aung San in 1948. It remains famous for jade, gemstones, and handicrafts."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光佛教寺廟",
+        "en": "Yangon Buddhist Temples"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "前往仰光的各大佛塔與寺廟參觀時，必須嚴格遵守當地的宗教禁忌。請問進入寺廟園區範圍前，最基本且強制執行的穿著規定為何？",
+        "q_en": "When visiting pagodas and Buddhist temples in Yangon, visitors must strictly respect local sacred taboos. What is the most fundamental and strictly enforced entry requirement?",
+        "options": [
+          {
+            "zh": "必須完全赤腳並脫去鞋子與襪子",
+            "en": "Must go entirely barefoot, removing both shoes and socks"
+          },
+          {
+            "zh": "必須佩戴白色頭巾並戴上手套",
+            "en": "Must wear a white headscarf and gloves"
+          },
+          {
+            "zh": "必須換上寺廟發放的純黃色長袍",
+            "en": "Must wear pure yellow robes provided by the temple"
+          },
+          {
+            "zh": "必須穿著厚底皮革包鞋以示莊重",
+            "en": "Must wear thick leather closed shoes to show respect"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "連襪子、絲襪都不允許穿著，必須讓雙腳直接接觸地面。",
+        "hint_en": "Even socks and stockings are forbidden; your bare feet must touch the floor."
+      },
+      "culture_card": {
+        "zh": "在緬甸參觀任何佛寺或寶塔園區，都必須「赤腳」（Footwear taboo）。從踏入山門入口起，就必須將鞋子、襪子與絲襪全部脫下，以表達對佛陀最高度的虔誠與尊重。",
+        "en": "In Myanmar, visiting any Buddhist temple or pagoda compound mandates being completely barefoot. All footwear—including socks and stockings—must be removed at the gateway to show deep respect for the sacred grounds."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光市區",
+        "en": "Downtown Yangon"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年四月中旬，仰光全城都會熱烈慶祝傳統新年「湯恩節」（Thingyan，即潑水節）。在典故中，相互潑灑清水象徵著什麼特別的文化涵義？",
+        "q_en": "In mid-April, Yangon enthusiastically celebrates the traditional New Year 'Thingyan' (Water Festival). What central cultural meaning does splashing water hold in this festive tradition?",
+        "options": [
+          {
+            "zh": "洗滌過去一年的罪惡與厄運以迎接新開始",
+            "en": "Washing away the sins and ill fortune of the past year to welcome the New Year"
+          },
+          {
+            "zh": "向河神祈求雨水豐沛以利早稻秧苗播種",
+            "en": "Praying to river deities for abundant rain before spring rice planting"
+          },
+          {
+            "zh": "紀念古代國王遠征凱旋歸來的洗塵儀式",
+            "en": "Commemorating ancient royal military victories returning home"
+          },
+          {
+            "zh": "驅趕居住在樹林中帶來疾病與災禍的惡靈",
+            "en": "Expelling forest spirits believed to bring disease and disaster"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "以純淨的水清除身心的陳舊穢氣與不祥。",
+        "hint_en": "Using pure water to cleanse bodily and spiritual impurities accumulated over the year."
+      },
+      "culture_card": {
+        "zh": "「湯恩節」（Thingyan）是緬甸最隆重的傳統新年節慶。人們走上仰光街頭搭起水台互潑清水，象徵洗淨過去一年的罪過、煩惱與不幸，帶着純潔清爽的心靈迎接新的一年。",
+        "en": "Thingyan is Myanmar's Buddhist New Year festival. Joyous crowds build water stages across Yangon to splash water on one another, symbolizing the cleansing of sins and bad luck from the previous year to start anew."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光大金塔",
+        "en": "Shwedagon Pagoda"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光大金塔是緬甸最神聖的佛教聖地。根據當地傳說，大金塔內供奉了四位佛陀的遺物，其中包括釋迦牟尼佛的幾根聖髮？",
+        "q_en": "Shwedagon Pagoda is Myanmar's holiest Buddhist site. According to local legend, it enshrines relics of four Buddhas, including how many sacred hairs of Gautama Buddha?",
+        "options": [
+          {
+            "zh": "4根",
+            "en": "4 hairs"
+          },
+          {
+            "zh": "8根",
+            "en": "8 hairs"
+          },
+          {
+            "zh": "12根",
+            "en": "12 hairs"
+          },
+          {
+            "zh": "108根",
+            "en": "108 hairs"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "傳說由兩位前往印度經商的緬甸商人兄弟帶回，數量為雙數。",
+        "hint_en": "Legend says two Burmese merchant brothers brought them back from India; it is an even number."
+      },
+      "culture_card": {
+        "zh": "仰光大金塔供奉了拘留孫佛的杖、正等覺金寂佛的濾水器、迦葉佛的袍，以及釋迦牟尼佛的8根頭髮。塔頂鑲嵌了數千顆鑽石與寶石，頂端更有一顆76克拉的大鑽石。",
+        "en": "Shwedagon Pagoda houses the staff of Kakusandha, water filter of Konagamana, robe of Kassapa, and 8 hairs of Gautama Buddha. The crown is encrusted with thousands of diamonds, topped with a 76-carat diamond."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "特納卡文化區",
+        "en": "Thanaka Culture Zone"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "漫步仰光街頭，常會看到當地婦女與孩童臉上塗抹著黃白色的天然膏霜「特納卡」（Thanaka）。這種傳統保養品是用什麼原料磨製而成的？",
+        "q_en": "Walking in Yangon, you often see women and children wearing a yellowish-white paste called Thanaka on their faces. What raw material is ground to make it?",
+        "options": [
+          {
+            "zh": "石灰粉與薑黃",
+            "en": "Lime powder and turmeric"
+          },
+          {
+            "zh": "黃香楝樹的樹皮",
+            "en": "Bark of the Thanaka tree"
+          },
+          {
+            "zh": "米粉與椰子油",
+            "en": "Rice flour and coconut oil"
+          },
+          {
+            "zh": "珍珠粉與乾花",
+            "en": "Pearl powder and dried flowers"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "來自一種野生樹木的樹皮，經圓形石盤加水研磨而成。",
+        "hint_en": "It comes from the bark of a wild tree, ground with water on a circular stone slab."
+      },
+      "culture_card": {
+        "zh": "「特納卡」已有上千年歷史，由黃香楝樹樹皮加水磨成。緬甸人用它防曬、降溫、收斂毛孔與美白，常在雙頰畫出圓形或樹葉形狀，是極具特色的在地美麗標誌。",
+        "en": "Used for over a millennium, Thanaka is made by grinding tree bark with water. Locals use it for sun protection, cooling, and skin care, often painted in circular or leaf patterns on cheeks."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘇雷塔",
+        "en": "Sule Pagoda"
+      },
+      "area": {
+        "zh": "仰光市中心",
+        "en": "Downtown Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於仰光市中心的蘇雷塔（Sule Pagoda）不僅是宗教聖地，在19世紀英國殖民時期還被當作仰光都市規劃的什麼基準點？",
+        "q_en": "Sule Pagoda in downtown Yangon is not only a holy site, but during 19th-century British colonial rule, it was also used as what benchmark for urban planning?",
+        "options": [
+          {
+            "zh": "最北端邊界線",
+            "en": "Northern boundary line"
+          },
+          {
+            "zh": "棋盤式街道的中心零點",
+            "en": "Grid street system's point zero"
+          },
+          {
+            "zh": "防空禁建區的中心",
+            "en": "Center of anti-air no-build zone"
+          },
+          {
+            "zh": "國際碼頭貨運起點",
+            "en": "Starting point for port freight"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "殖民政府以這座佛塔為中心，重構了整個市區的方格狀道路。",
+        "hint_en": "The colonial administration redesigned the city's grid system centered around this pagoda."
+      },
+      "culture_card": {
+        "zh": "蘇雷塔建於2000多年前，高約44公尺。英殖民時期工程師將其設為仰光棋盤狀街道網的中心點（Point Zero），周圍環繞著市政府、最高法院等經典殖民建築。",
+        "en": "Built over 2,000 years ago, Sule Pagoda stands 44 meters tall. British engineers made it 'Point Zero' for downtown Yangon's grid, surrounding it with iconic colonial civic buildings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光路邊攤與傳統餐館",
+        "en": "Yangon Street Food Eateries"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "被譽為緬甸「國民美食」的魚湯麵（Mohinga）是仰光最受歡迎的早餐。這道料理傳統上主要是以哪種魚類熬製濃郁湯底？",
+        "q_en": "Considered Myanmar's national dish, Mohinga is Yangon's favorite breakfast. What fish is traditionally used to prepare its rich, flavorful broth?",
+        "options": [
+          {
+            "zh": "鯰魚（Catfish）",
+            "en": "Catfish"
+          },
+          {
+            "zh": "鮭魚（Salmon）",
+            "en": "Salmon"
+          },
+          {
+            "zh": "鮪魚（Tuna）",
+            "en": "Tuna"
+          },
+          {
+            "zh": "鱈魚（Cod）",
+            "en": "Cod"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "一種淡水無鱗魚類，湯頭中常加入香茅、生薑與芭蕉樹心。",
+        "hint_en": "A freshwater scaleless fish; the broth is flavored with lemongrass, ginger, and banana stem."
+      },
+      "culture_card": {
+        "zh": "Mohinga 是緬甸招牌米粉湯，用鯰魚湯底搭配香茅、薑、蒜、洋蔥與芭蕉樹心熬煮，食用時加上炸豆餅或水煮蛋，是仰光人每日早晨不可或缺的精神糧食。",
+        "en": "Mohinga is a traditional rice noodle soup with catfish broth, lemongrass, ginger, garlic, and banana stem. Served with crispy fritters or hard-boiled eggs, it's Yangon's ultimate breakfast."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光市區街道",
+        "en": "Yangon City Streets"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光的道路交通有一項全球罕見的奇特現象：路上絕大多數車輛的駕駛座在「右側」，但車輛卻行駛在道路的哪一側？",
+        "q_en": "Yangon traffic features a very rare global anomaly: most vehicles have right-hand drive steering wheels, yet traffic flows on which side of the road?",
+        "options": [
+          {
+            "zh": "左側",
+            "en": "Left side"
+          },
+          {
+            "zh": "右側",
+            "en": "Right side"
+          },
+          {
+            "zh": "中央調撥車道",
+            "en": "Center reversible lane"
+          },
+          {
+            "zh": "依單雙號日期輪流",
+            "en": "Alternates by odd/even calendar days"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "1970年政府在一夜之間將靠左行駛改為靠右，但中古車多來自日本。",
+        "hint_en": "In 1970, the government switched driving from left to right overnight, but imported cars were mostly Japanese."
+      },
+      "culture_card": {
+        "zh": "緬甸曾是英國殖民地採靠左行駛，1970年軍政府聽從占星師建議突然改為靠右行駛。但因長期進口日本右駕中古車，形成「右駕車走右側道」的特殊現象，乘客下車與超車視線皆是一大考驗。",
+        "en": "Formerly left-driving under British rule, Myanmar switched to right-side driving overnight in 1970. Due to importing Japanese used RHD cars, drivers operate RHD cars on right-hand roads."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光傳統市場區",
+        "en": "Yangon Traditional Market Area"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "緬甸男女日常穿著的筒裙統稱為「籠基」（Longyi）。請問男女在穿著打結方式上有何明確區分？",
+        "q_en": "The traditional sarong worn daily by Burmese men and women is called 'Longyi'. How are they distinctively tied at the waist by gender?",
+        "options": [
+          {
+            "zh": "男式打結在正前方，女式向兩側折疊後塞入腰間",
+            "en": "Men tie a knot in front; women fold to the side and tuck it in"
+          },
+          {
+            "zh": "男式向側邊折疊，女式在正前方打大圓結",
+            "en": "Men fold to the side; women tie a large front knot"
+          },
+          {
+            "zh": "男式繫於胸口上方，女式繫於肚臍下方",
+            "en": "Men tie above the chest; women below the navel"
+          },
+          {
+            "zh": "男女結法完全相同，僅依靠顏色區分",
+            "en": "Tying is identical; distinguished only by color"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "男款稱為 Paso（巴索），在腹部前打結；女款稱為 Htamein（特敏）。",
+        "hint_en": "Men's style is Paso (knotted in front); women's is Htamein (folded sideways)."
+      },
+      "culture_card": {
+        "zh": "籠基適應緬甸炎熱氣候。男性穿著的 Paso 會在肚臍前打結拉緊；女性穿著的 Htamein 則向一側折疊後平整塞入腰間。男式多為格紋或暗色，女式則色彩鮮豔花樣繁多。",
+        "en": "Longyi suits Myanmar's hot climate. Men's 'Paso' is knotted in the front; women's 'Htamein' is folded to one side and tucked into the waist. Men's patterns are subtle, women's are colorful."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光環狀鐵路",
+        "en": "Yangon Circular Railway"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "興建於英國殖民時期、全長約46公里的仰光環狀鐵路（Yangon Circular Railway），運行一整圈大約需要花費多少時間？",
+        "q_en": "Built during the British colonial era, the 46-km long Yangon Circular Railway takes approximately how long to complete a full loop?",
+        "options": [
+          {
+            "zh": "約 45 分鐘",
+            "en": "About 45 minutes"
+          },
+          {
+            "zh": "約 1.5 小時",
+            "en": "About 1.5 hours"
+          },
+          {
+            "zh": "約 3 小時",
+            "en": "About 3 hours"
+          },
+          {
+            "zh": "約 6 小時",
+            "en": "About 6 hours"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "這是一條慢速通勤鐵路，共有 39 個車站。",
+        "hint_en": "It is a slow commuter rail line with 39 stations."
+      },
+      "culture_card": {
+        "zh": "仰光環鐵建於1954年，共有39站，環繞仰光市區與郊區。由於車速極慢（時速約15-20公里），繞行一圈需約3小時，車廂內有小販販售蔬果小吃，是體驗仰光庶民生活最好的流動劇場。",
+        "en": "Built in 1954, this 39-station line loops around Yangon. Traveling at a leisurely 15-20 km/h, the 3-hour journey offers an immersive look into local daily life with onboard vendors."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "部長大樓（祕書處大樓）",
+        "en": "The Secretariat Building"
+      },
+      "area": {
+        "zh": "仰光市中心",
+        "en": "Downtown Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光最具規模的殖民時期建築「部長大樓」，曾在1947年7月19日發生了哪起改變緬甸現代歷史的重大悲劇？",
+        "q_en": "The Secretariat, Yangon's grandest colonial building, was the site of which major historic tragedy on July 19, 1947 that shaped modern Myanmar?",
+        "options": [
+          {
+            "zh": "英軍與日軍的最終決戰",
+            "en": "Final battle between British and Japanese forces"
+          },
+          {
+            "zh": "昂山將軍及其閣員遭暗殺",
+            "en": "Assassination of General Aung San and his cabinet"
+          },
+          {
+            "zh": "大火燒毀了所有殖民檔案",
+            "en": "Fire destroying all colonial archives"
+          },
+          {
+            "zh": "獨立宣言簽署會議宣告破裂",
+            "en": "Collapse of Independence Declaration talks"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "緬甸國父昂山將軍在此遇刺，7月19日因而成為緬甸的「烈士節」。",
+        "hint_en": "Father of the Nation General Aung San was assassinated here; July 19 is Martyrs' Day."
+      },
+      "culture_card": {
+        "zh": "部長大樓落成於1902年，曾是英屬緬甸行政總部。1947年7月19日，緬甸獨立建國先驅昂山將軍（Aung San）與6位部長在此開會時遭政敵派人暗殺。如今7月19日被定為緬甸烈士節。",
+        "en": "Completed in 1902, the Secretariat was the British administrative hub. On July 19, 1947, independence hero General Aung San and 6 ministers were assassinated inside, commemorating now as Martyrs' Day."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光街道與佛寺區",
+        "en": "Yangon Streets and Temples"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年四月中旬仰光會舉辦最隆重的「湯恩節」（Thingyan，即潑水節）。在佛教傳統中，互相潑灑清水的核心意義是什麼？",
+        "q_en": "Every mid-April, Yangon hosts the grand 'Thingyan' (Water Festival). In Buddhist tradition, what is the primary symbolic meaning of splashing water on each other?",
+        "options": [
+          {
+            "zh": "祈求神明賜予降雨大豐收",
+            "en": "Praying to gods for rainfall and abundant harvests"
+          },
+          {
+            "zh": "洗滌過去一年的罪惡、不祥與厄運",
+            "en": "Washing away sins, bad luck, and impurities of the past year"
+          },
+          {
+            "zh": "慶祝伊洛瓦底江洪水退去",
+            "en": "Celebrating the receding of Ayeyarwady River floods"
+          },
+          {
+            "zh": "向長輩表達服從與臣服之意",
+            "en": "Expressing submission and obedience to elders"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "象徵著心靈與身軀的淨化，迎接緬甸曆法的全新一年。",
+        "hint_en": "Symbolizes physical and spiritual cleansing to welcome the Burmese New Year."
+      },
+      "culture_card": {
+        "zh": "Thingyan 是緬甸曆法的新年慶典，持續約4至5天。人們相信用水互相潑灑能洗去過往一年的污垢與不祥，清爽地迎接新年。活動期間全民狂歡，全仰光街頭都會搭建潑水舞台。",
+        "en": "Thingyan marks the Burmese New Year over 4-5 days. Splashing water symbolizes cleansing away past sins and bad fortune. The whole city joins music stages and friendly water battles."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "緬甸傳統茶館",
+        "en": "Traditional Myanmar Tea Shops"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光隨處可見的「茶館文化」（Tea Shop Culture）深植在地生活。緬甸奶茶（Laphet Yay）通常是在紅茶中加入哪兩種乳製品調製？",
+        "q_en": "Yangon's ubiquitous 'Tea Shop Culture' is deeply embedded in daily life. Myanmar milk tea (Laphet Yay) is traditionally brewed with black tea and which two dairy ingredients?",
+        "options": [
+          {
+            "zh": "鮮牛奶與植物奶精",
+            "en": "Fresh milk and non-dairy creamer"
+          },
+          {
+            "zh": "煉乳（Condensed milk）與淡奶（Evaporated milk）",
+            "en": "Condensed milk and evaporated milk"
+          },
+          {
+            "zh": "起司粉與奶油",
+            "en": "Cheese powder and butter"
+          },
+          {
+            "zh": "酸奶與羊奶",
+            "en": "Yogurt and goat milk"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "繼承了英國下午茶與印度拉茶傳統，濃郁甘甜。",
+        "hint_en": "Inherited from British afternoon tea and Indian Chai, very rich and sweet."
+      },
+      "culture_card": {
+        "zh": "仰光茶館是社交、談生意與放鬆的核心場所。緬甸奶茶（Laphet Yay）以強烈紅茶為底，加入甜煉乳與濃郁淡奶，顧客可依個人喜好要求甜度與濃淡度，常搭配炸油條或醃茶葉沙拉（Laphet Thoke）。",
+        "en": "Tea shops are Yangon's social hubs. Myanmar sweet tea (Laphet Yay) combines strong black tea with condensed and evaporated milk. It is often enjoyed alongside samosas, dough sticks, or tea leaf salad."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光大金塔",
+        "en": "Shwedagon Pagoda"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光大金塔塔頂金碧輝煌，最頂端的金球與鑽石球上鑲嵌了數千顆寶石。請問塔頂最耀眼的單顆巨型鑽石達到多少克拉？",
+        "q_en": "The apex of Shwedagon Pagoda features a golden orb adorned with thousands of gems. How many carats is the single giant diamond mounted at the very top?",
+        "options": [
+          {
+            "zh": "76克拉",
+            "en": "76 carats"
+          },
+          {
+            "zh": "120克拉",
+            "en": "120 carats"
+          },
+          {
+            "zh": "30克拉",
+            "en": "30 carats"
+          },
+          {
+            "zh": "250克拉",
+            "en": "250 carats"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這顆鑽石高居塔頂，重達76克拉，在陽光下熠熠生輝。",
+        "hint_en": "This diamond sits at the very top and weighs 76 carats."
+      },
+      "culture_card": {
+        "zh": "大金塔頂端共有76克拉的大鑽石，周圍還飾有數千顆紅寶石與翡翠，展現緬甸深厚的佛教信仰與寶石工藝。",
+        "en": "The top of Shwedagon Pagoda holds a 76-carat diamond surrounded by thousands of rubies and emeralds, reflecting Myanmar's Buddhist devotion."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "緬甸星期占星文化",
+        "en": "Burmese Zodiac System"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "緬甸傳統將一週劃分為八個生肖日，信徒會至大金塔對應的角落祈福。請問哪一天被細分為上午與下午兩個不同的生肖？",
+        "q_en": "In traditional Burmese astrology, a week is divided into eight zodiac days for worship at pagodas. Which day of the week is split into morning and afternoon?",
+        "options": [
+          {
+            "zh": "星期三",
+            "en": "Wednesday"
+          },
+          {
+            "zh": "星期五",
+            "en": "Friday"
+          },
+          {
+            "zh": "星期一",
+            "en": "Monday"
+          },
+          {
+            "zh": "星期天",
+            "en": "Sunday"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "上午代表有牙象，下午代表無牙象（羅睺）。",
+        "hint_en": "Morning represents a tusked elephant, while afternoon represents a tuskless elephant."
+      },
+      "culture_card": {
+        "zh": "緬甸曆法將星期三分為「上午」與「下午」，共形成八天星宿。信徒會在自己出生日對應的佛像前進行澆水祈福儀式。",
+        "en": "Burmese astrology splits Wednesday into morning and afternoon, creating an eight-day system where devotees pour water at their birthday corner."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黃香楝（Thanaka）",
+        "en": "Thanaka"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "走在仰光街頭，常看到當地男女老少臉上抹著淡黃色的植物粉末「黃香楝」。請問這種傳統美容保養品的天然原料是什麼？",
+        "q_en": "Walking in Yangon, people often wear pale yellow powder called Thanaka on their faces. What is the natural source of this traditional beauty paste?",
+        "options": [
+          {
+            "zh": "樹皮磨成粉末",
+            "en": "Ground tree bark"
+          },
+          {
+            "zh": "薑黃根磨粉",
+            "en": "Ground turmeric root"
+          },
+          {
+            "zh": "白米磨漿乾涸",
+            "en": "Dried rice paste"
+          },
+          {
+            "zh": "花瓣壓榨汁液",
+            "en": "Pressed flower juice"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "將特定樹木的樹皮在圓形石盤上加水磨成泥狀塗抹於臉部。",
+        "hint_en": "It is made by grinding tree bark with water on a circular stone slab."
+      },
+      "culture_card": {
+        "zh": "黃香楝是緬甸使用超過千年的天然保養品，具清涼防曬與收斂肌膚功效，也是緬甸極具代表性的文化符號。",
+        "en": "Thanaka has been used in Myanmar for over 1,000 years for cooling, sun protection, and skin care, serving as an iconic cultural symbol."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "緬甸魚湯麵",
+        "en": "Mohinga"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "「Mohinga」被譽為緬甸的國民美食，在仰光街頭隨處可見。這道傳統麵食的主要湯底與最常見的食用時機是什麼？",
+        "q_en": "Mohinga is considered Myanmar's national dish and is sold throughout Yangon. What is its main soup base and traditional time of consumption?",
+        "options": [
+          {
+            "zh": "鯰魚熬製濃湯／早餐",
+            "en": "Catfish broth / Breakfast"
+          },
+          {
+            "zh": "椰奶燉雞湯／晚餐",
+            "en": "Coconut chicken broth / Dinner"
+          },
+          {
+            "zh": "豬骨白湯／午餐",
+            "en": "Pork bone broth / Lunch"
+          },
+          {
+            "zh": "清燉牛肉湯／宵夜",
+            "en": "Clear beef broth / Late night"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這道美食以淡水魚（通常是鯰魚）香料湯底配上米線，傳統上是當地人的第一餐。",
+        "hint_en": "It features rice noodles in a spiced catfish broth and is traditionally eaten for breakfast."
+      },
+      "culture_card": {
+        "zh": "Mohinga以鯰魚、芭蕉樹心與咖哩香料長時間燉煮，搭配細米線與炸餅，是緬甸最經典且普及的晨間庶民美食。",
+        "en": "Mohinga combines catfish, banana stem, and aromatic spices served over rice noodles, forming Myanmar's quintessential breakfast dish."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘇雷塔",
+        "en": "Sule Pagoda"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於仰光市中心的八角形蘇雷塔，不僅是宗教聖地，在英國殖民時期城市規劃中扮演了什麼特殊地理角色？",
+        "q_en": "The octagonal Sule Pagoda in central Yangon is a holy site. What unique geographical role did it play in British colonial urban planning?",
+        "options": [
+          {
+            "zh": "棋盤式街區的中心基準點",
+            "en": "Center point of grid layout"
+          },
+          {
+            "zh": "唯一的英軍駐紮要塞",
+            "en": "Sole British military fortress"
+          },
+          {
+            "zh": "外國商船進港的燈塔",
+            "en": "Lighthouse for incoming ships"
+          },
+          {
+            "zh": "皇家郵政總局預定地",
+            "en": "Site for Royal General Post"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "19世紀英國工程師設計仰光棋盤狀街道時，以這座古塔作為整座城市的中心與起點。",
+        "hint_en": "British engineers used this ancient pagoda as the central benchmark for Yangon's grid street layout."
+      },
+      "culture_card": {
+        "zh": "蘇雷塔建於兩千多年前，19世紀英國殖民時期被選為仰光棋盤狀都市計畫的圓環中心點，形成現代仰光交通與政治核心。",
+        "en": "Built over 2,000 years ago, Sule Pagoda became the central landmark for the British colonial grid masterplan in the 19th century."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "史特蘭飯店",
+        "en": "The Strand Hotel"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光河畔著名的五星級歷史飯店「史特蘭飯店（The Strand）」建於1901年，請問創辦這間飯店的是哪對傳奇兄弟？",
+        "q_en": "The famous historic Strand Hotel along the Yangon River opened in 1901. Which legendary brothers founded this luxury establishment?",
+        "options": [
+          {
+            "zh": "亞美尼亞薩基斯兄弟",
+            "en": "Sarkies Brothers of Armenia"
+          },
+          {
+            "zh": "英國萊特兄弟",
+            "en": "Wright Brothers of UK"
+          },
+          {
+            "zh": "法國盧米埃兄弟",
+            "en": "Lumière Brothers of France"
+          },
+          {
+            "zh": "印度塔塔兄弟",
+            "en": "Tata Brothers of India"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這對兄弟同樣在新加坡創立了著名的萊佛士飯店（Raffles Hotel）。",
+        "hint_en": "These brothers also established the famous Raffles Hotel in Singapore."
+      },
+      "culture_card": {
+        "zh": "薩基斯兄弟（Sarkies Brothers）是東南亞頂級殖民風格飯店的先驅，史特蘭飯店曾接待過吉卜林與奧威爾等名家。",
+        "en": "The Sarkies Brothers were pioneers of Southeast Asian colonial luxury hotels; The Strand hosted notable guests like Rudyard Kipling and George Orwell."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "穆斯米亞以賽亞猶太教堂",
+        "en": "Musmeah Isaak Synagogue"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光市中心有一座隱密的「穆斯米亞以賽亞猶太教堂」，見證了當地的多元文化歷史。請問這座教堂興建於何種歷史背景？",
+        "q_en": "Tucked away in downtown Yangon, the Musmeah Isaak Synagogue bears witness to local multicultural history. Under what background was it built?",
+        "options": [
+          {
+            "zh": "19世紀中東猶太商人遷居",
+            "en": "19th-century Middle Eastern Jewish traders"
+          },
+          {
+            "zh": "二戰時期歐洲避難潮",
+            "en": "WWII European refugees"
+          },
+          {
+            "zh": "美軍佔領期興建的禮拜堂",
+            "en": "US Military wartime chapel"
+          },
+          {
+            "zh": "葡萄牙航海家建立的基點",
+            "en": "Portuguese maritime trading base"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時有許多來自巴格達與加爾各答的猶太商人隨大英帝國貿易網絡來到仰光。",
+        "hint_en": "Jewish traders from Baghdad and Kolkata arrived via British Empire trade networks."
+      },
+      "culture_card": {
+        "zh": "這座教堂建於1890年代，服務當時興盛的巴格達猶太商人群體，如今是緬甸唯一一座猶太教堂，由當地穆斯林家族協助維護。",
+        "en": "Built in the 1890s for Baghdadi Jewish traders, this is Myanmar's only synagogue, today preserved with assistance from local Muslim neighbors."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光禮儀與禁忌",
+        "en": "Etiquette and Taboos in Yangon"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在仰光等緬甸城市參訪佛寺或與當地人互動時，下列哪一項行為屬於極不禮貌的嚴重禁忌？",
+        "q_en": "When visiting temples or interacting with locals in Yangon, which of the following acts is considered a severe cultural taboo?",
+        "options": [
+          {
+            "zh": "用腳尖指著他人或佛像",
+            "en": "Pointing feet at people or Buddha"
+          },
+          {
+            "zh": "進入佛寺前赤腳行走",
+            "en": "Walking barefoot inside temples"
+          },
+          {
+            "zh": "雙手合十向長者致意",
+            "en": "Greeting elders with folded palms"
+          },
+          {
+            "zh": "在早上享用魚湯麵",
+            "en": "Eating Mohinga in the morning"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在佛教文化中，頭部最神聖，而腳部被視為身體最不潔的部分。",
+        "hint_en": "In Buddhist culture, the head is sacred while the feet are considered the lowest and unholy part."
+      },
+      "culture_card": {
+        "zh": "緬甸文化視頭頂為神聖部位、腳底為最不潔處。坐姿時切勿將腳底或腳尖對著佛像或長輩，以免表達大不敬。",
+        "en": "Burmese culture considers the head sacred and feet unclean. Never point your feet or soles at Buddha images or elders."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "昂山將軍市場",
+        "en": "Bogyoke Aung San Market"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光著名的「昂山將軍市場」以玉石手飾與手工藝品聞名。請問這座殖民時期留下的建築，原名是以哪一位英國官員命名？",
+        "q_en": "Famous for jade and handicrafts, Yangon's Bogyoke Aung San Market occupies colonial architecture. Which British official was it originally named after?",
+        "options": [
+          {
+            "zh": "斯考特（Scott Market）",
+            "en": "Scott (Scott Market)"
+          },
+          {
+            "zh": "史丹利（Stanley Market）",
+            "en": "Stanley (Stanley Market)"
+          },
+          {
+            "zh": "萊佛士（Raffles Market）",
+            "en": "Raffles (Raffles Market)"
+          },
+          {
+            "zh": "寇松（Curzon Market）",
+            "en": "Curzon (Curzon Market)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "建於1926年，原以仰光市政專員Gavin Scott的名字命名。",
+        "hint_en": "Built in 1926, it was originally named after Municipal Commissioner Gavin Scott."
+      },
+      "culture_card": {
+        "zh": "這座市場建於1926年，原名斯科特市場（Scott Market），獨立後為紀念緬甸獨立之父昂山將軍而改名，是仰光最重要的工藝交易中心。",
+        "en": "Built in 1926 as Scott Market, it was renamed after independence in honor of General Aung San, serving as Yangon's premier craft hub."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光環狀鐵路",
+        "en": "Yangon Circular Railway"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "興建於1950年代的「仰光環狀鐵路」全長約46公里，除了交通接駁功能外，其最獨特的庶民文化景觀是什麼？",
+        "q_en": "Built in the 1950s, the 46-km Yangon Circular Railway serves commuters. What is its most unique socio-cultural spectacle for travelers?",
+        "options": [
+          {
+            "zh": "車廂內移動蔬菜集市與攤販",
+            "en": "Mobile vegetable market and vendors"
+          },
+          {
+            "zh": "車上舉辦的全國茶藝比賽",
+            "en": "National tea competitions on board"
+          },
+          {
+            "zh": "每節車廂都有現場傳統樂器演奏",
+            "en": "Live traditional music in each car"
+          },
+          {
+            "zh": "僅限僧侶搭乘的宗教專車",
+            "en": "Monk-exclusive religious carriages"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "小販穿梭車廂販售新鮮農產品、小吃與日常用品，將列車變成流動市場。",
+        "hint_en": "Vendors roam carriages selling produce, snacks, and goods, creating a moving market."
+      },
+      "culture_card": {
+        "zh": "環狀鐵路環繞仰光郊區與市中心，是當地基層大眾主要的通勤工具。車廂內熱鬧的流動小販與農產品交易，呈現了最道地的仰光庶民生活體驗。",
+        "en": "Encircling Yangon, the Circular Railway offers a vivid window into local life, filled with vendors trading produce directly inside the carriages."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光大金塔",
+        "en": "Shwedagon Pagoda"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光最神聖的信仰中心「仰光大金塔」，供奉了哪位聖者的八根頭髮舍利，並被視為緬甸人的精神象徵？",
+        "q_en": "Shwedagon Pagoda, the most sacred site in Yangon, is enshrined with eight hair relics of which sacred figure?",
+        "options": [
+          {
+            "zh": "釋迦牟尼佛",
+            "en": "Gautama Buddha"
+          },
+          {
+            "zh": "阿育王",
+            "en": "Emperor Ashoka"
+          },
+          {
+            "zh": "達摩祖師",
+            "en": "Bodhidharma"
+          },
+          {
+            "zh": "觀世音菩薩",
+            "en": "Guanyin"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "相傳兩位緬甸商人兄弟在印度遇見該聖者後獲得頭髮舍利並帶回供奉。",
+        "hint_en": "Legend says two Mon merchant brothers received the hair relics after meeting the holy figure in India."
+      },
+      "culture_card": {
+        "zh": "仰光大金塔塔高約99公尺，金箔貼滿塔身，頂端鑲有數千顆鑽石與寶石。相傳建造於2500多年前，供奉了釋迦牟尼佛的八根頭髮舍利，是緬甸最尊貴的佛教聖地。",
+        "en": "Standing nearly 99 meters tall, Shwedagon Pagoda is covered in gold leaf and crowned with thousands of diamonds. Legend says it was built over 2,500 years ago to enshrine eight hair relics of Gautama Buddha."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘇雷塔",
+        "en": "Sule Pagoda"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於仰光市中心古蹟群核心的「蘇雷塔」，在英國殖民時期被設計為城市道路規劃的什麼特殊地理功能？",
+        "q_en": "Located at the heart of downtown Yangon, what unique urban planning function did Sule Pagoda serve during British colonial rule?",
+        "options": [
+          {
+            "zh": "圓環中心導引點",
+            "en": "Center of traffic roundabout"
+          },
+          {
+            "zh": "地下水庫出口",
+            "en": "Reservoir outlet"
+          },
+          {
+            "zh": "火車終點站",
+            "en": "Train terminal"
+          },
+          {
+            "zh": "港口信號塔",
+            "en": "Port signal tower"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "英國工程師以此八角形佛塔為中心點，向外擴展棋盤式的街道布局。",
+        "hint_en": "British engineers used this octagonal pagoda as the focal point for the city grid layout."
+      },
+      "culture_card": {
+        "zh": "蘇雷塔建於兩千多年前，塔身呈現獨特的八角形。19世紀英國殖民時期重建仰光時，將蘇雷塔作為棋盤式街道的中心點與交通圓環，形成了古塔與現代城市並存的獨特景觀。",
+        "en": "Built over 2,000 years ago with a unique octagonal structure, Sule Pagoda became the central point and roundabout for Yangon's grid-patterned streets redesigned by the British in the 19th century."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光街頭與文化",
+        "en": "Yangon Street & Culture"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "緬甸當地男女老少常在臉上塗抹黃白色的天然泥膏「特納卡」（Thanaka），這主要由哪種植物磨碎製成？",
+        "q_en": "The yellow-white natural paste 'Thanaka' worn on faces in Myanmar is mainly made by grinding which plant material?",
+        "options": [
+          {
+            "zh": "香木樹皮與樹枝",
+            "en": "Thanaka tree bark & wood"
+          },
+          {
+            "zh": "黃花梨木樹皮",
+            "en": "Rosewood bark"
+          },
+          {
+            "zh": "椰子殼灰燼",
+            "en": "Coconut shell ash"
+          },
+          {
+            "zh": "薑黃根莖",
+            "en": "Turmeric rhizome"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種植物需要生長數年，將樹枝放在石板上加水研磨即可使用。",
+        "hint_en": "Wood logs are ground with a bit of water on a circular stone slab called a kyernat."
+      },
+      "culture_card": {
+        "zh": "「特納卡」（Thanaka）是緬甸使用超過千年的天然美容聖品。當地人將黃香木樹皮磨成粉膏塗在臉上，不僅防曬、降溫、控油，也在臉頰上畫出美麗圖案，成為緬甸標誌性的文化符號。",
+        "en": "Thanaka is a natural cosmetic paste used in Myanmar for over a millennium. Made from ground bark of the Thanaka tree, it provides sun protection, cools the skin, and forms an iconic feature of Burmese culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "祕書處大樓",
+        "en": "The Secretariat Yangon"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光歷史悠久的「祕書處大樓」，在 1947 年曾發生哪一起震撼緬甸近現代史的重大政治歷史事件？",
+        "q_en": "The historic Secretariat building in Yangon was the site of which major political event in 1947 that shaped modern Myanmar?",
+        "options": [
+          {
+            "zh": "昂山將軍遇刺身亡",
+            "en": "Assassination of General Aung San"
+          },
+          {
+            "zh": "獨立宣言正式簽署",
+            "en": "Signing of Independence"
+          },
+          {
+            "zh": "最後一任國王登基",
+            "en": "Coronation of last king"
+          },
+          {
+            "zh": "英國撤軍儀式舉行",
+            "en": "British troop withdrawal ceremony"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該事件導致緬甸獨立之父與幾位內閣部長不幸喪命。",
+        "hint_en": "The event resulted in the tragic death of the Father of the Nation and cabinet ministers."
+      },
+      "culture_card": {
+        "zh": "祕書處大樓（The Secretariat）是一座維多利亞風格的紅磚建築。1947年7月19日，緬甸獨立之父昂山將軍（General Aung San）與閣員在此開會時遭暗殺。每年7月19日「烈士節」，仰光皆會鳴笛悼念。",
+        "en": "The Secretariat is a grand Victorian-style red-brick building. On July 19, 1947, General Aung San and cabinet ministers were assassinated here. Every year on Martyrs' Day (July 19), sirens sound in Yangon to commemorate them."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光佛塔占星文化",
+        "en": "Yangon Pagoda Astrology"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "緬甸傳統曆法將一星期細分為八天（八大星宿），其中哪一天被拆分為上午與下午兩個不同的代表生肖？",
+        "q_en": "Traditional Burmese astrology divides a week into eight days (eight planetary posts). Which day of the week is split into morning and afternoon?",
+        "options": [
+          {
+            "zh": "星期三",
+            "en": "Wednesday"
+          },
+          {
+            "zh": "星期一",
+            "en": "Monday"
+          },
+          {
+            "zh": "星期五",
+            "en": "Friday"
+          },
+          {
+            "zh": "星期日",
+            "en": "Sunday"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該天的上午代表生肖為「有牙象」，下午則為「無牙象」。",
+        "hint_en": "The morning of this day is represented by a tusked elephant, while the afternoon is a tuskless elephant."
+      },
+      "culture_card": {
+        "zh": "緬甸人將星期三分為上午（日出至正午）與下午（正午至日落），因此一星期共有八個星座角落（Planetary Posts）。信徒前往大金塔參拜時，會找到自己出生星期對應的方位進行浴佛祈福。",
+        "en": "Burmese astrology splits Wednesday into Wednesday Morning and Wednesday Afternoon, creating eight days/planetary posts. Devotees visit their birth-day corner at pagodas to perform ritual water pouring on Buddha images."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光飲食文化",
+        "en": "Yangon Culinary Tradition"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "被譽為緬甸國菜的傳統小吃「莫亨卡」（Mohinga），其濃郁湯底主要是以哪種食材熬煮並搭配米粉？",
+        "q_en": "Considered Myanmar's national dish, what main ingredient forms the rich broth of 'Mohinga' served with rice noodles?",
+        "options": [
+          {
+            "zh": "淡水魚肉與香茅",
+            "en": "Freshwater fish & lemongrass"
+          },
+          {
+            "zh": "椰奶與雞肉",
+            "en": "Coconut milk & chicken"
+          },
+          {
+            "zh": "牛肉與咖哩塊",
+            "en": "Beef & curry blocks"
+          },
+          {
+            "zh": "羊肉與燉蕃茄",
+            "en": "Mutton & stewed tomatoes"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一道以魚肉精華熬成的熱湯米粉，常搭配炸芭蕉樹心或脆餅作為早餐。",
+        "hint_en": "It is a savory fish-based noodle soup traditionally eaten for breakfast, often topped with crispy fritters."
+      },
+      "culture_card": {
+        "zh": "「莫亨卡」（Mohinga）是緬甸最具代表性的傳統美食，以鯰魚等淡水魚肉加上香茅、薑、蒜與米粉熬煮，湯頭濃郁鮮美。在仰光街頭巷尾隨處可見湯攤，是當地人最愛的早餐選擇。",
+        "en": "Mohinga is Myanmar's unacknowledged national dish. The savory broth is brewed with freshwater catfish, lemongrass, ginger, and toasted rice powder, served over rice noodles, and traditionally enjoyed for breakfast."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "緬甸傳統服飾文化",
+        "en": "Traditional Clothing Culture"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "緬甸男女日常皆喜愛穿著筒裙「籠基」（Longyi），其中男性打結固定於腰前的樣式被特稱為以下何者？",
+        "q_en": "'Longyi' is the traditional sarong worn by both men and women in Myanmar. What is the specific term used for the male style tied in the front?",
+        "options": [
+          {
+            "zh": "帕蘇 (Pasu)",
+            "en": "Pasu"
+          },
+          {
+            "zh": "哈曼 (Hamein)",
+            "en": "Hamein"
+          },
+          {
+            "zh": "紗籠 (Sarong)",
+            "en": "Sarong"
+          },
+          {
+            "zh": "卡扎 (Kaza)",
+            "en": "Kaza"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "男款稱為 Pasu，女款則稱為 Hamein，結法與圖案各有不同。",
+        "hint_en": "The male version is called Pasu, while the female version with a side-fold is called Hamein."
+      },
+      "culture_card": {
+        "zh": "「籠基」（Longyi）是圓筒狀的緬甸傳統裙服。男性穿著的稱為「帕蘇」（Pasu），在肚臍前打結；女性穿著的稱為「哈曼」（Hamein），側折塞入腰間。在仰光不論商務或休閒場合都極為普及。",
+        "en": "Longyi is a traditional cylindrical cloth worn around the waist. Men's longyi is called Pasu (tied in a front knot), while women's is called Hamein (tucked neatly at the side), widely worn across Yangon."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光傳統節慶",
+        "en": "Yangon Festivals"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年四月中旬仰光會舉辦盛大的「潑水節」（Thingyan），這個傳統節慶在當地信仰中象徵著什麼涵義？",
+        "q_en": "Celebrated mid-April in Yangon, the 'Thingyan' Water Festival holds what symbolic spiritual meaning in local tradition?",
+        "options": [
+          {
+            "zh": "洗淨過去一年的罪惡與不幸",
+            "en": "Washing away past sins & ill fortune"
+          },
+          {
+            "zh": "祈求秋季農作物豐收",
+            "en": "Praying for autumn harvest"
+          },
+          {
+            "zh": "紀念大金塔竣工建塔",
+            "en": "Commemorating pagoda completion"
+          },
+          {
+            "zh": "慶祝英國統治結束",
+            "en": "Celebrating end of British rule"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是緬甸的新年慶典，透過潑灑清水象徵迎新送舊。",
+        "hint_en": "It marks the Burmese New Year, where water is splashed to cleanse the soul for the coming year."
+      },
+      "culture_card": {
+        "zh": "「潑水節」（Thingyan）是緬甸的新年慶祝活動，通常於四月中旬舉行數日。人們互相潑水象徵洗滌過去一年的穢氣與過錯，以純淨的心迎接新的一年，仰光街頭會搭起水台全城狂歡。",
+        "en": "Thingyan is the Burmese New Year Water Festival held in mid-April. Water splashing symbolizes cleansing away the sins and bad luck of the past year to welcome the new year with a refreshed spirit."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光寺廟禮儀",
+        "en": "Yangon Pagoda Etiquette"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在仰光進入任何佛塔或寺廟範圍時，必須嚴格遵守哪一項傳統宗教禮儀以示對佛陀的尊重？",
+        "q_en": "When entering any pagoda or temple compound in Yangon, which strict religious etiquette must be observed to show respect?",
+        "options": [
+          {
+            "zh": "赤腳且不得穿著襪子",
+            "en": "Walk barefoot without socks"
+          },
+          {
+            "zh": "必須配戴白色頭巾",
+            "en": "Wear a white headscarf"
+          },
+          {
+            "zh": "全程維持雙手合十",
+            "en": "Keep hands joined throughout"
+          },
+          {
+            "zh": "僅能由逆時針方向繞塔",
+            "en": "Walk only counter-clockwise"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "連襪子與絲襪都必須在入口處脫下，確保腳底直接接觸地面。",
+        "hint_en": "All footwear, including socks and stockings, must be removed at the outer boundaries."
+      },
+      "culture_card": {
+        "zh": "緬甸對佛塔聖地極為虔誠，進入佛塔區域（包含花園與階梯步道）前，必須脫去鞋靴與襪子，全程赤腳步行。這不僅是尊重佛陀的表現，也是緬甸傳承千年的宗教鐵律。",
+        "en": "In Myanmar, it is mandatory to remove all footwear, including socks, before stepping into any pagoda precinct. Walking completely barefoot is an ancient tradition showing humility and reverence to the Buddha."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "昂山市場",
+        "en": "Bogyoke Aung San Market"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光知名古蹟商場「昂山市場」在英國殖民時期建立時，最初是以哪一位英國官員的名字命名？",
+        "q_en": "The famous heritage market 'Bogyoke Aung San Market' in Yangon was originally named after which British officer when built during the colonial era?",
+        "options": [
+          {
+            "zh": "史考特 (Scott Market)",
+            "en": "Scott Market"
+          },
+          {
+            "zh": "史丹利 (Stanley Market)",
+            "en": "Stanley Market"
+          },
+          {
+            "zh": "維多利亞 (Victoria Market)",
+            "en": "Victoria Market"
+          },
+          {
+            "zh": "萊佛士 (Raffles Market)",
+            "en": "Raffles Market"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "建於1926年，原以當時仰光的市政專員 Gavin Scott 的姓氏命名。",
+        "hint_en": "Built in 1926, it was named after Mr. Gavin Scott, the Municipal Commissioner of Rangoon."
+      },
+      "culture_card": {
+        "zh": "昂山市場（Bogyoke Aung San Market）建於1926年，舊稱「史考特市場」（Scott Market）。市場擁有英國殖民風格建築與鵝卵石街道，匯集玉石、翡翠、手工艺品與傳統服飾，是仰光最具代表性的歷史市場。",
+        "en": "Built in 1926, Bogyoke Aung San Market was originally named Scott Market after a British official. Renowned for its colonial architecture and cobblestone streets, it is Yangon's premier hub for Burmese jade and handicrafts."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光大金寺",
+        "en": "Shwedagon Pagoda"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "參觀仰光大金寺（Shwedagon Pagoda）時，遵循藏傳與南傳佛教傳統，信徒與遊客在繞行佛塔時應採取哪種方向以示尊敬？",
+        "q_en": "When visiting the Shwedagon Pagoda in Yangon, in which direction should devotees and tourists walk around the stupa to show respect according to Buddhist tradition?",
+        "options": [
+          {
+            "zh": "順時針方向",
+            "en": "Clockwise"
+          },
+          {
+            "zh": "逆時針方向",
+            "en": "Counter-clockwise"
+          },
+          {
+            "zh": "隨機方向",
+            "en": "Random direction"
+          },
+          {
+            "zh": "直線來回",
+            "en": "Back and forth"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種繞塔禮儀稱為「右繞」，象徵順應宇宙規律與對佛陀的極高敬意。",
+        "hint_en": "This circumambulation ritual is known as 'pradaksina', symbolizing alignment with cosmic order and high respect for the Buddha."
+      },
+      "culture_card": {
+        "zh": "在南傳佛教國家如緬甸，進入佛寺塔基必須脫鞋赤腳，繞行佛塔時務必保持順時針方向（右繞），切忌將腳底對著佛像或高僧，這是極為重要的禮儀。",
+        "en": "In Theravada Buddhist countries like Myanmar, visitors must walk barefoot around pagodas and move in a clockwise direction. Never point the soles of your feet toward Buddha images or monks."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光大金寺",
+        "en": "Shwedagon Pagoda"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "根據仰光大金寺的傳説，這座古老佛塔供奉著拘留孫佛等前三位佛陀的遺物，以及釋迦牟尼佛的什麼聖物？",
+        "q_en": "According to local legend, Shwedagon Pagoda enshrines relics of three previous Buddhas, along with which sacred relic of Gautama Buddha?",
+        "options": [
+          {
+            "zh": "八根頭髮",
+            "en": "Eight strands of hair"
+          },
+          {
+            "zh": "四顆牙齒",
+            "en": "Four teeth"
+          },
+          {
+            "zh": "左肩胛骨",
+            "en": "Left collarbone"
+          },
+          {
+            "zh": "佛陀舍利子",
+            "en": "Sarira beads"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳說由緬甸商人兄弟在印度獲得佛陀贈予的髮絲並帶回仰光供奉。",
+        "hint_en": "Legend says two Mon merchant brothers received strands of hair directly from Gautama Buddha and brought them back to Yangon."
+      },
+      "culture_card": {
+        "zh": "相承傳說中，塔帕與波利兩兄弟將釋迦牟尼佛親賜的八根頭髮帶回緬甸，在提努迦國王協助下興建了大金寺，使其成為緬甸最神聖的佛教聖地。",
+        "en": "According to tradition, brothers Tapussa and Bhallika were given eight strands of hair by Gautama Buddha. They returned to Myanmar and built the pagoda with King Okkalapa's help."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘇雷塔",
+        "en": "Sule Pagoda"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於仰光市中心的蘇雷塔（Sule Pagoda）歷史悠久，在19世紀英國殖民時期，這座佛塔被規劃為仰光城市的什麼核心？",
+        "q_en": "Located in central Yangon, what official role did the historic Sule Pagoda serve during the 19th-century British colonial urban planning?",
+        "options": [
+          {
+            "zh": "網格狀街道幾何中心",
+            "en": "Geometric center of the street grid"
+          },
+          {
+            "zh": "最高行政總督府邸",
+            "en": "Governor General's residence"
+          },
+          {
+            "zh": "英國東印度公司總部",
+            "en": "East India Company HQ"
+          },
+          {
+            "zh": "軍事防衛砲台中心",
+            "en": "Military artillery center"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "英國工程師在中英二次鴉片戰爭後重構仰光，將圓形佛塔作為棋盤式道路的標竿點。",
+        "hint_en": "British engineers redesigned Yangon's street layout into a grid pattern using this octagonal pagoda as the focal point."
+      },
+      "culture_card": {
+        "zh": "蘇雷塔有超過2000年歷史，八角形的塔身結構極具特色。1850年代英軍重修仰光時，將其作為整座城市棋盤式道路網的中心圓環點，呈現宗教與殖民都市計畫的奇妙結合。",
+        "en": "Sule Pagoda, an octagonal stupa over 2,000 years old, was placed at the absolute center of Yangon's grid system by British planners Fraser and Montgomerie in the 1850s."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光在地美食",
+        "en": "Yangon Street Food"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光最具代表性的傳統美食「魚湯麵」（Mohinga）是以濃郁魚湯搭配米線，其湯頭的核心香料與特色食材通常包含下列何者？",
+        "q_en": "Mohinga, Myanmar's iconic national dish popular in Yangon, features rice noodles in a rich fish broth. What key aromatic ingredient gives it its signature flavor?",
+        "options": [
+          {
+            "zh": "香茅與芭蕉樹心",
+            "en": "Lemongrass and banana stem"
+          },
+          {
+            "zh": "椰奶與咖哩葉",
+            "en": "Coconut milk and curry leaves"
+          },
+          {
+            "zh": "冬蔭功酸辣醬",
+            "en": "Tom yum paste"
+          },
+          {
+            "zh": "黑胡椒與番茄",
+            "en": "Black pepper and tomatoes"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這道國寶級早餐會加入切碎的芭蕉樹幹嫩心，熬煮出獨特的清脆口感與香氣。",
+        "hint_en": "This national dish often incorporates tender sliced banana tree stems for a subtle crunch and herbal aroma."
+      },
+      "culture_card": {
+        "zh": "魚湯麵（Mohinga）被視為緬甸國菜，廣受仰光市民喜愛。湯頭採用草魚或鯰魚，加上香茅、薑、蒜與芭蕉樹心（Banana stem）慢火熬煮，常搭配炸脆餅或水煮蛋享用。",
+        "en": "Mohinga is Myanmar's unofficial national dish. The broth is simmered with catfish, lemongrass, ginger, garlic, and tender slices of banana stem, often served with crispy fritters."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光茶館文化",
+        "en": "Yangon Tea House Culture"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光的街頭茶館文化極具特色，緬甸奶茶（Laphet Yay）融合了英國殖民歷史與印度移民影響，其最大的口感特色為何？",
+        "q_en": "Yangon's vibrant tea house culture blends British colonial heritage with Indian immigrant influences. What is the defining flavor characteristic of traditional Burmese milk tea (Laphet Yay)?",
+        "options": [
+          {
+            "zh": "添加煉乳與紅茶濃郁甜香",
+            "en": "Sweet and rich with condensed milk"
+          },
+          {
+            "zh": "無糖無奶的純黑紅茶",
+            "en": "Unsweetened black tea"
+          },
+          {
+            "zh": "加入起司與鹹奶油",
+            "en": "Mixed with cheese and salted butter"
+          },
+          {
+            "zh": "混入氣泡水與薄荷",
+            "en": "Blended with sparkling water and mint"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "茶館提供多種甜度選項，基底使用強烈的紅茶加上濃縮鮮奶與甜煉乳。",
+        "hint_en": "Teahouses offer custom sweetness levels using strong brewed black tea mixed with evaporated and sweet condensed milk."
+      },
+      "culture_card": {
+        "zh": "仰光茶館（Tea Houses）是當地社交生活的核心。緬甸奶茶受英式紅茶與印度香料茶影響，使用強烈黑茶加上煉乳與淡奶，顧客可依照個人喜好要求甜度與奶濃程度。",
+        "en": "Tea houses are social hubs in Yangon. Burmese tea (Laphet Yay) combines strong black tea with condensed and evaporated milk, reflecting British colonialism and Indian trade influences."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "斯特蘭德酒店",
+        "en": "The Strand Hotel"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光仰光河畔著名的「斯特蘭德酒店」（The Strand Hotel）建於殖民時期，是由創辦新加坡萊佛士酒店的哪氏兄弟所興建？",
+        "q_en": "The historic Strand Hotel along the Yangon River was built during the colonial era by which famous brothers who also founded Singapore's Raffles Hotel?",
+        "options": [
+          {
+            "zh": "薩基斯兄弟",
+            "en": "Sarkies Brothers"
+          },
+          {
+            "zh": "萊特兄弟",
+            "en": "Wright Brothers"
+          },
+          {
+            "zh": "華納兄弟",
+            "en": "Warner Brothers"
+          },
+          {
+            "zh": "羅斯柴爾德兄弟",
+            "en": "Rothschild Brothers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這對亞美尼亞籍兄弟在19世紀末與20世紀初於東南亞建立了多家傳奇奢華酒店。",
+        "hint_en": "These Armenian brothers built a luxury hotel empire across Southeast Asia in the late 19th and early 20th centuries."
+      },
+      "culture_card": {
+        "zh": "斯特蘭德酒店於1901年開業，由薩基斯兄弟（Sarkies Brothers）創立。這座維多利亞風格的建築接待過吉卜林、毛姆等文豪，是仰光殖民時代奢華地標的代表。",
+        "en": "Opened in 1901 by the Armenian Sarkies Brothers (who also founded Raffles in Singapore), The Strand Hotel was the premier Victorian luxury hotel in British Burma."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光人文風情",
+        "en": "Yangon Cultural Life"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在仰光漫步隨處可見穿著傳統筒裙「隆基」（Longyi）的居民，男性與女性打結的方式不同，男性將結綁在何處？",
+        "q_en": "In Yangon, residents frequently wear the traditional sarong called a 'Longyi'. Men and women tie it differently. Where do men tie their knot?",
+        "options": [
+          {
+            "zh": "正前方正中心",
+            "en": "Centered at the front"
+          },
+          {
+            "zh": "左側腰間塞入",
+            "en": "Tucked into the left side"
+          },
+          {
+            "zh": "右側腰間塞入",
+            "en": "Tucked into the right side"
+          },
+          {
+            "zh": "背後腰際結扣",
+            "en": "Knot tied at the back"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "男式的款式稱為 Paso，結綁在肚子正前方；女式（Htamain）則是折疊後塞入一側。",
+        "hint_en": "The men's version (Paso) is tied into a big knot directly in front of the abdomen."
+      },
+      "culture_card": {
+        "zh": "隆基（Longyi）是緬甸男女皆穿的圓筒狀布裙。男式（Paso）多為格子圖案，結打在腹部前方；女式（Htamain）多花卉圖案，向側邊折疊後塞入腰間固定，非常適應當地炎熱氣候。",
+        "en": "The Longyi is Myanmar's everyday traditional garment. Men tie their Paso with a simple knot in front at the navel, while women fold their Htamain sideways and tuck it into the hip."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "潑水節慶典",
+        "en": "Thingyan Water Festival"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年四月中旬仰光會舉辦一年中最熱鬧的「潑水節」（Thingyan），這項傳統節慶在潑水祝福之外，象徵著什麼歷史宗教意義？",
+        "q_en": "Held mid-April in Yangon, the Thingyan Water Festival is Myanmar's most famous holiday. Besides splashing water for blessings, what cultural meaning does it hold?",
+        "options": [
+          {
+            "zh": "洗淨過去一年的罪惡與不幸",
+            "en": "Washing away sins and bad luck of the past year"
+          },
+          {
+            "zh": "祈求秋天稻米豐收",
+            "en": "Praying for autumn rice harvest"
+          },
+          {
+            "zh": "紀念貢榜王朝的建立",
+            "en": "Commemorating Konbaung Dynasty's founding"
+          },
+          {
+            "zh": "慶祝佛陀誕生與成道",
+            "en": "Celebrating the birth and enlightenment of Buddha"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這代表緬甸曆法的新年到來，人們以水洗刷舊歲的壞運氣與不潔。",
+        "hint_en": "It marks the Burmese New Year, where water symbolizes cleansing the impurities of the old year."
+      },
+      "culture_card": {
+        "zh": "潑水節（Thingyan）是緬甸的新年慶典。在仰光街頭會搭起大型水台，全城瘋狂潑水。潑水意在洗滌過去一年的罪過、不幸與煩惱，迎向嶄新潔淨的一年。",
+        "en": "Thingyan marks the Burmese New Year in mid-April. Water spraying symbolizes washing away physical and spiritual sins accumulated over the past year to start the new year fresh."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仰光城市冷知識",
+        "en": "Yangon Traffic Trivia"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光街頭有一個有趣的交通冷知識：緬甸在1970年改為道路「右側行駛」，但市面上絕大多數車輛卻仍是什麼駕駛座配置？",
+        "q_en": "Yangon features a curious traffic anomaly: Myanmar switched to driving on the right side of the road in 1970, yet most vehicles on the street still have what steering configuration?",
+        "options": [
+          {
+            "zh": "右駕車（駕駛座在右）",
+            "en": "Right-hand drive (steering wheel on the right)"
+          },
+          {
+            "zh": "中駕車（駕駛座在中央）",
+            "en": "Center steering wheel"
+          },
+          {
+            "zh": "左駕車（駕駛座在左）",
+            "en": "Left-hand drive"
+          },
+          {
+            "zh": "無方向盤自駕車",
+            "en": "Autonomous driverless system"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "由於大量進口來自日本的二手車，導致出現「右側通行、右駕駕駛」的獨特現象。",
+        "hint_en": "Due to massive imports of used cars from Japan, right-side driving uniquely operates with right-hand steering."
+      },
+      "culture_card": {
+        "zh": "1970年緬甸軍政府聽從占星師建議將道路改為右側行駛，但因歷史貿易緣故，仰光絕大部分汽車為日本進口的右駕中古車，形成乘客從車道中央下車的獨特街景。",
+        "en": "In 1970, Myanmar switched from left to right-side driving. However, because most imported used vehicles came from Japan (RHD), Yangon operates with right-hand drive cars driving on the right side of the road."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yan_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "昂山市場",
+        "en": "Bogyoke Aung San Market"
+      },
+      "area": {
+        "zh": "仰光",
+        "en": "Yangon"
+      },
+      "scene_img": "assets/yangon/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仰光著名的「昂山市場」（Bogyoke Aung San Market）前身為英國殖民時期興建的史考特市場，此處以交易哪種在地貴重礦石聞名世界？",
+        "q_en": "Formerly known as Scott Market during the British rule, Yangon's famous Bogyoke Aung San Market is globally renowned for trading which precious local mineral?",
+        "options": [
+          {
+            "zh": "緬甸翡翠與紅寶石",
+            "en": "Burmese Jade and Rubies"
+          },
+          {
+            "zh": "鑽石與蛋白石",
+            "en": "Diamonds and Opals"
+          },
+          {
+            "zh": "藍寶石與青金石",
+            "en": "Sapphires and Lapis Lazuli"
+          },
+          {
+            "zh": "琥珀與綠松石",
+            "en": "Amber and Turquoise"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "緬甸北部產出世界上品質最高的硬玉（Jadeite）與鴿血紅寶石。",
+        "hint_en": "Northern Myanmar produces some of the world's finest imperial jadeite and pigeon's blood rubies."
+      },
+      "culture_card": {
+        "zh": "昂山市場建於1926年，擁有黑市鵝卵石步道與殖民風格建築。市場內有數百家珠寶商，主要販售世界聞名的緬甸翡翠（Jadeite）、抹谷紅寶石（Ruby）與各類手工藝品。",
+        "en": "Built in 1926, Bogyoke Aung San Market (formerly Scott Market) is a major tourist hub featuring hundreds of stores trading high-grade Burmese imperial jadeite, rubies, and local handicrafts."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

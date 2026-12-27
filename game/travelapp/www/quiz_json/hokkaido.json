@@ -9,9 +9,24 @@
     "en": "Japan"
   },
   "theme_color": "#1e3a8a",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "hok_hc037",
+    "hok_hc003",
+    "hok_hc048",
+    "hok_hc014",
+    "hok_hc050",
+    "hok_hc042",
+    "hok_hc038",
+    "hok_hc046",
+    "hok_hc022",
+    "hok_hc045",
+    "hok_hc041",
+    "hok_hc027",
+    "hok_hc032",
+    "hok_hc035",
+    "hok_hc004",
     "hok_311",
     "hok_098",
     "hok_492",
@@ -96,22 +111,7 @@
     "hok_327",
     "hok_270",
     "hok_201",
-    "hok_038",
-    "hok_407",
-    "hok_315",
-    "hok_430",
-    "hok_084",
-    "hok_307",
-    "hok_159",
-    "hok_338",
-    "hok_350",
-    "hok_207",
-    "hok_032",
-    "hok_325",
-    "hok_224",
-    "hok_265",
-    "hok_446",
-    "hok_292"
+    "hok_038"
   ],
   "spots": [
     {
@@ -30848,6 +30848,3056 @@
         "tip_zh": "餐酒與夜食取向｜建議與同行旅伴一起分食，比較能多試幾道（亮點：現流海味）",
         "tip_en": "Suited for dinner or night bites · Confirm opening hours and group seating in advance (Focus: fresh seafood)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "hok_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "八雲町木雕熊發源地",
+        "en": "Yakumo Town (Birthplace of Kibori Kuma)"
+      },
+      "area": {
+        "zh": "北海道",
+        "en": "Hokkaido"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北海道常見的紀念品「咬著鮭魚的木雕熊」，最早是明治時期從哪個國家引進工藝並在八雲町推廣開來的？",
+        "q_en": "The iconic Hokkaido souvenir 'Carved Wooden Bear' carrying a salmon was originally inspired by woodcraft brought from which country?",
+        "options": [
+          {
+            "zh": "瑞士",
+            "en": "Switzerland"
+          },
+          {
+            "zh": "俄羅斯",
+            "en": "Russia"
+          },
+          {
+            "zh": "加拿大",
+            "en": "Canada"
+          },
+          {
+            "zh": "挪威",
+            "en": "Norway"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "前尾張藩主德川義親在遊歷該歐洲山岳國家時買了木刻熊，帶回北海道作為農民冬天的副業發展。",
+        "hint_en": "Former lord Tokugawa Yoshichika bought wooden bears while visiting this European alpine country and encouraged farmers to carve them in winter."
+      },
+      "culture_card": {
+        "zh": "1920年代，德川義親前往瑞士旅遊時購入木雕熊，認為此工藝非常適合做為北海道農民在雪季貧農時期的副業，於是引進八雲町推廣，最終演變為北海道最具代表性的民藝品。",
+        "en": "In the 1920s, Yoshichika Tokugawa purchased carved bears in Switzerland. Believing it would provide supplemental winter income for farmers in Hokkaido, he introduced the craft to Yakumo Town, making it Hokkaido's iconic folk art."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "五稜郭",
+        "en": "Goryokaku Fort"
+      },
+      "area": {
+        "zh": "北海道",
+        "en": "Hokkaido"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "函館的「五稜郭」是日本第一座西洋式星形城垛建築，在幕末箱館戰爭期間曾是哪個短命政權的最後根據地？",
+        "q_en": "Goryokaku in Hakodate is Japan's first Western-style star-shaped fortress. Which short-lived regime used it as headquarters during the Hakodate War?",
+        "options": [
+          {
+            "zh": "蝦夷共和國",
+            "en": "Republic of Ezo"
+          },
+          {
+            "zh": "琉球王國",
+            "en": "Ryukyu Kingdom"
+          },
+          {
+            "zh": "會津藩",
+            "en": "Aizu Domain"
+          },
+          {
+            "zh": "長州藩",
+            "en": "Choshu Domain"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "由榎本武揚與新選組副長土方歲三等人建立，僅維持了約半年的舊幕府軍政權。",
+        "hint_en": "Established by Takeaki Enomoto and Toshizo Hijikata, this former Tokugawa shogunate regime lasted only about six months."
+      },
+      "culture_card": {
+        "zh": "五稜郭建於1866年，採用法國稜堡式防禦設計。1868年幕末動亂中，舊幕府軍在此成立「蝦夷共和國」，隨後爆發箱館戰爭，最終向新政府軍投降，標誌著日本封建時代的結束。",
+        "en": "Built in 1866 using French citadel architecture, Goryokaku became the seat of the short-lived Republic of Ezo formed by former Shogunate forces in 1868. Its fall marked the end of Japan's feudal era."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大通公園",
+        "en": "Odori Park"
+      },
+      "area": {
+        "zh": "北海道",
+        "en": "Hokkaido"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年吸引數百萬遊客的「札幌雪祭」，最早在 1950 年是由誰在大通公園製作了第一批雪雕而發起的？",
+        "q_en": "The world-famous Sapporo Snow Festival began in 1950. Who created the very first snow sculptures in Odori Park?",
+        "options": [
+          {
+            "zh": "當地中學與高中生",
+            "en": "Local middle and high school students"
+          },
+          {
+            "zh": "駐日美軍工程部隊",
+            "en": "U.S. military engineering units"
+          },
+          {
+            "zh": "北海道大學美術系學生",
+            "en": "Hokkaido University art students"
+          },
+          {
+            "zh": "札幌市政府公務員團隊",
+            "en": "Sapporo City government staff"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時六座雪雕是由當地的學生在廢棄積雪堆中發揮創意製作而成的。",
+        "hint_en": "Six snow sculptures were originally built out of discarded snow piles by local students."
+      },
+      "culture_card": {
+        "zh": "1950年，札幌的當地國高中生在大通公園利用拋雪場的積雪製作了6座雪雕，並舉辦打雪仗與打雪糕活動，吸引五萬多人參加，意外演變成如今全球知名的冬季慶典「札幌雪祭」。",
+        "en": "In 1950, local middle and high school students built six snow statues in Odori Park using cleared snow. The event drew over 50,000 attendees and eventually evolved into the international festival seen today."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札幌羊丘展望台",
+        "en": "Hitsujigaoka Observation Hill"
+      },
+      "area": {
+        "zh": "北海道",
+        "en": "Hokkaido"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北海道名菜「成吉思汗烤肉」以羊肉為主料，其在北海道大肆興起的原因與當地的什麼歷史政策有關？",
+        "q_en": "Hokkaido's specialty dish 'Jingisukan' features grilled mutton. Its popularity is historically linked to which government effort?",
+        "options": [
+          {
+            "zh": "大日本帝國百萬頭綿羊養殖計劃",
+            "en": "Imperial million-sheep breeding campaign"
+          },
+          {
+            "zh": "引進蒙古移民與畜牧技術計畫",
+            "en": "Mongolian immigration and livestock project"
+          },
+          {
+            "zh": "捕鯨業轉型肉品替代方案",
+            "en": "Meat substitution for declining whaling"
+          },
+          {
+            "zh": "與紐西蘭簽訂的自由貿易協定",
+            "en": "Free trade agreement with New Zealand"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "第一次世界大戰期間軍用羊毛需求大增，政府在北海道推動綿羊養殖，產生的副產品羊肉因而轉化為在地料理。",
+        "hint_en": "During WWI, high demand for military wool led the government to promote sheep farming in Hokkaido, creating abundant mutton as a byproduct."
+      },
+      "culture_card": {
+        "zh": "大正時代日本政府為了自給軍用羊毛，推行「百萬頭綿羊產出計劃」，北海道成立許多種羊場。隨後為了消耗老羊肉，推廣以鑄鐵鍋搭配特製醬汁燒烤的吃法，成為今日的成吉思汗烤肉。",
+        "en": "During the Taisho era, Japan promoted sheep breeding in Hokkaido for military wool. To utilize the mutton byproduct, locals developed a method of grilling the meat on iron skillets with rich sauce, creating Jingisukan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札幌市時計台",
+        "en": "Sapporo Clock Tower"
+      },
+      "area": {
+        "zh": "北海道",
+        "en": "Hokkaido"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "札幌地標「札幌市時計台」建於明治時代，這座充滿美式開拓風格的木造建築最初的功能是什麼？",
+        "q_en": "Built in the Meiji era, the iconic wooden Sapporo Clock Tower features American design. What was its original purpose?",
+        "options": [
+          {
+            "zh": "札幌農學校演武場（體育館）",
+            "en": "Sapporo Agricultural College Drill Hall"
+          },
+          {
+            "zh": "北海道開拓使行政總部",
+            "en": "Hokkaido Development Commission Headquarters"
+          },
+          {
+            "zh": "札幌中央郵政與電報總局",
+            "en": "Sapporo Central Post and Telegraph Office"
+          },
+          {
+            "zh": "美國領事館官邸與駐辦處",
+            "en": "U.S. Consulate Residence and Office"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座建築原為北海道大學前身學校的學生體育館兼講堂，由首任副校長克拉克博士提議興建。",
+        "hint_en": "It served as a gymnasium and auditorium for students of the predecessor school of Hokkaido University, proposed by Dr. William S. Clark."
+      },
+      "culture_card": {
+        "zh": "札幌市時計台建於1878年，原為「舊札幌農學校演武場」。1881年加裝美製時鐘後成為報時地標。建築融合美式 balloon frame 工法，象徵明治維新時期北海道受美國專家技術指導的開拓史。",
+        "en": "Built in 1878 as the Drill Hall for Sapporo Agricultural College, a mechanical clock from Boston was added in 1881. Its American balloon-frame wooden construction reflects the US-guided development of Hokkaido."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "元祖札幌拉麵橫丁",
+        "en": "Ganso Sapporo Ramen Yokocho"
+      },
+      "area": {
+        "zh": "北海道",
+        "en": "Hokkaido"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "日本三大拉麵流派之一的「札幌味噌拉麵」，據傳第一碗味噌拉麵是主廚受哪道料理啟發而創作的？",
+        "q_en": "Sapporo is the birthplace of Miso Ramen. Which popular dish inspired the chef to create the very first bowl of Miso Ramen?",
+        "options": [
+          {
+            "zh": "豚汁（味噌豬肉蔬菜湯）",
+            "en": "Tonjiru (Miso pork vegetable soup)"
+          },
+          {
+            "zh": "石狩鍋（鮭魚味噌鍋）",
+            "en": "Ishikari Nabe (Salmon miso hot pot)"
+          },
+          {
+            "zh": "成吉思汗特製烤肉醬汁",
+            "en": "Jingisukan grilled meat sauce"
+          },
+          {
+            "zh": "博多豚骨白湯拉麵",
+            "en": "Hakata Tonkotsu pork bone ramen"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "創始人大宮守人應顧客要求，將拉麵麵條直接放入營養豐富的濃郁豬肉味噌湯中。",
+        "hint_en": "Founder Morito Omiya dropped ramen noodles directly into a customer's hearty bowl of pork miso soup upon request."
+      },
+      "culture_card": {
+        "zh": "1950年代，札幌「味之三平」拉麵店老闆大宮守人認為味噌對健康有益，應顧客要求將麵條放入「豚汁」（味噌豬肉湯）中，經過多次調整改良，正式創立了濃郁補給熱量的札幌味噌拉麵。",
+        "en": "In the 1950s, Morito Omiya, owner of 'Aji no Sanpei' in Sapporo, experimented by adding ramen noodles into Tonjiru (miso pork soup). This rich, warming creation became the origin of Sapporo Miso Ramen."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "松前城",
+        "en": "Matsumae Castle"
+      },
+      "area": {
+        "zh": "北海道",
+        "en": "Hokkaido"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北海道唯一的傳統日式城郭「松前城」，在江戶時代是統治北海道南部地區的哪個藩主所興建？",
+        "q_en": "Matsumae Castle is the only traditional Japanese castle in Hokkaido. Which domain ruled southern Hokkaido from here during the Edo period?",
+        "options": [
+          {
+            "zh": "松前藩",
+            "en": "Matsumae Domain"
+          },
+          {
+            "zh": "仙台藩",
+            "en": "Sendai Domain"
+          },
+          {
+            "zh": "南部藩",
+            "en": "Nanbu Domain"
+          },
+          {
+            "zh": "薩摩藩",
+            "en": "Satsuma Domain"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該藩被江戶幕府授予與愛努族進行貿易的獨佔特權，城池名稱即與該藩名稱相同。",
+        "hint_en": "This domain held exclusive trade rights with the Ainu people granted by the Tokugawa Shogunate, sharing its name with the castle."
+      },
+      "culture_card": {
+        "zh": "松前城（福山城）於1854年完工，是日本最晚興建的傳統日式木造城郭建築。江戶時代松前藩在此地統治蝦夷地南部，並掌控與原住民愛努族的所有獨佔商業貿易關係。",
+        "en": "Completed in 1854, Matsumae Castle (Fukuyama Castle) is Japan's last traditional style castle. The Matsumae Clan governed southern Ezo and controlled all exclusive trade with the indigenous Ainu during the Edo period."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "阿寒湖愛努村",
+        "en": "Lake Akan Ainu Kotan"
+      },
+      "area": {
+        "zh": "北海道",
+        "en": "Hokkaido"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北海道原住民愛努族（Ainu）的傳統竹製樂器「Mukkuri（竹口琴）」，主要利用什麼原理發出獨特聲音？",
+        "q_en": "The 'Mukkuri' is a traditional Ainu bamboo mouth harp. How is its distinctive resonant sound produced?",
+        "options": [
+          {
+            "zh": "拉扯附屬繩子帶動竹片震動並在口腔共鳴",
+            "en": "Pulling an attached string to vibrate the reed resonated by mouth"
+          },
+          {
+            "zh": "雙唇吹氣通過雙重竹管產生簧片震動",
+            "en": "Blowing air through double bamboo tubes to vibrate reeds"
+          },
+          {
+            "zh": "敲擊竹筒內部貼附的金屬片發聲",
+            "en": "Striking metal plates affixed inside the bamboo cylinder"
+          },
+          {
+            "zh": "用手指快速彈撥繃緊的動物腸線",
+            "en": "Plucking tight gut strings quickly with fingers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "演奏者將樂器置於嘴前，藉由拉扯紐繩引發竹舌振動，並改變口腔形狀來調節音色。",
+        "hint_en": "The player holds the frame at the mouth and jerks a string to vibrate the bamboo reed, altering mouth cavity shape to vary pitch."
+      },
+      "culture_card": {
+        "zh": "Mukkuri 是愛努族傳承已久的口琴樂器，長約15公分的竹片中央切出簧片，附有拉繩。演奏者將其放在嘴邊拉動繩子，利用口腔作為共鳴箱，能模擬風聲、鳥鳴與自然萬物的聲音。",
+        "en": "The Mukkuri is a traditional Ainu bamboo mouth harp. By jerking a string attached to a bamboo reed held near the open mouth, players use their oral cavity as a resonator to emulate sounds of wind and wildlife."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "俱知安町馬鈴薯發源地",
+        "en": "Kutchan Town (Danshaku Potato)"
+      },
+      "area": {
+        "zh": "北海道",
+        "en": "Hokkaido"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北海道著名的「男爵馬鈴薯」（Danshaku Imo），其名稱由來與哪位引進該品種的歷史人物爵位有關？",
+        "q_en": "Hokkaido's renowned 'Danshaku Potato' (Baron Potato) gets its name from the noble title of which historical figure who introduced it?",
+        "options": [
+          {
+            "zh": "川田龍吉男爵",
+            "en": "Baron Ryuchi Kawada"
+          },
+          {
+            "zh": "威廉·史密斯·克拉克男爵",
+            "en": "Baron William S. Clark"
+          },
+          {
+            "zh": "榎本武揚男爵",
+            "en": "Baron Takeaki Enomoto"
+          },
+          {
+            "zh": "黑田清隆男爵",
+            "en": "Baron Kiyotaka Kuroda"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位曾留學英國的實業家男爵於1908年將愛爾蘭馬鈴薯品種引進函館郊區試種成功。",
+        "hint_en": "This British-educated businessman and peer imported Irish seed potatoes to the Hakodate region in 1908."
+      },
+      "culture_card": {
+        "zh": "1908年，曾留學英國的川田龍吉男爵為了改善北海道貧瘠土地的農業產量，從美國引進 Irish Cobbler 馬鈴薯品種在函館農場試種成功。因口感綿密大受好評，被人們稱為「男爵馬鈴薯」。",
+        "en": "In 1908, Baron Ryuchi Kawada introduced the 'Irish Cobbler' potato variety from America to improve Hokkaido farming. Its rich texture gained huge popularity, earning it the moniker 'Danshaku (Baron) Potato'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "小樽運河與歷史建築群",
+        "en": "Otaru Canal and Historic District"
+      },
+      "area": {
+        "zh": "北海道",
+        "en": "Hokkaido"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "小樽以玻璃工藝與音樂盒聞名，這兩項產業最早是因為當地哪項傳統產業衰退後轉型而來的？",
+        "q_en": "Otaru is world-famous for glass craft and music boxes. These industries emerged after the decline of which local traditional industry?",
+        "options": [
+          {
+            "zh": "鯡魚捕撈業與運河倉儲業",
+            "en": "Herring fishing and canal warehousing"
+          },
+          {
+            "zh": "煤礦採掘業與鐵路運輸業",
+            "en": "Coal mining and rail transport"
+          },
+          {
+            "zh": "砂金開採業與金屬冶煉業",
+            "en": "Placer gold mining and metal smelting"
+          },
+          {
+            "zh": "北前船海運業與林木伐採業",
+            "en": "Kitamaebune shipping and logging"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "玻璃吹製最早是用來製作魚網上的玻璃浮球與煤油燈，運河沿岸的舊石造倉庫則改建為玻璃與音樂盒工坊。",
+        "hint_en": "Glassblowing originally produced glass floats for fishing nets and oil lamps, while old stone warehouses were repurposed into glass shops."
+      },
+      "culture_card": {
+        "zh": "明治至大正時期小樽因鯡魚捕撈與港口貿易盛極一時，玻璃製造業原本生產捕魚用玻璃浮球與石油燈。1950年代鯡魚資源枯竭後，小樽將舊倉庫與玻璃工藝轉型為觀光工藝品與音樂盒產業。",
+        "en": "During the Meiji and Taisho eras, Otaru thrived on herring fishing and shipping. Local glassblowing originally produced net floats and oil lamps. Following the herring crash in the 1950s, stone warehouses and glassworks were repurposed for tourism and music box crafts."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "民族共生象徵空間 UPOPOY",
+        "en": "Upopoy National Ainu Museum and Park"
+      },
+      "area": {
+        "zh": "白老町",
+        "en": "Shiraoi"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北海道原住民族阿伊努人（Ainu）傳統信仰中，有一項將養育的棕熊幼崽靈魂送回神靈世界的莊嚴祭儀，這項祭典稱為？",
+        "q_en": "In traditional Ainu faith, what is the solemn ritual called where the spirit of a raised bear cub is sent back to the spirit world?",
+        "options": [
+          {
+            "zh": "伊奧曼特 (Iomante)",
+            "en": "Iomante"
+          },
+          {
+            "zh": "阿寒湖火祭",
+            "en": "Akan Fire Festival"
+          },
+          {
+            "zh": "送火節",
+            "en": "Okuribi"
+          },
+          {
+            "zh": "熊祭神樂",
+            "en": "Kuma Kagura"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個詞彙在阿伊努語中意為「送靈」或「送神」。",
+        "hint_en": "This word in the Ainu language literally means 'to send away the spirit'."
+      },
+      "culture_card": {
+        "zh": "「伊奧曼特」是阿伊努人感謝神靈賜予肉與皮毛的傳統儀式。阿伊努人將熊視為前來人間作客的神靈（Kamuy），透過祭典表達恭敬奉還之意。",
+        "en": "'Iomante' is a traditional Ainu ceremony expressing gratitude to deities (Kamuy) who visited the human realm as animals, sending their spirits back with ritual gifts."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "五稜郭",
+        "en": "Goryokaku Fortress"
+      },
+      "area": {
+        "zh": "函館",
+        "en": "Hakodate"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "幕末時期爆發箱館戰爭，舊幕府軍在此成立了短暫的「蝦夷共和國」。這座西洋式星形要塞建築名稱為何？",
+        "q_en": "During the end of the Tokugawa shogunate, the former shogunate forces established the short-lived Republic of Ezo here. What is the name of this star-shaped fortress?",
+        "options": [
+          {
+            "zh": "五稜郭",
+            "en": "Goryokaku"
+          },
+          {
+            "zh": "松前城",
+            "en": "Matsumae Castle"
+          },
+          {
+            "zh": "松本城",
+            "en": "Matsumoto Castle"
+          },
+          {
+            "zh": "熊本城",
+            "en": "Kumamoto Castle"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "設計靈感源自歐洲近代防禦工程的「星形要塞」。",
+        "hint_en": "The design was inspired by European star fortresses of the modern era."
+      },
+      "culture_card": {
+        "zh": "五稜郭由蘭學者武田斐三郎設計，採西洋星形城郭結構以消滅槍砲死角。1869年箱館戰爭結束，象徵幕末動亂與舊幕府體系的終結。",
+        "en": "Designed by Takeda Hisaburo, Goryokaku used Western star-fort architecture to eliminate artillery blind spots. Its fall in the 1869 Battle of Hakodate marked the end of the samurai era."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札幌時計台",
+        "en": "Sapporo Clock Tower"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "札幌市區的木造歷史建築「札幌時計台」，最初在明治初期興建時，其實是作為哪所學校的演武場（體育館）？",
+        "q_en": "The wooden Sapporo Clock Tower built in the early Meiji period was originally constructed as a drill hall for which institution?",
+        "options": [
+          {
+            "zh": "札幌農學校",
+            "en": "Sapporo Agricultural College"
+          },
+          {
+            "zh": "北海道帝國大學",
+            "en": "Hokkaido Imperial University"
+          },
+          {
+            "zh": "函館商工學校",
+            "en": "Hakodate Commercial School"
+          },
+          {
+            "zh": "小樽高等商業學校",
+            "en": "Otaru Higher Commercial School"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這所學校曾邀請喊出名言「少年啊，要胸懷大志！」的克拉克博士任教。",
+        "hint_en": "Dr. William S. Clark, famous for 'Boys, be ambitious!', taught at this institution."
+      },
+      "culture_card": {
+        "zh": "札幌時計台原為1878年建成的札幌農學校演武場。1881年安裝美國波士頓製造的巨鐘後，百年來持續為札幌響起報時鐘聲。",
+        "en": "Built in 1878 as the drill hall for Sapporo Agricultural College, the tower's Boston-made clock mechanism was installed in 1881 and continues to chime to this day."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札幌成吉思汗烤肉",
+        "en": "Sapporo Jingisukan"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北海道代表性美食「成吉思汗烤肉」主要選用羊肉。這種飲食習慣的普及，與大正時期日本政府在北海道推行何種政策密切相關？",
+        "q_en": "Hokkaido's famous 'Jingisukan' features grilled mutton. The popularity of eating sheep meat was closely linked to which government policy implemented during the Taisho period?",
+        "options": [
+          {
+            "zh": "養綿羊推廣計劃",
+            "en": "Sheep Farming Promotion Plan"
+          },
+          {
+            "zh": "野生鹿群狩獵令",
+            "en": "Wild Deer Hunting Decree"
+          },
+          {
+            "zh": "養牛乳業振興案",
+            "en": "Cattle Dairy Industry Plan"
+          },
+          {
+            "zh": "拓殖開墾配給制",
+            "en": "Pioneer Reclamation Rationing"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "大正時期為了軍服與國防毛織品自給自足，政府推行了「百萬匹綿羊計畫」。",
+        "hint_en": "During the Taisho era, the government launched a campaign to raise sheep for military wool self-sufficiency."
+      },
+      "culture_card": {
+        "zh": "因應綿羊養殖計畫，北海道大量產出羊肉。為去除羊肉腥味，在地人開發出搭配特製醬汁與中央凸起鐵鍋煎烤的「成吉思汗烤肉」。",
+        "en": "To utilize mutton from domestic sheep farming initiatives, locals developed Jingisukan—cooking lamb with seasoned sauces on distinctive convex iron skillets."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大通公園",
+        "en": "Odori Park"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "享譽國際的「札幌雪祭」始於1950年，當時這項盛事最初是由哪一群人在大通公園堆雪雕而發起的？",
+        "q_en": "The internationally renowned Sapporo Snow Festival began in 1950. Who originally started the event by building snow sculptures in Odori Park?",
+        "options": [
+          {
+            "zh": "當地國高中生",
+            "en": "Local High School Students"
+          },
+          {
+            "zh": "駐日美軍軍官",
+            "en": "Stationed US Military Officers"
+          },
+          {
+            "zh": "開拓使官方技師",
+            "en": "Development Commission Engineers"
+          },
+          {
+            "zh": "北海道大學教授",
+            "en": "Hokkaido University Professors"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1950年時，幾位青少年在公園放置了僅僅 6 座雪雕，卻吸引了數萬人參觀。",
+        "hint_en": "In 1950, a few teenagers crafted just six snow statues, drawing tens of thousands of visitors."
+      },
+      "culture_card": {
+        "zh": "札幌雪祭起初由當地國高中生在大通公園擺放 6 座雪雕，配合打雪仗活動，沒想到大受歡迎，如今已發展為全球知名的冬季冰雪盛會。",
+        "en": "The Sapporo Snow Festival began when local students built six snow statues in Odori Park in 1950, rapidly growing into one of the world's premier winter festivals."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "網走監獄博物館",
+        "en": "Abashiri Prison Museum"
+      },
+      "area": {
+        "zh": "網走",
+        "en": "Abashiri"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明治時期明治政府在網走設立監獄，強迫服刑人員從事艱苦勞役，這些受刑人當時最主要的歷史貢獻是修築了什麼？",
+        "q_en": "In the Meiji era, prisoners in Abashiri Prison were forced into harsh labor. What was their major historic contribution to Hokkaido's infrastructure?",
+        "options": [
+          {
+            "zh": "貫穿北海道的中央道路",
+            "en": "The Central Highway across Hokkaido"
+          },
+          {
+            "zh": "函館港口防波堤",
+            "en": "Hakodate Port Breakwater"
+          },
+          {
+            "zh": "北海道鐵路環狀線",
+            "en": "Hokkaido Loop Railway Line"
+          },
+          {
+            "zh": "小樽運河防洪閘門",
+            "en": "Otaru Canal Floodgates"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "明治政府為開墾北海道並防範北方威脅，下令建造貫穿東西的陸路命脈。",
+        "hint_en": "The government built a crucial east-west road to open Hokkaido and strengthen northern defense."
+      },
+      "culture_card": {
+        "zh": "明治政府將重刑犯移送至網走監獄，在嚴寒惡劣環境下開鑿橫貫北海道的「中央道路」。這段艱辛歷史為北海道現代陸路交通奠定了關鍵基礎。",
+        "en": "Inmates from Abashiri Prison were subjected to grueling labor in severe winter conditions to carve out the Central Highway, vital for Hokkaido's modernization."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "小樽運河",
+        "en": "Otaru Canal"
+      },
+      "area": {
+        "zh": "小樽",
+        "en": "Otaru"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "小樽運河採用「填海造陸」形成的彎曲水道，於20世紀初啟用。當時運河興建的主要歷史目的為何？",
+        "q_en": "Built in the early 20th century using land reclamation, the curved Otaru Canal was originally constructed for which historical purpose?",
+        "options": [
+          {
+            "zh": "卸載駁船貨物與轉運",
+            "en": "Offloading barge cargo and transshipment"
+          },
+          {
+            "zh": "專供鯡魚養殖與加工",
+            "en": "Herring farming and processing"
+          },
+          {
+            "zh": "提供蒸汽火車冷卻水",
+            "en": "Providing cooling water for steam trains"
+          },
+          {
+            "zh": "防止海水倒灌侵襲市區",
+            "en": "Preventing seawater intrusion into the city"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "過去大型貨船無法直接靠岸，需透過小型無動力駁船穿梭於港口與倉庫之間。",
+        "hint_en": "Large ships couldn't dock directly, relying on small barges to move goods to stone warehouses."
+      },
+      "culture_card": {
+        "zh": "小樽運河於1923年完工，曾是北海道門戶與物資集散地。駁船直接駛入運河向沿岸石造倉庫卸貨，見證了小樽作為港口金融都市昔日的繁榮榮景。",
+        "en": "Completed in 1923, Otaru Canal allowed barges to transfer goods directly into coastal stone warehouses, marking the height of Otaru's commercial prosperity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "元祖札幌拉麵橫丁",
+        "en": "Ganso Sapporo Ramen Yokocho"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "日本味噌拉麵的發源地為札幌。戰後店家「味之三平」創辦人因顧客要求，將味噌湯加入哪種麵湯中，從而發明了味噌拉麵？",
+        "q_en": "Sapporo is the birthplace of Japanese miso ramen. Post-war, the founder of 'Aji no Sanpei' created miso ramen after customers asked him to add miso soup to which base?",
+        "options": [
+          {
+            "zh": "豚骨豬骨湯底",
+            "en": "Pork bone broth"
+          },
+          {
+            "zh": "清澈雞湯湯底",
+            "en": "Clear chicken broth"
+          },
+          {
+            "zh": "醬油豚骨湯底",
+            "en": "Soy sauce pork broth"
+          },
+          {
+            "zh": "昆布海鮮湯底",
+            "en": "Kelp and seafood broth"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "創辦人將味噌溶入原本濃郁的豚骨高湯中試驗。",
+        "hint_en": "The founder experimented by blending miso paste into rich pork bone broth."
+      },
+      "culture_card": {
+        "zh": "札幌「味之三平」創辦人大宮守人認為味噌極具營養價值，經多年試驗後於1950年代研發出味噌拉麵，成為日本拉麵飲食史上的重大創新。",
+        "en": "Morito Omiya, founder of 'Aji no Sanpei', recognized miso's nutritional benefits and created Miso Ramen in the 1950s, revolutionizing Japanese culinary culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北海道神宮",
+        "en": "Hokkaido Jingu"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明治天皇於1869年下詔祭祀「開拓三神」以保佑北海道開拓事業。北海道神宮境內除了開拓三神外，後來還增祀了哪一位歷史人物？",
+        "q_en": "Emperor Meiji decreed the worship of the Three Pioneering Deities in 1869 to bless Hokkaido's development. Besides these three, who was later enshrined here?",
+        "options": [
+          {
+            "zh": "明治天皇",
+            "en": "Emperor Meiji"
+          },
+          {
+            "zh": "德川家康",
+            "en": "Tokugawa Ieyasu"
+          },
+          {
+            "zh": "伊達政宗",
+            "en": "Date Masamune"
+          },
+          {
+            "zh": "島義勇",
+            "en": "Shima Yoshitake"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1964年（昭和39年），這名推動北海道近代化的帝王被加託增祀。",
+        "hint_en": "In 1964, the emperor who spearheaded Hokkaido's modern era was added to the shrine."
+      },
+      "culture_card": {
+        "zh": "北海道神宮原名「札幌神社」，主祀大國魂神、大那牟遲神與少彥名神。1964年增祀明治天皇後更名為北海道神宮，為北海道總鎮守。",
+        "en": "Originally named Sapporo Shrine, it enshrined three pioneering gods. In 1964, Emperor Meiji was added to honor his foundational role, renaming it Hokkaido Jingu."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "湯咖哩發源地",
+        "en": "Birthplace of Soup Curry"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北海道特色美食「湯咖哩」於1970年代在札幌崛起。這道料理最初是受哪兩種異國飲食文化的藥膳湯品啟發而研發出的？",
+        "q_en": "Hokkaido's specialty 'Soup Curry' emerged in Sapporo during the 1970s. It was originally inspired by medicinal soups from which two foreign culinary traditions?",
+        "options": [
+          {
+            "zh": "印度與印尼",
+            "en": "India and Indonesia"
+          },
+          {
+            "zh": "泰國與越南",
+            "en": "Thailand and Vietnam"
+          },
+          {
+            "zh": "新加坡與馬來西亞",
+            "en": "Singapore and Malaysia"
+          },
+          {
+            "zh": "韓國與中國",
+            "en": "Korea and China"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "結合了南亞香料咖哩與東南亞島國的香草藥膳湯（Soto）。",
+        "hint_en": "It combined South Asian spice curries with Southeast Asian herbal soups (such as Soto)."
+      },
+      "culture_card": {
+        "zh": "湯咖哩起源於札幌喫茶店「Ajanta」，創辦人將印度香料與印尼藥膳湯結合，打破日本傳統濃稠咖哩塊做法，以清爽香濃且富含在地新鮮蔬菜為特色。",
+        "en": "Originating at the Sapporo cafe 'Ajanta', Soup Curry blended Indian spices with Indonesian herbal soups, departing from thick roux curries to highlight fresh Hokkaido produce."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札幌時計台",
+        "en": "Sapporo Clock Tower"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "札幌時計台是北海道開拓史的重要標誌。這座著名的美式木造建築在西元 1878 年落成時，原本是用作什麼用途？",
+        "q_en": "The Sapporo Clock Tower is an iconic landmark of Hokkaido's pioneering era. What was its original purpose when completed in 1878?",
+        "options": [
+          {
+            "zh": "札幌農學校的演武場",
+            "en": "Drill hall of Sapporo Agricultural College"
+          },
+          {
+            "zh": "開拓使總部的辦公室",
+            "en": "Kaitakushi Headquarters Office"
+          },
+          {
+            "zh": "外籍顧問的總督官邸",
+            "en": "Foreign Advisor's Official Residence"
+          },
+          {
+            "zh": "札幌市民的集會會堂",
+            "en": "Sapporo City Community Assembly Hall"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與現今北海道大學的前身學校有關，當時做為學生體育課與室內訓練的場所。",
+        "hint_en": "It was related to the predecessor of Hokkaido University, used for physical education and indoor drills."
+      },
+      "culture_card": {
+        "zh": "札幌時計台最初為札幌農學校（現北海道大學）的「演武場」，由首任副校長克拉克博士提議興建。其美式簡約木造結構與1881年安裝的美國霍華德時鐘，見證了近代北海道的開拓史。",
+        "en": "Originally built as the drill hall for Sapporo Agricultural College (now Hokkaido University), suggested by Dr. William S. Clark. Its American wooden style and 1881 E. Howard clock witness Hokkaido's early modernization history."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "成吉思汗烤肉",
+        "en": "Jingisukan (Genghis Khan Mutton)"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北海道名產「成吉思汗烤肉」以特製凸起鐵鍋烤羊肉聞名。請問這道料理在大正至昭和初期於北海道普及的主因是什麼？",
+        "q_en": "Hokkaido's famous dish 'Jingisukan' features mutton grilled on a special convex iron plate. Why did mutton consumption become popular here in the early 20th century?",
+        "options": [
+          {
+            "zh": "政府推廣養羊提供軍用羊毛",
+            "en": "Government promoted sheep farming for military wool"
+          },
+          {
+            "zh": "蒙古移民傳入特有烹飪手法",
+            "en": "Mongolian immigrants introduced their recipe"
+          },
+          {
+            "zh": "引進外國觀光客的行銷策略",
+            "en": "A marketing strategy targeting foreign tourists"
+          },
+          {
+            "zh": "避免牛疫改採食用的備用肉",
+            "en": "An alternative meat source during a cattle plague"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "第一次世界大戰期間日本遇到羊毛進口危機，政府因而在北海道大力推動綿羊養殖計畫。",
+        "hint_en": "During WWI, Japan faced a wool import shortage, prompting government sheep-farming plans in Hokkaido."
+      },
+      "culture_card": {
+        "zh": "第一次世界大戰後日本為實現羊毛自給自足，在北海道設立養羊場。隨後為了處置肉質較硬的成年綿羊，發展出將羊肉浸泡醬汁或以鐵鍋搭配大量蔬菜炙烤的「成吉思汗烤肉」。",
+        "en": "After WWI, Japan aimed for wool self-sufficiency by raising sheep in Hokkaido. To utilize meat from mature sheep, locals created 'Jingisukan', marinating or grilling mutton with vegetables on specialized iron griddles."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "五稜郭",
+        "en": "Goryokaku Fort"
+      },
+      "area": {
+        "zh": "函館",
+        "en": "Hakodate"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於函館的五稜郭是日本第一座西洋式城郭。請問這座星形要塞在幕末時期，曾是哪一個短命政權的最後根據地？",
+        "q_en": "Goryokaku in Hakodate is Japan's first Western-style star fort. Which short-lived regime used it as its ultimate headquarters at the end of the Tokugawa Shogunate?",
+        "options": [
+          {
+            "zh": "蝦夷共和國",
+            "en": "Republic of Ezo"
+          },
+          {
+            "zh": "薩摩藩聯合軍",
+            "en": "Satsuma Allied Forces"
+          },
+          {
+            "zh": "琉球王國開拓團",
+            "en": "Ryukyu Kingdom Pioneers"
+          },
+          {
+            "zh": "奧羽越列藩同盟",
+            "en": "Ouetsu Reppan Domei"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "由舊幕府海軍總裁榎本武揚率領殘部成立，於箱館戰爭敗給新政府軍後覆滅。",
+        "hint_en": "Led by former Shogunate navy commander Takeaki Enomoto, it surrendered after the Battle of Hakodate."
+      },
+      "culture_card": {
+        "zh": "五稜郭興建於1866年，採用法國稜堡式防禦設計。1868年箱館戰爭爆發，舊幕府軍在此宣告成立「蝦夷共和國」，成為日本歷史上唯一短暫存在的政權總部，新政府軍攻陷後標誌著幕末動亂的結束。",
+        "en": "Built in 1866 with French star-fort architecture, Goryokaku became the seat of the short-lived Republic of Ezo during the 1868 Battle of Hakodate, marking the final conflict of the Meiji Restoration."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大通公園",
+        "en": "Odori Park"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "享譽國際的「札幌雪祭」每年吸引數百萬遊客。請問西元 1950 年第一屆雪祭舉辦時，最初是由誰在大通公園製作了 6 座雪雕？",
+        "q_en": "The world-famous Sapporo Snow Festival attracts millions of visitors. Who originally created the first six snow statues in Odori Park in 1950?",
+        "options": [
+          {
+            "zh": "當地國中生與高中生",
+            "en": "Local junior and senior high school students"
+          },
+          {
+            "zh": "駐日美軍工程部隊",
+            "en": "US Army engineering corps"
+          },
+          {
+            "zh": "北海道大學美術系師生",
+            "en": "Hokkaido University art faculty and students"
+          },
+          {
+            "zh": "札幌市役所官方雕刻師",
+            "en": "Official sculptors of Sapporo City Hall"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時並非專業雕刻家，而是由當地的年輕學生利用堆雪進行創作活動。",
+        "hint_en": "It was not professional sculptors, but local young students using piled snow for creative play."
+      },
+      "culture_card": {
+        "zh": "1950年戰後物資匱乏之際，當地中學生在札幌大通公園堆疊了6座雪雕，搭配打雪仗與打雪仗舞蹈，吸引了約5萬名市民參與。這場簡樸的學生活動後來演變為世界著名的雪景盛會。",
+        "en": "In 1950 post-war Hokkaido, local middle and high school students built 6 snow sculptures in Odori Park alongside snow fights, attracting 50,000 citizens and launching today's global festival."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "小樽運河",
+        "en": "Otaru Canal"
+      },
+      "area": {
+        "zh": "小樽",
+        "en": "Otaru"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "小樽的玻璃工藝享譽日本。這項產業最早是為了因應當地哪一項繁榮的經濟活動，進而大量生產浮球與油燈而發展起來的？",
+        "q_en": "Otaru is famous for its exquisite glassware. Which booming local industry originally drove the mass production of glass float balls and oil lamps here?",
+        "options": [
+          {
+            "zh": "鯡魚漁業",
+            "en": "Herring fishing"
+          },
+          {
+            "zh": "煤礦採掘",
+            "en": "Coal mining"
+          },
+          {
+            "zh": "泥炭開發",
+            "en": "Peat extraction"
+          },
+          {
+            "zh": "甜菜製糖",
+            "en": "Sugar beet refining"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "明治至大正時期小樽作為北海道北部重要的漁港，捕撈這種銀白色海魚帶來無數財富。",
+        "hint_en": "During the Meiji and Taisho eras, Otaru prospered as a hub port fishing for this silver fish."
+      },
+      "culture_card": {
+        "zh": "明治中期小樽因鯡魚捕撈業極度繁榮，玻璃廠開始大量製造浮球（浮標）與船用油燈。隨著鯡魚資源減少與電力普及，工廠轉型為精緻玻璃飾品與工藝品，形成了如今著名的浪漫玻璃小鎮。",
+        "en": "In the Meiji era, Otaru's booming herring fishery led to mass production of glass floaters and petroleum lamps. As fishing declined, artisans shifted to delicate glass crafts, shaping Otaru's identity today."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "網走監獄博物館",
+        "en": "Abashiri Prison Museum"
+      },
+      "area": {
+        "zh": "網走",
+        "en": "Abashiri"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明治時期設立的網走監獄曾囚禁許多重犯與政治犯。當時政府關押這些囚犯的主要目的之一，是強制他們進行哪項艱巨任務？",
+        "q_en": "Established during the Meiji era, Abashiri Prison held heavy criminals and political prisoners. What major arduous task were these inmates forced to complete?",
+        "options": [
+          {
+            "zh": "開闢貫穿北海道的中央道路",
+            "en": "Constructing the Central Road across Hokkaido"
+          },
+          {
+            "zh": "開鑿小樽運河與港口設施",
+            "en": "Excavating Otaru Canal and port facilities"
+          },
+          {
+            "zh": "建造函館五稜郭防禦要塞",
+            "en": "Building the Goryokaku defense fort"
+          },
+          {
+            "zh": "開采石狩炭田的地下煤礦",
+            "en": "Mining underground coal in Ishikari fields"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "為防範俄羅斯南下並加速北海道內部墾殖，急需聯絡旭川與網走之間的交通動線。",
+        "hint_en": "To defend against Russia and boost colonization, an inland road connecting Asahikawa and Abashiri was vital."
+      },
+      "culture_card": {
+        "zh": "明治政府為防禦北方邊境並加速開發，將千餘名囚犯移送至網走監獄。在極寒環境與嚴酷勞役下，囚犯們僅憑手工開鑿出長達200多公里的「中央道路」，為北海道基礎交通奠定了關鍵基石。",
+        "en": "To secure northern borders and spur development, Meiji authorities mobilized inmates at Abashiri Prison to construct the 200km Central Road under harsh arctic conditions, laying crucial infrastructure for Hokkaido."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北海道立文書館",
+        "en": "Hokkaido Prefectural Archives"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明治政府將「蝦夷地」改名為「北海道」。探險家松浦武四郎在擬定名稱時，參考了阿伊努語中代表「加在該地出生之人」的哪個詞彙？",
+        "q_en": "The Meiji government renamed Ezo to Hokkaido. Explorer Matsuura Takeshiro coined the name based on which Ainu word meaning 'person born in this land'?",
+        "options": [
+          {
+            "zh": "Kai (加伊)",
+            "en": "Kai"
+          },
+          {
+            "zh": "Moshiri (莫希利)",
+            "en": "Moshiri"
+          },
+          {
+            "zh": "Kotan (哥潭)",
+            "en": "Kotan"
+          },
+          {
+            "zh": "Kamuy (神威)",
+            "en": "Kamuy"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "原擬名稱為「北加伊道」，其中包含了阿伊努族原住民對自身的在地稱呼。",
+        "hint_en": "The original proposal was 'Hokkaido' written as '北加伊道', incorporating an Ainu local identifier."
+      },
+      "culture_card": {
+        "zh": "幕末探險家松浦武四郎深入蝦夷地調查，尊重阿伊努文化。他提出的「北加伊道」構想中，「Kai」取自阿伊努語中「出生於此的人」，後明治政府將「加伊」改為同音的「海」，正式訂名為「北海道」。",
+        "en": "Explorer Matsuura Takeshiro proposed 'Hokkai-do' (北加伊道), where 'Kai' stems from the Ainu phrase for 'people born on this land'. The Meiji government replaced 'Kai' with the kanji for 'sea' (海), forming modern Hokkaido."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "石狩川",
+        "en": "Ishikari River"
+      },
+      "area": {
+        "zh": "石狩",
+        "en": "Ishikari"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北海道經典鄉土料理「石狩鍋」以味噌湯底搭配鮭魚與蔬菜。請問這道傳統名菜最初起源於江戶時代的哪種場合？",
+        "q_en": "Ishikari Nabe is a traditional Hokkaido hot pot featuring salmon and vegetables in miso broth. What was the original setting for this dish during the Edo period?",
+        "options": [
+          {
+            "zh": "漁夫在岸邊將新鮮鮭魚切塊入鍋犒賞犒勞自己",
+            "en": "Fishermen cooking fresh salmon chunks in pots on riverbanks"
+          },
+          {
+            "zh": "開拓使宴請外國技術顧問的招待國宴",
+            "en": "State banquets hosted for foreign technical advisors"
+          },
+          {
+            "zh": "阿伊努族熊祭儀式結束後的祭祀饗宴",
+            "en": "Sacrificial feasts after Ainu bear ceremonies"
+          },
+          {
+            "zh": "淘金客在冬日山區禦寒的高熱量野餐",
+            "en": "High-calorie winter meals prepared by gold miners"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "石狩川河口是著名的鮭魚捕撈地，漁夫們在嚴寒的戶外就地取物煮湯取暖。",
+        "hint_en": "The mouth of Ishikari River was famous for salmon; fishermen boiled fresh catch outdoors to stay warm."
+      },
+      "culture_card": {
+        "zh": "江戶時代石狩川河口是鮭魚漁業重鎮。漁夫在捕魚空檔，將新鮮鮭魚連骨帶肉切塊，放入大鍋中與蔬菜一同以味噌燉煮，成為防寒補給體力的「石狩鍋」，後推廣至全北海道。",
+        "en": "During the Edo period, Ishikari River estuary was a salmon fishing hub. Fishermen simmered freshly chopped salmon with vegetables and miso in a big pot to combat cold weather, creating the classic Ishikari Nabe."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "登別地獄谷",
+        "en": "Noboribetsu Jigokudani"
+      },
+      "area": {
+        "zh": "登別",
+        "en": "Noboribetsu"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "登別地獄谷以豐富的溫泉與鬼怪傳說著稱。在當地的傳統信仰與吉祥物文化中，被稱為「湯鬼神」的鬼怪主要扮演著什麼樣的角色？",
+        "q_en": "Noboribetsu Jigokudani is famous for hot springs and demon folklore. In local tradition, what role do the red and blue demons known as 'Yukinjin' play?",
+        "options": [
+          {
+            "zh": "守護溫泉源頭並驅除厄運的吉神",
+            "en": "Deities guarding spring sources and dispelling bad luck"
+          },
+          {
+            "zh": "懲罰偷懶礦工與流氓的地獄使者",
+            "en": "Hell messengers punishing lazy miners"
+          },
+          {
+            "zh": "誘騙遊客落入地獄谷懸崖的惡靈",
+            "en": "Evil spirits luring tourists off cliffs"
+          },
+          {
+            "zh": "專門偷竊溫泉旅館泉水的妖怪",
+            "en": "Monsters stealing hot spring water from inns"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "雖然外表是威猛手持金棒的赤鬼與青鬼，但當地人將他們視為帶來好運與健康的神祇。",
+        "hint_en": "Despite their fierce appearance with iron clubs, locals treat these Red and Blue demons as benevolent guardians."
+      },
+      "culture_card": {
+        "zh": "登別地獄谷湧出多種優質溫泉，傳說中棲息於此的「湯鬼神」（Yukinjin）並非惡鬼，而是受閻魔大王指令守護泉源、祈求人們平安消災的保護神。每年夏季會舉辦「鬼花火」手筒煙火表演向其致敬。",
+        "en": "Noboribetsu's famous demons, 'Yukinjin', are benevolent figures in local lore sent by Enma Dai-O to protect the thermal waters and ward off evil, celebrated annually during the striking 'Demon Fireworks' (Oni Hanabi)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "釧路爐端燒起源地",
+        "en": "Kushiro Robatayaki Birthplace"
+      },
+      "area": {
+        "zh": "釧路",
+        "en": "Kushiro"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "釧路被視為「爐端燒」料理的重要發祥地之一。請問這道以炭火慢烤新鮮海鮮與蔬菜的特色飲食，最初是如何在釧路普及開來的？",
+        "q_en": "Kushiro is known as a primary birthplace of Robatayaki. How did this style of slow-charcoal-grilled seafood and vegetables originally become popular in Kushiro?",
+        "options": [
+          {
+            "zh": "遠洋漁師返港後在店內圍爐裏炭烤魚獲",
+            "en": "Ocean fishermen grilling fish around irori after returning"
+          },
+          {
+            "zh": "明治時代軍隊寒訓時發展出的野炊習慣",
+            "en": "Field cooking developed during military winter drills"
+          },
+          {
+            "zh": "將仙台傳入的烤仙台麩法改為烤海鮮",
+            "en": "Adapting Sendai's grilled gluten method to seafood"
+          },
+          {
+            "zh": "當地農夫為保存冬日蔬菜的炭火燻烤",
+            "en": "Local farmers smoke-drying winter vegetables over charcoal"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "釧路是日本著名的大型漁港，出海數月的漁夫回到陸地上喜歡圍著地爐放鬆飲食。",
+        "hint_en": "Kushiro is a major fishing port where fishermen returning from long voyages gathered around irori hearths."
+      },
+      "culture_card": {
+        "zh": "爐端燒（Robatayaki）起源可追溯至宮城縣，但於釧路發揚光大。釧路作為漁港，出港長達數月的水手返航後，極度渴望在圍爐裏（Irori）旁品嚐由廚師親手炭烤的現捕鮮魚與在地蔬菜，逐漸發展為獨特夜市文化。",
+        "en": "While rooted in Miyagi, Robatayaki truly flourished in Kushiro. Returning deep-sea fishermen gathered around hearths (irori) to enjoy freshly caught fish and vegetables slow-grilled on charcoal, creating Kushiro's signature dining style."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北海道立文書館",
+        "en": "Hokkaido Archives"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北海道在明治維新前被稱為「蝦夷地」。請問1869年時，探險家松浦武四郎參考了原住民愛奴族的語言，建議明治政府採用哪一個名稱演變為今日的「北海道」？",
+        "q_en": "Before the Meiji Restoration, Hokkaido was known as Ezo. In 1869, explorer Matsuura Takeshiro suggested a name based on Ainu terms, which ultimately evolved into modern Hokkaido. What was his original proposal?",
+        "options": [
+          {
+            "zh": "北加伊道",
+            "en": "Hokkai-dō (Kaii)"
+          },
+          {
+            "zh": "蝦夷州",
+            "en": "Ezoshu"
+          },
+          {
+            "zh": "北海郡",
+            "en": "Hokkai County"
+          },
+          {
+            "zh": "東夷道",
+            "en": "Touido"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "松浦武四郎結合愛奴語中對當地人的稱呼「Kaii」（加伊）與傳統路名命名。",
+        "hint_en": "He combined the Ainu term for local people 'Kaii' with traditional Japanese circuit naming rules."
+      },
+      "culture_card": {
+        "zh": "「加伊」是愛奴族對自我的尊稱。明治政府將「加」字改為同音的「海」，正式定名為「北海道」，象徵北方的海洋與廣袤大地。",
+        "en": "'Kaii' was an Ainu self-designation. The Meiji government replaced 'Kai' with the homophonic Kanji for 'ocean' (Kai), creating 'Hokkaido' to symbolize northern seas and land."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札幌啤酒園",
+        "en": "Sapporo Beer Garden"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北海道代表性美食「成吉思汗烤肉」以特製金屬鍋烤羊肉聞名。關於這道傳統庶民料理的文化背景與器具由來，下列何者為最普遍的歷史傳說？",
+        "q_en": "Hokkaido's iconic dish 'Jingisukan' features grilled mutton served on a uniquely shaped metal skillet. According to popular lore, what inspired the design of this traditional convex cooking plate?",
+        "options": [
+          {
+            "zh": "蒙古士兵的鐵帽頭盔",
+            "en": "Mongol soldiers' helmets"
+          },
+          {
+            "zh": "開拓使的採礦鐵鏟",
+            "en": "Development officers' shovels"
+          },
+          {
+            "zh": "愛奴族的捕魚鐵鍋",
+            "en": "Ainu fishing iron pots"
+          },
+          {
+            "zh": "捕鯨船的沉重鐵錨",
+            "en": "Whaling ships' anchors"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "相傳與遠征軍隊在野外作戰時就地取用裝備烤肉的形象有關。",
+        "hint_en": "Legend says it comes from soldiers using their headgear to grill meat in the field."
+      },
+      "culture_card": {
+        "zh": "凸起的鐵鍋能讓羊肉油脂滑落至邊緣蔬菜區。傳說其形狀源自蒙古軍隊將頭盔放在火上烤肉的習慣，明治政府推廣養羊後逐漸成為北海道代表美食。",
+        "en": "The domed skillet allows lamb fat to drain onto peripheral vegetables. Legend holds it reflects Mongol helmets used over campfires, becoming popular after Meiji sheep-farming initiatives."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大通公園",
+        "en": "Odori Park"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "全球知名的「札幌雪祭」每年吸引數百萬遊客。這項戰後興起的盛大冬節慶典，在1950年最初舉辦時是由哪一個群體發起並製作了最初的6座雪雕？",
+        "q_en": "The world-famous Sapporo Snow Festival attracts millions of visitors annually. When this iconic winter celebration first began in 1950, which group created the original six snow statues in Odori Park?",
+        "options": [
+          {
+            "zh": "當地中學與高中學生",
+            "en": "Local junior and senior high students"
+          },
+          {
+            "zh": "陸上自衛隊駐軍",
+            "en": "Japan Ground Self-Defense Force"
+          },
+          {
+            "zh": "美軍駐日盟軍部隊",
+            "en": "US Occupation Forces"
+          },
+          {
+            "zh": "北海道大學農學部",
+            "en": "Hokkaido University Agriculture Department"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "起初只是當地學生利用棄置在公園的積雪所進行的創意活動。",
+        "hint_en": "It began as a creative event using discarded city snow by local school youth."
+      },
+      "culture_card": {
+        "zh": "第一屆雪祭由當地中高中生在大通公園製作6座雪雕，搭配雪球大戰與打雪仗吸引上萬居民，後來自衛隊加入製作大型雪雕才發展為國際盛會。",
+        "en": "The 1st festival featured six snow statues built by local students, attracting over 50,000 residents. It later expanded internationally with Self-Defense Force involvement."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "五稜郭公園",
+        "en": "Goryokaku Park"
+      },
+      "area": {
+        "zh": "函館",
+        "en": "Hakodate"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於函館的星形要塞「五稜郭」是日本幕末歷史的關鍵舞台。請問這座結合西洋工法的稜堡要塞，曾是歷史上短暫存在的哪一個政權之最後據點？",
+        "q_en": "The star-shaped Goryokaku fortress in Hakodate is a critical site in Bakumatsu history. This Western-style citadel served as the final stronghold for which short-lived historical regime?",
+        "options": [
+          {
+            "zh": "蝦夷共和國",
+            "en": "Republic of Ezo"
+          },
+          {
+            "zh": "琉球王國",
+            "en": "Ryukyu Kingdom"
+          },
+          {
+            "zh": "會津藩同盟",
+            "en": "Aizu Clan Alliance"
+          },
+          {
+            "zh": "薩摩軍政府",
+            "en": "Satsuma Military Government"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "由舊幕府軍的榎本武揚等人成立，為東亞史上第一個經由選出元首的政權。",
+        "hint_en": "Established by former shogunate navy officer Enomoto Takeaki, featuring East Asia's first presidential election."
+      },
+      "culture_card": {
+        "zh": "1868年箱館戰爭爆發，舊幕府軍於此建立「蝦夷共和國」。最終新政府軍攻陷五稜郭，結束了幕末戰亂與舊幕府體制，確立新政府對北海道的統治。",
+        "en": "During the 1868 Hakodate War, former shogunate forces established the short-lived Republic of Ezo here. Its defeat marked the absolute end of feudal shogunate rule in Japan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札幌市時計台",
+        "en": "Sapporo Clock Tower"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "札幌市時計台被列為日本重要文化財。這座木造洋樓建築原本並不是獨立的鐘樓，請問它在明治時期建造時的初始功能為何？",
+        "q_en": "Sapporo Clock Tower is a designated Important Cultural Property of Japan. Originally built during the Meiji era, this wooden Western-style building was not initially built as a standalone clock tower. What was its original purpose?",
+        "options": [
+          {
+            "zh": "札幌農學校的演武場",
+            "en": "Sapporo Agricultural College drill hall"
+          },
+          {
+            "zh": "開拓使的總裁辦公廳舍",
+            "en": "Kaitakushi Development Commission HQ"
+          },
+          {
+            "zh": "美軍駐軍指揮部與軍樂堂",
+            "en": "US Military Command Hall"
+          },
+          {
+            "zh": "北海道鐵路運營管理總局",
+            "en": "Hokkaido Railway Administration HQ"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與著名外籍學者威廉·史密斯·克拉克（Dr. Clark）任教的學校密切相關。",
+        "hint_en": "It was built for the academy associated with the famous educator Dr. William S. Clark."
+      },
+      "culture_card": {
+        "zh": "鐘樓建於1878年，原為札幌農學校（現北海道大學）的「演武場」，用於學生軍事訓練與開學典禮。1881年才安裝由美國波士頓製造的大鐘。",
+        "en": "Built in 1878 as the drill hall for Sapporo Agricultural College (now Hokkaido University), it was used for military training and events before its Boston-made clock was installed in 1881."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札幌湯咖哩發祥地",
+        "en": "Birthplace of Sapporo Soup Curry"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "「湯咖哩」是北海道獨特的飲食名物。與傳統濃稠的日式咖哩不同，這種講求藥膳香料與大塊在地蔬菜的湯狀咖哩，最早源自於1970年代札幌的哪種飲食概念？",
+        "q_en": "'Soup Curry' is a distinct culinary icon of Hokkaido. Unlike thick Japanese curry, this aromatic, broth-based dish filled with large chunks of local vegetables originated in 1970s Sapporo based on which concept?",
+        "options": [
+          {
+            "zh": "印度與斯里蘭卡的藥膳養生湯",
+            "en": "Indian & Sri Lankan medicinal herb soups"
+          },
+          {
+            "zh": "法國法式濃湯改良的船員餐",
+            "en": "Modified French bisque for sailors"
+          },
+          {
+            "zh": "愛奴族煮魚湯與日式咖哩融合",
+            "en": "Ainu fish soup fused with curry"
+          },
+          {
+            "zh": "美軍留下的罐頭濃湯再料理",
+            "en": "Repurposed US canned chowder"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "創始店家最初將其作為一種帶有藥草功效的健康補湯推出。",
+        "hint_en": "The pioneer restaurant originally marketed it as a health-boosting herbal soup."
+      },
+      "culture_card": {
+        "zh": "1971年札幌茶館「Ajanta」推出結合印度醫學與斯里蘭卡香料的藥膳湯，後來其他店家加入大塊蔬菜與雞腿，發展成今日馳名的北海道湯咖哩文化。",
+        "en": "In 1971, Sapporo coffee shop 'Ajanta' introduced medicinal herb soup inspired by Indian and Sri Lankan spices. Other shops added large vegetables and chicken legs, shaping Hokkaido's famous soup curry."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "網走監獄博物館",
+        "en": "Abashiri Prison Museum"
+      },
+      "area": {
+        "zh": "網走",
+        "en": "Abashiri"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明治時期政府在北海道網走設立監獄關押重刑犯與政治犯。在北海道極地開拓史中，這些網走囚犯在極端嚴寒的環境下承擔了哪一項至關重要的基礎建設工作？",
+        "q_en": "During the Meiji era, the government established Abashiri Prison to detain severe offenders and political dissidents. Under harsh freezing conditions, what crucial infrastructure role did these inmates perform for Hokkaido's development?",
+        "options": [
+          {
+            "zh": "開鑿貫穿東西的中央道路",
+            "en": "Excavating the Central Road across Hokkaido"
+          },
+          {
+            "zh": "鋪設函館至札幌的第1號鐵道",
+            "en": "Laying the 1st railway between Hakodate and Sapporo"
+          },
+          {
+            "zh": "建造小樽港口的防波堤石牆",
+            "en": "Constructing Otaru Port's breakwater stone walls"
+          },
+          {
+            "zh": "採伐十勝平原的大規模原始林",
+            "en": "Logging primal forests in the Tokachi Plain"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "為防範俄羅斯入侵，囚犯們以極快速度修築了連接旭川與網走的大幹道。",
+        "hint_en": "To defend against potential Russian invasion, prisoners rushed to build a major trunk road connecting Asahikawa and Abashiri."
+      },
+      "culture_card": {
+        "zh": "明治政府為防禦北方軍事威脅，動用數千名囚犯在嚴寒中強行開鑿貫穿北海道的「中央道路」。許多囚犯因而殉職，這段歷史被視為北海道開發最沉重的代價。",
+        "en": "To counter northern military threats, Meiji authorities used thousands of prisoners to carve the 'Central Road' through harsh winters. Many died during construction, marking a poignant chapter in Hokkaido's development."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "小樽運河與鰊御殿",
+        "en": "Otaru Canal & Herring Mansions"
+      },
+      "area": {
+        "zh": "小樽",
+        "en": "Otaru"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "小樽在明治至大正時期曾是北海道最繁華的港口城市。當時許多漁業大亨靠著捕撈並加工哪一種海鮮累積巨大財富，甚至建造了極盡奢華的「御殿」建築？",
+        "q_en": "Otaru was Hokkaido's wealthiest port city during the Meiji and Taisho eras. Many fishing tycoons accumulated vast fortunes from harvesting and processing which type of seafood, even building lavish mansions called 'Goten'?",
+        "options": [
+          {
+            "zh": "太平洋鯡魚",
+            "en": "Pacific Herring"
+          },
+          {
+            "zh": "帝王蟹",
+            "en": "King Crab"
+          },
+          {
+            "zh": "鮭魚",
+            "en": "Pacific Salmon"
+          },
+          {
+            "zh": "北海道扇貝",
+            "en": "Hokkaido Scallop"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種魚除了製成食品，大量作為農田肥糧銷往本州，稱為「鰊魚」。",
+        "hint_en": "This fish was processed into dried fertilizer shipped to mainland Japan, locally called 'Nishin'."
+      },
+      "culture_card": {
+        "zh": "19世紀末至20世紀初，小樽鯡魚捕撈業迎來鼎盛期。鯡魚不僅是食物，更是提煉魚油與製作肥料的貴重資源。漁主興建的「鰊御殿」至今仍見證當時的黃金時代。",
+        "en": "From late 19th to early 20th century, Otaru's herring fishing peaked. Herring was processed into fertilizer and oil. Rich owners built luxurious 'Herring Mansions' (Nishin Goten) that still stand today."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "登別地獄谷",
+        "en": "Noboribetsu Jigokudani"
+      },
+      "area": {
+        "zh": "登別",
+        "en": "Noboribetsu"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "登別溫泉地獄谷以火山地貌聞名。當地傳統文化中，將原本令人畏懼的「鬼」轉化為守護神「湯鬼神」。請問湯鬼神在當地祭典中手持手筒花火主要具有何種宗教象徵意涵？",
+        "q_en": "Noboribetsu Jigokudani is famous for volcanic geothermal terrain. Local tradition reinterprets fearsome demons (Oni) into protective spirits called 'Yukijin'. What is the main spiritual meaning when Yukijin launch handheld fireworks in local summer rituals?",
+        "options": [
+          {
+            "zh": "祈求溫泉源源不絕與驅邪祈福",
+            "en": "Praying for abundant hot springs & repelling evil"
+          },
+          {
+            "zh": "紀念火山爆發中罹難的礦工靈魂",
+            "en": "Commemorating miners died in eruptions"
+          },
+          {
+            "zh": "向愛奴族神靈祈求冬雪早日降臨",
+            "en": "Praying to Ainu gods for early winter snow"
+          },
+          {
+            "zh": "慶祝藩主收復地獄谷之領地",
+            "en": "Celebrating the feudal lord's conquest of the valley"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "赤鬼與青鬼發射火花，代表用聖火洗滌厄運並守護溫泉源頭。",
+        "hint_en": "Red and blue demons launch fire to purify bad luck with sacred flames and protect hot spring waters."
+      },
+      "culture_card": {
+        "zh": "登別的「湯鬼神」是溫泉的守護神。每年夏季的「地獄谷鬼花火」祭典中，鬼神會施放手筒花火，以熊熊烈火為民眾祈求消災解厄、無病息災與溫泉湧出。",
+        "en": "'Yukijin' are warm guardian demons of Noboribetsu's springs. During the summer Oni Hanabi festival, these demons light handheld fireworks to ward off evil and ensure endless hot spring water flows."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "白色戀人公園",
+        "en": "Shiroi Koibito Park"
+      },
+      "area": {
+        "zh": "札幌",
+        "en": "Sapporo"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北海道知名伴手禮「白色戀人」餅乾名稱浪漫。請問這款貓舌餅乾夾心白巧克力甜點的名稱由來，據說源自創辦人在某個冬日看到哪一種景色時脫口而出的讚歎？",
+        "q_en": "Hokkaido's famous souvenir cookie 'Shiroi Koibito' (White Lover) has a romantic name. According to company history, what winter scene inspired the founder to utter the phrase that gave birth to this brand name?",
+        "options": [
+          {
+            "zh": "滿天大雪紛飛的冬日天空",
+            "en": "Falling snow from a winter sky"
+          },
+          {
+            "zh": "滑雪場上相擁的情侶背影",
+            "en": "Couples embracing on a ski slope"
+          },
+          {
+            "zh": "小樽運河倒映的雪白燈火",
+            "en": "White snow reflection in Otaru Canal"
+          },
+          {
+            "zh": "大雪山山頂未融的初雪",
+            "en": "First snowfall atop Mount Daisetsu"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "創辦人從外面滑雪歸來時，看到天空下起的雪花而感歎「白色戀人們降下來了」。",
+        "hint_en": "Returning home on a snowy evening, the founder looked at falling snowflakes and exclaimed 'White lovers are falling!'"
+      },
+      "culture_card": {
+        "zh": "1976年石屋製菓創辦人柿村秀公滑雪回家時，看見白雪紛飛脫口說出「白色戀人們降下來了！」，因而誕生此名。北海道豐富的乳製品與優質麵粉成就了優質洋菓子產業。",
+        "en": "In 1976, Ishiya founder Yukimasa Kakimura returned home in a snowfall and said, 'The white lovers are falling!' Hokkaido's abundant dairy and wheat built its renowned Western confectionery culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北海道開拓紀念碑",
+        "en": "Hokkaido Development Memorial"
+      },
+      "area": {
+        "zh": "札幌市",
+        "en": "Sapporo City"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明治政府探險家松浦武四郎在擬定「北海道」名稱時，參考了阿伊努人對這片土地的稱呼。請問「加伊（Kai）」在阿伊努語中代表什麼意思？",
+        "q_en": "When explorer Takeshiro Matsuura suggested the name 'Hokkaido,' he referenced an Ainu term. What does the word 'Kai' mean in the Ainu language?",
+        "options": [
+          {
+            "zh": "生於斯之地的人",
+            "en": "People born on this land"
+          },
+          {
+            "zh": "被冰雪覆蓋的大地",
+            "en": "Land covered in ice and snow"
+          },
+          {
+            "zh": "北方熊隻棲息之所",
+            "en": "Habitat of northern bears"
+          },
+          {
+            "zh": "盡頭的火山島嶼",
+            "en": "Volcano island at the edge"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "松浦武四郎尊重原住民文化，將「Kai」解讀為在這片土地上出生的居民。",
+        "hint_en": "Matsuura interpreted 'Kai' based on how Ainu people referred to those born in this region."
+      },
+      "culture_card": {
+        "zh": "1869年明治政府設立開拓使，採納松浦武四郎建議，結合「北」、「加伊（Kai）」與「道」，正式將蝦夷地更名為「北海道」。",
+        "en": "In 1869, the Meiji government adopted Matsuura's suggestion combining 'North', 'Kai', and 'Circuit' to rename Ezo as 'Hokkaido'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札幌市時計台",
+        "en": "Sapporo Clock Tower"
+      },
+      "area": {
+        "zh": "札幌市",
+        "en": "Sapporo City"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "札幌市時計台是北海道開拓時期的標誌性建築。這棟美式木造建築在1878年竣工時，最初的用途是作為哪一個機構的演武場（體育館）？",
+        "q_en": "The Sapporo Clock Tower is an iconic Meiji-era wooden structure completed in 1878. What was its original purpose when built?",
+        "options": [
+          {
+            "zh": "札幌農學校",
+            "en": "Sapporo Agricultural College"
+          },
+          {
+            "zh": "北海道廳舍",
+            "en": "Hokkaido Government Office"
+          },
+          {
+            "zh": "總督府軍事基地",
+            "en": "Governor-General Military Base"
+          },
+          {
+            "zh": "開拓使貿易商會",
+            "en": "Kaitakushi Trading Firm"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該機構首任副校長正是喊出名言「少年啊，要胸懷大志！」的克拉克博士。",
+        "hint_en": "The school's first vice-principal was Dr. William S. Clark, famous for saying 'Boys, be ambitious!'"
+      },
+      "culture_card": {
+        "zh": "札幌時計台原為札幌農學校（現北海道大學）演武場，由首任教頭威廉·惠勒設計，至今每小時仍會敲響鍾聲。",
+        "en": "Originally the drill hall of Sapporo Agricultural College, the building was designed by William Wheeler and still chimes on the hour today."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "函館五稜郭",
+        "en": "Hakodate Goryokaku"
+      },
+      "area": {
+        "zh": "函館市",
+        "en": "Hakodate City"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "函館五稜郭是日本第一座西洋式城郭，也是幕末「箱館戰爭」的最終戰場。請問當時由舊幕府軍所成立的短暫政權稱作什麼？",
+        "q_en": "Goryokaku was Japan's first Western-style star fort and the final battleground of the Boshin War. What was the temporary regime declared by the former Shogunate forces?",
+        "options": [
+          {
+            "zh": "蝦夷共和國",
+            "en": "Republic of Ezo"
+          },
+          {
+            "zh": "北海武士聯邦",
+            "en": "Hokkai Samurai Federation"
+          },
+          {
+            "zh": "箱館總督府",
+            "en": "Hakodate Shogunate Office"
+          },
+          {
+            "zh": "奧羽越列藩同盟",
+            "en": "Ouetsu Reppan Domei"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "由榎本武揚領導，是亞洲第一個經過民選投票產生的政權。",
+        "hint_en": "Led by Enomoto Takeaki, it is considered the first democratically elected regime in Asia."
+      },
+      "culture_card": {
+        "zh": "1868年幕府將領榎本武揚與新選組副長土方歲三率軍佔領五稜郭，成立「蝦夷共和國」，雖僅維持半年，但成為日本近代史重要轉捩點。",
+        "en": "In 1868, Enomoto Takeaki and Hijikata Toshizo took over Goryokaku to establish the short-lived Republic of Ezo."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北海道成吉思汗烤肉",
+        "en": "Hokkaido Jingisukan"
+      },
+      "area": {
+        "zh": "北海道全境",
+        "en": "Hokkaido Prefecture"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "烤羊肉是北海道最具代表性的鄉土料理「成吉思汗」。明治政府當初在北海道大面積興建養羊場，最主要的政策目的為何？",
+        "q_en": "Jingisukan (grilled mutton) is Hokkaido's representative local cuisine. What was the Meiji government's main original goal for encouraging sheep farming in Hokkaido?",
+        "options": [
+          {
+            "zh": "提供軍服與毛織品原料",
+            "en": "Supply wool for military uniforms"
+          },
+          {
+            "zh": "改善開拓民的蛋白質飲食",
+            "en": "Improve protein sources for settlers"
+          },
+          {
+            "zh": "作為外銷歐洲的農產品",
+            "en": "Export agricultural goods to Europe"
+          },
+          {
+            "zh": "替換當地阿伊努人的獵鹿習慣",
+            "en": "Replace traditional Ainu deer hunting"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時政府因應軍事與近代化需求，急需自給自足的毛織業原料。",
+        "hint_en": "The government needed self-sufficient wool production for military clothing during the modernization era."
+      },
+      "culture_card": {
+        "zh": "一戰期間日本毛織品進口中斷，政府在北海道推廣養羊。為消耗多餘羊肉，發展出用凸起鐵鍋煎烤羊肉的「成吉思汗」飲食文化。",
+        "en": "Wool import shortages during WWI led to Hokkaido sheep farming. Excess mutton led to the creation of Jingisukan grilled on convex iron skillets."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札幌雪祭",
+        "en": "Sapporo Snow Festival"
+      },
+      "area": {
+        "zh": "札幌市",
+        "en": "Sapporo City"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "札幌雪祭是全球聞名的冬季盛事。1950年第一屆雪祭在大通公園舉行時，最初是由誰在這裡製作了幾尊雪雕而開啟序幕？",
+        "q_en": "The Sapporo Snow Festival is a world-famous winter event. In 1950, who created the initial set of snow sculptures in Odori Park to mark its beginning?",
+        "options": [
+          {
+            "zh": "當地中學生與高中生",
+            "en": "Local junior high and high school students"
+          },
+          {
+            "zh": "北海道開拓使陸軍",
+            "en": "Hokkaido Kaitakushi Army"
+          },
+          {
+            "zh": "國際雕塑藝術家",
+            "en": "International sculpture artists"
+          },
+          {
+            "zh": "大通公園維護工人",
+            "en": "Odori Park maintenance workers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當年僅有6座由學生製作的雪雕，卻吸引了超過五萬名市民參與打雪仗與活動。",
+        "hint_en": "Just 6 snow statues built by local students attracted over 50,000 citizens for snow fights and events."
+      },
+      "culture_card": {
+        "zh": "1950年戰後物資匱乏，當地中學生在大通公園雕塑了6座雪雕，搭配打雪仗與營火會，意外引發熱烈迴響，演變成如今國際級雪祭。",
+        "en": "In 1950, local students built 6 snow sculptures at Odori Park during post-war hardship, sparking a tradition that became a major international festival."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "網走監獄博物館",
+        "en": "Abashiri Prison Museum"
+      },
+      "area": {
+        "zh": "網走市",
+        "en": "Abashiri City"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明治時期北海道興建貫穿東西的「中央道路」時，主要動用了大量網走監獄的囚犯。這段歷史在當時被稱作極其殘酷的勞動，其背景原因為何？",
+        "q_en": "During the Meiji era, construction of Hokkaido's 'Central Road' heavily relied on Abashiri prisoners. Why was this forced labor so harsh and urgent?",
+        "options": [
+          {
+            "zh": "防範沙俄南下侵略的軍事防禦需求",
+            "en": "Military defense against Russian southward expansion"
+          },
+          {
+            "zh": "為了開採網走大量發現的金礦",
+            "en": "To mine vast gold deposits discovered in Abashiri"
+          },
+          {
+            "zh": "配合天皇親臨北海道巡視的時程",
+            "en": "In time for the Emperor's official visit"
+          },
+          {
+            "zh": "運送石狩川的鮭魚至函館港口",
+            "en": "To transport Ishikari River salmon to Hakodate Port"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時政府擔心北方的帝國主義強權隨時會搶佔北海道。",
+        "hint_en": "The Meiji government feared northern imperial forces might invade Hokkaido without quick infrastructure."
+      },
+      "culture_card": {
+        "zh": "為了應對沙俄威脅，明治政府以高壓手段命令重刑犯在嚴寒中開鑿中央道路，短短幾個月內因極度疲勞與凍傷導致數百人殉職。",
+        "en": "Fearing Russian expansion, Meiji authorities forced prisoners to carve out the Central Road under extreme conditions, leading to hundreds of casualties."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "小樽運河與玻璃工藝",
+        "en": "Otaru Canal and Glass Craft"
+      },
+      "area": {
+        "zh": "小樽市",
+        "en": "Otaru City"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "小樽現在以玻璃工藝聞名，但最初小樽發展玻璃製造業，主要不是為了觀光工藝品，而是為了製作哪兩種與在地產業密切相關的物品？",
+        "q_en": "Otaru is renowned for glass craftsmanship. Originally, glassmaking in Otaru was not for tourism, but to produce which two functional items for local industries?",
+        "options": [
+          {
+            "zh": "煤油燈與鯡魚漁業浮球",
+            "en": "Kerosene lamps and herring fishing floats"
+          },
+          {
+            "zh": "清酒瓶與葡萄酒高腳杯",
+            "en": "Sake bottles and wine glasses"
+          },
+          {
+            "zh": "建築窗戶與火車車燈",
+            "en": "Building windows and train headlights"
+          },
+          {
+            "zh": "醬油瓶與海藥浸泡罐",
+            "en": "Soy sauce bottles and medicinal jars"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "一種用於夜晚照明，另一種用於捕捉小樽盛產的魚類。",
+        "hint_en": "One was used for lighting before electricity, and the other for floats in herring fishing."
+      },
+      "culture_card": {
+        "zh": "19世紀末小樽作為鯡魚漁港與物流中心，大量需求玻璃煤油燈與浮球。隨著鯡魚衰退與電力普及，工匠轉型為製作精美玻璃藝術品。",
+        "en": "In the late 19th century, Otaru's fishing boom required glass oil lamps and net floats. As fishing declined, glassmakers shifted to decorative arts."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "石狩鍋起源地",
+        "en": "Birthplace of Ishikari Nabe"
+      },
+      "area": {
+        "zh": "石狩市",
+        "en": "Ishikari City"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北海道名物「石狩鍋」是以鮭魚為主料的味噌火鍋。這道料理最早是由誰在烹煮鮭魚湯時，因加入味噌與野菜而演變為今日的經典風味？",
+        "q_en": "Ishikari Nabe is a famous Hokkaido salmon miso hotpot. Who originally created this dish by adding miso and vegetables to salmon soup?",
+        "options": [
+          {
+            "zh": "石狩川捕鮭魚的漁夫",
+            "en": "Salmon fishermen of the Ishikari River"
+          },
+          {
+            "zh": "札幌農學校的留學生",
+            "en": "International students at Sapporo Agricultural College"
+          },
+          {
+            "zh": "五稜郭幕府軍的補給兵",
+            "en": "Supply soldiers of Goryokaku Shogunate forces"
+          },
+          {
+            "zh": "箱館港口的外國商人",
+            "en": "Foreign merchants at Hakodate Port"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "江戶時代這群勞作者在嚴寒的河口捕魚後，會將新鮮鮭魚塊拋入大鍋煮成美味料理犒賞自己。",
+        "hint_en": "Edo-period fishermen working at the river mouth cooked fresh salmon chunks in large pots after tough hauls."
+      },
+      "culture_card": {
+        "zh": "江戶時代石狩川口是鮭魚捕撈重鎮。漁夫們將新鮮鮭魚切塊，連同骨頭、豆腐與高麗菜加入味噌煮成「漁夫鍋」，成為石狩鍋的前身。",
+        "en": "During the Edo period, Ishikari River fishermen cooked fresh salmon cutoffs with vegetables and miso in big pots, originating the famous Ishikari Nabe."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "札幌味噌拉麵發源地",
+        "en": "Origin of Sapporo Miso Ramen"
+      },
+      "area": {
+        "zh": "札幌市",
+        "en": "Sapporo City"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "日本味噌拉麵的發源地就是札幌。1950年代「味之三平」創辦人大宮守人之所以想到把麵條加入味噌湯中，是受到了哪一種餐點的啟發？",
+        "q_en": "Sapporo is the birthplace of Japanese Miso Ramen. In the 1950s, Morito Omiya, founder of 'Aji no Sanpei', was inspired to add noodles to miso soup after reading about what dish?",
+        "options": [
+          {
+            "zh": "瑞士起司火鍋與日式豚汁",
+            "en": "Swiss fondue and Japanese Tonjiru"
+          },
+          {
+            "zh": "中國炸醬麵與擔擔麵",
+            "en": "Chinese Zhajiangmian and Dandanmian"
+          },
+          {
+            "zh": "俄羅斯羅宋湯與馬鈴薯湯",
+            "en": "Russian Borscht and potato soup"
+          },
+          {
+            "zh": "美軍營區牛肉燉湯",
+            "en": "US military beef stew"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "店主認為「味噌是健康食品」，並深受豬肉蔬菜味噌湯（豚汁）與外國起司文化的啟發。",
+        "hint_en": "The founder believed miso was healthy and was inspired by Tonjiru (miso soup with pork/veggies) and Swiss fondue."
+      },
+      "culture_card": {
+        "zh": "1955年「味之三平」創辦人大宮守人提倡「味噌營養說」，嘗試將拉麵揉合豚汁味噌湯，歷經多次調配，終於發明了橫掃日本的札幌味噌拉麵。",
+        "en": "In 1955, Morito Omiya created Miso Ramen at 'Aji no Sanpei' by combining ramen noodles with rich pork-miso soup, establishing a legendary noodle style."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hok_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "登別地獄谷",
+        "en": "Noboribetsu Jigokudani"
+      },
+      "area": {
+        "zh": "登別市",
+        "en": "Noboribetsu City"
+      },
+      "scene_img": "assets/hokkaido/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "登別溫泉區隨處可見赤鬼與青鬼的雕像。根據在地傳說，這些名為「湯鬼神」的魔鬼在登別溫泉扮演著什麼樣的正面角色？",
+        "q_en": "Red and blue demon statues can be seen all over Noboribetsu Onsen. According to local folklore, what positive role do these 'Yukijin' demons serve?",
+        "options": [
+          {
+            "zh": "驅除災厄並守護溫泉源頭",
+            "en": "Warding off evil and protecting hot spring sources"
+          },
+          {
+            "zh": "吸引火山地熱促進觀光",
+            "en": "Attracting geothermal heat for tourism"
+          },
+          {
+            "zh": "指引迷路登山客找到出口",
+            "en": "Guiding lost hikers to safety"
+          },
+          {
+            "zh": "監督湯客遵守溫泉泡湯禮儀",
+            "en": "Supervising hot spring etiquette"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在登別，鬼並非惡魔，而是為人們祈福、祈求和平與消災解厄的神聖守護者。",
+        "hint_en": "In Noboribetsu, demons are not evil, but benign guardians who pray for people's good fortune and health."
+      },
+      "culture_card": {
+        "zh": "登別地獄谷火山地貌形似地獄，當地發展出獨特的「湯鬼神」信仰。湯鬼神手持手筒花火打擊惡靈，成為守護百姓與溫泉源頭的神明。",
+        "en": "Inspired by the volcanic Jigokudani (Hell Valley), Noboribetsu honors 'Yukijin' (hot spring demons) who ward off bad luck and guard the thermal waters."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

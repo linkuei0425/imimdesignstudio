@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "pra_hc023",
+    "pra_hc038",
+    "pra_hc008",
+    "pra_hc020",
+    "pra_hc012",
+    "pra_hc021",
+    "pra_hc042",
+    "pra_hc028",
+    "pra_hc037",
+    "pra_hc003",
+    "pra_hc002",
+    "pra_hc006",
+    "pra_hc009",
+    "pra_hc007",
+    "pra_hc029",
     "pra_317",
     "pra_008",
     "pra_194",
@@ -96,22 +111,7 @@
     "pra_350",
     "pra_330",
     "pra_256",
-    "pra_265",
-    "pra_469",
-    "pra_251",
-    "pra_287",
-    "pra_101",
-    "pra_316",
-    "pra_425",
-    "pra_307",
-    "pra_122",
-    "pra_231",
-    "pra_432",
-    "pra_430",
-    "pra_028",
-    "pra_001",
-    "pra_002",
-    "pra_003"
+    "pra_265"
   ],
   "spots": [
     {
@@ -30826,6 +30826,3056 @@
         "tip_zh": "在地風味正餐｜想吃得紮實一點時，很適合排在午晚餐時段（可點：史尼爾傳統餐廳）",
         "tip_en": "Good anchor for lunch or dinner · Easy to combine with nearby sights",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "pra_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "布拉格天文鐘",
+        "en": "Prague Astronomical Clock"
+      },
+      "area": {
+        "zh": "布拉格老城區",
+        "en": "Old Town, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格天文鐘是世界上仍在使用中最古老的天文鐘之一。傳說中，市議員為了防止製鐘師傅漢努斯（Hanuš）在其他城市複製出同樣美麗的鐘，對他採取了什麼殘忍手段？",
+        "q_en": "The Prague Astronomical Clock is one of the oldest working astronomical clocks in the world. According to legend, what cruel act did city councillors commit against clockmaker Hanuš to prevent him from replicating it?",
+        "options": [
+          {
+            "zh": "將他終身監禁於鐘樓",
+            "en": "Imprisoned him for life in the tower"
+          },
+          {
+            "zh": "刺瞎他的雙眼",
+            "en": "Blinded his eyes"
+          },
+          {
+            "zh": "砍斷他的雙手",
+            "en": "Cut off his hands"
+          },
+          {
+            "zh": "將他驅逐出波希米亞",
+            "en": "Exiled him from Bohemia"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這種做法讓師傅無法再用視覺評估精密機械，傳說他隨後將手伸入鐘內部報復並讓鐘停止運作。",
+        "hint_en": "This deprived him of the sight needed for precision craft; legend says he later damaged the clock in revenge."
+      },
+      "culture_card": {
+        "zh": "布拉格天文鐘建於 1410 年，傳說製鐘師漢努斯遭弄瞎後，將手伸入機械裝置內破壞，使得天文鐘停擺了數十年。這個傳說彰顯了布拉格人對這座鐘樓極致工藝的驕傲與執著。",
+        "en": "Built in 1410, the clock comes with a legend that Master Hanuš was blinded so he couldn't rebuild it elsewhere. In retaliation, he touched the intricate gears, halting the mechanism for decades."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "查理大橋",
+        "en": "Charles Bridge"
+      },
+      "area": {
+        "zh": "布拉格老城區",
+        "en": "Old Town, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "橫跨伏爾塔瓦河的查理大橋上有許多聖人雕像，其中最著名的聖內波姆的約翰（St. John of Nepomuk）雕像，紀錄了他因拒絕向國王洩漏王后告解內容而遭遇何種慘劇？",
+        "q_en": "Among the saint statues on Charles Bridge, the most famous depicts St. John of Nepomuk. What tragic fate befell him for refusing to divulge the Queen's confession to the King?",
+        "options": [
+          {
+            "zh": "被裝進袋中投入伏爾塔瓦河",
+            "en": "Thrown into the Vltava River in a sack"
+          },
+          {
+            "zh": "在老城廣場被公開斬首",
+            "en": "Beheaded publicly in Old Town Square"
+          },
+          {
+            "zh": "被綁在橋柱上受鞭刑致死",
+            "en": "Whipped to death tied to a bridge pillar"
+          },
+          {
+            "zh": "被關進城堡地牢餓死",
+            "en": "Starved to death in the castle dungeon"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他維護了告解的神聖聖事，最終被從大橋上拋入河中殉道。",
+        "hint_en": "He maintained the seal of confession and was thrown off the bridge into the river as a martyr."
+      },
+      "culture_card": {
+        "zh": "聖內波姆的約翰是捷克的守護聖人之一。1393 年他因堅守告解秘密被瓦茨拉夫四世下令扔下查理大橋。據說他落水處冒出了五顆星光，雕像基座上的銅雕因遊客撫摸祈福而被摸得金黃發亮。",
+        "en": "St. John of Nepomuk was thrown from Charles Bridge in 1393 by King Wenceslaus IV for upholding the seal of confession. Five stars allegedly appeared over the water where he drowned."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "布拉格城堡",
+        "en": "Prague Castle"
+      },
+      "area": {
+        "zh": "布拉格城堡區",
+        "en": "Castle District, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格城堡自 9 世紀建立以來一直是波希米亞國王與捷克總統的官邸。這座雄偉的建築群在金氏世界紀錄中擁有哪項著名的歷史頭銜？",
+        "q_en": "Prague Castle has been the seat of Bohemian kings and Czech presidents since the 9th century. Which World Record title does this magnificent complex hold?",
+        "options": [
+          {
+            "zh": "世界上塔樓最多的城堡",
+            "en": "Castle with the most towers in the world"
+          },
+          {
+            "zh": "世界上最昂貴的皇家宮殿",
+            "en": "Most expensive royal palace in the world"
+          },
+          {
+            "zh": "全球最大的古堡建築群",
+            "en": "Largest ancient castle complex in the world"
+          },
+          {
+            "zh": "保存最完整的哥德式城堡",
+            "en": "Best preserved Gothic castle in the world"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "這座城堡占地近 7 萬平方公尺，包含了教堂、宮殿與花園等廣闊區域。",
+        "hint_en": "Spanning nearly 70,000 square meters, it integrates churches, palaces, and extensive gardens."
+      },
+      "culture_card": {
+        "zh": "根據金氏世界紀錄，布拉格城堡是全球最大的古堡建築群，長約 570 公尺、寬約 128 公尺。融合了羅馬式、哥德式、巴洛克式等多種建築風格，見證了千年的歐洲政權演變。",
+        "en": "According to the Guinness World Records, Prague Castle is the largest ancient castle complex in the world, covering nearly 70,000 square meters with architecture spanning a millennium."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "舊皇宮",
+        "en": "Old Royal Palace"
+      },
+      "area": {
+        "zh": "布拉格城堡區",
+        "en": "Castle District, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1618 年發生在布拉格舊皇宮的「第二次布拉格擲出窗外事件」，天主教代表被新教徒從窗口扔出卻奇蹟生還。這起歷史事件直接引發了歐洲哪場毀滅性的戰爭？",
+        "q_en": "In 1618, the Second Defenestration of Prague saw Catholic regents thrown out of a window of the Old Royal Palace. This event directly triggered which devastating European war?",
+        "options": [
+          {
+            "zh": "百年戰爭",
+            "en": "Hundred Years' War"
+          },
+          {
+            "zh": "三十年戰爭",
+            "en": "Thirty Years' War"
+          },
+          {
+            "zh": "拿破崙戰爭",
+            "en": "Napoleonic Wars"
+          },
+          {
+            "zh": "七年戰爭",
+            "en": "Seven Years' War"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這場戰亂從 1618 年持續到 1648 年《西發里亞和約》簽署為止。",
+        "hint_en": "This conflict lasted from 1618 until the Peace of Westphalia in 1648."
+      },
+      "culture_card": {
+        "zh": "「擲出窗外事件」（Defenestration）是捷克歷史上的獨特傳統。1618 年新教貴族將神聖羅馬帝國天主教代表從舊皇宮 20 公尺高的窗戶扔下，三人因掉在堆肥上倖存，但此事點燃了三十年戰爭的導火線。",
+        "en": "The 1618 Defenestration of Prague involved Protestant nobles throwing Catholic imperial regents out of a window. Surprisingly surviving the fall onto manure, this incident catalyzed the Thirty Years' War."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "勝利之后聖母堂",
+        "en": "Church of Our Lady Victorious"
+      },
+      "area": {
+        "zh": "布拉格小城區",
+        "en": "Lesser Town, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於小城區的勝利之后聖母堂供奉著全球聞名的「布拉格聖嬰像」（Infant Jesus of Prague）。這尊傳奇木雕聖像擁有何種特殊的宗教照料傳統？",
+        "q_en": "The Church of Our Lady Victorious houses the world-famous 'Infant Jesus of Prague' wooden statue. What unique religious tradition is associated with its care?",
+        "options": [
+          {
+            "zh": "每年運往西班牙進行修復",
+            "en": "Transported to Spain annually for restoration"
+          },
+          {
+            "zh": "根據教會歷法定期更換華麗聖袍",
+            "en": "Regularly dressed in ornate vestments matching the liturgical calendar"
+          },
+          {
+            "zh": "僅在聖誕夜開放民眾觸摸",
+            "en": "Allowed to be touched by the public only on Christmas Eve"
+          },
+          {
+            "zh": "每隔十年浸泡一次聖水",
+            "en": "Immersed in holy water once every decade"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "修女們會根據禮儀季節（如紫、綠、白、紅等色）為聖嬰換上來自世界各地捐贈的精緻衣服。",
+        "hint_en": "Nuns change its attire according to liturgical seasons using a wardrobe donated by faithful worldwide."
+      },
+      "culture_card": {
+        "zh": "布拉格聖嬰像是 16 世紀來自西班牙的蠟飾木雕。聖母堂的修女會依天主教曆法為聖嬰更換約 100 套來自世界各國（包括泰國、越南、西班牙等）精心縫製的華麗聖袍，吸引全球信徒朝聖。",
+        "en": "The 16th-century Infant Jesus of Prague wax-coated wooden statue has a wardrobe of around 100 vestments donated globally. Carmelite nuns regularly change its elaborate robes based on the liturgical calendar."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "老城廣場",
+        "en": "Old Town Square"
+      },
+      "area": {
+        "zh": "布拉格老城區",
+        "en": "Old Town, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "走在布拉格街頭常能看到散發肉桂香氣的旋轉烤卷「Trdelník」（煙囪捲）。關於這道如今深受遊客喜愛的點心，其真實的歷史背景為何？",
+        "q_en": "Walking through Prague, visitors often smell the cinnamon aroma of 'Trdelník' chimney cakes. What is the true historical background of this popular sweet treat?",
+        "options": [
+          {
+            "zh": "其實源自特蘭西瓦尼亞與斯洛伐克，近年才在布拉格流行",
+            "en": "It actually originated in Transylvania/Slovakia and became popular in Prague only recently"
+          },
+          {
+            "zh": "是波希米亞國王查理四世加冕典禮的御用宮廷點心",
+            "en": "It was the official royal dessert for King Charles IV's coronation"
+          },
+          {
+            "zh": "由 14 世紀胡斯修道士發明的明火烤餅",
+            "en": "It was invented over open fires by 14th-century Hussite monks"
+          },
+          {
+            "zh": "捷克政府認定的唯一傳統非物質文化遺產美食",
+            "en": "It is the only official Czech intangible cultural heritage street food"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "雖然包裝成捷克古老傳統點心販售，但它在布拉格街頭大肆流行其實是 21 世紀後的觀光現象。",
+        "hint_en": "Though marketed as an ancient local tradition, its massive prevalence in Prague is a 21st-century tourist phenomenon."
+      },
+      "culture_card": {
+        "zh": "Trdelník（煙囪捲）傳統上源自匈牙利語區（今羅馬尼亞特蘭西瓦尼亞）與斯洛伐克。儘管店家打著「古老波希米亞傳統」宣傳，但在 2000 年代前布拉格街頭幾乎找不到它，是近代十分成功的觀光美食行銷。",
+        "en": "While marketed as an 'old Bohemian tradition,' Trdelník actually hails from Transylvania and Slovakia. It was virtually unknown on Prague streets before the 2000s, turning into a modern tourism marketing hit."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "跳舞的房子",
+        "en": "Dancing House"
+      },
+      "area": {
+        "zh": "布拉格新城區",
+        "en": "New Town, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "座落於伏爾塔瓦河畔的現代解構主義建築「跳舞的房子」（Dancing House），其靈動解構的外觀設計最初是以哪對傳奇人物作為靈感繆斯？",
+        "q_en": "The modern deconstructivist building 'Dancing House' along the Vltava River was originally inspired by which legendary duo?",
+        "options": [
+          {
+            "zh": "莫札特與其妻子康絲坦茲",
+            "en": "Mozart and his wife Constanze"
+          },
+          {
+            "zh": "羅密歐與茱麗葉",
+            "en": "Romeo and Juliet"
+          },
+          {
+            "zh": "好萊塢舞王佛雷·亞斯坦與琴吉·羅傑斯",
+            "en": "Hollywood dancers Fred Astaire and Ginger Rogers"
+          },
+          {
+            "zh": "捷克作曲家德弗札克與斯美塔那",
+            "en": "Czech composers Dvořák and Smetana"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "這座建築最初的暱稱就是這對好萊塢著名雙人歌舞搭檔的名字（Fred and Ginger）。",
+        "hint_en": "The building was originally nicknamed 'Fred and Ginger' after the famous Hollywood dance pair."
+      },
+      "culture_card": {
+        "zh": "跳舞的房子由法蘭克·蓋瑞（Frank Gehry）與克羅埃西亞建築師法蘭克林·米盧尼奇合作設計。兩棟相連的建築象徵男女對舞，金屬塔代表男舞者佛雷·亞斯坦，玻璃裙樓則代表女舞者琴吉·羅傑斯。",
+        "en": "Designed by Frank Gehry and Vlado Milunić, the Dancing House mimics a male and female pair dancing. The glass tower represents Ginger Rogers while the solid concrete body represents Fred Astaire."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "舊新猶太會堂",
+        "en": "Old-New Synagogue"
+      },
+      "area": {
+        "zh": "布拉格猶太區",
+        "en": "Jewish Quarter, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在布拉格猶太區流傳著著名的「高勒姆」（Golem）傳說。相傳 16 世紀的高僧洛伊夫（Rabbi Loew）使用了哪種材料賦予這尊守護巨人生命？",
+        "q_en": "The famous legend of the Golem surrounds Prague's Jewish Quarter. According to myth, what material did Rabbi Loew use in the 16th century to create and animate this guardian creature?",
+        "options": [
+          {
+            "zh": "伏爾塔瓦河畔的泥土",
+            "en": "Clay/mud from the banks of the Vltava River"
+          },
+          {
+            "zh": "黑森林中的老橡木",
+            "en": "Ancient oak wood from the Black Forest"
+          },
+          {
+            "zh": "黃金巷鍊金術士冶煉的青銅",
+            "en": "Bronze forged by Golden Lane alchemists"
+          },
+          {
+            "zh": "城堡山的花崗岩",
+            "en": "Granite stone from Castle Hill"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "拉比以河泥捏捏成巨人形狀，並在嘴裡放入寫有上帝聖名的希伯來文紙條來賦予生命。",
+        "hint_en": "The Rabbi molded clay from the riverbank and animated it by inserting a Hebrew inscription into its mouth."
+      },
+      "culture_card": {
+        "zh": "高勒姆傳說是猶太民俗中最知名的故事之一。洛伊夫拉比用伏爾塔瓦河泥塑造巨人以保護猶太區免受迫害。相傳被封印的高勒姆殘骸至今仍隱藏在歐洲最古老運作中的「舊新猶太會堂」閣樓中。",
+        "en": "Rabbi Loew reportedly formed the Golem from Vltava River clay to protect the Jewish ghetto. Legend holds that the deactivated Golem's remains rest in the attic of the Old-New Synagogue."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "瓦茨拉夫廣場",
+        "en": "Wenceslas Square"
+      },
+      "area": {
+        "zh": "布拉格新城區",
+        "en": "New Town, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "瓦茨拉夫廣場是布拉格的現代歷史心臟，1989 年捷克人民在此聚集抗議，以和平無血腥的方式推翻了共產政權。這場著名的民主變革被稱為什麼？",
+        "q_en": "Wenceslas Square is the beating heart of modern Czech history. In 1989, peaceful protests here bloodlessly ended communist rule. What is this historic revolution called?",
+        "options": [
+          {
+            "zh": "天鵝絨革命",
+            "en": "Velvet Revolution"
+          },
+          {
+            "zh": "布拉格之春",
+            "en": "Prague Spring"
+          },
+          {
+            "zh": "玫瑰革命",
+            "en": "Rose Revolution"
+          },
+          {
+            "zh": "橘色革命",
+            "en": "Orange Revolution"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這名稱形容政權交接過程如天鵝絨般平滑順暢、未發生暴力流血。",
+        "hint_en": "The name reflects how smooth and non-violent the transition of power was, like soft fabric."
+      },
+      "culture_card": {
+        "zh": "1989 年的「天鵝絨革命」（Velvet Revolution）由哈維爾等異議人士領導，數十萬民眾在瓦茨拉夫廣場搖響鑰匙要求改革，最終以零流血衝突結束了 41 年的共產統治，開啟捷克民主新頁。",
+        "en": "Led by Václav Havel and others in 1989, the Velvet Revolution saw non-violent mass demonstrations at Wenceslas Square that successfully ended 41 years of communist control without bloodshed."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黃金巷",
+        "en": "Golden Lane"
+      },
+      "area": {
+        "zh": "布拉格城堡區",
+        "en": "Castle District, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於布拉格城堡內的黃金巷（Golden Lane）是由繽紛小屋構成的小徑。這條原本屬於城堡衛兵與煉金術士居住的街道，因哪位現代文學巨擘曾在此租屋寫作而聲名大噪？",
+        "q_en": "Golden Lane inside Prague Castle features picturesque tiny houses. Originally home to castle guards and alchemists, it gained fame because which literary giant lived and wrote at No. 22?",
+        "options": [
+          {
+            "zh": "米蘭·昆德拉",
+            "en": "Milan Kundera"
+          },
+          {
+            "zh": "法蘭茲·卡夫卡",
+            "en": "Franz Kafka"
+          },
+          {
+            "zh": "Rainer Maria Rilke（里爾克）",
+            "en": "Rainer Maria Rilke"
+          },
+          {
+            "zh": "赫拉巴爾",
+            "en": "Bohumil Hrabal"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "他是《變形記》與《城堡》的作者，於 1916 至 1917 年間在黃金巷 22 號安靜寫作。",
+        "hint_en": "The author of 'The Metamorphosis' and 'The Castle' wrote quietly at No. 22 Golden Lane from 1916 to 1917."
+      },
+      "culture_card": {
+        "zh": "黃金巷 22 號的水藍色小屋是法蘭茲·卡夫卡（Franz Kafka）在 1916–1917 年間的寫作基地。他在這裡享受遠離市區喧囂的安寧，寫下了許多短篇小說作品，現已成為文學愛好者必訪的聖地。",
+        "en": "House No. 22 on Golden Lane was used by Franz Kafka between 1916 and 1917. Seeking tranquility to write away from city distractions, he penned several famous short stories in this cozy cottage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "布拉格天文鐘",
+        "en": "Prague Astronomical Clock"
+      },
+      "area": {
+        "zh": "布拉格舊城廣場",
+        "en": "Old Town Square, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格天文鐘是世界上仍運作中最古老的鐘之一。傳說當地的市政官員為了防止製鐘大師哈努什在其他城市複製出同樣美麗的天文鐘，對他採取了什麼殘酷手段？",
+        "q_en": "Legend has it that city councilors inflicted a cruel punishment on Master Hanuš to prevent him from recreating the Prague Astronomical Clock elsewhere. What did they do to him?",
+        "options": [
+          {
+            "zh": "判處絞刑",
+            "en": "Sentenced him to death by hanging"
+          },
+          {
+            "zh": "刺瞎雙眼",
+            "en": "Blinded his eyes"
+          },
+          {
+            "zh": "終生監禁",
+            "en": "Imprisoned him for life"
+          },
+          {
+            "zh": "割去雙手",
+            "en": "Cut off his hands"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "與視覺有關，傳說他隨後將手伸入鍾錶齒輪毀壞機制進行報復。",
+        "hint_en": "It relates to vision. Legend says he later ruined the clock mechanism in revenge."
+      },
+      "culture_card": {
+        "zh": "傳說布拉格市議員擔心製鐘大師哈努什（Hanuš）為其他城市造出更美的鐘，便派人刺瞎他的雙眼。哈努什在臨終前摸索著走上鐘樓毀壞了齒輪，導致天文鐘停擺數十年。雖然這只是民間傳説，但展現了捷克人對這座地標的自豪與神秘想像。",
+        "en": "According to legend, Prague councilors blinded Master Hanuš so he couldn't build a finer clock for another city. Before dying, he allegedly sabotaged the mechanism, stopping the clock for decades. Though a myth, it highlights the deep intrigue and pride surrounding this masterpiece."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "查理大橋",
+        "en": "Charles Bridge"
+      },
+      "area": {
+        "zh": "伏爾塔瓦河沿岸",
+        "en": "Vltava River, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "查理大橋奠基於1357年7月9日凌晨5點31分。神聖羅馬帝國皇帝查理四世選擇這個時間，主要是因為這個數字排列（135797531）具有何種神秘學意義？",
+        "q_en": "The foundation stone of Charles Bridge was laid on July 9, 1357, at 5:31 AM. Why did Emperor Charles IV choose this precise timestamp (135797531)?",
+        "options": [
+          {
+            "zh": "順讀倒讀相同的迴文數字",
+            "en": "It forms a numerical palindrome"
+          },
+          {
+            "zh": "象徵四季輪迴的密碼",
+            "en": "It symbolizes the four seasons"
+          },
+          {
+            "zh": "基督教聖徒的誕生密碼",
+            "en": "It represents a saint's birth code"
+          },
+          {
+            "zh": "煉金術士轉化黃金公式",
+            "en": "It is an alchemical golden ratio formula"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "將年份、日期與時間按順序寫下來：1357年9日7月5點31分。",
+        "hint_en": "Write down Year-Day-Month-Hour-Minute: 1-3-5-7-9-7-5-3-1."
+      },
+      "culture_card": {
+        "zh": "查理四世深信占星學與數字神秘主義。他將奠基時間選在「1357年7月9日05:31」，連續數字合起來為「1-3-5-7-9-7-5-3-1」，形成完美的迴文數（Palindrome），認為這能賦予大橋抵禦洪水與災厄的永恆力量。",
+        "en": "Emperor Charles IV was a strong believer in astrology and numerology. By laying the bridge's foundation at 1357, July 9 (9/7) at 5:31 AM, he created the palindromic number 135797531, which was believed to grant the bridge magical protection against floods."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "布拉格城堡",
+        "en": "Prague Castle"
+      },
+      "area": {
+        "zh": "城堡區",
+        "en": "Hradčany, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格歷史上曾發生數次著名的「拋窗事件」（將政敵從窗戶扔出）。其中1618年在布拉格城堡發生的第二次拋窗事件，直接引發了歐洲歷史上哪場重大戰爭？",
+        "q_en": "Prague is famous for several 'Defenestrations' (throwing political enemies out of windows). The Second Defenestration of Prague in 1618 directly triggered which major European war?",
+        "options": [
+          {
+            "zh": "英法百年戰爭",
+            "en": "The Hundred Years' War"
+          },
+          {
+            "zh": "三十年戰爭",
+            "en": "The Thirty Years' War"
+          },
+          {
+            "zh": "拿破崙戰爭",
+            "en": "The Napoleonic Wars"
+          },
+          {
+            "zh": "七年戰爭",
+            "en": "The Seven Years' War"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這是一場發生於1618年至1648年間的全歐洲宗教與政治大混戰。",
+        "hint_en": "It was a major pan-European religious and political conflict lasting from 1618 to 1648."
+      },
+      "culture_card": {
+        "zh": "1618年，新教徒貴族將兩名天主教帝國使節及秘書從布拉格城堡的窗戶扔下（約21公尺高）。三人奇蹟般地掉落在堆肥上保住性命，但此衝突直接導火引爆了長達三十年的全歐洲宗教大戰——三十年戰爭。",
+        "en": "In 1618, Protestant nobles threw two Catholic imperial regents and their secretary out of a window in Prague Castle. Remarkably, they survived after landing on a heap of manure, but the incident sparked the bloody Thirty Years' War across Europe."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "在地酒館文化",
+        "en": "Local Pub Culture"
+      },
+      "area": {
+        "zh": "布拉格全區",
+        "en": "Prague Citywide"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "捷克是全球人均啤酒消費量第一的國家。在布拉格傳統酒館點啤酒時，若侍者看到你杯中殘留啤酒且未擺放特定物品遮蓋，通常會採取什麼預設動作？",
+        "q_en": "The Czech Republic leads the world in per capita beer consumption. In a traditional Prague pub, what will a waiter default to doing if your glass is nearly empty and you haven't signaled to stop?",
+        "options": [
+          {
+            "zh": "立即收拾桌面結帳",
+            "en": "Bring the bill immediately"
+          },
+          {
+            "zh": "直接為你送上一杯新啤酒",
+            "en": "Automatically bring you another fresh beer"
+          },
+          {
+            "zh": "詢問是否要換成紅酒",
+            "en": "Ask if you prefer switching to wine"
+          },
+          {
+            "zh": "清除桌上的啤酒墊",
+            "en": "Remove the beer coaster from your table"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "如果你不需要續杯，必須將啤酒墊蓋在杯口上。",
+        "hint_en": "If you don't want another glass, you must place your coaster on top of your empty glass."
+      },
+      "culture_card": {
+        "zh": "在捷克傳統酒館，侍者效率極高，當看到顧客杯中啤酒快喝完時，會自動端上下一杯並在酒單紙上記下一筆。若不想續杯，必須明確表達或將啤酒墊（Coaster）蓋在啤酒杯上，這是在地獨特的啤酒文化規範。",
+        "en": "In traditional Czech pubs, service is fast and proactive. If your glass is nearly empty, servers will automatically set down a fresh pint and mark a line on your tab paper. To signal that you are done drinking, put your beer coaster on top of your glass."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "布拉格城堡建築群",
+        "en": "Prague Castle Complex"
+      },
+      "area": {
+        "zh": "城堡區",
+        "en": "Hradčany, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "聳立於伏爾塔瓦河畔的布拉格城堡，在吉尼斯世界紀錄中擁有一項令人矚目的建築頭銜，請問該頭銜是下列何者？",
+        "q_en": "Perched above the Vltava River, Prague Castle holds a notable architectural title in the Guinness World Records. What is this record?",
+        "options": [
+          {
+            "zh": "世界上最高的高聳石造教堂",
+            "en": "The tallest stone church tower in the world"
+          },
+          {
+            "zh": "全球規模最大的連貫城堡建築群",
+            "en": "The largest coherent castle complex in the world"
+          },
+          {
+            "zh": "歐洲防禦牆最厚實的要塞堡壘",
+            "en": "The European fortress with the thickest defense walls"
+          },
+          {
+            "zh": "世界上房間數量最多的皇宮",
+            "en": "The royal palace with the most rooms in the world"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這座城堡占地約 7 萬平方公尺，包含了宮殿、教堂與花園。",
+        "hint_en": "Occupying about 70,000 square meters, it integrates palaces, churches, and gardens."
+      },
+      "culture_card": {
+        "zh": "布拉格城堡始建於9世紀，占地廣達近70,000平方公尺，長約570公尺、寬約128公尺，被吉尼斯世界紀錄認證為世界上最大的連貫古堡建築群。它至今仍是捷克共和國總統的官邸所在地。",
+        "en": "Founded in the 9th century, Prague Castle covers nearly 70,000 square meters. Recognized by Guinness World Records as the largest coherent castle complex in the world, it remains the official seat of the President of the Czech Republic today."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黃金巷",
+        "en": "Golden Lane"
+      },
+      "area": {
+        "zh": "布拉格城堡區",
+        "en": "Prague Castle Complex"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格城堡內的小巧小徑「黃金巷」，早期曾是鍊金術士與城堡衛兵的居所。20世紀初，哪位著名的現代主義文學大師曾在此處租屋專心寫作？",
+        "q_en": "Golden Lane in Prague Castle was once home to alchemists and castle guards. In the early 20th century, which famous modernist literature writer rented No. 22 to write his works?",
+        "options": [
+          {
+            "zh": "米蘭·昆德拉",
+            "en": "Milan Kundera"
+          },
+          {
+            "zh": "法蘭茲·卡夫卡",
+            "en": "Franz Kafka"
+          },
+          {
+            "zh": "赫曼·黑塞",
+            "en": "Hermann Hesse"
+          },
+          {
+            "zh": "萊納·瑪利亞·里爾克",
+            "en": "Rainer Maria Rilke"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "著有《變形記》與《城堡》的德語猶太裔作家。",
+        "hint_en": "The German-language Jewish author who wrote 'The Metamorphosis' and 'The Castle'."
+      },
+      "culture_card": {
+        "zh": "黃金巷（Zlatá ulička）22號是一棟精巧的小藍屋。1916年至1917年間，法蘭茲·卡夫卡（Franz Kafka）為了躲避市區喧囂，在此向妹妹借屋寫作，創作出了多部經典短篇小說作品。",
+        "en": "No. 22 Golden Lane is a charming little blue house. Between 1916 and 1917, Franz Kafka used this quiet cottage belonging to his sister Ottla to write several of his short stories away from city noise."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "勝利之母教堂",
+        "en": "Church of Our Lady Victorious"
+      },
+      "area": {
+        "zh": "小城區",
+        "en": "Mala Strana, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於小城區的勝利之母教堂供奉著著名的「布拉格耶穌幼童像」。修女們每年會根據宗教曆法與節慶，為這尊雕像進行什麼特殊的照料儀式？",
+        "q_en": "The Church of Our Lady Victorious houses the world-famous 'Infant Jesus of Prague'. What special ritual do nuns perform for this statue throughout the religious year?",
+        "options": [
+          {
+            "zh": "為雕像塗抹防腐香油",
+            "en": "Anoint the wax statue with scented oil"
+          },
+          {
+            "zh": "更換幾十套不同的華麗袍服",
+            "en": "Change it into tens of different regal vestments"
+          },
+          {
+            "zh": "暫時移至伏爾塔瓦河清洗",
+            "en": "Immerse it in the Vltava River for cleansing"
+          },
+          {
+            "zh": "重新為金冠點綴新寶石",
+            "en": "Set new diamonds onto its golden crown"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "世界各地信徒贈送了許多精美服飾，雕像會隨節慶換裝。",
+        "hint_en": "Believers around the world have donated elaborate garments tailored for different liturgical seasons."
+      },
+      "culture_card": {
+        "zh": "「布拉格耶穌幼童像」（Pražské Jezulátko）是一尊16世紀的木雕塗蠟雕像。來自世界各地的信眾向其祈求奇蹟，並贈送禮服。修女們會依據教堂節慶（如大齋期、聖誕節）為他更換多達100多套精美絕倫的服裝與皇冠。",
+        "en": "The 16th-century wax-coated wooden statue of the Infant Jesus of Prague is believed to work miracles. According to the liturgical calendar, Carmelite nuns regularly change its elaborate royal garments, selected from a collection of over 100 donated robes."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "猶太區與舊新會堂",
+        "en": "Jewish Quarter & Old-New Synagogue"
+      },
+      "area": {
+        "zh": "約瑟夫城（猶太區）",
+        "en": "Josefov, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格猶太區流傳著泥人「戈萊姆」（Golem）的神話傳說。傳說中16世紀的猶太教法師羅維（Rabbi Loew）創造這個泥人主要是為了什麼目的？",
+        "q_en": "Prague's Jewish Quarter is famous for the legend of the Golem. According to folklore, why did 16th-century Rabbi Loew create this creature from Vltava River mud?",
+        "options": [
+          {
+            "zh": "協助修建猶太會堂",
+            "en": "To help construct new synagogues"
+          },
+          {
+            "zh": "保護猶太社群免受迫害",
+            "en": "To protect the Jewish community from persecution"
+          },
+          {
+            "zh": "尋找埋藏在城堡的寶藏",
+            "en": "To discover buried treasure beneath Prague Castle"
+          },
+          {
+            "zh": "預言國王的繼任人選",
+            "en": "To predict future royal successors"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "泥人是用泥土捏造並注入神聖希伯來密碼賦予生命的守護者。",
+        "hint_en": "The artificial clay giant was brought to life with mystical Hebrew words to act as a defender."
+      },
+      "culture_card": {
+        "zh": "相傳16世紀拉比羅維（Rabbi Loew）用伏爾塔瓦河泥土塑造了巨人戈萊姆（Golem），賦予其生命以保護遭到反猶迫害的猶太社區。傳說戈萊姆失去控制後被封印於舊新會堂（Old-New Synagogue）的閣樓中。",
+        "en": "Legend says Rabbi Loew created the Golem out of river clay and animated it via mystical Jewish Kabbalah rituals to protect the local Jewish population from violence. When it ran amok, he deactivated it, leaving its remains in the Old-New Synagogue attic."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "跳舞的房子",
+        "en": "Dancing House"
+      },
+      "area": {
+        "zh": "新城區",
+        "en": "New Town, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格現代解構主義建築「跳舞的房子」（Dancing House），其設計靈感源自一對著名的雙人舞者，請問該建築最初是以哪兩位舞者命名？",
+        "q_en": "Prague's famous deconstructivist landmark 'Dancing House' was inspired by a legendary movie dance duo. What nickname was original given to the building by architect Frank Gehry?",
+        "options": [
+          {
+            "zh": "弗雷德與金潔",
+            "en": "Fred and Ginger"
+          },
+          {
+            "zh": "羅密歐與茱麗葉",
+            "en": "Romeo and Juliet"
+          },
+          {
+            "zh": "查爾斯與黛安娜",
+            "en": "Charles and Diana"
+          },
+          {
+            "zh": "傑克與蘿絲",
+            "en": "Jack and Rose"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "取自美國20世紀三〇年代好萊塢傳奇歌舞片組合 Fred Astaire 與 Ginger Rogers。",
+        "hint_en": "Named after 1930s Hollywood legendary dance partners Fred Astaire and Ginger Rogers."
+      },
+      "culture_card": {
+        "zh": "由建築師法蘭克·蓋瑞（Frank Gehry）等人設計的跳舞房子，玻璃主樓呈彎曲裙襬狀，代表女舞者金潔（Ginger Rogers），旁邊的石造塔樓代表男舞者弗雷德（Fred Astaire），完美呈現雙人優雅合舞的動態感。",
+        "en": "Designed by Frank Gehry and Vlado Milunić, the building was originally dubbed 'Fred and Ginger'. The glass tower dynamically sways like a female dancer in a skirt (Ginger), supported by a solid male dancer tower in stone (Fred)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "捷克傳統麵包捲",
+        "en": "Trdelník Chimney Cake"
+      },
+      "area": {
+        "zh": "布拉格觀光區",
+        "en": "Prague Historic Center"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "走在布拉格街頭常能聞到肉桂烤麵包捲（Trdelník）的香味。關於這種深受遊客喜愛的傳統甜點，以下哪項在地歷史冷知識是正確的？",
+        "q_en": "Walking through Prague, you constantly smell the sweet aroma of Trdelník (Chimney Cake). Which of the following historical facts about this popular treat is accurate?",
+        "options": [
+          {
+            "zh": "它是中世紀捷克國王宮廷特供點心",
+            "en": "It was an exclusive royal dessert reserved for Czech kings"
+          },
+          {
+            "zh": "它起源於斯洛伐克與匈牙利地區而非布拉格本土",
+            "en": "It originated in Slovakia/Hungary rather than traditional Prague"
+          },
+          {
+            "zh": "它是為紀念查理大橋竣工而發明的",
+            "en": "It was invented to celebrate the completion of Charles Bridge"
+          },
+          {
+            "zh": "捷克法律規定只能在聖誕節期間販售",
+            "en": "Czech law restricts its sale strictly to the Christmas season"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "它雖然成為現代布拉格街頭標誌性小吃，但並非布拉格歷史原創。",
+        "hint_en": "Although ubiquitous in modern tourist shops, it is not historically native to Prague."
+      },
+      "culture_card": {
+        "zh": "儘管 Trdelník（煙囪捲）現在充斥著布拉格老城街頭，但它實際上起源於18世紀末的斯洛伐克與匈牙利地區（如Skalica），直到近幾十年才因觀光熱潮被包裝為布拉格的代表性網紅美食。",
+        "en": "Although Trdelník is now synonymous with Prague tourism, it actually originated in Transylvania and Slovakia (Skalica) in the late 18th century. Its booming status in Prague as a 'traditional local street food' is a recent marketing success geared toward tourists."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "布拉格天文鐘",
+        "en": "Prague Astronomical Clock"
+      },
+      "area": {
+        "zh": "布拉格舊城區",
+        "en": "Old Town, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "傳說中，布拉格天文鐘的造鐘師漢努斯（Hanuš）在完成這座宏偉的時鐘後，市議員為了防止他在其他城市複製相同的傑作，對他採取了什麼殘忍的手段？",
+        "q_en": "According to legend, what cruel act did the city councillors commit against Master Hanuš after he completed the Prague Astronomical Clock to prevent him from replicating it elsewhere?",
+        "options": [
+          {
+            "zh": "將他驅逐出境",
+            "en": "Exiled him from the city"
+          },
+          {
+            "zh": "將他的雙眼弄瞎",
+            "en": "Blinded his eyes"
+          },
+          {
+            "zh": "將他終身監禁",
+            "en": "Imprisoned him for life"
+          },
+          {
+            "zh": "沒收他的所有財產",
+            "en": "Confiscated all his property"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這起傳說與奪走造鐘師的視覺能力有關。",
+        "hint_en": "The legend involves depriving the clockmaker of his sight."
+      },
+      "culture_card": {
+        "zh": "民間傳說稱市議員擔心漢努斯在其他城市打造更漂亮的鐘，於是派人刺瞎他的雙眼。漢努斯臨終前伸手觸摸鐘芯使其停擺數年，以示報復。",
+        "en": "Legend has it that councillors blinded Master Hanuš so he couldn't build a finer clock elsewhere. In revenge, he touched the clock's inner mechanism before dying, stopping it for decades."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "查理大橋",
+        "en": "Charles Bridge"
+      },
+      "area": {
+        "zh": "布拉格舊城區與小城區",
+        "en": "Old Town & Lesser Town, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "查理四世在奠基查理大橋時極為注重星象與數字占卜。這座大橋於 1357 年 7 月 9 日幾點幾分開始動工，形成奇妙的回文數字「135797531」？",
+        "q_en": "King Charles IV was obsessed with astrology. At what exact time on July 9, 1357, was the foundation stone of Charles Bridge laid to form the palindromic number '135797531'?",
+        "options": [
+          {
+            "zh": "5點31分",
+            "en": "5:31 AM"
+          },
+          {
+            "zh": "7點31分",
+            "en": "7:31 AM"
+          },
+          {
+            "zh": "9點31分",
+            "en": "9:31 AM"
+          },
+          {
+            "zh": "11點31分",
+            "en": "11:31 AM"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "數字排列為 1357 年 7 月 9 日 5 點 31 分。",
+        "hint_en": "The numeric sequence represents Year 1357, Day 9, Month 7, Hour 5, Minute 31."
+      },
+      "culture_card": {
+        "zh": "查理四世深信占星術，特意選在 1357年7月9日5點31分（135797531）放置基石。這組奇數回文數字在當時被視為具有強大保護能量的魔咒。",
+        "en": "Charles IV believed in astrology and laid the foundation stone on July 9, 1357, at 5:31 AM (135797531). This odd-number palindrome was believed to grant strength and protection to the bridge."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "布拉格城堡",
+        "en": "Prague Castle"
+      },
+      "area": {
+        "zh": "布拉格城堡區",
+        "en": "Castle District, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1618 年發生在布拉格城堡的「拋窗事件」，新教徒將三名天主教官員從城堡窗戶扔出，這起歷史事件直接引發了歐洲歷史上的哪場重大戰爭？",
+        "q_en": "In the 1618 Defenestration of Prague, Protestants threw three Catholic officials out of a castle window. Which major European war did this event directly trigger?",
+        "options": [
+          {
+            "zh": "百年戰爭",
+            "en": "Hundred Years' War"
+          },
+          {
+            "zh": "三十年戰爭",
+            "en": "Thirty Years' War"
+          },
+          {
+            "zh": "七年戰爭",
+            "en": "Seven Years' War"
+          },
+          {
+            "zh": "拿破崙戰爭",
+            "en": "Napoleonic Wars"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這是一場在 17 世紀爆發、持續了三十二紀的宗教與政治戰爭。",
+        "hint_en": "It was a 17th-century religious conflict that lasted for three decades."
+      },
+      "culture_card": {
+        "zh": "1618 年第二次布拉格拋窗事件中，新教貴族將神聖羅馬帝國官員扔出窗外。雖然官員落在堆肥堆上僥倖生還，但此事成為三十年戰爭（1618–1648）的導火線。",
+        "en": "The Second Defenestration of Prague in 1618 saw Protestant nobles throw imperial regents out of a window. They survived by landing in dung, but the act sparked the devastating Thirty Years' War."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "猶太區",
+        "en": "Josefov (Jewish Quarter)"
+      },
+      "area": {
+        "zh": "布拉格猶太區",
+        "en": "Josefov, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在布拉格猶太區（Josefov）的傳說中，拉比勒夫（Rabbi Loew）運用神秘的卡巴拉儀式，利用伏爾塔瓦河畔的河泥創造了哪種超自然生物來保護猶太社區？",
+        "q_en": "In Prague's Jewish Quarter legends, Rabbi Loew used Kabbalistic rituals to create which mystical clay creature from the banks of the Vltava River to protect the community?",
+        "options": [
+          {
+            "zh": "哥倫（Golem）",
+            "en": "Golem"
+          },
+          {
+            "zh": "石雕聖徒",
+            "en": "Stone Saint"
+          },
+          {
+            "zh": "吸血鬼",
+            "en": "Vampire"
+          },
+          {
+            "zh": "石像鬼",
+            "en": "Gargoyle"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種由泥土雕琢而成、被賦予生命的魔像。",
+        "hint_en": "It is an animated anthropomorphic entity created entirely from clay."
+      },
+      "culture_card": {
+        "zh": "16 世紀拉比勒夫用泥土塑造哥倫（Golem）並賦予生命以保衛猶太人。傳說哥倫失控後被罷職，其殘骸至今仍封存在舊新猶太會堂的閣樓裡。",
+        "en": "In the 16th century, Rabbi Loew created the clay Golem to defend the Jewish ghetto. When it went berserk, he deactivated it; legend says its remains lie in the attic of the Old-New Synagogue."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "查理大橋聖約翰像",
+        "en": "Statue of St. John of Nepomuk"
+      },
+      "area": {
+        "zh": "布拉格舊城區",
+        "en": "Old Town, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "查理大橋上最著名的「聖約翰·內波穆克」雕像，記錄了這位聖徒在 1393 年因堅守何種職責拒絕向國王洩密，因而被扔進伏爾塔瓦河殉道的故事？",
+        "q_en": "The famous statue of St. John of Nepomuk on Charles Bridge commemorates his martyrdom in 1393. He was thrown into the Vltava River for refusing to break what secret?",
+        "options": [
+          {
+            "zh": "王后的告解內容",
+            "en": "The Queen's confession"
+          },
+          {
+            "zh": "皇家金庫的密碼",
+            "en": "The royal vault code"
+          },
+          {
+            "zh": "國家軍事反叛計畫",
+            "en": "A military rebellion plan"
+          },
+          {
+            "zh": "宮廷醫師的藥方",
+            "en": "The court physician's recipe"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與天主教的天主教告解保密特權有關。",
+        "hint_en": "It relates to the seal of the confessional in Catholic tradition."
+      },
+      "culture_card": {
+        "zh": "內波穆克的聖約翰因拒絕向國王瓦茨拉夫四世透露王后的告解內容而被淹死。他成為保護隱私與防洪的聖徒，觸摸其雕像基座據說能帶來好運與重訪布拉格的機會。",
+        "en": "St. John of Nepomuk was drowned for refusing to divulge the Queen's confessions to King Wenceslaus IV. Touching the plaque below his statue is said to bring good luck and return to Prague."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "舊城廣場",
+        "en": "Old Town Square"
+      },
+      "area": {
+        "zh": "布拉格舊城區",
+        "en": "Old Town, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "遊客在布拉格街頭常見的肉桂糖捲甜點「Trdelník」（塔斗卷），雖然現在是熱門的在地小吃代表，但它的歷史源流其實最初來自哪個地區？",
+        "q_en": "The cinnamon-sugar chimney cake 'Trdelník', widely popular on Prague's streets today, actually originated historically from which region rather than traditional Czech cuisine?",
+        "options": [
+          {
+            "zh": "特蘭西瓦尼亞與斯洛伐克",
+            "en": "Transylvania and Slovakia"
+          },
+          {
+            "zh": "義大利西西里島",
+            "en": "Sicily, Italy"
+          },
+          {
+            "zh": "法國諾曼第",
+            "en": "Normandy, France"
+          },
+          {
+            "zh": "西班牙加泰隆尼亞",
+            "en": "Catalonia, Spain"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "源自羅馬尼亞歷史區域與捷克的東方鄰國。",
+        "hint_en": "Originates from a historic Romanian region and Czechia's eastern neighbor."
+      },
+      "culture_card": {
+        "zh": "儘管 Trdelník 被包裝為布拉格傳統小吃，但它實際上在 21 世紀初才流行於布拉格街頭，源自特蘭西瓦尼亞（今羅馬尼亞）與斯洛伐克小鎮 Skalica。",
+        "en": "Although marketed as a classic Prague treats, Trdelník only became ubiquitous in Prague in the 21st century. It actually originates from Transylvania and Skalica in Slovakia."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "布拉格城堡區",
+        "en": "Prague Castle Complex"
+      },
+      "area": {
+        "zh": "布拉格城堡區",
+        "en": "Castle District, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格城堡擁有一項金氏世界紀錄。這座自 9 世紀起不斷擴建的宏偉建築群，究竟獲得了哪一項世界紀錄的認證？",
+        "q_en": "Prague Castle holds an official Guinness World Record. What prestigious title does this architectural complex, expanded since the 9th century, officially hold?",
+        "options": [
+          {
+            "zh": "世界最大古堡建築群",
+            "en": "Largest ancient castle complex"
+          },
+          {
+            "zh": "世界最高石造尖塔",
+            "en": "Tallest stone spire"
+          },
+          {
+            "zh": "世界最古老私人住宅",
+            "en": "Oldest private residence"
+          },
+          {
+            "zh": "世界防禦牆最長城堡",
+            "en": "Castle with the longest defense wall"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這項紀錄衡量的是整個城堡建築群所佔據的面積廣度。",
+        "hint_en": "This record measures the overall surface area occupied by the castle complex."
+      },
+      "culture_card": {
+        "zh": "根據金氏世界紀錄，布拉格城堡佔地近 70,000 平方公尺，長約 570 公尺、寬 128 公尺，是全球最大的連貫古堡建築群。",
+        "en": "According to the Guinness Book of Records, Prague Castle is the largest coherent castle complex in the world, occupying an area of almost 70,000 square meters."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "跳舞的房子",
+        "en": "Dancing House"
+      },
+      "area": {
+        "zh": "布拉格新城區",
+        "en": "New Town, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格著名的解構主義建築「跳舞的房子」（Dancing House），其靈動歪斜的外觀設計，最初是以哪一對好萊塢傳奇雙人組的舞蹈動作為靈感構思的？",
+        "q_en": "The famous deconstructivist building 'Dancing House' in Prague was designed to mimic the fluid movements of which legendary Hollywood dance duo?",
+        "options": [
+          {
+            "zh": "佛萊·亞斯坦與琴吉·羅傑斯",
+            "en": "Fred Astaire and Ginger Rogers"
+          },
+          {
+            "zh": "查理·卓別林與瑪麗·畢克馥",
+            "en": "Charlie Chaplin and Mary Pickford"
+          },
+          {
+            "zh": "約翰·屈伏塔與奧莉薇亞",
+            "en": "John Travolta and Olivia Newton-John"
+          },
+          {
+            "zh": "金·凱利與茱蒂·嘉蘭",
+            "en": "Gene Kelly and Judy Garland"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "建築曾被非正式稱為「佛萊與琴吉」（Fred and Ginger）。",
+        "hint_en": "The building was originally nicknamed 'Fred and Ginger'."
+      },
+      "culture_card": {
+        "zh": "建築師法蘭克·蓋瑞（Frank Gehry）與弗拉多·米盧尼奇（Vlado Milunić）將玻璃塔象徵女舞者、石塔象徵男舞者，以致敬舞王弗雷德·阿斯泰爾與琴吉·羅傑斯。",
+        "en": "Architects Frank Gehry and Vlado Milunić designed the glass tower as a female dancer and the stone tower as her male partner, paying tribute to Fred Astaire and Ginger Rogers."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "布拉格啤酒館",
+        "en": "Prague Pubs & Breweries"
+      },
+      "area": {
+        "zh": "布拉格舊城區",
+        "en": "Old Town, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在布拉格酒吧與當地人敬酒碰杯時（說「Na zdraví」），遵守傳統禮儀極為重要。除了眼神必須看著對方眼睛外，還絕對不能犯下哪項行為？",
+        "q_en": "When making a toast ('Na zdraví') in a Prague pub, traditional etiquette is very important. Besides maintaining direct eye contact, which action must you strictly avoid?",
+        "options": [
+          {
+            "zh": "手臂與旁人交叉過杯",
+            "en": "Crossing arms with another person"
+          },
+          {
+            "zh": "用左手拿酒杯",
+            "en": "Holding the glass with your left hand"
+          },
+          {
+            "zh": "敲擊桌子兩下",
+            "en": "Tapping the table twice on the surface"
+          },
+          {
+            "zh": "一口氣喝完啤酒",
+            "en": "Finishing the beer in one single gulp"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "碰杯時雙手手臂交錯被視為會帶來不祥或壞運氣。",
+        "hint_en": "Interlacing your arm over someone else's during a toast brings bad luck."
+      },
+      "culture_card": {
+        "zh": "捷克是全球人均啤酒消費量第一的國家。敬酒時講求直視對方雙眼，且絕不能與他人「交叉碰杯」（Crossed arms），民間傳說這會帶來七年糟糕的運勢。",
+        "en": "Czechia drinks the most beer per capita globally. When micro-toasting ('Na zdraví'), look into each other's eyes and never cross arms with anyone, which superstition says brings 7 years of bad luck."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "瓦茨拉夫廣場",
+        "en": "Wenceslas Square"
+      },
+      "area": {
+        "zh": "布拉格新城區",
+        "en": "New Town, Prague"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1989 年在瓦茨拉夫廣場爆發的「天鵝絨革命」，最終結束了捷克斯洛伐克的共產黨統治。這場政權和平轉移之所以被稱為「天鵝絨」，主要是因為其具備何種特色？",
+        "q_en": "The 1989 'Velvet Revolution' at Wenceslas Square ended communist rule in Czechoslovakia. Why was this peaceful transition of power named 'Velvet'?",
+        "options": [
+          {
+            "zh": "過程平順且無暴力流血",
+            "en": "It was smooth and non-violent"
+          },
+          {
+            "zh": "抗議者皆穿著天鵝絨衣",
+            "en": "Protesters all wore velvet coats"
+          },
+          {
+            "zh": "由天鵝絨製造廠工頭發起",
+            "en": "It was led by velvet factory workers"
+          },
+          {
+            "zh": "簽署條約的桌布為天鵝絨",
+            "en": "The treaty table cover was made of velvet"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "形容過程像天鵝絨材質一樣柔滑、沒有激烈的衝突與流血。",
+        "hint_en": "Describes a smooth transition that lacked violent conflict or bloodshed."
+      },
+      "culture_card": {
+        "zh": "天鵝絨革命（Velvet Revolution）由哈維爾等人領導，人民手搖鑰匙發出響聲象徵告別舊政權。整場政權更迭完全沒有爆發大規模暴力流血，因而得名。",
+        "en": "Led by Václav Havel and others, the Velvet Revolution brought down the communist regime through peaceful protest and jingling keys, without violent bloodshed, giving it its smooth name."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "查理大橋",
+        "en": "Charles Bridge"
+      },
+      "area": {
+        "zh": "舊城區",
+        "en": "Old Town"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "查理大橋上的聖尼波穆克浮雕旁，遊客爭相撫摸一隻被摸得發亮的小狗圖案。這隻獵犬在歷史傳說中象徵著什麼品質？",
+        "q_en": "Beside the relief of St. John of Nepomuk on Charles Bridge, tourists rub a polished dog figure. What quality does this hound traditionally symbolize?",
+        "options": [
+          {
+            "zh": "對國王的忠誠",
+            "en": "Loyalty to the king"
+          },
+          {
+            "zh": "對教會的虔誠",
+            "en": "Devotion to the church"
+          },
+          {
+            "zh": "對國家的勇敢",
+            "en": "Bravery for the nation"
+          },
+          {
+            "zh": "對愛情的永恆",
+            "en": "Eternal love"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "獵犬向來是代表對主人的忠貞不渝。",
+        "hint_en": "Hounds traditionally represent steadfast loyalty to their master."
+      },
+      "culture_card": {
+        "zh": "查理大橋上的聖尼波穆克雕像下方有兩塊青銅浮雕，一塊刻著王后的告解，另一塊刻著忠犬。撫摸忠犬象徵忠誠與好運，撫摸落水聖人則傳說能重返布拉格。",
+        "en": "Beneath the statue of St. John of Nepomuk on Charles Bridge are two bronze reliefs depicting the Queen's confession and a loyal dog. Touching the dog symbolizes loyalty and luck, while touching the saint ensures a return to Prague."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "布拉格天文鐘",
+        "en": "Prague Astronomical Clock"
+      },
+      "area": {
+        "zh": "舊城廣場",
+        "en": "Old Town Square"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格天文鐘是世界上仍運作的最古老天文鐘之一。傳說當地的市議員為了防止鐘錶匠哈努什在其他城市複製傑作，對他採取了什麼殘忍手段？",
+        "q_en": "The Prague Astronomical Clock is one of the oldest operating astronomical clocks. Legend says town councilors did what to clockmaker Hanuš to prevent him from replicating it elsewhere?",
+        "options": [
+          {
+            "zh": "將他雙眼弄瞎",
+            "en": "Blinded his eyes"
+          },
+          {
+            "zh": "將他終身監禁",
+            "en": "Imprisoned him for life"
+          },
+          {
+            "zh": "將他驅逐出境",
+            "en": "Exiled him from the city"
+          },
+          {
+            "zh": "砍斷他的雙手",
+            "en": "Cut off his hands"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這項傳說涉及破壞鐘錶匠的視覺能力。",
+        "hint_en": "The legend involves depriving the clockmaker of his vision."
+      },
+      "culture_card": {
+        "zh": "傳說布拉格市議員為了獨佔天文鐘的精妙設計，派人刺瞎了鐘錶匠大師哈努什的雙眼。哈努什臨終前摸索走近天文鐘並破壞了內部機芯，使鐘停擺了數十年。",
+        "en": "Legend has it that councilors blinded Master Hanuš so he could never replicate the Prague Astronomical Clock. Before dying, he reached inside the clock mechanisms to break it, stopping it for decades."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "布拉格城堡",
+        "en": "Prague Castle"
+      },
+      "area": {
+        "zh": "城堡區",
+        "en": "Castle District"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "屹立於伏爾塔瓦河畔的布拉格城堡歷史悠久，並在吉尼斯世界紀錄中榮獲了一項特別的建築殊榮。請問該城堡紀錄為全世界哪項指標的第一名？",
+        "q_en": "Standing by the Vltava River, Prague Castle holds a unique Guinness World Record. For which metric is it officially ranked first in the world?",
+        "options": [
+          {
+            "zh": "世界上最大的古堡建築群",
+            "en": "Largest ancient castle complex in the world"
+          },
+          {
+            "zh": "世界上最高的哥德式尖塔",
+            "en": "Tallest Gothic spire in the world"
+          },
+          {
+            "zh": "世界上最古老的木造宮殿",
+            "en": "Oldest wooden palace in the world"
+          },
+          {
+            "zh": "世界上最多的地下防空洞",
+            "en": "Most underground shelters in the world"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該項紀錄與城堡整體的占地規模與連續建築群有關。",
+        "hint_en": "The record relates to the total area and continuous footprint of the complex."
+      },
+      "culture_card": {
+        "zh": "布拉格城堡佔地近70,000平方公尺，長約570公尺，被吉尼斯世界紀錄列為世界上最大的連綿古堡建築群，自9世紀起即為波希米亞國王與總統的官邸。",
+        "en": "Occupying nearly 70,000 square meters, Prague Castle is recognized by Guinness World Records as the largest ancient castle complex in the world, housing rulers since the 9th century."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "舊皇宮",
+        "en": "Old Royal Palace"
+      },
+      "area": {
+        "zh": "城堡區",
+        "en": "Castle District"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1618年於布拉格城堡舊皇宮發生的「布拉格拋窗事件」，新教徒將三名天主教官員直接扔出窗外。這起著名的歷史事件成為歐洲哪場重大戰爭的導火線？",
+        "q_en": "In the 1618 Defenestration of Prague at the Old Royal Palace, Protestants threw Catholic officials out the window. Which major European war did this event trigger?",
+        "options": [
+          {
+            "zh": "三十年戰爭",
+            "en": "Thirty Years' War"
+          },
+          {
+            "zh": "百年戰爭",
+            "en": "Hundred Years' War"
+          },
+          {
+            "zh": "七年戰爭",
+            "en": "Seven Years' War"
+          },
+          {
+            "zh": "拿破崙戰爭",
+            "en": "Napoleonic Wars"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這場衝突從1618年持續爆發至1648年，重塑了歐洲政治格局。",
+        "hint_en": "This European conflict lasted from 1618 to 1648, reshaping European politics."
+      },
+      "culture_card": {
+        "zh": "第二次布拉格拋窗事件發生於1618年，新教貴族因宗教與權利衝突將兩名帝國大臣及秘書拋出舊皇宮窗外，奇蹟般掉落在堆肥上生還。此事件直接爆發了三十年戰爭。",
+        "en": "The 1618 Defenestration of Prague saw Protestant nobles throw Catholic officials out of the Old Royal Palace windows. They survived by landing on dung heaps, sparking the Thirty Years' War."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黃金巷",
+        "en": "Golden Lane"
+      },
+      "area": {
+        "zh": "城堡區",
+        "en": "Castle District"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格城堡內的黃金巷以色彩斑斕的小屋聞名，曾是皇家金匠與衛兵的居所。請問二十世紀著名存在主義文學家法蘭茲·卡夫卡曾住在這條巷子的幾號小屋？",
+        "q_en": "Golden Lane inside Prague Castle is famous for colorful cottages. Which house number did the renowned 20th-century writer Franz Kafka reside in while writing?",
+        "options": [
+          {
+            "zh": "22號",
+            "en": "No. 22"
+          },
+          {
+            "zh": "16號",
+            "en": "No. 16"
+          },
+          {
+            "zh": "7號",
+            "en": "No. 7"
+          },
+          {
+            "zh": "42號",
+            "en": "No. 42"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "號碼為二十多號，現已改建為販售書籍與紀念品的小店。",
+        "hint_en": "The house number is in the twenties, now operating as a small bookstore."
+      },
+      "culture_card": {
+        "zh": "黃金巷22號水藍色小屋是卡夫卡於1916至1917年間的寫作工作室，他在此享受清靜環境並創作了許多短篇小說作品，現為卡夫卡主題紀念書區。",
+        "en": "House No. 22 on Golden Lane was Franz Kafka's quiet writing sanctuary from 1916 to 1917, where he penned several short stories. It is now a book and souvenir shop."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "跳舞的房子",
+        "en": "Dancing House"
+      },
+      "area": {
+        "zh": "新城區",
+        "en": "New Town"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "由解構主義建築大師法蘭克·蓋瑞設計的「跳舞的房子」，其別緻的雙塔曲面結構靈感源自兩位美國傳奇好萊塢巨星。請問這對靈感搭檔以什麼表演型態聞名？",
+        "q_en": "Designed by Frank Gehry, the Dancing House's curved towers were inspired by a legendary Hollywood duo. What type of performance made this iconic duo famous?",
+        "options": [
+          {
+            "zh": "雙人搭檔雙人舞",
+            "en": "Duo ballroom/tap dancing"
+          },
+          {
+            "zh": "特技馬戲團表演",
+            "en": "Circus acrobatics"
+          },
+          {
+            "zh": "爵士雙人吉他",
+            "en": "Jazz guitar duo"
+          },
+          {
+            "zh": "歌劇雙唱對唱",
+            "en": "Opera vocal duet"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該建築暱稱為「佛雷與吉英」（Fred and Ginger），指代頂尖的雙人舞蹈搭檔。",
+        "hint_en": "The building was nicknamed 'Fred and Ginger', named after the iconic dance partners."
+      },
+      "culture_card": {
+        "zh": "跳舞的房子建造於1996年，動態曲面的玻璃塔與石塔象徵雙人翩翩起舞，原名為「Fred and Ginger」，取自傳奇舞星佛雷·亞斯提與吉英·羅傑斯。",
+        "en": "Built in 1996, the Dancing House's glass and stone towers depict a dancing couple. It was originally named 'Fred and Ginger' after iconic dancers Fred Astaire and Ginger Rogers."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "舊城廣場",
+        "en": "Old Town Square"
+      },
+      "area": {
+        "zh": "舊城區",
+        "en": "Old Town"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格街頭隨處可見炭烤麵團滾上糖粉與肉桂粉的點心「Trdelník」（甜甜圈捲）。雖然它已成為當地知名美食，但飲食歷史學家指出它其實並非源自捷克，而是來自何處？",
+        "q_en": "Trdelník, a grilled dough pastry dusted with sugar and cinnamon, is popular on Prague streets. Culinary historians note it did not originate in the Czech lands, but where?",
+        "options": [
+          {
+            "zh": "特蘭西瓦尼亞與斯洛伐克",
+            "en": "Transylvania and Slovakia"
+          },
+          {
+            "zh": "義大利托斯卡尼地區",
+            "en": "Tuscany, Italy"
+          },
+          {
+            "zh": "西班牙安達魯西亞",
+            "en": "Andalusia, Spain"
+          },
+          {
+            "zh": "法國普羅旺斯地區",
+            "en": "Provence, France"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該點心傳承自東歐與喀爾巴阡山脈地區的傳統烤餅。",
+        "hint_en": "The pastry traces its origins back to the Eastern European and Carpathian regions."
+      },
+      "culture_card": {
+        "zh": "Trdelník（肉桂捲甜甜圈）雖風靡布拉格觀光區，但歷史上發源於特蘭西瓦尼亞（現羅馬尼亞）與斯洛伐克，於20世紀末才引進布拉格成為熱門觀光點心。",
+        "en": "Though ubiquitous in Prague tourist markets, Trdelník originally came from Transylvania (now Romania) and Slovakia, arriving in Prague in late 20th century as a sweet street treat."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "舊新猶太會堂",
+        "en": "Old-New Synagogue"
+      },
+      "area": {
+        "zh": "猶太區",
+        "en": "Jewish Quarter"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格猶太區的傳說中，十六世紀的拉比洛伊（Rabbi Loew）用伏爾塔瓦河的泥土創造了神秘的巨人「哥連」（Golem）。傳說這尊守護猶太人的泥人遺骸目前被封存在哪裡？",
+        "q_en": "In Prague's Jewish folklore, 16th-century Rabbi Loew created the clay Golem. According to legend, where are the remains of this protective creature sealed today?",
+        "options": [
+          {
+            "zh": "舊新猶太會堂的閣樓",
+            "en": "Attic of the Old-New Synagogue"
+          },
+          {
+            "zh": "查理大橋的橋墩內",
+            "en": "Piers of Charles Bridge"
+          },
+          {
+            "zh": "布拉格城堡的地牢",
+            "en": "Dungeons of Prague Castle"
+          },
+          {
+            "zh": "高堡的地下墓穴",
+            "en": "Catacombs of Vyšehrad"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "地點位於歐洲最古老的運作中猶太會堂頂層閣樓。",
+        "hint_en": "Located in the attic of Europe's oldest active synagogue."
+      },
+      "culture_card": {
+        "zh": "傳說拉比洛伊為了保護受到迫害的猶太社群，創製了泥人哥連（Golem）。後來哥連失去控制，拉比將其關閉並放入舊新猶太會堂閣樓封存，至今閣樓仍不對外開放。",
+        "en": "Legend says Rabbi Loew built the Golem to protect Prague's Jewish community. After losing control of it, he deactivated the monster and placed its remains in the Old-New Synagogue's attic."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "列儂牆",
+        "en": "Lennon Wall"
+      },
+      "area": {
+        "zh": "小城區",
+        "en": "Lesser Town"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於小城區的「列儂牆」滿布披頭四樂團的歌詞與和平塗鴉。在1980年代共產政權統治時期，這面牆在捷克青年運動中扮演了什麼樣的文化與政治角色？",
+        "q_en": "Covered in Beatles lyrics and peace graffiti, what cultural and political role did the Lennon Wall play for Czech youth during the 1980s communist regime?",
+        "options": [
+          {
+            "zh": "反抗體制與追求自由的象徵",
+            "en": "Symbol of resistance and freedom"
+          },
+          {
+            "zh": "政府官方指定的公共畫廊",
+            "en": "Government-designated public gallery"
+          },
+          {
+            "zh": "皇家衛兵的防禦訓練基地",
+            "en": "Royal guard defense training site"
+          },
+          {
+            "zh": "宗教界舉行和平彌撒的場所",
+            "en": "Venue for religious peace masses"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "捷克青年以此牆表達對言論自由與西方搖滾精神的嚮往。",
+        "hint_en": "Czech youth used the wall to express desires for free speech and Western ideals."
+      },
+      "culture_card": {
+        "zh": "1980年約翰·列儂遇刺後，這面普通的牆壁成為捷克青年抒發反共產專制、追尋言論自由與和平的象徵。無論當局如何粉刷塗抹，塗鴉隔日總會重新出現。",
+        "en": "After John Lennon's murder in 1980, this wall became a canvas for youth protesting the communist regime and promoting peace. Despite constant police painting, new graffiti appeared daily."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "瓦茨拉夫廣場",
+        "en": "Wenceslas Square"
+      },
+      "area": {
+        "zh": "新城區",
+        "en": "New Town"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1989年在瓦茨拉夫廣場爆發的「天鵝絨革命」成功結束了捷克斯洛伐克的共產統治。這場歷史性政權轉移運動之所以被稱為「天鵝絨」，主因是什麼？",
+        "q_en": "The 1989 Velvet Revolution at Wenceslas Square ended communist rule in Czechoslovakia. Why was this historic power transition termed 'Velvet'?",
+        "options": [
+          {
+            "zh": "過程平順且未爆發流血衝突",
+            "en": "Smooth and non-violent transition"
+          },
+          {
+            "zh": "群眾皆穿著天鵝絨材質衣物",
+            "en": "Demonstrators all wore velvet clothes"
+          },
+          {
+            "zh": "革命標語皆印於天鵝絨布料",
+            "en": "Protest banners were printed on velvet"
+          },
+          {
+            "zh": "簽署和平條約地點在天鵝絨廳",
+            "en": "Peace treaty signed in Velvet Hall"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "天鵝絨質地柔順，形容這場歷史變革的平和與無流血性質。",
+        "hint_en": "'Velvet' refers to the smooth, gentle, non-violent nature of the political transition."
+      },
+      "culture_card": {
+        "zh": "1989年爆發的「天鵝絨革命」由哈維爾等反對派領導，數十萬民眾聚集瓦茨拉夫廣場搖響鑰匙表達不滿。整個政權轉移過程和平且未發生大規模流血衝突，故名天鵝絨。",
+        "en": "Led by Václav Havel, the 1989 Velvet Revolution brought down communism through peaceful street demonstrations at Wenceslas Square without major violence, earning the name 'Velvet'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "布拉格天文鐘",
+        "en": "Prague Astronomical Clock"
+      },
+      "area": {
+        "zh": "老城區",
+        "en": "Old Town"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格老城廣場的天文鐘每到整點都會吸引大批遊客。整點報時秀中，代表「死亡」的神話人物象徵物是什麼，會藉由搖鈴來提醒世人生命的無常？",
+        "q_en": "At the Prague Astronomical Clock, which figure representing death tolls a bell on the hour to remind people of mortality?",
+        "options": [
+          {
+            "zh": "骷髏人",
+            "en": "Skeleton"
+          },
+          {
+            "zh": "貪婪商人",
+            "en": "Greedy merchant"
+          },
+          {
+            "zh": "虛榮者",
+            "en": "Vanity figure"
+          },
+          {
+            "zh": "土耳其人",
+            "en": "Turk figure"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個角色右手牽著繩索搖鈴，左手拿著沙漏象徵時間倒數。",
+        "hint_en": "This figure pulls a bell rope with its right hand and holds an hourglass in its left hand."
+      },
+      "culture_card": {
+        "zh": "布拉格天文鐘建造於1410年，是世界上仍在運作的最古老天文鐘之一。每逢整點，鐘面上的骷髏人會拉鈴，隨後十二使徒雕像會在上方窗戶依序現身。",
+        "en": "Built in 1410, the Prague Astronomical Clock is one of the oldest operating astronomical clocks in the world. Every hour, the Skeleton pulls the bell cord, triggering the Walk of the Apostles."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "布拉格城堡",
+        "en": "Prague Castle"
+      },
+      "area": {
+        "zh": "城堡區",
+        "en": "Castle District"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1618 年發生的「第二次布拉格擲出窗外事件」，天主教代表被新教徒從城堡窗戶扔出卻奇蹟生還，這起事件直接引發了歐洲歷史上的哪場重大戰爭？",
+        "q_en": "The 1618 Second Defenestration of Prague, where Catholic regents were thrown out a window, directly triggered which major European war?",
+        "options": [
+          {
+            "zh": "三十年戰爭",
+            "en": "Thirty Years' War"
+          },
+          {
+            "zh": "百年戰爭",
+            "en": "Hundred Years' War"
+          },
+          {
+            "zh": "七年戰爭",
+            "en": "Seven Years' War"
+          },
+          {
+            "zh": "拿破崙戰爭",
+            "en": "Napoleonic Wars"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這場宗教與政治衝突從1618年持續到1648年，整整進行了三個十年。",
+        "hint_en": "This religious and political conflict lasted three decades, from 1618 to 1648."
+      },
+      "culture_card": {
+        "zh": "「擲出窗外事件」（Defenestration）是捷克歷史上的獨特傳統。1618年的這起事件發生於布拉格城堡，憤怒的新教貴族將兩名帝國大臣及秘書扔出窗外，成為三十年戰爭的導火線。",
+        "en": "Defenestration is a iconic historical event in Czech history. In 1618, Protestant nobles threw two Catholic regents out of a Prague Castle window, triggering the Thirty Years' War."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "查理大橋",
+        "en": "Charles Bridge"
+      },
+      "area": {
+        "zh": "伏爾塔瓦河",
+        "en": "Vltava River"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "14世紀建造查理大橋時，民間傳說國王查理四世命令全國城鎮運送哪種食材混入灰泥中，以確保橋樑結構堅固耐用？",
+        "q_en": "According to medieval legend, King Charles IV ordered towns across the realm to donate which food item to mix into the mortar for Charles Bridge?",
+        "options": [
+          {
+            "zh": "雞蛋",
+            "en": "Eggs"
+          },
+          {
+            "zh": "鮮奶",
+            "en": "Fresh milk"
+          },
+          {
+            "zh": "蜂蜜",
+            "en": "Honey"
+          },
+          {
+            "zh": "豬油",
+            "en": "Lard"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種富含蛋白質的日常食材，民間認為蛋白能強化泥灰結塊。",
+        "hint_en": "A common protein-rich ingredient believed by locals to strengthen the binding of mortar."
+      },
+      "culture_card": {
+        "zh": "傳說查理四世為了讓石橋更加牢固，下令各地進貢雞蛋混入灰泥中。雖然現代科學檢測對此說法仍有爭議，但這項傳奇故事已成為查理大橋最具特色的建造冷知識之一。",
+        "en": "Legend says Charles IV ordered egg whites to be mixed into the stone mortar to strengthen the bridge. While modern testing shows mixed results, it remains a famous local legend."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "布拉格城堡",
+        "en": "Prague Castle"
+      },
+      "area": {
+        "zh": "城堡區",
+        "en": "Castle District"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格城堡建於9世紀，歷經多次擴建。根據金氏世界紀錄，這座雄偉的建築群憑藉著什麼特色而在全球城堡中榮獲世界紀錄？",
+        "q_en": "According to the Guinness World Records, Prague Castle holds a world record for being which of the following?",
+        "options": [
+          {
+            "zh": "最大古堡建築群",
+            "en": "Largest ancient castle complex"
+          },
+          {
+            "zh": "最古老的木造城堡",
+            "en": "Oldest wooden castle"
+          },
+          {
+            "zh": "最高的石造高塔",
+            "en": "Tallest stone tower"
+          },
+          {
+            "zh": "保存最完整的圓形堡壘",
+            "en": "Best-preserved circular fortress"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "其占地面積約70,000平方公尺，包含了教堂、宮殿與花園。",
+        "hint_en": "It covers an area of nearly 70,000 square meters, containing palaces, churches, and gardens."
+      },
+      "culture_card": {
+        "zh": "布拉格城堡佔地近7公頃，長約570公尺，被《金氏世界紀錄》認定為世界上最大的古堡建築群。自9世紀至今，它始終是捷克統治者與總統的官邸所在地。",
+        "en": "Occupying nearly 70,000 square meters, Prague Castle is recognized by the Guinness World Records as the largest ancient castle complex in the world."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "勝利之後聖母堂",
+        "en": "Church of Our Lady Victorious"
+      },
+      "area": {
+        "zh": "小城區",
+        "en": "Lesser Town"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於布拉格小城區的聖母教堂內珍藏著著名的「布拉格耶穌幼童像」。這尊聖像擁有極為特別的宗教傳統，修女們會定期為祂做什麼事？",
+        "q_en": "The famous Infant Jesus of Prague statue in the Church of Our Lady Victorious is known for which unique ongoing tradition?",
+        "options": [
+          {
+            "zh": "更換不同時節的華麗服飾",
+            "en": "Changing ornate robes seasonally"
+          },
+          {
+            "zh": "每年浸泡伏爾塔瓦河聖水",
+            "en": "Immersion in holy river water yearly"
+          },
+          {
+            "zh": "塗抹特製香油保護雕像",
+            "en": "Anointing with special oil"
+          },
+          {
+            "zh": "巡遊老城廣場一圈",
+            "en": "Procession around Old Town Square"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座47公分高的蠟像擁有來自世界各地信徒捐贈的上百套精美衣袍。",
+        "hint_en": "This 47 cm tall wax statue has a wardrobe of over a hundred royal robes gifted worldwide."
+      },
+      "culture_card": {
+        "zh": "「布拉格耶穌幼童像」（Pražské Jezulátko）來自16世紀西班牙，傳說曾展現多次神蹟。教堂的修女會根據天主教曆法與節慶，定期為耶穌幼童像換上不同顏色的華麗皇家服飾。",
+        "en": "The Infant Jesus of Prague is a famous 16th-century wax statue. Carmelite nuns regularly change its elaborate royal vestments according to the liturgical calendar."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "舊新猶太會堂",
+        "en": "Old-New Synagogue"
+      },
+      "area": {
+        "zh": "猶太區",
+        "en": "Josefov"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "根據布拉格傳說，16世紀拉比洛伊（Rabbi Loew）用泥土塑造出神秘怪物「高olem」來保護猶太人。傳說中這個怪物的殘骸被藏在哪裡？",
+        "q_en": "According to Prague folklore, Rabbi Loew created the mythical clay monster Golem to protect the Jewish community. Where are its remains rumored to be hidden?",
+        "options": [
+          {
+            "zh": "舊新猶太會堂的閣樓",
+            "en": "Attic of Old-New Synagogue"
+          },
+          {
+            "zh": "查理大橋的橋墩內部",
+            "en": "Inside Charles Bridge piers"
+          },
+          {
+            "zh": "布拉格城堡的地底密道",
+            "en": "Prague Castle underground tunnels"
+          },
+          {
+            "zh": "高堡的石棺之中",
+            "en": "Sarcophagus in Vyšehrad"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個地方位於歐洲最古老仍運作的猶太會堂屋頂下方。",
+        "hint_en": "This spot is located right under the roof of Europe's oldest active synagogue."
+      },
+      "culture_card": {
+        "zh": "猶太泥人（Golem）是布拉格最著名的神話創作。傳說拉比洛伊利用秘術赋予泥人生命以保護族人，後來泥人失控被封印，殘骸據說至今仍封存在舊新猶太會堂的閣樓中。",
+        "en": "The Golem of Prague is a famous Jewish legend. Rabbi Loew created a clay figure brought to life to defend the ghetto; its deactivated body is said to lie in the attic of the Old-New Synagogue."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "跳舞的房子",
+        "en": "Dancing House"
+      },
+      "area": {
+        "zh": "新城區",
+        "en": "New Town"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "布拉格著名的解構主義建築「跳舞的房子」，其雙塔的彎曲與直立造型，設計靈感來自於美國歷史上的哪對著名雙人舞搭檔？",
+        "q_en": "The famous deconstructivist 'Dancing House' in Prague was architecturally inspired by which legendary American dance duo?",
+        "options": [
+          {
+            "zh": "佛雷·亞斯坦與琴吉·羅傑斯",
+            "en": "Fred Astaire and Ginger Rogers"
+          },
+          {
+            "zh": "金·凱利與茱蒂·嘉蘭",
+            "en": "Gene Kelly and Judy Garland"
+          },
+          {
+            "zh": "鮑勃·佛西與葛溫·沃頓",
+            "en": "Bob Fosse and Gwen Verdon"
+          },
+          {
+            "zh": "巴尼西尼科夫與瑪歌·芳婷",
+            "en": "Baryshnikov and Margot Fonteyn"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座建築最初的暱稱就是這兩位好萊塢歌舞片巨星的名字。",
+        "hint_en": "The building was originally nicknamed after these two iconic Hollywood musical stars."
+      },
+      "culture_card": {
+        "zh": "跳舞的房子（Tančící dům）由法蘭克·蓋瑞與弗蘭克·米爾斯基共同設計，於1996年完工。建築兩棟樓宛如一對男女相擁旋轉，暱稱為「佛雷與琴吉」（Fred and Ginger）。",
+        "en": "Designed by Frank Gehry and Vlado Milunić, the Dancing House resembles a pair of dancers, earning it the original nickname 'Fred and Ginger' after Astaire and Rogers."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "布拉格傳統小酒館",
+        "en": "Traditional Prague Pub"
+      },
+      "area": {
+        "zh": "老城區",
+        "en": "Old Town"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "捷克是全球人均啤酒消費量最高的國家。在布拉格傳統啤酒館中，若你不想再續杯啤酒，最道地的在地做法是什麼？",
+        "q_en": "Czechia has the world's highest beer consumption per capita. In a traditional Prague pub, how do you signal that you do not want another beer?",
+        "options": [
+          {
+            "zh": "將啤酒杯墊蓋在杯口上",
+            "en": "Place the coaster on top of the glass"
+          },
+          {
+            "zh": "把空杯倒立放在桌上",
+            "en": "Turn the empty glass upside down"
+          },
+          {
+            "zh": "把菜單夾在杯子下方",
+            "en": "Place the menu under the glass"
+          },
+          {
+            "zh": "將杯子推到桌子中央",
+            "en": "Push the glass to the center of the table"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "店員看到空杯通常會自動補上新啤酒，除非你用某個小物品擋住杯口。",
+        "hint_en": "Waiters automatically replace empty mugs unless you block the top with a small cardboard item."
+      },
+      "culture_card": {
+        "zh": "捷克啤酒文化深厚，酒館侍者習慣看到空杯就直接換上新鮮滿杯啤酒。若顧客已經喝夠，只需把紙質啤酒杯墊（Pivní tácek）蓋在玻璃杯口上，服務生就會明白該結帳了。",
+        "en": "In Czech pub culture, bartenders will automatically keep refilling empty glasses. To signal you've finished drinking, simply place your beer coaster over the top of your glass."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "老城攤販美食",
+        "en": "Prague Old Town Street Food"
+      },
+      "area": {
+        "zh": "老城區",
+        "en": "Old Town"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "遊客在布拉格街頭常見的熱門甜點「煙囪捲」（Trdelník），雖然被當作當地代表美食，但歷史學家指出它實際上起源於哪裡？",
+        "q_en": "Trdelník (chimney cake) is sold everywhere in Prague as a tourist treat, but where did it historically originate?",
+        "options": [
+          {
+            "zh": "匈牙利與特蘭西瓦尼亞地區",
+            "en": "Hungary and Transylvania region"
+          },
+          {
+            "zh": "法國巴黎塞納河畔",
+            "en": "Paris along the Seine"
+          },
+          {
+            "zh": "德國巴伐利亞山區",
+            "en": "Bavarian mountains in Germany"
+          },
+          {
+            "zh": "波蘭華沙老城區",
+            "en": "Old Town Warsaw, Poland"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這項點心源自講匈牙利語的特蘭西瓦尼亞（今羅馬尼亞境內）與斯洛伐克邊境。",
+        "hint_en": "This pastry originated in Hungarian-speaking Transylvania and upper Hungary (Slovakia)."
+      },
+      "culture_card": {
+        "zh": "「煙囪捲」（Trdelník）是將麵糰纏繞在鐵棒上烘烤沾砂糖與堅果的甜食。雖然它近年在布拉格成為風靡國際遊客的「傳統甜點」，但歷史上它其實源自匈牙利與斯洛伐克地區。",
+        "en": "Trdelník became a famous tourist street food in Prague during the 2000s, but it actually originated from Transylvania and Slovakia, not traditional Czech cuisine."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "pra_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "查理大橋",
+        "en": "Charles Bridge"
+      },
+      "area": {
+        "zh": "伏爾塔瓦河",
+        "en": "Vltava River"
+      },
+      "scene_img": "assets/prague/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "查理大橋上的內波姆克的聖約翰雕像底下有一塊被遊客摸得發亮的銅浮雕。傳說摸了這位因為堅定守護王後告解秘密而被丟下河的聖人浮雕會帶來什麼？",
+        "q_en": "On Charles Bridge, visitors touch the polished bronze plaque of St. John of Nepomuk, who was thrown into the river. What is touching it believed to bring?",
+        "options": [
+          {
+            "zh": "重返布拉格與帶來好運",
+            "en": "A return to Prague and good luck"
+          },
+          {
+            "zh": "獲得源源不絕的財富",
+            "en": "Endless wealth and fortune"
+          },
+          {
+            "zh": "找到終生真愛與伴侶",
+            "en": "Finding lifelong true love"
+          },
+          {
+            "zh": "消除身體所有的疾病",
+            "en": "Curing all physical illnesses"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個祝福與旅行者是否能再次踏上這座千塔之城有關。",
+        "hint_en": "This popular myth guarantees that the traveler will make a future trip back to Prague."
+      },
+      "culture_card": {
+        "zh": "聖約翰（St. John of Nepomuk）是捷克的守護聖人，1393年因拒絕向國王透露王后告解內容而被扔下查理大橋殉道。觸摸其雕像基座的浮雕被認為能帶來幸運並確保有朝一日重返布拉格。",
+        "en": "St. John of Nepomuk was thrown from Charles Bridge in 1393 for refusing to break the seal of confession. Touching his plaque is said to bring good luck and ensure a return to Prague."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

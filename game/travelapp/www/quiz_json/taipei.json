@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "tai_hc014",
+    "tai_hc047",
+    "tai_hc001",
+    "tai_hc004",
+    "tai_hc023",
+    "tai_hc008",
+    "tai_hc020",
+    "tai_hc019",
+    "tai_hc036",
+    "tai_hc030",
+    "tai_hc044",
+    "tai_hc040",
+    "tai_hc007",
+    "tai_hc021",
+    "tai_hc005",
     "tai_404",
     "tai_442",
     "tai_429",
@@ -96,22 +111,7 @@
     "tai_242",
     "tai_151",
     "tai_024",
-    "tai_461",
-    "tai_482",
-    "tai_220",
-    "tai_456",
-    "tai_050",
-    "tai_320",
-    "tai_479",
-    "tai_018",
-    "tai_294",
-    "tai_028",
-    "tai_497",
-    "tai_490",
-    "tai_300",
-    "tai_260",
-    "tai_104",
-    "tai_473"
+    "tai_461"
   ],
   "spots": [
     {
@@ -30888,6 +30888,3056 @@
         "tip_zh": "正餐時段好選擇｜可跟周邊順路景點排在同一區動線（亮點：熱鍋與暖胃）",
         "tip_en": "Solid meal stop · Adjust dish count, richness, and spice level to your group (Focus: hot pot & warmth)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "tai_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "台北府城北門",
+        "en": "North Gate of Taipei (Cheng'en Gate)"
+      },
+      "area": {
+        "zh": "中正區",
+        "en": "Zhongzheng District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台北府城建於清領時期，設有五座城門。請問現存城門中，哪一座完全保留了清代建城時原貌的閩南式碉堡風貌？",
+        "q_en": "Among the original five gates of Taipei City built in the Qing Dynasty, which gate fully retains its original Minnan-style fortress appearance?",
+        "options": [
+          {
+            "zh": "承恩門（北門）",
+            "en": "Cheng'en Gate (North Gate)"
+          },
+          {
+            "zh": "景福門（南門）",
+            "en": "Jingfu Gate (South Gate)"
+          },
+          {
+            "zh": "麗正門（東門）",
+            "en": "Lizheng Gate (East Gate)"
+          },
+          {
+            "zh": "重慶門（小南門）",
+            "en": "Chongqing Gate (Little South Gate)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座城門面向北方，取「承受皇恩」之意，是唯一未被後人改建為北方宮殿式造型的城門。",
+        "hint_en": "Facing north, its name means 'Receiving Imperial Grace', and it is the only gate not remodeled into a northern palace style."
+      },
+      "culture_card": {
+        "zh": "北門（承恩門）完工於1884年，為封閉式閩南碉堡建築，屋頂採用單檐歇山頂與紅瓦。國民政府時期其他城門多被改建為華北宮殿樣式，唯有北門因當時規劃拆除而倖免改建，最終被指定為國定古蹟完整保留原貌。",
+        "en": "Completed in 1884, the North Gate is a closed Minnan-style fortress built with red tiles and a hip-and-gable roof. While other gates were remodeled into Northern Chinese palace style in the mid-20th century, the North Gate spared modification and remains a national historic site."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北溫泉博物館",
+        "en": "Beitou Hot Spring Museum"
+      },
+      "area": {
+        "zh": "北投區",
+        "en": "Beitou District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台北「北投」地名源自平埔族凱達格蘭族語「Patauw」，在原住民族的語言中，這個詞彙最初代表什麼意思？",
+        "q_en": "The name 'Beitou' originates from the Ketagalan word 'Patauw'. What did this word originally mean in the indigenous language?",
+        "options": [
+          {
+            "zh": "女巫",
+            "en": "Witch"
+          },
+          {
+            "zh": "溫泉",
+            "en": "Hot Spring"
+          },
+          {
+            "zh": "硫磺",
+            "en": "Sulfur"
+          },
+          {
+            "zh": "煙霧",
+            "en": "Mist"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當地常年硫磺煙霧瀰漫，平埔族人認為有神靈或神秘力量居住於此。",
+        "hint_en": "Due to constant sulfur steam, indigenous people believed spiritual beings lived here."
+      },
+      "culture_card": {
+        "zh": "「北投」一詞來自平埔族凱達格蘭族語「Patauw」，意為「女巫」。因為地熱谷與溫泉區終年硫磺煙霧繚繞，原住民感到神秘敬畏，認為是女巫做法所致。日治時期開發溫泉後，保留了該名稱的日文音譯與漢字轉寫。",
+        "en": "The name Beitou comes from the Ketagalan indigenous word 'Patauw', meaning 'witch'. The steam and sulfur arising from Geothermal Valley led locals to believe witches resided here. The name was later phonetically translated into Japanese and Chinese."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "艋舺龍山寺",
+        "en": "Bangka Longshan Temple"
+      },
+      "area": {
+        "zh": "萬華區",
+        "en": "Wanhua District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "二戰期間台北大空襲，艋舺龍山寺正殿慘遭炸毀，但哪一座神像卻奇蹟般完好無損，成為在地信仰的傳奇？",
+        "q_en": "During World War II air raids on Taipei, Longshan Temple's main hall was destroyed. Which statue miraculously survived untouched?",
+        "options": [
+          {
+            "zh": "觀世音菩薩像",
+            "en": "Guanyin Bodhisattva"
+          },
+          {
+            "zh": "天上聖母像",
+            "en": "Mazu (Goddess of Sea)"
+          },
+          {
+            "zh": "關聖帝君像",
+            "en": "Guan Yu (God of War)"
+          },
+          {
+            "zh": "文昌帝君像",
+            "en": "Wenchang Emperor"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座神像是龍山寺的主祀神明，當時正殿雖全毀，神像僅臉部被煙燻黑。",
+        "hint_en": "It is the main deity of Longshan Temple. Although the main hall was leveled, the statue only suffered soot on its face."
+      },
+      "culture_card": {
+        "zh": "1945年5月31日台北大空襲中，龍山寺正殿全毀，但供奉的觀世音菩薩立像端坐蓮台，除衣袖輕微受損與臉部煙燻外全身完好。此一奇蹟極大地震撼並凝聚了艋舺居民的宗教信仰，成為台北文史中著名的傳奇事件。",
+        "en": "On May 31, 1945, during the Allied air raid on Taipei, Longshan Temple's main hall was hit. However, the wooden Guanyin statue stayed standing on its pedestal unharmed except for smoke stains, creating a famous legend among local believers."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西門紅樓",
+        "en": "The Red House"
+      },
+      "area": {
+        "zh": "萬華區",
+        "en": "Wanhua District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "興建於1908年的西門紅樓是台灣首座官方興建的市場。設計者採用的「八卦形」建築入口，在當時主要目的為何？",
+        "q_en": "Built in 1908 as Taiwan's first official public market, what was the primary architectural intention behind the octagonal entry design?",
+        "options": [
+          {
+            "zh": "鎮邪祈福與聚攏人氣",
+            "en": "Warding off evil spirits and drawing crowd fortune"
+          },
+          {
+            "zh": "增加採光與通風效率",
+            "en": "Maximizing natural light and wind airflow"
+          },
+          {
+            "zh": "方便車輛與馬車進出",
+            "en": "Facilitating access for horse carriages"
+          },
+          {
+            "zh": "模仿日本皇室紋章造型",
+            "en": "Replicating the Japanese Imperial Crest"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "建築師近藤十郎結合了東方風水哲學，八卦形入口搭配後方的十字架造形建築主體。",
+        "hint_en": "Architect Juro Kondo blended Oriental Feng Shui concepts: octagonal front building paired with a cross-shaped main building."
+      },
+      "culture_card": {
+        "zh": "西門紅樓由日本建築師近藤十郎設計，入口採用「八卦形」構造取「八方雲集、鎮邪驅魔」之意，主樓則為「十字架」造型。這種融合東西方宗教與風水符號的設計在當時非常罕見，極具建築史研究價值。",
+        "en": "Designed by Japanese architect Juro Kondo, The Red House features an octagonal front entry meant to ward off evil and gather crowds from eight directions, paired with a cross-shaped body—a rare blend of Western and Eastern symbolic architecture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "陽明山國家公園",
+        "en": "Yangmingshan National Park"
+      },
+      "area": {
+        "zh": "士林區",
+        "en": "Shilin District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "陽明山國家公園在日治時期與國民政府初期原本稱為「草山」，後來改名「陽明山」是為了紀念哪一位歷史人物？",
+        "q_en": "Yangmingshan was originally named 'Grass Mountain'. In 1950, it was renamed 'Yangmingshan' to honor which historic figure?",
+        "options": [
+          {
+            "zh": "明代心學哲學家王陽明",
+            "en": "Wang Yangming (Ming Dynasty philosopher)"
+          },
+          {
+            "zh": "清代台灣巡撫劉銘傳",
+            "en": "Liu Mingchuan (Qing Governor)"
+          },
+          {
+            "zh": "明末抗日英雄鄭成功",
+            "en": "Koxinga (Zheng Chenggong)"
+          },
+          {
+            "zh": "唐代邊塞詩人王維",
+            "en": "Wang Wei (Tang Poet)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位歷史人物主張「知行合一」，蔣中正總統十分推崇其思想。",
+        "hint_en": "This Ming scholar advocated the 'Unity of Knowledge and Action', a philosophy highly admired by Chiang Kai-shek."
+      },
+      "culture_card": {
+        "zh": "陽明山原名草山，因盛產茅草且常遭盜採而得名。1950年，蔣中正為紀念其推崇的明代哲學家王陽明（王守仁），並落實「知行合一」精神，正式將草山改名為陽明山，並設陽明山管理局。",
+        "en": "Originally called 'Grass Mountain', the area was renamed 'Yangmingshan' in 1950 by Chiang Kai-shek to honor Wang Yangming, a renowned Ming Dynasty Neo-Confucian scholar famous for his philosophy of 'Unity of Knowledge and Action'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "台北眷村飲食文化",
+        "en": "Taipei Juancun Culinary Heritage"
+      },
+      "area": {
+        "zh": "大安區",
+        "en": "Da'an District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台灣代表性美食「川味紅燒牛肉麵」，發源於戰後台北的哪種特定社區，融合了四川辣豆瓣醬與在地飲食習慣？",
+        "q_en": "Taiwan's iconic 'Sichuan-style Braised Beef Noodle Soup' originated in Taipei after WWII within which type of community?",
+        "options": [
+          {
+            "zh": "眷村社區",
+            "en": "Military Dependents' Villages (Juancun)"
+          },
+          {
+            "zh": "礦業聚落",
+            "en": "Mining Settlements"
+          },
+          {
+            "zh": "茶農合作社",
+            "en": "Tea Farmers' Cooperatives"
+          },
+          {
+            "zh": "漁港碼頭",
+            "en": "Fishing Harbor Docks"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是1949年後隨國民政府來台的軍人及其眷屬所居住的特殊社區。",
+        "hint_en": "These were residential communities established for military personnel and their families arriving in Taiwan after 1949."
+      },
+      "culture_card": {
+        "zh": "川味紅燒牛肉麵並非源自中國四川本土，而是由戰後隨軍來台的老兵在台北眷村（如岡山老兵移民台北後）結合四川郫縣豆瓣醬、煮牛肉手法與台灣本地食材所創製的融合料理，如今成為台灣代表性飲食文化。",
+        "en": "Sichuan-style braised beef noodle soup did not actually originate in Sichuan, China. It was created by veterans living in military dependents' villages (Juancun) in Taipei, using Sichuan chili bean paste combined with local ingredients."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "圓山大飯店",
+        "en": "The Grand Hotel"
+      },
+      "area": {
+        "zh": "中山區",
+        "en": "Zhongshan District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "圓山大飯店具有濃厚的傳統宮殿建築風格，其主樓地下建有兩條著名的秘密通道，當時設計這些通道的主要功能是什麼？",
+        "q_en": "The Grand Hotel is famous for its palace architecture and two secret underground tunnels. What was their primary original design purpose?",
+        "options": [
+          {
+            "zh": "元首緊急避難與防空疏散",
+            "en": "Emergency presidential shelter and escape evacuation"
+          },
+          {
+            "zh": "地下私密酒窖與食材儲藏",
+            "en": "Private wine cellars and food cold storage"
+          },
+          {
+            "zh": "連結台北捷運的備用通道",
+            "en": "Backup passage connecting to the metro system"
+          },
+          {
+            "zh": "提供元首專用的地下購物街",
+            "en": "Underground VIP shopping lounge for heads of state"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "冷戰時期為了防止空襲或突發軍事危機而建造，地道內還設有溜滑梯。",
+        "hint_en": "Built during the Cold War era against air raids or military crises, featuring a concrete slide inside."
+      },
+      "culture_card": {
+        "zh": "圓山大飯店地下東、西兩側密道建於1973年，是冷戰時期專為蔣中正總統規劃的防空逃生通道。通道具備防爆、防空與防毒氣功能，其中西側密道長85公尺並設有一座磨石子逃生滑梯，為世界最長之飯店逃生梯。",
+        "en": "Built in 1973 during the Cold War, two underground tunnels under The Grand Hotel served as emergency evacuation routes for President Chiang Kai-shek. The West Tunnel spans 85 meters and features the world's longest hotel emergency slide."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大稻埕霞海城隍廟",
+        "en": "Dadaocheng Xiahai City God Temple"
+      },
+      "area": {
+        "zh": "大同區",
+        "en": "Datong District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大稻埕霞海城隍廟以求姻緣香火鼎盛聞名。信徒參拜完月老後，廟方通常會提供哪一種加入喜餅紅棗煮成的傳統飲料供人飲用？",
+        "q_en": "Xiahai City God Temple is famous for matchmaking. After praying to Yue Lao, what traditional hot tea brewed with red dates do visitors drink?",
+        "options": [
+          {
+            "zh": "枸杞紅棗平安茶",
+            "en": "Goji Berry & Red Date Peace Tea"
+          },
+          {
+            "zh": "高山烏龍茶",
+            "en": "High Mountain Oolong Tea"
+          },
+          {
+            "zh": "古早味冬瓜茶",
+            "en": "Traditional Winter Melon Tea"
+          },
+          {
+            "zh": "萬華青草茶",
+            "en": "Wanhua Herbal Tea"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種甜茶使用了還願信徒贈送的喜餅紅棗與枸杞熬煮，象徵早日找到好姻緣與圓滿。",
+        "hint_en": "This sweet drink uses red dates donated by newlyweds who returned to thank Yue Lao, symbolizing sweetness and luck."
+      },
+      "culture_card": {
+        "zh": "霞海城隍廟月老極為靈驗。廟方會將還願新人帶來的喜糖、紅棗與枸杞加上砂糖熬煮成甜茶（平安茶），免費供給參拜善男信女飲用，象徵分享喜氣與早結良緣，成為大稻埕獨特的宗教民俗體驗。",
+        "en": "The temple's matchmaking deity (Yue Lao) is immensely popular. The temple brews 'Peace Tea' using red dates, goji berries, and wedding candies donated by happy newlyweds, serving it to devotees to share marital joy and good fortune."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "台北101",
+        "en": "Taipei 101"
+      },
+      "area": {
+        "zh": "信義區",
+        "en": "Xinyi District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台北101大樓的建築外觀融入了東方竹節與節節高升的意象，其主體建築每幾層樓形成一個獨立的斜面斗形模組？",
+        "q_en": "Taipei 101 incorporates Chinese bamboo motifs symbolizing growth. How many floors comprise each slanted upside-down trapezoid module?",
+        "options": [
+          {
+            "zh": "8層樓",
+            "en": "8 floors"
+          },
+          {
+            "zh": "5層樓",
+            "en": "5 floors"
+          },
+          {
+            "zh": "10層樓",
+            "en": "10 floors"
+          },
+          {
+            "zh": "12層樓",
+            "en": "12 floors"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個數字在華人文化中代表「發」（發財），寓意極佳。",
+        "hint_en": "This number sounds like 'fortune/prosperity' in Chinese culture and is considered lucky."
+      },
+      "culture_card": {
+        "zh": "台北101由李祖原建築師團隊設計，塔樓主體由8個結構單元組成，每個單元均包含8層樓（8 floors x 8 modules = 64 floors）。「八」在華人傳統文化中象徵吉利與吉祥發財，完美體現現代科技與傳統符號的結合。",
+        "en": "Designed by architect C.Y. Lee, Taipei 101's main tower consists of 8 structural segments, each containing 8 floors. The repetition of the number 8 symbolizes good fortune and wealth in Chinese culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國立故宮博物院",
+        "en": "National Palace Museum"
+      },
+      "area": {
+        "zh": "士林區",
+        "en": "Shilin District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "國立故宮博物院鎮館之寶「翠玉白菜」，菜葉上刻有兩隻昆蟲以象徵多子多孫。請問這兩隻昆蟲是螽斯與什麼？",
+        "q_en": "On the Palace Museum's famous 'Jadeite Cabbage', two insects are carved to symbolize fertility. One is a katydid; what is the other?",
+        "options": [
+          {
+            "zh": "蝗蟲",
+            "en": "Locust"
+          },
+          {
+            "zh": "螳螂",
+            "en": "Mantis"
+          },
+          {
+            "zh": "蜻蜓",
+            "en": "Dragonfly"
+          },
+          {
+            "zh": "蟋蟀",
+            "en": "Cricket"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種常見於農田、繁殖力極強的跳躍昆蟲，古人常用來祝福子孫綿延。",
+        "hint_en": "It is a highly fertile jumping agricultural insect often associated with abundant offspring in traditional motifs."
+      },
+      "culture_card": {
+        "zh": "「翠玉白菜」原本擺設於清代光緒帝瑾妃的永和宮。翠綠的菜葉象徵新娘清清白白，菜葉上精雕的「螽斯」與「蝗蟲」皆為繁殖力極強的昆蟲，象徵多子多孫與皇室宗祧綿延。",
+        "en": "Originally displayed in the Qing Palace for Lady Jin, the Jadeite Cabbage features white stalks denoting purity. The carved katydid and locust represent fertility and abundant progeny for the imperial family."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國立故宮博物院",
+        "en": "National Palace Museum"
+      },
+      "area": {
+        "zh": "士林區",
+        "en": "Shilin District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "國立故宮博物院鎮館之寶「翠玉白菜」原為清末光緒皇帝瑾妃的嫁妝。這件玉雕作品上精緻地雕刻著哪兩種昆蟲，象徵多子多孫的寓意？",
+        "q_en": "The famous Jadeite Cabbage in the National Palace Museum was part of Consort Jin's dowry. Which two insects are carved on it to symbolize fertility?",
+        "options": [
+          {
+            "zh": "螽斯與蝗蟲",
+            "en": "Locust and Grasshopper"
+          },
+          {
+            "zh": "蝴蝶與蜻蜓",
+            "en": "Butterfly and Dragonfly"
+          },
+          {
+            "zh": "蜜蜂與蟬",
+            "en": "Bee and Cicada"
+          },
+          {
+            "zh": "螳螂與甲蟲",
+            "en": "Mantis and Beetle"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：其中一種昆蟲在《詩經》中有專門篇章描繪其繁殖力強大。",
+        "hint_en": "Hint: One of the insects is mentioned in the Classic of Poetry for its high reproduction rate."
+      },
+      "culture_card": {
+        "zh": "翠玉白菜利用翡翠天然顏色雕出白菜葉與兩隻昆蟲（螽斯與蝗蟲），象徵清白與多子多孫。",
+        "en": "The Jadeite Cabbage ingeniously uses natural Jade colors to carve cabbage leaves along with a locust and a grasshopper, symbolizing purity and fertility."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "艋舺龍山寺",
+        "en": "Lungshan Temple"
+      },
+      "area": {
+        "zh": "萬華區",
+        "en": "Wanhua District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "第二次世界大戰期間，艋舺龍山寺的大殿遭受空襲轟炸幾乎全毀，但哪尊神像卻奇蹟似地完好無損，成為當地信眾津津樂道的神蹟？",
+        "q_en": "During WWII, Lungshan Temple's main hall was heavily bombed, yet which statue survived completely unscathed, becoming a legendary local miracle?",
+        "options": [
+          {
+            "zh": "媽祖娘娘",
+            "en": "Mazu"
+          },
+          {
+            "zh": "觀世音菩薩",
+            "en": "Guanyin Bodhisattva"
+          },
+          {
+            "zh": "關聖帝君",
+            "en": "Guan Yu"
+          },
+          {
+            "zh": "月下老人",
+            "en": "Yuelao (Matchmaker)"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "提示：龍山寺的主祀神明，象徵大慈大悲。",
+        "hint_en": "Hint: The main deity worshipped at Lungshan Temple, representing compassion."
+      },
+      "culture_card": {
+        "zh": "1945年台北大空襲中，龍山寺大殿全毀，但觀世音菩薩木雕聖像僅被煙燻黑，神采依然完好。",
+        "en": "In the 1945 Taipei air raid, the main hall was destroyed, but the wooden Guanyin statue survived intact, only blackened by smoke."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "臺北府城北門",
+        "en": "Taipei North Gate"
+      },
+      "area": {
+        "zh": "中正區",
+        "en": "Zhongzheng District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "臺北城共有五座城門，其中「承恩門（北門）」是唯一完整保留清代原貌的城門。請問其他四座城門在日治或國民政府時期多被改建為何種風格？",
+        "q_en": "Among Taipei's five historical city gates, the North Gate is the only one retaining original Qing dynasty architecture. What style were the others rebuilt into?",
+        "options": [
+          {
+            "zh": "日式木造神社式",
+            "en": "Japanese Wooden Shrine style"
+          },
+          {
+            "zh": "巴洛克歐式風格",
+            "en": "Baroque European style"
+          },
+          {
+            "zh": "中國北方宮殿式",
+            "en": "Northern Chinese Palace style"
+          },
+          {
+            "zh": "哥德式尖頂風格",
+            "en": "Gothic Spire style"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "提示：黃瓦紅柱、具有濃厚北方帝王宮殿色彩的建築風格。",
+        "hint_en": "Hint: A style featuring yellow tiles and red pillars resembling northern imperial palaces."
+      },
+      "culture_card": {
+        "zh": "北門（承恩門）保持清代閩南式碉堡城門原貌，其餘城門在民國時期多被改建為北方宮殿樣式。",
+        "en": "North Gate retains its Southern Min fortress style, while other gates were rebuilt into Northern Chinese Palace styles in later decades."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "眷村飲食文化",
+        "en": "Military Dependents' Village Cuisine"
+      },
+      "area": {
+        "zh": "信義區",
+        "en": "Xinyi District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台北風靡全球的「台灣紅燒牛肉麵」，其起源與台北戰後哪類特殊社區文化息息相關？該美食融合了四川郫縣豆瓣醬與本地食材。",
+        "q_en": "Taiwanese braised beef noodle soup developed in Taipei is closely linked to which unique post-war community culture that brought diverse ingredients together?",
+        "options": [
+          {
+            "zh": "大稻埕茶商文化",
+            "en": "Dadaocheng Tea Merchant Culture"
+          },
+          {
+            "zh": "礦業聚落文化",
+            "en": "Mining Settlement Culture"
+          },
+          {
+            "zh": "原住民部落文化",
+            "en": "Indigenous Tribal Culture"
+          },
+          {
+            "zh": "眷村文化",
+            "en": "Military Dependents' Village Culture"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "提示：國民政府遷台後，軍人及其眷屬居住的特定社區。",
+        "hint_en": "Hint: Communities established for Nationalist military personnel and their families."
+      },
+      "culture_card": {
+        "zh": "紅燒牛肉麵起源於眷村老兵將四川豆瓣醬與台灣牛肉結合，發展出享譽國際的在地特色麵食。",
+        "en": "Braised beef noodle soup originated when military veterans blended Sichuan chili bean paste with Taiwanese beef, creating a famous local delicacy."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "圓山大飯店",
+        "en": "The Grand Hotel"
+      },
+      "area": {
+        "zh": "中山區",
+        "en": "Zhongshan District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "圓山大飯店為台北著名的地標建築，地下設有兩條神秘的避難密道。請問這兩條密道內除了階梯外，還特別設計了什麼特殊設施？",
+        "q_en": "The iconic Grand Hotel features two secret underground escape tunnels. Besides stairs, what unique feature was built inside for rapid evacuation?",
+        "options": [
+          {
+            "zh": "水泥溜滑梯",
+            "en": "Concrete Slide"
+          },
+          {
+            "zh": "小型軌道纜車",
+            "en": "Mini Funicular Railway"
+          },
+          {
+            "zh": "地下自動步道",
+            "en": "Underground Moving Walkway"
+          },
+          {
+            "zh": "水路運河管道",
+            "en": "Canal Waterway"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：讓行動不便的要員或隨員能夠快速下滑疏散的設施。",
+        "hint_en": "Hint: A structure designed for VIPs or injured people to slide down quickly during an emergency."
+      },
+      "culture_card": {
+        "zh": "圓山密道於1973年完工，東西兩側密道全長超過80公尺，滑梯設計可方便快速搬運物資或人員。",
+        "en": "Completed in 1973, the Grand Hotel's secret tunnels feature an 86-meter-long concrete slide for rapid evacuation."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大稻埕霞海城隍廟",
+        "en": "Dadaocheng Xiahai City God Temple"
+      },
+      "area": {
+        "zh": "大同區",
+        "en": "Datong District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台北大稻埕霞海城隍廟以求姻緣聞名。參拜月下老人時，信徒常會拿取象徵「牽引姻緣」的紅線與哪一種具有諧音寓意的金屬小配件？",
+        "q_en": "Xiahai City God Temple is famous for matchmaking. When praying to Yuelao, devotees receive a red thread and what metal item whose name sounds like 'destiny'?",
+        "options": [
+          {
+            "zh": "銅鎖",
+            "en": "Bronze Lock"
+          },
+          {
+            "zh": "鉛錢",
+            "en": "Lead Coin"
+          },
+          {
+            "zh": "銀針",
+            "en": "Silver Needle"
+          },
+          {
+            "zh": "鐵環",
+            "en": "Iron Ring"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "提示：該金屬名稱台語發音與「牽」緣份的「牽」相同。",
+        "hint_en": "Hint: The metal's name in Taiwanese Hokkien sounds like the word for 'leading' or 'binding' fate."
+      },
+      "culture_card": {
+        "zh": "霞海城隍廟的月老信徒常祈求「鉛錢」（與台語『牽錢/牽緣』諧音）與紅線，代表鎖定良好姻緣。",
+        "en": "Devotees pray for 'Lead Coins' (which homophonically sound like 'connecting destiny' in Taiwanese) along with red threads to find soulmates."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "台北101",
+        "en": "Taipei 101"
+      },
+      "area": {
+        "zh": "信義區",
+        "en": "Xinyi District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台北101大樓內部懸掛著一顆重達660公噸的巨型黃色鋼球「風阻尼球」，請問這項工程裝置最主要的科學功能是什麼？",
+        "q_en": "Taipei 101 features a massive 660-tonne yellow steel sphere called the Tuned Mass Damper. What is its primary engineering purpose?",
+        "options": [
+          {
+            "zh": "減緩強風與地震引起的晃動",
+            "en": "Reduce swaying from high winds and earthquakes"
+          },
+          {
+            "zh": "儲存大樓所需的太陽能電力",
+            "en": "Store solar energy for the skyscraper"
+          },
+          {
+            "zh": "作為避雷針傳導高壓電流",
+            "en": "Act as a lightning rod for high voltage"
+          },
+          {
+            "zh": "調節大樓內部的空氣循環",
+            "en": "Regulate internal air circulation"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：台北夏季多颱風且位於地震帶，需要這個大鋼球保持大樓穩定。",
+        "hint_en": "Hint: Taipei faces typhoons and earthquakes; this sphere helps stabilize the building."
+      },
+      "culture_card": {
+        "zh": "台北101風阻尼球（TMD）是全球少數外露供遊客觀賞的阻尼器，能減少大樓在強風與地震中的搖晃程度。",
+        "en": "Taipei 101's Tuned Mass Damper is one of the few open to public view, reducing structural movement caused by typhoons and earthquakes."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北投溫泉博物館",
+        "en": "Beitou Hot Spring Museum"
+      },
+      "area": {
+        "zh": "北投區",
+        "en": "Beitou District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "日治時期建成的北投公共浴場（現為北投溫泉博物館），其建築融合了日本傳統與西方風格，當時大浴池的設計是仿照哪種歐洲溫泉浴場？",
+        "q_en": "Built during Japanese rule, the Beitou Public Bathhouse blended Japanese and Western designs. Its large bath was modeled after bathhouses in which region?",
+        "options": [
+          {
+            "zh": "英倫皇家浴池",
+            "en": "British Royal Baths"
+          },
+          {
+            "zh": "芬蘭桑拿浴場",
+            "en": "Finnish Sauna Baths"
+          },
+          {
+            "zh": "古羅馬溫泉浴場",
+            "en": "Ancient Roman Baths"
+          },
+          {
+            "zh": "土耳其蒸汽浴場",
+            "en": "Turkish Steam Baths"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "提示：具有拱柱與彩繪玻璃，讓浴者需站立浸泡的古典西方風格。",
+        "hint_en": "Hint: Classical Western style featuring arches, stained glass, and standing bath pools."
+      },
+      "culture_card": {
+        "zh": "北投公共浴場於1913年落成，其大浴池重現古羅馬浴場風格，且當時規定男性須站立泡湯以容納更多人。",
+        "en": "Built in 1913, the Beitou Bathhouse incorporated Roman bath motifs, requiring men to stand while bathing to maximize space."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中正紀念堂",
+        "en": "Chiang Kai-shek Memorial Hall"
+      },
+      "area": {
+        "zh": "中正區",
+        "en": "Zhongzheng District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "中正紀念堂主體建築的前方設有一座宏偉的大階梯。請問從地面登上主樓正廳的階梯共有多少階，象徵著蔣中正逝世時的年歲？",
+        "q_en": "The main staircase leading up to the hall of Chiang Kai-shek Memorial Hall has a specific number of steps corresponding to his age at death. How many steps are there?",
+        "options": [
+          {
+            "zh": "89階",
+            "en": "89 steps"
+          },
+          {
+            "zh": "99階",
+            "en": "99 steps"
+          },
+          {
+            "zh": "79階",
+            "en": "79 steps"
+          },
+          {
+            "zh": "100階",
+            "en": "100 steps"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：數字在80與90之間。",
+        "hint_en": "Hint: The number is between 80 and 90."
+      },
+      "culture_card": {
+        "zh": "中正紀念堂正面大階梯共有89階，紀念蔣中正享壽89歲；建築頂部採八角形藍瓦設計，意涵「八德」。",
+        "en": "The main stairs have 89 steps representing Chiang Kai-shek's lifespan of 89 years, while the blue octagonal roof symbolizes traditional virtues."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "台北在地民俗文化",
+        "en": "Taipei Local Folk Culture"
+      },
+      "area": {
+        "zh": "台北市",
+        "en": "Taipei City"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在台北與台灣民間社交禮儀中，向朋友贈送哪一種禮物會被視為不吉利，因為其中文諧音讀音聽起來像「送終（參加喪禮）」？",
+        "q_en": "In Taiwanese social etiquette, giving which of the following gifts is considered taboo because its Chinese name sounds like 'attending a funeral'?",
+        "options": [
+          {
+            "zh": "雨傘",
+            "en": "Umbrella"
+          },
+          {
+            "zh": "剪刀",
+            "en": "Scissors"
+          },
+          {
+            "zh": "手帕",
+            "en": "Handkerchief"
+          },
+          {
+            "zh": "時鐘",
+            "en": "Clock"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "提示：一種用來顯示時間的家居物品。",
+        "hint_en": "Hint: A household item used to display time."
+      },
+      "culture_card": {
+        "zh": "台灣文化中「送鐘」與「送終」同音，故禁忌送鐘錶給長輩或朋友；若收到通常會象徵性給予一元硬幣表示「購買」以破除禁忌。",
+        "en": "Giving a clock ('song zhong') sounds like 'attending a funeral' in Mandarin. Recipients usually pay a token coin back to turn the gift into a 'purchase'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "台北霞海城隍廟",
+        "en": "Taipei Xia-Hai City God Temple"
+      },
+      "area": {
+        "zh": "大稻埕",
+        "en": "Dadaocheng"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於大稻埕的霞海城隍廟，除了供奉城隍爺外，近年更以求取哪一位神明的光環與良緣而聞名國際，吸引大量國內外觀光客前來參拜？",
+        "q_en": "Besides the City God, the Xia-Hai City God Temple in Dadaocheng is internationally famous for praying to which deity for love and marriage luck?",
+        "options": [
+          {
+            "zh": "月老（月下老人）",
+            "en": "Yue Lao (Matchmaker)"
+          },
+          {
+            "zh": "天上聖母（媽祖）",
+            "en": "Mazu (Goddess of Sea)"
+          },
+          {
+            "zh": "文昌帝君",
+            "en": "Wenchang Emperor"
+          },
+          {
+            "zh": "關聖帝君",
+            "en": "Guan Sheng Di Jun"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一位掌管男女姻緣的神仙，手中拿著紅線與婚姻簿。",
+        "hint_en": "This deity holds a red string and the book of marriage to bind couples."
+      },
+      "culture_card": {
+        "zh": "大稻埕霞海城隍廟建於1859年，廟宇面積雖小但香火鼎盛。廟內供奉的月下老人神像極為靈驗，吸引許多尋求姻緣的單身男女前來求取紅線，成為大稻埕最著名的文化信仰特色之一。",
+        "en": "Built in 1859, the Xia-Hai City God Temple in Dadaocheng is small yet vibrant. Its Yue Lao (Matchmaker God) is world-famous among singles seeking true love by receiving a blessed red thread."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國立故宮博物院",
+        "en": "National Palace Museum"
+      },
+      "area": {
+        "zh": "士林區",
+        "en": "Shilin District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台北國立故宮博物院的鎮館之寶「肉形石」，其精湛的工藝是利用哪一種天然礦物石頭的自然紋理與顏色雕刻而成的？",
+        "q_en": "The famous 'Meat-shaped Stone' exhibited at the National Palace Museum in Taipei was carved from which natural mineral stone utilizing its natural layers?",
+        "options": [
+          {
+            "zh": "碧石（瑪瑙類）",
+            "en": "Jasper (Agate variety)"
+          },
+          {
+            "zh": "翡翠（硬玉）",
+            "en": "Jadeite"
+          },
+          {
+            "zh": "花崗岩",
+            "en": "Granite"
+          },
+          {
+            "zh": "大理石",
+            "en": "Marble"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與翠玉白菜不同，這件藏品屬於帶有天然層次色彩的玉髓/瑪瑙類礦物。",
+        "hint_en": "Unlike the Jadeite Cabbage, this artifact is carved from a layered chalcedony/agate mineral."
+      },
+      "culture_card": {
+        "zh": "故宮的肉形石出自清代，匠人順應碧石（Jasper）天然的層次紋理，經由染色與雕琢，將石頭處理得酷似肥瘦相間、毛孔逼真的東坡肉，展現極高的巧雕工藝藝境。",
+        "en": "The Qing dynasty Meat-shaped Stone was carved from natural Jasper. Craftsmen used its natural color layers and stained the top layer to create a piece that remarkably resembles braised pork belly."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "台北府城北門",
+        "en": "Taipei North Gate (Cheng'en Gate)"
+      },
+      "area": {
+        "zh": "中正區",
+        "en": "Zhongzheng District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "清領時期興建的台北府城牆共有五座城門，其中唯一完整保留清代原貌、未經後人改建為中國宮殿式建築的是哪一座城門？",
+        "q_en": "Among the five original city gates built during the Qing Dynasty in Taipei, which gate is the only one that completely retains its original Qing architectural style?",
+        "options": [
+          {
+            "zh": "北門（承恩門）",
+            "en": "North Gate (Cheng'en Gate)"
+          },
+          {
+            "zh": "東門（景福門）",
+            "en": "East Gate (Jingfu Gate)"
+          },
+          {
+            "zh": "南門（麗正門）",
+            "en": "South Gate (Lizheng Gate)"
+          },
+          {
+            "zh": "小南門（重熙門）",
+            "en": "Small South Gate (Chongxi Gate)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座城門位於忠孝西路與延平北路交會處，擁有密閉式的碉堡型城樓與紅磚牆體。",
+        "hint_en": "Located at the intersection of Zhongxiao West Rd, it features a closed fortress-style structure with red bricks."
+      },
+      "culture_card": {
+        "zh": "北門（承恩門）建於1884年，是台北府城面向北方的正門。其他城門在國民政府時期被改建為北方宮殿式樣，僅北門保留了清代單簷歇山頂與閩南紅磚碉堡的原始造型。",
+        "en": "Built in 1884, the North Gate is the only gate of the former Taipei Fortress that retains its original Qing Dynasty fortress style, while other gates were rebuilt into northern Chinese palace architecture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "艋舺龍山寺",
+        "en": "Bangka Longshan Temple"
+      },
+      "area": {
+        "zh": "萬華區",
+        "en": "Wanhua District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "艋舺龍山寺內有一對極具特色且全台灣唯一的銅鑄潘宮柱（銅柱），請問這對銅柱上雕刻的核心主題包含哪些神話人物與圖案？",
+        "q_en": "Bangka Longshan Temple features a unique pair of bronze dragons columns—the only ones in Taiwan. What key figures and designs are carved on them?",
+        "options": [
+          {
+            "zh": "封神榜人物與龍身",
+            "en": "Fengshen Yanyi characters & Dragons"
+          },
+          {
+            "zh": "二十四孝故事",
+            "en": "24 Filial Exemplars"
+          },
+          {
+            "zh": "三國演義英雄",
+            "en": "Heroes of the Three Kingdoms"
+          },
+          {
+            "zh": "八仙過海圖",
+            "en": "Eight Immortals Crossing the Sea"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "銅柱由雕塑家李祿星設計，柱身纏繞飛龍，並刻有《封神演義》的神仙大戰人物。",
+        "hint_en": "Designed by sculptor Li Luxing, it features dragons intertwined with mythical figures from Fengshen Yanyi."
+      },
+      "culture_card": {
+        "zh": "艋舺龍山寺前殿的銅鑄龍柱鑄造於1924年日治時期，是全台寺廟中極為珍貴且獨一無二的銅鑄對柱，柱上融合了龍紋與《封神榜》角色，體現頂尖雕塑技術。",
+        "en": "Cast in 1924 during the Japanese era, the unique bronze dragon columns in front of Longshan Temple feature intricate carvings of celestial fights from 'Fengshen Yanyi' alongside magnificent dragons."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中正紀念堂",
+        "en": "Chiang Kai-shek Memorial Hall"
+      },
+      "area": {
+        "zh": "中正區",
+        "en": "Zhongzheng District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "中正紀念堂主體建築前通往大堂的花崗岩階梯分為上下兩段，請問這兩段階梯的總階數是多少，象徵著蔣中正逝世時的歲數？",
+        "q_en": "The main granite staircase leading up to the main hall of Chiang Kai-shek Memorial Hall has a total number of steps that symbolizes what age of Chiang Kai-shek?",
+        "options": [
+          {
+            "zh": "89階",
+            "en": "89 steps"
+          },
+          {
+            "zh": "100階",
+            "en": "100 steps"
+          },
+          {
+            "zh": "70階",
+            "en": "70 steps"
+          },
+          {
+            "zh": "99階",
+            "en": "99 steps"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "數字小於90，對應蔣中正享壽的實歲與虛歲計算象徵。",
+        "hint_en": "The number is less than 90, representing the age at his passing."
+      },
+      "culture_card": {
+        "zh": "中正紀念堂主體階梯由兩段組成（84階加5階），總計89階，意在代表蔣中正享壽89歲。建築細節充滿極高的數位與傳統中國建築符號學色彩。",
+        "en": "The main staircase of the CKS Memorial Hall consists of 89 steps (84 lower + 5 upper), which symbolically represents Chiang Kai-shek's age of 89 at the time of his passing."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北溫泉博物館",
+        "en": "Beitou Hot Spring Museum"
+      },
+      "area": {
+        "zh": "北投區",
+        "en": "Beitou District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北投溫泉區發現了一種世界上極少數以台灣地名命名的放射性珍貴礦物，這種在溪床中生成的特殊礦物名稱為何？",
+        "q_en": "A rare radioactive mineral discovered in the hot spring streams of Beitou is uniquely named after a location in Taiwan. What is its name?",
+        "options": [
+          {
+            "zh": "北投石",
+            "en": "Hokutolite (Beitou Stone)"
+          },
+          {
+            "zh": "陽明石",
+            "en": "Yangmingshanite"
+          },
+          {
+            "zh": "草山石",
+            "en": "Caoshanite"
+          },
+          {
+            "zh": "淡水石",
+            "en": "Tamsuiite"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種沉澱於北投溪的硫酸鉛鋇礦物，含有微量放射性元素鐳。",
+        "hint_en": "It is a lead-barium sulfate mineral containing trace radioactive radium, named after Beitou."
+      },
+      "culture_card": {
+        "zh": "北投石（Hokutolite）於1905年由日本學者岡本要八郎在北投溪發現，是全球唯一以台灣地名命名的礦物，全世界僅在日本玉川與台灣北投兩地被發現。",
+        "en": "Discovered in 1905 by Okamoto Yohachiro, Hokutolite is a rare radioactive mineral formed in hot spring streams and is the only mineral named after a place in Taiwan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "永康街牛肉麵商圈",
+        "en": "Yongkang Beef Noodle Area"
+      },
+      "area": {
+        "zh": "大安區",
+        "en": "Da'an District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台北代表性美食「川味紅燒牛肉麵」，實際上並非起源於中國四川，而是由哪種台灣特有的歷史聚落文化演變融合創作出來的？",
+        "q_en": "Taiwan's famous Sichuan-style braised beef noodle soup did not actually originate in Sichuan, China, but evolved from which unique historical community in Taiwan?",
+        "options": [
+          {
+            "zh": "眷村文化",
+            "en": "Military Dependents' Villages (Juancun)"
+          },
+          {
+            "zh": "礦村文化",
+            "en": "Mining Villages"
+          },
+          {
+            "zh": "漁村文化",
+            "en": "Fishing Villages"
+          },
+          {
+            "zh": "客家土樓文化",
+            "en": "Hakka Tulou Villages"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "戰後退伍隨軍來台的四川籍老兵，在居住的聚落中結合豆瓣醬與台式麵條發明。",
+        "hint_en": "Veterans living in military villages combined Sichuan Pixian bean paste with Taiwanese noodles."
+      },
+      "culture_card": {
+        "zh": "台灣紅燒牛肉麵起源於戰後高雄岡山及台北的眷村老兵。四川籍老兵利用家鄉 Pixian 豆瓣醬炒香牛肉，結合台灣本土黃牛肉與麵食，研發出風靡全球的「台灣川味牛肉麵」。",
+        "en": "Taiwanese braised beef noodle soup was created by veterans in Military Dependents' Villages. They modified Sichuan chili bean paste with local beef, inventing an iconic Taiwanese culinary classic."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "林安泰古厝",
+        "en": "Lin An Tai Historical House"
+      },
+      "area": {
+        "zh": "中山區",
+        "en": "Zhongshan District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台北市保存最完整的清代閩南式傳統民居「林安泰古厝」，其名稱中的「安泰」二字是由起造人的祖籍與商號如何組合而來的？",
+        "q_en": "In the name of the 'Lin An Tai Historical House', Taiwan's preserved Qing-dynasty residence, where does the term 'An Tai' originate from?",
+        "options": [
+          {
+            "zh": "祖籍安溪與商號榮泰號",
+            "en": "Ancestral Anxi & Rongtai Trading House"
+          },
+          {
+            "zh": "地名安平與商號泰山號",
+            "en": "Anping Town & Taishan House"
+          },
+          {
+            "zh": "地名安樂與商號泰安號",
+            "en": "Anle District & Tai'an House"
+          },
+          {
+            "zh": "祈福治安與社會泰平",
+            "en": "Public Safety & Peace"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "取自福建祖籍縣名第一個字，再加上家族經營的貿易商號末字組合而成。",
+        "hint_en": "It combines the first character of their home county in Fujian and a character from their family store."
+      },
+      "culture_card": {
+        "zh": "林安泰古厝建於1783年，由泉州安溪商人林欽明興建。屋名「安泰」取自祖籍「安溪」的「安」字與其經營的「榮泰號」商號之「泰」字，意喻平安與發財。",
+        "en": "Built in 1783, the house name 'An Tai' takes 'An' from the owner's hometown Anxi in Fujian, and 'Tai' from his business 'Rongtai Trading House', symbolizing peace and prosperity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西門紅樓",
+        "en": "The Red House"
+      },
+      "area": {
+        "zh": "萬華區",
+        "en": "Wanhua District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "興建於日治時期的西門紅樓，是台灣第一座官方興建的公營市場。請問其獨特的八卦造型入口建築，在當時設計時隱含了什麼寓意？",
+        "q_en": "Built during the Japanese period, the Red House in Ximending has a unique octagonal entrance. What was the symbolic intention of this octagonal design?",
+        "options": [
+          {
+            "zh": "八方雲集與吉祥鎮煞",
+            "en": "Gathering from eight directions & repelling bad energy"
+          },
+          {
+            "zh": "八仙過海",
+            "en": "Eight Immortals"
+          },
+          {
+            "zh": "八德教育",
+            "en": "Eight Virtues"
+          },
+          {
+            "zh": "八景勝地",
+            "en": "Eight Scenic Views"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "建築師近藤十郎採用東方易經八卦概念，希望吸引八方顧客並鎮壓不吉之氣。",
+        "hint_en": "Architect Juro Kondo drew inspiration from the I Ching Octagram to ward off evil and welcome patrons."
+      },
+      "culture_card": {
+        "zh": "西門紅樓於1908年落成，由日本建築師近藤十郎設計。入口的「八卦造型」寓意八方雲集與鎮煞，主體連接「十字架造型」的市場本體，造型在當時代極為前衛且獨特。",
+        "en": "Built in 1908, architect Juro Kondo designed the Red House entrance in an octagonal shape to symbolize welcoming guests from eight directions and warding off evil spirits."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "陽明山草山行館",
+        "en": "Grass Mountain Chateau"
+      },
+      "area": {
+        "zh": "北投區",
+        "en": "Beitou District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "陽明山原名「草山」，曾為日治時期日本皇太子訪台行館所在地。國民政府來台後，蔣中正因崇尚何人而將其改名為「陽明山」？",
+        "q_en": "Yangmingshan was originally named 'Caoshan' (Grass Mountain). Why did the government rename it to 'Yangmingshan' after 1949?",
+        "options": [
+          {
+            "zh": "紀念明代哲學家王陽明",
+            "en": "To honor Ming Dynasty philosopher Wang Yangming"
+          },
+          {
+            "zh": "意指陽光普照山林",
+            "en": "To mean sunshine bathing the mountains"
+          },
+          {
+            "zh": "紀念戰功赫赫的陽明將軍",
+            "en": "To commemorate General Yangming"
+          },
+          {
+            "zh": "配合當地的陽明神社",
+            "en": "To align with local Yangming Shrine"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位明代儒學大師提出了知名的「知行合一」哲學心學理論。",
+        "hint_en": "This Ming Dynasty neo-Confucian philosopher taught the 'unity of knowledge and action'."
+      },
+      "culture_card": {
+        "zh": "草山原泛指大屯山一帶草莽叢生之地。1950年國民政府將其改名為「陽明山」，是蔣中正為了紀念他終生崇尚的明代心學大師王陽明（王守仁），並推行「知行合一」思想。",
+        "en": "Originally named Caoshan (Grass Mountain), it was renamed Yangmingshan in 1950 by Chiang Kai-shek to honor Wang Yangming, the famous Ming Dynasty philosopher advocating 'unity of knowledge and action'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "艋舺龍山寺",
+        "en": "Lungshan Temple of Manka"
+      },
+      "area": {
+        "zh": "萬華區",
+        "en": "Wanhua District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "艋舺龍山寺在二次大戰期間曾遭空襲，大殿全毀，但哪一座神像卻奇蹟般完好無損，成為當地傳奇？",
+        "q_en": "During WWII, Lungshan Temple suffered severe air raid damage, yet which deity's statue remarkably survived unscathed?",
+        "options": [
+          {
+            "zh": "觀世音菩薩",
+            "en": "Guanyin Bodhisattva"
+          },
+          {
+            "zh": "天上聖母媽祖",
+            "en": "Mazu"
+          },
+          {
+            "zh": "關聖帝君",
+            "en": "Guan Yu"
+          },
+          {
+            "zh": "月下老人",
+            "en": "Yue Lao"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位神明是龍山寺的主祀神，象徵慈悲與救苦救難。",
+        "hint_en": "This is the main enshrined deity of Lungshan Temple, symbolizing compassion."
+      },
+      "culture_card": {
+        "zh": "1945年美軍空襲台北，龍山寺正殿受轟炸焚毀，但觀音菩薩立像全身黑燻卻無損，被信徒視為顯靈，至今仍是重要信仰支柱。",
+        "en": "In 1945, an air raid destroyed the main hall of Lungshan Temple, but the Guanyin statue remained standing undamaged, cementing a legend of divine protection."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "臺北府城北門（承恩門）",
+        "en": "Taipei North Gate (Cheng'en Gate)"
+      },
+      "area": {
+        "zh": "中正區",
+        "en": "Zhongzheng District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台北府城清代留下的五座城門中，哪一座完全保留了清代原貌的閩南式歇山單檐木結構城樓？",
+        "q_en": "Among the five Qing dynasty city gates in Taipei, which one retains its original Minnan-style wooden roof structure completely intact?",
+        "options": [
+          {
+            "zh": "北門（承恩門）",
+            "en": "North Gate"
+          },
+          {
+            "zh": "東門（景福門）",
+            "en": "East Gate"
+          },
+          {
+            "zh": "南門（麗正門）",
+            "en": "South Gate"
+          },
+          {
+            "zh": "小南門（重熙門）",
+            "en": "Little South Gate"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座城門位於忠孝西路與中華路口，是通往大稻埕的重要關口。",
+        "hint_en": "Located at the junction of Zhongxiao W. Rd and Zhonghua Rd, it was the portal to Dadaocheng."
+      },
+      "culture_card": {
+        "zh": "北門是台北唯一保持清代建城原貌的城門。其餘城門在國民政府時期皆被改建為宮殿式建築，僅北門因歷史因緣得以保留傳統碉堡式樣。",
+        "en": "The North Gate is the only gate retaining its original Qing Dynasty fortress style, while others were rebuilt into Chinese palace style during the mid-20th century."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西門紅樓",
+        "en": "The Red House"
+      },
+      "area": {
+        "zh": "萬華區",
+        "en": "Wanhua District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "日治時期興建的西門紅樓，入口建築採用八卦造型，其背後的設計含意與主要考量為何？",
+        "q_en": "Built during the Japanese colonial era, the entrance of The Red House features an octagonal layout. What was the main intent behind this design?",
+        "options": [
+          {
+            "zh": "配合地震防震結構需求",
+            "en": "Earthquake structural reinforcement"
+          },
+          {
+            "zh": "取八方雲集與鎮邪之意",
+            "en": "Attraction of good fortune and exorcism"
+          },
+          {
+            "zh": "模仿西方大教堂的迴廊",
+            "en": "Emulating Western cathedral corridors"
+          },
+          {
+            "zh": "便利當時馬車轉彎進出",
+            "en": "Facilitating carriage turns"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "建築師近藤十郎融入了傳統風水觀念與吉祥涵義。",
+        "hint_en": "Architect Jundo Kondo integrated traditional Feng Shui and auspicious symbols."
+      },
+      "culture_card": {
+        "zh": "1908年完工的西門紅樓，建築師設計了「八卦造型」大門取八方雲集之意，後方的十字架造形試圖鎮壓當地的舊墓地穢氣，為台灣首座公營市場。",
+        "en": "Completed in 1908, the Red House's entrance was shaped like an octagon to attract visitors from eight directions and ward off bad spirits from nearby ancient burial grounds."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大稻埕迪化街",
+        "en": "Dadaocheng Dihua Street"
+      },
+      "area": {
+        "zh": "大同區",
+        "en": "Datong District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "19世紀後期的大稻埕因何種產業帶動外商設行，躍升為台灣最繁華的國際貿易樞紐？",
+        "q_en": "In the late 19th century, which major export industry drove Dadaocheng's boom as an international trading hub?",
+        "options": [
+          {
+            "zh": "蔗糖煉製",
+            "en": "Sugar refining"
+          },
+          {
+            "zh": "藍染與布匹",
+            "en": "Indigo dye & Textiles"
+          },
+          {
+            "zh": "烏龍茶外銷",
+            "en": "Oolong Tea exports"
+          },
+          {
+            "zh": "樟腦與煤礦",
+            "en": "Camphor & Coal"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "英商約翰·陶德（John Dodd）曾將此農作物包裝為「Formosa Tea」推廣至紐約。",
+        "hint_en": "British merchant John Dodd marketed this product as 'Formosa Tea' to New York."
+      },
+      "culture_card": {
+        "zh": "1860年代淡水開港後，大稻埕憑藉淡水河水運之便發展精製茶產業。「Formosa Oolong Tea」風靡歐美，吸引各國洋行進駐，締造大稻埕黃金時代。",
+        "en": "After Tamsui opened as a port, Dadaocheng thrived on refining and exporting 'Formosa Oolong Tea' globally, creating a vibrant foreign merchant enclave."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北投溫泉博物館",
+        "en": "Beitou Hot Spring Museum"
+      },
+      "area": {
+        "zh": "北投區",
+        "en": "Beitou District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1896年日籍商人平田源吾在北投開辦了台灣第一家溫泉旅館，請問該旅館名為何？",
+        "q_en": "In 1896, Japanese businessman Gengo Hirata opened Taiwan's very first hot spring inn in Beitou. What was its name?",
+        "options": [
+          {
+            "zh": "瀧乃湯",
+            "en": "Takino-yu"
+          },
+          {
+            "zh": "加賀屋",
+            "en": "Kagaya"
+          },
+          {
+            "zh": "星乃湯",
+            "en": "Hoshino-yu"
+          },
+          {
+            "zh": "天狗庵",
+            "en": "Tengu-an"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "名稱帶有日本傳說中紅臉長鼻子妖怪「天狗」二字。",
+        "hint_en": "The name contains the mythical Japanese creature 'Tengu'."
+      },
+      "culture_card": {
+        "zh": "平田源吾於1896年開設「天狗庵」，開啟了北投溫泉鄉的開發歷史。北投溫泉亦發展出特有的湯瀧文化與那卡西走唱音樂傳統。",
+        "en": "Gengo Hirata opened Tengu-an in 1896, marking the birth of Taiwan's hot spring culture, which later merged with unique 'Nakasi' music traditions."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "永康街牛肉麵文化",
+        "en": "Yongkang Street Beef Noodle Culture"
+      },
+      "area": {
+        "zh": "大安區",
+        "en": "Da'an District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台北經典美食「川味紅燒牛肉麵」並非起源於中國四川，而是由哪群人在台北融合飲食記憶所創？",
+        "q_en": "The famous 'Sichuan-style Braised Beef Noodle Soup' originated not in Sichuan, but from which group in Taipei?",
+        "options": [
+          {
+            "zh": "退伍軍人與眷村居民",
+            "en": "Veterans and Military Dependents' Village residents"
+          },
+          {
+            "zh": "清代福建移民",
+            "en": "Qing dynasty Fujian immigrants"
+          },
+          {
+            "zh": "日治時期外籍商賈",
+            "en": "Japanese colonial merchants"
+          },
+          {
+            "zh": "客家庄傳統廚師",
+            "en": "Hakka traditional chefs"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1949年後隨國民政府來台的隨軍人員及家屬聚居地。",
+        "hint_en": "Relocated military personnel and families who arrived around 1949."
+      },
+      "culture_card": {
+        "zh": "川味紅燒牛肉麵是台灣獨創的眷村飲食。國民政府來台後，四川籍老兵懷念家鄉豆瓣醬，便將本土牛肉與麵食結合，發展出獨樹一幟的台北美食。",
+        "en": "Sichuan braised beef noodle soup was created in Taiwan's military dependents' villages, combining Sichuan Pixian Doubanjiang with local beef and Taiwanese wheat noodles."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大龍峒保安宮",
+        "en": "Dalontong Baoan Temple"
+      },
+      "area": {
+        "zh": "大同區",
+        "en": "Datong District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大龍峒保安宮因堅持「保存古蹟原貌」自主籌資修復，獲得聯合國教科文組織哪項殊榮肯定？",
+        "q_en": "Dalontong Baoan Temple won a prestigious UNESCO award for its restoration efforts. Which award did it receive?",
+        "options": [
+          {
+            "zh": "世界文化遺產名錄",
+            "en": "World Heritage Site Designation"
+          },
+          {
+            "zh": "亞太區文物古蹟保護獎",
+            "en": "Asia-Pacific Heritage Award for Culture Conservation"
+          },
+          {
+            "zh": "全球永續建築金獎",
+            "en": "Global Sustainable Architecture Gold Award"
+          },
+          {
+            "zh": "無形文化資產特別獎",
+            "en": "Intangible Cultural Heritage Special Award"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "該獎項頒給亞太地區在古蹟修復與文化資產保存有卓越貢獻的民間組織。",
+        "hint_en": "It honors private sector projects in the Asia-Pacific that successfully conserve heritage buildings."
+      },
+      "culture_card": {
+        "zh": "保安宮主祀保生大帝，於1995年至2002年由廟方自籌資金進行「回歸傳統」的大修，2003年榮獲聯合國教科文組織亞太區文物古蹟保護獎。",
+        "en": "Maintained with meticulous traditional crafts, Baoan Temple received the 2003 UNESCO Asia-Pacific Heritage Award for Cultural Heritage Conservation."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中正紀念堂",
+        "en": "Chiang Kai-shek Memorial Hall"
+      },
+      "area": {
+        "zh": "中正區",
+        "en": "Zhongzheng District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "參訪中正紀念堂時，通往主堂體正面花崗岩階梯共分為兩段計89階，該數字代表什麼意義？",
+        "q_en": "At the CKS Memorial Hall, the main outdoor granite staircase has a total of 89 steps. What does this number symbolize?",
+        "options": [
+          {
+            "zh": "中華民國建立的年數",
+            "en": "Years since the founding of ROC"
+          },
+          {
+            "zh": "憲法通過的代表人數",
+            "en": "Number of constitutional delegates"
+          },
+          {
+            "zh": "蔣中正逝世時的享壽",
+            "en": "Chiang Kai-shek's age at death"
+          },
+          {
+            "zh": "開工興建的基石數量",
+            "en": "Number of foundational stones"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "這個數字與前總統蔣中正的生命壽命長短有關。",
+        "hint_en": "The number corresponds to former President Chiang Kai-shek's lifespan."
+      },
+      "culture_card": {
+        "zh": "中正紀念堂於1980年落成，設計充滿象徵意涵。正門階梯共89階，象徵蔣中正活到89歲；藍白兩色則象徵中華民國國旗顏色。",
+        "en": "Completed in 1980, the 89 steps leading up to the main hall symbolize Chiang Kai-shek's age when he passed away in 1975."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "綠色乖乖科技信仰",
+        "en": "Green Kuai Kuai Culture in Taipei Tech Sector"
+      },
+      "area": {
+        "zh": "信義區",
+        "en": "Xinyi District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台北科技園區與辦公室常在機房或伺服器上擺放綠色「乖乖」零食，其主要祈福寓意為何？",
+        "q_en": "In Taipei's tech offices, bags of green 'Kuai Kuai' snacks are placed on servers. What is the intended meaning behind this superstition?",
+        "options": [
+          {
+            "zh": "祈求電腦設備乖乖正常運作",
+            "en": "Ensuring IT machinery operates smoothly without error"
+          },
+          {
+            "zh": "招財進寶並吸引外籍投資",
+            "en": "Attracting foreign wealth and investments"
+          },
+          {
+            "zh": "防止辦公室發生火警意外",
+            "en": "Preventing fire hazards in office buildings"
+          },
+          {
+            "zh": "祈求員工加班順利不打盹",
+            "en": "Helping employees stay awake during overtime"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「乖乖」在中文裡有聽話、順從的意思，而綠色象徵綠燈正常。",
+        "hint_en": "'Kuai Kuai' means 'obedient', and green represents green lights (normal status)."
+      },
+      "culture_card": {
+        "zh": "台灣特殊的都市傳說「乖乖文化」，規定必須使用綠色包裝（奶油椰子口味），代表系統綠燈正常，且絕對不能吃掉或過期，否則設備會出錯。",
+        "en": "Taiwan's 'Kuai Kuai culture' dictates placing green-packaged snacks on machines to represent 'green lights' (normal operation). The snack must never be eaten or expired!"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國立故宮博物院",
+        "en": "National Palace Museum"
+      },
+      "area": {
+        "zh": "士林區",
+        "en": "Shilin District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台北故宮鎮館之寶「翠玉白菜」上雕刻了哪兩種昆蟲，象徵著多子多孫的吉祥寓意？",
+        "q_en": "The famous 'Jadeite Cabbage' at the National Palace Museum features two insects carved on its leaves. What are they?",
+        "options": [
+          {
+            "zh": "蝴蝶與螳螂",
+            "en": "Butterfly and Mantis"
+          },
+          {
+            "zh": "蜜蜂與蜻蜓",
+            "en": "Bee and Dragonfly"
+          },
+          {
+            "zh": "蟋蟀與天牛",
+            "en": "Cricket and Longhorn Beetle"
+          },
+          {
+            "zh": "螽斯與蝗蟲",
+            "en": "Katydid and Locust"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "這兩種昆蟲繁殖力強，古人常用來祝福新娘多子多孫。",
+        "hint_en": "Known for high fertility, these insects symbolized abundant offspring for royal brides."
+      },
+      "culture_card": {
+        "zh": "翠玉白菜原為清代光緒帝瑾妃的嫁妝，白菜象徵清白純潔，葉片上的螽斯（紡織娘）與蝗蟲則象徵子孫綿延、多子多福。",
+        "en": "Crafted for Lady Jin of the Qing Dynasty, the white/green cabbage represents purity, while the katydid and locust perched on it represent fertility and many offspring."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大稻埕霞海城隍廟",
+        "en": "Dadaocheng Xia-Hai City God Temple"
+      },
+      "area": {
+        "zh": "大同區",
+        "en": "Datong District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於台北大稻埕的霞海城隍廟香火鼎盛，除了求姻緣的月老外，廟內城隍爺神像是1853年哪一場著名的泉州同安人與三邑人為爭奪碼頭的移民械鬥後移墾至此的歷史見證？",
+        "q_en": "The Xia-Hai City God Temple in Dadaocheng is famous for the Matchmaker God. The temple's main deity was moved here after a famous 1853 armed conflict between Han Chinese immigrant groups from Quanzhou. What was this historical conflict called?",
+        "options": [
+          {
+            "zh": "頂下郊拼",
+            "en": "Ding-Xia Clan Fight"
+          },
+          {
+            "zh": "郭懷一事件",
+            "en": "Guo Huai-yi Rebellion"
+          },
+          {
+            "zh": "朱一貴事件",
+            "en": "Zhu Yigui Uprising"
+          },
+          {
+            "zh": "西來庵事件",
+            "en": "Xilai Temple Incident"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "此事件名稱包含了「頂郊」（三邑人）與「下郊」（同安人）兩個商業公會的名稱。",
+        "hint_en": "The name of this conflict contains the names of the two merchant guilds involved."
+      },
+      "culture_card": {
+        "zh": "1853年發生的「頂下郊拼」是艋舺嚴重的移民同鄉械鬥，同安人敗退後攜帶霞海城隍神像轉往大稻埕落腳發展，意外促成大稻埕日後的茶葉貿易榮景。",
+        "en": "The 1853 'Ding-Xia Clan Fight' was a major clash among Quanzhou immigrants in Bangka. Defeated, the Tong'an people fled with the City God statue to Dadaocheng, indirectly catalyzing Dadaocheng's golden tea trade era."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "總統府（原台灣總督府）",
+        "en": "Presidential Office Building"
+      },
+      "area": {
+        "zh": "中正區",
+        "en": "Zhongzheng District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於台北市中正區的日治時期台灣總督府（現總統府），建造於1919年。從高空鳥瞰這座歷史建築時，會發現整體平面結構呈現出哪一個漢字的形狀？",
+        "q_en": "Built in 1919 during the Japanese colonial era, the Presidential Office Building in Zhongzheng District features impressive Renaissance architecture. When viewed from an aerial perspective, what Chinese character does its layout resemble?",
+        "options": [
+          {
+            "zh": "本",
+            "en": "Origin (本)"
+          },
+          {
+            "zh": "日",
+            "en": "Sun/Day (日)"
+          },
+          {
+            "zh": "中",
+            "en": "Center (中)"
+          },
+          {
+            "zh": "台",
+            "en": "Taiwan (台)"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "該字代表當時統治國「日本」的首字，中央設有高達60公尺的中央塔。",
+        "hint_en": "It represents the first character of the ruling nation 'Japan' (Nihon) at the time."
+      },
+      "culture_card": {
+        "zh": "總統府建築設計採用後期文藝復興風格，平面呈「日」字型，中央塔高約60公尺，設計兼具威嚴與防衛功能，是台灣最具代表性的日治時期建築之一。",
+        "en": "Designed in Late Renaissance style, the Presidential Office layout forms the kanji '日' (Sun/Japan). Its 60-meter tower symbolized authority and remains one of Taiwan's iconic colonial-era landmarks."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北投地熱谷",
+        "en": "Beitou Thermal Valley"
+      },
+      "area": {
+        "zh": "北投區",
+        "en": "Beitou District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於台北北投溫泉區的地熱谷，曾孕育出一種全世界唯一以台灣地名命名的稀有放射性礦物。請問這款含有微量元素「鐳」的特殊礦物名稱為何？",
+        "q_en": "Located in the Beitou Hot Spring area, Thermal Valley is the birthplace of a rare radioactive mineral containing radium. It is the only mineral in the world named after a location in Taiwan. What is its name?",
+        "options": [
+          {
+            "zh": "陽明石",
+            "en": "Yangmingshanite"
+          },
+          {
+            "zh": "草山石",
+            "en": "Caoshanite"
+          },
+          {
+            "zh": "北投石",
+            "en": "Hokutolite"
+          },
+          {
+            "zh": "淡水石",
+            "en": "Tamsuiite"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "名稱直接採用該地區的傳統地名「北投」（Beitou / Hokuto）。",
+        "hint_en": "The mineral directly incorporates the local area's name."
+      },
+      "culture_card": {
+        "zh": "北投石（Hokutolite）於1905年由日本礦物學者岡本要八郎在地熱谷發現，沉澱於青磺溫泉水中，含有微量元素「鐳」，全世界僅在台灣北投與日本玉川溫泉發現。",
+        "en": "Discovered in 1905 by Tsunenori Okamoto, Hokutolite is a rare barium-lead sulfate mineral with trace radium precipitated from acidic thermal waters, found only in Beitou and Tamagawa, Japan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國立故宮博物院",
+        "en": "National Palace Museum"
+      },
+      "area": {
+        "zh": "士林區",
+        "en": "Shilin District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "國立故宮博物院鎮館之寶「翠玉白菜」原為清末光緒帝瑾妃的嫁妝。這件精美雕刻的白菜葉上有兩隻昆蟲，象徵多子多孫，請問包含以下哪一種昆蟲？",
+        "q_en": "The famous Jadeite Cabbage at the National Palace Museum was originally part of Consort Jin's dowry in the late Qing Dynasty. Carved on the leaves are two insects symbolizing fertility. Which insect is featured?",
+        "options": [
+          {
+            "zh": "螽斯（紡織娘）",
+            "en": "Locust / Bush Cricket (Katydid)"
+          },
+          {
+            "zh": "螳螂",
+            "en": "Praying Mantis"
+          },
+          {
+            "zh": "蝴蝶",
+            "en": "Butterfly"
+          },
+          {
+            "zh": "蜜蜂",
+            "en": "Honeybee"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "古代《詩經》曾以此昆蟲形容子孫繁衍，常與蝗蟲相提並論。",
+        "hint_en": "This insect is praised in the Book of Songs for its high reproductive capacity."
+      },
+      "culture_card": {
+        "zh": "翠玉白菜利用翡翠原石天然的半白半綠顏色雕琢而成，白菜象徵清白純潔，菜葉上的螽斯與蝗蟲則象徵多子多孫，是故宮最受歡迎的工藝寶物之一。",
+        "en": "Carved from a single piece of half-white, half-green jadeite, the cabbage symbolizes purity, while the bush cricket (katydid) and locust perched on top symbolize fertility and prosperity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "台北101",
+        "en": "Taipei 101"
+      },
+      "area": {
+        "zh": "信義區",
+        "en": "Xinyi District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台北101大樓內部懸掛了一顆巨大的金色鋼球「調諧質量阻尼器」，用於強風與地震時減震。請問這顆重達660公噸的金色阻尼器是由幾根鋼纜懸吊於空中？",
+        "q_en": "Suspended inside Taipei 101, the massive golden steel Tuned Mass Damper (TMD) stabilizes the tower against strong winds and earthquakes. How many steel cables hold this 660-metric-ton sphere in place?",
+        "options": [
+          {
+            "zh": "4根",
+            "en": "4 cables"
+          },
+          {
+            "zh": "16根",
+            "en": "16 cables"
+          },
+          {
+            "zh": "32根",
+            "en": "32 cables"
+          },
+          {
+            "zh": "8根",
+            "en": "8 cables"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "數量為個位數，由8組特製的42公厘厚高強度鋼纜組成。",
+        "hint_en": "The count is a single-digit number, consisting of 8 thick cable bundles."
+      },
+      "culture_card": {
+        "zh": "台北101風阻尼球直徑5.5公尺，由8根長度為42公尺的鋼纜懸掛在87樓至92樓之間，是全球極少數開放民眾近距離觀賞的大型建築阻尼結構。",
+        "en": "Measuring 5.5 meters in diameter, Taipei 101's 660-tonne Tuned Mass Damper is suspended between the 87th and 92nd floors by 8 steel cables, acting as an engineering marvel visible to tourists."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "永康街眷村美食由來",
+        "en": "Yongkang Street Juancun Cuisine"
+      },
+      "area": {
+        "zh": "大安區",
+        "en": "Da'an District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "台北著名在地美食「川味紅燒牛肉麵」並非起源自中國四川本地，而是二戰後移居台灣的隨軍老兵，結合四川豆瓣醬與本地飲食特徵在何種場所發明的眷村美食？",
+        "q_en": "Taipei's famous Sichuan-style red-braised beef noodle soup did not originate in Sichuan, China. It was created in Taiwan by military veterans combining Sichuan chili bean paste with local habits. In what type of settlement did it originate?",
+        "options": [
+          {
+            "zh": "眷村",
+            "en": "Military Dependents' Village (Juancun)"
+          },
+          {
+            "zh": "礦村",
+            "en": "Mining Village"
+          },
+          {
+            "zh": "農村",
+            "en": "Farming Village"
+          },
+          {
+            "zh": "漁村",
+            "en": "Fishing Village"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是二戰後政府安置國軍隨軍眷屬所建立的特殊社區名稱。",
+        "hint_en": "This refers to the special residential quarters built after WWII for military families."
+      },
+      "culture_card": {
+        "zh": "早期台灣務農家庭傳統不吃牛肉。戰後移居眷村的四川籍退伍老兵融合故鄉豆瓣醬與燉牛肉手法，開發出紅燒牛肉麵，進而在台北永康街與西門町發展成經典台味美食。",
+        "en": "Traditionally, Taiwanese farmers refrained from eating beef. Post-WWII mainland veterans living in Military Dependents' Villages combined Sichuan bean paste with braised beef, creating the iconic Taiwanese beef noodle soup."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大龍峒保安宮",
+        "en": "Dalongdong Baoan Temple"
+      },
+      "area": {
+        "zh": "大同區",
+        "en": "Datong District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於台北市大同區的大龍峒保安宮，於2003年榮獲聯合國教科文組織亞太文化資產保存獎。廟內主祀的「保生大帝」在台灣民間信仰中主要掌管何種職能？",
+        "q_en": "Dalongdong Baoan Temple won the UNESCO Asia-Pacific Heritage Award in 2003. Its main deity is Baosheng Dadi (Grand Emperor Baosheng). What primary realm of life does this deity protect?",
+        "options": [
+          {
+            "zh": "航海與漁業",
+            "en": "Seafaring and Fishing"
+          },
+          {
+            "zh": "醫藥與健康",
+            "en": "Medicine and Health"
+          },
+          {
+            "zh": "商業與財富",
+            "en": "Commerce and Wealth"
+          },
+          {
+            "zh": "考試與文運",
+            "en": "Academic Success"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "尊稱為「大道公」，歷史原型為宋代神醫吳夲。",
+        "hint_en": "Known as the Divine Doctor, his historical identity was a famous Song Dynasty physician."
+      },
+      "culture_card": {
+        "zh": "大龍峒保安宮主祀醫神保生大帝（吳夲），廟宇建於1804年，建築木雕與壁畫極具歷史價值。廟方於1995年至2002年間堅持古蹟原貌修復，因而榮獲聯合國教科文組織肯定。",
+        "en": "Dedicated to Baosheng Dadi (God of Medicine), Dalongdong Baoan Temple was built in 1804. Its meticulous traditional restoration work won the UNESCO Asia-Pacific Award for Cultural Heritage Conservation."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "艋舺龍山寺",
+        "en": "Bangka Lungshan Temple"
+      },
+      "area": {
+        "zh": "萬華區",
+        "en": "Wanhua District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "萬華艋舺龍山寺在二戰末期的1945年台北大空襲中主殿遭炸毀坍塌，但神奇的是殿內哪一尊神像依然屹立不搖、毫髮無傷，因而成為在地廣為流傳的信仰奇蹟？",
+        "q_en": "During the 1945 Air Raid on Taipei in WWII, the main hall of Bangka Lungshan Temple was destroyed by fire bombs. Miraculously, which deity's statue remained totally undamaged amidst the ruins?",
+        "options": [
+          {
+            "zh": "媽祖",
+            "en": "Mazu"
+          },
+          {
+            "zh": "關聖帝君",
+            "en": "Guan Yu"
+          },
+          {
+            "zh": "觀世音菩薩",
+            "en": "Guanyin Bodhisattva"
+          },
+          {
+            "zh": "文昌帝君",
+            "en": "Wenchang Emperor"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "龍山寺的核心主祀神祇，代表大慈大悲的佛家菩薩。",
+        "hint_en": "The main deity of Lungshan Temple, representing mercy and compassion."
+      },
+      "culture_card": {
+        "zh": "1945年5月31日台北大空襲，龍山寺正殿慘中炸彈燒毀，但正殿中央的觀音菩薩神像僅臉部被煙燻黑、全身完好，這座木雕神像至今仍供奉於寺內，被信眾視為台北靈驗傳奇。",
+        "en": "During the 1945 Taipei Air Raid, bomb blasts destroyed Lungshan Temple's main hall, yet the wooden Guanyin statue survived intact with only soot on its face, cementing a legendary tale of divine protection."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西門紅樓",
+        "en": "The Red House"
+      },
+      "area": {
+        "zh": "萬華區",
+        "en": "Wanhua District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於西門町的國家三級古蹟「西門紅樓」建於1908年，為台灣第一座官方公營市場。建築師近藤十郎特別將市場入口與主體設計成哪兩種幾何圖形以達辟邪鎮煞之意？",
+        "q_en": "Built in 1908 as Taiwan's first official public market, the historic Red House in Ximending was designed by Kondo Juro. What two geometric layouts were used for its entrance and main hall to ward off evil?",
+        "options": [
+          {
+            "zh": "十字架與八角形",
+            "en": "Cross and Octagon"
+          },
+          {
+            "zh": "圓形與正方形",
+            "en": "Circle and Square"
+          },
+          {
+            "zh": "三角形與六角形",
+            "en": "Triangle and Hexagon"
+          },
+          {
+            "zh": "五角星與橢圓形",
+            "en": "Five-pointed Star and Ellipse"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "入口形狀源自西方宗教符號，主體結構則呼應東方八卦圖案。",
+        "hint_en": "The entrance reflects a Western religious symbol while the hall matches an Eastern Bagua shape."
+      },
+      "culture_card": {
+        "zh": "西門紅樓建築由日本建築師近藤十郎設計，入口採用西方「十字架」造型，後方的兩層樓紅磚主體則採用東方「八卦（八角形）」圖案，融合東西方符號以保佑市場生意興隆與平安。",
+        "en": "Architect Kondo Juro cleverly designed the entrance in the shape of a Western cross and the main two-story brick market structure as an Eastern octagon (Bagua) to bless the market and ward off bad spirits."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "tai_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "象山與四獸山",
+        "en": "Elephant Mountain & Four Beasts"
+      },
+      "area": {
+        "zh": "信義區",
+        "en": "Xinyi District"
+      },
+      "scene_img": "assets/taipei/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "欣賞台北101夜景與夕陽的熱門勝地「象山」，屬於台北東側四獸山山系之一。請問「四獸山」除了象山之外，還包含了哪三種以猛獸命名的山峰？",
+        "q_en": "Elephant Mountain, a famous lookout spot for viewing Taipei 101, is part of the Four Beasts Mountains in eastern Taipei. Besides the Elephant, which three other wild animals lend their names to these peaks?",
+        "options": [
+          {
+            "zh": "熊、鷹、狼",
+            "en": "Bear, Eagle, Wolf"
+          },
+          {
+            "zh": "虎、豹、獅",
+            "en": "Tiger, Leopard, Lion"
+          },
+          {
+            "zh": "龍、鳳、龜",
+            "en": "Dragon, Phoenix, Turtle"
+          },
+          {
+            "zh": "猴、鹿、鶴",
+            "en": "Monkey, Deer, Crane"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "包含「百獸之王」與兩種大型貓科猛獸。",
+        "hint_en": "It includes the King of Beasts and two other big feline predators."
+      },
+      "culture_card": {
+        "zh": "台北信義區東側的「四獸山」由象山、虎山、豹山、獅山四座山峰組成，因山脊起伏形似四隻蹲伏的猛獸而得名，是台北市區最受喜愛的近郊登山步道群。",
+        "en": "The Four Beast Mountains in Xinyi District consist of Elephant, Tiger, Leopard, and Lion Mountains. Named for their terrain shapes resembling crouching beasts, they offer popular scenic hiking routes overlooking Taipei."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

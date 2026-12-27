@@ -9,9 +9,24 @@
     "en": "China"
   },
   "theme_color": "#c2410c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "gua_hc017",
+    "gua_hc023",
+    "gua_hc009",
+    "gua_hc015",
+    "gua_hc005",
+    "gua_hc030",
+    "gua_hc049",
+    "gua_hc047",
+    "gua_hc045",
+    "gua_hc040",
+    "gua_hc038",
+    "gua_hc046",
+    "gua_hc025",
+    "gua_hc011",
+    "gua_hc010",
     "gua_313",
     "gua_367",
     "gua_419",
@@ -96,22 +111,7 @@
     "gua_140",
     "gua_192",
     "gua_004",
-    "gua_343",
-    "gua_476",
-    "gua_487",
-    "gua_446",
-    "gua_267",
-    "gua_268",
-    "gua_034",
-    "gua_206",
-    "gua_176",
-    "gua_495",
-    "gua_302",
-    "gua_294",
-    "gua_366",
-    "gua_067",
-    "gua_038",
-    "gua_079"
+    "gua_343"
   ],
   "spots": [
     {
@@ -30845,6 +30845,3056 @@
         "tip_zh": "在地風味正餐｜想吃得紮實一點時，很適合排在午晚餐時段（可點：紅豆沙豆腐花）",
         "tip_en": "Great for brunch, afternoon tea, or a rest · Nice pace to recharge mid-trip",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "gua_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南越王博物院",
+        "en": "Museum of the Mausoleum of the Nanyue King"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州南越文王墓出土了大量珍貴文物，其中哪一件國寶級文物是由成千上百塊玉片與絲線編綴而成，展現了漢代高超的葬俗工藝？",
+        "q_en": "The Tomb of the Nanyue King in Guangzhou yielded rare artifacts. Which national treasure made of hundreds of jade plates woven with silk threads reflects Han burial customs?",
+        "options": [
+          {
+            "zh": "絲縷玉衣",
+            "en": "Jade Suit Sewn with Silk Threads"
+          },
+          {
+            "zh": "金縷玉衣",
+            "en": "Jade Suit Sewn with Gold Threads"
+          },
+          {
+            "zh": "銀縷玉衣",
+            "en": "Jade Suit Sewn with Silver Threads"
+          },
+          {
+            "zh": "銅縷玉衣",
+            "en": "Jade Suit Sewn with Copper Threads"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這件玉衣不同於常見的金絲編綴，而是使用特別的紅色絲帶編綴。",
+        "hint_en": "Unlike common gold-threaded suits, this item uniquely uses red silk threads to bind the jade plates."
+      },
+      "culture_card": {
+        "zh": "絲縷玉衣是中國目前出土年代最早、也是唯一一件全面覆蓋紅絲帶的玉衣，極具歷史與藝術價值。",
+        "en": "The Jade Suit Sewn with Silk Threads is the earliest of its kind unearthed in China and the only one fully bound with silk."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越秀公園五羊石雕",
+        "en": "Five-Ram Sculpture in Yuexiu Park"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州被譽為「羊城」與「穗城」，這座城市別稱源自五位仙人騎著五色仙羊降臨廣州，並贈予當地百姓哪一種象徵豐收的物品？",
+        "q_en": "Guangzhou is nicknamed the 'City of Rams' and 'City of Ears of Grain'. This origin stems from five immortals riding five rams, who gave locals what item symbolizing a bountiful harvest?",
+        "options": [
+          {
+            "zh": "稻穗",
+            "en": "Ears of Rice"
+          },
+          {
+            "zh": "荔枝",
+            "en": "Lychee"
+          },
+          {
+            "zh": "茶葉",
+            "en": "Tea Leaves"
+          },
+          {
+            "zh": "蠶絲",
+            "en": "Silk"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這份禮物表達了仙人對廣州永無饑荒的祝福，廣州的「穗」字別稱亦由此而來。",
+        "hint_en": "This gift signified a blessing against famine, giving Guangzhou its abbreviation 'Sui' (ear of grain)."
+      },
+      "culture_card": {
+        "zh": "傳說仙人留下的穀穗讓廣州成為風調雨順之地，「五羊獻穗」也成為廣州市徽與城市文化的核心標誌。",
+        "en": "Legend has it that the rice ears left by immortals ensured prosperity, making 'Five Rams Presenting Grain' Guangzhou's iconic symbol."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廣州十三行歷史市區",
+        "en": "Thirteen Factories Historical Area"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "清朝乾隆年間實施「一口通商」政策，限制西洋商人只能在廣州的特定區域進行對外貿易，這個當時掌控全國對外貿易的商館區稱為什麼？",
+        "q_en": "During the Emperor Qianlong reign of the Qing Dynasty, the 'Single-Port Trade Policy' restricted foreign merchants to trade only in Guangzhou. What was this commercial enclave called?",
+        "options": [
+          {
+            "zh": "廣州十三行",
+            "en": "Thirteen Factories"
+          },
+          {
+            "zh": "東山洋樓",
+            "en": "Dongshan Western Buildings"
+          },
+          {
+            "zh": "沙面租界",
+            "en": "Shamian Concession"
+          },
+          {
+            "zh": "嶺南會館",
+            "en": "Lingnan Guild Hall"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這裡由行商組成的「公行」壟斷對外貿易，是當時中國唯一的對外貿易特區。",
+        "hint_en": "Monopolized by the Cohong guild, this district was China's sole designated international trading hub at the time."
+      },
+      "culture_card": {
+        "zh": "十三行曾是全世界最繁忙的貿易港之一，產生的「廣彩」瓷器與「廣雕」工藝品風靡歐洲，深刻影響世界貿易體系。",
+        "en": "The Thirteen Factories was once one of the busiest global trading ports, exporting Cantonese porcelain and carvings that captivated Europe."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廣州早茶餐廳",
+        "en": "Guangzhou Dim Sum Restaurants"
+      },
+      "area": {
+        "zh": "全廣州市",
+        "en": "Citywide, Guangzhou"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在廣州體驗「飲茶」文化時，當別人為你斟茶，用食指與中指輕敲桌面表示謝意。這種獨特的肢體語言「扣指禮」傳說與哪位皇帝微服私訪有關？",
+        "q_en": "In Cantonese Dim Sum culture, when someone pours tea for you, tapping your fingers on the table expresses thanks. Legend attributes this 'finger tapping etiquette' to which emperor traveling incognito?",
+        "options": [
+          {
+            "zh": "乾隆皇帝",
+            "en": "Emperor Qianlong"
+          },
+          {
+            "zh": "康熙皇帝",
+            "en": "Emperor Kangxi"
+          },
+          {
+            "zh": "漢武帝",
+            "en": "Emperor Wu of Han"
+          },
+          {
+            "zh": "宋高宗",
+            "en": "Emperor Gaozong of Song"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳說這位清朝皇帝下江南微服私訪時親自為隨從倒茶，隨從不敢暴露皇上身份而以屈指代跪拜。",
+        "hint_en": "Legend says this Qing emperor poured tea for his servant while incognito; the servant bent fingers to simulate kowtowing without exposing his master."
+      },
+      "culture_card": {
+        "zh": "「扣指禮」是粵港澳大灣區飲茶文化中非常重要的禮儀，根據長幼尊卑有彎曲單指、雙指或拳頭叩擊的微妙差異。",
+        "en": "Finger tapping is a vital tea etiquette in Lingnan, with variations using one finger, two fingers, or a fist depending on status."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "陳家祠",
+        "en": "Chen Clan Ancestral Hall"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "陳家祠是嶺南傳統建築藝術的典範，其屋脊上色彩鮮艷、造型生動的陶塑裝飾，主要來自廣東哪一個傳統陶藝產地？",
+        "q_en": "Chen Clan Ancestral Hall is an exemplar of Lingnan architecture. The colorful ceramic roof ridge sculptures were mainly produced in which famous Guangdong pottery center?",
+        "options": [
+          {
+            "zh": "佛山石灣",
+            "en": "Foshan Shiwan"
+          },
+          {
+            "zh": "潮州楓溪",
+            "en": "Chaozhou Fengxi"
+          },
+          {
+            "zh": "景德鎮",
+            "en": "Jingdezhen"
+          },
+          {
+            "zh": "宜興",
+            "en": "Yixing"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個地方素有「南國陶都」之稱，以高溫釉彩陶塑和公仔雕塑聞名。",
+        "hint_en": "Known as the 'Ceramic Capital of the South,' this city is renowned for high-temperature glazed pottery figurines."
+      },
+      "culture_card": {
+        "zh": "石灣陶塑脊飾是嶺南建築的標誌性工藝，能經受百年風雨而不褪色，講述著大量戲曲故事與吉祥傳說。",
+        "en": "Shiwan ceramic ridge decoration is a hallmark of Lingnan design, enduring weather for centuries while depicting legendary folklore."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "懷聖寺光塔",
+        "en": "Huaisheng Mosque Lighthouse Minaret"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州懷聖寺是中國最古老的伊斯蘭教清真寺之一，寺內的「光塔」形狀獨特，在唐宋時期除了作為宣禮塔外，還兼具什麼重要的航海功能？",
+        "q_en": "Huaisheng Mosque is one of China's oldest mosques. Its uniquely shaped minaret, known as the 'Light Tower,' served what critical maritime function during the Tang and Song Dynasties?",
+        "options": [
+          {
+            "zh": "珠江航道燈塔",
+            "en": "Lighthouse for Pearl River"
+          },
+          {
+            "zh": "潮汐觀測站",
+            "en": "Tidal Observation Station"
+          },
+          {
+            "zh": "氣象預警塔",
+            "en": "Weather Warning Tower"
+          },
+          {
+            "zh": "海關裝卸碼頭",
+            "en": "Customs Cargo Dock"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "塔頂曾設有風向標與燈火，指引沿珠江駛入廣州的阿拉伯與外國商船。",
+        "hint_en": "The top once held a wind vane and lights, guiding foreign trading ships navigating the Pearl River into Guangzhou."
+      },
+      "culture_card": {
+        "zh": "懷聖寺光塔見證了廣州作為海上絲綢之路起點的輝煌歷史，是阿拉伯文化與嶺南文化深度交流的建築實證。",
+        "en": "The Light Tower of Huaisheng Mosque bears witness to Guangzhou's role as the Maritime Silk Road hub and Sino-Arab cultural exchange."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "石室聖心大教堂",
+        "en": "Sacred Heart Cathedral"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州石室聖心大教堂是全球罕見的全花崗岩結構哥特式教堂，建築師為了因應廣州多雨潮濕的氣候，在排水系統上特別使用了哪種中國傳統建築元素？",
+        "q_en": "Guangzhou's Sacred Heart Cathedral is a rare all-granite Gothic church. To handle the humid rainy weather, what traditional Chinese architectural element was integrated into its drainage?",
+        "options": [
+          {
+            "zh": "石雕螭首（龍頭出水口）",
+            "en": "Gargoyle-style Stone Dragon Heads"
+          },
+          {
+            "zh": "陶瓷飛檐",
+            "en": "Ceramic Eaves"
+          },
+          {
+            "zh": "木雕斗拱",
+            "en": "Wooden Brackets"
+          },
+          {
+            "zh": "灰塑天井",
+            "en": "Lime-Plastered Courtyards"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種中國傳統出水口常見於宮殿台基，外形似龍，能迅速排走雨水。",
+        "hint_en": "Commonly found on Chinese palace bases, these dragon-shaped spouts efficiently drain rainwater from roofs."
+      },
+      "culture_card": {
+        "zh": "聖心大教堂由法國建築師設計，卻由廣東本土石匠歷時25年建造，融合了西方哥德風格與嶺南石雕工藝。",
+        "en": "Designed by a French architect and built over 25 years by Cantonese stonemasons, it blends Gothic design with local masonry techniques."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黃埔軍校舊址",
+        "en": "Whampoa Military Academy Site"
+      },
+      "area": {
+        "zh": "黃埔區",
+        "en": "Huangpu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於廣州長洲島的黃埔軍校成立於1924年，是現代中國極具影響力的軍事學校。這所軍校創立時的校長是哪一位近代歷史人物？",
+        "q_en": "Established in 1924 on Changzhou Island in Guangzhou, the Whampoa Military Academy was highly influential. Who was the founding principal of this military school?",
+        "options": [
+          {
+            "zh": "蔣介石",
+            "en": "Chiang Kai-shek"
+          },
+          {
+            "zh": "孫中山",
+            "en": "Sun Yat-sen"
+          },
+          {
+            "zh": "周恩來",
+            "en": "Zhou Enlai"
+          },
+          {
+            "zh": "廖仲愷",
+            "en": "Liao Zhongkai"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "孫中山擔任總理，而實際掌理校務並擔任第一任校長的是後來國民政府的領導人。",
+        "hint_en": "Sun Yat-sen served as President of the Academy, but the actual first principal was the future leader of the Nationalist Government."
+      },
+      "culture_card": {
+        "zh": "黃埔軍校培養了國共兩黨大量優秀軍事將領，對東征、北伐及抗日戰爭產生了深遠的歷史影響。",
+        "en": "Whampoa Military Academy trained key commanders for both the KMT and CCP, shaping modern Chinese military history."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "嶺南飲食俗語與禁忌",
+        "en": "Cantonese Culinary Taboos and Homophones"
+      },
+      "area": {
+        "zh": "全廣州市",
+        "en": "Citywide, Guangzhou"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州人在飲食吉祥話上非常講究諧音。例如豬舌頭因「舌」字在粵語中與「輸」同音不吉利，因此廣州人習慣將豬舌改稱為什麼吉利名稱？",
+        "q_en": "Guangzhou locals pay great attention to auspicious homophones in dining. Since 'tongue' (舌) sounds like 'loss' (輸) in Cantonese, what lucky name is pig tongue changed to?",
+        "options": [
+          {
+            "zh": "豬脷",
+            "en": "Pig's Profit (Pig Li)"
+          },
+          {
+            "zh": "豬吉",
+            "en": "Pig's Luck"
+          },
+          {
+            "zh": "豬順",
+            "en": "Pig's Smoothness"
+          },
+          {
+            "zh": "豬旺",
+            "en": "Pig's Fortune"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「脷」字代表「吉利」與「獲利」，取其反義求吉利。",
+        "hint_en": "The character '脷' (Li) shares the sound with 'profit' and 'good fortune,' reversing the idea of loss."
+      },
+      "culture_card": {
+        "zh": "粵語文化中極避諱「輸」與「蝕」，例如把「豬舌」改稱「豬脷」、「絲瓜」改稱「勝瓜」，展現了廣府人對好彩頭的追求。",
+        "en": "Cantonese culture avoids words sounding like loss. Pig tongue becomes 'pig's profit' and sponge gourd becomes 'victory melon'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廣府龍舟節與龍船飯",
+        "en": "Cantonese Dragon Boat Festival & Feast"
+      },
+      "area": {
+        "zh": "天河區",
+        "en": "Tianhe District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州各水鄉村落每逢端午節「扒龍舟」結束後，村里人都會聚在一起享用特色美食「龍船飯」。傳統上這頓飯被賦予了什麼文化意涵？",
+        "q_en": "During the Dragon Boat Festival, after the races in Guangzhou's water villages, villagers gather to eat 'Dragon Boat Rice'. What traditional cultural significance does this feast hold?",
+        "options": [
+          {
+            "zh": "辟邪祈福與聚族凝聚",
+            "en": "Warding Off Evil & Clan Unity"
+          },
+          {
+            "zh": "慶祝新農作物試種成功",
+            "en": "Celebrating New Crop Trials"
+          },
+          {
+            "zh": "紀念黃埔軍校成立",
+            "en": "Commemorating Whampoa Academy"
+          },
+          {
+            "zh": "慶祝外貿商港開埠",
+            "en": "Celebrating Port Opening"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "龍船飯凝聚村落族人情誼，並寄託吃過後能夠身體健康、吉祥如意的心願。",
+        "hint_en": "The feast bonds the village community together while bestowing wishes of health and fortune upon all participants."
+      },
+      "culture_card": {
+        "zh": "「吃過龍船飯，一年順到晚」，廣州的龍船飯不僅是美食饗宴，更是嶺南宗族文化與民俗社群向心力的體現。",
+        "en": "'Eat dragon boat rice and enjoy a smooth year.' This tradition reflects Lingnan clan solidarity and community strength."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越秀公園五羊石雕",
+        "en": "Five Rams Stone Statue in Yuexiu Park"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州被稱為「羊城」與「穗城」，這個美譽源自於周朝的古老傳說。請問傳說中五位仙人騎著五隻羊降臨廣州時，羊嘴裡銜著什麼物品賜予當地居民？",
+        "q_en": "Guangzhou is nicknamed the 'City of Rams' and 'City of Ears of Grain.' According to ancient legend, what did the five rams ridden by immortals hold in their mouths for the locals?",
+        "options": [
+          {
+            "zh": "稻穀穗",
+            "en": "Ears of rice grain"
+          },
+          {
+            "zh": "茶葉",
+            "en": "Tea leaves"
+          },
+          {
+            "zh": "嶺南荔枝",
+            "en": "Lingnan lychees"
+          },
+          {
+            "zh": "金元寶",
+            "en": "Gold ingots"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這件物品象徵著永無荒飢，也是廣州簡稱「穗」的由來。",
+        "hint_en": "This item symbolizes freedom from famine and is the origin of Guangzhou's abbreviation 'Sui'."
+      },
+      "culture_card": {
+        "zh": "相傳周朝時廣州曾遭逢連年饑荒，五位仙人身穿五彩衣、騎著口銜「一莖六穗」稻穀的五色羊降臨，將穀穗贈予百姓並祝福此地永無荒飢。仙人騰空而去後，五隻羊化為石頭，廣州因而得名「羊城」與「穗城」。",
+        "en": "Legend says that during the Zhou Dynasty, five immortals wearing colorful robes rode five rams holding rice ears with six stalks in their mouths to Guangzhou. They gave the grains to locals wishing them eternal abundance. The rams turned to stone after the immortals departed, giving the city its names 'City of Rams' and 'Sui'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南越王博物院",
+        "en": "Museum of the Western Han Dynasty Mausoleum of the Nanyue King"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州南越王墓出土了大量的珍貴文物，代表了嶺南地區在西漢時期的極高工藝。請問墓主人第二代南越王趙眜出土時，身上穿著何種極為罕見的殮葬服飾？",
+        "q_en": "The Nanyue King Mausoleum revealed extraordinary artifacts from the Western Han era. What extremely rare type of burial suit was the second King, Zhao Mo, found wearing?",
+        "options": [
+          {
+            "zh": "絲縷玉衣",
+            "en": "Jade suit joined with silk thread"
+          },
+          {
+            "zh": "金縷玉衣",
+            "en": "Jade suit joined with gold thread"
+          },
+          {
+            "zh": "銀縷玉衣",
+            "en": "Jade suit joined with silver thread"
+          },
+          {
+            "zh": "銅縷玉衣",
+            "en": "Jade suit joined with copper thread"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與漢朝中央皇室常見的金縷不同，這件玉衣是用高級絲線將千餘塊玉片編綴而成。",
+        "hint_en": "Unlike the gold-threaded suits common for Han emperors, this one was bound using fine silk thread."
+      },
+      "culture_card": {
+        "zh": "趙眜墓出土的「絲縷玉衣」由2291塊玉片用絲線編綴而成，是中國迄今發現年代最早、也是唯一一件完整出土的絲縷玉衣。這反映了南越國既繼承中原玉石文化，又具有嶺南獨特的工藝風格。",
+        "en": "The silk-threaded jade suit of Zhao Mo consists of 2,291 jade plates linked by silk cords. It is the earliest and only complete silk-threaded jade suit ever discovered in China, demonstrating the blending of Central Plains jade culture with Lingnan craftsmanship."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "陳家祠",
+        "en": "Chen Clan Ancestral Hall"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "興建於清光緒年間的陳家祠，是嶺南傳統建築藝術的集大成者。請問這座建築群最初建立的主要社會功能除了祭祀宗族祖先外，還有哪項用途？",
+        "q_en": "Built during the Qing Dynasty, the Chen Clan Ancestral Hall is a masterpiece of Lingnan architecture. Besides ancestor worship, what was its primary practical purpose?",
+        "options": [
+          {
+            "zh": "供廣東陳姓子弟赴省城應考時棲身",
+            "en": "Housing Chen clan students taking provincial imperial exams"
+          },
+          {
+            "zh": "作為洋行對外貿易的專用交易場所",
+            "en": "Serving as an exclusive trade exchange market for foreign merchants"
+          },
+          {
+            "zh": "做為廣州城防軍隊駐紮的辦公總部",
+            "en": "Acting as the military command headquarters for city defense"
+          },
+          {
+            "zh": "作為外國使節訪問廣州時的住宿驛站",
+            "en": "Hosting foreign diplomatic envoys visiting Guangzhou"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一座由全省72縣陳氏宗族合資興建的「書院式祠堂」。",
+        "hint_en": "It was an 'academy-style ancestral hall' jointly funded by the Chen clans across 72 counties."
+      },
+      "culture_card": {
+        "zh": "陳家祠（陳氏書院）由廣東省72縣陳姓族人集資籌建。它不僅是祭祀祖先的場所，更是陳氏子弟進入廣州城參加科舉考試、辦理族務時的住宿與備考據點，集中展现了木雕、磚雕、石雕、陶塑、灰塑等嶺南「七絕」建築工藝。",
+        "en": "The Chen Clan Ancestral Hall was funded by Chen clansmen from 72 counties in Guangdong. Beyond ancestor worship, it served as temporary lodging and preparation quarters for clan members taking provincial civil service exams in Guangzhou, featuring masterworks of Lingnan decorative arts."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "十三行博物館",
+        "en": "Thirteen Hongs Museum"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "清朝實施「一口通商」政策長達近百年，使廣州成為全中國唯一的對外貿易港口。請問當時代表清政府壟斷西方對華海路貿易特權的商人組織稱作什麼？",
+        "q_en": "Under the Qing Dynasty's 'Single-Port Commerce' policy, Guangzhou was China's sole foreign maritime trade port. What was the merchant guild authorized to hold this monopoly?",
+        "options": [
+          {
+            "zh": "粵海關公行（Cohong）",
+            "en": "Canton Cohong (Gonghang)"
+          },
+          {
+            "zh": "晉商會館",
+            "en": "Shanxi Merchant Guild"
+          },
+          {
+            "zh": "徽州會館",
+            "en": "Huizhou Merchant Guild"
+          },
+          {
+            "zh": "南洋洋行",
+            "en": "Nanyang Trading House"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "英文名稱稱為 Cohong，由行長（如著名首富伍秉鑑）帶領十三家特許洋行經營。",
+        "hint_en": "Known in English as the Cohong, led by prominent merchant leaders like Howqua (Wu Bingjian)."
+      },
+      "culture_card": {
+        "zh": "從1757年到1842年間，清政府實行「一口通商」，廣州「十三行」（公行 Cohong）壟斷了清朝全部的外洋貿易。十三行行商積聚了驚人財富，其中十三行領袖伍秉鑑（Howqua）曾被視為當時的世界首富。",
+        "en": "From 1757 to 1842, the Qing government restricted foreign sea trade exclusively to Guangzhou. The Thirteen Hongs (Cohong) held a total monopoly. Merchant leaders like Howqua accumulated vast wealth, making him one of the richest men in the world at the time."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廣州茶樓飲茶文化",
+        "en": "Guangzhou Morning Tea Culture"
+      },
+      "area": {
+        "zh": "廣州市",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在廣州茶樓飲茶時，別人為自己斟茶時常會用手指輕敲桌面表達謝意。請問這個「扣手禮」的民俗習慣，相傳起源於哪一位皇帝微服私訪的典故？",
+        "q_en": "In Guangzhou tea houses, tapping fingers on the table when someone pours tea expresses thanks. According to tradition, which emperor inspired this custom while traveling incognito?",
+        "options": [
+          {
+            "zh": "乾隆帝",
+            "en": "Qianlong Emperor"
+          },
+          {
+            "zh": "康熙帝",
+            "en": "Kangxi Emperor"
+          },
+          {
+            "zh": "漢武帝",
+            "en": "Emperor Wu of Han"
+          },
+          {
+            "zh": "明成祖",
+            "en": "Yongle Emperor"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位清代皇帝極愛下江南微服私訪，侍從為了在不暴露皇權身份的情況下三跪九叩而發明此禮。",
+        "hint_en": "This Qing emperor was famous for tours of Southern China; servants substituted full kowtows with finger taps to protect his identity."
+      },
+      "culture_card": {
+        "zh": "相傳乾隆皇帝微服下江南時，曾親自為隨從斟茶。隨從不敢暴露皇帝身份行三跪九叩大禮，便以屈曲的食指與中指敲擊桌面，代表「屈膝」叩謝。演變至今，單指叩擊代表晚輩，雙指叩擊代表平輩，成為廣東飲茶獨特的社交禮儀。",
+        "en": "Legend has it that the Qianlong Emperor poured tea for his servants while traveling incognito. Unable to perform a full kowtow without revealing the emperor's identity, servants bent their fingers to tap the table to represent kneeling. Today, finger-tapping remains a unique tea-drinking etiquette."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "光孝寺",
+        "en": "Guangxiao Temple"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州民間諺語有云「未有羊城，先有光孝」。禪宗六祖慧能大師曾在光孝寺落髮受戒，並發表了何句關於幡動與風動的著名禪宗哲學辯答？",
+        "q_en": "A local saying states: 'Guangxiao Temple preceded Guangzhou.' At this temple, Zen Master Huineng gave a famous discourse regarding a moving flag. What was his core insight?",
+        "options": [
+          {
+            "zh": "不是風動，不是幡動，仁者心動",
+            "en": "Not the wind, nor the flag, but your mind is moving"
+          },
+          {
+            "zh": "風動則幡動，心靜則風息",
+            "en": "Wind moves the flag; a calm mind stills the wind"
+          },
+          {
+            "zh": "心隨境轉，幡動即風動",
+            "en": "Mind follows surroundings; a moving flag is moving wind"
+          },
+          {
+            "zh": "無風幡不動，心即萬物源",
+            "en": "Without wind the flag stays still; mind is the source of all"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "慧能大師指出物質現象的波動本質上源自於人心的妄動。",
+        "hint_en": "Huineng emphasized that physical phenomena are reflections of internal human perception."
+      },
+      "culture_card": {
+        "zh": "光孝寺是廣州歷史最悠久的佛寺之一。唐代時，六祖慧能在此聽兩位僧人爭論「風動還是幡動」，慧能一語道破「不是風動，不是幡動，仁者心動」，隨後在此剃度受戒，開創了影響深遠的禪宗南宗思想。",
+        "en": "Guangxiao Temple is one of Guangzhou's oldest Buddhist temples. In the Tang Dynasty, the 6th Zen Patriarch Huineng resolved two monks' debate over whether the wind or flag moved by stating: 'Not wind, nor flag, but your mind moves,' officially initiating his impactful Southern Zen teachings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "懷聖寺",
+        "en": "Huaisheng Mosque"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "懷聖寺是中國最古老伊斯蘭教清真寺之一。寺內的圓筒形宣禮塔「光塔」獨具特色，在唐宋時期除了召集穆斯林禮拜外，還兼具哪項重要海上功能？",
+        "q_en": "Huaisheng Mosque is among China's oldest mosques. Its unique cylindrical minaret, the 'Smooth Tower,' served to call prayers and played what crucial maritime role during Tang and Song times?",
+        "options": [
+          {
+            "zh": "作為珠江航道的引航燈塔",
+            "en": "Serving as a navigation lighthouse for the Pearl River"
+          },
+          {
+            "zh": "作為炮台防禦要塞",
+            "en": "Acting as a coastal defense artillery fortress"
+          },
+          {
+            "zh": "作為海關稅收登記處",
+            "en": "Functioning as a customs tax registration office"
+          },
+          {
+            "zh": "作為觀測氣象的天文台",
+            "en": "Operating as a meteorological astronomical observatory"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "塔頂曾立有風向鳥，且塔身雄偉，夜間與白天皆可指引珠江船隻。",
+        "hint_en": "The top once featured a weather vane bird, guiding ships along the Pearl River day and night."
+      },
+      "culture_card": {
+        "zh": "懷聖寺建於唐代，由阿拉伯穆斯林商人隨海上絲綢之路來到廣州時興建。「懷聖」意為懷念先知穆罕默德。寺內高36米的「光塔」（宣禮塔）光滑無簷，古時珠江水面寬闊，光塔頂端設有夜燈，兼作船隻進港的航標燈塔。",
+        "en": "Built during the Tang Dynasty by Arab Muslim merchants on the Maritime Silk Road, Huaisheng Mosque commemorates Prophet Muhammad. Its 36-meter Smooth Tower (minaret) acted both as a call-to-prayer tower and a beacon lighthouse for incoming merchant ships on the Pearl River."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中山紀念堂",
+        "en": "Sun Yat-sen Memorial Hall"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於越秀山南麓的廣州中山紀念堂是一座極具特色的八角形建築。這座大型禮堂在建築工程結構設計上最著名的一項創新難點為何？",
+        "q_en": "Guangzhou Sun Yat-sen Memorial Hall is an iconic octagonal building. What was its most famous structural engineering innovation and feat?",
+        "options": [
+          {
+            "zh": "跨度廣闊的跨度大廳內部完全沒有使用一根柱子",
+            "en": "Vast inner auditorium designed completely free of interior pillars"
+          },
+          {
+            "zh": "全建築採用木榫卯結構完全沒用任何一根鐵釘",
+            "en": "Built entirely with wooden mortise-and-tenon without a single iron nail"
+          },
+          {
+            "zh": "完全依靠地下泉水流動來達到自然空調降溫效果",
+            "en": "Cooled naturally using underground spring water circulation"
+          },
+          {
+            "zh": "建築基座由一整塊巨大的漢白玉雕刻而成",
+            "en": "Base carved out of a single gigantic piece of white marble"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "建築師呂彥直採用鋼架與隱藏式鐵桁架結構，創造出完全無遮擋的無柱視野大廳。",
+        "hint_en": "Architect Lu Yanzhi used steel trusses hidden in the walls to provide unobstructed views for thousands."
+      },
+      "culture_card": {
+        "zh": "廣州中山紀念堂由著名建築師呂彥直設計，於1931年落成。它巧妙運用現代鋼結構與鋼筋混凝土技術，支撐起跨度達71公尺的八角形大頂，內部空間沒有一柱阻擋視野，可容納近5000人，是中西建築技術融合的典範。",
+        "en": "Designed by architect Lu Yanzhi and completed in 1931, the Sun Yat-sen Memorial Hall blends traditional Chinese exterior styling with modern steel-truss engineering. The 71-meter octagonal span creates a massive pillarless hall seating nearly 5,000 people without blocked sightlines."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沙面島",
+        "en": "Shamian Island"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州沙面島擁有多達數十座新古典主義與巴洛克風格的西式歷史建築。請問沙面島在19世紀第二次鴉片戰爭之後，曾演變為什麼樣的特殊政治與地理區域？",
+        "q_en": "Shamian Island features numerous Neoclassical and Baroque historic buildings. Following the Second Opium War in the 19th century, what type of area did Shamian become?",
+        "options": [
+          {
+            "zh": "英、法兩國的租界區",
+            "en": "British and French Concessions"
+          },
+          {
+            "zh": "清朝皇室專用的避暑別莊",
+            "en": "Summer retreat exclusively for the Qing imperial family"
+          },
+          {
+            "zh": "葡萄牙管轄的私營自由港",
+            "en": "Private free port governed by Portugal"
+          },
+          {
+            "zh": "革命黨人的秘密起義根據地",
+            "en": "Secret uprising base for revolutionaries"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "島上至今保留著英籍與法籍領事館、外國銀行及教堂等近代建築群。",
+        "hint_en": "The island still preserves British and French consulates, foreign banks, and churches from that era."
+      },
+      "culture_card": {
+        "zh": "沙面原為珠江邊的一塊沙洲。第二次鴉片戰爭後，1861年沙面被劃為英、法兩國租界（英租界佔4/5，法租界佔1/5）。島上先後建立了10多個國家的領事館、數十家外國銀行與洋行，留下了完整的歐洲風情建築群。",
+        "en": "Originally a sandbar on the Pearl River, Shamian was divided into British (four-fifths) and French (one-fifth) concessions in 1861 after the Second Opium War. Over ten foreign consulates, banks, and trading firms were established, creating a unique enclave of European architectural heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廣州迎春花市",
+        "en": "Guangzhou Spring Festival Flower Fair"
+      },
+      "area": {
+        "zh": "廣州市",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州有「行花街」（逛花市）的春節傳統習俗，俗稱「行大運」。廣州人在逛花市時，常會購買帶有吉利寓意的「金桔」，請問金桔在廣東文化中代表什麼寓意？",
+        "q_en": "Guangzhou locals visit Lunar New Year flower markets to gain good fortune. People commonly buy potted calamondin orange trees (Jinjju). What do these trees symbolize in Cantonese culture?",
+        "options": [
+          {
+            "zh": "大吉大利與招財進寶",
+            "en": "Great fortune and prosperity"
+          },
+          {
+            "zh": "長壽延年與無病無災",
+            "en": "Longevity and freedom from illness"
+          },
+          {
+            "zh": "早生貴子與家庭和睦",
+            "en": "Fertility and family harmony"
+          },
+          {
+            "zh": "金榜題名與官運亨通",
+            "en": "Academic success and career promotion"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "粵語中「桔」與「吉」同音，「金」代表財富。",
+        "hint_en": "In Cantonese, the word for 'orange/tangerine' sounds identical to 'luck' (Jat/Ji), while 'gold' implies wealth."
+      },
+      "culture_card": {
+        "zh": "廣州「迎春花市」起源於明清時期，廣東人有「廣州過年，花城看花」的說法。逛花市時，人們必買金桔（大吉大利）、桃花（大展鴻圖、招桃花運）與水仙（吉祥如意），過年擺放金桔樹更是廣東家庭與商家的重要傳統習俗。",
+        "en": "Guangzhou's Lunar New Year Flower Fair dates back to the Ming and Qing dynasties. Locals purchase calamondin trees (symbolizing great luck and wealth), peach blossoms (romance and career growth), and narcissus (prosperity). Placing orange trees at home/offices is an essential Cantonese New Year tradition."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越秀公園",
+        "en": "Yuexiu Park"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州又被稱為「羊城」與「穗城」，這座城市別稱源於五位仙人騎著五色仙羊下凡的古老傳說。請問仙人當時獻給廣州百姓的是什麼禮物？",
+        "q_en": "Guangzhou is nicknamed the 'City of Rams' and 'City of Rice Ears.' According to legend, five immortals rode down on five rams to visit the city. What gift did they present to the locals?",
+        "options": [
+          {
+            "zh": "攜帶六穗的稻穗",
+            "en": "Ears of rice with six spikelets"
+          },
+          {
+            "zh": "嶺南特產荔枝",
+            "en": "Fresh Lingnan lychees"
+          },
+          {
+            "zh": "優質高山茶葉",
+            "en": "High-mountain tea leaves"
+          },
+          {
+            "zh": "精美外銷陶瓷",
+            "en": "Exquisite export ceramics"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "相傳仙人希望此地永無荒飢，因此贈送了象徵豐收的糧食作物。",
+        "hint_en": "The immortals wished the region to be free from famine, giving a crop symbolizing harvest."
+      },
+      "culture_card": {
+        "zh": "「五羊銜谷」傳說是廣州城名的由來。相傳周朝時五位仙人各執一莖六穗的稻穗，騎著五色羊降臨廣州，將稻穗贈予百姓並祝福此地永無饑荒。越秀公園內立有著名的五羊石雕作為城市標誌。",
+        "en": "The legend of 'Five Rams Holding Rice Ears' gives Guangzhou its nicknames 'Ram City' and 'City of Rice Ears'. Five immortals blessed the region with grain so locals would never starve. The Five-Ram Sculpture in Yuexiu Park is an iconic symbol of the city."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廣州早茶",
+        "en": "Cantonese Morning Tea (Yum Cha)"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在廣州吃早茶時，當別人為你斟茶，常會看到在地人用食指與中指輕敲桌面三下。這個「扣手禮」動作最初是用來表達什麼含義？",
+        "q_en": "During Cantonese morning tea, locals often tap two fingers lightly on the table when someone pours tea for them. What does this 'finger tapping etiquette' express?",
+        "options": [
+          {
+            "zh": "默默表達叩頭謝恩",
+            "en": "Silent kowtow of gratitude"
+          },
+          {
+            "zh": "提醒對方茶壺已滿",
+            "en": "Signaling the teapot is full"
+          },
+          {
+            "zh": "示意茶水溫度過高",
+            "en": "Indicating the tea is too hot"
+          },
+          {
+            "zh": "要求服務生立即結帳",
+            "en": "Requesting the bill immediately"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳說清朝乾隆皇帝微服私訪時為大臣倒茶，大臣不敢當眾下跪而發明的替代手勢。",
+        "hint_en": "Legend says it originated when Emperor Qianlong poured tea incognito for his official, who couldn't kowtow publicly."
+      },
+      "culture_card": {
+        "zh": "「扣手禮」或稱「叩茶禮」是廣東茶文化中的重要禮儀。晚輩向長輩斟茶時，長輩可以單指輕叩；同輩間雙指輕叩；晚輩對長輩則五指握拳輕叩。屈指象徵跪拜叩頭，用以表達敬意與謝意。",
+        "en": "The 'Finger Tapping Etiquette' is a staple of Cantonese Yum Cha. Legend claims Emperor Qianlong served tea to an official in disguise, who tapped fingers to represent kowtowing without exposing the ruler's identity. Today it remains a common polite gesture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "石室聖心大教堂",
+        "en": "Sacred Heart Cathedral"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州石室聖心大教堂是全球少數全由花崗岩石材砌築的哥德式教堂之一。請問這座教堂在19世紀建造時，牆體黏合劑融入了哪種在地材料？",
+        "q_en": "Sacred Heart Cathedral in Guangzhou is one of the few cathedrals in the world built entirely of granite. What local material was mixed into the building mortar in the 19th century?",
+        "options": [
+          {
+            "zh": "糯米汁與紅糖",
+            "en": "Sticky rice juice and brown sugar"
+          },
+          {
+            "zh": "火山灰與海藻",
+            "en": "Volcanic ash and seaweed"
+          },
+          {
+            "zh": "熟石灰與蚌殼粉",
+            "en": "Slaked lime and clam shell powder"
+          },
+          {
+            "zh": "桐油與桐花漿",
+            "en": "Tung oil and flower pulp"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "嶺南傳統建築常使用這種帶黏性的食品作為建築灰漿，大幅提升石塊間的牢固度。",
+        "hint_en": "Traditional Lingnan architecture used sticky food items in mortar to enhance structural strength."
+      },
+      "culture_card": {
+        "zh": "廣州石室聖心大教堂興建於1863年，歷時25年建成。建築師在建造這座全花崗岩雙尖塔哥德式建築時，結合了嶺南工藝，採用糯米汁、紅糖、石灰與桐油混合成灰漿黏合石塊，使其歷經百年依然極為堅固。",
+        "en": "Built in 1863, Sacred Heart Cathedral spent 25 years in construction. Chinese stonemasons blended Gothic design with traditional Lingnan mortar techniques—mixing glutinous rice juice, brown sugar, lime, and tung oil—making it remarkably durable."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "十三行博物館",
+        "en": "Thirteen Factories Museum"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "清朝實施「一口通商」政策期間，廣州十三行成為全國唯一合法處理對外貿易的商務機構。當時負責經營對外貿易並代表官府管理的商人組織稱為什麼？",
+        "q_en": "During the Qing Dynasty's single-port trade policy, Guangzhou's Thirteen Factories was the sole legal center for foreign trade. What was the official merchant guild appointed to handle this trade called?",
+        "options": [
+          {
+            "zh": "十三行公行（Cohong）",
+            "en": "The Cohong (Gonghang)"
+          },
+          {
+            "zh": "晉商總會館",
+            "en": "Shanxi Merchant Guild"
+          },
+          {
+            "zh": "嶺南鹽鐵幫",
+            "en": "Lingnan Salt & Iron Guild"
+          },
+          {
+            "zh": "粵港茶路商會",
+            "en": "Canton Tea Road Chamber"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個商人特許組織由官府指定，英文譯音常寫作 Cohong。",
+        "hint_en": "This chartered merchant group had exclusive monopoly rights and was phonetically named Cohong."
+      },
+      "culture_card": {
+        "zh": "清乾隆二十二年（1757年）起實施「一口通商」，廣州成為中國唯一的對外通商口岸。「廣州十三行」的公行（Cohong）商人壟斷了茶葉、絲綢、瓷器等外銷貿易，積聚了富可敵國的財富，促進了海上絲綢之路的繁榮。",
+        "en": "From 1757, Guangzhou was designated as the sole open port for foreign trade under the Canton System. The Thirteen Factories guild (Cohong) monopolized the export of tea, silk, and porcelain, amassing vast wealth and turning Guangzhou into a global trade hub."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西漢南越王博物館",
+        "en": "Museum of the Nanyue King"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西漢南越王墓出土了大量珍貴文物，其中最引人注目的墓主人防腐裝束，是用哪種珍貴線材與幾千片玉片連綴而成的稀世寶物？",
+        "q_en": "The tomb of the Nanyue King (Zhao Mo) yielded rich artifacts. What material was used to sew together thousands of jade pieces for his rare, complete burial suit?",
+        "options": [
+          {
+            "zh": "紅絲線（絲縷玉衣）",
+            "en": "Red silk thread (Silk Jade Shroud)"
+          },
+          {
+            "zh": "黃金絲（金縷玉衣）",
+            "en": "Gold wire"
+          },
+          {
+            "zh": "純銀絲（銀縷玉衣）",
+            "en": "Pure silver wire"
+          },
+          {
+            "zh": "青銅絲（銅縷玉衣）",
+            "en": "Bronze wire"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與中原漢墓常見的金縷玉衣不同，嶺南南越國墓葬使用了絲織品作為穿綴線材。",
+        "hint_en": "Unlike Han tombs in Northern China using gold wire, Nanyue royalty utilized fine silk thread."
+      },
+      "culture_card": {
+        "zh": "出土於廣州的西漢第二代南越王趙眜墓，擁有年代最早、保存最完整的「絲縷玉衣」。這套玉衣由2291片玉片用紅絲線與絲帶編綴而成，展現了嶺南南越國獨特的玉器製作工藝與奢華喪葬文化。",
+        "en": "The tomb of Zhao Mo, the second king of Nanyue (Western Han period), revealed the world's only preserved 'Silk-threaded Jade Garment'. Made of 2,291 jade tiles linked with red silk thread, it highlights the distinct craftsmanship of ancient Lingnan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "陳家祠",
+        "en": "Chen Clan Ancestral Hall"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州陳家祠以精湛的民間建築裝飾藝術聞名，被譽為嶺南建築藝術的明珠。其建築裝飾工藝總稱為「三雕三塑一鑄」，其中的「一鑄」指的是什麼？",
+        "q_en": "The Chen Clan Ancestral Hall is renowned for Lingnan architectural decoration. Its master craftsmanship is summarized as 'Three Carvings, Three Sculptures, and One Casting.' What does the 'One Casting' refer to?",
+        "options": [
+          {
+            "zh": "鐵鑄（脊飾與欄杆）",
+            "en": "Iron casting (Roof ridges and railings)"
+          },
+          {
+            "zh": "青銅鑄（香爐與神像）",
+            "en": "Bronze casting (Incense burners)"
+          },
+          {
+            "zh": "白銀鑄（檐角裝飾）",
+            "en": "Silver casting (Eave decorations)"
+          },
+          {
+            "zh": "黃銅鑄（門環與鎖扣）",
+            "en": "Brass casting (Door knockers)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種金屬材質常被用來鑄造屋頂的風火山牆脊飾以及月台前方的精緻欄杆。",
+        "hint_en": "This heavy metal was cast into ornate platform railings and roof ridge structures."
+      },
+      "culture_card": {
+        "zh": "陳家祠建於清光緒年間，是廣東七十二縣陳姓族人合資建造的合族祠。其「三雕三塑一鑄」包含木雕、磚雕、石雕、灰塑、陶塑、彩繪（泥塑）與「鐵鑄」。大殿前的鐵鑄欄杆展現了晚清工業與傳統工藝的結合。",
+        "en": "Built in the late Qing Dynasty, the Chen Clan Ancestral Hall showcases seven traditional crafts: wood, brick, and stone carving; lime, clay, and ceramic sculpture; and iron casting. The intricate cast-iron hall railings demonstrate late 19th-century metalworking."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "粵劇藝術博物館",
+        "en": "Cantonese Opera Art Museum"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在粵劇歷史上，戲班巡迴嶺南水鄉城鄉演出時所乘坐與食宿的專用船隻，因為船身漆成醒目的紅色而獲得什麼歷史別稱？",
+        "q_en": "In Cantonese opera history, troupes traveled across the Pearl River Delta in special painted boats that served as transport and living quarters. What were these iconic boats called?",
+        "options": [
+          {
+            "zh": "紅船",
+            "en": "Red Boats (Hong Chuan)"
+          },
+          {
+            "zh": "紫洞艇",
+            "en": "Zidong Boats"
+          },
+          {
+            "zh": "花艇",
+            "en": "Flower Boats"
+          },
+          {
+            "zh": "畫舫",
+            "en": "Pleasure Barges"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "粵劇藝人因此被尊稱為「紅船子弟」，這種船隻是珠江水網巡演的核心象徵。",
+        "hint_en": "Performers were traditionally called 'Children of the Red Boats' after these water vessels."
+      },
+      "culture_card": {
+        "zh": "嶺南地區水路發達，清代粵劇戲班搭乘船身塗紅的木船穿梭於珠江三角洲各村鎮巡迴演出。粵劇界因而稱從業者為「紅船子弟」，紅船文化也成為粵劇發展史中最具特色的一頁。",
+        "en": "Due to extensive Pearl River waterways, 19th-century Cantonese opera troupes lived and traveled on red-painted wooden barges. Hence, Cantonese opera artists were honorifically known as 'Children of the Red Boats'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "茶樓續水暗號",
+        "en": "Teapot Lid Signal Etiquette"
+      },
+      "area": {
+        "zh": "天河區",
+        "en": "Tianhe District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在廣州傳統茶樓飲茶時，如果發現茶壺裡的水已經喝光，顧客通常不需要大聲呼喚服務員，而是會做出哪種無聲默契的動作？",
+        "q_en": "When dining at a traditional Guangzhou tea house, if your teapot runs out of water, what unspoken gesture is used to signal the server for a refill?",
+        "options": [
+          {
+            "zh": "將茶壺蓋揭開或斜靠壺口",
+            "en": "Uncovering or tilting the teapot lid on the rim"
+          },
+          {
+            "zh": "把茶杯倒扣在餐桌中央",
+            "en": "Turning teacups upside down on the table"
+          },
+          {
+            "zh": "用筷子輕敲茶杯邊緣",
+            "en": "Tapping the rim of the cup with chopsticks"
+          },
+          {
+            "zh": "將茶壺把手轉向走道",
+            "en": "Turning the teapot handle toward the aisle"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "揭開或斜放這個部位，服務員看到後便會主動拿熱水壺前來加水。",
+        "hint_en": "Moving this component tells waiters from afar that the pot needs more hot water."
+      },
+      "culture_card": {
+        "zh": "「揭蓋加水」是廣州茶樓的傳統肢體語言。顧客只需將茶壺蓋揭開、或斜架在壺口上，服務員路過看到便會會心過來續加開水。這種默契維持了茶樓環境的優雅與安靜。",
+        "en": "Lifting or leaning the teapot lid is a silent request for hot water in Cantonese dim sum culture. Servicers spot the tilted lid and refill it promptly without requiring customers to yell across noisy dining rooms."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廣府民俗與吉祥用語",
+        "en": "Cantonese Folklore and Taboos"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣東民俗極為忌諱諧音「輸」。因此，傳統黃曆「通書」在粵語中被改稱為「通勝」，請問廣州生意人傳統上也會忌諱在開工前做哪件事？",
+        "q_en": "Cantonese folklore strictly avoids words sounding like 'lose' (輸, shū). Thus, the traditional almanac 'Tong Shu' was renamed 'Tong Sing' (All Win). What action do merchants avoid for the same reason?",
+        "options": [
+          {
+            "zh": "買書（粵語與「買輸」同音）",
+            "en": "Buying a book (Sounds like 'buying losses')"
+          },
+          {
+            "zh": "買傘（粵語與「買散」同音）",
+            "en": "Buying an umbrella"
+          },
+          {
+            "zh": "買鐘（粵語與「買終」同音）",
+            "en": "Buying a clock"
+          },
+          {
+            "zh": "買鞋（粵語與「買邪」同音）",
+            "en": "Buying shoes"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "因為這個字在粵語中發音跟「輸錢、敗北」完全相同，賭徒與商家特別忌諱。",
+        "hint_en": "The Cantonese pronunciation for this item is identical to 'losing money'."
+      },
+      "culture_card": {
+        "zh": "粵語文化講究討口彩與吉利。因為「書」與「輸」同音，廣州生意人或博彩者忌諱說「買書」或在重要日子買書；曆書「通書」也因「書」字不吉利而改稱為「通勝」，取其通通皆勝的好彩頭。",
+        "en": "Cantonese places great emphasis on auspicious homophones. Since 'book' (shū/syu) sounds identical to 'lose', traditional almanacs (Tong Shu) were rebranded 'Tong Sing' (All Win), and merchants avoid purchasing books before business deals."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廣州迎春花市",
+        "en": "Guangzhou Lunar New Year Flower Fair"
+      },
+      "area": {
+        "zh": "海珠區",
+        "en": "Haizhu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州素有「花城」美譽，過年「行花街」是當地最重要的春節民俗。花市中廣州人幾乎家家戶戶都會購買金桔樹，主要是取其粵語諧音代表什麼吉利寓意？",
+        "q_en": "Known as the 'Flower City,' Guangzhou hosts famous annual Spring Festival Flower Fairs. Locals buy potted potted golden mandarin orange trees mainly because the Cantonese word for orange sounds like what auspicious phrase?",
+        "options": [
+          {
+            "zh": "大吉大利（「桔」與「吉」同音）",
+            "en": "Great luck and fortune ('Orange' sounds like 'Luck')"
+          },
+          {
+            "zh": "金玉滿堂（果實如金幣）",
+            "en": "Hall filled with gold and jade"
+          },
+          {
+            "zh": "步步高升（樹枝向上生長）",
+            "en": "Steady career advancement"
+          },
+          {
+            "zh": "歲歲平安（果實四季不落）",
+            "en": "Peace throughout the years"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "廣東人在柑桔樹上掛滿紅包，音譯取其「桔」字的吉祥含義。",
+        "hint_en": "Red envelopes are hung on mandarin trees, leveraging the homophone of 'Orange' (Jú/Kat)."
+      },
+      "culture_card": {
+        "zh": "廣州迎春花市歷史悠久，「廣州年俗（迎春花市）」已列入國家級非物質文化遺產。廣州人過年必買年桔（大吉大利）、桃花（宏圖大展/桃花運）與水仙，擺放在家中祈求新的一年吉祥如意。",
+        "en": "Guangzhou's Spring Festival Flower Fair is a National Intangible Cultural Heritage. The potted calamondin or mandarin orange tree ('Gat') is essential in every household because its Cantonese name sounds like 'luck' (吉), wishing for a fortunate new year."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越秀公園五羊石雕",
+        "en": "Five Rams Sculpture in Yuexiu Park"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州被譽為「羊城」，相傳古代有五位仙人騎著五色仙羊降臨此地，贈予人們穀穗並許諾此地永無饑荒。請問這五隻仙羊最終化作了什麼？",
+        "q_en": "Guangzhou is nicknamed the 'City of Rams.' Legend says five immortals arrived riding five rams, gifting grain for eternal prosperity. What did these rams turn into?",
+        "options": [
+          {
+            "zh": "石羊留在人間",
+            "en": "Stone rams remaining on Earth"
+          },
+          {
+            "zh": "黃金飛回天庭",
+            "en": "Gold flying back to Heaven"
+          },
+          {
+            "zh": "清泉湧出大地",
+            "en": "Fresh springs gushing out"
+          },
+          {
+            "zh": "神樹守護城池",
+            "en": "Sacred trees protecting the city"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "今越秀公園內仍立有象徵這段傳說的著名石雕作品。",
+        "hint_en": "A famous stone sculpture symbolizing this legend stands in Yuexiu Park today."
+      },
+      "culture_card": {
+        "zh": "「羊城」與「穗城」之名皆源自五羊傳說，象徵著嶺南先民對豐收與和平的祈求。",
+        "en": "The names 'City of Rams' and 'City of Ears of Rice' both stem from this legend, symbolizing wishes for peace and harvest."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南越王博物院",
+        "en": "Museum of the Nanyue King"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西漢時期南越國第二代君主趙眜的陵墓在廣州出土，墓中出土了漢代極為罕見且完整的珍貴喪葬服飾。請問這件由絲線編綴的玉衣名稱為何？",
+        "q_en": "The tomb of Zhao Mo, the second king of Nanyue, yielded a rare and complete funerary garment woven with silk thread. What is this famous artifact called?",
+        "options": [
+          {
+            "zh": "絲縷玉衣",
+            "en": "Silk-sewn Jade Clothes"
+          },
+          {
+            "zh": "金縷玉衣",
+            "en": "Gold-sewn Jade Clothes"
+          },
+          {
+            "zh": "銀縷玉衣",
+            "en": "Silver-sewn Jade Clothes"
+          },
+          {
+            "zh": "銅縷玉衣",
+            "en": "Bronze-sewn Jade Clothes"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與中原常見的「金縷玉衣」不同，這件是以紅色絲線穿繫玉片編綴而成。",
+        "hint_en": "Unlike the common gold-sewn ones in central China, this suit was tied together using red silk threads."
+      },
+      "culture_card": {
+        "zh": "南越王墓出土的「絲縷玉衣」是中國目前發現年代最早、也是唯一的絲縷玉衣，展現嶺南獨特的考古成就。",
+        "en": "The silk-sewn jade suit found in the Nanyue King Tomb is the earliest and only one of its kind found in China."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "陶陶居",
+        "en": "Taotao Ju"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州人在喝早茶時，當別人幫忙倒茶，常會用食指與中指輕叩桌面。請問這個名為「叩茶禮」的手勢，傳說是為了向哪一位巡視江南的皇帝表達感激？",
+        "q_en": "When someone pours tea during Dim Sum in Guangzhou, people tap the table with two fingers. Legend says this 'finger tapping' custom originated to thank which emperor?",
+        "options": [
+          {
+            "zh": "乾隆帝",
+            "en": "Emperor Qianlong"
+          },
+          {
+            "zh": "康熙帝",
+            "en": "Emperor Kangxi"
+          },
+          {
+            "zh": "漢武帝",
+            "en": "Emperor Wu of Han"
+          },
+          {
+            "zh": "宋高宗",
+            "en": "Emperor Gaozong of Song"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "相傳這位清朝皇帝微服私訪江南時，曾親自為隨行大臣倒茶。",
+        "hint_en": "Legend says this Qing emperor served tea to his court officials while traveling incognito."
+      },
+      "culture_card": {
+        "zh": "叩茶禮象徵「手彎成拱手禮，雙指代表雙膝跪謝」，是廣東飲茶文化中不可或缺的社交禮節。",
+        "en": "The finger-tapping gesture represents bowing and kowtowing, serving as an essential tea etiquette in Cantonese culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廣州十三行博物館",
+        "en": "Guangzhou Thirteen Hongs Museum"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "清朝乾隆年間實施「一口通商」政策，限制西方商船只能在廣州進行對外貿易。請問當時壟斷並獲准經營清廷對外貿易特許經營權的特許商行機構稱作什麼？",
+        "q_en": "During the Qing Dynasty under Emperor Qianlong's single-port trade policy, foreign trade was restricted to Guangzhou. What was the name of the licensed merchant guild handling this trade?",
+        "options": [
+          {
+            "zh": "十三行",
+            "en": "Thirteen Hongs"
+          },
+          {
+            "zh": "廣州商會",
+            "en": "Guangzhou Chamber of Commerce"
+          },
+          {
+            "zh": "海關總署",
+            "en": "General Customs House"
+          },
+          {
+            "zh": "市舶司",
+            "en": "Shibosi Trade Office"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這群洋行商人俗稱「行商」，曾造就清代廣州極度繁榮的全球貿易黃金時代。",
+        "hint_en": "These hong merchants dominated foreign trade, creating a golden era of global commerce for Guangzhou."
+      },
+      "culture_card": {
+        "zh": "清代「廣州十三行」作為唯一對外通商口岸，推動了外銷瓷、外銷畫與茶葉對全球的出口貿易。",
+        "en": "As the sole foreign trade port in the Qing era, the Thirteen Hongs drove global exports of ceramics, art, and tea."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "石室聖心大教堂",
+        "en": "Sacred Heart Cathedral"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州的石室聖心大教堂是全球罕見的全花崗岩哥德式教堂之一。請問這座宏偉大教堂在建造過程中，全靠哪種傳統工藝將巨大的花崗岩石塊黏合而成？",
+        "q_en": "Sacred Heart Cathedral in Guangzhou is one of the world's few all-granite Gothic cathedrals. What traditional material was used to bind its massive granite blocks together?",
+        "options": [
+          {
+            "zh": "糯米漿混和石灰",
+            "en": "Sticky rice mortar with lime"
+          },
+          {
+            "zh": "瀝青與泥沙",
+            "en": "Asphalt and sand"
+          },
+          {
+            "zh": "現代水泥漿",
+            "en": "Modern cement mortar"
+          },
+          {
+            "zh": "蛋白與生漆",
+            "en": "Egg whites and lacquer"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "工匠運用了中國古代築城與砌牆的傳統材料，加入了這種廣東人常吃的糧食。",
+        "hint_en": "Craftsmen used a traditional Chinese building material made from a staple grain mixed with lime."
+      },
+      "culture_card": {
+        "zh": "聖心大教堂歷時25年完工，由法國建築師設計、廣東本土石匠主導興建，融匯西方哥德建築與中國民間工藝。",
+        "en": "Built over 25 years, the cathedral blended Western Gothic architecture with traditional Chinese masonry techniques."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "陳家祠",
+        "en": "Chen Clan Ancestral Hall"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "陳家祠被譽為「嶺南建築藝術的明珠」，屋脊上有著鮮豔生動的陶瓷裝飾，經歷百年風雨仍不褪色。請問這種嶺南獨特的屋頂陶瓷雕塑工藝稱為何者？",
+        "q_en": "Known as the 'Gem of Lingnan Architecture,' Chen Clan Ancestral Hall features vibrant ridge decorations that withstand centuries. What is this traditional roof ceramic sculpture art called?",
+        "options": [
+          {
+            "zh": "石灣陶塑",
+            "en": "Shiwan Ceramic Sculpture"
+          },
+          {
+            "zh": "交趾陶",
+            "en": "Koji Pottery"
+          },
+          {
+            "zh": "唐三彩",
+            "en": "Tang Sancai"
+          },
+          {
+            "zh": "景德鎮瓷雕",
+            "en": "Jingdezhen Porcelain Carving"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這項技藝發源於廣東佛山石灣，以耐候性極強且色彩濃烈鮮艷著稱。",
+        "hint_en": "Hailing from Shiwan in Foshan, Guangdong, this craft is famous for vivid colors and weather resistance."
+      },
+      "culture_card": {
+        "zh": "陳家祠集木雕、石雕、磚雕、陶塑、灰塑、銅鐵鑄與彩繪於一堂，展現嶺南民間建築藝術極致。",
+        "en": "The hall brings together traditional crafts including wood, stone, and brick carving, ceramic and lime sculpting, and iron casting."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "懷聖寺",
+        "en": "Huaisheng Mosque"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州懷聖寺是中國最古老的清真寺之一，寺內有一座高聳圓筒狀的「光塔」。請問這座光塔在古代除了呼喚禮拜之外，在海上絲綢之路中還兼具了哪種極為重要的功能？",
+        "q_en": "Guangzhou's Huaisheng Mosque features a tall cylindrical 'Light Tower.' Besides calling for prayers, what crucial function did it serve along the Maritime Silk Road?",
+        "options": [
+          {
+            "zh": "指引商船航行的燈塔",
+            "en": "Lighthouse guiding merchant ships"
+          },
+          {
+            "zh": "貯存糧食的倉儲塔",
+            "en": "Granary tower for storing grain"
+          },
+          {
+            "zh": "觀測天象的占星塔",
+            "en": "Astronomical observation tower"
+          },
+          {
+            "zh": "防禦外敵的軍事烽火台",
+            "en": "Military beacon for defense"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "它矗立於珠江畔，塔頂夜間懸燈，幫助遠道而來的阿拉伯與外國商船進港。",
+        "hint_en": "Situated near the Pearl River, it hung lights at night to guide arriving foreign merchant vessels safely into port."
+      },
+      "culture_card": {
+        "zh": "懷聖寺光塔又稱「懷聖塔」，是廣州作為海上絲綢之路重要起點與多元宗教包容的歷史見證。",
+        "en": "The Light Tower stands as historic testimony to Guangzhou's role as a Maritime Silk Road hub and its religious openness."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沙面島",
+        "en": "Shamian Island"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州沙面島擁有大量保存完好的歐式老建築。請問在第二次鴉片戰爭後，這座原本是珠江砂洲的島嶼曾被劃定為何種特殊性質的區域？",
+        "q_en": "Shamian Island in Guangzhou boasts numerous well-preserved European buildings. After the Second Opium War, what special designation was given to this former sandbar island?",
+        "options": [
+          {
+            "zh": "英法租界",
+            "en": "British and French Concession"
+          },
+          {
+            "zh": "美日共同租界",
+            "en": "American and Japanese Joint Concession"
+          },
+          {
+            "zh": "荷蘭貿易專區",
+            "en": "Dutch Exclusive Trade Zone"
+          },
+          {
+            "zh": "葡萄牙自治領地",
+            "en": "Portuguese Autonomous Territory"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "19世紀中葉起，這座島由英國與法國分治劃為租界，建有領事館、銀行與教堂。",
+        "hint_en": "From the mid-19th century, the island was divided between Britain and France, hosting embassies, banks, and churches."
+      },
+      "culture_card": {
+        "zh": "沙面島保留了百餘座露天建築博物館式的歐陸風格建築，是近代廣州歷史演變的縮影。",
+        "en": "Home to over a hundred European-style buildings, Shamian Island serves as an open-air museum of modern Guangzhou's history."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "粵劇藝術博物館",
+        "en": "Cantonese Opera Art Museum"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "粵劇在嶺南文化中佔有舉足輕重的地位。請問在清代與民國時期，粵劇劇團常搭乘塗成鮮豔紅色的特製船隻穿梭於珠江水系巡迴演出，這些劇團與船隻被稱作什麼？",
+        "q_en": "Cantonese opera holds a central place in Lingnan culture. In the Qing and Republican eras, opera troupes traveled the Pearl River in distinctive painted vessels. What were they called?",
+        "options": [
+          {
+            "zh": "紅船 / 紅船子弟",
+            "en": "Red Boats / Red Boat Disciples"
+          },
+          {
+            "zh": "龍舟 / 龍舟藝人",
+            "en": "Dragon Boats / Dragon Boat Performers"
+          },
+          {
+            "zh": "花船 / 花船歌伎",
+            "en": "Flower Boats / Flower Boat Singers"
+          },
+          {
+            "zh": "寶船 / 寶船水手",
+            "en": "Treasure Ships / Treasure Sailors"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "至今粵劇界仍常以這種顏色的「船」來作為粵劇藝人與班底的象徵代稱。",
+        "hint_en": "To this day, the Cantonese opera community uses this color ship as a historic symbol for its performers."
+      },
+      "culture_card": {
+        "zh": "「紅船」是粵劇伶人的搖籃，劇團以船為家沿水路過埠演出，將粵劇藝術推廣至廣東全境及海外華人社群。",
+        "en": "'Red Boats' served as mobile homes and stages for Cantonese opera troupes, spreading the performing art across the delta and overseas."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廣州塔",
+        "en": "Canton Tower"
+      },
+      "area": {
+        "zh": "海珠區",
+        "en": "Haizhu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州塔是廣州市的現代標誌性建築，因其獨特的網格結構與中央纖細扭轉的塔身線條，在民間獲得了哪一個極具親切感且形象生動的暱稱？",
+        "q_en": "Canton Tower is a modern landmark of Guangzhou. Due to its distinctive mesh structure and slim, twisted waistline, what popular nickname did it earn among locals?",
+        "options": [
+          {
+            "zh": "小蠻腰",
+            "en": "Slim Waist"
+          },
+          {
+            "zh": "小纖腰",
+            "en": "Slender Waistline"
+          },
+          {
+            "zh": "摩天柱",
+            "en": "Sky Pillar"
+          },
+          {
+            "zh": "廣州之眼",
+            "en": "Eye of Guangzhou"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個暱稱形容塔身中段最細之處，靈感來自古代詩句中對女子窈窕身段的描寫。",
+        "hint_en": "This nickname refers to its narrowest central section, inspired by classical poetry describing a slender female waist."
+      },
+      "culture_card": {
+        "zh": "廣州塔高604米，其雙曲面網格造型在夜間上映七彩燈光秀，是廣州新中軸線上最璀璨的城市名片。",
+        "en": "Standing at 604 meters, Canton Tower's hyperboloid structure lights up at night, serving as Guangzhou's modern architectural icon."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "陳家祠",
+        "en": "Chen Clan Ancestral Hall"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "興建於清朝光緒年間的陳家祠，是嶺南傳統建築藝術的集大成者。請問該建築最初興建的主要用途是什麼？",
+        "q_en": "Built during the Guangxu reign of the Qing dynasty, the Chen Clan Ancestral Hall represents Lingnan architecture. What was its primary original purpose?",
+        "options": [
+          {
+            "zh": "族人祭祖與提供科舉學子住宿",
+            "en": "Ancestral worship and accommodation for imperial exam candidates"
+          },
+          {
+            "zh": "皇室前往嶺南巡視的行宮",
+            "en": "Imperial palace for royal visits to Lingnan"
+          },
+          {
+            "zh": "抵抗外敵入侵的防禦堡壘",
+            "en": "Military fortress against foreign invaders"
+          },
+          {
+            "zh": "外商進行大宗茶葉交易的商行",
+            "en": "Merchant house for wholesale tea trade"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座建築由廣東七十二縣的陳姓族人合資興建，除了祭祀宗祖，也作為族中子弟赴省城應考的落腳處。",
+        "hint_en": "Funded by Chen clansmen from 72 Guangdong counties, it served as an ancestral shrine and lodging for students taking provincial exams."
+      },
+      "culture_card": {
+        "zh": "陳家祠又稱「陳氏書院」，集嶺南木雕、石雕、磚雕、陶塑、灰塑、銅鐵鑄與彩繪等「七絕」工藝於一身，是民間建築裝飾藝術的代表作。",
+        "en": "Also known as Chen Clan Academy, this complex integrates seven traditional Lingnan architectural crafts, including wood, stone, and brick carving, plus pottery and lime sculpting."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沙面島",
+        "en": "Shamian Island"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州沙面島留存大量19世紀末歐式建築。請問在第二次鴉片戰爭後，沙面島曾被哪兩個國家劃為租界？",
+        "q_en": "Shamian Island preserves many late 19th-century European buildings. After the Second Opium War, which two countries held concessions here?",
+        "options": [
+          {
+            "zh": "英、法",
+            "en": "Britain and France"
+          },
+          {
+            "zh": "美、日",
+            "en": "United States and Japan"
+          },
+          {
+            "zh": "德、俄",
+            "en": "Germany and Russia"
+          },
+          {
+            "zh": "葡、荷",
+            "en": "Portugal and Netherlands"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這兩個國家在1861年將沙面人工挖掘成島並劃分為租界，其中英國占據約四分之三，法國占據約四分之一。",
+        "hint_en": "These two nations turned Shamian into an island in 1861, with Britain occupying roughly three-quarters and France one-quarter."
+      },
+      "culture_card": {
+        "zh": "沙面曾是宋元明清時期重要的對外貿易港口與外商居住區。近代租界時期留下了新古典主義、哥德式與巴洛克式等數十座近代歐式建築，被譽為露天建築博物館。",
+        "en": "Shamian was a vital foreign trade port for centuries. Its colonial concession era left dozens of Neo-Classical, Gothic, and Baroque buildings, forming an open-air architecture museum."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "石室聖心大教堂",
+        "en": "Sacred Heart Cathedral"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州的石室聖心大教堂是全球四座全花崗岩哥德式教堂之一。請問這座大教堂在施工時使用了什麼在地材料輔助黏合？",
+        "q_en": "Guangzhou's Sacred Heart Cathedral is one of four all-granite Gothic cathedrals globally. What local ingredient was added to mortar for bonding?",
+        "options": [
+          {
+            "zh": "糯米汁與紅糖",
+            "en": "Sticky rice juice and brown sugar"
+          },
+          {
+            "zh": "桐油與黃豆漿",
+            "en": "Tung oil and soy milk"
+          },
+          {
+            "zh": "海藻汁與石灰",
+            "en": "Seaweed extract and lime"
+          },
+          {
+            "zh": "蛋白與荔枝花蜜",
+            "en": "Egg whites and lychee honey"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "嶺南工匠巧妙運用傳統建築材料，將一種常見的主食粘汁與糖融入石灰灰漿中，大幅增強了石塊間的防水與黏合力。",
+        "hint_en": "Lingnan craftsmen used a traditional blend incorporating a staple grain's sticky liquid and unrefined sugar into lime mortar to boost adhesion."
+      },
+      "culture_card": {
+        "zh": "石室聖心大教堂歷時25年竣工，由法國建築師設計、廣東傳統石匠建造。工匠將糯米汁與紅糖摻入石灰灰漿中，使其承受強烈颱風與歲月侵蝕而不倒。",
+        "en": "Completed over 25 years, the cathedral combined French design with Cantonese stonemasonry. Craftsmen mixed sticky rice juice and brown sugar into mortar to withstand typhoons and weather."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越秀公園五羊石雕",
+        "en": "Five Rams Sculpture in Yuexiu Park"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州被譽為「羊城」與「穗城」，起源於古老的五羊傳說。根據傳說，五位仙人騎著五色仙羊降臨廣州時贈送了什麼？",
+        "q_en": "Guangzhou is known as the 'City of Rams' and 'City of Rice Ears.' According to legend, what did the five immortals gift when arriving on rams?",
+        "options": [
+          {
+            "zh": "裝滿穀穗的羊角",
+            "en": "Ram horns holding ears of rice"
+          },
+          {
+            "zh": "釀造嶺南佳釀的泉水",
+            "en": "Spring water for brewing local wine"
+          },
+          {
+            "zh": "鎮守南海的避浪神珠",
+            "en": "A sacred pearl to calm sea waves"
+          },
+          {
+            "zh": "四季常青的木棉花種",
+            "en": "Evergreen kapok flower seeds"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "仙人將這份象徵豐收的禮物留給當地百姓，並祝福此地永無荒飢，隨後化為石羊。",
+        "hint_en": "The immortals left this symbol of harvest to local residents, wishing the region freedom from famine forever before turning into stone rams."
+      },
+      "culture_card": {
+        "zh": "相傳周朝時五位仙人身穿五彩衣、騎五色羊降臨楚庭（廣州），將一莖六穗的稻穀贈予居民。五羊石雕自1959年建於越秀公園後，成為廣州的城市標誌。",
+        "en": "Legend says during the Zhou dynasty, five immortals rode colorful rams into Guangzhou, gifting six-eared rice stalks to the locals. The 1959 stone sculpture in Yuexiu Park remains the city's emblem."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泮溪酒家",
+        "en": "Panxi Restaurant"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在廣州體驗「飲茶」文化時，當他人為你斟茶，用食指與中指輕叩桌面表示感謝。這個「叩茶禮」典故源自哪一位皇帝微服私訪？",
+        "q_en": "When enjoying 'Yum Cha' in Guangzhou, tapping two fingers on the table thanks someone for pouring tea. Which emperor's incognito trip started this custom?",
+        "options": [
+          {
+            "zh": "乾隆帝",
+            "en": "Qianlong Emperor"
+          },
+          {
+            "zh": "康熙帝",
+            "en": "Kangxi Emperor"
+          },
+          {
+            "zh": "漢武帝",
+            "en": "Emperor Wu of Han"
+          },
+          {
+            "zh": "宋高宗",
+            "en": "Emperor Gaozong of Song"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位清朝皇帝酷愛下江南微服私訪，隨從為了防止暴露皇帝身分，便彎曲手指模仿「跪拜叩頭」以示謝恩。",
+        "hint_en": "This Qing emperor loved traveling south in disguise; his entourage bent their fingers to mimic kneeling and kowtowing without exposing his identity."
+      },
+      "culture_card": {
+        "zh": "廣州廣式早茶的「叩手禮」（叩茶禮）是獨特的茶桌禮儀：長輩為晚輩倒茶用食指點桌，平輩間用雙指，晚輩答謝長輩則雙指彎曲叩擊，意為「三跪九叩」。",
+        "en": "The Cantonese 'finger-tapping' tea etiquette reflects social respect: bent index and middle fingers tapping the table symbolize kowtowing to express gratitude to the tea pourer."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南越王博物院",
+        "en": "Museum of the Nanyue King"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西漢南越王墓出土了大量珍貴文物，印證了廣州作為海上絲綢之路起點的歷史。其中出土的哪件玉器是中國考古史上首次發現？",
+        "q_en": "The Western Han Nanyue King Tomb revealed many relics proving Guangzhou's Maritime Silk Road origins. Which jade artifact was discovered for the first time in China?",
+        "options": [
+          {
+            "zh": "絲縷玉衣",
+            "en": "Jade burial suit sewn with silk thread"
+          },
+          {
+            "zh": "金絲玉璽",
+            "en": "Gold-threaded jade imperial seal"
+          },
+          {
+            "zh": "翡翠龍鳳佩",
+            "en": "Jade dragon-and-phoenix pendant"
+          },
+          {
+            "zh": "羊脂玉夜光杯",
+            "en": "Mutton-fat jade luminous cup"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "漢代貴族死後流行穿著玉衣殮葬，常以金、銀或銅絲編綴，但南越文王趙眜使用的編綴材料極為特殊且珍貴。",
+        "hint_en": "Han nobles were buried in jade suits bound with gold, silver, or copper wire; however, King Zhao Mo's suit used a uniquely regional natural fiber thread."
+      },
+      "culture_card": {
+        "zh": "1983年發掘的南越文王趙眜墓出土了「絲縷玉衣」，由2291片玉片用絲線編綴而成，是中國迄今發現唯一年代明確、保存完好的絲縷玉衣，展現嶺南獨特的漢代玉器工藝。",
+        "en": "Uncovered in 1983, King Zhao Mo's burial suit consists of 2,291 jade plaques bound with silk thread—the only intact silk-sewn jade burial suit discovered in Chinese archaeology."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "六榕寺",
+        "en": "Temple of the Six Banyan Trees"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州千年古剎「六榕寺」歷史悠久，寺內有著名的花塔。請問「六榕」這座寺廟的名字，是由宋代哪位文豪親筆題寫的？",
+        "q_en": "The historic Temple of the Six Banyan Trees features the iconic Flower Pagoda. Which Song dynasty literary master personally wrote the title 'Six Banyan Trees'?",
+        "options": [
+          {
+            "zh": "蘇軾",
+            "en": "Su Shi (Su Dongpo)"
+          },
+          {
+            "zh": "歐陽修",
+            "en": "Ouyang Xiu"
+          },
+          {
+            "zh": "王安石",
+            "en": "Wang Anshi"
+          },
+          {
+            "zh": "辛棄疾",
+            "en": "Xin Qiji"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位文豪被貶嶺南時途經廣州，見寺內有六株榕樹挺拔茂盛，受邀題寫了「六榕」二字。",
+        "hint_en": "Exiled to Lingnan, this famous poet passed through Guangzhou, saw six lush banyan trees in the courtyard, and inscribed the two characters by request."
+      },
+      "culture_card": {
+        "zh": "六榕寺始建於南朝梁代，宋元符三年（1100年）大蘇東坡獲赦北歸途經廣州，見寺內榕樹綠蔭如蓋，應邀揮毫題寫「六榕」二字，寺名遂沿用至今。",
+        "en": "Founded in the Liang dynasty, the temple was renamed after celebrated poet Su Dongpo visited in 1100 AD and inscribed 'Six Banyan Trees' admiring its giant leafy banyans."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "十三行博物館",
+        "en": "Thirteen Factories Museum"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "清朝乾隆年間實行「一口通商」政策，使廣州成為當時中國唯一的對外通商口岸。當時專門壟斷對外貿易的官辦商行組織稱作什麼？",
+        "q_en": "During the Qing dynasty, the 'Single-Port Commerce' policy made Guangzhou China's sole foreign trade port. What was the merchant guild monopolizing trade called?",
+        "options": [
+          {
+            "zh": "粵商行（洋行公所/公行）",
+            "en": "Cohong (Guild of foreign merchants)"
+          },
+          {
+            "zh": "晉商會館",
+            "en": "Shanxi Merchant Guild"
+          },
+          {
+            "zh": "徽州鹽商幫",
+            "en": "Huizhou Salt Merchant Guild"
+          },
+          {
+            "zh": "閩南郊商聯盟",
+            "en": "Southern Fujian Jiao Merchant Alliance"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個商人團體又被統稱為「十三行」，由清政府指定專營清代外貿業務並代徵關稅。",
+        "hint_en": "Commonly referred to as the Cohong (or Thirteen Factories), this Qing-sanctioned guild held exclusive rights over foreign maritime trade and customs collection."
+      },
+      "culture_card": {
+        "zh": "1757年至1842年間，清廷實行「一口通商」，廣州十三行（廣州公行）壟斷了全國的海上對外貿易，將中國茶葉、絲綢與瓷器銷往全球，成為當時世界級的金融財富聚落。",
+        "en": "From 1757 to 1842, under the 'Single-Port' policy, Guangzhou's Cohong monopolized China's sea trade, shipping tea, silk, and porcelain worldwide and creating immense wealth."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廣州八和會館",
+        "en": "Cantonese Opera Bahe Association"
+      },
+      "area": {
+        "zh": "荔灣區",
+        "en": "Liwan District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "嶺南傳統戲曲「粵劇」被列入世界非物質文化遺產。清代粵劇伶人常乘坐特製的紅色船隻沿珠江水系巡迴演出，這種船被稱作什麼？",
+        "q_en": "Cantonese Opera is UNESCO-listed intangible heritage. In the Qing dynasty, performers traveled along the Pearl River on distinctive red boats. What were they called?",
+        "options": [
+          {
+            "zh": "紅船",
+            "en": "Red Boats (Hong Chuan)"
+          },
+          {
+            "zh": "花艇",
+            "en": "Flower Boats"
+          },
+          {
+            "zh": "畫舫",
+            "en": "Painted Barges"
+          },
+          {
+            "zh": "龍舟",
+            "en": "Dragon Boats"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這類船隻船身塗成鮮艷的紅色，既是藝人們巡演水鄉的交通工具，也是他們的移動生活宿舍，粵劇從業者也因而被稱為「子弟」。",
+        "hint_en": "Painted bright red, these vessels served as both transport across water-bound villages and mobile living quarters for opera troupes."
+      },
+      "culture_card": {
+        "zh": "清代粵劇劇團（鴻勝堂等）乘「紅船」穿梭於珠三角水鄉之間巡演，紅船成為粵劇行業的象徵。因此粵劇藝人常自稱為「紅船子弟」，八和會館則是其行業自治組織。",
+        "en": "Qing-era Cantonese Opera troupes traveled the Pearl River Delta in 'Red Boats' to perform. Performers proudly called themselves 'Children of the Red Boat,' backed by the Bahe Association."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "gua_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西湖路花市",
+        "en": "Xihu Road Flower Market"
+      },
+      "area": {
+        "zh": "越秀區",
+        "en": "Yuexiu District"
+      },
+      "scene_img": "assets/guangzhou/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廣州有句俗諺「年廿八，洗邋遢；年三十，行花街」。廣州人在農曆新年前夕逛花市時，習慣買金桔樹回家，主要寄託了什麼吉祥寓意？",
+        "q_en": "Guangzhou locals visit flower markets before Lunar New Year. Why do families traditionally buy kumquat trees during this festive time?",
+        "options": [
+          {
+            "zh": "大吉大利與招財進寶",
+            "en": "Great luck, prosperity, and wealth"
+          },
+          {
+            "zh": "獨占鰲頭與金榜題名",
+            "en": "Academic success and top honors"
+          },
+          {
+            "zh": "多子多福與子孫滿堂",
+            "en": "Fertility and many offspring"
+          },
+          {
+            "zh": "祛病延年與長壽百歲",
+            "en": "Health, longevity, and warding off disease"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在粵語音韻中，「桔」字與象徵吉祥的字同音，且滿樹金黃色的果實象徵黃金累積。",
+        "hint_en": "In Cantonese, the word for 'kumquat' (gat) sounds like 'luck' (gik), while bright yellow fruit represents gold and abundance."
+      },
+      "culture_card": {
+        "zh": "廣州「行花街」（迎春花市）是嶺南獨特的民俗活動。市民在新春前購買金桔（大吉大利）、桃花（宏圖大展/桃花運）與水仙，象徵花開富貴與新一年好運連連。",
+        "en": "Guangzhou's New Year Flower Market ('Walk the Flower Street') is a vibrant local tradition. Buying kumquats and peach blossoms symbolizes good fortune, romance, and prosperity for the coming year."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

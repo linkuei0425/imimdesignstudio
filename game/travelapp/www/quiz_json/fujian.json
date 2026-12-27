@@ -9,9 +9,24 @@
     "en": "China"
   },
   "theme_color": "#0f766e",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "fuj_hc031",
+    "fuj_hc013",
+    "fuj_hc006",
+    "fuj_hc041",
+    "fuj_hc011",
+    "fuj_hc001",
+    "fuj_hc030",
+    "fuj_hc045",
+    "fuj_hc005",
+    "fuj_hc026",
+    "fuj_hc022",
+    "fuj_hc037",
+    "fuj_hc034",
+    "fuj_hc003",
+    "fuj_hc024",
     "fuj_455",
     "fuj_137",
     "fuj_334",
@@ -96,22 +111,7 @@
     "fuj_303",
     "fuj_480",
     "fuj_140",
-    "fuj_028",
-    "fuj_038",
-    "fuj_203",
-    "fuj_072",
-    "fuj_157",
-    "fuj_121",
-    "fuj_470",
-    "fuj_406",
-    "fuj_441",
-    "fuj_438",
-    "fuj_263",
-    "fuj_071",
-    "fuj_095",
-    "fuj_306",
-    "fuj_188",
-    "fuj_139"
+    "fuj_028"
   ],
   "spots": [
     {
@@ -30857,6 +30857,3056 @@
         "tip_zh": "份量與飽足感較足｜建議先抓好食量再加點配菜或主食（可點：荔枝肉）",
         "tip_en": "Good anchor for lunch or dinner · Easy to combine with nearby sights (Focus: fresh seafood)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "fuj_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福建土樓",
+        "en": "Fujian Tulou"
+      },
+      "area": {
+        "zh": "龍岩",
+        "en": "Longyan"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "被列為世界文化遺產的福建土樓，主要由客家與閩南民系建造。這種大型夯土建築最初具備的核心功能是什麼？",
+        "q_en": "Listed as a UNESCO World Heritage site, Fujian Tulou were built by Hakka and Minnan communities. What was their primary original function?",
+        "options": [
+          {
+            "zh": "集體防禦與家族聚居",
+            "en": "Collective defense and communal living"
+          },
+          {
+            "zh": "宗教祭祀與陵墓放置",
+            "en": "Religious worship and burial tombs"
+          },
+          {
+            "zh": "皇家避暑與行宮接待",
+            "en": "Royal summer retreat and reception"
+          },
+          {
+            "zh": "海上貿易貨物儲藏",
+            "en": "Maritime trade cargo storage"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "高聳的夯土外牆少窗戶、單一出口，是為了抵抗盜匪與防禦敵襲。",
+        "hint_en": "High rammed-earth walls with few ground windows and a single fortified gate protected residents from bandits."
+      },
+      "culture_card": {
+        "zh": "福建土樓興起於宋元，鼎盛於明清。高聳圓形或方形的夯土牆具備堅固防衛與防震功能，體現了同姓家族聚族而居的傳統文化。",
+        "en": "Fujian Tulou flourished in the Ming and Qing dynasties. These massive circular or square rammed-earth structures provided defense and earthquake resistance, reflecting clan unity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泉州開元寺",
+        "en": "Kaiyuan Temple, Quanzhou"
+      },
+      "area": {
+        "zh": "泉州",
+        "en": "Quanzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "宋元時期的泉州是「東方第一大港」，開元寺內甚至保留了印度教風格石柱。請問該寺著名的雙塔建築名稱為何？",
+        "q_en": "Quanzhou was a major eastern port during the Song and Yuan Dynasties. Which famous twin pagodas stand inside its Kaiyuan Temple?",
+        "options": [
+          {
+            "zh": "鎮國塔與仁壽塔",
+            "en": "Zhenguo and Renshou Pagodas"
+          },
+          {
+            "zh": "雷峰塔與六和塔",
+            "en": "Leifeng and Liuhe Pagodas"
+          },
+          {
+            "zh": "大雁塔與小雁塔",
+            "en": "Giant and Small Wild Goose Pagodas"
+          },
+          {
+            "zh": "崇聖寺三塔",
+            "en": "Three Pagodas of Chongsheng"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這兩座石塔俗稱東西塔，是中國現存最高的仿木結構石塔。",
+        "hint_en": "Commonly known as the East and West Pagodas, they are China's tallest surviving stone pagodas imitating timber structures."
+      },
+      "culture_card": {
+        "zh": "泉州開元寺建於唐代，寺內的東西雙塔（鎮國塔與仁壽塔）歷經強烈地震仍完好無損，寺內浮雕更融合了佛教與印度教藝術，見證刺桐港的多彩多元文化。",
+        "en": "Founded in the Tang Dynasty, Kaiyuan Temple's twin pagodas survived centuries of earthquakes. The temple stone carvings blend Buddhist and Hindu motifs, reflecting ancient Zaiton's cosmopolitan heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "湄洲島媽祖祖廟",
+        "en": "Meizhou Mazu Ancestral Temple"
+      },
+      "area": {
+        "zh": "莆田",
+        "en": "Putian"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "發源於莆田湄洲島的媽祖信仰已列入世界非物質文化遺產。傳說中媽祖本名林默娘，生前主要因何事被漁民尊崇？",
+        "q_en": "Originating from Meizhou Island, the Mazu belief is UNESCO-listed. What was the historical Mazu (Lin Moniang) revered for during her lifetime?",
+        "options": [
+          {
+            "zh": "預測海象與救助海難",
+            "en": "Predicting weather and rescuing shipwrecks"
+          },
+          {
+            "zh": "開創茶葉海上貿易",
+            "en": "Pioneering maritime tea trade"
+          },
+          {
+            "zh": "編纂東南沿海地圖",
+            "en": "Mapping the southeastern coast"
+          },
+          {
+            "zh": "率領水師擊退海盜",
+            "en": "Leading naval forces against pirates"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "她熟悉天文氣象，精通醫術，常在風浪中馳援海上遇險的船隻。",
+        "hint_en": "She was skilled in weather forecasting and medicine, often rescuing troubled seafaring vessels amidst ocean storms."
+      },
+      "culture_card": {
+        "zh": "北宋時期湄洲女林默娘因拯救海難羽化成仙，後被歷代帝王封為「天后」、「天上聖母」，成為全球華人海洋信仰與航海者的守護神。",
+        "en": "Lin Moniang from the Northern Song Dynasty became revered as the Goddess of the Sea (Heavenly Empress), serving as a spiritual guardian for global Chinese seafarers."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "三坊七巷",
+        "en": "Three Lanes and Seven Alleys"
+      },
+      "area": {
+        "zh": "福州",
+        "en": "Fuzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福州「三坊七巷」保留了明清時期棋盤式街巷格局，被譽為明清建築博物館。下列哪一位近代歷史名人曾居住於此？",
+        "q_en": "Known as a museum of Ming and Qing architecture, Fuzhou's Three Lanes and Seven Alleys housed which prominent historic figure?",
+        "options": [
+          {
+            "zh": "林則徐",
+            "en": "Lin Zexu"
+          },
+          {
+            "zh": "鄭和",
+            "en": "Zheng He"
+          },
+          {
+            "zh": "徐霞客",
+            "en": "Xu Xiake"
+          },
+          {
+            "zh": "朱熹",
+            "en": "Zhu Xi"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是虎門銷煙的清代名臣，主張瞭解西方，被稱為「睜眼看世界的第一人」。",
+        "hint_en": "He was the Qing dynasty official who supervised the destruction of opium at Humen and advocated learning about the West."
+      },
+      "culture_card": {
+        "zh": "福州三坊七巷素有「一片三坊七巷，半部中國近代史」之美譽，曾走出林則徐、嚴復、冰心、林覺民等影響中國近代發展的重要人物。",
+        "en": "Three Lanes and Seven Alleys is hailed as 'half of China's modern history,' having produced influential figures such as Lin Zexu, Yan Fu, Bing Xin, and Lin Juemin."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福州聚春園",
+        "en": "Juchunyuan Restaurant, Fuzhou"
+      },
+      "area": {
+        "zh": "福州",
+        "en": "Fuzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "閩菜名餚「佛跳牆」原名「福壽全」，據傳因其香味濃郁惹得僧人踰牆而來。這道名菜最初是用什麼容器煨製而成？",
+        "q_en": "The famous Fujian dish 'Buddha Jumps Over the Wall' was originally named 'Fushouquan.' In what type of vessel was it traditionally simmered?",
+        "options": [
+          {
+            "zh": "紹興酒壇",
+            "en": "Shaoxing wine jar"
+          },
+          {
+            "zh": "竹筒",
+            "en": "Bamboo tube"
+          },
+          {
+            "zh": "紫砂茶壺",
+            "en": "Yixing clay teapot"
+          },
+          {
+            "zh": "青銅鼎",
+            "en": "Bronze tripod"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "廚師將海參、鮑魚、干貝等多種珍貴食材放入盛過老酒的容器中密封慢煨。",
+        "hint_en": "Chefs sealed premium ingredients like sea cucumber and abalone inside a vessel that previously held aged rice wine."
+      },
+      "culture_card": {
+        "zh": "佛跳牆創製於清代福州聚春園菜館，使用紹興酒壇慢火煨煮幾十種珍饌，香氣四溢。「壇啟菜香飄十里，佛聞棄禪跳牆來」即為其名由來。",
+        "en": "Created during the Qing Dynasty at Juchunyuan in Fuzhou, this dish simmers dozens of delicacies in a wine jar. Its rich aroma famously enticed monks to leap over walls."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鼓浪嶼",
+        "en": "Gulangyu Island"
+      },
+      "area": {
+        "zh": "廈門",
+        "en": "Xiamen"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廈門鼓浪嶼以萬國建築與音樂文化聞名。島上為了維持幽靜環境與保護古蹟，實施了下列哪項特殊的交通禁令？",
+        "q_en": "Gulangyu in Xiamen is known for its architecture and music heritage. Which unique transit rule is enforced to preserve its tranquility?",
+        "options": [
+          {
+            "zh": "全面禁止機動車輛通行",
+            "en": "Complete ban on motor vehicles"
+          },
+          {
+            "zh": "禁止任何外來船舶靠岸",
+            "en": "Total ban on incoming vessels"
+          },
+          {
+            "zh": "島上僅允許地下鐵通行",
+            "en": "Only subways allowed on island"
+          },
+          {
+            "zh": "全面限制徒步遊客數量",
+            "en": "Strict quota on walking tourists"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "島上沒有汽車與機車，僅有少數消防車與觀光電瓶車，主要靠步行。",
+        "hint_en": "No cars or motorcycles are permitted on the island; transport relies on walking and limited electric buggies."
+      },
+      "culture_card": {
+        "zh": "鼓浪嶼於2017年列入世界文化遺產，19世紀中葉後成為國際公共地界，留存大量西式領事館與別墅。島上禁絕機動車，且鋼琴擁有率極高，享譽「琴島」。",
+        "en": "Gulangyu became a UNESCO World Heritage site in 2017. As a former international settlement, it banned motor vehicles and developed a rich piano musical culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "武夷山",
+        "en": "Wuyi Mountains"
+      },
+      "area": {
+        "zh": "南平",
+        "en": "Nanping"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "武夷山不僅以「大紅袍」岩茶著稱，其懸崖峭壁上更留有三千多年前古閩族人的什麼神秘葬俗遺跡？",
+        "q_en": "Mount Wuyi is famous for Dahongpao tea, but its cliffs also feature what mystery burial remains left by ancient Min ancestors?",
+        "options": [
+          {
+            "zh": "船棺（崖墓）",
+            "en": "Boat-shaped hanging coffins"
+          },
+          {
+            "zh": "石頭塔墓",
+            "en": "Stone pagoda tombs"
+          },
+          {
+            "zh": "水底石穴",
+            "en": "Underwater stone caves"
+          },
+          {
+            "zh": "金字塔石陵",
+            "en": "Pyramid stone mausoleums"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "將獨木舟形狀的木棺高懸於絕壁岩洞中，防潮且寓意靈魂昇天。",
+        "hint_en": "Canoe-shaped wooden coffins were placed high inside cliff niches for protection and spiritual ascension."
+      },
+      "culture_card": {
+        "zh": "武夷山是世界自然與文化雙遺產。古閩人將獨木雕成的「船棺」置於幾百米高的懸崖峭壁罅隙中，其放置方式至今仍是考古未解之謎。",
+        "en": "Wuyi Mountains is a UNESCO dual heritage site. Ancient Min people placed canoe-shaped wooden coffins into high cliff crevices, a engineering mystery to this day."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蟳埔村",
+        "en": "Xunpu Village"
+      },
+      "area": {
+        "zh": "泉州",
+        "en": "Quanzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泉州蟳埔村的漁村婦女有一種流傳千年的頭飾習俗「簪花圍」，把鮮花串成花環戴在頭上。這項傳統習慣據傳與哪個歷史文化有關？",
+        "q_en": "Xunpu village women in Quanzhou traditionally wear 'Zhanhuawei', head floral wreaths. What cultural heritage is this practice closely tied to?",
+        "options": [
+          {
+            "zh": "海上絲綢之路中亞阿拉伯花卉傳入",
+            "en": "Exotic flowers brought via Maritime Silk Road"
+          },
+          {
+            "zh": "鄭成功收復台灣成功之慶祝習俗",
+            "en": "Celebration of Koxinga's naval victory"
+          },
+          {
+            "zh": "文成公主入藏時隨行宮女傳承習俗",
+            "en": "Customs brought by Princess Wencheng"
+          },
+          {
+            "zh": "太平天國時期秘密組織之暗號標誌",
+            "en": "Secret code signals during Taiping Rebellion"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "古代阿拉伯商人沿海上絲路帶來素馨花與茉莉花，後在當地形成戴花習慣。",
+        "hint_en": "Arab traders via the Maritime Silk Road brought exotic seeds like jasmine, shaping local floral hair accessories."
+      },
+      "culture_card": {
+        "zh": "泉州蟳埔女將頭髮盤成圓髻，插上幾圈鮮花串成的「簪花圍」，並搭配蚵殼厝建築，展現了海上絲綢之路文化融合與海洋女性堅韌的生活美學。",
+        "en": "Xunpu women coil their hair with floral wreaths ('Zhanhuawei') and live near oyster-shell houses, showcasing cultural blending along the Maritime Silk Road."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "平潭石頭厝",
+        "en": "Pingtan Stone Houses"
+      },
+      "area": {
+        "zh": "福州",
+        "en": "Fuzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "平潭島傳統民居「石頭厝」建築樣式獨特，屋頂瓦片上常壓著重重的石頭。這種獨特的建築設計主要為了應對當地哪種自然環境挑戰？",
+        "q_en": "Traditional 'Stone Houses' in Pingtan have heavy rocks placed on roof tiles. What environmental challenge was this design built to resist?",
+        "options": [
+          {
+            "zh": "強烈海風與颱風侵襲",
+            "en": "Strong ocean winds and typhoons"
+          },
+          {
+            "zh": "頻繁發生的強烈地震",
+            "en": "Frequent strong earthquakes"
+          },
+          {
+            "zh": "夏季嚴重的豪雨積水",
+            "en": "Severe summer rain flooding"
+          },
+          {
+            "zh": "冬季重雪壓塌屋頂",
+            "en": "Heavy winter snow collapse"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "海島風大，壓上石頭能防止瓦片被大風吹飛。",
+        "hint_en": "Being an island subject to high wind speeds, heavy stones prevent roof tiles from being blown away."
+      },
+      "culture_card": {
+        "zh": "平潭島素有「千礁島縣」之稱，風大浪大。當地居民就地取材，用花崗岩砌牆並以石頭壓瓦，形成碉堡般堅固且色彩斑斕的「石頭厝」聚落。",
+        "en": "Pingtan experiences intense coastal winds. Residents built fortress-like stone houses using local granite walls and stone-weighted tile roofs to withstand fierce sea storms."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泉州府文廟",
+        "en": "Quanzhou Confucius Temple"
+      },
+      "area": {
+        "zh": "泉州",
+        "en": "Quanzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在傳統閩南民俗與生活習慣中，送禮時有一些諧音禁忌。例如送禮切忌送「傘」與「鐘」，這是因為它們在閩南語中諧音分別代表什麼？",
+        "q_en": "In Minnan folk culture, giving certain gifts is taboo due to homophones. Why are 'umbrellas' and 'clocks' traditionally avoided as gifts?",
+        "options": [
+          {
+            "zh": "「散」（分散分離）與「終」（送終）",
+            "en": "'Separate' and 'End/Funeral'"
+          },
+          {
+            "zh": "「寒」（貧窮困苦）與「重」（負擔沉重）",
+            "en": "'Cold/Poverty' and 'Heavy burden'"
+          },
+          {
+            "zh": "「衰」（運勢低下）與「凶」（凶險災禍）",
+            "en": "'Bad luck' and 'Danger'"
+          },
+          {
+            "zh": "「苦」（痛苦折磨）與「沉」（船隻沉沒）",
+            "en": "'Bitterness' and 'Sinking'"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「傘」與拆散、離散同音；「送鐘」與送終同音。",
+        "hint_en": "The words sound like 'dispersal/separation' and 'attending a funeral/ending'."
+      },
+      "culture_card": {
+        "zh": "閩南文化極其重視諧音吉利與民俗禁忌。「傘」諧音「散」，代表感情破裂分離；送「鐘」諧音「送終」，被視為大凶。了解這些采風禁忌能更有深度地體驗在地文化。",
+        "en": "Minnan culture emphasizes linguistic homophones. Giving an umbrella implies separation, while giving a clock sounds like paying final respects at a funeral."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福建土樓",
+        "en": "Fujian Tulou"
+      },
+      "area": {
+        "zh": "龍岩市",
+        "en": "Longyan City"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福建土樓是客家與閩南人因應族群械鬥與禦敵而建的防禦性民居。其牆體厚實且具彈性，能抵禦地震與砲火，主要使用了下列哪種傳統混合材料夯築而成？",
+        "q_en": "Fujian Tulou are defensive communal dwellings built by Hakka and Minnan people. Which traditional mixture was used to ram the resilient walls that withstand earthquakes and gunfire?",
+        "options": [
+          {
+            "zh": "紅磚與大理石",
+            "en": "Red bricks and marble"
+          },
+          {
+            "zh": "生土、糯米與紅糖",
+            "en": "Raw earth, sticky rice, and brown sugar"
+          },
+          {
+            "zh": "花崗岩與水泥",
+            "en": "Granite and cement"
+          },
+          {
+            "zh": "石灰與青膏泥",
+            "en": "Lime and blue clay"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "建造過程加入了食用原料來增加牆體的黏性與韌度。",
+        "hint_en": "Edible ingredients were added to increase the stickiness and toughness of the walls."
+      },
+      "culture_card": {
+        "zh": "福建土樓的牆體採用生土、石灰、細沙，並摻入糯米漿與紅糖水攪拌夯築，經久耐用且能防震禦敵，展現了高超的民間建築智慧。",
+        "en": "Fujian Tulou walls were rammed using raw soil, lime, and sand mixed with sticky rice paste and brown sugar water. This provided exceptional durability and earthquake resistance."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泉州開元寺",
+        "en": "Quanzhou Kaiyuan Temple"
+      },
+      "area": {
+        "zh": "泉州市",
+        "en": "Quanzhou City"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泉州在宋元時期是世界第一大港，被譽為「東方第一大港」。開元寺內的建築細節中，竟然雕刻有印度教神話與毗濕奴雕像，這反映了當時泉州的何種歷史風貌？",
+        "q_en": "Quanzhou was a premier global port during the Song and Yuan dynasties. Kaiyuan Temple features Hindu carvings and Vishnu statues; what historical context does this reflect?",
+        "options": [
+          {
+            "zh": "玄奘西行取經的起點",
+            "en": "Departure point for Xuanzang's journey"
+          },
+          {
+            "zh": "多元宗教與海外貿易交融",
+            "en": "Blends of diverse religions and sea trade"
+          },
+          {
+            "zh": "鄭和下西洋的建造基地",
+            "en": "Construction base for Zheng He's fleet"
+          },
+          {
+            "zh": "西方傳教士的印刷中心",
+            "en": "Printing center for Western missionaries"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "宋元泉州有「光明之城」與「世界宗教博物館」的美譽。",
+        "hint_en": "Song-Yuan Quanzhou was known as the 'City of Light' and a 'Museum of World Religions'."
+      },
+      "culture_card": {
+        "zh": "宋元時期泉州海上貿易發達，大量外國商人與信仰在此會聚。開元寺大雄寶殿後廊的柱子移用了元代印度教寺廟的石柱，刻有毗濕奴神話故事。",
+        "en": "During the Song and Yuan dynasties, foreign merchants brought diverse faiths to Quanzhou. Kaiyuan Temple incorporates Yuan-dynasty Hindu stone pillars featuring stories of Vishnu."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "湄洲島媽祖祖廟",
+        "en": "Meizhou Island Mazu Temple"
+      },
+      "area": {
+        "zh": "莆田市",
+        "en": "Putian City"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "莆田湄洲島是全球媽祖信仰的發祥地。傳說宋代林默娘因救助海難善舉而被奉為海神。在閩南傳統習俗中，信徒祭拜媽祖時通常不會使用哪種供品以表敬意？",
+        "q_en": "Meizhou Island is the birthplace of the Mazu belief. In Minnan traditional customs, which item is typically avoided as an offering to Mazu out of respect?",
+        "options": [
+          {
+            "zh": "鮮花",
+            "en": "Fresh flowers"
+          },
+          {
+            "zh": "海鮮與魚類",
+            "en": "Seafood and fish"
+          },
+          {
+            "zh": "水果",
+            "en": "Fruits"
+          },
+          {
+            "zh": "糕餅",
+            "en": "Pastries"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "媽祖是海洋保護神，慈悲護佑海中生靈。",
+        "hint_en": "Mazu is the guardian goddess of the sea who protects marine life."
+      },
+      "culture_card": {
+        "zh": "媽祖被尊為海神與航海保護神，傳說她慈悲保護海洋生物與漁民，因此傳統信徒在祭拜媽祖時極為忌諱以海鮮或魚類作為供品。",
+        "en": "As the patron deity of the sea, Mazu is believed to protect marine creatures. Traditional devotees strictly refrain from offering seafood or fish to show respect."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "聚春園（佛跳牆發源地）",
+        "en": "Juchunyuan (Birthplace of Buddha Jumps Over the Wall)"
+      },
+      "area": {
+        "zh": "福州市",
+        "en": "Fuzhou City"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福州名菜「佛跳牆」原名「福壽全」，由聚春園菜館名廚改良。這道菜名後來因一位文人寫下哪句詩句而廣為流傳，成為如今家喻戶曉的名菜？",
+        "q_en": "Fuzhou's dish 'Buddha Jumps Over the Wall' was originally called 'Fushouquan'. Which poetic line gave rise to its current popular name?",
+        "options": [
+          {
+            "zh": "壇啟葷香飄四鄰，佛跳牆來",
+            "en": "Uncapping the jar releases meat aroma, even Buddha jumps the wall"
+          },
+          {
+            "zh": "天下名廚聚福州，佛心亦動",
+            "en": "Famous chefs gather in Fuzhou, moving even Buddha's heart"
+          },
+          {
+            "zh": "飛流直下三千尺，佛也偷嘗",
+            "en": "Cascading down three thousand feet, even Buddha steals a taste"
+          },
+          {
+            "zh": "採菊東籬見南山，香聞佛來",
+            "en": "Gathering chrysanthemums by the fence, Buddha smells the scent"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "詩句形容紹興酒壇一打開，香氣濃郁連和尚都忍不住跳牆偷吃。",
+        "hint_en": "The poem describes an aroma so enticing that even a meditating monk would jump over a wall to taste it."
+      },
+      "culture_card": {
+        "zh": "文人詩云：「壇啟葷香飄四鄰，佛跳牆來。」形容這道集海參、鮑魚、干貝等多種珍貴食材煨製的佳餚美味難抵，遂以此句命名為「佛跳牆」。",
+        "en": "A scholar wrote: 'Uncapping the jar releases aroma nearby; Buddha himself would jump the wall.' This poem permanently gave the famous braised seafood delicacy its iconic name."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "武夷山大紅袍景區",
+        "en": "Wuyi Mountains Dahongpao Scenic Area"
+      },
+      "area": {
+        "zh": "南平市",
+        "en": "Nanping City"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "南平武夷山產的「大紅袍」茶譽為岩茶之王。關於其名稱由來，民間傳說是因為哪位官員或狀元康復後，為感謝茶樹救命之恩而將何物披在茶樹上？",
+        "q_en": "Dahongpao from Mount Wuyi is praised as the king of rock tea. According to legend, how did it get its name involving a cured imperial scholar?",
+        "options": [
+          {
+            "zh": "皇帝頒賜的紅綢布",
+            "en": "Red silk granted by the emperor"
+          },
+          {
+            "zh": "狀元及第的紅官袍",
+            "en": "Red imperial scholar's gown"
+          },
+          {
+            "zh": "大紅色的袈裟",
+            "en": "Bright red Buddhist robe"
+          },
+          {
+            "zh": "將軍的紅色戰甲",
+            "en": "General's red battle armor"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "古代考中進士第一名的官員身穿的禮服顏色。",
+        "hint_en": "The color of the ceremonial gown worn by the top scholar in ancient imperial exams."
+      },
+      "culture_card": {
+        "zh": "傳說明代一位赴京趕考的舉人途經武夷山腹痛難忍，寺僧取茶泡飲後迅速康復。舉人高中狀元後重返舊地，脫下身上的紅官袍披在茶樹上以表謝恩。",
+        "en": "Legend has it that a scholar falling ill on his way to imperial exams was cured by tea brewed from these bushes. After winning top honors, he wrapped his red scholar's gown around the trees in gratitude."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "三坊七巷",
+        "en": "Three Lanes and Seven Alleys"
+      },
+      "area": {
+        "zh": "福州市",
+        "en": "Fuzhou City"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福州的「三坊七巷」被譽為「中國城市里坊制度的活化石」，歷史上人才輩出。下列哪一位近代歷史名人並非出自三坊七巷或在其區域內長期居住？",
+        "q_en": "Fuzhou's Three Lanes and Seven Alleys is a 'living fossil of Chinese block systems'. Which of the following historical figures did NOT live here?",
+        "options": [
+          {
+            "zh": "林則徐",
+            "en": "Lin Zexu"
+          },
+          {
+            "zh": "嚴復",
+            "en": "Yan Fu"
+          },
+          {
+            "zh": "冰心",
+            "en": "Bing Xin"
+          },
+          {
+            "zh": "鄭成功",
+            "en": "Zheng Chenggong (Koxinga)"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "這位歷史人物主要活動於閩南沿海、金門與臺灣，以抗清立功著稱。",
+        "hint_en": "This figure was mainly active along coastal southern Fujian, Kinmen, and Taiwan."
+      },
+      "culture_card": {
+        "zh": "三坊七巷人才輩出，林則徐、嚴復、冰心、林覺民等近現代名人都曾居住於此。而鄭成功的歷史遺跡主要分布在泉州南安、廈門及臺灣一帶。",
+        "en": "Three Lanes and Seven Alleys housed famous figures like Lin Zexu, Yan Fu, and Bing Xin. Zheng Chenggong was primarily based in southern Fujian (Quanzhou, Xiamen) and Taiwan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鼓浪嶼",
+        "en": "Gulangyu Island"
+      },
+      "area": {
+        "zh": "廈門市",
+        "en": "Xiamen City"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廈門「鼓浪嶼」獲列聯合國教科文組織世界文化遺產。這座島嶼最初被稱為「圓沙洲」，明代因何種自然現象改名為「鼓浪嶼」？",
+        "q_en": "Gulangyu Island in Xiamen is a UNESCO World Heritage Site. Originally named 'Yuanshazhou', why was it renamed 'Gulangyu' in the Ming Dynasty?",
+        "options": [
+          {
+            "zh": "島上海浪擊打礁石發出鼓聲",
+            "en": "Waves crashing on hollow reefs sound like drums"
+          },
+          {
+            "zh": "當地漁民建有巨大擊鼓祭壇",
+            "en": "Local fishermen built a giant drum altar"
+          },
+          {
+            "zh": "島嶼形狀極似古代戰鼓",
+            "en": "Island shape resembles an ancient war drum"
+          },
+          {
+            "zh": "鄭和水師在此擊鼓練兵",
+            "en": "Zheng He's navy beat drums here during drills"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "島西南有一塊中空的巨石，潮水湧入時發出響亮聲響。",
+        "hint_en": "Tides rushing into a hollow reef on the southwest coast produce booming sounds."
+      },
+      "culture_card": {
+        "zh": "鼓浪嶼西南海灘有一塊洞穴受潮水撞擊會發出擂鼓般巨響的石礁，稱為「鼓浪石」，明代遂據此將該島更名為「鼓浪嶼」。",
+        "en": "The island was renamed during the Ming Dynasty after the 'Gulang Rock', a hollow reef on its southwest shore that emits drum-like sounds when struck by ocean waves."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沙縣小吃文化城",
+        "en": "Shaxian Snack Cultural City"
+      },
+      "area": {
+        "zh": "三明市",
+        "en": "Sanming City"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "閩西名吃「沙縣小吃」風靡全國，其經典組合「扁肉配拌麵」深受歡迎。其中「扁肉」的肉餡製作工藝極具特色，主要採用何種方式處理豬肉？",
+        "q_en": "Shaxian snacks are famous nationwide, especially the 'Bianrou and peanut noodles' combo. How is the pork filling for 'Bianrou' traditional processed?",
+        "options": [
+          {
+            "zh": "使用木槌絞打成肉泥",
+            "en": "Pounding into paste using wooden mallets"
+          },
+          {
+            "zh": "採用細刀慢剁而成",
+            "en": "Finely mincing with sharp knives"
+          },
+          {
+            "zh": "經高溫蒸熟後研磨",
+            "en": "Steaming at high heat then grinding"
+          },
+          {
+            "zh": "使用石臼研磨碎肉",
+            "en": "Crushing in stone mortars"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "師傅需用重達數斤的木棒連續擊打豬後腿肉。",
+        "hint_en": "Chefs use heavy wooden batons to rhythmically strike fresh pork leg meat."
+      },
+      "culture_card": {
+        "zh": "沙縣扁肉（渾沌）的精髓在於「棒打肉餡」。精選豬後腿瘦肉，用木棒槌打萬次使肉質纖維斷裂形成肉醬，口感特別脆嫩彈牙。",
+        "en": "The secret to Shaxian Bianrou is pounding fresh pork rear leg meat thousands of times with wooden mallets until it forms a smooth, springy paste."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福州脫胎漆器藝術館",
+        "en": "Fuzhou Bodiless Lacquerware Art Museum"
+      },
+      "area": {
+        "zh": "福州市",
+        "en": "Fuzhou City"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福州「脫胎漆器」與北京景泰藍、江西景德鎮瓷器並稱為中國傳統工藝「三寶」。其「脫胎」工藝的核心步驟是什麼？",
+        "q_en": "Fuzhou Bodiless Lacquerware is one of China's 'Three Treasures' of craft. What is the core step of the 'bodiless' technique?",
+        "options": [
+          {
+            "zh": "燒製後剝離外部陶殼",
+            "en": "Peeling off outer ceramic shells after firing"
+          },
+          {
+            "zh": "泥膏胚胎塑形後溶脫內部胎體",
+            "en": "Removing the inner mold after lacquering over it"
+          },
+          {
+            "zh": "將金屬內膽於酸液中溶解",
+            "en": "Dissolving metal liners in acid solution"
+          },
+          {
+            "zh": "使用木雕打磨後將木頭燒毀",
+            "en": "Burning away wood core after sanding"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "先用泥石膏塑型，裱上夏布漆固後，再將內部的泥膏胎清洗去除。",
+        "hint_en": "A clay/plaster mold is wrapped in lacquered cloth, then the inner mold is washed out."
+      },
+      "culture_card": {
+        "zh": "清代沈紹安創製脫胎漆器：先用泥或石膏做成胚胎，在其上敷以夏布與漆液，乾固後將內胎洗刷掏空（脫胎），製作出的漆器輕巧堅固、光亮如鏡。",
+        "en": "Invented by Shen Shaoxian in the Qing Dynasty, bodiless lacquerware layers silk/linen and lacquer over a clay mold. Once cured, the interior mold is washed away, creating a lightweight vessel."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "德化陶瓷博物館",
+        "en": "Dehua Ceramic Museum"
+      },
+      "area": {
+        "zh": "泉州市",
+        "en": "Quanzhou City"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泉州德化縣的白瓷工藝歷史悠久，釉色純淨如玉。明清時期大批外銷歐洲，深受法國貴族喜愛，並被法國人賦予了下列哪一個專屬美稱？",
+        "q_en": "Dehua white porcelain has a pure, jade-like luster. Widely exported to Europe during Ming and Qing dynasties, what French title was bestowed upon it?",
+        "options": [
+          {
+            "zh": "Blanc de Chine (中國白)",
+            "en": "Blanc de Chine"
+          },
+          {
+            "zh": "Jade de l'Est (東方翡翠)",
+            "en": "Jade de l'Est"
+          },
+          {
+            "zh": "Porcelaine Royale (皇家瓷)",
+            "en": "Porcelaine Royale"
+          },
+          {
+            "zh": "Perle de Soie (絲路之珠)",
+            "en": "Perle de Soie"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "法文意思直接翻譯為「來自中國的白色」。",
+        "hint_en": "The French term literally translates to 'White from China'."
+      },
+      "culture_card": {
+        "zh": "德化白瓷質地緻密、釉色溫潤如凝脂。明代德化瓷雕（如觀音像）經海上絲綢之路傳入歐洲，法國人將其驚嘆地讚譽為「Blanc de Chine」（中國白）。",
+        "en": "Dehua porcelain features a creamy white glaze. Exported to Europe via the Maritime Silk Road, French collectors dubbed it 'Blanc de Chine' for its translucent white perfection."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福建土樓",
+        "en": "Fujian Tulou"
+      },
+      "area": {
+        "zh": "龍岩市 / 漳州市",
+        "en": "Longyan / Zhangzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福建土樓是世界上獨一無二的大型夯土民居建築，不僅具有極強的防禦功能，其圓形與方形的空間規劃更體現了哪種傳統中國哲學思想？",
+        "q_en": "Fujian Tulou are unique large rammed-earth residential structures. Besides their defensive function, what traditional Chinese philosophy is reflected in their circular and square layouts?",
+        "options": [
+          {
+            "zh": "天圓地方",
+            "en": "Heaven is round, Earth is square"
+          },
+          {
+            "zh": "陰陽五行",
+            "en": "Yin-Yang and Five Elements"
+          },
+          {
+            "zh": "無為而治",
+            "en": "Inaction and naturalness"
+          },
+          {
+            "zh": "天人合一",
+            "en": "Harmony between Man and Nature"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種建築外圓內方或外方內圓，呼應古人對天地形貌的傳統認知。",
+        "hint_en": "The layout reflects ancient beliefs about the physical shapes of the cosmos and the earth."
+      },
+      "culture_card": {
+        "zh": "土樓主要由客家與閩南民系興建，外牆厚實且僅設一扇大門，能有效防禦匪患，同時體現「天圓地方」的宇宙觀與宗族聚居文化。",
+        "en": "Built mainly by Hakka and Minnan people, Tulou feature thick walls and a single main entrance for defense, embodying both cosmic harmony and clan communal living."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "湄洲島媽祖祖廟",
+        "en": "Meizhou Mazu Ancestral Temple"
+      },
+      "area": {
+        "zh": "莆田市",
+        "en": "Putian"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "被譽為「海上守護神」的媽祖信仰發源於福建莆田的湄洲島。請問在宋代歷史記載中，這項全球廣為流傳的信仰，其生前的本名為何？",
+        "q_en": "The worship of Mazu, the goddess of the sea, originated on Meizhou Island in Putian, Fujian. According to Song Dynasty historical records, what was her mortal name?",
+        "options": [
+          {
+            "zh": "陳靖姑",
+            "en": "Chen Jinggu"
+          },
+          {
+            "zh": "林默娘",
+            "en": "Lin Moniang"
+          },
+          {
+            "zh": "柳翠娘",
+            "en": "Liu Cuiniang"
+          },
+          {
+            "zh": "許飛瓊",
+            "en": "Xu Feiqiong"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "她出生時因不吵不鬧，父親為她取名含有「沉默」之意。",
+        "hint_en": "She was named for her quiet nature as a newborn, meaning 'silent maiden'."
+      },
+      "culture_card": {
+        "zh": "媽祖本名林默娘（960–987年），宋代莆田人。因精通醫術與氣象、常救助海難船隻，羽化後被奉為海神，媽祖信俗更於2009年被列入聯合國教科文組織非遺名錄。",
+        "en": "Born Lin Moniang during the Song Dynasty, she was revered for saving sailors. Mazu beliefs were inscribed on UNESCO's Intangible Cultural Heritage list in 2009."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泉州開元寺",
+        "en": "Quanzhou Kaiyuan Temple"
+      },
+      "area": {
+        "zh": "泉州市",
+        "en": "Quanzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泉州在宋元時期被譽為「東方第一大港」，當地的開元寺建築細節中，竟出現了哪種異國宗教的石柱與神獸雕刻，見證當時多元文化的融和？",
+        "q_en": "Quanzhou was hailed as the great eastern port during the Song-Yuan era. What foreign religion's stone pillars and mythical beast carvings can be found inside Kaiyuan Temple?",
+        "options": [
+          {
+            "zh": "伊斯蘭教",
+            "en": "Islam"
+          },
+          {
+            "zh": "景教",
+            "en": "Nestorianism"
+          },
+          {
+            "zh": "印度教",
+            "en": "Hinduism"
+          },
+          {
+            "zh": "拜火教",
+            "en": "Zoroastrianism"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "主殿後廊的石柱雕刻有毗濕奴的神話故事與神獸圖案。",
+        "hint_en": "The pillars at the back of the main hall feature tales of Vishnu and divine creatures."
+      },
+      "culture_card": {
+        "zh": "泉州開元寺大雄寶殿後廊保留了13世紀印度教寺廟的16角形石柱，刻有印度教神祇毗濕奴及神話故事，展現泉州作為海上絲路起點的包容性。",
+        "en": "Kaiyuan Temple contains 13th-century Hindu stone pillars featuring Vishnu legends, demonstrating Quanzhou's role as a cosmopolitan Maritime Silk Road hub."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "武夷山大紅袍",
+        "en": "Wuyi Mountain Dahongpao"
+      },
+      "area": {
+        "zh": "南平市",
+        "en": "Nanping"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "武夷山頂級烏龍茶「大紅袍」的名號享譽中外，關於其名稱由來，最著名的民間傳說與下列哪一種歷史情節有關？",
+        "q_en": "Wuyi Mountain's 'Dahongpao' (Big Red Robe) is a famous oolong tea. Which historical legend best explains the origin of its name?",
+        "options": [
+          {
+            "zh": "皇帝賜紅袍給採茶少女",
+            "en": "The emperor gifted a red robe to a tea-picking girl"
+          },
+          {
+            "zh": "紅衣僧侶最早種植該茶樹",
+            "en": "Red-robed monks first cultivated the tea tree"
+          },
+          {
+            "zh": "茶葉曬乾後呈鮮紅色澤",
+            "en": "The tea leaves turn bright red after drying"
+          },
+          {
+            "zh": "狀元高中後披紅袍感恩茶樹",
+            "en": "A top scholar placed his red robe on the tea tree in gratitude"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "相傳秀才進京趕考途中生病，飲用此茶後痊癒高中狀元。",
+        "hint_en": "A scholar healed by this tea passed the imperial exam and returned to drape his scholar robe over the bushes."
+      },
+      "culture_card": {
+        "zh": "傳說明代一位舉子赴京趕考時腹痛，僧人泡岩茶救治後他高中狀元，為報茶樹救命之恩，將皇帝所賜的大紅袍披在茶樹上，因而得名「大紅袍」。",
+        "en": "Legend says a Ming scholar cured of illness by this cliff tea won top honors in the imperial exam and draped his imperial red robe over the bushes in gratitude."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福州三坊七巷",
+        "en": "Fuzhou Sanfang Qixiang"
+      },
+      "area": {
+        "zh": "福州市",
+        "en": "Fuzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福州市中心的「三坊七巷」被譽為「明清建築博物館」，這裡完整保留了傳統都市佈局。請問這種獨特的街區構造是源自古中國哪種制度的遺跡？",
+        "q_en": "'Sanfang Qixiang' in Fuzhou is hailed as a museum of Ming-Qing architecture. Which ancient Chinese urban system does its intact street layout originate from?",
+        "options": [
+          {
+            "zh": "里坊制",
+            "en": "Lifang system (Walled wards)"
+          },
+          {
+            "zh": "井田制",
+            "en": "Jingtian system (Field system)"
+          },
+          {
+            "zh": "行省制",
+            "en": "Provincial system"
+          },
+          {
+            "zh": "保甲制",
+            "en": "Baojia system"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是起源於唐宋時期的城市棋盤式劃分與封閉管理制度。",
+        "hint_en": "It refers to Tang-Song urban grid planning where residential units were organized into gated blocks."
+      },
+      "culture_card": {
+        "zh": "三坊七巷形成於晉代，貴族與文人聚居，完整保存了唐宋時期的「里坊制」棋盤格局，近代更孕育出林則徐、嚴復、冰心等影響中國近代史的重磅人物。",
+        "en": "Originating in the Jin Dynasty, Sanfang Qixiang preserves the medieval Lifang (ward) grid layout and was home to influential modern historical figures like Lin Zexu and Yan Fu."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "閩南沿海飲食禁忌",
+        "en": "Minnan Coastal Culinary Taboo"
+      },
+      "area": {
+        "zh": "沿海地區",
+        "en": "Coastal Fujian"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在福建沿海漁民與水手的傳統飲食習俗中，餐桌上吃魚時嚴禁將魚身直接翻面，這項在地禁忌主要是為了避免聯想到何種不幸的狀況？",
+        "q_en": "Among coastal Fujian fishermen and sailors, it is strictly taboo to flip a fish over on a dinner plate. What misfortune is this rule meant to avoid?",
+        "options": [
+          {
+            "zh": "觸礁沉沒",
+            "en": "Striking a reef"
+          },
+          {
+            "zh": "漁船翻覆",
+            "en": "Boat capsizing"
+          },
+          {
+            "zh": "漁網破裂",
+            "en": "Nets tearing"
+          },
+          {
+            "zh": "遭遇暴風雨",
+            "en": "Encountering a storm"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "「翻魚」動作在討海文化中象徵著船隻在海中翻轉翻覆。",
+        "hint_en": "The action of 'turning over' a fish mirrors the movement of a vessel turning upside down at sea."
+      },
+      "culture_card": {
+        "zh": "對靠海吃海的福建漁民而言，「翻魚」動作極似「翻船」，因此被視為大禁忌。正確吃法是用筷子將魚骨剔除後繼續食用下層魚肉。",
+        "en": "For coastal fishermen, flipping a fish resembles a boat capsizing at sea. To eat the bottom half, diners remove the backbone rather than turning the fish over."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福州名菜佛跳牆",
+        "en": "Fuzhou Buddha Jumps Over the Wall"
+      },
+      "area": {
+        "zh": "福州市",
+        "en": "Fuzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福州名菜「佛跳牆」集結多種頂級山珍海味。據傳這道菜在清代創製初期，原本被稱作什麼名稱，後來才因詩句讚譽而改名為「佛跳牆」？",
+        "q_en": "The famous Fuzhou dish 'Buddha Jumps Over the Wall' combines rich delicacies. What was its original name in the Qing Dynasty before acquiring its poetic moniker?",
+        "options": [
+          {
+            "zh": "八寶壇",
+            "en": "Babaotan (Eight-Treasure Jar)"
+          },
+          {
+            "zh": "海味鼎",
+            "en": "Haiweiding (Seafood Cauldron)"
+          },
+          {
+            "zh": "福壽全",
+            "en": "Fushouquan (Full of Blessing and Longevity)"
+          },
+          {
+            "zh": "滿堂紅",
+            "en": "Mantanghong (Full House Red)"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "原名帶有吉祥祝頌之意，且在福州話中與「佛跳牆」發音相近。",
+        "hint_en": "The original name was a blessing for happiness and long life, sounding similar to 'Buddha Jumps Over the Wall' in the Fuzhou dialect."
+      },
+      "culture_card": {
+        "zh": "佛跳牆原名「福壽全」，由福州聚春園酒樓廚師鄭春發創製。後因文人吟詩「壇啟葷香飄四鄰，佛跳牆頭飄香來」，加上福州話諧音，遂改稱為「佛跳牆」。",
+        "en": "Originally named 'Fushouquan', chef Zheng Chunfa created it at Fuzhou's Juchunyuan. Scholars praised its aroma so greatly that it earned the name 'Buddha Jumps Over the Wall'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泉州蟳埔女簪花圍",
+        "en": "Xunpu Women Zanhuawei Headgear"
+      },
+      "area": {
+        "zh": "泉州市",
+        "en": "Quanzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泉州蟳埔女傳統頭飾「簪花圍」色彩鮮豔，被列為國家級非遺。這種將四季鮮花圈戴在頭上的習俗，據傳與海上絲路引進的哪種阿拉伯花卉文化有關？",
+        "q_en": "Xunpu women in Quanzhou wear colorful floral headgear known as 'Zanhuawei.' This custom of wearing flower wreaths is historically linked to which exotic flower introduced via the Maritime Silk Road?",
+        "options": [
+          {
+            "zh": "素馨花",
+            "en": "Arabian Jasmine (Jasminum grandiflorum)"
+          },
+          {
+            "zh": "鬱金香",
+            "en": "Tulip"
+          },
+          {
+            "zh": "薰衣草",
+            "en": "Lavender"
+          },
+          {
+            "zh": "依蘭依蘭",
+            "en": "Ylang Ylang"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "一種白色具有強烈香氣的小花，宋元時期由阿拉伯商人傳入泉州。",
+        "hint_en": "A highly fragrant white flower brought to Quanzhou by Arab merchants during the Song-Yuan period."
+      },
+      "culture_card": {
+        "zh": "蟳埔女將頭髮盤成圓髻，插上象牙簪並用鮮花串成花圍。其中「素馨花」與「茉莉花」最早由阿拉伯商人經海上絲路傳入，成為這項古老「頭頂花園」文化的靈魂。",
+        "en": "Xunpu women wrap fresh flowers around their hair buns. Key flowers like Jasminum grandiflorum were introduced by Arab traders via the Maritime Silk Road, forming a living wearable floral heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鼓浪嶼",
+        "en": "Gulangyu Island"
+      },
+      "area": {
+        "zh": "廈門市",
+        "en": "Xiamen"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廈門鼓浪嶼在近代留下了大量異國風格建築，並獲得「鋼琴之島」的美譽。請問這座小島能培育出高密度音樂人才與擁有眾多鋼琴的主要原因為何？",
+        "q_en": "Xiamen's Gulangyu Island is known as the 'Piano Island.' What was the historical background that led to its high concentration of pianos and music culture?",
+        "options": [
+          {
+            "zh": "明清朝廷在此建立宮廷樂府",
+            "en": "Imperial court established music academies here"
+          },
+          {
+            "zh": "海上貿易商會強制推廣西洋樂器",
+            "en": "Maritime trade guilds mandated European instruments"
+          },
+          {
+            "zh": "當地獨特的竹材適合製造樂器",
+            "en": "Local bamboo quality was exceptionally suited for instruments"
+          },
+          {
+            "zh": "西方傳教士引進風琴與音樂教育",
+            "en": "Western missionaries introduced organs and music education"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "開埠後大量外籍人士居住，教會學校與教堂帶入聖樂與鍵盤樂器。",
+        "hint_en": "After opening as a treaty port, Western residents, churches, and mission schools spread sacred music and keyboard instruments."
+      },
+      "culture_card": {
+        "zh": "1842年廈門開埠後，鼓浪嶼成為公共租界。西方傳教士興辦學校與教堂，引進風琴與鋼琴，使西洋音樂深植當地家庭，家庭鋼琴擁有率曾居全國之冠。",
+        "en": "Following its designation as an international settlement in 1842, missionaries brought keyboard instruments and music education, turning Gulangyu into a hub for classical music in China."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "德化白瓷",
+        "en": "Dehua White Porcelain"
+      },
+      "area": {
+        "zh": "泉州市德化縣",
+        "en": "Dehua, Quanzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福建德化白瓷在宋元時期即經由海上絲路大量外銷歐洲，其釉色潔白如玉、雕刻細緻，法國人曾給予這種極致瓷器下列哪一個專屬的讚美稱號？",
+        "q_en": "Dehua white porcelain was exported to Europe via the Maritime Silk Road. Renowned for its ivory-like luster, what French moniker was bestowed upon this fine porcelain?",
+        "options": [
+          {
+            "zh": "中國白 (Blanc de Chine)",
+            "en": "Blanc de Chine"
+          },
+          {
+            "zh": "東方玉 (Jade de l'Orient)",
+            "en": "Jade de l'Orient"
+          },
+          {
+            "zh": "雪白瓷 (Porcelaine de Neige)",
+            "en": "Porcelaine de Neige"
+          },
+          {
+            "zh": "帝王白 (Blanc Impérial)",
+            "en": "Blanc Impérial"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "法國人直接以國名「中國」搭配「白色」來稱呼這種無與倫比的白瓷。",
+        "hint_en": "The French combined the country's name 'China' with the word 'White' to describe it."
+      },
+      "culture_card": {
+        "zh": "德化瓷器以瓷質緻密、釉色溫潤如凝脂著稱，17-18世紀在歐洲引發熱潮，法國人譽為「Blanc de Chine」（中國白），代表作如明代瓷聖何朝宗所製的觀音像。",
+        "en": "Dehua porcelain features a smooth, ivory-white glaze. Highly praised in 17th–18th century Europe, the French named it 'Blanc de Chine' (China White), famous for exquisite Guanyin statues."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福建土樓",
+        "en": "Fujian Tulou"
+      },
+      "area": {
+        "zh": "龍岩 / 張州",
+        "en": "Longyan / Zhangzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "被列入世界遺產的福建土樓，其圓形或方形的龐大外牆主要是以哪種傳統材料工法夯築而成，兼具禦敵與防震功能？",
+        "q_en": "Listed as a UNESCO site, what primary traditional material and construction method were used for the load-bearing outer walls of Fujian Tulou?",
+        "options": [
+          {
+            "zh": "青磚木雕",
+            "en": "Blue bricks and wood carvings"
+          },
+          {
+            "zh": "生土混合石灰與糯米",
+            "en": "Rammed raw earth with lime and sticky rice"
+          },
+          {
+            "zh": "花崗岩塊石",
+            "en": "Granite stone blocks"
+          },
+          {
+            "zh": "紅磚與水泥",
+            "en": "Red bricks and cement"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "利用在地土壤加入膠結物質夯實，厚重堅固。",
+        "hint_en": "Locally sourced soil compacted with natural binding agents creates thick, sturdy walls."
+      },
+      "culture_card": {
+        "zh": "福建土樓是客家與閩南民居建築的傑作。外牆使用生土、木屑、石灰及糯米漿夯築，牆厚可達近兩公尺，兼具防禦外敵、防火防震與冬暖夏涼的特性。",
+        "en": "Fujian Tulou represents a masterpiece of Hakka and Minnan residential architecture. Built with rammed earth, lime, and glutinous rice, the walls can be up to 2 meters thick, offering defense, earthquake resistance, and climate regulation."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "湄洲媽祖祖廟",
+        "en": "Meizhou Mazu Temple"
+      },
+      "area": {
+        "zh": "莆田",
+        "en": "Putian"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "莆田湄洲島被譽為全球媽祖信仰的發祥地。歷史記載中，被尊稱為海神「媽祖」的林默娘生活於哪一個朝代？",
+        "q_en": "Meizhou Island in Putian is considered the birthplace of Mazu belief. In which dynasty did Lin Moniang (Mazu) live?",
+        "options": [
+          {
+            "zh": "唐朝",
+            "en": "Tang Dynasty"
+          },
+          {
+            "zh": "北宋",
+            "en": "Northern Song Dynasty"
+          },
+          {
+            "zh": "明朝",
+            "en": "Ming Dynasty"
+          },
+          {
+            "zh": "清朝",
+            "en": "Qing Dynasty"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "她生於建隆元年（西元960年），正是宋朝開國年代。",
+        "hint_en": "She was born in 960 AD, coinciding with the founding year of the Song Dynasty."
+      },
+      "culture_card": {
+        "zh": "媽祖本名林默娘，生於北宋建隆元年（960年）湄洲島。因常在海邊指引漁民避難而被尊奉為護海女神，信仰隨閩南移民播遷至台灣與東南亞各地。",
+        "en": "Mazu, named Lin Moniang, was born on Meizhou Island in 960 AD during the Northern Song Dynasty. Revered for assisting fishermen at sea, her veneration spread worldwide along with coastal Chinese migration."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泉州開元寺",
+        "en": "Kaiyuan Temple"
+      },
+      "area": {
+        "zh": "泉州",
+        "en": "Quanzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泉州開元寺大雄寶殿後方的石柱上，刻有印度教神話圖案。這種現象體現了宋元時期泉州的哪種歷史背景？",
+        "q_en": "Indian Hindu myth carvings are found on the stone pillars of Kaiyuan Temple in Quanzhou. What historical background does this reflect?",
+        "options": [
+          {
+            "zh": "玄奘西行求法",
+            "en": "Xuanzang's journey to the West"
+          },
+          {
+            "zh": "多元宗教與海外貿易交融",
+            "en": "Integration of diverse religions and maritime trade"
+          },
+          {
+            "zh": "鄭和下西洋的基地",
+            "en": "Base for Zheng He's expeditions"
+          },
+          {
+            "zh": "清代外國使節駐紮地",
+            "en": "Qing Dynasty foreign embassy enclave"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "泉州在宋元時期是「東方第一大港」，匯聚各國商人與宗教信仰。",
+        "hint_en": "During the Song-Yuan periods, Quanzhou was a major global port hosting international merchants and diverse faiths."
+      },
+      "culture_card": {
+        "zh": "宋元時期泉州（古稱刺桐）是海上絲綢之路的起點，匯集印度教、伊斯蘭教、景教與佛教。開元寺內留存的印度教神像石柱正是多元文化交融的明證。",
+        "en": "As the starting point of the Maritime Silk Road in the Song-Yuan era, Quanzhou hosted diverse religions. The Hindu pillars at Kaiyuan Temple demonstrate this historical multicultural integration."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "三坊七巷",
+        "en": "Three Lanes and Seven Alleys"
+      },
+      "area": {
+        "zh": "福州",
+        "en": "Fuzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福州「三坊七巷」被譽為「明清建築博物館」，也是許多近代名人的故居。下列哪一位歷史名人「不曾」居住於此？",
+        "q_en": "Fuzhou's Three Lanes and Seven Alleys is known for historical figures. Which of the following historical figures did NOT live here?",
+        "options": [
+          {
+            "zh": "林則徐",
+            "en": "Lin Zexu"
+          },
+          {
+            "zh": "嚴復",
+            "en": "Yan Fu"
+          },
+          {
+            "zh": "鄭成功",
+            "en": "Koxinga (Zheng Chenggong)"
+          },
+          {
+            "zh": "冰心",
+            "en": "Bing Xin"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "這位名將主要活動於閩南泉州、廈門與台灣，而非福州。",
+        "hint_en": "This famous military commander was primarily active in southern Fujian (Quanzhou, Xiamen) and Taiwan."
+      },
+      "culture_card": {
+        "zh": "三坊七巷保留了完整的唐宋里坊格局與明清建築群，近代出了林則徐、嚴復、沈葆楨、冰心與林覺民等影響中國近代史的要人，但鄭成功活動據點在閩南一帶。",
+        "en": "Three Lanes and Seven Alleys retains an ancient urban grid layout. It housed modern luminaries like Lin Zexu, Yan Fu, and Bing Xin. Koxinga, however, operated primarily in southern Fujian and Taiwan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "武夷山景區",
+        "en": "Wuyi Mountain Scenic Area"
+      },
+      "area": {
+        "zh": "南平",
+        "en": "Nanping"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "武夷山大紅袍茶名揚天下，屬於烏龍茶中的岩茶類。傳說這款名茶之所以得名「大紅袍」，與下列哪種典故有關？",
+        "q_en": "Wuyi Dahongpao is a famous rock tea. According to legend, how did this tea get the name 'Dahongpao' (Big Red Robe)?",
+        "options": [
+          {
+            "zh": "茶樹葉片天生呈現鮮紅色",
+            "en": "Leaves naturally turn bright red"
+          },
+          {
+            "zh": "狀元及第後將紅袍披於茶樹感恩",
+            "en": "A top scholar draped his red robe on tea trees in gratitude"
+          },
+          {
+            "zh": "採茶姑娘皆穿著紅色袍服",
+            "en": "Tea pickers all wore red robes"
+          },
+          {
+            "zh": "茶湯沖泡後呈現深紅亮色",
+            "en": "The brewed tea liquid is dark red"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "與古代科舉高中狀元後官服致謝的傳說有關。",
+        "hint_en": "Linked to a legend where a scholar healed by tea draped his imperial scholar robe over the bushes."
+      },
+      "culture_card": {
+        "zh": "相傳明代一舉子赴京趕考途中生病，飲用武夷山僧人所獻茶水後康復並考中狀元，為報答茶樹救命之恩，將皇帝賜予的大紅官袍披在茶樹上，因而得名。",
+        "en": "Legend says an ailing scholar drank tea from monks in Wuyi Mountain, recovered, and passed the imperial exam as top scorer. He returned and draped his red imperial scholar robe over the bushes in gratitude."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鼓浪嶼",
+        "en": "Gulangyu Island"
+      },
+      "area": {
+        "zh": "廈門",
+        "en": "Xiamen"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "廈門鼓浪嶼被譽為「海上花園」與「鋼琴之島」。請問「鼓浪嶼」這個地名的由來，與當地哪種自然現象有關？",
+        "q_en": "Xiamen's Gulangyu is nicknamed 'Piano Island'. What natural phenomenon is the name 'Gulangyu' (Drum Wave Islet) derived from?",
+        "options": [
+          {
+            "zh": "海浪拍打礁石洞穴發出如鼓聲響",
+            "en": "Waves hitting reef caves sound like drums"
+          },
+          {
+            "zh": "島上曾盛產野生竹鼓",
+            "en": "Wild bamboo drums were once abundant"
+          },
+          {
+            "zh": "每年颶風季節鼓風陣陣",
+            "en": "Strong seasonal hurricane winds blow"
+          },
+          {
+            "zh": "島嶼地形形似古代戰鼓",
+            "en": "The island shape resembles a war drum"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與西南海濱石洞潮水拍擊聲響有關。",
+        "hint_en": "Relates to the sound of ocean tides crashing into hollow reefs on the southwestern shore."
+      },
+      "culture_card": {
+        "zh": "鼓浪嶼原名「圓沙洲」，因島上西南方有一受潮汐衝刷形成的中空礁石，每當漲潮波浪拍擊石洞會發出咚咚如鼓的聲響，故宋代起被稱為「鼓浪石」，島名亦演變為鼓浪嶼。",
+        "en": "Originally called Yuanshazhou, the island features hollow reefs on its southwestern shore. High tides crashing into these reef caves produce rumbling sounds like beating drums, earning it the name Gulangyu (Drum Wave Islet)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福州傳統美食",
+        "en": "Fuzhou Traditional Cuisine"
+      },
+      "area": {
+        "zh": "福州",
+        "en": "Fuzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福州名菜「佛跳牆」集海陸珍饈於一壇。相傳此菜最初因文人賦詩「壇啓葷香飄四鄰，佛跳牆頭飄再來」而得名，其燉煮容器為？",
+        "q_en": "The famous Fuzhou dish 'Buddha Jumps Over the Wall' combines sea and land dainties. What container was traditionally used to simmer this dish?",
+        "options": [
+          {
+            "zh": "竹筒",
+            "en": "Bamboo tubes"
+          },
+          {
+            "zh": "紹興酒壇",
+            "en": "Shaoxing wine jars"
+          },
+          {
+            "zh": "紫砂火鍋",
+            "en": "Purple clay hotpots"
+          },
+          {
+            "zh": "鐵鑄重鍋",
+            "en": "Cast iron pots"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "利用裝盛名酒後空置的泥封陶壇，慢火煨煮鎖住濃香。",
+        "hint_en": "Sealed ceramic jars used for storing vintage wine were used to slow-simmer the ingredients."
+      },
+      "culture_card": {
+        "zh": "「佛跳牆」源於清代福州聚春園酒樓，創始人將鮑魚、海參、干貝、蹄筋等數十種珍貴食材裝入紹興酒壇中，加入高湯與老酒密封微火煨燉，香氣濃郁絕倫。",
+        "en": "'Buddha Jumps Over the Wall' originated in Fuzhou during the Qing Dynasty. Dozens of premium ingredients are sealed in Shaoxing wine jars and slow-simmered, yielding an irresistible aroma."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "閩南沿海社區",
+        "en": "Southern Fujian Coastal Area"
+      },
+      "area": {
+        "zh": "泉州 / 廈門 / 漳州",
+        "en": "Quanzhou / Xiamen / Zhangzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在閩南與沿海漁民的傳統餐桌禁忌中，食用整條煎蒸魚時絕對不能將魚翻面，否則會被視為觸犯何種不祥之兆？",
+        "q_en": "In traditional dining taboos of Minnan fishermen, why is one strictly forbidden from flipping a cooked fish over at the table?",
+        "options": [
+          {
+            "zh": "會帶來財運流失",
+            "en": "It signifies loss of wealth"
+          },
+          {
+            "zh": "象徵出海漁船翻覆",
+            "en": "It symbolizes a fishing boat capsizing"
+          },
+          {
+            "zh": "會招致氣候惡劣無魚可捕",
+            "en": "It causes bad weather and no fish catches"
+          },
+          {
+            "zh": "代表對煮廚不敬",
+            "en": "It shows disrespect to the cook"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "漁民終年與大海搏鬥，極為忌諱「翻」字與翻動的動作。",
+        "hint_en": "Fishermen navigating dangerous seas strongly avoid any words or actions implying capsize."
+      },
+      "culture_card": {
+        "zh": "閩南沿海漁民以海為生，「翻魚」在傳統俗信中諧音與意象皆連結到「翻船」。餐桌上吃完上層魚肉後，正確的做法是用筷子剔除魚骨繼續吃下層，切忌將魚肉整體翻轉。",
+        "en": "For coastal Minnan fishermen, turning a fish over at the table symbolizes a boat capsizing at sea. Diners must remove the bones to eat the underside rather than flipping the fish."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "德化縣",
+        "en": "Dehua County"
+      },
+      "area": {
+        "zh": "泉州",
+        "en": "Quanzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泉州德化白瓷在宋元時期便沿海上絲綢之路遠銷歐洲，法國人讚譽其為「中國白」。這種白瓷最顯著的工藝特色為何？",
+        "q_en": "Dehua white porcelain was exported to Europe along the Maritime Silk Road and dubbed 'Blanc de Chine' by the French. What is its main feature?",
+        "options": [
+          {
+            "zh": "釉色溫潤如玉且質地緻密半透明",
+            "en": "Glaze as warm as jade and translucent quality"
+          },
+          {
+            "zh": "表面繪有大量青花圖騰",
+            "en": "Surface painted with heavy blue-and-white motifs"
+          },
+          {
+            "zh": "器身夾雜金屬絲線",
+            "en": "Embedded with metallic wires"
+          },
+          {
+            "zh": "陶土顆粒粗糙呈紅褐色",
+            "en": "Coarse reddish-brown clay texture"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "純淨無瑕、呈象牙白或豬油白，透光度極佳。",
+        "hint_en": "Pure, ivory-white, highly dense, with smooth porcelain light translucence."
+      },
+      "culture_card": {
+        "zh": "德化窯白瓷（Blanc de Chine）以胎質緻密、釉色純淨溫潤如玉著稱，尤以瓷塑觀音與達摩像最受西方收藏家追捧，是海上絲綢之路出口貿易代表作。",
+        "en": "Dehua white porcelain (Blanc de Chine) is renowned for its ivory-like luster and fine translucency. Sculptures of deities like Guanyin were highly sought after across Europe during the Maritime Silk Road era."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泉州木偶劇團",
+        "en": "Quanzhou Marionette Troupe"
+      },
+      "area": {
+        "zh": "泉州",
+        "en": "Quanzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泉州提線木偶戲是國家級非物質文化遺產。這項傳統技藝主要靠藝人操控極其複雜的線條來演出，通常一尊木偶有多少條控制線？",
+        "q_en": "Quanzhou marionette puppet theater is an intangible cultural heritage. Performers manipulate puppets using a complex string system with around how many control strings?",
+        "options": [
+          {
+            "zh": "3 至 5 條",
+            "en": "3 to 5 strings"
+          },
+          {
+            "zh": "16 至 30 餘條",
+            "en": "16 to over 30 strings"
+          },
+          {
+            "zh": "60 至 80 條",
+            "en": "60 to 80 strings"
+          },
+          {
+            "zh": "超過 100 條",
+            "en": "Over 100 strings"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "細線數量極多，足以控制木偶的五官表情與拔劍倒酒等精細動作。",
+        "hint_en": "The strings are numerous enough to control facial expressions and fine hand gestures."
+      },
+      "culture_card": {
+        "zh": "泉州提線木偶古稱「懸絲傀儡」，源於晉唐。一尊木偶懸掛16條至30餘條偶線，高級表演者能靈巧控制木偶完成斟酒、寫字、拔劍等極複雜動作，技藝獨步全球。",
+        "en": "Quanzhou marionette theater dates back to the Jin and Tang dynasties. Puppets are controlled by 16 to over 30 strings, allowing performers to execute intricate movements such as pouring wine, writing, or drawing swords."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福建土樓",
+        "en": "Fujian Tulou"
+      },
+      "area": {
+        "zh": "龍岩市",
+        "en": "Longyan"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "被列為世界文化遺產的福建土樓，其圓形或方形的厚重土牆主要採用夯土建成。這種獨特的建築形態在歷史上最核心的防禦與生活功能是什麼？",
+        "q_en": "The UNESCO-listed Fujian Tulou features thick rammed-earth walls. What was the primary historical function of this unique architectural design for the clan residents?",
+        "options": [
+          {
+            "zh": "抵禦盜匪與宗族聚居",
+            "en": "Defending against bandits and clan communal living"
+          },
+          {
+            "zh": "儲藏海上貿易的絲綢",
+            "en": "Storing silk for maritime trade"
+          },
+          {
+            "zh": "專供皇帝巡視時住宿",
+            "en": "Serving as imperial lodging during royal tours"
+          },
+          {
+            "zh": "作為防空與避難地下室",
+            "en": "Acting as underground bomb shelters"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "考慮到古代山區治安問題與客家、閩南宗族凝聚力。",
+        "hint_en": "Think about ancient mountain security issues and clan cohesion."
+      },
+      "culture_card": {
+        "zh": "福建土樓多為客家與閩南民系建造，具備防衛、防火、震動防護與通風良好等特點，體現「大家族共居」的社會結構。",
+        "en": "Fujian Tulou were built by Hakka and Minnan groups, designed for defense, fireproofing, and communal living for large extended families."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "湄洲媽祖祖廟",
+        "en": "Meizhou Mazu Ancestral Temple"
+      },
+      "area": {
+        "zh": "莆田市",
+        "en": "Putian"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "莆田湄洲島是全球媽祖信仰的發源地。相傳宋代神化為海上守護神的「媽祖」，其本名與生前身分為何？",
+        "q_en": "Meizhou Island in Putian is the birthplace of Mazu belief. According to legend, what was the real name and identity of Mazu before she was deified?",
+        "options": [
+          {
+            "zh": "林默娘（漁家女子）",
+            "en": "Lin Moniang (a local fisherman's daughter)"
+          },
+          {
+            "zh": "陳靖姑（道教法師）",
+            "en": "Chen Jinggu (a Daoist master)"
+          },
+          {
+            "zh": "冼夫人（嶺南女將）",
+            "en": "Lady Xian (a Lingnan military leader)"
+          },
+          {
+            "zh": "蔡牽婦（海盜首領）",
+            "en": "Cai Qian's wife (a pirate leader)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳說她出生後不哭不鬧，故取名「默」。",
+        "hint_en": "Legend says she was named 'Mo' (silent) because she didn't cry at birth."
+      },
+      "culture_card": {
+        "zh": "媽祖信俗於2009年被列入聯合國教科文組織人類非物質文化遺產名錄，是中國首個信俗類世界非遺。",
+        "en": "Mazu belief was inscribed on UNESCO's Intangible Cultural Heritage list in 2009, making it China's first faith-based world heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "三坊七巷",
+        "en": "Sanfang Qixiang"
+      },
+      "area": {
+        "zh": "福州市",
+        "en": "Fuzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福州古城區的「三坊七巷」擁有許多明清古建築，其屋頂兩側高聳且線條優美的「馬鞍牆」主要具備什麼實用功能？",
+        "q_en": "Fuzhou's Sanfang Qixiang historic district features elegant high walls on roof sides known as 'Saddleback Walls.' What primary practical function did they serve?",
+        "options": [
+          {
+            "zh": "防火牆與阻隔火勢蔓延",
+            "en": "Fireproofing and preventing fire spread"
+          },
+          {
+            "zh": "防潮與收集雨水系統",
+            "en": "Dehumidification and rainwater harvesting"
+          },
+          {
+            "zh": "遮擋強烈海風吹襲",
+            "en": "Blocking strong coastal sea winds"
+          },
+          {
+            "zh": "標示官階高低的裝飾",
+            "en": "Decorations indicating official rank"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "木造建築密集的古城最害怕哪種災害？",
+        "hint_en": "What disaster were densely packed wooden ancient buildings most afraid of?"
+      },
+      "culture_card": {
+        "zh": "馬鞍牆是閩東民居的典型特色，高出屋脊的牆體能在鄰家起火時有效隔絕火勢，兼具審美與防火價值。",
+        "en": "Saddleback walls are typical of eastern Fujian architecture, extending above the ridgeline to prevent fire from spreading to neighboring homes."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "聚春園",
+        "en": "Juchunyuan Restaurant"
+      },
+      "area": {
+        "zh": "福州市",
+        "en": "Fuzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福州名菜「佛跳牆」匯聚海參、鮑魚等多種珍貴食材。傳說這道菜最初在福州聚春園菜館名揚四海，其名稱「佛跳牆」源自何意？",
+        "q_en": "The famous Fuzhou dish 'Buddha Jumps Over the Wall' combines sea cucumber, abalone, and other ingredients. Where does its unique name originate from?",
+        "options": [
+          {
+            "zh": "香氣濃郁連和尚都棄禪越牆前來",
+            "en": "The aroma was so rich that monks abandoned meditation and jumped the wall for it"
+          },
+          {
+            "zh": "專供寺院高僧享用的素食佳餚",
+            "en": "A vegetarian dish prepared exclusively for senior monks"
+          },
+          {
+            "zh": "形狀似老佛爺所戴的金冠頭飾",
+            "en": "Its presentation resembles an empress's golden crown"
+          },
+          {
+            "zh": "由高僧在寺廟圍牆內發明的藥膳",
+            "en": "A medicinal soup invented by a monk inside a temple wall"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "文人吟詩「壇啟菜香飄四鄰，佛聞棄禪跳牆來」。",
+        "hint_en": "A poet once wrote: 'Uncapping the jar, the aroma spreads afar; hearing it, even Buddha abandons meditation to jump the wall.'"
+      },
+      "culture_card": {
+        "zh": "佛跳牆原名「福壽全」，後來因文人詩句「壇啟菜香飄四鄰，佛聞棄禪跳牆來」而改名「佛跳牆」，為閩菜之首。",
+        "en": "Originally named 'Fushouquan', it was renamed 'Buddha Jumps Over the Wall' based on a famous poem praising its irresistible aroma."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泉州開元寺",
+        "en": "Kaiyuan Temple, Quanzhou"
+      },
+      "area": {
+        "zh": "泉州市",
+        "en": "Quanzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泉州在宋元時期是世界第一大港「刺桐港」。開元寺大雄寶殿後廊的石柱上，竟然雕刻著印度教神話圖案，這反映了當時泉州的何種歷史面貌？",
+        "q_en": "Quanzhou was the famous Zaiton port in the Song-Yuan era. Hindu mythological reliefs are found on stone pillars in Kaiyuan Temple. What historical aspect does this reveal?",
+        "options": [
+          {
+            "zh": "多元宗教文化包容與繁榮的海外貿易",
+            "en": "Multicultural religious tolerance and thriving maritime trade"
+          },
+          {
+            "zh": "印度軍隊曾短暫占領並改建寺廟",
+            "en": "Brief occupation and remodeling of the temple by Indian forces"
+          },
+          {
+            "zh": "佛教起源於印度的純粹宗教演變",
+            "en": "Pure evolution of Buddhism originating from India"
+          },
+          {
+            "zh": "宋代朝廷全面引進印度建築藝術",
+            "en": "The Song court importing Indian architectural techniques"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "刺桐港當時聚集了世界各地的商人與宗教信仰。",
+        "hint_en": "Zaiton port was a melting pot for international merchants and diverse faiths."
+      },
+      "culture_card": {
+        "zh": "泉州開元寺結合了佛教、印度教等藝術風格，展現宋元時期泉州「東方第一大港」包容萬國文化的多元風貌。",
+        "en": "Kaiyuan Temple incorporates Buddhist and Hindu artistic styles, demonstrating Quanzhou's role as a major cosmopolitan hub on the Maritime Silk Road."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "武夷山九龍窠",
+        "en": "Jiulongke, Wuyi Mountains"
+      },
+      "area": {
+        "zh": "南平市",
+        "en": "Nanping"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "武夷岩茶名品「大紅袍」馳名中外。關於其名稱「大紅袍」由來的民間傳說中，最著名的故事與什麼事件有關？",
+        "q_en": "Wuyi Rock Tea's famous variety 'Dahongpao' (Big Red Robe) has many legends. What event is most famously associated with its name?",
+        "options": [
+          {
+            "zh": "狀元服茶後治癒疾危，脫大紅官袍披於茶樹",
+            "en": "A scholar cured by the tea draped his red official robe over the bush"
+          },
+          {
+            "zh": "茶樹葉片在秋天會全部變成深紅色",
+            "en": "The tea leaves turn deep red in autumn"
+          },
+          {
+            "zh": "採茶姑娘皆需穿著紅色袍服進行採摘",
+            "en": "Tea pickers were required to wear red robes during harvest"
+          },
+          {
+            "zh": "明太祖朱元璋特別賜予的紅色皇家布料",
+            "en": "Emperor Taizu of Ming granted special red royal fabrics to the farmers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與進京趕考的舉人或狀元感恩報答有關。",
+        "hint_en": "Relates to a top scholar (Zhuangyuan) expressing gratitude after passing the imperial exams."
+      },
+      "culture_card": {
+        "zh": "傳說狀元考中後回武夷山報恩，將朝廷賜予的大紅官袍披在救命的茶樹上，因而得名「大紅袍」。",
+        "en": "Legend says a top scholar returned to Wuyi Mountain and draped his imperial red robe over the tea bush that saved his life from illness."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蟳埔村",
+        "en": "Xunpu Village"
+      },
+      "area": {
+        "zh": "泉州市",
+        "en": "Quanzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "泉州蟳埔村的漁村婦女有一項傳承千年的獨特頭飾「簪花圍」（將鮮花盤繞在髮髻上）。這種習俗據說與宋元時期引進的哪種文化影響有關？",
+        "q_en": "Women in Xunpu Village, Quanzhou, wear a centuries-old headpiece of fresh flowers called 'Zanhuawei.' Which historical influence is this tradition believed to be connected to?",
+        "options": [
+          {
+            "zh": "阿拉伯與中亞商人的香花栽培技術",
+            "en": "Aromatic flower cultivation brought by Arab and Central Asian traders"
+          },
+          {
+            "zh": "荷蘭殖民者帶來的歐洲花藝習慣",
+            "en": "European floral customs brought by Dutch colonizers"
+          },
+          {
+            "zh": "日本使者傳入的藝妓頭飾風格",
+            "en": "Geisha headpiece styles introduced by Japanese envoys"
+          },
+          {
+            "zh": "滿族入關後推行的旗頭飾品改編",
+            "en": "Adaptations of Manchu headwear introduced in the Qing Dynasty"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "海上絲綢之路帶來了中東蒲葵與素馨花等香花品種。",
+        "hint_en": "Maritime trade brought exotic flowers like jasmine and Arabian plants to Quanzhou."
+      },
+      "culture_card": {
+        "zh": "蟳埔女「簪花圍」頭飾常使用素馨花、茉莉花，其種植技術據傳由宋元時期住在泉州的阿拉伯商人傳入。",
+        "en": "Xunpu women's headpieces often feature jasmine and Arabian flowers, whose cultivation was introduced by Arab traders living in Quanzhou."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "德化陶瓷博物館",
+        "en": "Dehua Ceramic Museum"
+      },
+      "area": {
+        "zh": "泉州市",
+        "en": "Quanzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "福建德化白瓷在明代大批外銷歐洲，因瓷質緻密、釉色乳白如凝脂，被法國人譽為哪一個專有名詞？",
+        "q_en": "Dehua white porcelain was exported in large quantities to Europe during the Ming Dynasty. Due to its creamy glaze, what French term was used to describe it?",
+        "options": [
+          {
+            "zh": "Blanc de Chine（中國白）",
+            "en": "Blanc de Chine (China White)"
+          },
+          {
+            "zh": "Bleu de Delft（代爾夫特藍）",
+            "en": "Bleu de Delft (Delft Blue)"
+          },
+          {
+            "zh": "Porcelaine Royale（皇家瓷）",
+            "en": "Porcelaine Royale (Royal Porcelain)"
+          },
+          {
+            "zh": "Or de l'Orient（東方金）",
+            "en": "Or de l'Orient (Oriental Gold)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "法文中意為「來自中國的白色瓷器」。",
+        "hint_en": "French for 'White from China'."
+      },
+      "culture_card": {
+        "zh": "德化白瓷以象牙白、豬油白聞名，明代雕塑大師何朝宗製作的觀音像更是歐洲皇室爭相收藏的珍品。",
+        "en": "Dehua porcelain is famous for its ivory-white glaze. Sculptures of Guanyin created by Ming master He Chaozong were prized by European royalty."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "閩南沿海漁村",
+        "en": "Minnan Coastal Fishing Villages"
+      },
+      "area": {
+        "zh": "漳州市",
+        "en": "Zhangzhou"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在閩南與臺灣等沿海漁民傳統中，餐桌上吃魚時有一個嚴格的在地禁忌，夾完上面的魚肉後「絕對不能翻魚身」，這是因為「翻魚」象徵什麼不吉利的聯想？",
+        "q_en": "Among coastal fishermen in Minnan, there is a strict dining taboo: after eating the top side of a fish, one must never flip the fish over. What unluckiness does 'flipping the fish' symbolize?",
+        "options": [
+          {
+            "zh": "象徵漁船在海上出事翻覆",
+            "en": "Symbolizing a fishing boat capsizing at sea"
+          },
+          {
+            "zh": "象徵家庭財富流失倒貼",
+            "en": "Symbolizing financial loss and bankruptcy"
+          },
+          {
+            "zh": "象徵與親友關係翻臉不認人",
+            "en": "Symbolizing turning one's back on relatives"
+          },
+          {
+            "zh": "象徵神明撕破臉收回庇佑",
+            "en": "Symbolizing deities revoking their protection"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與出海討生活的航海安全、船隻狀態直接相關。",
+        "hint_en": "Directly related to seafaring safety and boat stability at sea."
+      },
+      "culture_card": {
+        "zh": "閩南漁民極度看重航行平安，「翻魚」諧音「翻船」，故吃完上方魚肉後會將魚骨剔除繼續吃下方肉，而非將魚翻面。",
+        "en": "Minnan fishermen value seafaring safety. Flipping a fish mimics a boat capsizing; instead, they remove the spine to reach the meat underneath."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "fuj_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "廈門港（和平碼頭）",
+        "en": "Xiamen Port (Peace Wharf)"
+      },
+      "area": {
+        "zh": "廈門市",
+        "en": "Xiamen"
+      },
+      "scene_img": "assets/fujian/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "英語中的「Tea」、法語的「Thé」與西班牙語的「Té」，其發音皆非來自北方官話的「Cha」，而是源自福建哪種地方方言的「茶」字發音？",
+        "q_en": "The English word 'Tea', French 'Thé', and Spanish 'Té' derive their pronunciations not from Mandarin 'Cha', but from the local pronunciation of 'tea' in which Fujian dialect?",
+        "options": [
+          {
+            "zh": "閩南語（Tê）",
+            "en": "Minnan dialect (Tê)"
+          },
+          {
+            "zh": "福州話（Tà）",
+            "en": "Fuzhou dialect (Tà)"
+          },
+          {
+            "zh": "客家話（Chhâ）",
+            "en": "Hakka dialect (Chhâ)"
+          },
+          {
+            "zh": "莆仙話（Tāi）",
+            "en": "Puxian dialect (Tāi)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "荷蘭人當初從廈門、泉州等閩南港口進口茶葉到歐洲。",
+        "hint_en": "Dutch traders originally imported tea to Europe via Minnan ports like Xiamen and Quanzhou."
+      },
+      "culture_card": {
+        "zh": "歐洲各國透過海洋貿易從福建（閩南語區）進口茶葉，因此西方多數語言採用閩南語「Tê」的發音；而經陸路傳入的國家（如俄國、波斯）則多採用北方官話「Cha」的發音。",
+        "en": "Western countries imported tea via maritime routes from Minnan ports, adopting the Minnan pronunciation 'Tê', whereas land routes spread the Mandarin 'Cha'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

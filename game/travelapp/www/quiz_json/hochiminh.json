@@ -9,9 +9,24 @@
     "en": "Vietnam"
   },
   "theme_color": "#b45309",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "hoc_hc048",
+    "hoc_hc014",
+    "hoc_hc041",
+    "hoc_hc049",
+    "hoc_hc025",
+    "hoc_hc007",
+    "hoc_hc023",
+    "hoc_hc022",
+    "hoc_hc031",
+    "hoc_hc040",
+    "hoc_hc004",
+    "hoc_hc030",
+    "hoc_hc029",
+    "hoc_hc021",
+    "hoc_hc001",
     "hoc_372",
     "hoc_215",
     "hoc_378",
@@ -96,22 +111,7 @@
     "hoc_461",
     "hoc_401",
     "hoc_130",
-    "hoc_443",
-    "hoc_285",
-    "hoc_422",
-    "hoc_491",
-    "hoc_325",
-    "hoc_472",
-    "hoc_069",
-    "hoc_356",
-    "hoc_306",
-    "hoc_041",
-    "hoc_469",
-    "hoc_466",
-    "hoc_057",
-    "hoc_044",
-    "hoc_035",
-    "hoc_375"
+    "hoc_443"
   ],
   "spots": [
     {
@@ -30843,6 +30843,3056 @@
         "tip_zh": "適合正餐或分食｜點餐時可搭配一兩道招牌與解膩湯品或飲品",
         "tip_en": "Cozy spot to unwind · Choose depending on whether you want savory plates or sweets (Focus: noodles & broth)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "hoc_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西貢聖母王宮主教座堂",
+        "en": "Notre-Dame Cathedral Basilica of Saigon"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "這座著名的「紅教堂」建於法國殖民時期。請問建築外部亮麗的紅磚當初具有什麼特殊背景，使得色彩歷經百年依然鮮豔？",
+        "q_en": "Built during the French colonial period, what is the historical origin of the bright red bricks used for the exterior of the Saigon Notre-Dame Cathedral?",
+        "options": [
+          {
+            "zh": "全部自法國馬賽海運引進",
+            "en": "All imported directly from Marseille, France"
+          },
+          {
+            "zh": "混合越南在地黏土與胭脂樹紅",
+            "en": "Mixed with local Vietnamese clay and annatto"
+          },
+          {
+            "zh": "由日本贈送的特殊耐候磚",
+            "en": "Weather-resistant bricks gifted by Japan"
+          },
+          {
+            "zh": "戰後重新塗刷的紅漆",
+            "en": "Red paint applied after the war"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這些建築材料是全數從法國本土長途跋涉運送過來的。",
+        "hint_en": "The building materials were shipped all the way from France."
+      },
+      "culture_card": {
+        "zh": "西貢聖母王宮主教座堂外牆的紅磚全數於法國馬賽生產並海運至越南。這批磚塊品質優異，歷經百年風雨仍保持鮮豔色彩且未褪色。",
+        "en": "The red bricks of Notre-Dame Cathedral Basilica of Saigon were all produced in Marseille, France, and shipped to Vietnam. Their superior quality has preserved their vibrant color for over a century."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西貢中央郵局",
+        "en": "Saigon Central Post Office"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西貢中央郵局內部宏偉的鐵鑄拱頂與金屬骨架，是由哪一位設計巴黎艾菲爾鐵塔的著名工程師團隊所設計的？",
+        "q_en": "The grand vaulted iron roof and metal framework inside the Saigon Central Post Office were designed by the firm of which famous engineer who built the Eiffel Tower?",
+        "options": [
+          {
+            "zh": "居斯塔夫·艾菲爾",
+            "en": "Gustave Eiffel"
+          },
+          {
+            "zh": "歐仁·維奧萊-勒-杜克",
+            "en": "Eugène Viollet-le-Duc"
+          },
+          {
+            "zh": "查爾斯·加尼葉",
+            "en": "Charles Garnier"
+          },
+          {
+            "zh": "勒·柯比意",
+            "en": "Le Corbusier"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位工程師的名字直接命名了巴黎最著名的鐵塔。",
+        "hint_en": "This engineer's name was directly given to Paris's most famous tower."
+      },
+      "culture_card": {
+        "zh": "西貢中央郵局的大廳金屬拱頂結構由居斯塔夫·艾菲爾（Gustave Eiffel）的事務所設計，展現了19世紀末歐洲工業革命風格與法式殖民建築的結合。",
+        "en": "The metallic arched structure of the Saigon Central Post Office was designed by Gustave Eiffel's firm, showcasing a blend of 19th-century European industrial steel engineering and French colonial style."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "統一宮（獨立宮）",
+        "en": "Independence Palace"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1975年4月30日，北越軍隊的戰車衝破獨立宮大門，這一歷史事件在越南近代史中代表了什麼重要轉折？",
+        "q_en": "On April 30, 1975, a North Vietnamese tank crashed through the gates of the Independence Palace. What major historical turning point did this event mark?",
+        "options": [
+          {
+            "zh": "越南戰爭結束與南北統一",
+            "en": "End of the Vietnam War and national reunification"
+          },
+          {
+            "zh": "法國殖民統治的結束",
+            "en": "End of French colonial rule"
+          },
+          {
+            "zh": "第二次世界大戰爆發",
+            "en": "Outbreak of World War II"
+          },
+          {
+            "zh": "阮朝統治的正式開端",
+            "en": "Official beginning of the Nguyen Dynasty"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這一事件標誌著西貢陷落以及長達數十年的軍事衝突告終。",
+        "hint_en": "This event marked the Fall of Saigon and the conclusion of decades of war."
+      },
+      "culture_card": {
+        "zh": "1975年4月30日早上，北越戰車衝入獨立宮，南越總統向北越投降，標誌著越南戰爭的正式結束與南北兩方的統一。",
+        "en": "On the morning of April 30, 1975, a North Vietnamese tank breached the gates of the Independence Palace, symbolizing the end of the Vietnam War and the reunification of the country."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "古芝地道",
+        "en": "Cu Chi Tunnels"
+      },
+      "area": {
+        "zh": "古芝縣",
+        "en": "Cu Chi District"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "古芝地道是龐大的地下防禦網路。請問這套複雜的地道系統最早是在哪一個歷史時期開始開挖築造的？",
+        "q_en": "The Cu Chi Tunnels form a massive underground defense network. During which historical period did the initial construction of these tunnels begin?",
+        "options": [
+          {
+            "zh": "抗法獨立戰爭時期",
+            "en": "Anti-French resistance period"
+          },
+          {
+            "zh": "美越戰爭末期",
+            "en": "Late period of the Vietnam War"
+          },
+          {
+            "zh": "明鄉人移民登陸時期",
+            "en": "Arrival of Ming Dynasty refugees"
+          },
+          {
+            "zh": "占婆王國對抗阮朝時期",
+            "en": "Champa Kingdom resistance against Nguyen Dynasty"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "地道最初不是為了抵抗美軍，而是更早對抗另一個歐洲殖民強權。",
+        "hint_en": "The tunnels were originally dug to fight against a European colonial power, not American forces."
+      },
+      "culture_card": {
+        "zh": "古芝地道最初始建於1940年代的抗法戰爭期間，當時為地下藏身處；後來在越戰期間大幅擴建，延伸成數百公里的複雜地下軍事城池。",
+        "en": "The Cu Chi Tunnels were originally started in the late 1940s during the anti-French resistance. They were later expanded into a vast subterranean network during the Vietnam War."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越南冰牛奶咖啡",
+        "en": "Vietnamese Iced Milk Coffee (Ca phe sua da)"
+      },
+      "area": {
+        "zh": "全市",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "越南著名的「冰牛奶咖啡（Cà phê sữa đá）」習慣使用煉乳而非鮮奶，這主要是基於歷史上的哪種實際考量？",
+        "q_en": "Traditional Vietnamese iced milk coffee uses sweetened condensed milk instead of fresh milk. What primary historical practical factor led to this custom?",
+        "options": [
+          {
+            "zh": "鮮奶在熱帶氣候下極易變質且供應短缺",
+            "en": "Fresh milk spoiled easily in tropical climate and was scarce"
+          },
+          {
+            "zh": "煉乳是阮朝皇室專屬的珍貴甜點材料",
+            "en": "Condensed milk was a luxury reserved for the royal court"
+          },
+          {
+            "zh": "法國政府規定咖啡必須調配高糖成分",
+            "en": "French regulations mandated high sugar content in coffee"
+          },
+          {
+            "zh": "煉乳能消除羅布斯塔豆的所有苦味",
+            "en": "Condensed milk completely eliminated the bitterness of Robusta"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "考量到早期缺乏冷藏設備以及熱帶高溫環境。",
+        "hint_en": "Consider the lack of refrigeration equipment and tropical high temperatures in early days."
+      },
+      "culture_card": {
+        "zh": "在法國殖民早期，越南缺乏冷藏設備且鮮奶供應極為短缺，不易保存。因此人們改用易於長久儲存的罐裝甜煉乳調配咖啡，形成了獨特的甜濃滋味。",
+        "en": "During early French colonial times, fresh milk was scarce and spoiled quickly due to lack of refrigeration. Condensed milk was used instead for easy storage, giving rise to this iconic beverage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "堤岸（Chợ Lớn）",
+        "en": "Cho Lon (Chinatown)"
+      },
+      "area": {
+        "zh": "第五郡與第六郡",
+        "en": "District 5 and District 6"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "胡志明市的「堤岸（Chợ Lớn）」是越南最大的華人聚落。請問該區域歷史上主要是由哪一群移民逐漸發展建立起來的？",
+        "q_en": "Cho Lon in Ho Chi Minh City is the largest Chinatown in Vietnam. Historically, which group of migrants played the primary role in establishing and developing this area?",
+        "options": [
+          {
+            "zh": "明末清初南下的明鄉人與華商",
+            "en": "Ming refugees (Minh Huong) and Chinese merchants from late Ming/early Qing"
+          },
+          {
+            "zh": "二戰時期移居越南的日本商人",
+            "en": "Japanese merchants who moved during World War II"
+          },
+          {
+            "zh": "法國殖民政府引進的印度勞工",
+            "en": "Indian laborers brought by the French colonial government"
+          },
+          {
+            "zh": "十七世紀受聘於阮朝的歐洲傳教士",
+            "en": "European missionaries hired by the Nguyen Dynasty in the 17th century"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這些移民與明朝滅亡後擁護明朝、避居南方的華人歷史密切相關。",
+        "hint_en": "These immigrants are closely linked to Chinese refugees fleeing China after the fall of the Ming Dynasty."
+      },
+      "culture_card": {
+        "zh": "堤岸地區起源於18世紀末，主要由明清交替時期南下避難的明鄉人及華商建立。此地保留了濃厚的粵式風格、古老廟宇與熱鬧商業街區。",
+        "en": "Cho Lon was developed in the late 18th century primarily by Chinese merchants and Minh Huong refugees fleeing China during the Ming-Qing transition, creating a vibrant cultural and commercial hub."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越南農曆新年（Tết）",
+        "en": "Vietnamese Lunar New Year (Tet)"
+      },
+      "area": {
+        "zh": "全市",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在越南傳統農曆新年（Tết）的大年初一，在地人有一項非常嚴格的傳統禁忌。請問下列何者是大年初一應避免的事項？",
+        "q_en": "During the first day of the Vietnamese Lunar New Year (Tet), locals observe strict traditional taboos. Which of the following activities should be avoided on New Year's Day?",
+        "options": [
+          {
+            "zh": "打掃房間與倒垃圾",
+            "en": "Sweeping the floor and dumping garbage"
+          },
+          {
+            "zh": "吃熱氣騰騰的河粉",
+            "en": "Eating steaming hot pho"
+          },
+          {
+            "zh": "向長輩拜年遞紅包",
+            "en": "Greeting elders and handing out red envelopes"
+          },
+          {
+            "zh": "在自家門前穿紅衣",
+            "en": "Wearing red clothes in front of one's house"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "人們相信這項動作會把剛進門的好運與財氣一併給「掃出去」。",
+        "hint_en": "People believe this action will sweep away good fortune and luck that just entered the home."
+      },
+      "culture_card": {
+        "zh": "越南人在大年初一忌諱拿掃帚打掃或倒垃圾，民間認為這樣會把新年的財運與好運掃出家門；通常會在除夕前將房屋徹底清潔乾淨。",
+        "en": "Sweeping or taking out the trash on the first day of Tet is considered bad luck in Vietnam, as it is believed to sweep away wealth and good fortune for the upcoming year."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越南法包（Bánh Mì）",
+        "en": "Vietnamese Baguette (Banh Mi)"
+      },
+      "area": {
+        "zh": "全市",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "越南法包（Bánh Mì）演變自法國長棍麵包。在地麵包師在麵粉中加入了哪種在地食材，使麵包口感變得更加輕盈鬆脆？",
+        "q_en": "Banh Mi evolved from the French baguette. Local bakers introduced which indigenous ingredient into the flour mix to give the bread its signature light and crispy texture?",
+        "options": [
+          {
+            "zh": "蓬萊米粉（水稻麵粉）",
+            "en": "Rice flour"
+          },
+          {
+            "zh": "椰子粉",
+            "en": "Coconut flour"
+          },
+          {
+            "zh": "綠豆粉",
+            "en": "Mung bean flour"
+          },
+          {
+            "zh": "木薯粉",
+            "en": "Tapioca starch"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "越南是稻米大國，在地人將這種主糧製成粉末混入麵團。",
+        "hint_en": "Vietnam is a major rice producer; locals turned this staple grain into flour to mix into dough."
+      },
+      "culture_card": {
+        "zh": "20世紀中葉，西貢麵包師在法式麵包麵團中混合了米粉（Rice flour），這不僅降低了昂貴進口小麥的成本，更造就了外皮極其酥脆、內部空靈輕盈的獨特越南法包。",
+        "en": "In the mid-20th century, Saigon bakers added rice flour to wheat flour. This cut costs of imported wheat and created the light, extra-crispy crust characteristic of Banh Mi."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "戰爭遺蹟博物館",
+        "en": "War Remnants Museum"
+      },
+      "area": {
+        "zh": "第三郡",
+        "en": "District 3"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於第三郡的戰爭遺蹟博物館，在1975年剛成立時，原先被官方命名為何種具有鮮明政治立場的名稱？",
+        "q_en": "Located in District 3, when the War Remnants Museum was established in 1975, what was its original official name reflecting a strong political stance?",
+        "options": [
+          {
+            "zh": "美國與傀儡政權罪行展覽館",
+            "en": "Exhibition House for US and Puppet Crimes"
+          },
+          {
+            "zh": "印支半島和平歷史紀念館",
+            "en": "Indochina Peace History Memorial"
+          },
+          {
+            "zh": "越南人民抗美救國勝利館",
+            "en": "Exhibition of Victory in Anti-American Resistance"
+          },
+          {
+            "zh": "南方解放獨立軍事博物館",
+            "en": "Southern Liberation Military Museum"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "名稱中直接包含了當時對美軍與南越政府的批判字眼。",
+        "hint_en": "The name explicitly criticized the US forces and the South Vietnamese regime at the time."
+      },
+      "culture_card": {
+        "zh": "該博物館成立於1975年，最初名為「美國與傀儡政權罪行展覽館」。隨著美越外交關係正常化與觀光發展，於1995年正式改名為現今的「戰爭遺蹟博物館」。",
+        "en": "Founded in 1975, it was originally named the \"Exhibition House for US and Puppet Crimes\". As diplomatic relations with the US normalized, it was renamed to \"War Remnants Museum\" in 1995."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西貢歌劇院",
+        "en": "Saigon Opera House"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西貢歌劇院（市立劇院）落成於1900年，其典雅的法式建築外觀是參考了巴黎哪一座著名建築物的造型風格所設計的？",
+        "q_en": "Completed in 1900, the elegant French-style facade of the Saigon Opera House was modeled after the design of which famous landmark in Paris?",
+        "options": [
+          {
+            "zh": "巴黎小皇宮（Petit Palais）",
+            "en": "Petit Palais"
+          },
+          {
+            "zh": "巴黎歌劇院（Palais Garnier）",
+            "en": "Palais Garnier"
+          },
+          {
+            "zh": "羅浮宮（Musée du Louvre）",
+            "en": "Musée du Louvre"
+          },
+          {
+            "zh": "奧塞美術館（Musée d'Orsay）",
+            "en": "Musée d'Orsay"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "建築師歐仁·費雷（Eugène Ferret）參考了1900年巴黎世博會建造的一座展覽館。",
+        "hint_en": "Architect Eugène Ferret referenced an exhibition hall built for the 1900 Paris Exposition."
+      },
+      "culture_card": {
+        "zh": "西貢歌劇院由法國建築師歐仁·費雷設計，其立面浮雕與拱門造型靈感取材自巴黎的小皇宮（Petit Palais），展現了典型的不列塔尼新藝術與法式第二帝國建築風格。",
+        "en": "Designed by architect Eugène Ferret, the facade and reliefs of the Saigon Opera House were modeled after the Petit Palais in Paris, showcasing French Second Empire architecture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "聖母主教座堂",
+        "en": "Saigon Notre-Dame Basilica"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於胡志明市市中心的聖母主教座堂以其紅磚外牆聞名。這些建造教堂所使用的紅磚，在19世紀末全部是從哪裡遠渡重洋運抵越南的？",
+        "q_en": "The Saigon Notre-Dame Basilica is famous for its red brick exterior. From where were all these construction bricks shipped to Vietnam in the late 19th century?",
+        "options": [
+          {
+            "zh": "法國馬賽",
+            "en": "Marseille, France"
+          },
+          {
+            "zh": "義大利威尼斯",
+            "en": "Venice, Italy"
+          },
+          {
+            "zh": "英國倫敦",
+            "en": "London, UK"
+          },
+          {
+            "zh": "荷蘭阿姆斯特丹",
+            "en": "Amsterdam, Netherlands"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座教堂是法殖民時期的代表性建築，材料皆由法國本土進口。",
+        "hint_en": "This church is a landmark of the French colonial era, built with materials imported directly from France."
+      },
+      "culture_card": {
+        "zh": "聖母主教座堂建於1877年至1880年間，所有紅磚均由法國馬賽運來。經歷了一百多年風雨，磚面依舊保持鮮豔紅潤，完全沒有褪色或附著苔蘚。",
+        "en": "Built between 1877 and 1880, all the red bricks for the basilica were imported from Marseille, France. Even after over a century, the bricks retain their vibrant red color without fading or growing moss."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "統一宮",
+        "en": "Independence Palace"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "統一宮由越南著名建築師梧越樹設計，其建築平面結構融合了東方哲學。從正面俯瞰整座建築時，整體造型構成了哪一個代表吉祥吉利意涵的漢字？",
+        "q_en": "Designed by architect Ngo Viet Thu, the Independence Palace incorporates Eastern philosophy into its layout. Viewed from above, its main layout forms which Chinese character representing good fortune?",
+        "options": [
+          {
+            "zh": "吉",
+            "en": "Ji (Fortune)"
+          },
+          {
+            "zh": "福",
+            "en": "Fu (Blessing)"
+          },
+          {
+            "zh": "壽",
+            "en": "Shou (Longevity)"
+          },
+          {
+            "zh": "興",
+            "en": "Xing (Prosperity)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "設計者將多個漢字融入建築線條，頂樓與整體結構形成象徵大吉大利的字樣。",
+        "hint_en": "The architect incorporated several Chinese characters into the structural lines, with the main top layout forming a character of good luck."
+      },
+      "culture_card": {
+        "zh": "建築師梧越樹（Ngô Viết Thụ）巧妙地將漢字結構融於現代建築。統一宮鳥瞰與正面線條包含了「吉」、「興」、「口」、「忠」等字，頂樓樓閣象徵「吉」字，祈求國家繁榮吉祥。",
+        "en": "Architect Ngo Viet Thu ingeniously blended Chinese characters into modern architecture. The palace's structural lines spell characters like 'Ji' (Fortune), 'Xing' (Prosperity), and 'Zhong' (Loyalty), with the top floor forming 'Ji' to wish good fortune for the nation."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西貢中央郵政局",
+        "en": "Saigon Central Post Office"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "走進西貢中央郵政局的大廳，兩側牆上繪有十九世紀末的大型手繪地圖。其中左側的地圖主要描繪了當時南越南與柬埔寨的哪種歷史設施網絡？",
+        "q_en": "Inside the Saigon Central Post Office hall, large late-19th-century hand-painted maps adorn the walls. What historical infrastructure network in Southern Vietnam and Cambodia is depicted on the left map?",
+        "options": [
+          {
+            "zh": "電報與電線網絡",
+            "en": "Telegraph and cable network"
+          },
+          {
+            "zh": "法殖民鐵路系統",
+            "en": "French colonial railway system"
+          },
+          {
+            "zh": "湄公河水路航線",
+            "en": "Mekong river waterways"
+          },
+          {
+            "zh": "軍事防禦堡壘",
+            "en": "Military defense fortresses"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這幅地圖繪於1892年，記錄了早期電訊通訊技術在法屬印度支那的鋪設。",
+        "hint_en": "Painted in 1892, this map records the deployment of early telecommunication infrastructure in French Indochina."
+      },
+      "culture_card": {
+        "zh": "西貢中央郵政局大廳左側牆面繪有1892年的《南越南與柬埔寨電報線路圖》（Lignes télégraphiques du Sud Vietnam et du Cambodge），展現了法殖民時期東南亞電信網絡的演進歷史。",
+        "en": "On the left wall of the main hall is a historical 1892 map titled 'Telegraphic lines of Southern Vietnam and Cambodia', reflecting the early telecommunication network across French Indochina."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "咖啡公寓",
+        "en": "The Cafe Apartments"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "經典的越南冰咖啡（Cà phê sữa đá）習慣使用煉乳而非鮮奶。這項在地飲食習慣的形成，最初是由於十九世紀法殖民時期面臨了何種歷史背景？",
+        "q_en": "Traditional Vietnamese iced coffee (Cà phê sữa đá) uses sweetened condensed milk instead of fresh milk. What historical factor during the 19th-century French colonial era originally led to this habit?",
+        "options": [
+          {
+            "zh": "新鮮牛奶極難儲存與取得",
+            "en": "Fresh milk was hard to store and obtain"
+          },
+          {
+            "zh": "煉乳關稅比鮮奶更低",
+            "en": "Condensed milk had lower import tariffs"
+          },
+          {
+            "zh": "在地法式餐廳的獨門秘方",
+            "en": "Secret recipe of local French bistros"
+          },
+          {
+            "zh": "為降低咖啡豆的苦澀味",
+            "en": "To reduce the bitterness of dark roasts"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "熱帶氣候下缺乏冷藏設備，加上當時越南乳業尚未發達。",
+        "hint_en": "The tropical climate lacked refrigeration, and domestic dairy farming was not yet established."
+      },
+      "culture_card": {
+        "zh": "19世紀法國人將咖啡引進越南，但熱帶氣候下鮮奶極易變質且供應稀少。法國人與當地人於是改用易於保存的甜煉乳取代鮮奶，演變成如今具代表性的越南咖啡特色。",
+        "en": "Coffee was introduced by the French in the 19th century, but fresh milk spoiled quickly in the tropical climate. People began using canned sweetened condensed milk instead, creating Vietnam's iconic coffee tradition."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "檳城市場",
+        "en": "Ben Thanh Market"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "檳城市場是胡志明市地標之一，大門上的鐘樓極具特色。該市場在1914年遷至現址之前，最初是位於哪條重要水域附近由商人自發形成的集市？",
+        "q_en": "Ben Thanh Market is a famous landmark in Ho Chi Minh City featuring a clock tower. Before moving to its current location in 1914, near which body of water was it originally located?",
+        "options": [
+          {
+            "zh": "西貢河畔",
+            "en": "Saigon Riverbank"
+          },
+          {
+            "zh": "湄公河三角洲",
+            "en": "Mekong Delta"
+          },
+          {
+            "zh": "仙泉湖畔",
+            "en": "Suoi Tien Lake"
+          },
+          {
+            "zh": "西湖湖畔",
+            "en": "West Lake"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "市場名稱中的「Bến」在越南語中意為「渡口」或「碼頭」。",
+        "hint_en": "The word 'Bến' in the market's Vietnamese name means 'pier' or 'wharf'."
+      },
+      "culture_card": {
+        "zh": "「Bến Thành」原意為「城池邊的渡口」。19世紀初，市場最早位於西貢河畔與古堡壘附近，便於船隻停靠交易。1912年法殖民政府興建新市場，並於1914年搬遷至現址。",
+        "en": "'Bến Thành' translates to 'wharf by the citadel'. In the early 19th century, vendors traded near a pier on the Saigon River. The French built a new modern market building, which opened at its current site in 1914."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "堤岸華人區",
+        "en": "Cho Lon"
+      },
+      "area": {
+        "zh": "第五郡",
+        "en": "District 5"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在17世紀京族與華人大量移民進入西貢地區之前，這片土地原屬於高棉帝國管轄。當時高棉人稱呼這個地方為「Prey Nokor」，這名稱在高棉語中意為何者？",
+        "q_en": "Before mass migrations in the 17th century, the Saigon area belonged to the Khmer Empire and was named 'Prey Nokor'. What does this Khmer name literally mean?",
+        "options": [
+          {
+            "zh": "森林之城",
+            "en": "Forest City"
+          },
+          {
+            "zh": "黃金之港",
+            "en": "Golden Port"
+          },
+          {
+            "zh": "大河之口",
+            "en": "River Mouth"
+          },
+          {
+            "zh": "南方之都",
+            "en": "Southern Capital"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「Prey」在高棉語中指樹林或森林，「Nokor」指城市或王國。",
+        "hint_en": "'Prey' means forest in Khmer, while 'Nokor' refers to a city or kingdom."
+      },
+      "culture_card": {
+        "zh": "西貢在被越南廣南國併入版圖前，曾是高棉人的小漁村與貿易港，稱為「Prey Nokor」（森林之城/林國）。這個名稱反映了當時湄公河三角洲沼澤與森林密布的原始地貌。",
+        "en": "Before joining Vietnam under the Nguyen Lords, Saigon was a Khmer fishing town named 'Prey Nokor' (Forest City/Kingdom), reflecting the dense forests and swamps of the early Mekong Delta."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "古芝地道",
+        "en": "Cu Chi Tunnels"
+      },
+      "area": {
+        "zh": "古芝縣",
+        "en": "Cu Chi District"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在古芝地道中，為了在地下煮食而不被美軍偵察機發現炊煙，游擊隊發明了特殊的「黃甘灶」（Hoàng Cầm stove）。這種灶具的設計原理主要是什麼？",
+        "q_en": "In the Cu Chi Tunnels, guerrillas invented the 'Hoang Cam stove' to cook underground without smoke being detected by aircraft. What was the main design principle of this stove?",
+        "options": [
+          {
+            "zh": "將煙霧經多重長溝擴散冷卻",
+            "en": "Diffusing smoke through long underground trenches"
+          },
+          {
+            "zh": "將煙霧完全密封貯存在氣囊中",
+            "en": "Sealing smoke completely inside gas bladders"
+          },
+          {
+            "zh": "利用水蒸氣將濃煙轉化為液體",
+            "en": "Converting smoke into liquid using steam"
+          },
+          {
+            "zh": "使用無煙木炭徹底避免產生煙霧",
+            "en": "Using smokeless charcoal to eliminate smoke"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "煙霧通過綿延的地下溝槽排出，在地面出來時已降溫並稀釋成晨霧般微弱。",
+        "hint_en": "Smoke traveled through long subterranean trenches, emerging cooled and diluted like morning mist."
+      },
+      "culture_card": {
+        "zh": "「黃甘灶」由越盟士兵黃甘於抗法戰爭期間發明，並在越戰中廣泛應用於古芝地道。灶坑連接多道隱蔽的地底長通道，使濃煙在流經長溝時冷卻降溫，最終如薄霧般由遠處微弱散發。",
+        "en": "Invented by soldier Hoang Cam, this stove connected to long underground trenches. Smoke cooled down as it traveled along the paths, dissipating slowly at a distance as harmless morning mist."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "玉皇殿",
+        "en": "Jade Emperor Pagoda"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於胡志明市第一郡的玉皇殿（Phước Hải Tự）由廣東移民於20世紀初興建。寺廟庭院內設有一個深受信徒與遊客喜愛的池塘，池塘內飼養了許多代表長壽的何種生物？",
+        "q_en": "Built by Cantonese immigrants in the early 20th century, the Jade Emperor Pagoda features a famous pond in its courtyard. Which animal, symbolizing longevity, is released and kept in this pond?",
+        "options": [
+          {
+            "zh": "烏龜",
+            "en": "Turtles"
+          },
+          {
+            "zh": "錦鯉",
+            "en": "Koi fish"
+          },
+          {
+            "zh": "青蛙",
+            "en": "Frogs"
+          },
+          {
+            "zh": "娃娃魚",
+            "en": "Giant salamanders"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座寺廟也因此常被外國遊客稱為「烏龜寺」（Tortoise Pagoda）。",
+        "hint_en": "Because of this feature, foreign visitors often refer to the location as the 'Tortoise Pagoda'."
+      },
+      "culture_card": {
+        "zh": "玉皇殿（又稱福海寺）主祀道教玉皇大帝。前庭的烏龜池養有數百隻信徒放生的烏龜，象徵延年益壽與積攢功德。2016年美國前總統歐巴馬造訪胡志明市時亦曾專程參觀此地。",
+        "en": "The Jade Emperor Pagoda honors the Taoist Jade Emperor. Its courtyard turtle pond houses hundreds of turtles released by devotees for good luck and longevity. US President Barack Obama visited here in 2016."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "穗城會館天后宮",
+        "en": "Ba Thien Hau Temple"
+      },
+      "area": {
+        "zh": "第五郡",
+        "en": "District 5"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "走進位於堤岸華人區的穗城會館天后宮，抬頭常能看到天花板懸掛著許多塔狀香環。信徒將寫有祈福姓名與願望的紅紙貼在香環上，這些大香環通常可持續燃燒多久？",
+        "q_en": "Inside the Ba Thien Hau Temple in Cho Lon, iconic cone-shaped incense coils hang from the ceiling. Devotees attach red paper slips with wishes to them. How long do these large coils typically burn?",
+        "options": [
+          {
+            "zh": "數週至一個月",
+            "en": "Several weeks to a month"
+          },
+          {
+            "zh": "數小時至半天",
+            "en": "A few hours to half a day"
+          },
+          {
+            "zh": "整整一年",
+            "en": "An entire year"
+          },
+          {
+            "zh": "三天三夜",
+            "en": "Three days and three nights"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種大型螺旋狀香環製作厚實，燃燒時間以週為單位計算。",
+        "hint_en": "These large spiral incense coils are thick and engineered to last for weeks."
+      },
+      "culture_card": {
+        "zh": "穗城會館天后宮是堤岸最古老的華人廟宇之一。大殿上方懸掛的螺旋狀香環（又稱塔香）燃燒時間可長達約30天，信徒將寫有名字與祈願的紅紙掛於香環下，期盼神明長期庇佑。",
+        "en": "One of the oldest temples in Cho Lon, Ba Thien Hau Temple features giant suspended spiral incense coils. These coils burn continuously for around 30 days, slowly conveying prayers written on attached red slips."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "法國麵包始祖店",
+        "en": "Hoa Ma Bakery"
+      },
+      "area": {
+        "zh": "第三郡",
+        "en": "District 3"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "越南法式麵包（Bánh mì）改良自法國長棍麵包。20世紀中葉西貢當地店家開始將麵包內餡改良，並在麵粉中混合了何種在地穀物成分，使其口感更加酥脆輕盈？",
+        "q_en": "Bánh mì was adapted from the French baguette. In mid-20th century Saigon, local bakers modified the recipe by mixing wheat flour with which local ingredient, making the crust lighter and crispier?",
+        "options": [
+          {
+            "zh": "蓬萊米粉",
+            "en": "Rice flour"
+          },
+          {
+            "zh": "樹薯粉",
+            "en": "Tapioca flour"
+          },
+          {
+            "zh": "玉米粉",
+            "en": "Corn flour"
+          },
+          {
+            "zh": "綠豆粉",
+            "en": "Mung bean flour"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "東南亞最核心的傳統糧食作物，賦予了越南麵包空氣感的外皮。",
+        "hint_en": "Southeast Asia's staple grain food, giving Vietnamese bread its characteristic airy crust."
+      },
+      "culture_card": {
+        "zh": "1950年代西貢的麵包師傅在傳統麵包麵團中添加了米粉（Rice flour），降低了麵筋黏度，使烘焙出的麵包外皮無比酥脆、內部蓬鬆輕盈，更適合夾入各式越南在地餡料。",
+        "en": "In the 1950s, Saigon bakers added rice flour to the wheat dough. This reduced gluten strength, producing a signature thin, airy, and extra-crispy crust perfect for holding rich local savory fillings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西貢聖母大教堂",
+        "en": "Saigon Notre-Dame Basilica"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "這座著名的法式紅磚教堂建於十九世紀末，其最著名的建築特色之一是外牆的紅磚至今仍保持鮮豔。請問這些紅磚當年是從哪裡特地運來的？",
+        "q_en": "Built in the late 19th century, this iconic red-brick cathedral retains its vibrant facade. From where were these famous bricks originally imported?",
+        "options": [
+          {
+            "zh": "法國土魯斯",
+            "en": "Toulouse, France"
+          },
+          {
+            "zh": "義大利威尼斯",
+            "en": "Venice, Italy"
+          },
+          {
+            "zh": "越南順化",
+            "en": "Huế, Vietnam"
+          },
+          {
+            "zh": "中國廣州",
+            "en": "Guangzhou, China"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：這些建築材料是直接從法國本土遠洋運抵西貢的。",
+        "hint_en": "Hint: The materials were shipped directly from mainland France."
+      },
+      "culture_card": {
+        "zh": "文化卡：聖母大教堂建於1877至1880年間，所有紅磚均由法國土魯斯進口，經歷百餘年風雨依然未褪色且不長苔蘚。",
+        "en": "Culture Card: Built between 1877 and 1880, all red bricks were imported from Toulouse, France, maintaining their bright color without moss for over a century."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西貢中央郵局",
+        "en": "Saigon Central Post Office"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西貢中央郵局內部宏偉的鐵鑄拱頂充滿古典工藝美感。請問這座結合哥德式與文藝復興風格的郵局建築，其鐵構內部是由哪位建築大師的團隊設計？",
+        "q_en": "The interior of Saigon Central Post Office features a grand iron canopy. Which famous architect or engineer's firm designed this impressive iron structure?",
+        "options": [
+          {
+            "zh": "高第 (Antoni Gaudí)",
+            "en": "Antoni Gaudí"
+          },
+          {
+            "zh": "艾菲爾 (Gustave Eiffel)",
+            "en": "Gustave Eiffel"
+          },
+          {
+            "zh": "柯比意 (Le Corbusier)",
+            "en": "Le Corbusier"
+          },
+          {
+            "zh": "貝聿銘 (I. M. Pei)",
+            "en": "I. M. Pei"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "提示：這位工程師最著名的作品是巴黎地標建築巴黎鐵塔。",
+        "hint_en": "Hint: This engineer is most famous for designing Paris's iconic tower."
+      },
+      "culture_card": {
+        "zh": "文化卡：西貢中央郵局由法籍建築師阿爾弗雷德·福盧克設計，其內部堅固而優雅的金屬骨架與鋼構拱頂則出自古斯塔夫·艾菲爾之手。",
+        "en": "Culture Card: Designed by architect Alfred Foulhoux, the grand metal arched canopy of the post office was engineered by Gustave Eiffel."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "統一宮",
+        "en": "Independence Palace"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1975年4月30日，北越軍隊的坦克衝破這座建築的大門，標誌著越南戰爭的正式結束與南北統一。請問這座建築在南越政權時期被稱作什麼？",
+        "q_en": "On April 30, 1975, North Vietnamese tanks crashed through its gates, marking the end of the Vietnam War. What was this building named during the South Vietnam era?",
+        "options": [
+          {
+            "zh": "總督府",
+            "en": "Governor's Palace"
+          },
+          {
+            "zh": "總統府",
+            "en": "Presidential Residence"
+          },
+          {
+            "zh": "獨立宮",
+            "en": "Independence Palace"
+          },
+          {
+            "zh": "西貢市政廳",
+            "en": "Saigon City Hall"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "提示：名稱象徵著擺脫外來殖民、追求主權自主。",
+        "hint_en": "Hint: The name symbolizes national sovereignty and freedom from colonialism."
+      },
+      "culture_card": {
+        "zh": "文化卡：統一宮原為法治時期的諾羅敦宮，後重建為南越政府的「獨立宮」（總統府）。1975年西貢陷落後改稱為「統一宮」。",
+        "en": "Culture Card: Originally Norodom Palace, it was rebuilt as Independence Palace (the presidential palace of South Vietnam) and renamed Reunification Palace after 1975."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "古芝地道",
+        "en": "Củ Chi Tunnels"
+      },
+      "area": {
+        "zh": "古芝縣",
+        "en": "Củ Chi District"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "古芝地道是越共在地下交織的龐大防禦工程。為了防止敵軍與警犬發現通氣孔，當時的游擊隊通常將地上的通氣孔巧妙地偽裝成什麼自然物體？",
+        "q_en": "The Củ Chi Tunnels formed a massive underground defensive network. To prevent enemies and dogs from detecting air vents, how were these vents disguised on the surface?",
+        "options": [
+          {
+            "zh": "鳥巢與空心樹幹",
+            "en": "Bird nests and hollow trunks"
+          },
+          {
+            "zh": "普通石塊與堆肥",
+            "en": "Ordinary rocks and compost"
+          },
+          {
+            "zh": "白蟻丘與樹根",
+            "en": "Termite mounds and tree roots"
+          },
+          {
+            "zh": "竹筍與小土丘",
+            "en": "Bamboo shoots and small mounds"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "提示：這種昆蟲築起的高大泥土結構在熱帶叢林中極為普遍。",
+        "hint_en": "Hint: These tall mud structures built by social insects are very common in the jungle."
+      },
+      "culture_card": {
+        "zh": "文化卡：古芝地道全長逾200公里，通氣孔常偽裝成白蟻丘，並撒上香料或美軍辣椒粉遮蓋氣味，防止軍犬嗅出蛛絲馬跡。",
+        "en": "Culture Card: Spanning over 200 km, ventilation holes were disguised as termite mounds and sprinkled with chili powder to throw off tracking dogs."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越南冰煉乳咖啡",
+        "en": "Vietnamese Iced Coffee (Cà phê sữa đá)"
+      },
+      "area": {
+        "zh": "全市",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "越南著名的「冰煉乳咖啡」使用濃郁的煉乳替代鮮奶。這種獨特飲用習慣的形成，最初主要是因為十九世紀末法國殖民時期面臨什麼問題？",
+        "q_en": "Vietnamese iced coffee uniquely uses sweetened condensed milk instead of fresh milk. Why was condensed milk originally adopted during the late 19th-century French era?",
+        "options": [
+          {
+            "zh": "鮮奶容易變質且供應短缺",
+            "en": "Fresh milk spoiled easily and was scarce"
+          },
+          {
+            "zh": "政府明令禁止飲用鮮奶",
+            "en": "Fresh milk was banned by the government"
+          },
+          {
+            "zh": "煉乳價格比蔗糖便宜",
+            "en": "Condensed milk was cheaper than sugar"
+          },
+          {
+            "zh": "羅布斯塔豆只能配煉乳",
+            "en": "Robusta beans only match condensed milk"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：在熱帶氣候下，缺乏冷藏設備是鮮奶儲存的大敵。",
+        "hint_en": "Hint: In a tropical climate, lack of refrigeration made dairy storage extremely difficult."
+      },
+      "culture_card": {
+        "zh": "文化卡：十九世紀法國人將咖啡引進越南，但熱帶氣候缺乏冷藏設施且鮮奶稀少，當地人便改用耐儲存的甜煉乳，逐漸形成獨特的在地咖啡文化。",
+        "en": "Culture Card: Introduced by the French, coffee was paired with canned condensed milk because fresh milk spoiled quickly without refrigeration in the hot tropical climate."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "堤岸天后宮",
+        "en": "Ba Thien Hau Temple"
+      },
+      "area": {
+        "zh": "第五郡 (堤岸)",
+        "en": "District 5 (Chợ Lớn)"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "胡志明市第五郡的「堤岸」是全球著名的華埠之一。當地的天后宮由廣東移民建於18世紀，請問廟內天井懸掛著什麼最醒目的祈福特色香火？",
+        "q_en": "Chợ Lớn in District 5 is one of the world's iconic Chinatowns. Built by Cantonese immigrants in the 18th century, what striking incense tradition fills the ceiling of Thien Hau Temple?",
+        "options": [
+          {
+            "zh": "發放紅色祈福水燈",
+            "en": "Releasing red floating water lanterns"
+          },
+          {
+            "zh": "懸掛懸空的塔香（盤香）",
+            "en": "Hanging spiral incense coils"
+          },
+          {
+            "zh": "點燃大型巨型立香",
+            "en": "Lighting giant standing incense sticks"
+          },
+          {
+            "zh": "燃燒巨型金元寶紙錢",
+            "en": "Burning giant paper gold ingots"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "提示：香客將黃色祈福紙條貼在懸掛於半空中的螺旋狀香頭上。",
+        "hint_en": "Hint: Devotees attach yellow wish papers to spiral-shaped incense hanging from above."
+      },
+      "culture_card": {
+        "zh": "文化卡：堤岸天后宮主祀媽祖，廟內天井懸掛大量圓錐形塔香（盤香），每盤可燃燒數日至月餘，下方掛著信眾名單，形成獨特的宗教景觀。",
+        "en": "Culture Card: Dedicated to Mazu, the temple features numerous spiral incense coils hanging from ceiling rafters, burning for weeks with prayer papers attached."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "胡志明市美術博物館",
+        "en": "Ho Chi Minh City Museum of Fine Arts"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "這座黃色亮麗的華麗莊園融合了法式與中式建築風格。它原本是20世紀初西貢華裔首富的私人豪宅，請問這位傳奇富商在民間被稱作什麼？",
+        "q_en": "This bright yellow mansion combines French and Chinese architectural styles. Originally the private residence of Saigon's wealthiest merchant in the 1900s, what was he famously called?",
+        "options": [
+          {
+            "zh": "陳總 (Boss Chen)",
+            "en": "Boss Chen"
+          },
+          {
+            "zh": "西貢王 (King of Saigon)",
+            "en": "King of Saigon"
+          },
+          {
+            "zh": "黃金伯 (Golden Uncle)",
+            "en": "Golden Uncle"
+          },
+          {
+            "zh": "輝叔 (Uncle Hoa)",
+            "en": "Uncle Hoa (Hui Bon Hoa)"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "提示：他的本名是黃文華（Hui Bon Hoa），民間對他的暱稱十分親切。",
+        "hint_en": "Hint: His family name was Hui Bon Hoa, affectionately known to locals as 'Uncle...'."
+      },
+      "culture_card": {
+        "zh": "文化卡：胡志明市美術博物館原為華裔地產大亨黃文華（Uncle Hoa）家族的邸宅。據傳該建築還配備了全西貢最早安裝的私人電梯之一。",
+        "en": "Culture Card: The museum was originally the grand estate of Hui Bon Hoa (Uncle Hoa), a legendary real estate tycoon who installed one of Saigon's earliest elevators here."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越南春節習俗",
+        "en": "Vietnamese Lunar New Year (Tết) Traditions"
+      },
+      "area": {
+        "zh": "全市",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年農曆新年（Tết）是越南最隆重的傳統節慶。在春節的大年初一當天，在地傳統文化中有一個極為嚴格的居家禁忌，請問是下列哪一項？",
+        "q_en": "Tết (Lunar New Year) is Vietnam's most celebrated holiday. On the first day of Tết, which strict household taboo is traditionally observed by local families?",
+        "options": [
+          {
+            "zh": "洗頭與剪頭髮",
+            "en": "Washing hair and cutting hair"
+          },
+          {
+            "zh": "掃地與倒垃圾",
+            "en": "Sweeping floors and taking out trash"
+          },
+          {
+            "zh": "吃米飯與喝茶",
+            "en": "Eating rice and drinking tea"
+          },
+          {
+            "zh": "穿紅色與金色衣服",
+            "en": "Wearing red and gold clothing"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "提示：人們擔心這個動作會把新的一年的財氣與好運「掃除出門」。",
+        "hint_en": "Hint: People fear this chores action will sweep away prosperity and good luck for the year."
+      },
+      "culture_card": {
+        "zh": "文化卡：越南春節初一忌諱掃地與倒垃圾，認為會把財神帶來的財氣掃除。若非得掃地，也必須從門口往屋內掃，以象徵聚財。",
+        "en": "Culture Card: Sweeping or removing trash on the first day of Tết is taboo as it symbolizes sweeping away good luck; any sweeping must be done inward."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "玉皇殿",
+        "en": "Jade Emperor Pagoda (Phước Hải Tự)"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於第一郡的玉皇殿建於1909年，充滿雕刻與神像，連前美國總統歐巴馬也曾造訪。請問寺廟院落中因民眾放生祈福而聞名的池塘養著什麼動物？",
+        "q_en": "Built in 1909, Jade Emperor Pagoda features fine wood carvings and was visited by President Obama. What animal fills the courtyard pond, released by worshippers for blessing?",
+        "options": [
+          {
+            "zh": "錦鯉",
+            "en": "Koi fish"
+          },
+          {
+            "zh": "烏龜",
+            "en": "Turtles / Tortoises"
+          },
+          {
+            "zh": "鱷魚",
+            "en": "Crocodiles"
+          },
+          {
+            "zh": "青蛙",
+            "en": "Frogs"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "提示：這種動物在東方文化中象徵長壽，因此該寺又被稱為「龜廟」。",
+        "hint_en": "Hint: This animal symbolizes longevity, earning the temple the nickname 'Tortoise Pagoda'."
+      },
+      "culture_card": {
+        "zh": "文化卡：玉皇殿又稱福海寺，由廣東移民興建。寺內院池養有數百隻放生的烏龜與鱉，象徵長壽與福氣，因此在地人也常稱其為「龜廟」。",
+        "en": "Culture Card: Also known as Phước Hải Tự, this temple houses hundreds of released turtles in its courtyard pond, earning it the popular moniker 'Tortoise Pagoda.'"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越南麵包飲食史",
+        "en": "History of Bánh Mì"
+      },
+      "area": {
+        "zh": "全市",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "越式法國麵包（Bánh Mì）演變自法式長棍麵包。在地烘焙師為了適應當地氣候並讓外皮更酥脆、內部更蓬鬆，傳統上會在麵粉中混合什麼原料？",
+        "q_en": "Bánh Mì evolved from French baguettes. To make the crust airier and crispier in Vietnam, what traditional ingredient did local bakers mix into the wheat flour?",
+        "options": [
+          {
+            "zh": "加入木薯粉與蔗糖",
+            "en": "Adding tapioca starch and cane sugar"
+          },
+          {
+            "zh": "加入椰奶與椰子油",
+            "en": "Adding coconut milk and coconut oil"
+          },
+          {
+            "zh": "在麵團中加入米粉",
+            "en": "Adding rice flour into the dough"
+          },
+          {
+            "zh": "加入越南地瓜泥",
+            "en": "Adding mashed sweet potato"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "提示：這種主食作物在越南產量極大，能降低麵粉筋性，帶來輕盈酥脆感。",
+        "hint_en": "Hint: Vietnam's primary staple crop reduces gluten strength, creating a light, airy crunch."
+      },
+      "culture_card": {
+        "zh": "文化卡：Bánh Mì融合法越飲食精髓，20世紀中葉西貢烘焙師加入米粉改良麵團，使麵包外皮比傳統法式長棍更薄脆、內部更輕盈，適合夾入醃蘿蔔與抹醬。",
+        "en": "Culture Card: Bánh Mì fuses French and Vietnamese culinary traditions. Saigon bakers added rice flour to wheat dough to create a lighter, crispier crust suited to local tastes."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西貢中央郵政局",
+        "en": "Saigon Central Post Office"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "這座竣工於 19 世紀末的法式建築，其美麗的金屬鐵架穹頂常被誤傳是由艾菲爾設計，但實際上是由哪位法國建築師設計的？",
+        "q_en": "This late 19th-century French colonial building features a grand vaulted metal roof often misattributed to Gustave Eiffel. Who was the actual architect?",
+        "options": [
+          {
+            "zh": "阿爾弗雷德·福魯 (Alfred Foulhoux)",
+            "en": "Alfred Foulhoux"
+          },
+          {
+            "zh": "居斯塔夫·艾菲爾 (Gustave Eiffel)",
+            "en": "Gustave Eiffel"
+          },
+          {
+            "zh": "保羅·杜默 (Paul Doumer)",
+            "en": "Paul Doumer"
+          },
+          {
+            "zh": "亨利·帕爾芒捷 (Henri Parmentier)",
+            "en": "Henri Parmentier"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "雖然金屬結構極具艾菲爾風格，但官方記錄的首席總建築師另有其人。",
+        "hint_en": "While the ironwork resembles Eiffel's style, official records attribute the design to another chief architect."
+      },
+      "culture_card": {
+        "zh": "西貢中央郵政局由法國建築師 Alfred Foulhoux 設計，建於 1886 至 1891 年間。雖然許多旅遊指南誤傳其穹頂出自艾菲爾之手，但艾菲爾僅設計了該建築早期的鋼骨結構構想，整體建築是由 Foulhoux 完成設計。",
+        "en": "Designed by French architect Alfred Foulhoux and built between 1886 and 1891, the Post Office is famous for its eclectic architectural style. Although often credited to Gustave Eiffel, historical research confirms Foulhoux was the main designer."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西貢聖母主教座堂",
+        "en": "Notre-Dame Cathedral Basilica of Saigon"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "俗稱「紅教堂」的西貢聖母主教座堂，建造時所使用的紅色外牆磚瓦全部是由法國哪一座城市特地海運而來，歷經百年依然鮮豔？",
+        "q_en": "The famous 'Red Church' had all its distinctive red exterior bricks imported from which French city during its construction?",
+        "options": [
+          {
+            "zh": "馬賽 (Marseille)",
+            "en": "Marseille"
+          },
+          {
+            "zh": "巴黎 (Paris)",
+            "en": "Paris"
+          },
+          {
+            "zh": "里昂 (Lyon)",
+            "en": "Lyon"
+          },
+          {
+            "zh": "波爾多 (Bordeaux)",
+            "en": "Bordeaux"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座法國南部港口城市以出口優質建築磚瓦與橄欖油香皂聞名。",
+        "hint_en": "This southern French port city is famous for exporting quality building materials and olive oil soap."
+      },
+      "culture_card": {
+        "zh": "西貢聖母主教座堂建於 1877 至 1880 年間，所有建材均來自法國。外牆的紅磚全部由法國馬賽（Marseille）海運至越南，品質極佳且不長苔蘚，經過了一百多年依然保留鮮豔的紅磚原色。",
+        "en": "Built between 1877 and 1880, all materials for the cathedral were shipped from France. The red bricks were specially manufactured in Marseille; they have retained their vibrant reddish hue for over a century without accumulating moss."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "統一宮",
+        "en": "Independence Palace"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1975 年 4 月 30 日，北越軍隊的坦克衝破統一宮大門，象徵越南戰爭正式結束。當時第一台衝破中央大門的坦克編號是多少？",
+        "q_en": "On April 30, 1975, North Vietnamese tanks crashed through the gates of the palace, signaling the end of the Vietnam War. What was the number of the first tank to break through the main gate?",
+        "options": [
+          {
+            "zh": "390 號",
+            "en": "Tank 390"
+          },
+          {
+            "zh": "843 號",
+            "en": "Tank 843"
+          },
+          {
+            "zh": "101 號",
+            "en": "Tank 101"
+          },
+          {
+            "zh": "555 號",
+            "en": "Tank 555"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "雖然 843 號坦克先撞擊側門，但真正撞倒正門進入的是 3 字開頭的三位數坦克。",
+        "hint_en": "Tank 843 struck the side gate first, but a 3-digit tank starting with 3 broke the main front gate."
+      },
+      "culture_card": {
+        "zh": "1975 年 4 月 30 日西貢陷落時，北越第 203 坦克旅的 390 號 T-54 坦克衝破了總統府（今統一宮）正門，宣告南越政權覆滅與越戰結束。現在統一宮草坪上展示著當時該型號坦克的複製模型。",
+        "en": "On April 30, 1975, North Vietnamese T-54 Tank 390 crashed through the main iron gate of the Presidential Palace, marking the fall of Saigon and the end of the Vietnam War. Replicas of the iconic tanks are displayed on the palace grounds."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越式法國麵包由來",
+        "en": "History of Bánh Mì"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "越南著名的街頭美食「越式法國麵包」（Bánh mì），在演變成今日外酥內輕盈的口感過程中，麵團中加入了哪種在地麵粉？",
+        "q_en": "Vietnamese Bánh Mì evolved from the French baguette to become lighter and crispier. Which local flour was blended into the dough to achieve this unique texture?",
+        "options": [
+          {
+            "zh": "米粉",
+            "en": "Rice flour"
+          },
+          {
+            "zh": "綠豆粉",
+            "en": "Mung bean flour"
+          },
+          {
+            "zh": "地瓜粉",
+            "en": "Sweet potato flour"
+          },
+          {
+            "zh": "樹薯粉",
+            "en": "Tapioca starch"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "越南是世界主要的稻米生產國，在地主食融入了法式烘焙中。",
+        "hint_en": "Vietnam is a major rice producer, and its staple crop was integrated into French baking."
+      },
+      "culture_card": {
+        "zh": "法國人引進法棍麵包（Baguette）後，越南人在麵團中摻入一定比例的米粉（Rice flour），降低了麩質含量，使麵包外皮更加酥脆、內部空靈輕盈，並夾入豬肝醬、越南紮肉與醃蘿蔔，成為獨特的 Bánh mì。",
+        "en": "Originally introduced by the French, local bakers modified the recipe by mixing rice flour with wheat flour. This reduced gluten, creating a airier interior and crispier crust suited for tropical humidity, giving rise to the modern Bánh Mì."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "堤岸華埠",
+        "en": "Cholon Chinatown"
+      },
+      "area": {
+        "zh": "第五郡",
+        "en": "District 5"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "胡志明市第 5 郡的「堤岸」（Cholon）是全球著名的華埠。在 18 世紀末，最初聚集於此建立商業城鎮的華人移民主要背景為何？",
+        "q_en": "Cholon in District 5 is one of the world's largest Chinatowns. What was the primary background of the Chinese immigrants who founded this commercial settlement in the late 18th century?",
+        "options": [
+          {
+            "zh": "明朝遺民與廣東福建商人",
+            "en": "Ming dynasty loyalists and merchants from Guangdong/Fujian"
+          },
+          {
+            "zh": "清朝派駐的官兵",
+            "en": "Qing dynasty imperial guards"
+          },
+          {
+            "zh": "修築鐵路的苦力",
+            "en": "Railway construction laborers"
+          },
+          {
+            "zh": "逃離二戰的難民",
+            "en": "WWII refugees"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "包含「反清復明」的反抗勢力支持者，以及沿海一帶的貿易商人。",
+        "hint_en": "Includes supporters of the 'Anti-Qing' movement along with coastal trading merchants."
+      },
+      "culture_card": {
+        "zh": "1778 年左右，因避開西山朝戰亂，原住在邊和（Biên Hòa）的華人移民（多為明朝遺民明鄉人及廣東、福建籍商人）遷移至此建立新市鎮，因為沿河設有防洪大堤與市場，故被稱為「堤岸」（Cholon，意為大市場）。",
+        "en": "Around 1778, Chinese refugees and traders (many loyal to the fallen Ming dynasty) resettled from Biên Hòa to this area during the Tây Sơn rebellion. They built a thriving trading post along the riverbank, named Cholon ('Big Market')."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "玉皇殿",
+        "en": "Jade Emperor Pagoda"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "興建於 1909 年的玉皇殿是當地香火鼎盛的道教與佛教寺廟，廟內水池養有許多民眾放生的動物，因而又被稱為何種寺廟？",
+        "q_en": "Built in 1909, the Jade Emperor Pagoda is a vibrant Taoist/Buddhist temple famous for ponds filled with released animals. What is its popular nickname?",
+        "options": [
+          {
+            "zh": "烏龜廟",
+            "en": "Tortoise Pagoda"
+          },
+          {
+            "zh": "靈蛇廟",
+            "en": "Snake Temple"
+          },
+          {
+            "zh": "白鴿寺",
+            "en": "Pigeon Temple"
+          },
+          {
+            "zh": "祥龍宮",
+            "en": "Dragon Palace"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種長壽爬行類動物在廟內前庭的水池中數量極多。",
+        "hint_en": "This long-lived reptile species fills the courtyard ponds in large numbers."
+      },
+      "culture_card": {
+        "zh": "玉皇殿（Phước Hải Tự）由廣東華僑社群建立，祀奉玉皇大帝。院內設有烏龜池，信徒會買龜放生以祈求長壽與好運，因此西方遊客與當地人常稱其為「烏龜廟」（Tortoise Pagoda）。美國前總統歐巴馬 2016 年造訪越南時也曾參觀此處。",
+        "en": "Built by the Cantonese community, the temple honors the Jade Emperor. It features large courtyard ponds populated by hundreds of turtles released by worshippers seeking longevity and good fortune, earning it the nickname 'Tortoise Pagoda'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越南咖啡文化",
+        "en": "Vietnamese Coffee Culture"
+      },
+      "area": {
+        "zh": "全市",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "越南獨創的「冰牛奶咖啡」（Cà phê sữa đá）使用煉乳代替鮮奶，當初在法治時期普及的最主要歷史與地理因素是什麼？",
+        "q_en": "Vietnamese iced coffee with condensed milk (Cà phê sữa đá) is world-famous. What was the main historical reason for using condensed milk instead of fresh milk?",
+        "options": [
+          {
+            "zh": "鮮奶在熱帶氣候易變質且當時乳牛稀少昂貴",
+            "en": "Fresh milk spoiled easily in the tropical heat and dairy cows were scarce"
+          },
+          {
+            "zh": "法國政府強制規定外銷煉乳的配額",
+            "en": "French authorities mandated quotas for imported condensed milk"
+          },
+          {
+            "zh": "越南傳統醫學認為鮮奶會引發瘴氣",
+            "en": "Traditional medicine claimed fresh milk caused tropical illness"
+          },
+          {
+            "zh": "羅布斯塔豆無法與鮮奶融合",
+            "en": "Robusta coffee beans could not blend properly with fresh milk"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "冷藏設備未普及前的熱帶地區，保存鮮奶非常困難。",
+        "hint_en": "Before refrigeration, storing fresh dairy in a humid tropical environment was nearly impossible."
+      },
+      "culture_card": {
+        "zh": "19 世紀法治時期，法國人將咖啡引進越南，但當時越南極度缺乏鮮奶且熱帶氣候容易變質。法國人與在地人改用易於常溫保存且極甜的罐裝煉乳（Condensed milk），意外與濃烈的羅布斯塔（Robusta）咖啡豆形成絕配。",
+        "en": "Introduced by the French in the 19th century, coffee became a staple. Because fresh dairy was scarce and spoiled quickly in Vietnam's tropical heat, sweetened condensed milk was used instead. Its rich sweetness perfectly balanced the bitter Robusta beans."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "濱城市場",
+        "en": "Bến Thành Market"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "濱城市場南門頂部的巨型鐘樓是胡志明市的重要地標。請問市場名稱「Bến Thành」在越南語中的原始字面意義為何？",
+        "q_en": "Bến Thành Market's south clock tower is a famous landmark. What does the name 'Bến Thành' literally translate to in Vietnamese?",
+        "options": [
+          {
+            "zh": "城池渡口",
+            "en": "Citadel Wharf"
+          },
+          {
+            "zh": "皇家大集",
+            "en": "Royal Grand Market"
+          },
+          {
+            "zh": "西貢之眼",
+            "en": "Eye of Saigon"
+          },
+          {
+            "zh": "繁榮之港",
+            "en": "Harbor of Prosperity"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "Bến 代表碼頭/渡口，Thành 代表城堡/城池。",
+        "hint_en": "'Bến' means harbor/wharf, and 'Thành' refers to a citadel or fortress wall."
+      },
+      "culture_card": {
+        "zh": "濱城市場南門頂部的巨型鐘樓是胡志明市的重要地標。請問市場名稱「Bến Thành」在越南語中的原始字面意義為何？",
+        "en": "Bến Thành Market's south clock tower is a famous landmark. What does the name 'Bến Thành' literally translate to in Vietnamese?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "在地文化禁忌",
+        "en": "Local Etiquette and Taboos"
+      },
+      "area": {
+        "zh": "全市",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在越南傳統社交與家庭禮儀中，若前往在地人家中做客或與長輩相處，下列哪一種行為通常被視為極不禮貌的禁忌？",
+        "q_en": "In traditional Vietnamese etiquette, which of the following actions is considered disrespectful or rude when visiting a local home or interacting with elders?",
+        "options": [
+          {
+            "zh": "跨過正坐在地上的人身體或雙腿",
+            "en": "Stepping over someone sitting or lying on the floor"
+          },
+          {
+            "zh": "接遞物品時使用雙手",
+            "en": "Using both hands to hand over an item"
+          },
+          {
+            "zh": "進入室內前自動脫鞋",
+            "en": "Taking off shoes before entering a home"
+          },
+          {
+            "zh": "用完餐後將雙膝微彎表示感謝",
+            "en": "Slightly bowing your head after a meal"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "越南人認為腳底是不潔的，隨意跨越別人的身體在傳統上被視為不敬。",
+        "hint_en": "Vietnamese culture views feet as the lowest part of the body; stepping over someone is rude."
+      },
+      "culture_card": {
+        "zh": "在越南傳統觀念中，腳被認為是不潔的部位。跨過坐在或躺在地上的人（尤其是長輩或小孩）被視為大不敬，甚至會被認為帶來厄運。若需要通過，應客氣地請對方讓開或繞道而行。",
+        "en": "In Vietnamese customs, stepping over a person sitting or lying on the floor is a major faux pas. It is considered disrespectful to their personal energy and body. Always ask the person to move or politely walk around them."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越南河粉文化",
+        "en": "Pho Culinary History"
+      },
+      "area": {
+        "zh": "全市",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "越南河粉（Phở）源自北越，傳入西貢後發展出「南派河粉」。相較於北派清淡原味，下列何者是南派河粉的顯著特色？",
+        "q_en": "Originating in Northern Vietnam, Pho evolved into a Southern style after reaching Saigon. Compared to the minimalist Northern version, what defines Southern Pho (Phở Sài Gòn)?",
+        "options": [
+          {
+            "zh": "湯頭甜度較高並附上生菜盤與黑椒甜麵醬",
+            "en": "Sweeter broth served with a plate of fresh herbs and hoisin/chili sauces"
+          },
+          {
+            "zh": "完全不加香草只加大量青蔥與老薑",
+            "en": "Clear broth with only green onions and ginger, no herbs"
+          },
+          {
+            "zh": "湯頭只用海鮮熬煮不使用牛肉豬骨",
+            "en": "Seafood-only broth without beef or pork bones"
+          },
+          {
+            "zh": "使用極粗的圓形稻米麵條",
+            "en": "Thick round rice noodles instead of flat noodles"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "南部人口味偏甜，且喜歡隨桌附贈大量九層塔、豆芽菜與擠壓醬料。",
+        "hint_en": "Southern palates prefer sweeter flavors, accompanied by a generous plate of herbs, bean sprouts, and table sauces."
+      },
+      "culture_card": {
+        "zh": "1954 年南北越分治後，大量北越人南下西貢，將 Phở 帶入南越。西貢人調整了口味，在湯頭中加入冰糖調甜，並配上龐大的香草盤（九層塔、鵝觀草、豆芽菜）以及甜麵醬（Tương đen）與辣醬，形成今日享譽國際的南派河粉。",
+        "en": "After 1954, Northern migrants brought Pho to Saigon. Southerners adapted it by sweetening the broth and adding a vibrant platter of fresh herbs (Thai basil, saw-tooth herb, bean sprouts) along with hoisin and chili sauces, creating the Southern-style Pho."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西貢中央郵局",
+        "en": "Saigon Central Post Office"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於第一郡的西貢中央郵局落成於19世紀末，內部擁有雄偉的拱頂與鐵製骨架。這座經典建築的金屬結構設計與法國哪位大師有關？",
+        "q_en": "Completed in the late 19th century, the Saigon Central Post Office features a grand vaulted ceiling and steel framework. Which French master engineered its metallic structure?",
+        "options": [
+          {
+            "zh": "居斯塔夫·艾菲爾",
+            "en": "Gustave Eiffel"
+          },
+          {
+            "zh": "勒·柯布西耶",
+            "en": "Le Corbusier"
+          },
+          {
+            "zh": "奧古斯特·羅丹",
+            "en": "Auguste Rodin"
+          },
+          {
+            "zh": "查爾斯·加尼葉",
+            "en": "Charles Garnier"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他也是巴黎經典地標「艾菲爾鐵塔」的總設計師。",
+        "hint_en": "He is also the master engineer behind Paris's iconic Eiffel Tower."
+      },
+      "culture_card": {
+        "zh": "西貢中央郵局融合了哥德式與法式殖民風格，內部的鐵製拱頂構架即由居斯塔夫·艾菲爾的工程事務所設計，展現了19世紀工業革命時期雄偉的鐵路車站風格。",
+        "en": "Combining Gothic and French colonial styles, the interior steel vaulted roof was designed by Gustave Eiffel's engineering firm, reflecting grand 19th-century industrial station architecture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "統一宮（獨立宮）",
+        "en": "Independence Palace"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1975年4月30日，北越軍隊的坦克衝破獨立宮大門，標誌著越南戰爭的結束與政權轉移。請問當時衝破大門的代表性載具是什麼？",
+        "q_en": "On April 30, 1975, North Vietnamese forces breached the gates of the Independence Palace, marking the end of the Vietnam War. What famous vehicle broke through the gate?",
+        "options": [
+          {
+            "zh": "T-54 坦克",
+            "en": "T-54 Tank"
+          },
+          {
+            "zh": "悍馬軍車",
+            "en": "Humvee"
+          },
+          {
+            "zh": "蒸氣火車頭",
+            "en": "Steam Locomotive"
+          },
+          {
+            "zh": "裝甲運兵車",
+            "en": "Armored Personnel Carrier"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一款蘇聯製造的主戰坦克，至今宮內花園仍展示同型號紀念車。",
+        "hint_en": "It was a Soviet-built main battle tank; replicas are still displayed in the palace gardens today."
+      },
+      "culture_card": {
+        "zh": "1975年4月30日早上，編號843與390的蘇聯製T-54/55坦克衝破獨立宮鐵門，南越政權隨即宣佈無條件投降，西貢隨後正式改名為胡志明市。",
+        "en": "On April 30, 1975, Soviet-built T-54/55 tanks crashed through the gates, leading to South Vietnam's surrender and the renaming of Saigon to Ho Chi Minh City."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西貢聖母大教堂（紅教堂）",
+        "en": "Notre-Dame Cathedral Basilica of Saigon"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西貢聖母大教堂的外牆呈現鮮豔的磚紅色，且歷經逾百年仍未褪色。這些特殊的紅磚當初是從哪裡特地海運至西貢的？",
+        "q_en": "Saigon Notre-Dame Cathedral is famous for its vibrant red exterior that hasn't faded over a century. Where were these special red bricks originally imported from?",
+        "options": [
+          {
+            "zh": "法國馬賽",
+            "en": "Marseille, France"
+          },
+          {
+            "zh": "英國倫敦",
+            "en": "London, UK"
+          },
+          {
+            "zh": "荷蘭阿姆斯特丹",
+            "en": "Amsterdam, Netherlands"
+          },
+          {
+            "zh": "印度加爾各答",
+            "en": "Kolkata, India"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "建造時的所有建築材料均來自當時殖民母國的南部大港。",
+        "hint_en": "All construction materials were shipped directly from a major southern port in France."
+      },
+      "culture_card": {
+        "zh": "紅教堂於1880年竣工，所使用的紅磚全數由法國馬賽海運而來。其品質極佳，歷經百餘年風雨仍保持鮮紅且不上苔蘚，成為西貢最具代表性的殖民建築。",
+        "en": "Completed in 1880, all red bricks were imported from Marseille, France. Their high quality has preserved their vibrant red color without moss growth for over a century."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "堤岸（華人街）",
+        "en": "Cholon (Chinatown)"
+      },
+      "area": {
+        "zh": "第五郡",
+        "en": "District 5"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "胡志明市的「堤岸」地區是全越南最大的華人聚落。早在18世紀末，華人移民便在此建立繁榮商埠，請問「Chợ Lớn」在越語中的字面原意是什麼？",
+        "q_en": "Cholon in District 5 is Vietnam's largest Chinatown. Settled by Chinese immigrants in the late 18th century, what does the name 'Chợ Lớn' literally mean in Vietnamese?",
+        "options": [
+          {
+            "zh": "大市場",
+            "en": "Big Market"
+          },
+          {
+            "zh": "紅河灣",
+            "en": "Red River Bay"
+          },
+          {
+            "zh": "黃金港",
+            "en": "Golden Port"
+          },
+          {
+            "zh": "平安街",
+            "en": "Peaceful Street"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個名字直接反映了該區域盛大的商品交易與市集規模。",
+        "hint_en": "The name directly reflects the immense size and commercial activity of the local marketplace."
+      },
+      "culture_card": {
+        "zh": "「Chợ」意為市場，「Lớn」意為巨大。堤岸保存了許多閩粵風格的會館與廟宇（如天后宮），融合了粵、潮州、客家等地的移民飲食與民間信仰。",
+        "en": "'Chợ' means market and 'Lớn' means big. Cholon preserves rich Chinese heritage with historic assembly halls, temples like Thien Hau Temple, and diverse Cantonese and Teochew traditions."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越式法國麵包",
+        "en": "Bánh mì"
+      },
+      "area": {
+        "zh": "全市",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "越南名吃「越式法包 (Bánh mì)」演變自法國長棍麵包。在地師傅在麵團中混合了哪種在地食材，使麵包口感比傳統法包更加輕盈外酥內軟？",
+        "q_en": "The iconic street food 'Bánh mì' evolved from the French baguette. What local ingredient did Vietnamese bakers blend into dough to make it lighter and crispier?",
+        "options": [
+          {
+            "zh": "米粉",
+            "en": "Rice flour"
+          },
+          {
+            "zh": "椰漿",
+            "en": "Coconut milk"
+          },
+          {
+            "zh": "樹薯粉",
+            "en": "Cassava starch"
+          },
+          {
+            "zh": "糯米釀",
+            "en": "Sticky rice wine"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種穀物是越南人最主要的主食與農作物原料。",
+        "hint_en": "This staple grain forms the backbone of traditional Vietnamese agriculture and daily meals."
+      },
+      "culture_card": {
+        "zh": "20世紀中期西貢麵包師引進米粉混入小麥麵粉中，並調整發酵工藝，打造出外皮極致脆薄、內部鬆軟空靈的Bánh mì，搭配豬肝醬與醃蘿蔔，成為全球知名的小吃。",
+        "en": "Mid-20th century Saigon bakers added rice flour to wheat dough, creating Bánh mì's signature light interior and ultra-crispy crust, paired with pâté and pickled vegetables."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "越式冰牛奶咖啡",
+        "en": "Vietnamese Iced Coffee (Cà phê sữa đá)"
+      },
+      "area": {
+        "zh": "全市",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "經典的「越式冰牛奶咖啡」歷史悠久。在法國殖民時期，因鮮奶難以保存且昂貴，在地人改用哪種乳製品與苦濃咖啡調和，創造出獨特風味？",
+        "q_en": "Traditional Vietnamese iced coffee (Cà phê sữa đá) has a long history. Due to a scarcity of fresh milk in the colonial era, what dairy substitute became the signature ingredient?",
+        "options": [
+          {
+            "zh": "甜煉乳",
+            "en": "Sweetened condensed milk"
+          },
+          {
+            "zh": "全脂奶粉",
+            "en": "Whole milk powder"
+          },
+          {
+            "zh": "椰子淡奶",
+            "en": "Evaporated coconut milk"
+          },
+          {
+            "zh": "起司乳酪",
+            "en": "Cream cheese"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種鐵罐裝乳製品甜度極高、耐常溫保存。",
+        "hint_en": "This canned product is heavily sweetened and long-lasting without refrigeration."
+      },
+      "culture_card": {
+        "zh": "法國人引進咖啡樹後，西貢居民因缺乏鮮奶冷藏技術，改以易保存的甜煉乳為基底，完美中和了羅布斯塔（Robusta）豆的苦濃味，演變成最具越南代表性的咖啡文化。",
+        "en": "Introduced during French colonization, sweetened condensed milk replaced hard-to-preserve fresh milk, balancing the intense bitterness of Robusta beans into a unique national beverage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "耶穌聖心堂（粉紅教堂）",
+        "en": "Tân Định Church (Pink Church)"
+      },
+      "area": {
+        "zh": "第三郡",
+        "en": "District 3"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "第三郡熱門地標「新定教堂（粉紅教堂）」建於19世紀末。這座教堂並非一開始就是粉紅色，請問是在哪一年的大規模修繕中才首次塗刷上夢幻粉紅色外牆？",
+        "q_en": "Tân Định Church in District 3 is famous for its bright pink facade. Built in the late 19th century, in which year was the church first painted pink during a major renovation?",
+        "options": [
+          {
+            "zh": "1957年",
+            "en": "1957"
+          },
+          {
+            "zh": "1910年",
+            "en": "1910"
+          },
+          {
+            "zh": "1975年",
+            "en": "1975"
+          },
+          {
+            "zh": "1998年",
+            "en": "1998"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "時間點發生在20世紀50年代末期的南越時期。",
+        "hint_en": "It took place during the South Vietnam era in the late 1950s."
+      },
+      "culture_card": {
+        "zh": "新定教堂於1876年完工，融合羅馬式與巴洛克建築風格。1957年進行擴建修繕時，教堂內外牆面皆被塗上耀眼的粉紅色，自此成為西貢最浪漫的地標建築之一。",
+        "en": "Completed in 1876 with Romanesque and Baroque styles, Tân Định Church was painted completely pink during a 1957 renovation, turning it into one of Saigon's most striking religious sites."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "古芝地道",
+        "en": "Củ Chi Tunnels"
+      },
+      "area": {
+        "zh": "古芝區",
+        "en": "Củ Chi District"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "越戰期間，古芝地道防禦網長達兩百多公里。地下網絡中設有廚房，為了防止敵機發覺炊煙，游擊隊採用了哪種特殊的排煙設計？",
+        "q_en": "During the Vietnam War, the Củ Chi Tunnels spanned over 200 km. To prevent enemy aircraft from spotting cooking smoke, what ingenious exhaust system did the Viet Cong use?",
+        "options": [
+          {
+            "zh": "黃樟廚房（地下多孔散煙）",
+            "en": "Hoàng Cầm stove (underground smoke dispersion)"
+          },
+          {
+            "zh": "水冷凝結管道",
+            "en": "Water-cooling condensation pipes"
+          },
+          {
+            "zh": "高空竹管煙囪",
+            "en": "High-altitude bamboo chimneys"
+          },
+          {
+            "zh": "深井火藥吸收池",
+            "en": "Deep-well powder absorption pits"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種將煙霧通過地下數十公尺長的多孔溝渠慢慢擴散、讓煙沉降消散的地下爐灶。",
+        "hint_en": "This specialized underground stove dissipated smoke through long, porous earthen trenches until it vanished like ground mist."
+      },
+      "culture_card": {
+        "zh": "「黃樟灶 (Bếp Hoàng Cầm)」能在煮飯時將煙霧引入長條形地下煙道慢慢冷凝沉降，從地面冒出時已變為薄霧散去，極大地掩護了地道內游擊隊的生活與作戰。",
+        "en": "The Hoàng Cầm stove channeled cooking smoke through long underground branches, cooling and diffusing it so it dissipated like natural ground mist, hiding military positions from aerial reconnaissance."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "檳城市場",
+        "en": "Bến Thành Market"
+      },
+      "area": {
+        "zh": "第一郡",
+        "en": "District 1"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "檳城市場是西貢具代表性的地標之一，其大門上方設有一座顯眼的四面時鐘塔。請問這座經典的現址市場建築是由法國殖民政府於哪一年興建完成的？",
+        "q_en": "Bến Thành Market is a quintessential Saigon landmark featuring a prominent four-faced clock tower over its entrance. In which year was this iconic market structure opened by French authorities?",
+        "options": [
+          {
+            "zh": "1914年",
+            "en": "1914"
+          },
+          {
+            "zh": "1859年",
+            "en": "1859"
+          },
+          {
+            "zh": "1945年",
+            "en": "1945"
+          },
+          {
+            "zh": "1968年",
+            "en": "1968"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "興建於第一次世界大戰爆發的年份。",
+        "hint_en": "It was completed in the year World War I broke out."
+      },
+      "culture_card": {
+        "zh": "檳城市場最早於19世紀初即存在於河畔，1912年遷至現址重建並於1914年落成。「Bến」代表渡口，「Thành」代表城堡，意指昔日城堡附近的渡口市場。",
+        "en": "The market originally operated near the riverbank. French authorities relocated and built the current facility in 1914. 'Bến' means harbor and 'Thành' means citadel, referencing its historical origins."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "hoc_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "灶神節與放生習俗",
+        "en": "Kitchen Gods Festival (Ông Táo)"
+      },
+      "area": {
+        "zh": "全市",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/hochiminh/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在胡志明市等越南南部地區，每年農曆臘月二十三「灶神節（Tết Táo Quân）」時，民眾習慣至西貢河畔釋放哪種動物，作為灶王爺昇天向玉帝稟報的座騎？",
+        "q_en": "On the 23rd day of the 12th lunar month during the Kitchen Gods Festival (Tết Táo Quân), locals release which living creature into rivers as a celestial mount for the Kitchen Gods?",
+        "options": [
+          {
+            "zh": "紅鯉魚",
+            "en": "Red Carp"
+          },
+          {
+            "zh": "綠頭龜",
+            "en": "Green Turtle"
+          },
+          {
+            "zh": "白鴿",
+            "en": "White Pigeon"
+          },
+          {
+            "zh": "青蛙",
+            "en": "Frog"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "民間傳說這種水生生物能在神力協助下躍過龍門化身為龍。",
+        "hint_en": "Myth holds that this aquatic creature can jump over the Dragon Gate and transform into a dragon."
+      },
+      "culture_card": {
+        "zh": "越南傳統民間信仰中，灶神（Ông Táo）會在臘月二十三騎乘紅鯉魚飛往天庭匯報人間善惡。胡志明市居民當天會買活鯉魚至水邊放生，祈求新的一年平安吉祥。",
+        "en": "According to Vietnamese folk beliefs, the Kitchen Gods ride red carp to heaven on the 23rd of the 12th lunar month to report household deeds. Locals release live red carp into rivers to wish for peace and prosperity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

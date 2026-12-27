@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "sha_hc027",
+    "sha_hc021",
+    "sha_hc047",
+    "sha_hc007",
+    "sha_hc048",
+    "sha_hc045",
+    "sha_hc049",
+    "sha_hc016",
+    "sha_hc014",
+    "sha_hc004",
+    "sha_hc010",
+    "sha_hc043",
+    "sha_hc009",
+    "sha_hc034",
+    "sha_hc025",
     "sha_343",
     "sha_240",
     "sha_341",
@@ -96,22 +111,7 @@
     "sha_460",
     "sha_484",
     "sha_330",
-    "sha_434",
-    "sha_493",
-    "sha_290",
-    "sha_060",
-    "sha_028",
-    "sha_393",
-    "sha_265",
-    "sha_480",
-    "sha_114",
-    "sha_441",
-    "sha_405",
-    "sha_270",
-    "sha_422",
-    "sha_300",
-    "sha_018",
-    "sha_108"
+    "sha_434"
   ],
   "spots": [
     {
@@ -30850,6 +30850,3056 @@
         "tip_zh": "適合正餐或分食｜點餐時可搭配一兩道招牌與解膩湯品或飲品（可點：炸豬排）",
         "tip_en": "Filling local meal · Works well as a main lunch or dinner stop in the area (Focus: noodles & broth)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "sha_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "外灘",
+        "en": "The Bund"
+      },
+      "area": {
+        "zh": "黃浦區",
+        "en": "Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "外灘建築群被譽為「萬國建築博覽群」。其中著名的上海海關大樓鐘樓，其報時音樂在歷史上曾歷經變革，目前所彈奏的曲目是什麼？",
+        "q_en": "The Bund is known as a museum of international architecture. The famous Custom House clock tower has changed its chiming tune over history. What tune does it play today?",
+        "options": [
+          {
+            "zh": "義勇軍進行曲",
+            "en": "March of the Volunteers"
+          },
+          {
+            "zh": "東方紅",
+            "en": "The East is Red"
+          },
+          {
+            "zh": "茉莉花",
+            "en": "Jasmine Flower"
+          },
+          {
+            "zh": "歌唱祖國",
+            "en": "Ode to the Motherland"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這首曲目是文革時期起開始使用的著名紅歌，鐘聲由大鐘與電子音響播放。",
+        "hint_en": "This famous red song has been played by the electronic chime mechanism since the Cultural Revolution era."
+      },
+      "culture_card": {
+        "zh": "上海海關大樓建成於1927年，其頂部的威斯敏斯特大鐘與倫敦大本鐘同出一門。報時曲曾從最初的《威斯敏斯特報時曲》改為《東方紅》，展現了時代變遷。",
+        "en": "Completed in 1927, the Shanghai Custom House features a clock based on Big Ben's design. Its chime was changed from 'Westminster Quarters' to 'The East is Red', reflecting historical shifts."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "武康大樓",
+        "en": "Wukang Building"
+      },
+      "area": {
+        "zh": "徐匯區",
+        "en": "Xuhui District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於徐匯區的「武康大樓」原名諾曼底公寓，是上海著名的地標建築。請問這座造型獨特的艦舟型建築是由哪一位著名的匈牙利籍建築師所設計的？",
+        "q_en": "Located in Xuhui District, the Wukang Building (formerly Normandie Apartments) is a famous landmark. Which renowned Hungarian-Slovak architect designed this unique vessel-shaped building?",
+        "options": [
+          {
+            "zh": "鄔達克",
+            "en": "László Hudec"
+          },
+          {
+            "zh": "貝聿銘",
+            "en": "I. M. Pei"
+          },
+          {
+            "zh": "萊特",
+            "en": "Frank Lloyd Wright"
+          },
+          {
+            "zh": "沙遜",
+            "en": "Victor Sassoon"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是近代塑造上海城市天際線的關鍵靈魂人物，國際飯店也是他的作品。",
+        "hint_en": "He is a key figure who shaped modern Shanghai's skyline, also known for designing the Park Hotel."
+      },
+      "culture_card": {
+        "zh": "武康大樓建於1924年，是上海最早的廊道式公寓。建築師鄔達克因應多條道路交會的狹角地形，將其設計為如遠洋郵輪般的艦頭造型，成為近代海派建築經典。",
+        "en": "Built in 1924, the Wukang Building is one of Shanghai's earliest flat-corridor apartment buildings. Architect László Hudec designed its wedge shape to fit the acute intersection angle, resembling a battlecruiser."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "豫園",
+        "en": "Yuyuan Garden"
+      },
+      "area": {
+        "zh": "黃浦區",
+        "en": "Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於上海老城廂的豫園是一座著名的江南古典園林。請問這座園林最早是在明代由哪一位官員為使其父母安度晚年而興建的私人園林？",
+        "q_en": "Located in Shanghai's Old City, Yuyuan Garden is a famous classical Jiangnan garden. Which Ming Dynasty official originally built it as a private retreat for his aging parents?",
+        "options": [
+          {
+            "zh": "潘允端",
+            "en": "Pan Yunduan"
+          },
+          {
+            "zh": "徐光啟",
+            "en": "Xu Guangqi"
+          },
+          {
+            "zh": "嚴嵩",
+            "en": "Yan Song"
+          },
+          {
+            "zh": "申時行",
+            "en": "Shen Shixing"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "園名中的「豫」字取「愉」悅老親之意，建造者曾任四川布政使。",
+        "hint_en": "The name 'Yu' implies pleasing elderly parents. The builder served as the governor of Sichuan."
+      },
+      "culture_card": {
+        "zh": "豫園始建於明嘉靖三十八年（1559年），四川布政使潘允端為「愉悅老親」而造。園內有江南三大名石之一的「玉玲瓏」，整座園林展現了明代私人園林的高度藝術成就。",
+        "en": "Built in 1559 by Ming official Pan Yunduan for his parents' happiness ('Yu' means pleasing/peaceful). It houses 'Yulinglong', one of the three famous stones of Jiangnan, reflecting exquisite Ming garden art."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "石庫門建築群",
+        "en": "Shikumen Longtang"
+      },
+      "area": {
+        "zh": "黃浦區",
+        "en": "Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "石庫門是上海獨特的傳統民居建築風格。這種將江南傳統四合院與西洋聯立式住宅結合的建築，其名稱「石庫門」中的「庫」字源自於何種方言動作？",
+        "q_en": "Shikumen is a unique traditional residential style in Shanghai. In the name 'Shikumen', which local dialect action does the word 'Ku' originate from?",
+        "options": [
+          {
+            "zh": "箍門（以石條包邊）",
+            "en": "Gu-men (enclosing with stone frames)"
+          },
+          {
+            "zh": "褲子（門形似褲）",
+            "en": "Ku-zi (trousers shape)"
+          },
+          {
+            "zh": "庫房（作倉庫用）",
+            "en": "Ku-fang (warehouse use)"
+          },
+          {
+            "zh": "酷愛（愛護門面）",
+            "en": "Ku-ai (cherishing the door)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "上海話中用石條「綁圍/包邊」門框的動作稱為「箍」，後諧音演變為這個字。",
+        "hint_en": "In Shanghainese, framing the door with stone strips is called 'Gu' (to encircle/bind), which morphed phonetically into this word."
+      },
+      "culture_card": {
+        "zh": "19世紀中葉起，上海出現以石料作門框、烏漆木門的聯排建築。吳語中將用石條「箍」住門框稱為「石箍門」，後因滬語諧音記為「石庫門」，象徵海派華洋雜處文化。",
+        "en": "Originating in the mid-19th century, these row houses used stone strips to frame black wooden doors. The Wu dialect action 'Gu' (to bind/frame) sounded like 'Ku', creating the name Shikumen."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "龍華寺",
+        "en": "Longhua Temple"
+      },
+      "area": {
+        "zh": "徐匯區",
+        "en": "Xuhui District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "龍華寺是上海歷史最悠久、規模最大的古剎。相傳這座千年古剎最早是由三國時期哪一位歷史人物為其母親祈福而始建的？",
+        "q_en": "Longhua Temple is Shanghai's oldest and largest ancient temple. According to legend, which Three Kingdoms figure first built it to pray for his mother's blessings?",
+        "options": [
+          {
+            "zh": "孫權",
+            "en": "Sun Quan"
+          },
+          {
+            "zh": "曹操",
+            "en": "Cao Cao"
+          },
+          {
+            "zh": "劉備",
+            "en": "Liu Bei"
+          },
+          {
+            "zh": "諸葛亮",
+            "en": "Zhuge Liang"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是東吳的建立者，曾稱帝於建業（今南京）。",
+        "hint_en": "He was the founder of the Eastern Wu kingdom, who declared himself emperor in Jianye (Nanjing)."
+      },
+      "culture_card": {
+        "zh": "傳說三國吳赤烏五年（242年），孫權為報答母恩而建龍華寺與龍華塔，賜名「慈氏塔」。龍華寺以龍華桃花與新年晚鐘聞名，是上海佛教信仰的核心地標。",
+        "en": "Legend says Sun Quan built Longhua Temple and Pagoda in 242 AD to honor his mother. Famous for its spring peach blossoms and New Year bell-striking, it is a key spiritual landmark in Shanghai."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "提籃橋歷史文化風貌區",
+        "en": "Tilanqiao Historic Area"
+      },
+      "area": {
+        "zh": "虹口區",
+        "en": "Hongkou District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "第二次世界大戰期間，上海虹口提籃橋地區曾接納了數萬名逃離納粹迫害的歐洲猶太移民，使上海獲得了什麼樣的歷史美譽？",
+        "q_en": "During WWII, Shanghai's Tilanqiao area sheltered tens of thousands of Jewish refugees escaping Nazi persecution. What historical moniker did Shanghai earn for this?",
+        "options": [
+          {
+            "zh": "東方諾亞方舟",
+            "en": "Noah's Ark of the East"
+          },
+          {
+            "zh": "遠東巴黎",
+            "en": "Paris of the East"
+          },
+          {
+            "zh": "太平洋明珠",
+            "en": "Pearl of the Pacific"
+          },
+          {
+            "zh": "亞洲避風港",
+            "en": "Haven of Asia"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "形容這座城市在戰爭浩劫中如聖經中的大船一般庇護了無辜的生命。",
+        "hint_en": "Refers to the Biblical vessel that saved lives during a catastrophic deluge."
+      },
+      "culture_card": {
+        "zh": "1930-1940年代，上海是全球極少數不需要簽證即可入境的城市之一。約2萬名猶太人在此避難，虹口提籃橋一帶成為「上海隔離島」，這段歷史讓上海被尊稱為「東方諾亞方舟」。",
+        "en": "In the 1930s-40s, Shanghai was one of the few places accepting refugees without visas. Around 20,000 Jewish people found refuge in Hongkou, earning Shanghai the title 'Noah's Ark of the East'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南翔饅頭店",
+        "en": "Nanxiang Steamed Bun Restaurant"
+      },
+      "area": {
+        "zh": "嘉定區 / 黃浦區",
+        "en": "Jiading / Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海代表性美食「南翔小籠包」發源於嘉定區南翔鎮。請問這道點心在清代光緒年間最初創製時，店家對外宣傳的名稱是什麼？",
+        "q_en": "Shanghai's iconic Nanxiang Xiaolongbao originated in Nanxiang Town. When it was first created during the Guangxu reign of the Qing Dynasty, what was its original commercial name?",
+        "options": [
+          {
+            "zh": "重肉饅頭",
+            "en": "Chongrou Mantou (Double-Meat Steamed Bun)"
+          },
+          {
+            "zh": "湯包小點",
+            "en": "Tangbao Xiaodian (Soup Dumpling Snack)"
+          },
+          {
+            "zh": "水晶包子",
+            "en": "Shuijing Baozi (Crystal Bun)"
+          },
+          {
+            "zh": "灌湯饅頭",
+            "en": "Guantang Mantou (Soup-filled Bun)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "因其餡多肉實、皮薄汁鮮，店家刻意強調肉餡份量充足而取名。",
+        "hint_en": "The shop owner emphasized the generous meat filling in its name."
+      },
+      "culture_card": {
+        "zh": "清光緒十年（1884年），南翔鎮日華軒點心店主黃明賢創製了「重肉饅頭」，因用小竹籠蒸熟且皮薄皮嫩，後人通稱為「南翔小籠包」，江南方言中至今仍習慣稱無餡或有餡蒸包為「饅頭」。",
+        "en": "Created in 1884 by Huang Mingxian in Nanxiang, it was named 'Chongrou Mantou' for its thick meat filling. Cooked in small bamboo steamers, it became famous worldwide as Xiaolongbao."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "徐家匯天主教堂",
+        "en": "Xujiahui Cathedral"
+      },
+      "area": {
+        "zh": "徐匯區",
+        "en": "Xuhui District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "徐家匯是上海著名的宗教與文化重鎮，其地名由來與明末一位與利瑪竇合譯《幾何原本》的高官兼天主教徒有關。請問這位關鍵人物是誰？",
+        "q_en": "Xujiahui is a cultural hub in Shanghai. Its name comes from a Ming Dynasty scholar-official and Catholic who co-translated Euclid's 'Elements' with Matteo Ricci. Who was he?",
+        "options": [
+          {
+            "zh": "徐光啟",
+            "en": "Xu Guangqi"
+          },
+          {
+            "zh": "徐霞客",
+            "en": "Xu Xiake"
+          },
+          {
+            "zh": "徐渭",
+            "en": "Xu Wei"
+          },
+          {
+            "zh": "徐世昌",
+            "en": "Xu Shichang"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是明朝禮部尚書，也是將西方近代科學引入中國的先驅之一。",
+        "hint_en": "He served as Minister of Rites in the Ming Dynasty and pioneered introducing Western science to China."
+      },
+      "culture_card": {
+        "zh": "明末文淵閣大學士徐光啟曾於此建立農莊並安葬於此，其後裔聚居於肇嘉浜與法華涇匯合處，故名「徐家匯」。這裡也是西學東漸與天主教在華傳播的重要基石。",
+        "en": "Xu Guangqi established a farm and was buried here. His descendants settled around the river junction, giving rise to the name 'Xujiahui' (Xu Family Junction), a major cradle of Western learning in China."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "靜安寺",
+        "en": "Jing'an Temple"
+      },
+      "area": {
+        "zh": "靜安區",
+        "en": "Jing'an District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於繁忙商圈的靜安寺建寺歷史悠久，原名「重元寺」。請問這座古寺是在哪一個朝代年間，因江岸塌陷才遷建至現今的南京西路位置？",
+        "q_en": "Jing'an Temple in downtown Shanghai was originally named Chongyuan Temple. During which dynasty was it relocated to its current Nanjing West Road location due to riverbank erosion?",
+        "options": [
+          {
+            "zh": "南宋",
+            "en": "Southern Song Dynasty"
+          },
+          {
+            "zh": "唐朝",
+            "en": "Tang Dynasty"
+          },
+          {
+            "zh": "明朝",
+            "en": "Ming Dynasty"
+          },
+          {
+            "zh": "清朝",
+            "en": "Qing Dynasty"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "遷寺時間約在西元1216年（嘉定九年），當時南方的宋朝正與金朝對峙。",
+        "hint_en": "The relocation occurred around 1216 AD, during the period when the southern empire faced the Jin Dynasty."
+      },
+      "culture_card": {
+        "zh": "靜安寺最早可追溯至三國東吳時期（赤烏五年），原位於吳淞江北岸。南宋嘉定九年（1216年），因江水侵蝕岸塌，寺宇遷至現在的靜安寺涌泉處，成就了今日繁華商圈中的黃金古剎。",
+        "en": "First built during the Three Kingdoms (242 AD) along the Wusong River, the temple was moved to its present location in 1216 (Southern Song) after river erosion destroyed its original site."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "百樂門",
+        "en": "Paramount Hall"
+      },
+      "area": {
+        "zh": "靜安區",
+        "en": "Jing'an District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於靜安區的「百樂門」曾在1930年代被譽為「遠東第一樂府」。這座摩登的娛樂場所在當時創下了許多紀錄，其中最著名的建築特色為何？",
+        "q_en": "Paramount Hall was famed as the 'No.1 Dance Hall of the Far East' in the 1930s. What was its most famous innovative architectural feature at the time?",
+        "options": [
+          {
+            "zh": "彈簧地板",
+            "en": "Sprung wooden dance floor"
+          },
+          {
+            "zh": "水上舞池",
+            "en": "Floating water dance pool"
+          },
+          {
+            "zh": "旋轉餐廳",
+            "en": "Revolving restaurant"
+          },
+          {
+            "zh": "全玻璃穹頂",
+            "en": "Full glass dome"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種特殊設計能讓舞者在跳舞踩踏時感到極佳的彈性與舒適度。",
+        "hint_en": "This structural design absorbed shocks and gave dancers an effortless bounce while dancing."
+      },
+      "culture_card": {
+        "zh": "百樂門建成於1933年，引進了當時全中國獨一無二的「彈簧舞池地板」，舞客起舞時地板會隨之震顫彈跳。張愛玲、陳納德與白先勇等名人都曾在此留下歲月足跡。",
+        "en": "Opened in 1933, the Paramount featured China's first sprung dance floor, which gently flexed under foot. It was the social epicenter for 1930s Shanghai celebrities, tycoons, and cultural figures."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "和平飯店",
+        "en": "Peace Hotel"
+      },
+      "area": {
+        "zh": "黃浦區外灘",
+        "en": "The Bund, Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "坐落於外灘的和平飯店北樓曾稱為沙遜大廈，其頂部的綠色錐形屋頂十分醒目。請問這座於1929年落成的地標建築，主要採用了當時西方極為流行的哪種建築風格？",
+        "q_en": "The North Building of Peace Hotel on the Bund, formerly Sassoon House, is famous for its green pyramidal roof. Completed in 1929, which popular Western architectural style does it represent?",
+        "options": [
+          {
+            "zh": "裝飾風藝術（Art Deco）",
+            "en": "Art Deco"
+          },
+          {
+            "zh": "巴洛克風格",
+            "en": "Baroque"
+          },
+          {
+            "zh": "哥德復興式",
+            "en": "Gothic Revival"
+          },
+          {
+            "zh": "拜占庭式",
+            "en": "Byzantine"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種風格強調幾何線條與現代感，上海曾是全球擁有此風格建築最多的城市之一。",
+        "hint_en": "This style emphasizes geometric lines and modernity; Shanghai once had one of the highest concentrations of these buildings in the world."
+      },
+      "culture_card": {
+        "zh": "和平飯店北樓（沙遜大廈）由沙遜爵士興建，是上海首批裝飾風藝術（Art Deco）建築代表，其19米高的墨綠色銅皮金字塔屋頂至今仍是外灘天際線的標誌。",
+        "en": "Built by Sir Victor Sassoon, the North Building of the Peace Hotel is a landmark of Art Deco architecture in Shanghai, iconic for its 19-meter green copper pyramidal roof."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南翔饅頭店（豫園）",
+        "en": "Nanxiang Steamed Bun Restaurant (Yu Garden)"
+      },
+      "area": {
+        "zh": "黃浦區豫園",
+        "en": "Yu Garden, Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "知名點心南翔小籠包歷史悠久，深受在地人與遊客喜愛。請問這種以皮薄汁多著稱的傳統小吃，最初起源於上海的哪一個古鎮，後來才在豫園商業區大放異彩？",
+        "q_en": "The famous Nanxiang Xiaolongbao is renowned for its thin skin and savory broth. In which ancient Shanghai town did this traditional dim sum originate before flourishing in Yu Garden?",
+        "options": [
+          {
+            "zh": "南翔古鎮",
+            "en": "Nanxiang Town"
+          },
+          {
+            "zh": "朱家角古鎮",
+            "en": "Zhujiajiao Town"
+          },
+          {
+            "zh": "七寶古鎮",
+            "en": "Qibao Town"
+          },
+          {
+            "zh": "楓涇古鎮",
+            "en": "Fengjing Town"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "地名已直接包含在這種小籠包的名稱開頭中。",
+        "hint_en": "The place name is directly included at the beginning of the dish's name."
+      },
+      "culture_card": {
+        "zh": "清朝同治年間，南翔鎮人黃明賢創製「重肉小籠糕團」，後演變為南翔小籠包。光緒年間其後人將店鋪開至城隍廟（豫園），使其成為海派點心代表。",
+        "en": "Originating in the Tongzhi era of the Qing Dynasty by Huang Mingxian in Nanxiang Town, Xiaolongbao was brought to the Yu Garden area during the Guangxu era, becoming an iconic Shanghainese snack."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新天地石庫門建築群",
+        "en": "Xintiandi Shikumen Block"
+      },
+      "area": {
+        "zh": "黃浦區新天地",
+        "en": "Xintiandi, Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "石庫門是上海獨特的民居建築形態，結合了江南傳統四合院與西方聯排住宅的特色。請問石庫門建築名稱中的「石庫門」，主要源自於其入口處的何種顯著設計特徵？",
+        "q_en": "Shikumen is a unique Shanghai residential architecture blending Jiangnan courtyards with Western townhouses. What signature design feature at the entrance gives Shikumen its name?",
+        "options": [
+          {
+            "zh": "花崗石門框搭配黑漆木門",
+            "en": "Granite stone frame with black wooden doors"
+          },
+          {
+            "zh": "純大理石雕刻的圓拱門",
+            "en": "Carved marble arched door"
+          },
+          {
+            "zh": "紅磚堆砌的雙開鐵門",
+            "en": "Red brick double iron gate"
+          },
+          {
+            "zh": "水泥澆築的旋轉門",
+            "en": "Concrete revolving door"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「箍」在滬語中指包邊，門框採用石材包裹塗有黑漆的大木門。",
+        "hint_en": "In Shanghainese, 'Koo' means framing; it refers to heavy black wooden doors encased in stone frames."
+      },
+      "culture_card": {
+        "zh": "「石庫門」早期稱為「石箍門」（滬語中用石條包箍門框之意）。這種建築出現於19世紀後期的租界，內部保留天井與過街樓，是上海弄堂文化的靈魂所在。",
+        "en": "'Shikumen' originally meant 'stone-framed door.' Emerging in the late 19th-century concessions, these buildings feature central courtyards and overhead passages, forming the soul of Shanghai lane culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "龍華寺",
+        "en": "Longhua Temple"
+      },
+      "area": {
+        "zh": "徐匯區龍華",
+        "en": "Longhua, Xuhui District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "龍華寺是上海歷史最悠久、規模最大的古剎之一。根據民間傳說與地方誌記載，這座古寺與寺前聳立的龍華塔，最早是由三國時期的哪一位割據霸主為其母親所建？",
+        "q_en": "Longhua Temple is one of Shanghai's oldest and largest Buddhist temples. According to legend, who was the Three Kingdoms warlord that originally built the temple and pagoda for his mother?",
+        "options": [
+          {
+            "zh": "孫權",
+            "en": "Sun Quan"
+          },
+          {
+            "zh": "曹操",
+            "en": "Cao Cao"
+          },
+          {
+            "zh": "劉備",
+            "en": "Liu Bei"
+          },
+          {
+            "zh": "袁紹",
+            "en": "Yuan Shao"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是東吳的開國皇帝，統治長江中下游地區。",
+        "hint_en": "He was the founding emperor of Eastern Wu who ruled the lower reaches of the Yangtze River."
+      },
+      "culture_card": {
+        "zh": "傳說三國吳赤烏五年（242年），孫權為報答母恩興建龍華寺與龍華塔，並賜藏舍利。現存龍華塔身為宋代磚木結構，每逢春季「龍華廟會」是滬上傳統盛事。",
+        "en": "Legend says Sun Quan built Longhua Temple and Pagoda in 242 AD to honor his mother. The current brick-and-wood pagoda structure dates back to the Song Dynasty, famous for its annual spring fair."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "紅房子西菜館",
+        "en": "Red House Restaurant"
+      },
+      "area": {
+        "zh": "黃浦區淮海中路",
+        "en": "Middle Huaihai Road, Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "羅宋湯是上海海派西餐的代表名菜，深受當地家庭與餐館歡迎。請問這道酸甜濃郁的湯品，最初是由20世紀初移民上海的哪國難民將其家鄉甜菜湯改良而來的？",
+        "q_en": "Russian Soup (Luo Song Tang) is a hallmark of Haipai Western cuisine. Which group of immigrants introduced their traditional beet soup to Shanghai in the early 20th century before it was localized?",
+        "options": [
+          {
+            "zh": "俄國白俄移民",
+            "en": "Russian White émigrés"
+          },
+          {
+            "zh": "法國僑民",
+            "en": "French expatriates"
+          },
+          {
+            "zh": "英國商人",
+            "en": "British merchants"
+          },
+          {
+            "zh": "猶太難民",
+            "en": "Jewish refugees"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「羅宋」二字即為該國英文名稱（Russian）的上海話譯音。",
+        "hint_en": "'Luo Song' is the Shanghainese transliteration of 'Russian'."
+      },
+      "culture_card": {
+        "zh": "1920年代大量俄國白俄移民來到上海，帶來紅菜湯（Borscht）。因當地不易取得甜菜頭且不適應純酸口感，上海廚師改用番茄醬、高麗菜與牛肉燉煮，形成獨特的海派羅宋湯。",
+        "en": "In the 1920s, White Russian émigrés brought Borscht to Shanghai. Local chefs replaced beetroot with tomato paste and cabbage to suit Shanghainese palates, creating Haipai Russian Soup."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "上海城隍廟",
+        "en": "Shanghai City God Temple"
+      },
+      "area": {
+        "zh": "黃浦區老城廂",
+        "en": "Old City, Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海城隍廟香火鼎盛，是了解在地信仰與俗民文化的核心。請問城隍廟內供奉的「上海縣城隍爺」除了漢代名將霍光之外，另一位元末明初的在地鄉賢是哪一位？",
+        "q_en": "Shanghai City God Temple is central to local religious traditions. Besides the Han Dynasty general Huo Guang, which local Ming Dynasty scholar is revered as a core City God of Shanghai?",
+        "options": [
+          {
+            "zh": "秦裕伯",
+            "en": "Qin Yubo"
+          },
+          {
+            "zh": "徐光啟",
+            "en": "Xu Guangqi"
+          },
+          {
+            "zh": "顧炎武",
+            "en": "Gu Yanwu"
+          },
+          {
+            "zh": "黃道婆",
+            "en": "Huang Daopo"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "明太祖朱元璋曾封他為上海縣城隍，他也是著名的海派名士。",
+        "hint_en": "Emperor Taizu of Ming appointed him as the City God of Shanghai; he was a renowned local scholar."
+      },
+      "culture_card": {
+        "zh": "上海城隍廟俗稱「一廟三城隍」。主祀的前殿城隍為漢代名將霍光，後殿城隍則是元末明初拒絕朱元璋多次徵召、後被封為城隍的上海在地名士秦裕伯。",
+        "en": "Shanghai City God Temple honors multiple deities: General Huo Guang in the front hall, and local Yuan/Ming scholar Qin Yubo in the back hall, appointed by Emperor Zhu Yuanzhang."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "玉佛禪寺",
+        "en": "Jade Buddha Temple"
+      },
+      "area": {
+        "zh": "普陀區安遠路",
+        "en": "Anyuan Road, Putuo District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "玉佛禪寺是上海著名的佛教寺院，寺內供奉著兩尊由整塊白玉雕琢而成的佛像。請問這兩尊極具藝術價值的玉佛，是清代慧根法師於19世紀末從哪一個國家迎請回滬的？",
+        "q_en": "The Jade Buddha Temple houses two precious Buddha statues carved from single blocks of white jade. From which country did Abbot Huigen bring these statues back to Shanghai in the late 19th century?",
+        "options": [
+          {
+            "zh": "緬甸",
+            "en": "Myanmar"
+          },
+          {
+            "zh": "印度",
+            "en": "India"
+          },
+          {
+            "zh": "泰國",
+            "en": "Thailand"
+          },
+          {
+            "zh": "斯里蘭卡",
+            "en": "Sri Lanka"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該東南亞國家以產優質翡翠與白玉著稱，毗鄰中國雲南。",
+        "hint_en": "This Southeast Asian neighbor of Yunnan province is world-famous for its jade mines."
+      },
+      "culture_card": {
+        "zh": "光緒八年（1882年），普陀山慧根法師赴緬甸朝佛，獲得當地華僑捐贈五尊玉佛，回國途經上海時留下坐佛與臥佛各一尊，並建寺供奉，成為鎮寺之寶。",
+        "en": "In 1882, Monk Huigen obtained five jade statues in Myanmar. On his return journey, he left one Sitting Buddha and one Reclining Buddha in Shanghai, establishing the Jade Buddha Temple."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "德興館",
+        "en": "Dexing Restaurant"
+      },
+      "area": {
+        "zh": "黃浦區十六鋪",
+        "en": "Shiliupu, Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海特色麵點「兩面黃」被譽為「麵條中的皇帝」。請問這道考驗廚師火候的傳統海派名菜，其最核心的烹飪特色與口感體驗是什麼？",
+        "q_en": "The traditional Shanghainese dish 'Liang Mian Huang' (Two-sided Yellow) is dubbed the 'Emperor of Noodles'. What is the signature culinary technique and texture characteristic of this dish?",
+        "options": [
+          {
+            "zh": "生麵煎至兩面金黃酥脆，再澆上熱澆頭使其外酥裡軟",
+            "en": "Pan-frying noodles golden and crispy on both sides, topped with hot savory sauce"
+          },
+          {
+            "zh": "將大骨湯麵反覆翻炒至水分完全收乾",
+            "en": "Stir-frying bone-broth noodles repeatedly until completely dry"
+          },
+          {
+            "zh": "以高湯將粗麵煮透後淋上辣油雙面拌勻",
+            "en": "Boiling thick noodles in broth and tossing with chili oil on both sides"
+          },
+          {
+            "zh": "將麵條沾滿蛋汁後油炸成球狀點心",
+            "en": "Coating noodles in egg wash and deep-frying into crisp balls"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "名稱「兩面黃」指的是麵餅雙面煎炸出的顏色與口感。",
+        "hint_en": "The name 'Two-sided Yellow' describes the golden color and crispness achieved on both sides of the noodle cake."
+      },
+      "culture_card": {
+        "zh": "「兩面黃」是老上海傳統名麵，將煮熟的麵條放入油鍋煎成雙面金黃焦脆的麵餅，再淋上現炒的蝦仁、肉絲等熱澆頭。吃時講究「吃麵軟不吃麵脆」，讓汁液稍加浸潤。",
+        "en": "'Liang Mian Huang' features a flat noodle cake pan-fried until crisp and golden on both sides, topped with hot stir-fried toppings (shrimp, pork). The hot gravy softens the inner noodles while keeping the crust crunchy."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "百樂門",
+        "en": "The Paramount"
+      },
+      "area": {
+        "zh": "靜安區愚園路",
+        "en": "Yuyuan Road, Jing'an District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於靜安區的百樂門舞廳在1930年代被譽為「遠東第一樂府」。請問這座融合了海派摩登風情的娛樂場所，當時最以引進哪種西方音樂與舞蹈文化而風靡一時？",
+        "q_en": "Known as the 'First Hall of the Far East' in the 1930s, the Paramount Ballroom in Jing'an District became iconic for introducing which Western music and dance style to Shanghai?",
+        "options": [
+          {
+            "zh": "爵士樂與美式交誼舞",
+            "en": "Jazz music and American ballroom dancing"
+          },
+          {
+            "zh": "古典交響樂與芭蕾舞",
+            "en": "Classical symphony and ballet"
+          },
+          {
+            "zh": "佛朗明哥與西班牙鬥牛舞",
+            "en": "Flamenco and bulldance"
+          },
+          {
+            "zh": "歌舞劇與法式康康舞",
+            "en": "Opera and French Can-Can"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時上海聘請了美國黑人爵士樂隊，卓別林等名流亦曾光顧。",
+        "hint_en": "It hired American Black jazz bands and hosted celebrities like Charlie Chaplin."
+      },
+      "culture_card": {
+        "zh": "1933年開業的百樂門（Paramount）擁有全中國第一個彈簧跳舞地板與頂級爵士樂團，張愛玲、徐志摩、卓別林等名流皆曾為座上賓，是舊上海夜生活與海派流行文化的縮影。",
+        "en": "Opened in 1933, The Paramount featured China's first spring dance floor and top jazz bands. Attracting icons like Charlie Chaplin and Eileen Chang, it epitomized Old Shanghai's glamorous nightlife."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "上海老飯店",
+        "en": "Shanghai Lao Fan Dian"
+      },
+      "area": {
+        "zh": "黃浦區豫園",
+        "en": "Yu Garden, Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海人在春節與特定節慶時有吃「年糕」的習俗。在老上海傳統文化中，過年吃年糕除了象徵「年年高陞」外，還常搭配哪種在地食材爆炒以展現經典海派風味？",
+        "q_en": "Shanghainese eat rice cakes (Niangao) during the Spring Festival. Besides symbolizing 'rising prosperity year by year', which local ingredient is traditionally stir-fried with rice cakes in Shanghai?",
+        "options": [
+          {
+            "zh": "薺菜與豬肉絲",
+            "en": "Shepherd's purse and shredded pork"
+          },
+          {
+            "zh": "酸菜與羊肉塊",
+            "en": "Pickled cabbage and lamb"
+          },
+          {
+            "zh": "泡菜與牛肉片",
+            "en": "Kimchi and sliced beef"
+          },
+          {
+            "zh": "辣椒與雞丁",
+            "en": "Chili and diced chicken"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種江南春季常採集的野生綠色野菜，帶著淡淡清香。",
+        "hint_en": "It is a wild green herb harvested in spring across Jiangnan, noted for its subtle fragrance."
+      },
+      "culture_card": {
+        "zh": "「薺菜肉絲炒年糕」是經典的海派家常與節慶名菜。江南春季盛產薺菜，其清香結合軟糯的上海水磨年糕與鮮嫩豬肉絲，象徵迎春接福與生活步步高陞。",
+        "en": "'Stir-fried Rice Cake with Shepherd's Purse and Pork' is a classic Shanghainese festive dish. Fresh spring shepherd's purse pairs with chewy soft water-milled rice cakes, symbolizing good fortune and spring renewal."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "和平飯店（原沙遜大廈）",
+        "en": "Peace Hotel (Formerly Sassoon House)"
+      },
+      "area": {
+        "zh": "黃浦區",
+        "en": "Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海外灘著名的「和平飯店」北樓原名「沙遜大廈」，其最顯著的建築特徵是頂部擁有高達19公尺的綠色金字塔尖頂。請問這座大廈是由哪位猶太商人興建的？",
+        "q_en": "The Peace Hotel North Building on Shanghai's Bund was originally called Sassoon House, famous for its 19-meter green pyramid roof. Which prominent tycoon built it?",
+        "options": [
+          {
+            "zh": "維克多·沙遜 (Victor Sassoon)",
+            "en": "Victor Sassoon"
+          },
+          {
+            "zh": "歐尼斯·哈同 (Silas Aaron Hardoon)",
+            "en": "Silas Aaron Hardoon"
+          },
+          {
+            "zh": "羅蘭·嘉道理 (Elly Kadoorie)",
+            "en": "Elly Kadoorie"
+          },
+          {
+            "zh": "約翰·洛克菲勒 (John D. Rockefeller)",
+            "en": "John D. Rockefeller"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位地產大亨來自新沙遜洋行家族，大廈曾被稱為「遠東第一樓」。",
+        "hint_en": "This real estate tycoon came from the Sassoon family, and the building was once known as the 'First Building in the Far East'."
+      },
+      "culture_card": {
+        "zh": "沙遜大廈建於1929年，是外灘代表性的Art Deco建築。其綠脊金字塔頂選用紫銅板打造，隨歲月氧化呈現獨特的墨綠色，成為外灘天際線最經典的標誌之一。",
+        "en": "Built in 1929, Sassoon House is an Art Deco landmark on the Bund. Its copper pyramid roof oxidized over time to a signature dark green, creating an iconic silhouette on Shanghai's skyline."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "石庫門建築群",
+        "en": "Shikumen Architecture"
+      },
+      "area": {
+        "zh": "黃浦區",
+        "en": "Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "石庫門是上海獨特的民居建築型態，融合了江南傳統四合院與西方聯排住宅特色。請問「石庫門」名稱中的「庫」字，最初是由上海話中哪個動作詞彙演變而來的？",
+        "q_en": "Shikumen is a unique Shanghai architectural style combining Jiangnan courtyards and Western townhouses. What original Shanghai dialect action word did 'Ku' derive from?",
+        "options": [
+          {
+            "zh": "箍（意指用石條包邊收口）",
+            "en": "Koo (meaning to bind/frame with stone)"
+          },
+          {
+            "zh": "哭（意指門板受潮發出聲響）",
+            "en": "Koo (meaning the creaking noise of damp doors)"
+          },
+          {
+            "zh": "庫（意指倉庫般嚴密的門圍）",
+            "en": "Ku (meaning a secure door like a storehouse)"
+          },
+          {
+            "zh": "扣（意指用鐵環扣緊大門）",
+            "en": "Kou (meaning to latch the gate tight)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "上海話中用石條框住門框稱為「石箍門」，後因音近被寫作「石庫門」。",
+        "hint_en": "In Shanghainese, framing a door with stone was called 'Shigoomen', which was later written phonetically as 'Shikumen'."
+      },
+      "culture_card": {
+        "zh": "19世紀中葉太平天國運動時期，大量江浙富戶湧入上海租界，外商因而興建這種木結構加磚牆、以石條框門的聯排住宅。「石箍門」在滬語諧音下演變為「石庫門」，成為老上海里弄文化的代表。",
+        "en": "During the Taiping Rebellion in the mid-19th century, wealthy refugees flooded into Shanghai's concessions. Foreign developers built stone-framed terraced houses. The Shanghainese phrase 'Shigoomen' (stone-framed door) evolved into 'Shikumen'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "豫園",
+        "en": "Yu Garden"
+      },
+      "area": {
+        "zh": "黃浦區",
+        "en": "Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明代官員潘允端為了讓父親安享晚年，耗費數十年精心興建了著名的「豫園」。請問園名中的「豫」字在當時主要表達何種涵義？",
+        "q_en": "Ming Dynasty official Pan Yunduan spent decades building the famous Yu Garden for his father's retirement. What was the primary meaning of the character 'Yu' (豫) in its name?",
+        "options": [
+          {
+            "zh": "平安與安泰",
+            "en": "Peace and comfort"
+          },
+          {
+            "zh": "豫州古地名",
+            "en": "Ancient Yuzhou region"
+          },
+          {
+            "zh": "預先防範",
+            "en": "Preparation in advance"
+          },
+          {
+            "zh": "猶豫遲疑",
+            "en": "Hesitation"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "取自「豫立於始」或「愉悅安泰」之意，寄託孝敬父母、長壽安康的祝願。",
+        "hint_en": "It means 'peace and happiness' (pleasing parents), expressing filial piety and wishing parents long life and health."
+      },
+      "culture_card": {
+        "zh": "豫園始建於明嘉靖三十八年（1559年），潘允端取「豫有老親，樂各舒暢」之意，稱「豫樂長輩」。園內景致精巧，包含著名的九曲橋與太湖石「玉玲瓏」，為江南名園代表。",
+        "en": "Initiated in 1559 during the Ming Dynasty, Pan Yunduan named it 'Yu Garden' meaning 'peace and health for elderly parents'. It features refined Jiangnan landscapes, including the Nine-Turn Bridge and the famous Exquisite Jade Rock."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "龍華寺與龍華塔",
+        "en": "Longhua Temple and Pagoda"
+      },
+      "area": {
+        "zh": "徐匯區",
+        "en": "Xuhui District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "龍華寺是上海歷史最悠久、規模最大的古剎，相傳其建寺歷史可追溯至三國時期。請問傳說中該寺是由三國時代哪一位君主為母親祈福所建？",
+        "q_en": "Longhua Temple is Shanghai's oldest and largest ancient temple. According to legend, which Three Kingdoms monarch built it to pray for his mother's blessings?",
+        "options": [
+          {
+            "zh": "吳王 孫權",
+            "en": "Sun Quan (King of Wu)"
+          },
+          {
+            "zh": "魏王 曹操",
+            "en": "Cao Cao (King of Wei)"
+          },
+          {
+            "zh": "蜀王 劉備",
+            "en": "Liu Bei (King of Shu)"
+          },
+          {
+            "zh": "吳王 孫策",
+            "en": "Sun Ce (King of Wu)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位君主是東吳的建立者，曾將江東定為其割據勢力核心。",
+        "hint_en": "This ruler was the founder of Eastern Wu, establishing his power base in the Jiangdong region."
+      },
+      "culture_card": {
+        "zh": "傳說三國赤烏年間，東吳大帝孫權為報答母恩興建龍華寺與龍華塔，並安奉佛舍利。雖然現存建築多為宋代及清代重修，但「龍華晚鐘」與春季龍華廟會仍是上海傳統文化盛事。",
+        "en": "Legend says Sun Quan, Emperor of Wu, built Longhua Temple and Pagoda during the Chiwu era to honor his mother. Though current structures are from the Song and Qing dynasties, the Evening Bell and Spring Temple Fair remain vibrant traditions."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "上海城廂暱稱源流",
+        "en": "Origin of Shanghai's Nickname 'Shencheng'"
+      },
+      "area": {
+        "zh": "黃浦區",
+        "en": "Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海常簡稱為「滬」，但同時也擁有別稱「申城」。這個名稱源自於戰國時期哪一位封於此地的楚國貴族（戰國四公子之一）？",
+        "q_en": "Shanghai is abbreviated as 'Hu', but also nicknamed 'Shencheng'. This name originates from which Warring States Period Chu lord, one of the Four Lords?",
+        "options": [
+          {
+            "zh": "春申君 黃歇",
+            "en": "Lord Chunshen (Huang Xie)"
+          },
+          {
+            "zh": "孟嘗君 田文",
+            "en": "Lord Mengchang (Tian Wen)"
+          },
+          {
+            "zh": "平原君 趙勝",
+            "en": "Lord Pingyuan (Zhao Sheng)"
+          },
+          {
+            "zh": "信陵君 魏無忌",
+            "en": "Lord Xinling (Wei Wuji)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "上海貫穿市區的母親河「黃浦江」舊稱申江，也是以他的姓氏與封號命名。",
+        "hint_en": "Shanghai's mother river, Huangpu River (formerly Shen River), was also named after his surname and title."
+      },
+      "culture_card": {
+        "zh": "相傳戰國時期楚國相國春申君黃歇封於江東，曾疏浚當地河道（即今黃浦江/申江），造福百姓。後人為紀念他，將此地稱為「申」，上海因而得名「申城」。",
+        "en": "During the Warring States period, Lord Chunshen of Chu was granted land in Jiangdong and dredged the river (now Huangpu River). To honor his contribution, the region was called 'Shen', giving Shanghai its nickname 'Shencheng'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大境閣與老城牆",
+        "en": "Daming Pavilion and Old City Wall"
+      },
+      "area": {
+        "zh": "黃浦區",
+        "en": "Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海老城廂的環形道路（人民路與中華路）奠基於昔日城牆基址。明朝嘉靖年間修建這座圓形城牆，最初最主要的歷史目的為何？",
+        "q_en": "Shanghai's Old City circular roads were built on the former city wall foundations. What was the main purpose of constructing this circular wall during the Ming Dynasty?",
+        "options": [
+          {
+            "zh": "抵抗倭寇侵擾掠奪",
+            "en": "Resist Wokou pirate raids"
+          },
+          {
+            "zh": "防範黃浦江水患氾濫",
+            "en": "Prevent Huangpu River floods"
+          },
+          {
+            "zh": "抵禦英法聯軍進攻",
+            "en": "Defend against British/French forces"
+          },
+          {
+            "zh": "劃分華界與租界邊界",
+            "en": "Delineate boundary between Chinese and Concession areas"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "16世紀沿海地區經常遭受來自海上的武裝海盜集團襲擊。",
+        "hint_en": "In the 16th century, coastal regions frequently suffered attacks from maritime pirate groups."
+      },
+      "culture_card": {
+        "zh": "明嘉靖三十二年（1553年），為防禦倭寇屢次騷擾，上海官民僅用短短數月便築起長約4.5公里的圓形城牆。20世紀初城牆拆除拆改為環城馬路，僅留下大境閣一段城牆遺跡供後人憑吊。",
+        "en": "In 1553 during the Ming Dynasty, local citizens built a 4.5km circular wall in just a few months to defend against Wokou pirates. The wall was demolished in the early 20th century for roads, leaving only Daming Pavilion as a remnant."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "衡復歷史文化風貌區",
+        "en": "Hengfu Historical Area (French Concession)"
+      },
+      "area": {
+        "zh": "徐匯區",
+        "en": "Xuhui District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海舊法租界街區以綠蔭蔽日的「法國梧桐」聞名。然而從植物學分類來看，這些廣植於衡復歷史文化風貌區的樹木實際上是什麼品種？",
+        "q_en": "Shanghai's French Concession area is famous for shade-providing 'French Plane Trees'. Botanically, what species are these iconic trees actually?",
+        "options": [
+          {
+            "zh": "二球懸鈴木（英國梧桐）",
+            "en": "London Plane (Platanus × acerifolia)"
+          },
+          {
+            "zh": "銀杏",
+            "en": "Ginkgo"
+          },
+          {
+            "zh": "香樟樹",
+            "en": "Camphor tree"
+          },
+          {
+            "zh": "台灣楓香",
+            "en": "Formosan Liquidambar"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種樹木是美洲懸鈴木與東方懸鈴木的雜交種，因經由法國租界引進而被誤稱為法國梧桐。",
+        "hint_en": "It is a hybrid between American and Oriental plane trees, mistitled because it was introduced through the French Concession."
+      },
+      "culture_card": {
+        "zh": "上海街頭常見的「法國梧桐」真實身分為「二球懸鈴木」（London Plane）。因清末最早由法租界公董局從法國引進栽種於霞飛路（今淮海中路），葉片形似中國梧桐，故被市民習慣稱為法國梧桐。",
+        "en": "Shanghai's iconic 'French Plane Trees' are actually London Plane trees. Introduced by the French Concession authorities along Avenue Joffre (now Huaihai Road), locals dubbed them 'French Plane Trees' due to their leaves resembling Chinese parasol trees."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "百樂門舞廳",
+        "en": "The Paramount Ballroom"
+      },
+      "area": {
+        "zh": "靜安區",
+        "en": "Jing'an District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於靜安寺附近的「百樂門」舞廳開業於1933年，被譽為「遠東第一樂府」。喜劇大師查理·卓別林訪問上海時，曾兩度造訪此地。請問其建築屬於何種風格？",
+        "q_en": "The Paramount ballroom near Jing'an Temple opened in 1933 and was dubbed 'Far East's No.1 Music Hall'. Charlie Chaplin visited twice. What architectural style is it?",
+        "options": [
+          {
+            "zh": "摩登藝術裝飾風格 (Art Deco)",
+            "en": "Art Deco"
+          },
+          {
+            "zh": "哥德復興式風格",
+            "en": "Gothic Revival"
+          },
+          {
+            "zh": "巴洛克奢華風格",
+            "en": "Baroque"
+          },
+          {
+            "zh": "傳統江南園林風格",
+            "en": "Traditional Jiangnan Garden Style"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種風格注重幾何線條、金屬質感與現代感，是1930年代上海最流行的大眾建築美學。",
+        "hint_en": "This style features geometric lines, metallic textures, and modernity, popular in 1930s Shanghai architecture."
+      },
+      "culture_card": {
+        "zh": "百樂門（The Paramount）設計出自中國建築師楊錫鏐之手，採用典型的Art Deco風格，擁有圓弧形外觀與玻璃彈簧舞池。它見證了老上海夜生活的黃金時代，張愛玲、徐志摩等名人都曾是座上賓。",
+        "en": "Designed by Chinese architect Yang Xiliu, The Paramount features quintessential Art Deco architecture with a curved facade and spring-loaded glass dance floor. It witnessed Shanghai's golden era of nightlife in the 1930s."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "玉佛禪寺",
+        "en": "Jade Buddha Temple"
+      },
+      "area": {
+        "zh": "普陀區",
+        "en": "Putuo District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於普陀區的玉佛寺供奉著兩尊由整塊白玉雕琢而成的佛像（坐佛與臥佛）。請問這兩尊珍貴的玉佛是在清光緒年間由慧根法師從哪一個國家迎回上海的？",
+        "q_en": "Jade Buddha Temple houses two statues carved from single blocks of white jade. From which country did Monk Huigen bring these statues back to Shanghai in the Qing Dynasty?",
+        "options": [
+          {
+            "zh": "緬甸",
+            "en": "Myanmar (Burma)"
+          },
+          {
+            "zh": "印度",
+            "en": "India"
+          },
+          {
+            "zh": "泰國",
+            "en": "Thailand"
+          },
+          {
+            "zh": "斯里蘭卡",
+            "en": "Sri Lanka"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個東南亞國家以高品質的翡翠與白玉礦產聞名於世。",
+        "hint_en": "This Southeast Asian nation is famous worldwide for its high-quality jadeite and white jade deposits."
+      },
+      "culture_card": {
+        "zh": "光緒八年（1882年），普陀山慧根法師前往五台山及峨眉山朝拜後入緬甸，得到當地華僑與國王捐贈五尊玉佛。法師將其中兩尊（釋迦牟尼坐佛與臥佛）迎回上海，並建寺供奉，成為上海著名佛教聖地。",
+        "en": "In 1882, Monk Huigen traveled to Myanmar after visiting holy Chinese mountains, receiving five jade statues. He brought two back to Shanghai (a sitting and a reclining Buddha), founding the temple to enshrine them."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "生煎饅頭文化",
+        "en": "Shengjian Mantou (Shengjianbao) Culture"
+      },
+      "area": {
+        "zh": "黃浦區",
+        "en": "Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海傳統在地小吃「生煎饅頭」（即生煎包）在老上海人的傳統叫法中堅持稱為「饅頭」。請問在上海話的傳統習慣中，「饅頭」泛指哪類麵食？",
+        "q_en": "The local Shanghai dish 'Shengjianbao' is traditionally called 'Mantou' by locals. In Shanghai dialect tradition, what does 'Mantou' generally refer to?",
+        "options": [
+          {
+            "zh": "所有包有餡料或無餡的包子麵餅類麵食",
+            "en": "All steamed or fried buns with or without meat/vegetable fillings"
+          },
+          {
+            "zh": "僅限不帶任何餡料的純白麵糰蒸食",
+            "en": "Only plain un-filled steamed white bread"
+          },
+          {
+            "zh": "專指甜豆沙餡料的精緻蒸糕點",
+            "en": "Only delicate steamed pastries filled with sweet red bean paste"
+          },
+          {
+            "zh": "專指以酵母發酵後的水煮麵疙瘩",
+            "en": "Only boiled fermented dough dumplings"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在吳語區，不論裡面包肉、包菜還是空的，習慣上統稱為「饅頭」。",
+        "hint_en": "In the Wu dialect region, whether filled with meat, veggies, or empty, they are traditionally called 'Mantou'."
+      },
+      "culture_card": {
+        "zh": "在上海話（吳語）中，包子普遍稱為「饅頭」，如肉饅頭、菜饅頭、生煎饅頭。生煎饅頭底部煎至金黃酥脆，頂部撒上芝麻與蔥花，咬開有鮮美湯汁，是老上海最具代表性的茶樓與街頭早點。",
+        "en": "In Shanghainese (Wu dialect), filled buns are called 'Mantou', such as Meat Mantou or Shengjian Mantou. Featuring a crispy bottom, sesame and scallion toppings, and juicy soup inside, Shengjian is a quintessential Shanghai breakfast food."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "田子坊與石庫門建築",
+        "en": "Tianzifang & Shikumen Architecture"
+      },
+      "area": {
+        "zh": "黃浦區",
+        "en": "Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海獨特的「石庫門」建築融合了江南傳統民居與西方聯排住宅特色。這種建築最早出現於19世紀中葉，請問名稱中的「庫」字在上海話中原本是指什麼動作？",
+        "q_en": "Shanghai's unique 'Shikumen' architecture blends traditional Jiangnan courtyards with Western townhouses. What did the word 'Ku' in its name originally mean in the local Shanghainese dialect?",
+        "options": [
+          {
+            "zh": "用石頭箍住門框",
+            "en": "To bound or frame stone doorframes"
+          },
+          {
+            "zh": "作為儲藏穀物的倉庫",
+            "en": "To serve as a storage warehouse"
+          },
+          {
+            "zh": "模仿城堡的防護結構",
+            "en": "To imitate castle defense structures"
+          },
+          {
+            "zh": "建造高聳的石雕門頭",
+            "en": "To erect tall carved stone lintels"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「庫」在上海話中與「箍」（意為包圍、束緊）發音相同且同源。",
+        "hint_en": "In Shanghainese dialect, 'Ku' is phonetically homophonous with 'Goo', meaning to bind or hoop."
+      },
+      "culture_card": {
+        "zh": "石庫門誕生於19世紀60年代太平天國時期，當時大量富紳湧入租界避難，外商便設計出結合中式天井與西式聯排的住宅。「石庫門」即指用石條「箍」起門框的住房。",
+        "en": "Shikumen emerged during the 1860s Taiping Rebellion when wealthy refugees fled to concessions. Western developers designed homes combining Chinese courtyards with Western terraces, named after stone-framed doorways ('Goo-men')."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黃浦江與古滬瀆",
+        "en": "Huangpu River & Ancient Hudou"
+      },
+      "area": {
+        "zh": "黃浦區",
+        "en": "Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海的簡稱為「滬」，這個字的由來與古代當地漁民的生產工具有關。請問在東晉時期，當地漁民在江海交匯之處所使用的「滬」究竟是指哪一種器具？",
+        "q_en": "Shanghai's traditional single-character abbreviation is 'Hu' (滬). In ancient times, what specific tool did local fishermen use that gave rise to this character?",
+        "options": [
+          {
+            "zh": "用於沉降補魚的石造重錘",
+            "en": "Stone weights for sinking nets"
+          },
+          {
+            "zh": "插在潮間帶捕魚的竹編工具",
+            "en": "Bamboo traps stuck into tidal flats"
+          },
+          {
+            "zh": "牽引大型漁船的粗麻纜繩",
+            "en": "Heavy hemp ropes for towing boats"
+          },
+          {
+            "zh": "用於調節水位的木製水車",
+            "en": "Wooden waterwheels for level control"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這種工具利用潮汐涨落原理，將竹枝編織成圍欄插在海灘上捕魚。",
+        "hint_en": "This tool utilized ocean tides, trapping fish inside bamboo woven barriers inserted into beach mud."
+      },
+      "culture_card": {
+        "zh": "東晉時期，吳淞江下游（今上海一帶）漁民發明了以竹編製、列於江海交匯處隨潮汐捕魚的工具，稱為「扈」或「滬」，該地區因而被稱為「滬瀆」，此即上海簡稱「滬」的由來。",
+        "en": "During the Eastern Jin Dynasty, fishermen along the Wusong River crafted bamboo fish traps called 'Hu' (扈/滬). The coastal region became known as 'Hudou', giving Shanghai its modern abbreviation 'Hu'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "豫園",
+        "en": "Yu Garden"
+      },
+      "area": {
+        "zh": "黃浦區",
+        "en": "Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "豫園建於明代嘉靖年間，是由四川布政使潘允端耗費二十餘年為晚年父親興建的私人園林。請問園名中的「豫」字取自古語，主要代表什麼涵義與建園初衷？",
+        "q_en": "Yu Garden was built during the Ming Dynasty by official Pan Yunduan for his aging father. What does the character 'Yu' (豫) in the garden's name signify regarding its original purpose?",
+        "options": [
+          {
+            "zh": "預防災害與積善德",
+            "en": "Preventing disaster and accumulating merit"
+          },
+          {
+            "zh": "懷念豫州祖籍故土",
+            "en": "Commemorating ancestral roots in Yuzhou"
+          },
+          {
+            "zh": "順心安泰與愉悅雙親",
+            "en": "Peace, contentment, and pleasing parents"
+          },
+          {
+            "zh": "預備出征與壯志未酬",
+            "en": "Preparing for war and lingering ambition"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "取自古漢語中「豫」通「愉」的意思，意在「豫悅老親」。",
+        "hint_en": "The character 'Yu' (豫) was anciently interchangeable with 'Yu' (愉), meaning joy, peace, and pleasing parents."
+      },
+      "culture_card": {
+        "zh": "明代潘允端為了讓父親潘恩在晚年能有舒心養老之地，特意修建此園，取「豫悅老親」之意命名為「豫園」。「豫」在古代同「愉」，象徵安泰與歡樂。",
+        "en": "Pan Yunduan built this private garden for his father Pan En to enjoy his retirement peacefully. The name 'Yu' translates to 'pleasing and comforting one's parents' in classical Chinese."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "徐家匯源",
+        "en": "Xujiahui Park & Historic Site"
+      },
+      "area": {
+        "zh": "徐匯區",
+        "en": "Xuhui District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "徐家匯地名源於明末重臣徐光啟。徐光啟曾在此建立農藝實驗基地與書齋，並與哪位西方傳教士合作翻譯了《幾何原本》，開創了中西科學文化交流的先河？",
+        "q_en": "Xujiahui was named after Ming scholar-official Xu Guangqi. With which famous Western Jesuit missionary did he translate Euclid's 'Elements' into Chinese at this site?",
+        "options": [
+          {
+            "zh": "利瑪竇（Matteo Ricci）",
+            "en": "Matteo Ricci"
+          },
+          {
+            "zh": "湯若望（Johann Adam Schall von Bell）",
+            "en": "Johann Adam Schall von Bell"
+          },
+          {
+            "zh": "南懷仁（Ferdinand Verbiest）",
+            "en": "Ferdinand Verbiest"
+          },
+          {
+            "zh": "郎世寧（Giuseppe Castiglione）",
+            "en": "Giuseppe Castiglione"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位義大利籍耶穌會傳教士是明末最早進入中國禁地的西方學者之一。",
+        "hint_en": "This Italian Jesuit missionary was one of the earliest Western scholars to settle in Ming Dynasty China."
+      },
+      "culture_card": {
+        "zh": "徐光啟與義大利傳教士利瑪竇於1607年合譯歐幾里得《幾何原本》，開創中西科技交流。後徐氏後裔聚居於肇嘉浜與法華徑兩水交匯之處，故名「徐家匯」。",
+        "en": "Xu Guangqi co-translated Euclid's 'Elements' with Italian Jesuit Matteo Ricci in 1607. Xu's descendants settled at the confluence of two local rivers, giving rise to the name 'Xujiahui' (Xu Family Confluence)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "法租界梧桐大道",
+        "en": "Former French Concession Tree-lined Avenues"
+      },
+      "area": {
+        "zh": "徐匯區 / 靜安區",
+        "en": "Xuhui / Jing'an District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "漫步於上海舊法租界，漫天綠蔭是極具代表性的景色。這些被在地人俗稱為「法國梧桐」的常見行道樹，在植物學分類上實際上是哪一種樹木？",
+        "q_en": "Strolling through Shanghai's Former French Concession, visitors are shaded by dense tree canopies. Commonly misnamed 'French Plane Trees', what is their true botanical identity?",
+        "options": [
+          {
+            "zh": "中國原生泡桐",
+            "en": "Native Chinese Paulownia"
+          },
+          {
+            "zh": "日本白樺樹",
+            "en": "Japanese White Birch"
+          },
+          {
+            "zh": "義大利白楊樹",
+            "en": "Italian White Poplar"
+          },
+          {
+            "zh": "英國懸鈴木",
+            "en": "London Planetree (Platanus × acerifolia)"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "這種樹木是二球懸鈴木，由美洲懸鈴木與東方懸鈴木在英國雜交培育而成。",
+        "hint_en": "This tree species is a hybrid between American and Oriental plane trees bred in the United Kingdom."
+      },
+      "culture_card": {
+        "zh": "上海舊租界廣植的行道樹為「英國懸鈴木」（二球懸鈴木）。因其最早由法國人經上海法租界引進栽種，葉片又極像中國梧桐，故上海人慣稱其為「法國梧桐」。",
+        "en": "The iconic avenue trees are actually London Planetrees. Introduced by the French via the French Concession, locals began calling them 'French Plane Trees' due to their leaves' resemblance to native Chinese plane trees."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "和平飯店爵士酒吧",
+        "en": "Peace Hotel Jazz Bar"
+      },
+      "area": {
+        "zh": "黃浦區",
+        "en": "Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "外灘地標和平飯店（前身為沙遜大廈）擁有享譽全球的「老年爵士樂團」。這支樂團曾獲得吉尼斯世界紀錄（金氏世界紀錄）認證，原因在於具備以下哪項紀錄？",
+        "q_en": "The iconic Peace Hotel on The Bund features a world-famous 'Old Jazz Band'. What notable achievement earned this legendary band a entry in the Guinness World Records?",
+        "options": [
+          {
+            "zh": "持續在同一場地不間斷演出時間最長",
+            "en": "Longest continuous residency at the same venue"
+          },
+          {
+            "zh": "樂團演奏成員的平均年齡最高",
+            "en": "Highest average age of performing band members"
+          },
+          {
+            "zh": "擁有世界上數量最多的爵士黑膠收藏",
+            "en": "Largest private collection of jazz vinyl records"
+          },
+          {
+            "zh": "接待過最多國元首與外賓的樂團",
+            "en": "Most performances hosted for foreign heads of state"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這支樂團由幾位資深老音樂家組成，團員年齡多在七八十歲以上。",
+        "hint_en": "The band consists of veteran musicians, most of whom are over 70 to 80 years old."
+      },
+      "culture_card": {
+        "zh": "和平飯店老年爵士樂團成立於1980年代，團員皆為數十年經驗的老上海音樂人。2011年代樂團平均年齡超過80歲，被吉尼斯世界紀錄評為「最年長的爵士樂隊」。",
+        "en": "Formed in the 1980s with veteran Shanghainese musicians, the Peace Hotel Old Jazz Band earned a Guinness World Record as the 'Most Aged Jazz Band' when their average age exceeded 80."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南翔鎮與南翔小籠",
+        "en": "Nanxiang Town & Nanxiang Xiaolongbao"
+      },
+      "area": {
+        "zh": "嘉定區",
+        "en": "Jiading District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海代表性名點「南翔小籠包」以皮薄、餡大、汁多著稱。請問這種聞名中外的美食，最初是在上海哪一個郊區行政區的古鎮創製出來的？",
+        "q_en": "Shanghai's classic culinary icon, Nanxiang Xiaolongbao, is famous for its thin skin and rich broth. In which suburban district of Shanghai did this legendary delicacy originate?",
+        "options": [
+          {
+            "zh": "嘉定區",
+            "en": "Jiading District"
+          },
+          {
+            "zh": "松江區",
+            "en": "Songjiang District"
+          },
+          {
+            "zh": "青浦區",
+            "en": "Qingpu District"
+          },
+          {
+            "zh": "奉賢區",
+            "en": "Fengxian District"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該區以古城嘉定與法華塔著稱，位於上海市西北部。",
+        "hint_en": "This district in northwestern Shanghai is renowned for its ancient town history and Fahua Pagoda."
+      },
+      "culture_card": {
+        "zh": "清朝同治年間（1871年），嘉定區南翔鎮「日華軒」點心店老闆黃明賢研發出重餡薄皮、灌入皮凍的蒸饅頭，稱「大饅頭改小饅頭」，後演變為名揚海外的南翔小籠。",
+        "en": "In 1871, Huang Mingxian in Nanxiang Town, Jiading District created small steamed buns stuffed with pork gelatine broth. This innovation eventually evolved into today's world-renowned Nanxiang Xiaolongbao."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "上海海關大樓",
+        "en": "Shanghai Customs House"
+      },
+      "area": {
+        "zh": "黃浦區",
+        "en": "Huangpu District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "外灘的海關大樓建於1927年，其頂部的巨型大鐘是由英國製造運抵上海。請問這座大鐘在建成落成初期，每逢整點敲響時播放的是哪一首著名曲調？",
+        "q_en": "Built in 1927, the Shanghai Customs House features a massive clock tower imported from Britain. Which famous chime melody did it originally play on the hour upon its completion?",
+        "options": [
+          {
+            "zh": "東方紅",
+            "en": "The East is Red"
+          },
+          {
+            "zh": "友誼地久天長",
+            "en": "Auld Lang Syne"
+          },
+          {
+            "zh": "威斯敏斯特報時曲",
+            "en": "Westminster Quarters"
+          },
+          {
+            "zh": "茉莉花",
+            "en": "Jasmine Flower"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "這套鐘琴機制與倫敦大本鐘（Big Ben）完全一致。",
+        "hint_en": "The clock's chiming mechanism was built identical to Big Ben in London."
+      },
+      "culture_card": {
+        "zh": "海關大樓大鐘與倫敦大本鐘同出一廠。1928年至1966年間，大鐘每整點播放《威斯敏斯特報時曲》；文化大革命時期改奏《東方紅》，至今隨著歷史變遷經歷多次曲目調整。",
+        "en": "Manufactured by the same London maker as Big Ben, the clock played 'Westminster Quarters' from 1928 to 1966. It was temporarily changed to 'The East is Red' during the Cultural Revolution."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "龍華寺與龍華塔",
+        "en": "Longhua Temple & Pagoda"
+      },
+      "area": {
+        "zh": "徐匯區",
+        "en": "Xuhui District"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "龍華寺是上海地區歷史最悠久、規模最大的佛教古剎。相傳這座古寺與旁邊的龍華塔最初是由三國時期哪一位歷史人物為其母親祈福而下令建造的？",
+        "q_en": "Longhua Temple is Shanghai's oldest and largest Buddhist monastery. According to legend, which Three Kingdoms figure ordered its construction to pray for his mother's well-being?",
+        "options": [
+          {
+            "zh": "蜀漢昭烈帝劉備",
+            "en": "Liu Bei of Shu Han"
+          },
+          {
+            "zh": "東吳大帝孫權",
+            "en": "Sun Quan of Eastern Wu"
+          },
+          {
+            "zh": "魏王曹操",
+            "en": "Cao Cao of Wei"
+          },
+          {
+            "zh": "西晉武帝司馬炎",
+            "en": "Sima Yan of Western Jin"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這位統治者曾建立東吳政權，建都建業（今南京）。",
+        "hint_en": "This ruler founded the Eastern Wu regime with his capital at Jianye (modern Nanjing)."
+      },
+      "culture_card": {
+        "zh": "民間傳說三國赤烏年間（約公元242年），孫權為感念母恩並安置佛舍利，建造了龍華寺與龍華塔。雖然現存建築主體多為宋代與清代重建，龍華寺仍是上海最悠久的古禪寺。",
+        "en": "Legend states Sun Quan built Longhua Temple around 242 AD to honor his mother and house Buddhist relics. Though rebuilt in later dynasties, it remains Shanghai's most historic temple complex."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "上海現代咖啡文化",
+        "en": "Shanghai Modern Coffee Culture"
+      },
+      "area": {
+        "zh": "全市城區",
+        "en": "Shanghai Metropolitan Area"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海自20世紀初引進西方咖啡文化後便與市民生活深厚結合。根據2020年代的全球數據統計，上海在以下哪一項指標上高居世界城市排名第一？",
+        "q_en": "Since introducing Western coffee in the early 20th century, coffee became integral to Shanghai life. According to 2020s global metrics, in which metric does Shanghai rank #1 worldwide?",
+        "options": [
+          {
+            "zh": "每人每年平均咖啡豆消耗量",
+            "en": "Per capita annual coffee bean consumption"
+          },
+          {
+            "zh": "現存1900年以前老字號咖啡館數量",
+            "en": "Number of historic cafes predating 1900"
+          },
+          {
+            "zh": "生咖啡豆期貨交易總金額",
+            "en": "Total value of green coffee bean futures trading"
+          },
+          {
+            "zh": "實體咖啡館（獨立與連鎖）總數量",
+            "en": "Total number of brick-and-mortar coffee shops"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "上海擁有超過8,000家咖啡館，數量超越了紐約、倫敦與東京。",
+        "hint_en": "Shanghai hosts over 8,000 coffee shops, surpassing Tokyo, London, and New York."
+      },
+      "culture_card": {
+        "zh": "海派文化將咖啡融入日常生活。截至2023年，上海擁有的實體咖啡館數量突破8,000家，成為全球咖啡館數量最多的城市，形成了獨特的「海派咖啡文化」。",
+        "en": "Haipai (Shanghai-style) culture seamlessly adopted coffee. By 2023, Shanghai boasted over 8,000 active coffee shops—more than any other city worldwide—creating a distinct urban lifestyle."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新天地與石庫門",
+        "en": "Xintiandi & Shikumen"
+      },
+      "area": {
+        "zh": "上海",
+        "en": "Shanghai"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海獨特的傳統民居「石庫門」出現於19世紀中葉，這種建築巧妙地融合了江南傳統天井民居與哪一種西方住宅建築形式？",
+        "q_en": "Shanghai's unique traditional 'Shikumen' residences emerged in the mid-19th century. Which Western housing style did they integrate with Jiangnan courtyard homes?",
+        "options": [
+          {
+            "zh": "歐式聯排住宅",
+            "en": "European row houses"
+          },
+          {
+            "zh": "美式郊區別墅",
+            "en": "American suburban villas"
+          },
+          {
+            "zh": "哥德式大教堂",
+            "en": "Gothic cathedrals"
+          },
+          {
+            "zh": "地中海石造農舍",
+            "en": "Mediterranean stone cottages"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種建築起源於租界時期，為了在有限土地上容納大量移民，採用了聯排構造。",
+        "hint_en": "Originating during the concession era, this layout used terraced structures to accommodate many residents in limited space."
+      },
+      "culture_card": {
+        "zh": "石庫門是海派建築的典範，將中式開間與天井跟西式磚牆與雕花門楣結合，孕育了上海獨特的弄堂鄰里文化。",
+        "en": "Shikumen architecture exemplifies the Haipai style, blending Chinese courtyards with Western brick facades and decorative lintels, shaping Shanghai's unique alleyway community life."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黃浦江與春申江",
+        "en": "Huangpu River"
+      },
+      "area": {
+        "zh": "上海",
+        "en": "Shanghai"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海簡稱「滬」，別稱「申城」。其中「申城」這一古稱的由來，與戰國時期哪一位楚國公子封地於此並疏浚黃浦江的傳說有關？",
+        "q_en": "Shanghai is nicknamed 'Shencheng'. This ancient name is associated with which Warring States Period Lord of Chu who governed this region and dredged the Huangpu River?",
+        "options": [
+          {
+            "zh": "春申君黃歇",
+            "en": "Lord Chunshen (Huang Xie)"
+          },
+          {
+            "zh": "信陵君魏無忌",
+            "en": "Lord Xinling (Wei Wuji)"
+          },
+          {
+            "zh": "孟嚐君田文",
+            "en": "Lord Mengchang (Tian Wen)"
+          },
+          {
+            "zh": "平原君趙勝",
+            "en": "Lord Pingyuan (Zhao Sheng)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是「戰國四公子」之一，黃浦江在古代也曾被稱為「春申江」。",
+        "hint_en": "He was one of the Four Lords of the Warring States, and the Huangpu River was historically called the Chunshen River."
+      },
+      "culture_card": {
+        "zh": "上海的「申」字源自戰國時期楚國春申君黃歇開闢水道的傳說，黃浦江亦因其封號而被稱為申江或春申江。",
+        "en": "Shanghai's abbreviation 'Shen' stems from Lord Chunshen of the Chu State, who legendarily dredged the waterways; hence the Huangpu River was also called the Shen River."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "外灘海關大樓",
+        "en": "Customs House, The Bund"
+      },
+      "area": {
+        "zh": "上海",
+        "en": "Shanghai"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "佇立於外灘的上海海關大樓頂部設有巨型報時鐘樓，這座於1927年建成的古鐘，是依照世界上哪一座著名鐘樓的比列與機制打造的？",
+        "q_en": "Built in 1927, the giant clock tower atop the Shanghai Customs House on The Bund was modeled after the proportions and mechanism of which famous landmark?",
+        "options": [
+          {
+            "zh": "倫敦大本鐘",
+            "en": "Big Ben in London"
+          },
+          {
+            "zh": "巴黎聖母院鐘樓",
+            "en": "Notre-Dame Bell Tower"
+          },
+          {
+            "zh": "莫斯科克里姆林宮鐘樓",
+            "en": "Kremlin Spasskaya Tower"
+          },
+          {
+            "zh": "威尼斯聖馬可鐘樓",
+            "en": "St Mark's Campanile in Venice"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座大鐘由英國公司製造，設計結構與倫敦威斯敏斯特宮的鐘樓極為相似。",
+        "hint_en": "Manufactured by a British company, its design closely mirrors the iconic clock at the Palace of Westminster in London."
+      },
+      "culture_card": {
+        "zh": "海關大樓大鐘與倫敦大本鐘為姊妹鐘，其鐘聲過去數十年來一直是外灘標誌性的聲音記憶，見證了上海現代海關與貿易發展歷史。",
+        "en": "As a sister clock to London's Big Ben, the Shanghai Customs House clock has provided the signature soundscape for The Bund, reflecting the city's maritime trade history."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "武康大樓",
+        "en": "Wukang Mansion"
+      },
+      "area": {
+        "zh": "上海",
+        "en": "Shanghai"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於上海舊法租界地標「武康大樓」（原諾曼底公寓）呈獨特的船艦形狀，這座經典建築是由哪一位著名的匈牙利籍建築師所設計？",
+        "q_en": "The iconic ship-shaped Wukang Mansion (formerly Normandy Apartments) in the former French Concession was designed by which renowned Hungarian-Slovak architect?",
+        "options": [
+          {
+            "zh": "鄔達克",
+            "en": "László Hudec"
+          },
+          {
+            "zh": "沙遜",
+            "en": "Victor Sassoon"
+          },
+          {
+            "zh": "貝聿銘",
+            "en": "I. M. Pei"
+          },
+          {
+            "zh": "萊特",
+            "en": "Frank Lloyd Wright"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他還設計了上海國際飯店、大光明電影院等數十座近代地標建築。",
+        "hint_en": "He also designed tens of famous local landmarks including the Park Hotel and Grand Theatre."
+      },
+      "culture_card": {
+        "zh": "鄔達克（László Hudec）是近代上海最具影響力的建築師之一。武康大樓建於1924年，採用法國文藝復興風格，因地處五條公路交會處而設計成經典的楔形船體形狀。",
+        "en": "László Hudec was a master architect in Shanghai. Built in 1924, Wukang Mansion features French Renaissance elements, uniquely wedge-shaped to fit a 5-street intersection."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "豫園",
+        "en": "Yu Garden"
+      },
+      "area": {
+        "zh": "上海",
+        "en": "Shanghai"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於上海老城廂的江南名園「豫園」始建於明代嘉靖年間，建園者潘允端將其命名為「豫園」，其中「豫」字的古義主要代表何種含意？",
+        "q_en": "Yu Garden in Shanghai's Old City was built during the Ming Dynasty by Pan Yunduan. What is the original classical meaning of 'Yu' in its name?",
+        "options": [
+          {
+            "zh": "愉悅與平安安樂",
+            "en": "Joy, peace, and health"
+          },
+          {
+            "zh": "預先規劃與防備",
+            "en": "Pre-planning and precaution"
+          },
+          {
+            "zh": "猶豫不決與沉思",
+            "en": "Hesitation and reflection"
+          },
+          {
+            "zh": "富貴繁榮與名望",
+            "en": "Wealth and social standing"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座園林是潘允端為了讓父親晚年生活舒暢樂和而建，取「愉悅老親」之意。",
+        "hint_en": "The owner built the garden for his father to enjoy a comfortable and joyful retirement."
+      },
+      "culture_card": {
+        "zh": "「豫」在古代同「愉」，取「豫悅老親」之意。豫園是典型明代江南私家園林，園內有著名的「九曲橋」與「太湖石假山」，展現了極高的造園藝術價值。",
+        "en": "'Yu' traditionally means 'pleasure and contentment'. Created to comfort his elderly parents, Yu Garden is a classic Ming Dynasty garden famous for its zigzag bridge and rockeries."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "龍華寺",
+        "en": "Longhua Temple"
+      },
+      "area": {
+        "zh": "上海",
+        "en": "Shanghai"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海歷史最悠久、規模最大的古剎「龍華寺」，根據民間傳說與史料記載，其最早創建的淵源與三國時期哪一位吳國君主孝敬母親有關？",
+        "q_en": "Longhua Temple is Shanghai's oldest and largest ancient temple. According to legends, its founding is linked to which Three Kingdoms ruler honoring his mother?",
+        "options": [
+          {
+            "zh": "孫權",
+            "en": "Sun Quan"
+          },
+          {
+            "zh": "劉備",
+            "en": "Liu Bei"
+          },
+          {
+            "zh": "曹操",
+            "en": "Cao Cao"
+          },
+          {
+            "zh": "孫策",
+            "en": "Sun Ce"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是三國時期東吳的建立者，傳說這座寺廟與龍華塔均為他為母祈福所建。",
+        "hint_en": "He was the founder of Eastern Wu during the Three Kingdoms period, said to have built the pagoda for his mother."
+      },
+      "culture_card": {
+        "zh": "相傳龍華寺與龍華塔為三國孫權為其母積福而建，寺名取自彌勒佛於龍華樹下成道之意。「龍華晚鐘」亦為著名的滬上古八景之一。",
+        "en": "Legend holds that Sun Quan built Longhua Temple for his mother. Its name references Maitreya Buddha attaining enlightenment under the Longhua tree. 'Evening Bell at Longhua' is a historic site scenic view."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "生煎包與海派點心",
+        "en": "Shengjianbao & Shanghai Dim Sum"
+      },
+      "area": {
+        "zh": "上海",
+        "en": "Shanghai"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "上海傳統名點「生煎包」與「小籠包」雖同為包有肉餡與湯汁的麵食，但在外皮的麵團發酵處理上，生煎包傳統上主要採用哪種麵團？",
+        "q_en": "Although both Shengjianbao and Xiaolongbao contain meat and soup, what type of dough is traditionally used for making Shengjianbao's crust?",
+        "options": [
+          {
+            "zh": "半發麵（部分發酵麵團）",
+            "en": "Semi-fermented dough"
+          },
+          {
+            "zh": "完全不發酵的死麵",
+            "en": "Unfermented unleavened dough"
+          },
+          {
+            "zh": "高溫油炸的酥皮麵",
+            "en": "Deep-fried puff pastry"
+          },
+          {
+            "zh": "糯米混合的黏性麵",
+            "en": "Glutinous rice dough"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種麵團介於全發麵與死麵之間，能使麵皮底部煎得金黃酥脆，同時保持上方口感蓬鬆。",
+        "hint_en": "It sits between fully risen and unfermented dough, giving the bottom a crispy texture while keeping the top soft."
+      },
+      "culture_card": {
+        "zh": "生煎饅頭（生煎包）起源於20世紀初的上海茶館。傳統做法使用「半發麵」，經底面油煎與加水燜蒸，外皮微鬆脆軟、內含濃郁肉汁。",
+        "en": "Shengjianbao originated in early 20th-century Shanghai teahouses. Using semi-fermented dough, it is pan-fried on the bottom and steamed, yielding a crispy crust with savory broth inside."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大閘蟹與海派飲食文化",
+        "en": "Hairy Crab Culture"
+      },
+      "area": {
+        "zh": "上海",
+        "en": "Shanghai"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在上海與江南傳統的大閘蟹飲食文化中，古人為了優雅精細地享用蟹肉與蟹黃，特別設計了一套內含錘、釬、剪、匙等精密工具，稱為什麼？",
+        "q_en": "In traditional Shanghai and Jiangnan hairy crab dining culture, what is the set of specialized tools (hammer, tweezers, scissors, spoon) called?",
+        "options": [
+          {
+            "zh": "蟹八件",
+            "en": "Eight Crab Tools (Xie Ba Jian)"
+          },
+          {
+            "zh": "食蟹七寶",
+            "en": "Seven Crab Treasures"
+          },
+          {
+            "zh": "解蟹刀組",
+            "en": "Crab Carving Set"
+          },
+          {
+            "zh": "品蟹十具",
+            "en": "Ten Dining Implements"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "名稱包含一個代表數量的數字「八」，常見於明清時期江南富庶人家。",
+        "hint_en": "The name contains the number eight and was popular among wealthy Jiangnan families in the Ming and Qing Dynasties."
+      },
+      "culture_card": {
+        "zh": "「蟹八件」起源於明清江南地區，包括蟹錘、蟹針、蟹鉗等八種精細工具，反映了海派與江南飲食文化中極致講究的文人生活情趣與美食哲學。",
+        "en": "'Xie Ba Jian' (Eight Crab Tools) originated in Ming/Qing Jiangnan. Featuring specialized hammers and picks, it exemplifies the refined gastronomic rituals of Eastern China."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "和平飯店",
+        "en": "Peace Hotel"
+      },
+      "area": {
+        "zh": "上海",
+        "en": "Shanghai"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "外灘知名地標「和平飯店」（北樓）擁有一頂標誌性的綠色金字塔形銅頂，這座前身為「沙遜大廈」的奢華酒店是由近代上海哪一位猶太地產巨商興建？",
+        "q_en": "The Peace Hotel (North Building) on The Bund features an iconic green pyramid copper roof. Which Jewish real estate tycoon built this former Sassoon House?",
+        "options": [
+          {
+            "zh": "維克多·沙遜",
+            "en": "Victor Sassoon"
+          },
+          {
+            "zh": "哈同",
+            "en": "Silas Aaron Hardoon"
+          },
+          {
+            "zh": "亞爾培",
+            "en": "Albert J. Maharba"
+          },
+          {
+            "zh": "埃爾金",
+            "en": "Lord Elgin"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他來自富有的新沙遜洋行家族，大樓原本以他的姓氏命名。",
+        "hint_en": "He came from the wealthy Sassoon merchant family, and the landmark originally bore his surname."
+      },
+      "culture_card": {
+        "zh": "和平飯店北樓建於1929年，原名沙遜大廈（華懋飯店），由猶太巨商維克多·沙遜爵士興建。其芝加哥學派與裝飾風藝術（Art Deco）風格曾使其被譽為「遠東第一樓」。",
+        "en": "Built in 1929 as Sassoon House by Sir Victor Sassoon, the Peace Hotel features iconic Art Deco styling. It was once dubbed the premier hotel of the Far East."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sha_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "上海方言與海派文化",
+        "en": "Shanghai Dialect"
+      },
+      "area": {
+        "zh": "上海",
+        "en": "Shanghai"
+      },
+      "scene_img": "assets/shanghai/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在傳統上海話中，市民經常稱呼對方的第二人稱代詞「儂」，這個字起源於古江南語系，在現代標準漢語中主要對應於哪一個字？",
+        "q_en": "In traditional Shanghai dialect, the second-person pronoun 'Nong' (儂) is frequently used. Which modern Standard Chinese pronoun does it correspond to?",
+        "options": [
+          {
+            "zh": "你",
+            "en": "You (你)"
+          },
+          {
+            "zh": "我",
+            "en": "I/Me (我)"
+          },
+          {
+            "zh": "他",
+            "en": "He/Him (他)"
+          },
+          {
+            "zh": "您",
+            "en": "Formal You (您)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當上海人說「儂好」時，意思就是標準漢語中的問候語「你好」。",
+        "hint_en": "When Shanghainese people say 'Nong Hao', it means 'Hello' (Nǐ Hǎo)."
+      },
+      "culture_card": {
+        "zh": "「儂」是吳語區代表性的代詞，承襲自古吳越方言。上海話作為吳語太湖片的一支，融合了蘇州話與寧波話特色，深刻展現了移民城市的語言演變。",
+        "en": "'Nong' is a classic Wu Chinese pronoun dating back to ancient Wu-Yue dialects. Shanghai dialect evolved from Wu Chinese with influences from Suzhou and Ningbo accents."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

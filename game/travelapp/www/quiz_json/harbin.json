@@ -9,9 +9,24 @@
     "en": "China"
   },
   "theme_color": "#0369a1",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "har_hc036",
+    "har_hc041",
+    "har_hc034",
+    "har_hc005",
+    "har_hc020",
+    "har_hc024",
+    "har_hc048",
+    "har_hc044",
+    "har_hc047",
+    "har_hc010",
+    "har_hc017",
+    "har_hc021",
+    "har_hc016",
+    "har_hc037",
+    "har_hc038",
     "har_236",
     "har_373",
     "har_416",
@@ -96,22 +111,7 @@
     "har_092",
     "har_080",
     "har_087",
-    "har_326",
-    "har_018",
-    "har_006",
-    "har_346",
-    "har_181",
-    "har_147",
-    "har_014",
-    "har_449",
-    "har_035",
-    "har_251",
-    "har_343",
-    "har_054",
-    "har_085",
-    "har_427",
-    "har_152",
-    "har_200"
+    "har_326"
   ],
   "spots": [
     {
@@ -30868,6 +30868,3056 @@
         "tip_zh": "節奏偏悠閒｜適合排在上午慢起步或下午茶時段放慢腳步",
         "tip_en": "Cozy spot to unwind · Choose depending on whether you want savory plates or sweets",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "har_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "聖索菲亞教堂",
+        "en": "Saint Sophia Cathedral"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於哈爾濱市區的聖索菲亞教堂，始建於1907年，為典雅的拜占庭式建築。這座教堂最初建立的主要歷史背景與下列何者最為相關？",
+        "q_en": "Saint Sophia Cathedral, built in 1907, features classic Byzantine architecture. What was the main historical background behind its initial construction?",
+        "options": [
+          {
+            "zh": "沙俄興建中東鐵路的隨軍教堂",
+            "en": "Garrison church for Russian railway construction troops"
+          },
+          {
+            "zh": "慶祝哈爾濱開埠的紀念建築",
+            "en": "Monument celebrating the opening of Harbin port"
+          },
+          {
+            "zh": "清朝皇室賜建的官方修道院",
+            "en": "Official monastery granted by the Qing imperial court"
+          },
+          {
+            "zh": "遠東國際紅十字會的醫療總部",
+            "en": "Far East headquarters of the International Red Cross"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與日俄戰爭爆發後，俄國為安撫遠東軍隊與鐵路工程人員的心靈信仰有關。",
+        "hint_en": "Clue: Check architectural & historical context."
+      },
+      "culture_card": {
+        "zh": "聖索菲亞教堂是哈爾濱地標，原為沙俄步兵師的隨軍教堂。其巨大的綠色洋蔥頭穹頂與紅磚牆體展現濃厚的拜占庭與俄羅斯建築風格，見證了中東鐵路開通後哈爾濱的多元文化融合。",
+        "en": "Saint Sophia Cathedral is a Harbin landmark, originally built as a garrison church for a Russian infantry division. Its green onion dome and red brick walls reflect Byzantine and Russian architectural styles, witnessing Harbin's multicultural fusion after the Middle East Railway construction."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中央大街",
+        "en": "Central Street"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱中央大街鋪設的花崗岩方石路面歷史悠久。據傳當時鋪設這條街時造價極其昂貴，每塊精細雕琢的方石成本相當於當時哪種貨幣一單位的價值？",
+        "q_en": "The granite block pavement on Harbin's Central Street has a long history. Legend has it that each crafted square stone block was so costly it was worth one unit of which currency at the time?",
+        "options": [
+          {
+            "zh": "一金盧布",
+            "en": "One gold ruble"
+          },
+          {
+            "zh": "一銀元",
+            "en": "One silver dollar"
+          },
+          {
+            "zh": "一英鎊",
+            "en": "One British pound"
+          },
+          {
+            "zh": "一美元",
+            "en": "One US dollar"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "俄國沙皇時期的金本位貨幣名稱。",
+        "hint_en": "The gold-standard currency used during Tsar Russia."
+      },
+      "culture_card": {
+        "zh": "中央大街於1924年由俄國工程師科姆特拉肖克設計鋪設花崗岩方石。方石形如俄式小麵包，堅硬耐磨。民間流傳「一塊方石一金盧布」，形容當時打造這條「亞洲第一街」所花費的巨資。",
+        "en": "Designed by Russian engineer Komtrachok in 1924, Central Street is paved with granite blocks shaped like small Russian bread rolls. The famous local saying 'one stone block equals one gold ruble' underscores the lavish cost of creating this iconic street."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "濱江官道府（老道外）",
+        "en": "Binjiang Guan Dao Mansion (Lao Daowai)"
+      },
+      "area": {
+        "zh": "道外區",
+        "en": "Daowai District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱名菜「鍋包肉」遠近馳名。這道外酥內嫩的酸甜豬肉料理，最初是由清末道台府的名廚為了適應哪國賓客的口味而特別改良發明的？",
+        "q_en": "The famous Harbin dish Guobao Rou (Sweet and Sour Pork) was invented in the late Qing Dynasty. For which foreign guests' taste preferences was this dish specially created?",
+        "options": [
+          {
+            "zh": "俄羅斯賓客",
+            "en": "Russian guests"
+          },
+          {
+            "zh": "日本商人",
+            "en": "Japanese merchants"
+          },
+          {
+            "zh": "法國外交官",
+            "en": "French diplomats"
+          },
+          {
+            "zh": "英國鐵路工程師",
+            "en": "British railway engineers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "哈爾濱歷史上受該國飲食文化影響深遠，當地賓客偏好酸甜口味。",
+        "hint_en": "Harbin was heavily influenced by this nation's culture, whose guests preferred sweet and sour flavors."
+      },
+      "culture_card": {
+        "zh": "鍋包肉由清末道台府主廚鄭興文創製。原北方鹹鮮口味的「焦燒肉條」為迎合俄羅斯賓客喜愛的酸甜口味，改以糖醋調味，稱「鍋爆肉」，後因俄國人發音演變為「鍋包肉」。",
+        "en": "Guobao Rou was created by chef Zheng Xingwen at the Dao Mansion. To suit Russian guests who preferred sweet and sour food, he adapted a salty crispy pork recipe into a sweet-and-sour style, which evolved phonetically into 'Guobao Rou'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "松花江畔",
+        "en": "Songhua Riverbank"
+      },
+      "area": {
+        "zh": "松花江沿岸",
+        "en": "Songhua Riverbank Area"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱享譽全球的冰雪文化起源於傳統「冰燈」。在物資匱乏的年代，松花江畔的漁民與農民最初是用什麼簡易工具製作出防風的照明冰燈？",
+        "q_en": "Harbin's famous ice lantern culture originated from local folk traditions. In times of scarcity, how did local fishermen along the Songhua River craft windproof ice lanterns?",
+        "options": [
+          {
+            "zh": "將水注入木桶冷凍後鑿空放燭",
+            "en": "Freezing water in wooden buckets and hollowing out space for candles"
+          },
+          {
+            "zh": "用鐵罐裝雪壓實後掏空點火",
+            "en": "Packing snow into tin cans and lighting fires inside"
+          },
+          {
+            "zh": "將江冰雕刻成燈籠造型裝油",
+            "en": "Carving river ice into lantern shapes filled with oil"
+          },
+          {
+            "zh": "利用葫蘆塗水冷凍成型罩燈",
+            "en": "Freezing water over gourds to form lantern covers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "利用水桶取水結冰，中間保持未凍結或鑿空放置蠟燭。",
+        "hint_en": "They froze water inside wooden buckets and hollowed out the core to place candles."
+      },
+      "culture_card": {
+        "zh": "早期松花江畔的漁民冬天夜間捕魚時，為防風吹熄燭火，便將水倒入木桶結冰，倒出冰塊後在中間鑿洞放入燭火。這種「窮人燈籠」成為當今哈爾濱國際冰雪節與冰燈藝術的起源。",
+        "en": "Fishermen along the Songhua River froze water in wooden buckets and hollowed out the center for candles to keep lanterns lit against harsh winter winds. This humble practice became the origin of Harbin's world-famous International Ice and Snow Festival."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "老道外中華巴洛克街區",
+        "en": "Lao Daowai Chinese Baroque District"
+      },
+      "area": {
+        "zh": "道外區",
+        "en": "Daowai District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱老道外街區以獨特的「中華巴洛克」建築群聞名。這種建築風格的外觀採用西方西洋巴洛克裝飾，內部空間卻保留了中國傳統的何種建築結構？",
+        "q_en": "Harbin's Lao Daowai district is famous for its 'Chinese Baroque' architecture. While featuring Western Baroque exteriors, what traditional Chinese architectural layout is kept inside?",
+        "options": [
+          {
+            "zh": "中式四合院與天井",
+            "en": "Chinese courtyard (Siheyuan) and skywell structure"
+          },
+          {
+            "zh": "蘇州園林式迴廊",
+            "en": "Suzhou garden-style winding corridors"
+          },
+          {
+            "zh": "徽州馬頭牆格局",
+            "en": "Huizhou horse-head wall layout"
+          },
+          {
+            "zh": "客家土樓圓形中庭",
+            "en": "Hakka tulou circular atrium"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "前店後居的北方民族傳統居家院落型態。",
+        "hint_en": "A traditional Northern Chinese residential courtyard format combining shop fronts and living space."
+      },
+      "culture_card": {
+        "zh": "中華巴洛克建築是20世紀初民族資本家興建的特色建築。外牆雕琢浮雕花草與蝙蝠、石榴等中國吉祥圖案，內部則是典型的中式四合院與天井，實現「西洋外表、中華內涵」。",
+        "en": "Chinese Baroque architecture was built by Chinese merchants in the early 20th century. Elaborate Baroque facade plasterwork is decorated with lucky Chinese motifs like bats and pomegranates, while the interior preserves traditional Chinese courtyard layouts."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "哈爾濱啤酒博物館",
+        "en": "Harbin Beer Museum"
+      },
+      "area": {
+        "zh": "香坊區",
+        "en": "Xiangfang District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱啤酒創立於1900年，是中國歷史最悠久的啤酒品牌。這座啤酒廠最初是由哪國商人為了滿足中東鐵路工人的需求而投資興建的？",
+        "q_en": "Founded in 1900, Harbin Beer is China's oldest beer brand. Which nationality was the merchant who originally established the brewery for railway workers?",
+        "options": [
+          {
+            "zh": "俄籍商人",
+            "en": "Russian merchant"
+          },
+          {
+            "zh": "德國商人",
+            "en": "German merchant"
+          },
+          {
+            "zh": "英籍商人",
+            "en": "British merchant"
+          },
+          {
+            "zh": "美籍商人",
+            "en": "American merchant"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "創辦人為烏盧布列夫斯基（Ulublevsky）。",
+        "hint_en": "The founder was a merchant named Ulublevsky."
+      },
+      "culture_card": {
+        "zh": "1900年，俄籍商人烏盧布列夫斯基在哈爾濱創立了「烏盧布列夫斯基啤酒廠」，這是中國歷史上第一家啤酒廠，後演變為哈爾濱啤酒，開啟了東北地區濃厚的啤酒飲食文化。",
+        "en": "In 1900, Russian merchant Ulublevsky established China's very first brewery in Harbin to supply beer for Eastern Railway workers. It later became Harbin Beer, shaping the region's vibrant beer-drinking culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬迭爾賓館",
+        "en": "Modern Hotel"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "百年老店「馬迭爾冰棍」是哈爾濱的代表美食之一。其名稱「馬迭爾（Modern）」源自1906年創立的馬迭爾賓館，在當時法文涵義代表什麼？",
+        "q_en": "The historic Modern Ice Cream is a signature Harbin treat. Named after the Modern Hotel established in 1906, what did the French word 'Modern' signify at the time?",
+        "options": [
+          {
+            "zh": "摩登、時髦與現代",
+            "en": "Modern, fashionable, and contemporary"
+          },
+          {
+            "zh": "宮殿、奢華與宏偉",
+            "en": "Palace, luxury, and magnificence"
+          },
+          {
+            "zh": "冰雪、純潔與極致",
+            "en": "Ice, snow, purity, and ultimate"
+          },
+          {
+            "zh": "和平、友誼與永恆",
+            "en": "Peace, friendship, and eternity"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與英文的 'Modern' 同源，意指引領時代潮流。",
+        "hint_en": "It shares the same root as the English word 'Modern'."
+      },
+      "culture_card": {
+        "zh": "馬迭爾賓館由俄籍猶太人約瑟·開斯普創辦，「馬迭爾」取自法文 Modern（現代、時髦之意）。其生產的冰棍堅持不加適量水、奶味濃郁，百年來已成為遊客在寒冬中吃冰棍的獨特文化體驗。",
+        "en": "Founded by Russian-Jewish merchant Joseph Kaspe, Modern Hotel derived its name from the French 'Modern'. Modern Ice Cream, known for its rich milk flavor without added water, offers a legendary Harbin experience of enjoying cold ice cream in sub-zero winters."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "秋林食品",
+        "en": "Qiulin Food Store"
+      },
+      "area": {
+        "zh": "南崗區",
+        "en": "Nangang District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱特色大麵包「大列巴」重達數斤、外殼堅硬。這種傳統俄式大麵包在製作過程中，為了維持獨特風味與天然防腐，傳統上會使用哪種原料發酵？",
+        "q_en": "Harbin's signature giant bread 'Dalieba' features a crispy crust and heavy weight. In traditional baking, what natural ingredient is used for fermentation to give its unique taste?",
+        "options": [
+          {
+            "zh": "啤酒花天然酵母液",
+            "en": "Hops liquid with natural yeast"
+          },
+          {
+            "zh": "野生小麥胚芽汁",
+            "en": "Wild wheat germ juice"
+          },
+          {
+            "zh": "長白山紅松子漿",
+            "en": "Changbai Mountain pine nut puree"
+          },
+          {
+            "zh": "東北大豆發酵液",
+            "en": "Northeast fermented soybean liquid"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "釀造啤酒時不可或缺的草本植物香氣原料。",
+        "hint_en": "An essential aromatic herb used in brewing beer."
+      },
+      "culture_card": {
+        "zh": "「列巴」為俄語麵包（Хлеб）的音譯。哈爾濱大列巴採用啤酒花自製液態酵母，經三次發酵並以椴木椴柴烘烤，具有微酸的口感與濃郁的酒花香氣，可保存較長時間。",
+        "en": "'Lieba' is a Chinese transliteration of the Russian word for bread (Khleb). Harbin's Dalieba uses hop liquid for natural fermentation and is baked with basswood, resulting in a slightly sourdough taste, rich aroma, and long shelf life."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "哈爾濱火車站",
+        "en": "Harbin Railway Station"
+      },
+      "area": {
+        "zh": "南崗區",
+        "en": "Nangang District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1909年，哈爾濱火車站發生了震驚世界的歷史事件。韓國獨立運動家安重根在此刺殺了哪位主張吞併朝鮮半島的日本前首相？",
+        "q_en": "In 1909, a shocking historic event occurred at Harbin Railway Station. Korean independence activist An Jung-geun assassinated which former Japanese Prime Minister?",
+        "options": [
+          {
+            "zh": "伊藤博文",
+            "en": "Ito Hirobumi"
+          },
+          {
+            "zh": "山縣有朋",
+            "en": "Yamagata Aritomo"
+          },
+          {
+            "zh": "桂太郎",
+            "en": "Katsura Taro"
+          },
+          {
+            "zh": "寺內正毅",
+            "en": "Terauchi Masatake"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "日本首任內閣總理大臣與首任韓國統監。",
+        "hint_en": "The first Prime Minister of Japan and first Resident-General of Korea."
+      },
+      "culture_card": {
+        "zh": "1909年10月26日，韓國義士安重根在哈爾濱站月台槍殺了時任日本樞密院議長伊藤博文。現哈爾濱站設有安重根義士紀念館，完整還原當年的歷史現場與歷史意義。",
+        "en": "On October 26, 1909, Korean patriot An Jung-geun shot and killed Ito Hirobumi on the platform of Harbin Railway Station. The An Jung-geun Memorial Hall at the station honors this fateful event in East Asian history."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金上京會寧府遺址",
+        "en": "Jin Shangjing Historical Site"
+      },
+      "area": {
+        "zh": "阿城區",
+        "en": "Acheng District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱阿城區在歷史上曾是女真族的發祥地，並在此建立了建都立國的第一座都城。這座在12世紀輝煌一時的早期都城屬於中國歷史上的哪個王朝？",
+        "q_en": "Harbin's Acheng District was the birthplace of the Jurchen people, where they established their first capital. To which Chinese dynasty did this 12th-century capital belong?",
+        "options": [
+          {
+            "zh": "金朝",
+            "en": "Jin Dynasty"
+          },
+          {
+            "zh": "遼朝",
+            "en": "Liao Dynasty"
+          },
+          {
+            "zh": "清朝",
+            "en": "Qing Dynasty"
+          },
+          {
+            "zh": "元朝",
+            "en": "Yuan Dynasty"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "由完顏阿骨打創立，與南宋長期對峙的政權。",
+        "hint_en": "Founded by Wanyan Aguda, a power that coexisted and warred with the Southern Song Dynasty."
+      },
+      "culture_card": {
+        "zh": "公元1115年，金太祖完顏阿骨打在今哈爾濱阿城區建都立國，史稱「金上京會寧府」。金朝在此歷經四代帝王，是哈爾濱作為地方政治文化中心最早的輝煌歷史。",
+        "en": "In 1115 AD, Wanyan Aguda established the Jin Dynasty capital in today's Acheng District, Harbin, known as Jin Shangjing Huining Prefecture. It served as the early political and cultural heart of the Jin Empire under four emperors."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "聖索菲亞大教堂",
+        "en": "Saint Sophia Cathedral"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱地標聖索菲亞大教堂始建於1907年，其標誌性的綠色洋蔥頭穹頂屬於下列哪一種建築風格？",
+        "q_en": "Built in 1907, the famous green onion dome of Saint Sophia Cathedral in Harbin belongs to which architectural style?",
+        "options": [
+          {
+            "zh": "拜占庭式建築",
+            "en": "Byzantine Architecture"
+          },
+          {
+            "zh": "哥德式建築",
+            "en": "Gothic Architecture"
+          },
+          {
+            "zh": "巴洛克式建築",
+            "en": "Baroque Architecture"
+          },
+          {
+            "zh": "羅馬式建築",
+            "en": "Romanesque Architecture"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座大教堂具有濃厚的俄羅斯正教會風格，核心亮點是碩大的洋蔥頭頂與拜占庭風格穹頂。",
+        "hint_en": "This cathedral features strong Russian Orthodox traits with a massive onion dome and Byzantine-style architecture."
+      },
+      "culture_card": {
+        "zh": "聖索菲亞大教堂最初是俄羅斯步兵師的隨軍教堂，後改建為遠東地區最大的正教堂之一，現為建築藝術館。",
+        "en": "Originally built as a garrison church for Russian troops, Saint Sophia Cathedral became one of the largest Orthodox churches in the Far East."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中央大街",
+        "en": "Central Street"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱中央大街鋪滿俗稱「麵包石」的花崗岩方石，傳聞在1924年鋪設時，每一塊方石折合當時的花費高達多少價值？",
+        "q_en": "Harbin's Central Street is paved with granite blocks known as 'bread stones.' When paved in 1924, how much was each stone reportedly worth?",
+        "options": [
+          {
+            "zh": "一塊銀元",
+            "en": "One silver dollar"
+          },
+          {
+            "zh": "一兩黃金",
+            "en": "One tael of gold"
+          },
+          {
+            "zh": "一斗大米",
+            "en": "One bushel of rice"
+          },
+          {
+            "zh": "十枚銅板",
+            "en": "Ten copper coins"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時這昂貴的方石形狀像俄式麵包，因此被稱為「金子鋪成的路」，一塊價值近一枚大洋。",
+        "hint_en": "The expensive stones resembled Russian bread loaves, leading locals to say the road was paved with gold, costing one silver dollar per piece."
+      },
+      "culture_card": {
+        "zh": "中央大街全長1450公尺，方石鋪面堅固精美，匯集了新藝術運動、巴洛克及折衷主義等多種歐洲建築風格。",
+        "en": "Spanning 1,450 meters, Central Street features durable granite paving and showcases various European architecture styles including Art Nouveau and Baroque."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "哈爾濱道台府",
+        "en": "Daotai Mansion"
+      },
+      "area": {
+        "zh": "道外區",
+        "en": "Daowai District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "知名東北菜「鍋包肉」起源於哈爾濱道台府，當初府廚鄭興文創作這道口味酸甜菜餚的初衷是什麼？",
+        "q_en": "The famous Northeast Chinese dish 'Guo Bao Rou' originated in Harbin's Daotai Mansion. Why did chef Zheng Xingwen originally create its sweet and sour flavor?",
+        "options": [
+          {
+            "zh": "迎合俄國賓客偏好的酸甜口味",
+            "en": "To cater to the sweet and sour taste preferences of Russian guests"
+          },
+          {
+            "zh": "為了延長肉品在冬天的保存期限",
+            "en": "To extend the shelf life of meat during harsh winters"
+          },
+          {
+            "zh": "順應清朝宮廷飲食嚴格規範",
+            "en": "To comply with strict Qing court dietary regulations"
+          },
+          {
+            "zh": "掩蓋野豬肉原本過重的腥味",
+            "en": "To mask the strong gamey flavor of wild boar meat"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "清末道台府常接待外賓，廚師將原本鹹鮮的「焦燒肉條」改成俄國人喜愛的酸甜口味。",
+        "hint_en": "The mansion frequently hosted foreign guests; the chef modified a salty crispy pork dish into a sweet-and-sour flavor loved by Russians."
+      },
+      "culture_card": {
+        "zh": "鍋包肉原名「鍋爆肉」，因為俄國人發音常念成「鍋包肉」而得名，是哈爾濱融合中俄飲食文化的代表作。",
+        "en": "Originally named 'Guo Bao Rou' (crispy stir-fried pork), its current name evolved from Russian pronunciations, representing Harbin's Sino-Russian culinary fusion."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "老道外中華巴洛克街區",
+        "en": "Lao Daowai Chinese Baroque District"
+      },
+      "area": {
+        "zh": "道外區",
+        "en": "Daowai District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱老道外獨特的「中華巴洛克」建築風格，最主要的結構特色是什麼？",
+        "q_en": "What is the primary structural defining characteristic of the unique 'Chinese Baroque' architecture found in Harbin's Lao Daowai district?",
+        "options": [
+          {
+            "zh": "立面為西洋巴洛克，內部為中式四合院",
+            "en": "Western Baroque façade with a traditional Chinese courtyard layout inside"
+          },
+          {
+            "zh": "外觀為中式飛檐，內部為哥德式教堂",
+            "en": "Traditional Chinese eaves outside with a Gothic church layout inside"
+          },
+          {
+            "zh": "外部為俄式木刻楞，內部為法式沙龍",
+            "en": "Russian wooden log cabin exterior with a French salon interior"
+          },
+          {
+            "zh": "外觀為羅馬拱門，內部為日式榻榻米",
+            "en": "Roman arch exterior with Japanese tatami rooms inside"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "20世紀初華商興建商鋪，模仿西方巴洛克的外觀造型，但內部仍維持傳統華人生活習俗的院落。",
+        "hint_en": "Built by Chinese merchants in the early 20th century, these buildings featured European facades while maintaining traditional Chinese courtyards."
+      },
+      "culture_card": {
+        "zh": "中華巴洛克是華人企業家適應時代潮流的產物，浮雕上還雕刻了石榴、牡丹等象徵中國傳統吉祥語意的圖案。",
+        "en": "Chinese Baroque reflects the innovation of early local merchants, decorated with carved traditional Chinese symbols like pomegranates and peonies."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "哈爾濱啤酒博物館",
+        "en": "Harbin Beer Museum"
+      },
+      "area": {
+        "zh": "平房區",
+        "en": "Pingfang District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱啤酒成立於1900年，是中國歷史最悠久的啤酒品牌，其最初創辦的契機與哪項建設密切相關？",
+        "q_en": "Founded in 1900, Harbin Beer is China's oldest beer brand. Its initial founding was closely linked to which major construction project?",
+        "options": [
+          {
+            "zh": "中東鐵路建設",
+            "en": "Construction of the Chinese Eastern Railway"
+          },
+          {
+            "zh": "京哈鐵路擴建",
+            "en": "Expansion of the Beijing-Harbin Railway"
+          },
+          {
+            "zh": "松花江大橋工程",
+            "en": "Building of the Songhua River Bridge"
+          },
+          {
+            "zh": "松花江水力發電廠",
+            "en": "Songhua River Hydroelectric Power Plant construction"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "俄籍商人為了供應修築這條貫穿東北的鐵路工程師與工人飲用而設立啤酒廠。",
+        "hint_en": "A Russian merchant established the brewery to supply beer to workers and engineers constructing this major northeastern railway line."
+      },
+      "culture_card": {
+        "zh": "哈爾濱啤酒前身為烏布列夫斯基啤酒廠，釀造技術源自俄羅斯與德國，開創了中國近代啤酒工業的先河。",
+        "en": "Formerly known as the Wróblewski Brewery, Harbin Beer combined Russian and German brewing traditions, pioneering China's modern beer industry."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "秋林公司",
+        "en": "Qiulin Company (Churin Group)"
+      },
+      "area": {
+        "zh": "南崗區",
+        "en": "Nangang District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱著名特產「大列巴」是一種重達數斤的巨大圓形麵包，「列巴」這個詞語源自哪種語言？",
+        "q_en": "The famous Harbin specialty 'Daliesh' is a huge round sourdough bread weighing several pounds. What language does the word 'Lieba' originate from?",
+        "options": [
+          {
+            "zh": "俄語",
+            "en": "Russian"
+          },
+          {
+            "zh": "滿語",
+            "en": "Manchu"
+          },
+          {
+            "zh": "蒙古語",
+            "en": "Mongolian"
+          },
+          {
+            "zh": "德語",
+            "en": "German"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「列巴」是俄語「麵包」（Хлеб / Khleb）的中文音譯，因為體積龐大故稱為「大列巴」。",
+        "hint_en": "'Lieba' is the Chinese transliteration of the Russian word for bread ('Khleb'). It is called 'Da Lieba' due to its large size."
+      },
+      "culture_card": {
+        "zh": "大列巴採用傳統啤酒花發酵與啤酒木柴烘烤，外殼堅硬、口感微酸，能存放較長時間，是中俄移民文化交融的象徵。",
+        "en": "Baked using hops sourdough and wood-fired ovens, Daliesh has a hard crust and sour taste, designed for long shelf life during winter."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "兆麟公園",
+        "en": "Zhaolin Park"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱聞名遐邇的「冰燈藝術」最初並非奢華的景觀裝飾，其最早的雛形來自東北當地何種人群的生活智慧？",
+        "q_en": "Harbin's famous ice lantern art was not originally a luxury attraction. What group's practical traditional wisdom inspired its creation?",
+        "options": [
+          {
+            "zh": "松花江沿岸貧苦漁民與農夫",
+            "en": "Poor fishermen and farmers along the Songhua River"
+          },
+          {
+            "zh": "清代皇室御用冰雕宮廷匠人",
+            "en": "Qing royal court ice sculptors"
+          },
+          {
+            "zh": "修築鐵路的沙俄工程技術人員",
+            "en": "Tsarist Russian engineers building the railway"
+          },
+          {
+            "zh": "來華貿易的歐洲跨國商人",
+            "en": "European traders conducting business in China"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "早年漁民在冬天鑿冰取水，用木桶裝水凍成冰殼、掏空內部放進燭火，防風且造價低廉。",
+        "hint_en": "Early local fishermen froze water in buckets to create hollow ice shells, placing candles inside to shield flames from harsh winter winds."
+      },
+      "culture_card": {
+        "zh": "1963年哈爾濱在兆麟公園舉辦首屆冰燈游園會，將民間「窮棒子燈」發展為現代高科技與藝術結合的冰雪產業。",
+        "en": "In 1963, Zhaolin Park hosted the first Ice Lantern Garden Party, transforming humble traditional ice buckets into a modern global ice art festival."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "哈爾濱火車站",
+        "en": "Harbin Railway Station"
+      },
+      "area": {
+        "zh": "南崗區",
+        "en": "Nangang District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "19世紀末哈爾濱從漁村迅速崛起為國際大都市，主因是沙皇俄國以哪條鐵路的興建為中心規劃了這座城市？",
+        "q_en": "In the late 19th century, Harbin transformed from a fishing village into a metropolis. Tsarist Russia planned the city centered around which railway?",
+        "options": [
+          {
+            "zh": "中東鐵路",
+            "en": "Chinese Eastern Railway"
+          },
+          {
+            "zh": "西伯利亞大鐵路本線",
+            "en": "Trans-Siberian Railway Mainline"
+          },
+          {
+            "zh": "南滿洲鐵路",
+            "en": "South Manchuria Railway"
+          },
+          {
+            "zh": "京哈鐵路",
+            "en": "Beijing-Harbin Railway"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這條鐵路呈「T」字形貫穿中國東北，連接赤塔、綏芬河與旅順，哈爾濱即為該鐵路的樞紐中心。",
+        "hint_en": "Shaped like a 'T', this railway linked Chita, Suifenhe, and Lushun across Northeast China, making Harbin its administrative hub."
+      },
+      "culture_card": {
+        "zh": "中東鐵路的修建帶動了數十國移民湧入哈爾濱，使其在20世紀初獲得「東方莫斯科」與「東方小巴黎」的美譽。",
+        "en": "The construction of the Chinese Eastern Railway brought international immigrants, earning Harbin the nicknames 'Eastern Moscow' and 'Paris of the East.'"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬迭爾賓館",
+        "en": "Modern Hotel (Madier Hotel)"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在零下二十多度的哈爾濱冬天，遊客常看見當地人站在室外排隊購買「馬迭爾冰棍」。這款創立於1906年的冰棒有何特色？",
+        "q_en": "In Harbin's sub-zero winters, visitors often see locals queuing outdoors for 'Modern (Madier) Popsicles.' What makes this 1906 creation unique?",
+        "options": [
+          {
+            "zh": "不添加外包裝紙，直接放在木箱中販售",
+            "en": "Sold directly from wooden boxes without paper packaging"
+          },
+          {
+            "zh": "必須蘸熱巧克力醬並搭配烈酒食用",
+            "en": "Must be dipped in hot chocolate and paired with spirits"
+          },
+          {
+            "zh": "使用松花江天然冰塊與果汁混合冷凍",
+            "en": "Made by freezing Songhua River natural ice with fruit juice"
+          },
+          {
+            "zh": "僅限在每年最冷的大寒當天限量供應",
+            "en": "Exclusively sold in limited quantities only on the coldest winter day"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "馬迭爾冰棍由法籍猶太人約瑟·開斯普創辦，百年來傳統販售方式就是敞開木箱在寒冬露天擺賣。",
+        "hint_en": "Founded by French Jew Joseph Kaspe, its tradition for over a century is selling sticks straight out of open wooden boxes in freezing air."
+      },
+      "culture_card": {
+        "zh": "由於哈爾濱冬季室溫比室外高出數十度，室外天然即是巨型冷凍庫，「越冷越吃冰」成為當地獨特的生活樂趣。",
+        "en": "Harbin's winter air acts as a natural freezer, making outdoor ice cream consumption during freezing temperatures a beloved local culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "秋林里道斯紅腸",
+        "en": "Qiulin Litovs Red Sausage"
+      },
+      "area": {
+        "zh": "香坊區",
+        "en": "Xiangfang District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱傳統名產「紅腸」源自立陶宛等東歐地區，其標誌性的煙燻香味主要來自烘烤時使用了哪種薪柴？",
+        "q_en": "Harbin's traditional 'Red Sausage' originated from Lithuania and Eastern Europe. Its signature smoky flavor mainly comes from burning which wood?",
+        "options": [
+          {
+            "zh": "椴木或果木（如蘋果木）",
+            "en": "Linden or fruitwood (such as apple wood)"
+          },
+          {
+            "zh": "松木與柏木",
+            "en": "Pine and cypress wood"
+          },
+          {
+            "zh": "橡木與白樺木",
+            "en": "Oak and birch wood"
+          },
+          {
+            "zh": "竹材與椰子殼",
+            "en": "Bamboo and coconut shell"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳統紅腸採用硬雜木（如椴木、果木）經過多道煙燻工序，賦予其濃郁蒜香與獨特木香。",
+        "hint_en": "Authentic Harbin red sausage uses hardwood like linden or fruitwood for smoking, giving it a distinctive garlic and woody aroma."
+      },
+      "culture_card": {
+        "zh": "紅腸於1900年代隨中東鐵路工人傳入哈爾濱，如今已成為哈爾濱乃至整個東北飲食文化中最具代表性的符號之一。",
+        "en": "Introduced by railway workers in the 1900s, Harbin Red Sausage has become one of the iconic symbols of Northeastern Chinese food culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "老廚家（道台府菜）",
+        "en": "Lao Chu Jia (Daotai Mansion Restaurant)"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名的東北名菜「鍋包肉」誕生於哈爾濱濱江道署。請問清末名廚鄭興文當年創作這道口味酸甜的菜餚，主要是為了迎合哪國外賓的飲食習慣？",
+        "q_en": "The famous Dongbei dish 'Guo Bao Rou' was invented in Harbin. Chef Zheng Xingwen created its signature sweet and sour flavor to cater to guests from which country?",
+        "options": [
+          {
+            "zh": "俄羅斯",
+            "en": "Russia"
+          },
+          {
+            "zh": "日本",
+            "en": "Japan"
+          },
+          {
+            "zh": "英國",
+            "en": "United Kingdom"
+          },
+          {
+            "zh": "法國",
+            "en": "France"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "19世紀末至20世紀初，哈爾濱有大量來自北方的外籍移民與鐵路工程人員。",
+        "hint_en": "In the late 19th and early 20th centuries, Harbin had a large population of immigrants from its northern neighbor."
+      },
+      "culture_card": {
+        "zh": "鍋包肉原本為鹹鮮口味的「焦燒肉塊」，因濱江關道台常接待俄國外賓，大廚鄭興文便將口味改為酸甜，並改名為「鍋包肉」（俄國人發音似「鍋保肉」）。",
+        "en": "Guo Bao Rou was originally a salty savory dish. Chef Zheng Xingwen modified it to a sweet and sour flavor to suit Russian tastes during diplomatic banquets in the late Qing Dynasty."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "聖索菲亞教堂",
+        "en": "Saint Sophia Cathedral"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱地標「聖索菲亞教堂」曾是遠東地區最大的東正教堂，其宏偉的綠色洋蔥頭穹頂令人印象深刻。請問這座教堂屬於哪種典型的建築風格？",
+        "q_en": "Saint Sophia Cathedral, a famous Harbin landmark, features an iconic green onion dome. Which Architectural style does this Eastern Orthodox church belong to?",
+        "options": [
+          {
+            "zh": "拜占庭風格",
+            "en": "Byzantine Style"
+          },
+          {
+            "zh": "哥德式風格",
+            "en": "Gothic Style"
+          },
+          {
+            "zh": "巴洛克風格",
+            "en": "Baroque Style"
+          },
+          {
+            "zh": "古希臘風格",
+            "en": "Ancient Greek Style"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種風格以巨大的中央穹頂和豐富的裝飾著稱，源自東羅馬帝國。",
+        "hint_en": "This architectural style is renowned for its large central domes and rich decorations, originating from the Eastern Roman Empire."
+      },
+      "culture_card": {
+        "zh": "聖索菲亞教堂始建於1907年，是典型的拜占庭式建築。其巨大的洋蔥頭穹頂與紅磚牆面相映成趣，展現了哈爾濱作為多元移民城市的獨特歷史風貌。",
+        "en": "Built in 1907, Saint Sophia Cathedral is a masterpiece of Byzantine architecture. Its impressive green dome and red brick walls reflect Harbin's unique heritage as a multicultural hub."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "秋林公司",
+        "en": "Churin Group Company"
+      },
+      "area": {
+        "zh": "南崗區",
+        "en": "Nangang District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱傳統俄式大麵包「大列巴」以大而重、外脆內軟著稱，並能存放較長時間。請問「大列巴」這個中文名稱主要源自於哪種語言的譯音？",
+        "q_en": "Harbin's traditional large Russian bread 'Da Lie Ba' is crispy outside and soft inside. From which language is the name 'Lie Ba' phonetically derived?",
+        "options": [
+          {
+            "zh": "俄語",
+            "en": "Russian"
+          },
+          {
+            "zh": "滿語",
+            "en": "Manchu"
+          },
+          {
+            "zh": "蒙古語",
+            "en": "Mongolian"
+          },
+          {
+            "zh": "德語",
+            "en": "German"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這源自俄語中表示「麵包」（Хлеб）的發音。",
+        "hint_en": "It comes from the sound of the word for 'bread' (Хлеб) in a northern neighbor's language."
+      },
+      "culture_card": {
+        "zh": "「列巴」是俄語Хлеб（麵包）的音譯，因其體積龐大（單個重約1-2公斤），在地人便冠以「大」字稱為「大列巴」。傳統做法採用酒花發酵與啤酒木烘烤。",
+        "en": "'Lie Ba' is a phonetic transliteration of the Russian word for bread (Хлеб). Because of its huge size (weighing 1-2 kg), locals added 'Da' (Big) to name it 'Da Lie Ba'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金上京會寧府遺址",
+        "en": "Site of Shangjing Huining Mansion of Jin Dynasty"
+      },
+      "area": {
+        "zh": "阿城區",
+        "en": "Acheng District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱歷史悠久，金朝曾在此建立第一座都城並作為政治中心長達38年。請問這座位於現今哈爾濱阿城區的女真政權古都稱作什麼？",
+        "q_en": "The Jin Dynasty established its first capital in present-day Acheng District, Harbin. What was the name of this ancient Jurchen capital?",
+        "options": [
+          {
+            "zh": "金上京會寧府",
+            "en": "Shangjing Huining Mansion"
+          },
+          {
+            "zh": "金中都",
+            "en": "Zhongdu of Jin"
+          },
+          {
+            "zh": "金東京遼陽府",
+            "en": "Liaoyang Mansion"
+          },
+          {
+            "zh": "金南京開封府",
+            "en": "Kaifeng Mansion"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座都城名中包含「上京」二字，是金太祖阿骨打立國之處。",
+        "hint_en": "The name contains 'Shangjing' (Upper Capital), where Aguda founded the Jin Dynasty."
+      },
+      "culture_card": {
+        "zh": "公元1115年，女真首領完顏阿骨打在阿城建都立國，史稱「金上京會寧府」。哈爾濱阿城區至今仍保存著古城牆遺址與金上京歷史博物館。",
+        "en": "In 1115 AD, the Jurchen leader Wanyan Aguda established the Jin Dynasty capital in Acheng, known as Shangjing Huining Mansion, marking Harbin's deep historic roots."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中央大街",
+        "en": "Central Street"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱從昔日松花江畔的小漁村迅速發展為「東方莫斯科」，主要得益於19世紀末哪條由沙俄主導興建的鐵路建設，帶動了大規模移民？",
+        "q_en": "Harbin transformed from a small fishing village into the 'Moscow of the Orient'. Which railway construction in the late 19th century drove this rapid development?",
+        "options": [
+          {
+            "zh": "中東鐵路",
+            "en": "Chinese Eastern Railway"
+          },
+          {
+            "zh": "京哈鐵路",
+            "en": "Beijing-Harbin Railway"
+          },
+          {
+            "zh": "南滿鐵路",
+            "en": "South Manchuria Railway"
+          },
+          {
+            "zh": "西伯利亞鐵路主線",
+            "en": "Trans-Siberian Main Line"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這條鐵路呈「T」字形貫穿中國東北地區，連通西伯利亞鐵路。",
+        "hint_en": "This T-shaped railway traversed Northeast China, connecting to the Trans-Siberian Railway."
+      },
+      "culture_card": {
+        "zh": "1898年中東鐵路（東清鐵路）開始修建，並將哈爾濱定為樞紐城市。鐵路建設引來數十國僑民，奠定了哈爾濱近代歐式建築群與歐化生活習慣。",
+        "en": "The construction of the Chinese Eastern Railway starting in 1898 positioned Harbin as a central hub, attracting thousands of international immigrants and shaping its European urban character."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "兆麟公園",
+        "en": "Zhaolin Park"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱國際冰雪節是世界四大冰雪節之一，其前身可追溯至民間冰燈文化。請問1963年哈爾濱舉辦第一屆官方「冰燈遊園會」的公園是哪裡？",
+        "q_en": "Harbin International Ice and Snow Festival originated from local ice lantern traditions. In 1963, which park hosted the first official Ice Lantern Garden Party?",
+        "options": [
+          {
+            "zh": "兆麟公園",
+            "en": "Zhaolin Park"
+          },
+          {
+            "zh": "太陽島公園",
+            "en": "Sun Island Park"
+          },
+          {
+            "zh": "斯大林公園",
+            "en": "Stalin Park"
+          },
+          {
+            "zh": "群力音樂公園",
+            "en": "Qunli Music Park"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座公園以著名抗日聯軍將領李兆麟將軍命名。",
+        "hint_en": "This park is named after General Li Zhaolin, a famous anti-Japanese resistance hero."
+      },
+      "culture_card": {
+        "zh": "1963年第1屆冰燈遊園會於兆麟公園舉辦，起初是利用水桶凍結成冰罩、內點蠟燭的民間冰燈。如今這項傳統已演變為全球規模最大的冰雪藝術展覽。",
+        "en": "The 1st Ice Lantern Garden Party took place at Zhaolin Park in 1963. Simple bucket-molded ice lanterns evolved into the world-famous Harbin Ice and Snow Festival."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "紅專街早市",
+        "en": "Hongzhuan Street Morning Market"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東北特色水果「凍梨」外表黑亮且口感清甜。吃凍梨前必須先進行「緩梨（緩凍）」程序，請問哈爾濱在地傳統的「緩梨」操作方式為何？",
+        "q_en": "Frozen Pear (Dongli) is a dark, sweet winter delicacy. Before eating, it undergoes 'Huan Li' (thawing). What is the traditional method to perform 'Huan Li'?",
+        "options": [
+          {
+            "zh": "浸泡於涼水中解凍",
+            "en": "Soaking it in cold water"
+          },
+          {
+            "zh": "放入沸水中快速燙過",
+            "en": "Blanching it in boiling water"
+          },
+          {
+            "zh": "使用微波爐低溫加熱",
+            "en": "Microwaving on low power"
+          },
+          {
+            "zh": "放置於室溫下自然融化",
+            "en": "Leaving it at room temperature"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種方法會讓梨子表面形成一層厚厚的冰殼，裡面果肉則軟化化水。",
+        "hint_en": "This method creates a thick shell of ice around the pear while softening the inside into sweet juice."
+      },
+      "culture_card": {
+        "zh": "吃凍梨前將其放入涼水（冷水）中浸泡，梨內部的冰塊會向外抽出，在表面結成一層堅硬的冰殼，稱作「拔冰」。敲碎冰殼後即可咬開小口吸食甜美的梨汁。",
+        "en": "Placing the frozen pear in cool water forms an ice shell on its skin as internal ice melts. After cracking the shell, you can puncture the soft pear skin and sip the refreshingly cold juice."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "秋林格瓦斯博物館",
+        "en": "Churin Kvass Museum"
+      },
+      "area": {
+        "zh": "香坊區",
+        "en": "Xiangfang District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在哈爾濱非常風行的飲料「格瓦斯」（Kvass）帶有濃郁麥香與微量氣泡。請問這種起源於俄羅斯的傳統發酵飲料，主要原料是什麼？",
+        "q_en": "Kvass is a popular fermented beverage in Harbin with a rich malty flavor and slight effervescence. What is the primary base ingredient used in traditional Kvass?",
+        "options": [
+          {
+            "zh": "俄式大麵包（大列巴）",
+            "en": "Russian Bread (Da Lie Ba)"
+          },
+          {
+            "zh": "高粱與玉米",
+            "en": "Sorghum and Corn"
+          },
+          {
+            "zh": "馬鈴薯與牛奶",
+            "en": "Potato and Milk"
+          },
+          {
+            "zh": "野生山楂與蜂蜜",
+            "en": "Wild Hawthorn and Honey"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種飲料被稱為「能喝的麵包」。",
+        "hint_en": "This drink is often referred to as 'liquid bread'."
+      },
+      "culture_card": {
+        "zh": "格瓦斯起源於俄羅斯，已有上千年歷史。傳統哈爾濱格瓦斯以大列巴切塊烘烤後發酵，富含乳酸菌與維生素，口感酸甜，帶有天然麥芽香氣。",
+        "en": "Originating in Russia, Kvass has over a thousand years of history. In Harbin, traditional Kvass is brewed by fermenting toasted rye bread, giving it a unique toasted grain flavor."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中央大街",
+        "en": "Central Street"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱著名的中央大街鋪滿了別緻的花崗岩方石，因形似俄式麵包而被稱作「麵包石」。據傳1924年鋪設時，每一塊石頭價值高達多少？",
+        "q_en": "Central Street is paved with granite cobbles nicknamed 'bread stones' due to their shape. According to local lore, how much was each stone worth when paved in 1924?",
+        "options": [
+          {
+            "zh": "一塊銀元",
+            "en": "One Silver Dollar"
+          },
+          {
+            "zh": "一兩黃金",
+            "en": "One Liang of Gold"
+          },
+          {
+            "zh": "十塊銅板",
+            "en": "Ten Copper Coins"
+          },
+          {
+            "zh": "一紙美金",
+            "en": "One US Dollar"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在當時，這筆錢足以買下數碗熱騰騰的麵條或數個大麵包，堪稱昂貴的奢華步道。",
+        "hint_en": "At that time, the price of a single block could buy several bowls of hot noodles, making it a truly luxurious street."
+      },
+      "culture_card": {
+        "zh": "1924年由俄國工程師科姆特拉肖克設計鋪設的方石，長約18公分、寬約10公分，質地堅硬。當時民間有「一塊石頭一塊銀元」的說法，被譽為「黃金鋪成的路」。",
+        "en": "Paved in 1924 by Russian engineers, each granite block was famously rumored to cost 'one silver dollar', earning Central Street the nickname of a road paved with gold."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬迭爾賓館",
+        "en": "Modern Hotel"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "中央大街上的百年品牌「馬迭爾冰棍」創立於1906年，至今仍堅持古法製作。請問「馬迭爾」（Modern）這個招牌名稱最初代表什麼含義？",
+        "q_en": "Founded in 1906, the famous 'Modern Popsicle' (Madieer) on Central Street remains popular year-round. What does the name 'Modern' originally mean?",
+        "options": [
+          {
+            "zh": "摩登、時髦",
+            "en": "Modern and Fashionable"
+          },
+          {
+            "zh": "冰爽、嚴寒",
+            "en": "Icy and Cold"
+          },
+          {
+            "zh": "甜美、可口",
+            "en": "Sweet and Delicious"
+          },
+          {
+            "zh": "皇家、尊貴",
+            "en": "Royal and Noble"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個詞源自法語/英語中的「Modern」，代表當時最前衛的生活方式。",
+        "hint_en": "Derived from the French/English word 'Modern', representing state-of-the-art luxury at the time."
+      },
+      "culture_card": {
+        "zh": "法籍猶太商人約瑟·開斯普創立「馬迭爾賓館」，取名Modern（意為摩登、時髦）。其附屬銷售的馬迭爾冰棍牛奶雞蛋含量高、不含固化劑，成為哈爾濱標誌性美食。",
+        "en": "Founded by French-Jewish entrepreneur Joseph Kaspe, Modern Hotel took its name from 'Modern' to signify chic sophistication. Its iconic popsicles remain a famous Harbin treat today."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "聖索菲亞大教堂",
+        "en": "Saint Sophia Cathedral"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "建立於 1907 年的聖索菲亞大教堂是哈爾濱地標，其最具特色的綠色洋蔥頭穹頂，展現了哪一種古典建築風格？",
+        "q_en": "Built in 1907, Saint Sophia Cathedral is an iconic Harbin landmark. Which architectural style does its famous green onion dome primarily reflect?",
+        "options": [
+          {
+            "zh": "拜占庭復興風格",
+            "en": "Byzantine Revival style"
+          },
+          {
+            "zh": "哥德式風格",
+            "en": "Gothic style"
+          },
+          {
+            "zh": "巴洛克風格",
+            "en": "Baroque style"
+          },
+          {
+            "zh": "羅馬式風格",
+            "en": "Romanesque style"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種風格承襲自拜占庭帝國，常見於東正教教堂建築。",
+        "hint_en": "This style inherits from the Byzantine Empire and is common in Eastern Orthodox churches."
+      },
+      "culture_card": {
+        "zh": "聖索菲亞大教堂曾是遠東地區最大的東正教堂。其綠色拜占庭式大穹頂與紅磚牆面，展現了19世紀末俄羅斯建築風格的極致美感。",
+        "en": "Saint Sophia Cathedral was once the largest Eastern Orthodox church in the Far East. Its green Byzantine dome and red brick walls exemplify 19th-century Russian architectural style."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中央大街",
+        "en": "Central Street"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱中央大街鋪設的花崗岩方石俗稱「麵包石」，在 1924 年鋪設時造價昂貴，當時據傳一塊石頭相當於多少錢？",
+        "q_en": "The granite cobbles on Harbin's Central Street are known as 'bread stones.' What was the reputed value of a single stone when laid in 1924?",
+        "options": [
+          {
+            "zh": "一塊銀元",
+            "en": "One silver dollar"
+          },
+          {
+            "zh": "十塊銀元",
+            "en": "Ten silver dollars"
+          },
+          {
+            "zh": "一兩黃金",
+            "en": "One tael of gold"
+          },
+          {
+            "zh": "半隻烤鴨",
+            "en": "Half a roast duck"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時的一塊石頭價格相當於銀元一枚，可供普通人家吃用多日。",
+        "hint_en": "At that time, one stone was equivalent to one silver dollar, enough for a family's meals for days."
+      },
+      "culture_card": {
+        "zh": "中央大街的「麵包石」於1924年由俄國工程師設計鋪設，形似俄式小麵包。花崗岩堅固耐磨，當時每塊造價高達一塊銀元，故有「銀元路」之稱。",
+        "en": "Designed by a Russian engineer in 1924, Central Street's cobbles resemble small Russian bread loaves. Extremely durable, each granite stone cost one silver dollar back then."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "兆麟公園冰燈遊園會",
+        "en": "Zhaolin Park Ice Lantern Garden Party"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱冰燈最早源於當地漁民與農民在冬季夜晚使用的照明工具。當時人們是用什麼簡單容器凍結成冰罩來防風？",
+        "q_en": "Harbin ice lanterns originally served as lighting for local fishermen in winter. What simple container did they use to freeze ice shields against the wind?",
+        "options": [
+          {
+            "zh": "木桶",
+            "en": "Wooden bucket"
+          },
+          {
+            "zh": "水壺",
+            "en": "Kettle"
+          },
+          {
+            "zh": "鐵鍋",
+            "en": "Iron pot"
+          },
+          {
+            "zh": "瓷碗",
+            "en": "Porcelain bowl"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "漁民將水倒進這種容器讓其結冰，倒出中間未凍結的水後形成空心冰殼。",
+        "hint_en": "Fishermen poured water into this container, let it freeze, and emptied the unfrozen center to form a hollow ice shell."
+      },
+      "culture_card": {
+        "zh": "早年松花江畔的漁民將水倒入木桶凍成空心冰殼，裡面放入蠟燭防風，稱為「冰花燈」或「木桶冰燈」，這正是哈爾濱冰燈藝術的文化起源。",
+        "en": "Early fishermen along the Songhua River froze water in wooden buckets to create hollow ice shells for candles. These original 'bucket ice lanterns' inspired modern Harbin ice art."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "老廚家",
+        "en": "Lao Chu Jia Restaurant"
+      },
+      "area": {
+        "zh": "道外區",
+        "en": "Daowai District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東北名菜「鍋包肉」起源於哈爾濱，最初是由清末名廚鄭興文為招待哪國貴賓，將原本鹹鮮的菜色改為酸甜口味？",
+        "q_en": "The famous northeastern dish 'Guo Bao Rou' originated in Harbin. Chef Zheng Xingwen created its sweet-and-sour profile to cater to guests from which country?",
+        "options": [
+          {
+            "zh": "俄羅斯",
+            "en": "Russia"
+          },
+          {
+            "zh": "日本",
+            "en": "Japan"
+          },
+          {
+            "zh": "英國",
+            "en": "United Kingdom"
+          },
+          {
+            "zh": "法國",
+            "en": "France"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這道菜是為了適應當時濱江關道（道台府）接待來自北方鄰國的外賓而改良的。",
+        "hint_en": "This dish was modified at the local government office to suit the preferences of guests from the northern neighboring country."
+      },
+      "culture_card": {
+        "zh": "1907年，道台府主廚鄭興文將原本鹹鮮的「焦燒肉條」改成酸甜大片肉，以迎合俄國貴賓口味，因烹調時將肉片下鍋發出「嗞嗞」聲，故原名「鍋爆肉」，後演變為「鍋包肉」。",
+        "en": "In 1907, Chef Zheng Xingwen adapted a salty fried pork dish into sweet and sour slices for Russian guests. Originally named 'Guo Bao Rou' for the searing sound in the wok."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "老道外中華巴洛克歷史文化街區",
+        "en": "Lao Daowai Chinese Baroque Historic District"
+      },
+      "area": {
+        "zh": "道外區",
+        "en": "Daowai District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱「中華巴洛克」建築群外表採用歐式巴洛克裝飾，內觀卻隱藏著中國傳統的什麼建築空間結構？",
+        "q_en": "Harbin's 'Chinese Baroque' buildings feature European Baroque exteriors, but what traditional Chinese architectural spatial layout is hidden inside?",
+        "options": [
+          {
+            "zh": "四合院天井",
+            "en": "Siheyuan Courtyard"
+          },
+          {
+            "zh": "梯田式台階",
+            "en": "Terraced steps"
+          },
+          {
+            "zh": "圓形圍樓",
+            "en": "Circular Tulou"
+          },
+          {
+            "zh": "高台塔樓",
+            "en": "Elevated pagoda"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "外表是歐式雕花與巴洛克線條，走進門洞後卻是傳統大院與四面走廊。",
+        "hint_en": "The exterior has European carvings, but entering the passage reveals a traditional courtyard with surrounding corridors."
+      },
+      "culture_card": {
+        "zh": "老道外的「中華巴洛克」建築是20世紀初華商的創舉，採用「前店後廠、外洋內中」的四合院格局，建物外牆富含石榴、牡丹等中國傳統祥瑞雕飾。",
+        "en": "Lao Daowai's Chinese Baroque architecture was created by Chinese merchants in the early 20th century, combining Western Baroque facades with Chinese courtyard layouts inside."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "哈爾濱啤酒博物館",
+        "en": "Harbin Beer Museum"
+      },
+      "area": {
+        "zh": "香坊區",
+        "en": "Xiangfang District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱啤酒創立於 1900 年，是中國歷史最悠久的啤酒品牌。創辦人烏盧布列夫斯基建立酒廠最初的主要服務對象是誰？",
+        "q_en": "Founded in 1900, Harbin Beer is China's oldest beer brand. Who was the primary target audience of the brewery founded by Ulublevsky?",
+        "options": [
+          {
+            "zh": "中東鐵路築路俄工",
+            "en": "Middle East Railway workers"
+          },
+          {
+            "zh": "清朝宮廷官員",
+            "en": "Qing imperial officials"
+          },
+          {
+            "zh": "英國貿易商人",
+            "en": "British traders"
+          },
+          {
+            "zh": "本地水手與漁民",
+            "en": "Local sailors and fishermen"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1900 年這條連接俄國與東北的重要鐵路興建期間，大量外籍工人聚集於此。",
+        "hint_en": "During the construction of the vital railway connecting Russia and NE China in 1900, many foreign workers gathered here."
+      },
+      "culture_card": {
+        "zh": "1900年俄籍德裔商人烏盧布列夫斯基建立酒廠，主要供應中東鐵路建設工程人員。哈爾濱啤酒不僅是中國第一家啤酒廠，也開創了東北的啤酒文化。",
+        "en": "Founded in 1900 by Russian-German businessman Ulublevsky, the brewery supplied Russian railway workers, becoming China's first beer brewery."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "秋林公司",
+        "en": "Qiulin Company (Churin)"
+      },
+      "area": {
+        "zh": "南崗區",
+        "en": "Nangang District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱傳統特產「大列巴」大麵包重達數斤，其名稱「列巴」源自俄語中哪個詞彙的音譯？",
+        "q_en": "The traditional Harbin giant sourdough bread 'Dalieba' can weigh several pounds. What does the word 'Lieba' originate from in Russian?",
+        "options": [
+          {
+            "zh": "麵包 (Хлеб)",
+            "en": "Bread (Khleb)"
+          },
+          {
+            "zh": "黃油 (Масло)",
+            "en": "Butter (Maslo)"
+          },
+          {
+            "zh": "牛奶 (Молоко)",
+            "en": "Milk (Moloko)"
+          },
+          {
+            "zh": "小麥 (Пшеница)",
+            "en": "Wheat (Pshenitsa)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "在俄語中，這個詞就是「麵包」的直接譯音。",
+        "hint_en": "In Russian, this word is the direct transliteration for 'bread'."
+      },
+      "culture_card": {
+        "zh": "「大列巴」由俄國技術傳入哈爾濱，使用特製酒花啤酒酵母發酵，並以啤酒花與椴木烘烤，外皮硬脆、內裡酸香，大如鍋蓋，是哈爾濱獨特的俄式飲食遺產。",
+        "en": "Dalieba was introduced by Russian railway workers. Fermented with wild hops yeast and baked over basswood, it features a thick crust and sour aroma."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "松花江鐵路大橋",
+        "en": "Songhua River Railway Bridge"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "關於「哈爾濱」地名來源最廣為流傳的説法，認為它源自滿語，原意最接近下列哪一個選項？",
+        "q_en": "According to the most widely accepted theory, the name 'Harbin' comes from the Manchu language. What is its original meaning closest to?",
+        "options": [
+          {
+            "zh": "曬網場",
+            "en": "Place for drying fishing nets"
+          },
+          {
+            "zh": "冰雪之城",
+            "en": "City of ice and snow"
+          },
+          {
+            "zh": "松花江畔",
+            "en": "Songhua Riverbank"
+          },
+          {
+            "zh": "獵人營地",
+            "en": "Hunters' camp"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "滿語中與江邊漁民生活習慣相關的活動。",
+        "hint_en": "A term in Manchu related to the daily activities of riverside fishermen."
+      },
+      "culture_card": {
+        "zh": "「哈爾濱」一詞多數學者認為源自滿語「哈勒費延」，意為「曬網場」，反映了早期松花江畔漁民沿江捕魚與晾曬漁網的原始聚落生活型態。",
+        "en": "Most scholars believe 'Harbin' derives from the Manchu word 'Halafiyan', meaning 'a place for drying fishing nets', reflecting early fishing settlements along the river."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "極樂寺",
+        "en": "Jile Temple"
+      },
+      "area": {
+        "zh": "南崗區",
+        "en": "Nangang District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱極樂寺始建於 1920 年代，是東北四大佛教叢林之一。建寺宗長倓虛法師屬於中國佛教的哪一個宗派？",
+        "q_en": "Built in the 1920s, Jile Temple is one of the four major Buddhist temples in Northeast China. Master Tanxu, who founded it, belonged to which Buddhist school?",
+        "options": [
+          {
+            "zh": "天台宗",
+            "en": "Tiantai School"
+          },
+          {
+            "zh": "禪宗",
+            "en": "Zen (Chan) School"
+          },
+          {
+            "zh": "華嚴宗",
+            "en": "Huayan School"
+          },
+          {
+            "zh": "律宗",
+            "en": "Lü (Vinaya) School"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "倓虛法師是近代傳播此宗派的著名高僧，曾在東北興建多座名剎。",
+        "hint_en": "Master Tanxu was a famous modern monk who spread this school and founded several prominent temples in NE China."
+      },
+      "culture_card": {
+        "zh": "哈爾濱極樂寺於1924年建成，由天台宗第四十四代傳人倓虛法師開山主持，是東北著名的近代寺院，整體布局與殿堂風格兼具清代官式建築特徵。",
+        "en": "Completed in 1924, Jile Temple was founded by Master Tanxu, the 44th lineage holder of the Tiantai School. It is a premier modern Buddhist monastery in Northeast China."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "松花江采冰場",
+        "en": "Songhua River Ice Harvesting Site"
+      },
+      "area": {
+        "zh": "松北區",
+        "en": "Songbei District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年冬季哈爾濱松花江都會舉行盛大的採冰節。開江採冰時，採冰工人會依照傳統將開採出的第一塊冰塊尊稱為甚麼？",
+        "q_en": "Every winter, a grand ice-harvesting ceremony is held on the Songhua River in Harbin. What is the very first piece of harvested ice traditionally called?",
+        "options": [
+          {
+            "zh": "頭冰",
+            "en": "Head Ice (Tou Bing)"
+          },
+          {
+            "zh": "聖冰",
+            "en": "Sacred Ice"
+          },
+          {
+            "zh": "龍冰",
+            "en": "Dragon Ice"
+          },
+          {
+            "zh": "幸運冰",
+            "en": "Lucky Ice"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "第一塊採出的冰象徵著整個冬採季節的開端與吉兆。",
+        "hint_en": "The first ice block harvested symbolizes the start of the ice season and good omen."
+      },
+      "culture_card": {
+        "zh": "每年12月初松花江開採冰塊時，採冰隊伍會舉行祭江儀式，將開採出的第一塊大冰磚稱為「頭冰」，並安置於特定展區，象徵五穀豐登與冬雪豐收。",
+        "en": "During the annual ice-harvesting ceremony on the Songhua River, the first extracted ice block is called 'Head Ice' (Tou Bing), symbolizing good fortune and prosperity for the season."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "聖索菲亞大教堂",
+        "en": "Saint Sophia Cathedral"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於哈爾濱市區的聖索菲亞大教堂是遠東地區著名的拜占庭式建築。這座教堂最初建於20世紀初，請問它最早是為了哪一個特定群體的宗教需求而建造的？",
+        "q_en": "Saint Sophia Cathedral in Harbin is a famous Byzantine-style building in the Far East. Built in the early 20th century, which group's religious needs was it originally constructed for?",
+        "options": [
+          {
+            "zh": "沙俄步兵師團隨軍教堂",
+            "en": "Russian Infantry Division military chapel"
+          },
+          {
+            "zh": "法國商人聯合會",
+            "en": "French Merchants Association"
+          },
+          {
+            "zh": "日本駐軍神道教徒",
+            "en": "Japanese Garrison Shinto believers"
+          },
+          {
+            "zh": "英國鐵路工程師團隊",
+            "en": "British Railway Engineers team"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與20世紀初修建的中東鐵路及沙皇俄國隨軍宗教設施有關。",
+        "hint_en": "It is related to the construction of the Chinese Eastern Railway and Tsarist military chapels."
+      },
+      "culture_card": {
+        "zh": "聖索菲亞大教堂始建於1907年，原本是沙俄東西伯利亞第四步兵師的隨軍教堂。其後經過擴建成為遠東地區最大的東正教堂，擁有標誌性的「洋蔥頭」穹頂與拜占庭建築風格。",
+        "en": "Built in 1907, Saint Sophia Cathedral was originally a military chapel for the 4th Russian Infantry Division. It later expanded into the largest Orthodox church in the Far East, featuring iconic onion domes and Byzantine architecture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中央大街",
+        "en": "Central Street (Zhongyang Pedestrian Street)"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱中央大街上著名的「麵包石」路面歷史悠久，這種方形花崗岩塊是由俄國工程師設計鋪設。請問當時每一塊石頭的造價相當於當時何種物品的價值？",
+        "q_en": "The famous 'bread stone' pavement on Harbin's Central Street was designed by Russian engineers. What was the legendary value of a single granite block said to equal at that time?",
+        "options": [
+          {
+            "zh": "一枚大洋（銀元）",
+            "en": "One silver dollar"
+          },
+          {
+            "zh": "一千克黃金",
+            "en": "One kilogram of gold"
+          },
+          {
+            "zh": "一匹純種馬",
+            "en": "One thoroughbred horse"
+          },
+          {
+            "zh": "一整箱伏特加",
+            "en": "A crate of vodka"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "民間有「一塊石頭一塊大洋」的昂貴說法。",
+        "hint_en": "There is a saying that 'one stone was worth one silver dollar.'"
+      },
+      "culture_card": {
+        "zh": "1924年俄國工程師科姆特拉肖克主持鋪設中央大街路面，使用精細打磨的方形花崗岩石，形似俄式麵包。因施工極為精細且造價昂貴，當時被稱作「一塊石頭一塊大洋」的花崗岩路。",
+        "en": "In 1924, Russian engineer Komtrashok paved Central Street with finely polished square granite blocks resembling Russian bread. Due to high craftsmanship, it was famously said that each stone cost one silver dollar."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "道里區傳統美食",
+        "en": "Daoli Traditional Cuisine"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱名菜「鍋包肉」遠近馳名，這道菜最初由清末宮廷廚師鄭興文創製。請問他當時調整傳統焦炒肉片的口味改為酸甜，主要目的是為了迎合哪國外賓？",
+        "q_en": "Harbin's iconic dish 'Guobao Rou' was created by Qing Dynasty chef Zheng Xingwen. Why did he adapt the traditional savory fried pork recipe into a sweet-and-sour flavor profile?",
+        "options": [
+          {
+            "zh": "俄國領事與外賓",
+            "en": "Russian consuls and foreign guests"
+          },
+          {
+            "zh": "美國外交官",
+            "en": "American diplomats"
+          },
+          {
+            "zh": "日本商會代表",
+            "en": "Japanese Chamber of Commerce representatives"
+          },
+          {
+            "zh": "英國鐵路高層",
+            "en": "British railway executives"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "哈爾濱在20世紀初受俄國文化與外賓飲食習慣影響極深。",
+        "hint_en": "Harbin's dining culture in the early 20th century was heavily influenced by Russian guests."
+      },
+      "culture_card": {
+        "zh": "清末道台府官廚鄭興文為了招待沙俄賓客，將原本鹹鮮口鹹的「焦炒肉片」改為適合俄國人口味的酸甜汁，並將烹調工藝稱為「鍋包肉」，成為東北菜系中的經典傳奇。",
+        "en": "Chief chef Zheng Xingwen modified traditional savory pork slices into a sweet-and-sour dish to suit Russian guests at the Daotai Yamen. Named 'Guobao Rou', it became an iconic dish of Northeast Chinese cuisine."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "哈爾濱啤酒博物館",
+        "en": "Harbin Beer Museum"
+      },
+      "area": {
+        "zh": "平房區",
+        "en": "Pingfang District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱啤酒是中國歷史最悠久的啤酒品牌。請問這家酒廠最初是由哪國商人於 1900 年創立，主要供應給修建中東鐵路的工人與官員？",
+        "q_en": "Harbin Beer is China's oldest beer brand. Which nationality was the businessman who founded the brewery in 1900 to supply workers on the Chinese Eastern Railway?",
+        "options": [
+          {
+            "zh": "俄羅斯商人（烏魯布列夫斯基）",
+            "en": "Russian merchant (Wróblewski)"
+          },
+          {
+            "zh": "英國商人（太古洋行）",
+            "en": "British merchant (Butterfield & Swire)"
+          },
+          {
+            "zh": "美國商人（花旗財團）",
+            "en": "American merchant (National City Consortium)"
+          },
+          {
+            "zh": "法國商人（洋行買辦）",
+            "en": "French merchant (Comprador)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "創辦人名字叫烏魯布列夫斯基，與中東鐵路的俄國背景密不可分。",
+        "hint_en": "The founder was named Wróblewski, closely tied to the Russian railway background."
+      },
+      "culture_card": {
+        "zh": "1900年俄籍商人烏魯布列夫斯基在哈爾濱創辦了「烏魯布列夫斯基啤酒廠」（哈爾濱啤酒前身），為中東鐵路的建設者提供釀造啤酒，標誌著中國近代啤酒工業的開端。",
+        "en": "In 1900, Russian merchant Wróblewski founded the brewery in Harbin to supply workers building the Chinese Eastern Railway, marking the beginning of China's modern beer industry."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "老道外歷史文化區",
+        "en": "Lao Daowai Historic District"
+      },
+      "area": {
+        "zh": "道外區",
+        "en": "Daowai District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱「老道外」街區以獨特的「中華巴洛克」建築群聞名。這種建築風格的外觀採用西方巴洛克雕花，但建築內部空間結構卻保留了中國傳統的哪種建築型態？",
+        "q_en": "Harbin's Lao Daowai district is famous for its 'Chinese Baroque' architecture. While the exterior features Western Baroque carvings, what traditional Chinese layout is preserved inside?",
+        "options": [
+          {
+            "zh": "四合院與天井結構",
+            "en": "Siheyuan courtyard and sky-well structure"
+          },
+          {
+            "zh": "客家土樓環形結構",
+            "en": "Hakka Tulou circular structure"
+          },
+          {
+            "zh": "江南水鄉高腳樓",
+            "en": "Jiangnan stilt house design"
+          },
+          {
+            "zh": "西北窯洞洞穴結構",
+            "en": "Northwest cave dwelling style"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "外表是巴洛克式的雕花立面，走進裡面卻是傳統的前店後院或中式院落。",
+        "hint_en": "The exterior is a Baroque facade, but entering inside reveals a traditional Chinese courtyard layout."
+      },
+      "culture_card": {
+        "zh": "20世紀初，民族資本家在道外區興建商舖，採用西方巴洛克風格裝飾外立面（並融入蝙蝠、石榴等中國吉祥圖案），內部則保持中國傳統四合院與天井結構，形成「中華巴洛克」。",
+        "en": "In the early 20th century, Chinese merchants built storefronts with Western Baroque facades adorned with lucky Chinese symbols, while keeping traditional Siheyuan courtyards inside, known as 'Chinese Baroque'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "冰雪大世界與冰燈起源",
+        "en": "Ice and Snow World & Ice Lantern Origin"
+      },
+      "area": {
+        "zh": "松北區",
+        "en": "Songbei District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱冰雪文化享譽全球，但傳統「冰燈」最早並非雕塑藝術，而是松花江流域勞動人民的日常生活智慧。請問最初發明冰燈的群體是為了在夜間進行何種活動？",
+        "q_en": "Harbin's ice lanterns originated not as art, but as practical wisdom of local working people. What activity were they originally created for at night?",
+        "options": [
+          {
+            "zh": "冬季江上捕魚與打獵照明",
+            "en": "Winter river fishing and night hunting illumination"
+          },
+          {
+            "zh": "夜間祭祀河神儀式",
+            "en": "Nighttime river god rituals"
+          },
+          {
+            "zh": "地下煤礦採掘照明",
+            "en": "Underground coal mining light source"
+          },
+          {
+            "zh": "邊境軍事防禦巡邏",
+            "en": "Border defense military patrol"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "沿江漁民與獵人在極寒冬天需要就地取材製作防風燈具。",
+        "hint_en": "Fishermen and hunters along the frozen river needed windproof lights made from local ice."
+      },
+      "culture_card": {
+        "zh": "早期松花江畔的漁民與獵人冬夜作業時，將江水倒入桶中凍結成冰筒，挖空中心放進燭火，製成防風且不耗費昂貴玻璃的「冰燈」，演變為如今哈爾濱國際冰雪節的文化根基。",
+        "en": "Early fishermen and hunters along the Songhua River froze water in buckets, hollowed out the center for candles, creating windproof 'ice lanterns'. This practical wisdom evolved into Harbin's world-famous ice festival."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬迭爾賓館",
+        "en": "Modern Hotel (Madieer Hotel)"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於中央大街的「馬迭爾賓館」建於 1906 年，是東北近代著名的法式新藝術運動風格建築。請問「馬迭爾（Modern）」這個名字在俄語與法語中代表何種意涵？",
+        "q_en": "Built in 1906 on Central Street, Modern Hotel (Madieer) is a famous Art Nouveau building. What does the name 'Madieer' (Modern) signify in its original linguistic context?",
+        "options": [
+          {
+            "zh": "摩登、時髦與現代",
+            "en": "Modern, stylish, and up-to-date"
+          },
+          {
+            "zh": "和平與神聖庇護",
+            "en": "Peace and sacred refuge"
+          },
+          {
+            "zh": "冰雪與光明之城",
+            "en": "City of ice, snow, and light"
+          },
+          {
+            "zh": "富貴與皇家吉祥",
+            "en": "Wealth and royal fortune"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "名字源自法語/俄語中的 Modern，代表當時最先進豪華的設施。",
+        "hint_en": "The name comes from 'Modern' in French/Russian, representing the most up-to-date luxury."
+      },
+      "culture_card": {
+        "zh": "馬迭爾賓館由俄籍猶太企業家約瑟夫·卡斯普創辦，「馬迭爾」音譯自法語/俄語的 Modern，意為時髦現代。賓館曾是遠東地區極盡奢華的社交中心，接待過無數歷史名流。",
+        "en": "Founded by Russian-Jewish entrepreneur Joseph Kaspe in 1906, 'Madieer' transliterates 'Modern', meaning stylish and chic. It was a luxurious social hub in the Far East hosting many historical figures."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "極樂寺",
+        "en": "Ji Le Temple"
+      },
+      "area": {
+        "zh": "南崗區",
+        "en": "Nangang District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱極樂寺是東北四大佛教叢林之一，建於 1920 年代。在當時俄國文化與西方宗教影響深厚的哈爾濱，建造這座大規模漢傳佛教寺廟主要具有何種文化意義？",
+        "q_en": "Built in the 1920s, Ji Le Temple is one of Northeast China's four major Buddhist temples. What cultural significance did building a large Han Buddhist temple hold in Harbin at that time?",
+        "options": [
+          {
+            "zh": "弘揚中華傳統文化與凝聚華人信仰",
+            "en": "Promoting Chinese traditional culture and unifying Chinese faith"
+          },
+          {
+            "zh": "作為中俄兩國外交官的談判會所",
+            "en": "Serving as a Sino-Russian diplomatic negotiation venue"
+          },
+          {
+            "zh": "專門收容外籍移民的國際慈善機構",
+            "en": "Housing foreign immigrants as an international charity"
+          },
+          {
+            "zh": "推廣西方建築技術試驗場",
+            "en": "Testing site for Western architectural engineering"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時哈爾濱西洋教堂林立，中華傳統宗教場所較少，高僧倓虛法師為此發起籌建。",
+        "hint_en": "At that time, Harbin was dominated by Western churches; Master Tanxu spearheaded building a Han temple to preserve Chinese culture."
+      },
+      "culture_card": {
+        "zh": "20世紀初哈爾濱東正教與天主教教堂林立。1921年高僧倓虛法師在當地社會賢達支持下籌建極樂寺，於1924年落成，成為保護與弘揚中華傳統文化的精神據點。",
+        "en": "In the early 1900s, Harbin was dominated by Western churches. Master Tanxu raised funds to build Ji Le Temple in 1924, creating a landmark to preserve and promote traditional Chinese culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "伏爾加莊園與聖尼古拉教堂",
+        "en": "Volga Manor & Saint Nicholas Church"
+      },
+      "area": {
+        "zh": "香坊區",
+        "en": "Xiangfang District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "曾是哈爾濱地標的「聖尼古拉大教堂」是一座純木質結構的俄式教堂，可惜在歷史中毀壞。現今在伏爾加莊園按 1:1 原樣複建。請問原教堂完全沒使用何種建材而聞名？",
+        "q_en": "The iconic Saint Nicholas Church was an all-wooden Russian church destroyed in history and rebuilt 1:1 at Volga Manor. What material did the original structure famously NOT use?",
+        "options": [
+          {
+            "zh": "一顆鐵釘（全木榫卯結構）",
+            "en": "A single iron nail (all-wooden mortise-and-tenon)"
+          },
+          {
+            "zh": "原木材料",
+            "en": "Log timber"
+          },
+          {
+            "zh": "彩色玻璃",
+            "en": "Stained glass"
+          },
+          {
+            "zh": "防水漆料",
+            "en": "Waterproof paint"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該教堂展現了俄羅斯木結構建築的高超工藝，完全靠木頭咬合榫卯組裝。",
+        "hint_en": "The church demonstrated Russian timber engineering, assembled entirely with wood joinery without metal fasteners."
+      },
+      "culture_card": {
+        "zh": "始建於1899年的聖尼古拉大教堂曾是哈爾濱建築藝術的頂峰。整座教堂為井幹式純木結構，建築過程中「未用一顆鐵釘」，展現了精湛的俄式木構工藝，現已在伏爾加莊園重現。",
+        "en": "Built in 1899, Saint Nicholas Church was a pinnacle of wood craft. The entire structure was built without a single iron nail, using interlocking timber. Its 1:1 replica stands today at Volga Manor."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "har_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "哈爾濱紅腸歷史文化",
+        "en": "Harbin Red Sausage Heritage"
+      },
+      "area": {
+        "zh": "道里區",
+        "en": "Daoli District"
+      },
+      "scene_img": "assets/harbin/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "哈爾濱紅腸（又稱裏道斯紅腸）是哈爾濱標誌性特產。這種紅腸最早隨中東鐵路開通傳入哈爾濱，請問其最原始的風味特色來自於何種特殊的加工工藝？",
+        "q_en": "Harbin Red Sausage (Lidaosi) is a iconic local delicacy introduced via the railway. What processing technique gives it its unique signature smoky flavor?",
+        "options": [
+          {
+            "zh": "果木炭火燻烤工藝",
+            "en": "Fruitwood charcoal smoking process"
+          },
+          {
+            "zh": "天然風乾發酵工藝",
+            "en": "Natural air-drying fermentation"
+          },
+          {
+            "zh": "深井鹽水長時醃製",
+            "en": "Deep-well brine curing method"
+          },
+          {
+            "zh": "高壓蒸汽低溫熟化",
+            "en": "High-pressure steam low-temp cooking"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "紅腸外表呈棗紅色，帶有濃郁的柴火燻香與蒜香味。",
+        "hint_en": "The sausage is reddish-brown with a distinct smoky flavor from burning dried wood."
+      },
+      "culture_card": {
+        "zh": "1900年立陶宛裔商人引進歐式香腸製造技術並在哈爾濱建立肉聯廠。紅腸採用椴木或果木炭火慢火燻烤，賦予其標誌性的棗紅色外觀與濃郁的柴燻蒜香味，成為哈爾濱的文化名片。",
+        "en": "In 1900, European sausage recipes were introduced to Harbin. Smoked slowly over hardwood charcoal, Harbin Red Sausage gained its dark crimson skin and distinct smoky-garlic flavor."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

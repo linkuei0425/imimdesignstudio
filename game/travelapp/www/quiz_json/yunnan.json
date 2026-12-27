@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "yun_hc010",
+    "yun_hc023",
+    "yun_hc020",
+    "yun_hc018",
+    "yun_hc046",
+    "yun_hc045",
+    "yun_hc015",
+    "yun_hc033",
+    "yun_hc042",
+    "yun_hc034",
+    "yun_hc039",
+    "yun_hc047",
+    "yun_hc002",
+    "yun_hc011",
+    "yun_hc028",
     "yun_421",
     "yun_485",
     "yun_366",
@@ -96,22 +111,7 @@
     "yun_037",
     "yun_104",
     "yun_285",
-    "yun_484",
-    "yun_022",
-    "yun_298",
-    "yun_466",
-    "yun_345",
-    "yun_092",
-    "yun_483",
-    "yun_105",
-    "yun_321",
-    "yun_253",
-    "yun_128",
-    "yun_159",
-    "yun_359",
-    "yun_152",
-    "yun_083",
-    "yun_324"
+    "yun_484"
   ],
   "spots": [
     {
@@ -30840,6 +30840,3056 @@
         "tip_zh": "散步邊走邊吃｜拿了就走，排在逛街或轉車空檔很剛好",
         "tip_en": "Suited for a full meal or sharing · Pair mains with a refreshing drink or soup",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "yun_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蒙自南湖",
+        "en": "Nanhu Lake in Mengzi"
+      },
+      "area": {
+        "zh": "紅河哈尼族彝族自治州",
+        "en": "Honghe Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雲南著名小吃「過橋米線」源自蒙自市。相傳一位賢妻為了讓在湖心亭苦讀的丈夫吃到熱騰騰的米線，利用哪種方法成功維持湯頭溫度？",
+        "q_en": "Yunnan's famous Crossing-the-Bridge Noodles originated in Mengzi. Legend says a scholar's wife kept the soup piping hot while walking to an island by using what method?",
+        "options": [
+          {
+            "zh": "在碗底鋪設保溫加熱石",
+            "en": "Placing hot stones at the bottom of the bowl"
+          },
+          {
+            "zh": "以厚重雞油層封住湯頭熱氣",
+            "en": "Sealing in heat with a thick layer of chicken fat"
+          },
+          {
+            "zh": "使用帶蓋雙層鐵鍋運送",
+            "en": "Carrying the soup in a double-layered iron pot"
+          },
+          {
+            "zh": "加入大量乾辣椒保暖",
+            "en": "Adding dried chili peppers to create warmth"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "浮在湯表面的油脂能隔絕熱量散失，鎖住溫度。",
+        "hint_en": "A layer of oil floating on top insulates the broth and retains heat."
+      },
+      "culture_card": {
+        "zh": "過橋米線傳說始於清代蒙自南湖。妻子將煮好的高湯上面浮著一層厚厚黃雞油，能有效阻隔熱氣散失，配料與米線則另盤放置，到亭子後再燙熟享用，演變成今日過橋米線的經典吃法。",
+        "en": "Crossing-the-Bridge Noodles originated at Nanhu Lake in Mengzi during the Qing Dynasty. A thick layer of chicken fat seals in heat, allowing fresh raw ingredients and rice noodles to be cooked right in the hot broth upon serving."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "崇聖寺三塔",
+        "en": "Three Pagodas of Chongsheng Temple"
+      },
+      "area": {
+        "zh": "大理",
+        "en": "Dali"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大理崇聖寺三塔建造於南詔與大理國時期。根據當地傳說，建造這座龐大塔群的主要宗教與風水目的是為了鎮壓哪種傳說生物？",
+        "q_en": "Built during the Nanzhao and Dali Kingdom eras, what mythical creature were the Three Pagodas of Chongsheng Temple designed to suppress according to local lore?",
+        "options": [
+          {
+            "zh": "經常引發地震的巨鰲",
+            "en": "A giant sea turtle causing earthquakes"
+          },
+          {
+            "zh": "製造水災與風浪的惡龍",
+            "en": "Evil dragons causing floods and severe storms"
+          },
+          {
+            "zh": "騷擾農作物的火鳳凰",
+            "en": "A fire phoenix raiding local farm crops"
+          },
+          {
+            "zh": "潛伏於洱海的九頭蛇",
+            "en": "A nine-headed hydra lurking in Erhai Lake"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "古代大理多水患，傳說這種生物敬畏大鵬金翅鳥與高塔。",
+        "hint_en": "Ancient Dali suffered from frequent floods; lore says this creature feared Garuda birds and tall pagodas."
+      },
+      "culture_card": {
+        "zh": "古大理地處洱海之濱，水災頻繁，古人認為是「龍性敬塔蔚鵬」，故建塔並在塔頂雕刻大鵬金翅鳥以鎮壓水患惡龍。千百年來三塔歷經多次強烈地震仍屹立不倒，展現高度的建築工藝。",
+        "en": "Situated near Erhai Lake, ancient Dali suffered frequent floods attributed to dragons. The Three Pagodas were erected with Garuda decorations atop to subdue dragons. The structures have remarkably survived major earthquakes over centuries."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "麗江古城",
+        "en": "Old Town of Lijiang"
+      },
+      "area": {
+        "zh": "麗江",
+        "en": "Lijiang"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "麗江納西族的「東巴文」被聯合國教科文組織列入世界記憶名錄。它在人類文字史上有何極為特殊的歷史地位？",
+        "q_en": "The Dongba script of the Naxi people in Lijiang is included in UNESCO's Memory of the World. What unique historical status does it hold?",
+        "options": [
+          {
+            "zh": "世界上唯一仍活著的象形文字",
+            "en": "The world's only living pictographic script"
+          },
+          {
+            "zh": "最早採用拼音字母的亞洲文字",
+            "en": "The earliest Asian script to use phonetic alphabets"
+          },
+          {
+            "zh": "第一個由女性專用創作的文字",
+            "en": "The first script created exclusively for women"
+          },
+          {
+            "zh": "古代絲綢之路唯一通用商業文字",
+            "en": "The sole universal trading script of the Silk Road"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "至今納西族的祭司（東巴）仍在日常儀式中書寫與使用此文字。",
+        "hint_en": "Naxi Dongba priests still actively write and use these characters in daily rituals today."
+      },
+      "culture_card": {
+        "zh": "東巴文是納西族使用的圖畫象形文字，共有1400多個單字。由於至今仍有東巴祭司在宗教儀式與日常生活中使用，因此被譽為人類文字史上的「活化石」，也是世界上唯一活著的象形文字。",
+        "en": "Dongba script consists of over 1,400 pictographic characters. Because Naxi priests still use it in religious ceremonies and living culture, it is celebrated as the world's only surviving, active pictographic language system."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "瀘沽湖",
+        "en": "Lugu Lake"
+      },
+      "area": {
+        "zh": "麗江",
+        "en": "Lijiang"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "居住於瀘沽湖畔的摩梭人保留了珍貴的母系氏族社會特徵。關於其傳統婚姻習俗「走婚」，下列哪一項描述是符合傳統文化的？",
+        "q_en": "The Mosuo people near Lugu Lake preserve a matrilineal society. Which statement correctly describes their traditional custom of Walking Marriage (Zouhun)?",
+        "options": [
+          {
+            "zh": "男子入贅女方家並改隨女姓",
+            "en": "The male marries in and takes the female's surname"
+          },
+          {
+            "zh": "男女雙方終生各自居住於母家",
+            "en": "Both male and female live in their maternal homes for life"
+          },
+          {
+            "zh": "新婚夫妻必須獨自移居新房",
+            "en": "Newlyweds are required to move into a new house"
+          },
+          {
+            "zh": "女方隨丈夫搬遷至男方家族",
+            "en": "The female moves into the husband's family household"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "走婚建立於感情基礎上，男女雙方在經濟與家庭上各自獨立於母親大家庭。",
+        "hint_en": "Walking marriage is based on love, with both partners remaining economically bound to their mother's family."
+      },
+      "culture_card": {
+        "zh": "摩梭人的「走婚」是母系社會的婚姻形態。男子夜間前往女子的「花房」約會，拂曉前返回自己母親家。兩人不存在經濟與財產綁定，撫養下一代的責任由女方家族及舅舅承擔。",
+        "en": "The Mosuo practice 'Walking Marriage' within their matrilineal system. Men visit women's private rooms at night and return home at dawn. Couples share affection without financial ties; children are raised by the mother's extended family."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西雙版納潑水廣場",
+        "en": "Xishuangbanna Water-Sprinkling Square"
+      },
+      "area": {
+        "zh": "西雙版納",
+        "en": "Xishuangbanna"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "傣族潑水節是雲南最具代表性的民族節慶之一。這項傳統節日通常在公曆四月中旬舉辦，它在傣曆中代表著什麼意義？",
+        "q_en": "The Water-Sprinkling Festival of the Dai people takes place in mid-April. What does this traditional festival signify in the Dai calendar?",
+        "options": [
+          {
+            "zh": "慶祝秋天稻米豐收的感恩祭",
+            "en": "A harvest festival celebrating autumn rice crops"
+          },
+          {
+            "zh": "傣曆的辭舊迎新新年慶典",
+            "en": "The Dai New Year celebration of ringing out the old"
+          },
+          {
+            "zh": "紀念古代國王登基的紀念日",
+            "en": "An anniversary commemorating an ancient king's coronation"
+          },
+          {
+            "zh": "驅趕夏季傳染病魔的宗教儀式",
+            "en": "A religious ritual to ward off summer epidemic diseases"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "潑水象徵洗去過去一年的不順與污垢，迎向嶄新的一年。",
+        "hint_en": "Washing away the past year's bad luck and pollution to welcome a brand new year."
+      },
+      "culture_card": {
+        "zh": "潑水節即傣曆新年（桑勘比邁節），為期三至四天。人們會相互潑灑清水，傳達洗去污垢、祈求新的一年清淨吉祥與風調雨順的祝願，是傣族最隆重的傳統節日。",
+        "en": "The Water-Sprinkling Festival is the Dai New Year (Songkran). Lasting 3-4 days, people splash clean water on each other to wash away bad luck, wishing for good fortune, cleanliness, and rainwater for crops in the coming year."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "建水古城",
+        "en": "Jianshui Ancient Town"
+      },
+      "area": {
+        "zh": "紅河哈尼族彝族自治州",
+        "en": "Honghe Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雲南名菜「汽鍋雞」以使用建水紫陶汽鍋烹煮而聞名。這道菜在烹調過程中最大的特色與工藝原理為何？",
+        "q_en": "Yunnan's signature Steam Pot Chicken uses special Jianshui purple pottery. What is the key culinary feature and principle of this cooking process?",
+        "options": [
+          {
+            "zh": "加入大量高湯慢火燉煮十小時",
+            "en": "Simmering for 10 hours with large amounts of broth"
+          },
+          {
+            "zh": "完全不加一滴水，靠蒸汽凝結成湯",
+            "en": "Adding no water, relying purely on condensed steam for soup"
+          },
+          {
+            "zh": "使用沸騰熱油直接淋熟雞肉",
+            "en": "Pouring boiling oil directly over raw chicken meat"
+          },
+          {
+            "zh": "將陶鍋埋入熱沙中烘烤熟透",
+            "en": "Burying the clay pot in hot sand for indirect baking"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "陶鍋底部的噴汽嘴會將鍋外的水蒸氣引入鍋內，冷凝成鮮美湯汁。",
+        "hint_en": "Steam passes through a central nozzle in the pot and condenses inside into delicious chicken broth."
+      },
+      "culture_card": {
+        "zh": "建水紫陶汽鍋中心有一根通氣管。烹飪時，將食材放入鍋內蓋緊，放在另一個沸水鍋上蒸。水蒸汽穿過通氣嘴進入汽鍋凝結成湯，能最大程度鎖住雞肉鮮味與營養。",
+        "en": "Jianshui purple clay steam pots feature a hollow central tube. When placed over boiling water, steam rises through the nozzle into the sealed pot, condensing into a rich, pure chicken soup without adding extra water."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "元陽哈尼梯田",
+        "en": "Yuanyang Hani Rice Terraces"
+      },
+      "area": {
+        "zh": "紅河哈尼族彝族自治州",
+        "en": "Honghe Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "元陽哈尼梯田展現了哈尼族人歷經千年打造的「四度同構」生態循環系統。這四個核心生態要素包含森林、村寨、梯田以及什麼？",
+        "q_en": "The Yuanyang Hani Rice Terraces feature a 1,000-year-old four-fold ecological system. Besides forests, villages, and terraces, what is the fourth core component?",
+        "options": [
+          {
+            "zh": "水系（江河）",
+            "en": "Water systems (rivers)"
+          },
+          {
+            "zh": "牧場",
+            "en": "Pastures"
+          },
+          {
+            "zh": "竹林",
+            "en": "Bamboo groves"
+          },
+          {
+            "zh": "草甸",
+            "en": "Alpine meadows"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "山頂森林蓄水、山腰居住村寨、山坡開闢梯田、山谷流淌著此要素。",
+        "hint_en": "Forests catch rain on mountain tops, villages sit below, terraces drape slopes, and this flows in valleys."
+      },
+      "culture_card": {
+        "zh": "哈尼梯田生態系統由「森林-村寨-梯田-水系」四要素構成。山頂森林涵養水源，形成溪流灌溉村寨與梯田，蒸發的水汽又回升為山頂降雨，構成了永續循環的人造自然奇觀。",
+        "en": "The Hani Terraces ecosystem relies on four components: Forest, Village, Terrace, and River system. Mountain-top forests store rain, feeding streams that water villages and crops; evaporated moisture returns as rain, sustaining perfect harmony."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沙溪寺登街",
+        "en": "Sideng Street in Shaxi"
+      },
+      "area": {
+        "zh": "大理",
+        "en": "Dali"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沙溪古鎮的寺登街被譽為「茶馬古道上唯一倖存的古集市」。古代馬幫在此進行交易的核心商品除了茶葉外，還有哪種極為重要的物資？",
+        "q_en": "Sideng Street in Shaxi Ancient Town is acclaimed as the only surviving market on the Tea Horse Road. Besides tea, what crucial commodity was traded here by caravans?",
+        "options": [
+          {
+            "zh": "井鹽",
+            "en": "Well salt"
+          },
+          {
+            "zh": "絲綢",
+            "en": "Silk"
+          },
+          {
+            "zh": "香料",
+            "en": "Spices"
+          },
+          {
+            "zh": "瓷器",
+            "en": "Porcelain"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "滇西北山區極度匱乏這種生活必需品，周邊黑井、喬后等地均盛產此物。",
+        "hint_en": "This essential life resource was scarce in northwest mountain regions but rich in nearby wells."
+      },
+      "culture_card": {
+        "zh": "沙溪古鎮地處茶馬古道重要樞紐，鄰近藏區與幾大著名鹽井（如喬后鹽井）。馬幫將滇南茶葉與鹽巴運往藏區，再換回藏區的馬匹、毛皮與藥材，寺登街因而成為極其繁榮的鹽茶交易中心。",
+        "en": "Shaxi was a vital hub on the Tea Horse Road near famous salt wells. Horse caravans bartered southern Yunnan tea and local well-salt for Tibetan horses, pelts, and medicinal herbs, establishing Sideng Street as a major market center."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大理古城",
+        "en": "Dali Ancient Town"
+      },
+      "area": {
+        "zh": "大理",
+        "en": "Dali"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大理白族的招待貴賓傳統茶道「三道茶」寓意著深刻的人生哲理。這三道茶依序呈現的口感風味為何？",
+        "q_en": "The traditional Bai Three-Course Tea served to honored guests in Dali carries a deep life philosophy. In what order are the flavors served?",
+        "options": [
+          {
+            "zh": "一苦、二甜、三回味",
+            "en": "First bitter, second sweet, third lingering (aftertaste)"
+          },
+          {
+            "zh": "一酸、二辣、三甘甜",
+            "en": "First sour, second spicy, third sweet"
+          },
+          {
+            "zh": "一甜、二苦、三清淡",
+            "en": "First sweet, second bitter, third bland"
+          },
+          {
+            "zh": "一鹹、二甜、三苦澀",
+            "en": "First salty, second sweet, third bitter"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "象徵人生「先苦後甜」，最後回味無窮的人生體悟。",
+        "hint_en": "Symbolizing life's journey: hardship first, sweetness second, followed by reflection."
+      },
+      "culture_card": {
+        "zh": "白族三道茶是傳統待客禮儀。頭道茶為苦茶（烤茶），二道茶加入核桃仁與乳扇為甜茶，三道茶加入蜂蜜與花椒為回味茶。象徵「先苦後甜，再回味人生」的處世哲學。",
+        "en": "The Bai Three-Course Tea reflects a philosophy of life: the 1st course is bitter roasted tea, the 2nd is sweet with walnuts and Rushan cheese, and the 3rd adds honey and peppercorns for a reflective aftertaste."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "喜洲古鎮",
+        "en": "Xizhou Ancient Town"
+      },
+      "area": {
+        "zh": "大理",
+        "en": "Dali"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雲南大理白族的傳統乳製品「乳扇」是一種獨特的起司食品。其名稱「乳扇」的由來與哪種製作工藝外觀有關？",
+        "q_en": "Rushan is a unique traditional cheese of the Bai people in Dali, Yunnan. How did it get its name (meaning Milk Fan)?",
+        "options": [
+          {
+            "zh": "使用竹扇持續扇風使其凝固",
+            "en": "Fanning the liquid with bamboo fans to solidify it"
+          },
+          {
+            "zh": "將鮮奶凝塊拉伸晾乾成薄扇狀",
+            "en": "Stretching and drying fresh curds into thin, fan-like sheets"
+          },
+          {
+            "zh": "刻意壓製成古代宮廷摺扇圖樣",
+            "en": "Molding the curd into shapes of royal folding fans"
+          },
+          {
+            "zh": "用扇貝殼作為凝固鮮奶的模具",
+            "en": "Using seashell molds to solidify fresh milk curds"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "白族婦女將酸水凝固的乳塊拉扯捲繞在竹竿上，晾乾後形似半透明扇面。",
+        "hint_en": "Bai women stretch curdled milk into thin sheets and wrap them around bamboo sticks to dry into fan shapes."
+      },
+      "culture_card": {
+        "zh": "乳扇是白族特色奶酪。製作時將牛奶加入木瓜酸水凝固，趁熱揉壓並拉伸成半透明薄片，捲繞於兩根竹竿之間晾乾，形狀如同一面半展開的扇子，可生吃、油炸或烤食。",
+        "en": "Rushan is a traditional Bai cheese. Curdled milk (using papaya sour water) is stretched while warm into thin translucent sheets and wrapped around bamboo sticks to dry into fan-like shapes, served fried, grilled, or raw."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蒙自過橋米線",
+        "en": "Mengzi Cross-bridge Rice Noodles"
+      },
+      "area": {
+        "zh": "紅河哈尼族彝族自治州",
+        "en": "Honghe Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雲南著名名吃「過橋米線」源於紅河州蒙自市。傳說一位妻子為在湖心亭苦讀的丈夫送麵，因發現哪種物質能維持湯頭高溫不冷卻，而發明了這道美食？",
+        "q_en": "Yunnan's famous 'Cross-bridge Rice Noodles' originated in Mengzi. Legend says a wife discovered that which substance on top of the broth kept it piping hot?",
+        "options": [
+          {
+            "zh": "厚重的雞油層",
+            "en": "Thick chicken fat layer"
+          },
+          {
+            "zh": "濃郁的辣椒油",
+            "en": "Rich chili oil"
+          },
+          {
+            "zh": "香濃的芝麻醬",
+            "en": "Fragrant sesame paste"
+          },
+          {
+            "zh": "豬骨膠原蛋白",
+            "en": "Pork bone collagen"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "浮在湯表面的油層具有極佳的封閉保溫效果。",
+        "hint_en": "The oil layer floating on top creates a seal that retains high heat."
+      },
+      "culture_card": {
+        "zh": "妻子利用雞油鎖住熱氣，將高湯、米線與生肉片分開攜帶，到亭子後再燙熟肉片，成就了過橋米線的經典吃法。",
+        "en": "The wife used chicken fat to lock in heat, carrying broth, noodles, and thin raw meat separately, creating the classic serving style of Cross-bridge Rice Noodles."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "麗江古城",
+        "en": "Lijiang Old Town"
+      },
+      "area": {
+        "zh": "麗江市",
+        "en": "Lijiang City"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "麗江古城是中國少數沒有城牆的歷史文化名城。相傳是因為當時世襲統治者姓「木」，若建造城牆將木字圍住會變成什麼不吉祥的漢字？",
+        "q_en": "Lijiang Old Town is one of the few ancient towns in China without a city wall. Legend has it that the ruling family was named 'Mu'. Encircling 'Mu' with a wall forms which unlucky character?",
+        "options": [
+          {
+            "zh": "困（意指困頓）",
+            "en": "Kun (Trapped)"
+          },
+          {
+            "zh": "囚（意指囚禁）",
+            "en": "Qiu (Imprisoned)"
+          },
+          {
+            "zh": "凶（意指凶險）",
+            "en": "Xiong (Dangerous)"
+          },
+          {
+            "zh": "廢（意指廢棄）",
+            "en": "Fei (Abandoned)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「木」字加上四周框框，就形成了象徵困境的漢字。",
+        "hint_en": "Placing a box border around the character 'Mu' creates the Chinese character for trapped."
+      },
+      "culture_card": {
+        "zh": "麗江土司姓「木」，若加築城牆，木字外加城牆（口）即成「困」字，象徵困守衰敗，因此古城始終未築城牆。",
+        "en": "The hereditary ruler was named Mu. Adding a surrounding wall around 'Mu' creates the character 'Kun' (trapped), so no city wall was built."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "崇聖寺三塔",
+        "en": "Three Pagodas of Chongsheng Temple"
+      },
+      "area": {
+        "zh": "大理白族自治州",
+        "en": "Dali Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大理崇聖寺三塔興建於南詔與大理國時期。古人興建高塔除了鎮壓地震與展現國威外，根據在地民間傳說，主要是為了鎮壓哪種水族危害？",
+        "q_en": "The Three Pagodas of Chongsheng Temple were built during the Nanzhao and Dali kingdoms. According to local legend, what mythical aquatic threat were they meant to subdue?",
+        "options": [
+          {
+            "zh": "惡龍與水怪",
+            "en": "Evil dragons and water monsters"
+          },
+          {
+            "zh": "火鳳凰",
+            "en": "Fire phoenixes"
+          },
+          {
+            "zh": "年獸",
+            "en": "Nian beasts"
+          },
+          {
+            "zh": "旱魃",
+            "en": "Drought demons"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "古大理水患頻繁，民間傳說龍性敬塔畏鵬，故建塔以鎮水患。",
+        "hint_en": "Ancient Dali suffered frequent floods, and legend held that dragons feared pagodas and garudas."
+      },
+      "culture_card": {
+        "zh": "大理古有「龍澤」之稱，傳說龍性好勇敬塔，因此建塔能鎮壓惡龍、平息水患，守護大理平原。",
+        "en": "Ancient Dali was prone to flooding. Local belief held that building grand pagodas would intimidate dragons and curb disastrous floods."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西雙版納潑水節",
+        "en": "Xishuangbanna Water Splashing Festival"
+      },
+      "area": {
+        "zh": "西雙版納傣族自治州",
+        "en": "Xishuangbanna Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雲南傣族的潑水節是傣曆新年最隆重的傳統節日，象徵洗去過去一年的不順與厄運。在潑水節期間，身上被眾人潑得越濕代表獲得什麼？",
+        "q_en": "The Dai Water Splashing Festival marks the Dai New Year, symbolizing washing away misfortune. During the festival, what does getting drenched by people signify?",
+        "options": [
+          {
+            "zh": "越多的祝福與好運",
+            "en": "More blessings and good fortune"
+          },
+          {
+            "zh": "需要接受處罰",
+            "en": "Receiving a penalty"
+          },
+          {
+            "zh": "必須離場更換衣服",
+            "en": "Requirement to leave and change"
+          },
+          {
+            "zh": "明年財運會受損",
+            "en": "Loss of wealth in the coming year"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "水在傣族文化中代表著吉祥、聖潔與祝福。",
+        "hint_en": "Water represents auspiciousness, purity, and blessings in Dai culture."
+      },
+      "culture_card": {
+        "zh": "潑水節是傣族最盛大的節日，潑水代表清除疾病與災難。被潑的水越多，意味著收到的祝福越深厚。",
+        "en": "Water Splashing Festival is the grandest Dai celebration. Being splashed with water represents cleansing ill fortune and receiving deep blessings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "建水紫陶汽鍋雞",
+        "en": "Jianshui Clay Steam Pot Chicken"
+      },
+      "area": {
+        "zh": "紅河哈尼族彝族自治州",
+        "en": "Honghe Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雲南名菜「建水汽鍋雞」烹飪過程極為特殊，汽鍋內完全不加一滴水。那麼最後精華濃郁的雞湯究竟是如何在封閉紫陶汽鍋中形成的？",
+        "q_en": "Yunnan's famous 'Steam Pot Chicken' uses a cooking process with zero added water. How is the rich broth formed inside the sealed purple clay pot?",
+        "options": [
+          {
+            "zh": "蒸汽經由中心管道凝結",
+            "en": "Steam condenses via a center tube"
+          },
+          {
+            "zh": "雞肉自體釋放大量油脂",
+            "en": "Chicken self-releases heavy fat"
+          },
+          {
+            "zh": "事先浸泡雞肉滲出的水",
+            "en": "Water seeps from pre-soaked meat"
+          },
+          {
+            "zh": "鍋底預先放置冰塊融化",
+            "en": "Pre-placed ice melts at the bottom"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "汽鍋中央有一根通氣管，利用外在滾水產生的水蒸氣進入鍋內。",
+        "hint_en": "A central tube allows steam from the outer pot to enter and condense inside."
+      },
+      "culture_card": {
+        "zh": "建水汽鍋中央有錐形汽管，將下方湯鍋的水蒸氣引進汽鍋內部凝結成湯，完整保留了雞肉的原汁原味與鮮美。",
+        "en": "Steam enters through the central pipe of the Jianshui purple clay pot, condensing into a rich, pure soup without diluting flavors."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "納西東巴文",
+        "en": "Naxi Dongba Script"
+      },
+      "area": {
+        "zh": "麗江市",
+        "en": "Lijiang City"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雲南納西族傳承千年的「東巴文」被譽為文字的活化石。這套至今仍在民間使用的圖畫符號，在現代語言學中具有什麼特殊地位？",
+        "q_en": "The Naxi people's 'Dongba Script' is known as a living fossil of writing. What unique position does this system hold in modern linguistics?",
+        "options": [
+          {
+            "zh": "世界上唯一活著的象形文字",
+            "en": "World's only living pictographic script"
+          },
+          {
+            "zh": "最早出現的字母拼音文字",
+            "en": "Earliest alphabetic script"
+          },
+          {
+            "zh": "中國最早的甲骨文分支",
+            "en": "Earliest branch of oracle bones"
+          },
+          {
+            "zh": "由古埃及聖書體直接演變",
+            "en": "Direct derivative of hieroglyphs"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是世界上目前唯一仍在日常生活中被使用的圖畫文字系統。",
+        "hint_en": "It is currently the only pictographic script system still in active use today."
+      },
+      "culture_card": {
+        "zh": "東巴文共有1400多個單字，是納西族東巴教祭司記錄經書的文字，也是目前世界上唯一仍被活態使用的象形文字。",
+        "en": "Dongba script consists of over 1,400 characters used by Naxi priests. It is recognized as the world's only living pictographic writing system."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沙溪古鎮茶馬古道",
+        "en": "Shaxi Ancient Town Ancient Tea Horse Road"
+      },
+      "area": {
+        "zh": "大理白族自治州",
+        "en": "Dali Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "歷史上的「茶馬古道」是雲南與藏區之間重要的貿易通道。雲南馬幫主要馱運雲南特產普洱茶前往藏區，主要為了換回藏區的哪種資源？",
+        "q_en": "The Ancient Tea Horse Road was a vital trade network. Yunnan horse caravans brought Puer tea to Tibet mainly to exchange for which key resource?",
+        "options": [
+          {
+            "zh": "強壯的戰馬與毛皮",
+            "en": "Strong warhorses and furs"
+          },
+          {
+            "zh": "精緻的絲綢與陶瓷",
+            "en": "Fine silk and ceramics"
+          },
+          {
+            "zh": "海鹽與黃金礦石",
+            "en": "Sea salt and gold ore"
+          },
+          {
+            "zh": "香料與鐵製兵器",
+            "en": "Spices and iron weapons"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "中原與西南政權極度需要這種用於軍事與防禦的重要動物。",
+        "hint_en": "Dynasties desperately needed these animals for military and transport needs."
+      },
+      "culture_card": {
+        "zh": "茶馬古道源於唐宋，藏區高寒嗜肉需茶解膩，中原政權則需要藏區強壯的戰馬，因而形成了以茶易馬的長途跨國商道。",
+        "en": "The Ancient Tea Horse Road traded Yunnan tea (needed by Tibetans for health) for Tibetan horses (needed by Chinese dynasties for military power)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "楚雄彝族火把節",
+        "en": "Chuxiong Yi Torch Festival"
+      },
+      "area": {
+        "zh": "楚雄彝族自治州",
+        "en": "Chuxiong Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "彝族與白族等少數民族盛大的「火把節」被譽為東方狂歡節。人們在夜晚點燃火把遊行圍繞篝火跳舞，古代此儀式最主要的民俗祈求為何？",
+        "q_en": "The Torch Festival of the Yi and Bai peoples is called the 'Oriental Carnival'. What was the primary traditional folk purpose of lighting torches and dancing?",
+        "options": [
+          {
+            "zh": "驅逐蟲害與祈求農作豐收",
+            "en": "Drive away pests and pray for good harvest"
+          },
+          {
+            "zh": "慶祝農曆新春佳節到來",
+            "en": "Celebrate Chinese New Year"
+          },
+          {
+            "zh": "紀念鄭和下西洋航海成功",
+            "en": "Commemorate Zheng He's maritime voyage"
+          },
+          {
+            "zh": "祈求玉龍雪山冰川不融化",
+            "en": "Pray that Jade Dragon Snow Mountain won't melt"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "火具有光明與驅散害蟲害獸的象徵功能。",
+        "hint_en": "Fire symbolizes light and serves to banish harmful insects and beasts."
+      },
+      "culture_card": {
+        "zh": "火把節源於古代農耕社會，人們手持火把巡視田野，利用火光照亮農田並燒死害蟲，逐漸演變成祈求五穀豐登的盛大節慶。",
+        "en": "Originating in ancient agricultural traditions, carrying torches through fields burned away crop pests, evolving into a festival for harvest blessings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "宣威火腿",
+        "en": "Xuanwei Ham"
+      },
+      "area": {
+        "zh": "曲靖市",
+        "en": "Qujing City"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雲南著名特產「宣威火腿」形似琵琶、香氣濃郁。1923年孫中山先生在品嚐後大為讚賞，親筆題寫了哪四個字贈予宣威火腿食品公司？",
+        "q_en": "Yunnan's famous Xuanwei Ham resembles a pipa instrument. In 1923, Dr. Sun Yat-sen tasted it and wrote which four-character inscription for the ham company?",
+        "options": [
+          {
+            "zh": "飲和食德",
+            "en": "Yin He Shi De (Harmony and Virtue in Food)"
+          },
+          {
+            "zh": "食全食美",
+            "en": "Shi Quan Shi Mei (Perfect Culinary Art)"
+          },
+          {
+            "zh": "雲嶺鮮香",
+            "en": "Yun Ling Xian Xiang (Delicious Yunling Flavor)"
+          },
+          {
+            "zh": "中華一絕",
+            "en": "Zhong Hua Yi Jue (Unique Chinese Treasure)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這四個字意指飲食能帶來和睦與養成道德美德。",
+        "hint_en": "The phrase implies that food promotes harmony and cultivates virtue."
+      },
+      "culture_card": {
+        "zh": "1923年廣州舉辦食品展覽會，孫中山品嚐宣威火腿罐頭後極為推崇，題贈「飲和食德」四字，使宣威火腿聲名大噪。",
+        "en": "At a 1923 food exhibition in Guangzhou, Sun Yat-sen tasted canned Xuanwei Ham and inscribed 'Yin He Shi De' (Harmony and Virtue in Food) to praise it."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大理白族三道茶",
+        "en": "Dali Bai Three-Course Tea"
+      },
+      "area": {
+        "zh": "大理白族自治州",
+        "en": "Dali Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大理白族招待貴賓的傳統茶藝「三道茶」，蘊含著深刻的人性智慧與人生哲理。請問這三道茶依序代表哪三種象徵的人生體驗？",
+        "q_en": "The Bai ethnic 'Three-Course Tea' served to honored guests in Dali carries deep life philosophy. What three sequential life experiences do the courses represent?",
+        "options": [
+          {
+            "zh": "一苦、二甜、三回味",
+            "en": "First bitter, second sweet, third aftertaste"
+          },
+          {
+            "zh": "一甜、二酸、三辛辣",
+            "en": "First sweet, second sour, third spicy"
+          },
+          {
+            "zh": "一香、二濃、三清淡",
+            "en": "First fragrant, second rich, third light"
+          },
+          {
+            "zh": "一溫、二熱、三冰冷",
+            "en": "First warm, second hot, third cold"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "頭道為苦茶，二道為甜茶，三道為加入花椒與桂皮的回味茶。",
+        "hint_en": "The first is bitter, the second sweet, and the third an aftertaste tea with spices."
+      },
+      "culture_card": {
+        "zh": "白族三道茶第一道苦茶（象徵立業之苦）、第二道甜茶（象徵苦盡甘來）、第三道回味茶（象徵回味人生），喻示著「先苦後甜再回味」的處世哲理。",
+        "en": "Bai Three-Course Tea serves bitter tea first (struggle), sweet tea second (success), and aftertaste tea third (reflection), teaching a wisdom-filled philosophy of life."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蒙自南湖",
+        "en": "Mengzi Nanhu Lake"
+      },
+      "area": {
+        "zh": "紅河哈尼族彝族自治州",
+        "en": "Honghe Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雲南著名美食「過橋米線」傳說源自蒙自南湖。妻子為了讓在湖心亭苦讀的丈夫吃到熱騰騰的米線，利用了哪種烹飪原理來維持湯頭高溫？",
+        "q_en": "Yunnan's famous 'Crossing-the-Bridge Noodles' originated from Mengzi. To keep the soup piping hot for her studying husband, which cooking principle did the wife use?",
+        "options": [
+          {
+            "zh": "特製雞油覆蓋湯面以絕熱保溫",
+            "en": "A layer of chicken oil on top to insulate heat"
+          },
+          {
+            "zh": "在陶瓷碗底部放入內建加熱石",
+            "en": "Heated stones placed at the bottom of the ceramic bowl"
+          },
+          {
+            "zh": "使用濃稠澱粉勾芡鎖住湯汁熱度",
+            "en": "Thick starch added to trap the soup's heat"
+          },
+          {
+            "zh": "加入高濃度白酒產生化學保溫作用",
+            "en": "High-proof liquor added to create a thermal reaction"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "層油脂能有效防止熱氣散失，使湯頭保持沸騰狀態。",
+        "hint_en": "A surface layer of fat effectively prevents steam from escaping, keeping the broth boiling hot."
+      },
+      "culture_card": {
+        "zh": "過橋米線起源於清朝蒙自。妻子發現滾燙的雞湯表面覆蓋一層厚厚的雞油後能長時間保溫，於是將米線與生肉片分開攜帶，吃時再燙熟，這成為雲南獨特的飲食文化標誌。",
+        "en": "Crossing-the-Bridge Noodles originated in Mengzi during the Qing Dynasty. The thick layer of chicken fat on top of the broth insulates heat, allowing raw ingredients and rice noodles to be cooked fresh at the table."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "崇聖寺三塔",
+        "en": "Three Pagodas of Chongsheng Temple"
+      },
+      "area": {
+        "zh": "大理白族自治州",
+        "en": "Dali Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大理崇聖寺三塔建於唐代南詔與大理國時期，除了作為佛教聖地之外，古代大理統治者興建這座宏偉大塔的核心目的之一是為了鎮壓什麼？",
+        "q_en": "Built during the Nanzhao and Dali Kingdoms, what was one of the core strategic and religious purposes of constructing the Three Pagodas of Chongsheng Temple?",
+        "options": [
+          {
+            "zh": "鎮壓傳說中常引發水患的水龍",
+            "en": "Subduing mythical dragons causing water disasters"
+          },
+          {
+            "zh": "抵禦來自吐蕃政權的強大軍事入侵",
+            "en": "Defending against military invasions from Tibetan forces"
+          },
+          {
+            "zh": "鎮壓大理地區頻繁發生的強烈地震",
+            "en": "Suppressing frequent severe earthquakes in the area"
+          },
+          {
+            "zh": "遏止蔓延於熱帶瘴氣之地的致命瘟疫",
+            "en": "Stopping the spread of fatal tropical miasma plagues"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "古代大理民間傳說「龍性敬塔而畏鵬」，興建高塔能鎮伏水患。",
+        "hint_en": "Ancient Dali folklore believed dragons respected pagodas and feared Garuda, so building pagodas suppressed floods."
+      },
+      "culture_card": {
+        "zh": "大理古稱「澤國」，水災頻繁。古人認為水患乃龍所為，而龍「敬塔畏鵬」，因此在崇聖寺興建密檐式磚塔，塔頂設金翅鳥（大鵬金翅鳥），兼具佛教信仰與治水護國的象徵意義。",
+        "en": "Ancient Dali was prone to flooding. According to local belief, dragons caused floods but respected pagodas and feared the Garuda. The pagodas were built with Garuda decorations to control water and protect the realm."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "麗江古城",
+        "en": "Old Town of Lijiang"
+      },
+      "area": {
+        "zh": "麗江市",
+        "en": "Lijiang City"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "麗江納西族的「東巴文」被譽為世界上唯一活著的象形文字。這套古老文字至今仍被祭司「東巴」使用，其寫作方向與記錄載體有何獨特之處？",
+        "q_en": "The Naxi Dongba script is praised as the world's only living pictographic script. What is unique about its writing direction and traditional recording medium?",
+        "options": [
+          {
+            "zh": "從左至右書寫於手造東巴紙上",
+            "en": "Written from left to right on handmade Dongba paper"
+          },
+          {
+            "zh": "從右至左刻寫於青銅祭祀器皿上",
+            "en": "Engraved right-to-left on bronze ritual vessels"
+          },
+          {
+            "zh": "由上至下垂直繪製於羊皮卷軸",
+            "en": "Drawn vertically top-to-bottom on sheepskin scrolls"
+          },
+          {
+            "zh": "以放射狀散布於陶罐內壁與石壁",
+            "en": "Arranged radially inside clay pots and rock walls"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種文字使用當地特有植物製成的抗蟲紙張，寫作方向與現代英文相同。",
+        "hint_en": "It uses durable pest-resistant paper made from local plants and reads left-to-right like modern English."
+      },
+      "culture_card": {
+        "zh": "東巴文是納西族的宗教祭司東巴所使用的文字，包含千餘個象形符號。傳統上使用蕘花樹皮製成可防蟲蛀的「東巴紙」，並採從左至右橫寫方式記錄東巴教經書，已被列入世界記憶名錄。",
+        "en": "Dongba script is a pictographic system used by Naxi priests. It is written left-to-right on durable, insect-resistant Dongba paper made from Wikstroemia bark, and is inscribed on UNESCO's Memory of the World register."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西雙版納景洪",
+        "en": "Jinghong, Xishuangbanna"
+      },
+      "area": {
+        "zh": "西雙版納傣族自治州",
+        "en": "Xishuangbanna Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西雙版納傣族潑水節是傣曆的新年盛會。潑水活動不僅象徵洗去過去一年的不順與罪惡，在傣族傳統文化中，潑水還代表了哪種深層祝福意義？",
+        "q_en": "The Water Splashing Festival is the Dai New Year. Beyond washing away bad luck, what deep cultural blessing does splashing water represent in traditional Dai culture?",
+        "options": [
+          {
+            "zh": "傳遞純潔美好的祝願與祈求風調雨順",
+            "en": "Conveying pure blessings and praying for favorable weather"
+          },
+          {
+            "zh": "祈求火神降臨驅趕山林中的凶猛野獸",
+            "en": "Invoking the Fire God to drive away wild beasts"
+          },
+          {
+            "zh": "慶祝秋季穀物豐收與歡慶釀酒成功",
+            "en": "Celebrating the autumn harvest and brewing success"
+          },
+          {
+            "zh": "悼念古時遠征邊疆犧牲的民族英雄",
+            "en": "Mourning ancient ethnic heroes who died in battle"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "水在傣族文化中是聖潔與生命的象徵。",
+        "hint_en": "Water is a symbol of purity, holiness, and life in Dai culture."
+      },
+      "culture_card": {
+        "zh": "潑水節（傣語稱為「桑勘比邁」）是傣族最隆重的傳統節日。潑水起源於婆羅門教的洗禮儀式，傣族人相信水能滌舊迎新、帶走疾病與災害，被潑得越多代表受到的祝福越深。",
+        "en": "The Water Splashing Festival (Songkran in Dai language) is the most important Dai holiday. Rooted in purification rituals, water is believed to wash away misfortune; the wetter you get, the more blessings you receive."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "楚雄彝族自治州",
+        "en": "Chuxiong Yi Autonomous Prefecture"
+      },
+      "area": {
+        "zh": "楚雄彝族自治州",
+        "en": "Chuxiong Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "火把節被譽為「東方狂歡節」，主要由彝族等少數民族慶祝。在傳統節慶儀式中，人們舉著火把繞行農田與村莊，其原始神話與農耕意義為何？",
+        "q_en": "Known as the 'Oriental Carnival', the Torch Festival is celebrated by the Yi people. What is the original agricultural and mythological meaning of carrying torches around fields?",
+        "options": [
+          {
+            "zh": "驅趕害蟲與天災以祈求農作物豐收",
+            "en": "Driving away agricultural pests to pray for a rich harvest"
+          },
+          {
+            "zh": "向太陽神致敬並預測未來一年的天氣",
+            "en": "Honoring the Sun God and predicting the upcoming weather"
+          },
+          {
+            "zh": "標示村落邊界線以避免外族土地入侵",
+            "en": "Marking village boundaries to prevent foreign encroachment"
+          },
+          {
+            "zh": "作為古代冶煉青銅器皿的集體祭祀儀式",
+            "en": "Serving as a collective ritual for ancient bronze smelting"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "火把能驅除惡蟲，神話傳說中彝族英雄用火把消滅了天神降下的蝗蟲。",
+        "hint_en": "Fire drives away pests; myth tells of a hero using torches to destroy locusts sent by a heavenly deity."
+      },
+      "culture_card": {
+        "zh": "火把節於農曆六月二十四日舉行。傳說彝族英雄阿提拉巴率領人們用火把焚燒天神降下的蝗蟲害蟲，拯救了莊稼。如今節日期間會有摔跤、選美、點燃火把狂歡圍火跳舞等活動。",
+        "en": "The Torch Festival falls on the 24th day of the 6th lunar month. Legend says the hero Atilaba led villagers to burn heavenly locust pests with torches, saving crops. It features wrestling, bonfires, and dancing."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沙溪古鎮",
+        "en": "Shaxi Ancient Town"
+      },
+      "area": {
+        "zh": "大理白族自治州",
+        "en": "Dali Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沙溪古鎮的寺登街被聯合國教科文組織列為茶馬古道上唯一倖存的古市集。在昔日馬幫貿易中，哪種鹽礦物資是當地交易的最重要核心？",
+        "q_en": "Shaxi's Sideng Street is the only surviving ancient market on the Tea Horse Road. In historic caravan trade, which vital resource was a key trading core here?",
+        "options": [
+          {
+            "zh": "來自周邊鹽井（如黑井、喬後）的井鹽",
+            "en": "Well salt from nearby salt wells like Heijing and Qiaohou"
+          },
+          {
+            "zh": "從西藏高山鹽湖運輸過來的天然岩鹽",
+            "en": "Natural rock salt transported from high-altitude Tibetan salt lakes"
+          },
+          {
+            "zh": "由商人自印度洋沿海進口的粗海鹽",
+            "en": "Coarse sea salt imported by merchants from the Indian Ocean"
+          },
+          {
+            "zh": "蜀地四川盆地運來的井鹽",
+            "en": "Well salt transported from Sichuan Basin"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "滇西北設有著名的黑井與喬後鹽礦，鹽是藏區與茶馬古道馬幫必不可少的物資。",
+        "hint_en": "Northwestern Yunnan had major salt wells like Heijing and Qiaohou; salt was vital for caravans bound for Tibet."
+      },
+      "culture_card": {
+        "zh": "沙溪古鎮地位關鍵，因為它位於連接雲南茶區、鹽井（喬後鹽井）與西藏的咽喉要道。馬幫在此交換普洱茶、井鹽、毛皮與藥材，寺登街的古戲台與馬店完整保存了茶馬古道的繁榮記憶。",
+        "en": "Shaxi served as a crucial hub connecting Yunnan tea regions, salt wells (such as Qiaohou), and Tibet. Caravans traded Pu'er tea, well salt, furs, and herbs, preserving the authentic layout of the Tea Horse Road."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "噶丹·松贊林寺",
+        "en": "Ganden Sumtseling Monastery"
+      },
+      "area": {
+        "zh": "迪慶藏族自治州",
+        "en": "Diqing Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於香格里拉的噶丹·松贊林寺是雲南規模最大的藏傳佛教寺院，建築風格依山而建、宏偉壯觀，因其酷似西藏著名建築而獲得什麼美譽？",
+        "q_en": "Ganden Sumtseling Monastery in Shangri-La is the largest Tibetan Buddhist monastery in Yunnan. Built along a mountain slope, what nickname did it earn for its resemblance to a Lhasa landmark?",
+        "options": [
+          {
+            "zh": "小布達拉宮",
+            "en": "Little Potala Palace"
+          },
+          {
+            "zh": "滇藏第一神廟",
+            "en": "First Temple of Yunnan-Tibet"
+          },
+          {
+            "zh": "高原大昭寺",
+            "en": "Plateau Jokhang Temple"
+          },
+          {
+            "zh": "雪域扎什倫布",
+            "en": "Snowland Tashilhunpo"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座寺廟始建於五世達賴喇嘛時期，外觀極度相似於拉薩的最高建築標誌。",
+        "hint_en": "Founded under the 5th Dalai Lama, its grand terraced layout strongly resembles Lhasa's iconic palace."
+      },
+      "culture_card": {
+        "zh": "噶丹·松贊林寺興建於1679年，由五世達賴喇嘛親自賜名。寺院依山而建，鍍金銅瓦殿頂在陽光下璀璨耀眼，集藏族雕刻、繪畫與建築藝術之大成，被譽為「小布達拉宮」。",
+        "en": "Founded in 1679 and named by the 5th Dalai Lama, Ganden Sumtseling Monastery sits against a mountain slope. Its grand architecture and gilded roofs earned it the nickname 'Little Potala Palace'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "建水古城",
+        "en": "Jianshui Ancient Town"
+      },
+      "area": {
+        "zh": "紅河哈尼族彝族自治州",
+        "en": "Honghe Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雲南名菜「汽鍋雞」以湯頭鮮美著稱。這道菜不加一滴水，完全依靠建水紫陶汽鍋中心的蒸汽管蒸凝成湯。這項經典廚藝發明始於哪一時期？",
+        "q_en": "Yunnan's famous 'Steam Pot Chicken' uses no added water, relying entirely on steam condensing inside a purple pottery pot. When was this culinary invention created in Jianshui?",
+        "options": [
+          {
+            "zh": "清代乾隆年間",
+            "en": "Qianlong reign of the Qing Dynasty"
+          },
+          {
+            "zh": "唐代南詔時期",
+            "en": "Nanzhao Kingdom period of the Tang Dynasty"
+          },
+          {
+            "zh": "元代蒙古遠征時期",
+            "en": "Mongol expedition period of the Yuan Dynasty"
+          },
+          {
+            "zh": "明代洪武年間",
+            "en": "Hongwu reign of the Ming Dynasty"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這道名菜誕生於18世紀中葉的清朝盛世，由建水廚師楊瀝發明。",
+        "hint_en": "Created by chef Yang Li in Jianshui during the mid-18th century golden age of the Qing Dynasty."
+      },
+      "culture_card": {
+        "zh": "汽鍋雞由建水廚師楊瀝於清乾隆年間發明。利用建水特產的紫陶汽鍋，將雞肉與藥材放入鍋內，置於沸水鍋上蒸數小時，蒸汽由鍋底中心汽管升入鍋內凝結成純粹的雞湯，味鮮肉嫩。",
+        "en": "Invented by Jianshui chef Yang Li during the Qianlong era (Qing Dynasty), Steam Pot Chicken uses local Jianshui purple pottery. Steam enters through a central chimney, condensing into rich, unwatered chicken broth."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "喜洲古鎮",
+        "en": "Xizhou Ancient Town"
+      },
+      "area": {
+        "zh": "大理白族自治州",
+        "en": "Dali Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大理喜洲民居以「三坊一照壁」著稱。這類白族典型建築中，東側的照壁通常塗成白色，除了擋風遮蔽外，在光學與文化上有何巧思？",
+        "q_en": "In Xizhou's Bai courtyard houses ('Three Courtyards and One Screen Wall'), the white screen wall faces west/east. What optical and cultural purpose does its white surface serve?",
+        "options": [
+          {
+            "zh": "反射午後陽光以照亮庭院與陰暗房間",
+            "en": "Reflecting afternoon sunlight to illuminate dark courtyard rooms"
+          },
+          {
+            "zh": "吸收夜間月光作為院落天然照明",
+            "en": "Absorbing moonlight to serve as natural nighttime lighting"
+          },
+          {
+            "zh": "阻擋來自洱海的濕氣與鹽分侵蝕",
+            "en": "Blocking moist and salty air blowing from Erhai Lake"
+          },
+          {
+            "zh": "專門提供畫師繪製家族姓氏圖騰",
+            "en": "Providing a canvas exclusively for painting family coats of arms"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "大理下午陽光強烈，白牆能折射光線改善採光。",
+        "hint_en": "Dali experiences strong afternoon sun; the white wall bounces light into shaded rooms."
+      },
+      "culture_card": {
+        "zh": "白族民居「三坊一照壁」極具智慧。大理風大且午後陽光西照，位於東面的照壁塗白後，能將午後射入院內的強烈陽光反光折射至主房與廂房，使室內明亮溫暖，同時兼具家族題字祈福功能。",
+        "en": "Bai architecture features 'Three Courtyards and One Screen Wall'. The white-plastered screen wall reflects the bright afternoon western sunlight back into dark main rooms while bearing traditional calligraphic blessings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "景邁山古茶林",
+        "en": "Cultural Landscape of Old Tea Forests of Jingmai Mountain"
+      },
+      "area": {
+        "zh": "普洱市",
+        "en": "Pu'er City"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "普洱景邁山古茶林文化景觀被列入世界文化遺產。當地的布朗族與傣族先民採取了哪種獨特的林下茶種植技術，實現了千百年來的生態平衡？",
+        "q_en": "The Jingmai Mountain Old Tea Forests were designated a UNESCO World Heritage site. What unique ancient cultivation technique did the Blang and Dai ancestors develop?",
+        "options": [
+          {
+            "zh": "利用天然高大森林樹冠遮陰的「林下茶」栽培法",
+            "en": "Under-canopy tea cultivation utilizing natural forest shade"
+          },
+          {
+            "zh": "砍伐森林改建階梯式高產梯田茶園",
+            "en": "Deforestation to build terraced high-yield tea plantations"
+          },
+          {
+            "zh": "在溫室大棚中引入人工水利灌溉系統",
+            "en": "Constructing greenhouse facilities with artificial irrigation"
+          },
+          {
+            "zh": "密植單一高產量品種並定期焚燒野草",
+            "en": "Dense monoculture planting combined with periodic weed burning"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "先民保留高大喬木遮蔽陽光，利用森林生態系統防蟲害。",
+        "hint_en": "Ancestors kept tall canopy trees to provide shade and natural pest control within the forest ecosystem."
+      },
+      "culture_card": {
+        "zh": "景邁山古茶林是世界上首個茶文化世界遺產。布朗族與傣族先民發現茶樹喜陰，創造了「林下茶」種植法：保留頂層高大喬木遮陰防風，中層種植茶樹，底層保留草本植物，形成了千百年無需化肥農藥的永續生態。",
+        "en": "Jingmai Mountain is the world's first tea cultural UNESCO site. Blang and Dai ancestors created 'under-canopy' tea farming: tall trees provide natural shade, preventing pests and allowing tea trees to thrive sustainably for centuries without chemicals."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蒙自碧色寨 / 蒙自市",
+        "en": "Mengzi City"
+      },
+      "area": {
+        "zh": "紅河哈尼族彝族自治州",
+        "en": "Honghe Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雲南名菜「過橋米線」源於紅河州蒙自市。相傳妻子為了讓在湖心亭苦讀的丈夫能吃到熱騰騰的米線，利用了哪種食材特性來封住湯頭熱氣？",
+        "q_en": "Crossing-the-Bridge Noodles originated in Mengzi, Honghe. According to legend, how did a devoted wife keep the soup piping hot for her studying husband?",
+        "options": [
+          {
+            "zh": "利用浮在湯表面的厚層雞油封住熱氣",
+            "en": "Using a thick layer of floating chicken fat to seal in heat"
+          },
+          {
+            "zh": "加入濃郁的芝麻醬覆蓋在湯頭頂部",
+            "en": "Adding a thick top layer of sesame paste"
+          },
+          {
+            "zh": "淋上大量特製的紅油辣椒隔絕空氣",
+            "en": "Pouring a heavy layer of chili oil to block air"
+          },
+          {
+            "zh": "鋪滿厚重的酥炸豬油渣保持溫度",
+            "en": "Covering the top with crispy fried pork lard cracklings"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "湯頭表面看似沒有蒸氣竄出，實則燙口，全靠油脂封熱。",
+        "hint_en": "The soup appears to have no steam rising, yet it remains scalding hot due to a surface layer."
+      },
+      "culture_card": {
+        "zh": "過橋米線的經典吃法是先燙熟生肉片，再放入蔬菜與米線。湯頭上層的雞油能有效阻絕熱氣散失，讓配料在滾燙的高湯中瞬間熟透。",
+        "en": "The traditional way to eat Crossing-the-Bridge Noodles is to cook raw meat slices first, followed by vegetables and noodles in scalding broth insulated by chicken fat."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "麗江古城",
+        "en": "Lijiang Old Town"
+      },
+      "area": {
+        "zh": "麗江市",
+        "en": "Lijiang"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雲南麗江納西族的「東巴文」在人類文字史上擁有極高地位。請問東巴文被譽為下列哪一種特殊的文字系統紀錄？",
+        "q_en": "The Dongba script of the Naxi people in Lijiang holds a unique place in human history. What makes this writing system so extraordinary?",
+        "options": [
+          {
+            "zh": "世界上唯一仍活著的象形文字",
+            "en": "The world's only surviving living pictographic script"
+          },
+          {
+            "zh": "亞洲最早出現的拼音字母系統",
+            "en": "Asia's earliest phonetic alphabet system"
+          },
+          {
+            "zh": "中國最早的甲骨文地方分支",
+            "en": "An ancient regional branch of Chinese oracle bone script"
+          },
+          {
+            "zh": "由梵文演變而來的神秘拼音文字",
+            "en": "A mysterious phonetic script derived from Sanskrit"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種文字至今仍被納西族祭司在使用與書寫。",
+        "hint_en": "This script is still actively used and written by Naxi priests today."
+      },
+      "culture_card": {
+        "zh": "東巴文是納西族的傳統文字，由木石形狀演變而來的圖畫象形文字。至今仍被東巴祭司用於撰寫經書，被聯合國教科文組織列入世界記憶名錄。",
+        "en": "Dongba script is a system of pictographic glyphs used by the Naxi people. It is recognized as the world's only living pictographic language still in active use."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "崇聖寺三塔",
+        "en": "Three Pagodas of Chongsheng Temple"
+      },
+      "area": {
+        "zh": "大理白族自治州",
+        "en": "Dali Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大理著名的「崇聖寺三塔」建於南詔與大理國時期。古代大理地區多水患，民間傳說興建這三座高塔的主要風水與宗教目的是什麼？",
+        "q_en": "The Three Pagodas of Chongsheng Temple in Dali were built during the Nanzhao and Dali kingdoms. According to local belief, what was the primary purpose of constructing them?",
+        "options": [
+          {
+            "zh": "鎮壓敬畏水怪與害人的「龍」（鎮水患）",
+            "en": "To subdue flood-causing dragons and water monsters"
+          },
+          {
+            "zh": "作為茶馬古道商隊夜間行進的指引燈塔",
+            "en": "To act as a nighttime beacon for Tea Horse Road caravans"
+          },
+          {
+            "zh": "供奉唐朝皇帝賜予大理國的佛舍利",
+            "en": "To house sacred Buddhist relics gifted by Tang emperors"
+          },
+          {
+            "zh": "作為防衛周邊強敵入侵的軍事觀測塔",
+            "en": "To serve as military watchtowers against invaders"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "大理古有「大理水城，龍泗其中」之說，傳說龍性敬塔畏鵬。",
+        "hint_en": "Old legends state that dragons caused floods in Dali, but dragons fear pagodas and golden birds."
+      },
+      "culture_card": {
+        "zh": "古大理水患頻繁，當地傳說「龍性敬塔畏鵬」，因此建造高塔並在塔頂裝飾金翅鳥以鎮壓水患。三塔歷經千年地震仍屹立不倒，是白族建築藝術的傑作。",
+        "en": "Ancient Dali suffered frequent floods attributed to dragons. Local belief held that dragons feared pagodas and golden birds, prompting the construction of these pagodas to tame water disasters."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "瀘沽湖",
+        "en": "Lugu Lake"
+      },
+      "area": {
+        "zh": "麗江市",
+        "en": "Lijiang"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "居住在雲南瀘沽湖畔的摩梭人保留了獨特的母系氏族社會結構，其傳統婚姻形式「走婚」具有下列哪項顯著特徵？",
+        "q_en": "The Mosuo people living around Lugu Lake retain a unique matriarchal structure. What is a key feature of their traditional 'Walking Marriage' (Zouhun)?",
+        "options": [
+          {
+            "zh": "男不娶女不嫁，男子夜訪女家暮去朝來",
+            "en": "No formal marriage; men visit women at night and return home at dawn"
+          },
+          {
+            "zh": "新郎必須完全入贅女方家並移交個人財產",
+            "en": "The groom marries into the bride's home and surrenders all personal assets"
+          },
+          {
+            "zh": "男女雙方婚事必須由部落女性長老指定",
+            "en": "Marriages are strictly arranged by female village elders"
+          },
+          {
+            "zh": "婚後生育的孩子全數歸男方家族撫養",
+            "en": "Children born from the union are raised entirely by the father's family"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "雙方各自留在原母系家庭生活，感情以愛情為基礎而非經濟結合。",
+        "hint_en": "Both partners remain living in their respective maternal households; economics do not dictate the union."
+      },
+      "culture_card": {
+        "zh": "摩梭人的「走婚」制度中，男女雙方終生留在各自的母系大家庭中。男子晚上到女方花房過夜，清晨返回自己家。所生子女由女方大家庭撫養，舅舅承擔教養責任。",
+        "en": "In Mosuo 'Walking Marriage', partners do not cohabitate. Men visit women's homes at night and return to their mother's house at dawn. Children are raised by the mother's family."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西雙版納景洪",
+        "en": "Jinghong, Xishuangbanna"
+      },
+      "area": {
+        "zh": "西雙版納傣族自治州",
+        "en": "Xishuangbanna Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西雙版納傣族的「潑水節」是傣曆的新年盛會。在歡慶新年的潑水活動中，人們互相潑灑清水的傳統象徵意義是什麼？",
+        "q_en": "The Water Splashing Festival of the Dai people in Xishuangbanna marks the Dai New Year. What is the primary symbolic meaning of splashing clean water on others?",
+        "options": [
+          {
+            "zh": "洗去過去一年的不順與罪惡並送上祝福",
+            "en": "Washing away bad luck and sins while bestowing blessings"
+          },
+          {
+            "zh": "祈求江河水神賜予豐沛的捕魚收穫",
+            "en": "Praying to the river god for a bountiful fish harvest"
+          },
+          {
+            "zh": "慶祝長達半年的旱季結束迎接雨季",
+            "en": "Celebrating the end of the dry season and arrival of monsoon"
+          },
+          {
+            "zh": "向部落首領與長老表達絕對忠誠",
+            "en": "Demonstrating absolute loyalty to tribal chieftains"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "水在傣族文化中代表純潔，潑水意味著淨化與美好的新年祝願。",
+        "hint_en": "Water symbolizes purity in Dai culture; splashing clears away the old and brings good fortune."
+      },
+      "culture_card": {
+        "zh": "潑水節又稱「桑勘比邁節」，是傣族最隆重的傳統節日。人們潑水象徵洗去過去一年的疾病與災禍，並給予對方新的一年最純潔的祝福。",
+        "en": "The Water Splashing Festival is the Dai New Year. Splashing water symbolizes washing away illness and misfortune from the past year while extending clean, pure wishes for the new year."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "昆明野生菌市場",
+        "en": "Kunming Wild Mushroom Market"
+      },
+      "area": {
+        "zh": "昆明市",
+        "en": "Kunming"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雲南夏季盛產野生菌。著名野生菌「見手青」若未徹底加熱烹煮熟透即食用，最常引發哪種全台與全網著名的生理與冷知識現象？",
+        "q_en": "Wild mushrooms abound in Yunnan during summer. If the popular wild mushroom 'Jianshouqing' is undercooked, what infamous symptom does it commonly induce?",
+        "options": [
+          {
+            "zh": "產生看到「小人國/小人仔」的視覺幻覺",
+            "en": "Visual hallucinations of seeing tiny walking people/spirits"
+          },
+          {
+            "zh": "人體皮膚暫時轉變為鮮豔的藍紫色",
+            "en": "Human skin temporarily turning a vibrant blue-violet color"
+          },
+          {
+            "zh": "造成神經系統興奮並連續48小時無法入睡",
+            "en": "Central nervous excitement resulting in 48 hours of sleeplessness"
+          },
+          {
+            "zh": "舌頭與味覺系統產生暫時性完全麻痺",
+            "en": "Complete temporary numbness of the tongue and taste buds"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種輕度毒性引起的幻覺，當地俗稱「看小人仔」。",
+        "hint_en": "It causes mild neurotoxic hallucinations locally described as seeing 'little tiny people'."
+      },
+      "culture_card": {
+        "zh": "「見手青」屬於牛肝菌科，因傷口碰觸後會迅速轉為藍色而得名。含有微量毒素，若未徹底炒熟食用會引發神經致幻，常見症算為看到眼前有微型小人在活動。",
+        "en": "Jianshouqing is a bolete mushroom that turns blue when touched. Containing heat-sensitive toxins, undercooked consumption causes hallucinations commonly reported as seeing 'little tiny people'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "滇越鐵路五家寨人字橋",
+        "en": "Yunnan-Vietnam Railway Wujiazhai Bridge"
+      },
+      "area": {
+        "zh": "紅河哈尼族彝族自治州",
+        "en": "Honghe Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "20世紀初法國工程師建造了貫穿雲南的「滇越鐵路」，這條鐵路造就了著名的雲南十八怪之一「火車沒有汽車快」。請問這條鐵路的軌距有何特殊之處？",
+        "q_en": "Built by French engineers in the early 20th century, the Yunnan-Vietnam Railway spawned the slogan 'trains run slower than cars.' What was unique about its track gauge?",
+        "options": [
+          {
+            "zh": "採用軌距僅1000公厘的「窄軌（米軌）」",
+            "en": "It uses a narrow 1,000 mm 'meter-gauge' track"
+          },
+          {
+            "zh": "採用全球最寬的雙倍標準寬軌系統",
+            "en": "It uses the world's widest double-standard broad-gauge track"
+          },
+          {
+            "zh": "完全不鋪設鋼軌而採用木質齒輪軌道",
+            "en": "It uses wooden cogwheel tracks instead of steel rails"
+          },
+          {
+            "zh": "採用高架單軌懸掛式懸浮軌道",
+            "en": "It uses an elevated suspended monorail system"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "因為軌距正好是一公尺，故又稱為「米軌鐵路」。",
+        "hint_en": "Because its width measures exactly one meter, it is colloquially known as a 'meter-gauge' railway."
+      },
+      "culture_card": {
+        "zh": "滇越鐵路於1910年通車，是中國最早的跨國鐵路之一。因雲南山勢險峻，法國人採用1000毫米軌距的窄軌（米軌）建設，雖然轉彎靈活但車速較慢。",
+        "en": "Completed in 1910, the Yunnan-Vietnam Railway used a 1,000 mm meter-gauge track to navigate Yunnan's steep mountainous terrain, allowing sharp curves at the cost of speed."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沙溪古鎮",
+        "en": "Shaxi Ancient Town"
+      },
+      "area": {
+        "zh": "大理白族自治州",
+        "en": "Dali Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於大理州的「沙溪古鎮」曾是茶馬古道上的重要市集。這條古老商道主要利用馬幫將雲南產的茶葉馱運至西藏地區，並換回當地何種關鍵戰略物資？",
+        "q_en": "Shaxi Ancient Town was a critical market on the Ancient Tea Horse Road. Caravans transported Yunnan tea to Tibet in exchange for which key strategic commodity?",
+        "options": [
+          {
+            "zh": "強壯的馬匹與岩鹽",
+            "en": "Strong horses and rock salt"
+          },
+          {
+            "zh": "精美的絲綢與瓷器",
+            "en": "Fine silk and porcelain"
+          },
+          {
+            "zh": "高級的香料與黃金",
+            "en": "Exotic spices and gold"
+          },
+          {
+            "zh": "優質的棉花與翡翠",
+            "en": "High-grade cotton and jade"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "藏區軍事與運輸極度需要這種動物，與茶葉形成物質互補。",
+        "hint_en": "Tibet needed these animals for transport and military force, complementing Yunnan's tea."
+      },
+      "culture_card": {
+        "zh": "茶馬古道是以馬幫為主要交通工具的民間國際商貿通道。雲南高山產茶，而藏區生活需要茶葉解油膩，藏區則輸出優良馬匹給內地軍事與運輸使用。",
+        "en": "The Ancient Tea Horse Road was a trade network where horse caravans traded Yunnan tea—essential for the Tibetan diet—for Tibetan horses, vital for transport and military needs."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國立西南聯合大學舊址",
+        "en": "National Southwest Associated University Site"
+      },
+      "area": {
+        "zh": "昆明市",
+        "en": "Kunming"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "抗日戰爭期間，清華、北大與南開三所大學遷至昆明合組「國立西南聯合大學」。這所僅存在約八年的臨時大學在近代教育史上有何傳奇成就？",
+        "q_en": "During WWII, Tsinghua, Peking, and Nankai Universities merged in Kunming as National Southwest Associated University. What was its legendary educational legacy?",
+        "options": [
+          {
+            "zh": "在物資極度匱乏下培養出楊振寧與李政道兩位諾貝爾獎得主",
+            "en": "Educated two Nobel Laureates (Yang Chen-Ning and Tsung-Dao Lee) despite extreme hardship"
+          },
+          {
+            "zh": "創立了中國歷史上第一所完全由英文教學的臨床醫學院",
+            "en": "Founded China's first all-English instruction clinical medical school"
+          },
+          {
+            "zh": "主要負責為中國軍隊研發出首台國產雷達與計算機",
+            "en": "Developed China's first domestic radar and computer for military forces"
+          },
+          {
+            "zh": "實施完全免費教育且教授全數聘請歐洲知名學者",
+            "en": "Provided completely tuition-free education staffed entirely by European professors"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這兩位物理學家於1957年獲得諾貝爾物理學獎，皆曾求學於西南聯大。",
+        "hint_en": "Two physicists who studied at Southwest Associated University won the Nobel Prize in Physics in 1957."
+      },
+      "culture_card": {
+        "zh": "西南聯大在戰火與茅草屋教室的艱苦環境下運作八年，培養出大批學術大師，包括楊振寧、李政道兩位諾貝爾物理學獎得主，被譽為中國高等教育史上的奇蹟。",
+        "en": "Operating for eight years under harsh wartime conditions in humble thatched-roof classrooms, Southwest Associated University produced legendary scholars, including Nobel physicists Chen-Ning Yang and Tsung-Dao Lee."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "喜洲古鎮",
+        "en": "Xizhou Ancient Town"
+      },
+      "area": {
+        "zh": "大理白族自治州",
+        "en": "Dali Prefecture"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大理白族款待貴賓的傳統茶藝「三道茶」蕴含深厚的人生哲理。請問這三道茶依序品嚐的口感順序與對應的人生寓意為何？",
+        "q_en": "The Bai minority's traditional 'Three-Course Tea' ceremony reflects a deep life philosophy. What is the correct sequence of flavors and their symbolic meanings?",
+        "options": [
+          {
+            "zh": "頭苦、二甜、三回味",
+            "en": "First bitter, second sweet, third lingering reflection"
+          },
+          {
+            "zh": "頭酸、二辣、三甘甜",
+            "en": "First sour, second spicy, third sweet"
+          },
+          {
+            "zh": "頭甜、二苦、三清淡",
+            "en": "First sweet, second bitter, third plain"
+          },
+          {
+            "zh": "頭鹹、二酸、三麻辣",
+            "en": "First salty, second sour, third numbing spicy"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "象徵人生要先苦後甜，最後回味無窮哲理。",
+        "hint_en": "It symbolizes that life requires overcoming bitterness before enjoying sweetness and reflecting on experiences."
+      },
+      "culture_card": {
+        "zh": "白族三道茶第一道為苦茶（烤茶），第二道為甜茶（加紅糖乳扇），第三道為回味茶（加蜂蜜花椒桂皮）。象徵「先苦後甜，再回味」的人生哲理。",
+        "en": "The Bai Three-Course Tea consists of bitter tea first, sweet tea second (with brown sugar and Rushan cheese), and reflective tea third (with honey, peppercorns, and cinnamon), symbolizing life's journey."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "過橋米線發源地",
+        "en": "Origin of Cross-Bridge Rice Noodles"
+      },
+      "area": {
+        "zh": "雲南",
+        "en": "Yunnan"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雲南名菜「過橋米線」背後有一個溫馨的故事。請問最初賢慧的妻子是利用什麼原理，讓米線湯頭在經過長途跋涉後依然保持燙熱？",
+        "q_en": "Yunnan's famous 'Cross-Bridge Rice Noodles' has a heartwarming origin story. How did the devoted wife keep the soup piping hot after carrying it across a bridge?",
+        "options": [
+          {
+            "zh": "湯面浮著一層厚厚雞油",
+            "en": "A thick layer of chicken fat on top"
+          },
+          {
+            "zh": "使用保溫石罐盛裝",
+            "en": "Insulated stone jars"
+          },
+          {
+            "zh": "隨身攜帶小火爐加熱",
+            "en": "Carrying a small portable stove"
+          },
+          {
+            "zh": "加入大量高純度白酒",
+            "en": "Adding high-proof liquor"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "油脂的密度較小且能阻絕熱氣散失。",
+        "hint_en": "Oil is less dense than water and forms a thermal seal."
+      },
+      "culture_card": {
+        "zh": "過橋米線源自雲南紅河蒙自。妻子為苦讀的丈夫送飯，發現雞湯表面覆蓋的濃郁雞油能完美鎖住熱氣，保持湯頭高溫，後來演變成將生肉切薄片熱湯燙熟的特色吃法。",
+        "en": "Originating in Mengzi, Honghe, a wife discovered that a thick layer of chicken oil on top of soup sealed in heat, allowing fresh thin slices of meat to cook instantly when added."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大理崇聖寺三塔",
+        "en": "Three Pagodas of Chongsheng Temple"
+      },
+      "area": {
+        "zh": "大理",
+        "en": "Dali"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大理著名的「崇聖寺三塔」歷史悠久。根據在地傳說與記載，當時大理地區水患頻繁，興建這三座高塔的主要宗教與風水目的是什麼？",
+        "q_en": "Dali's famous Three Pagodas of Chongsheng Temple have a long history. According to local folklore, what was the main spiritual purpose of building these tall pagodas?",
+        "options": [
+          {
+            "zh": "鎮壓水怪與惡龍",
+            "en": "Subduing water dragons and floods"
+          },
+          {
+            "zh": "做為軍事烽火台",
+            "en": "Serving as military beacons"
+          },
+          {
+            "zh": "紀念玄奘西天取經",
+            "en": "Honoring Monk Xuanzang's journey"
+          },
+          {
+            "zh": "供奉文昌帝君祈求科舉",
+            "en": "Praying for civil exam success"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "古大理有「大理舊為龍澤，龍性敬塔而畏鵬」的說法。",
+        "hint_en": "Ancient Dali legend states that dragons inhabited the lakes and feared pagodas."
+      },
+      "culture_card": {
+        "zh": "大理古稱多龍水患，古人認為「龍性敬塔」，因此建崇聖寺三塔以鎮水患。塔頂設有金鵬鳥裝飾，象徵降伏惡龍，保護蒼洱大地的平安。",
+        "en": "Ancient Dali suffered frequent floods attributed to dragons. The Three Pagodas were erected to pacify the water dragons, crowned with golden eagle finials as guardians."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "麗江古城",
+        "en": "Lijiang Ancient Town"
+      },
+      "area": {
+        "zh": "麗江",
+        "en": "Lijiang"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "麗江納西族的「東巴文」被譽為人類文字的活化石。請問東巴文在現代語言學中擁有哪項極其珍貴的世界紀錄？",
+        "q_en": "The Dongba script of the Naxi people in Lijiang is known as a living fossil. What unique linguistic title does Dongba script hold today?",
+        "options": [
+          {
+            "zh": "世界上唯一仍活著的象形文字",
+            "en": "World's only actively used pictographic script"
+          },
+          {
+            "zh": "亞洲最早出現的字母文字",
+            "en": "Asia's earliest alphabetic script"
+          },
+          {
+            "zh": "古絲路唯一使用的拼音符號",
+            "en": "Sole phonetic script of the Silk Road"
+          },
+          {
+            "zh": "中國歷史上字數最多的文字",
+            "en": "Chinese script with the most characters"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種文字至今仍由納西族祭司東巴使用於祭祀與日常生活中。",
+        "hint_en": "It is still actively written today by Naxi Dongba priests."
+      },
+      "culture_card": {
+        "zh": "東巴文是納西族的古老文字，由1400多個單字組成，圖畫感極強。它是世界上目前唯一還在被人類活態使用的象形文字系統，於2003年列入世界記憶名錄。",
+        "en": "Dongba script consists of over 1,400 pictographic glyphs. It is recognized as the world's only pictographic writing system still actively used today."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西雙版納",
+        "en": "Xishuangbanna"
+      },
+      "area": {
+        "zh": "西雙版納",
+        "en": "Xishuangbanna"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每逢傣曆新年，西雙版納會舉辦隆重的「潑水節」。在傣族傳統文化中，向他人潑灑清水代表著什麼深刻的文化意涵？",
+        "q_en": "During the Dai New Year, Xishuangbanna hosts the Water Splashing Festival. In traditional Dai culture, what does splashing water on others symbolize?",
+        "options": [
+          {
+            "zh": "洗去過去一年的厄運與祝福",
+            "en": "Washing away ill fortune and bestowing blessings"
+          },
+          {
+            "zh": "祈求神明賜予豐沛雨水作物",
+            "en": "Praying for abundant rainfall for crops"
+          },
+          {
+            "zh": "向單身男女表達擇偶愛意",
+            "en": "Expressing romantic interest to suitors"
+          },
+          {
+            "zh": "悼念古老部落英雄的犧牲",
+            "en": "Commemorating ancient tribal heroes"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "水在傣族信仰中象徵純潔與吉祥，潑得越多祝福越深。",
+        "hint_en": "Water symbolizes purity and good luck in Dai culture."
+      },
+      "culture_card": {
+        "zh": "潑水節是傣族最隆重的傳統節日（相當於傣曆新年）。人們以純淨之水相互潑灑，意在洗去舊年的疾病與不順，並為對方祈求新年的好運與健康。",
+        "en": "The Water Splashing Festival marks the Dai New Year. Splashing clean water represents cleansing evil and bringing health and prosperity to friends and travelers."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沙溪古鎮",
+        "en": "Shaxi Ancient Town"
+      },
+      "area": {
+        "zh": "大理",
+        "en": "Dali"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大理劍川的「沙溪古鎮」曾是茶馬古道上的重要樞紐。鎮上的「寺登街」因保存了哪項獨特的歷史設施而列入世界紀念建築遺產？",
+        "q_en": "Shaxi Ancient Town in Dali was a crucial hub on the Ancient Tea Horse Road. Why did its Sideng Market gain World Monuments Watch recognition?",
+        "options": [
+          {
+            "zh": "完整保留古茶馬古道市集與戲台",
+            "en": "Preserving an intact tea-horse market and stage"
+          },
+          {
+            "zh": "擁有全亞洲最古老的木造城牆",
+            "en": "Possessing Asia's oldest wooden city wall"
+          },
+          {
+            "zh": "發現地下龐大的唐代儲茶地窖",
+            "en": "Unearthing vast Tang dynasty tea cellars"
+          },
+          {
+            "zh": "建有連接西藏的鐵索吊橋",
+            "en": "Building an iron chain bridge to Tibet"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這裡是茶馬古道上唯一倖存並完整保留下來的古市集空間。",
+        "hint_en": "It is the only surviving intact market square on the Ancient Tea Horse Road."
+      },
+      "culture_card": {
+        "zh": "沙溪寺登街是茶馬古道上唯一留存至今的古市集。這裡匯聚了古戲台、玉津橋、馬店與古寺，完美呈現了當年馬幫交易與休憩的歷史場景。",
+        "en": "Shaxi's Sideng Market is the last remaining market square on the Ancient Tea Horse Road, featuring ancient stages, bridges, and inns preserved over centuries."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "噶丹·松贊林寺",
+        "en": "Gedan Songzanlin Monastery"
+      },
+      "area": {
+        "zh": "香格里拉",
+        "en": "Shangri-La"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "迪慶香格里拉的「噶丹·松贊林寺」是雲南規模最大的藏傳佛教寺院，其雄偉的依山建築群在民間素有什麼美譽？",
+        "q_en": "Gedan Songzanlin Monastery in Shangri-La is Yunnan's largest Tibetan Buddhist temple. What famous nickname does this hillside architectural complex hold?",
+        "options": [
+          {
+            "zh": "小布達拉宮",
+            "en": "Little Potala Palace"
+          },
+          {
+            "zh": "雲霄第一寺",
+            "en": "First Temple of the Clouds"
+          },
+          {
+            "zh": "雪山金剛座",
+            "en": "Snow Mountain Vajrasana"
+          },
+          {
+            "zh": "高原大雷音寺",
+            "en": "Plateau Leiyin Temple"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "其建築造型依山而建，與拉薩著名的地標宮殿非常相似。",
+        "hint_en": "Its architectural layout strongly resembles Lhasa's landmark palace."
+      },
+      "culture_card": {
+        "zh": "松贊林寺始建於公元1679年，由五世達賴喇嘛親自選址並賜名。寺廟依山而建，氣勢恢宏，鍍金銅瓦在陽光下熠熠生輝，因此被譽為「小布達拉宮」。",
+        "en": "Founded in 1679 with site selection by the 5th Dalai Lama, Songzanlin Monastery's majestic slope-side layout earned it the nickname 'Little Potala Palace'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "瀘沽湖",
+        "en": "Lake Lugu"
+      },
+      "area": {
+        "zh": "麗江",
+        "en": "Lijiang"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "居住在瀘沽湖畔的摩梭人至今仍保留著獨特的母系社會結構。請問他們傳統的婚姻與家庭形式被稱為什麼？",
+        "q_en": "The Mosuo people living around Lake Lugu retain a unique matriarchal society structure. What is their traditional practice of marriage called?",
+        "options": [
+          {
+            "zh": "走婚",
+            "en": "Walking Marriage (Zouhun)"
+          },
+          {
+            "zh": "試婚",
+            "en": "Trial Marriage"
+          },
+          {
+            "zh": "聘婚",
+            "en": "Betrothal Marriage"
+          },
+          {
+            "zh": "招贅婚",
+            "en": "Matrilocal Adoption Marriage"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "男不娶、女不嫁，男子夜訪女子閨房，拂曉前離開。",
+        "hint_en": "Men visit women's rooms at night and return home at dawn."
+      },
+      "culture_card": {
+        "zh": "摩梭人的「走婚」制度下，男女雙方終生留在各自的母系大家庭中，男方夜間到女方家過夜、清晨返回。子女歸母方抚養，家庭財產由女性繼承，被稱為「東方女兒國」。",
+        "en": "The Mosuo practice 'Walking Marriage' (Zouhun), where partners remain in their maternal homes. Children are raised by the mother's family, preserving matriarchal traditions."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國立西南聯合大學舊址",
+        "en": "Site of National Southwest Associated University"
+      },
+      "area": {
+        "zh": "昆明",
+        "en": "Kunming"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "二戰抗戰期間，北京大學、清華大學與南開大學南遷至昆明聯合組建了哪所傳奇高等學府，培養出無數大師級人才？",
+        "q_en": "During WWII, Peking, Tsinghua, and Nankai Universities relocated to Kunming and merged to form which legendary institution of higher learning?",
+        "options": [
+          {
+            "zh": "國立西南聯合大學",
+            "en": "National Southwest Associated University"
+          },
+          {
+            "zh": "國立雲南華僑大學",
+            "en": "National Yunnan Overseas Chinese University"
+          },
+          {
+            "zh": "西南軍政大學",
+            "en": "Southwest Military and Political University"
+          },
+          {
+            "zh": "中華聯合西南學院",
+            "en": "China Joint Southwest College"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "簡稱「西南聯大」，曾培養出楊振寧、李政道等諾貝爾獎得主。",
+        "hint_en": "Abbreviated as Lianda; alumni include Nobel laureates Chen-Ning Yang and Tsung-Dao Lee."
+      },
+      "culture_card": {
+        "zh": "西南聯大（1938-1946）在極度匱乏的戰時條件下運作，僅存在不到9年，卻匯聚了當時中國最頂尖的學者與青年，創造了近代中國教育與學術史上的奇蹟。",
+        "en": "National Southwest Associated University (Lianda) operated during WWII in Kunming for 8 years, producing Nobel laureates and leading modern Chinese scholars despite extreme hardship."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "元陽哈尼梯田",
+        "en": "Yuanyang Hani Rice Terraces"
+      },
+      "area": {
+        "zh": "紅河",
+        "en": "Honghe"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "列入世界文化遺產的紅河哈尼梯田，展現了哈尼族人歷經千年打造的精密生態系統。請問此系統由哪四大要素完美循環構成？",
+        "q_en": "The World Heritage Yuanyang Hani Rice Terraces reflect a 1,300-year-old ecological system. Which four elements form this natural cycle?",
+        "options": [
+          {
+            "zh": "森林、村莊、梯田、水系",
+            "en": "Forest, Village, Terrace, Water System"
+          },
+          {
+            "zh": "雪山、草場、神湖、寺廟",
+            "en": "Snow Mountain, Pasture, Sacred Lake, Temple"
+          },
+          {
+            "zh": "茶園、竹林、鐵路、古鎮",
+            "en": "Tea Garden, Bamboo Forest, Railway, Town"
+          },
+          {
+            "zh": "溶洞、瀑布、石林、峽谷",
+            "en": "Karst Cave, Waterfall, Stone Forest, Canyon"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "山頂蓄水、山腰居住、山麓耕作、河流蒸發。",
+        "hint_en": "Forests at the top store water, villages sit in between, terraces extend below."
+      },
+      "culture_card": {
+        "zh": "哈尼族採取「森林-村莊-梯田-水系」四位一體循環模式：山頂森林涵養水源，山腰建立村落，村下開闢梯田，水流隨山勢灌溉後匯入河谷，蒸發成雲霧再降雨山頂。",
+        "en": "The Hani people built a sustainable four-fold system: hilltop forests collect water, villages reside mid-slope, terraced fields filter down to rivers, whose vapor turns into rain."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "yun_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "茶馬古道普洱茶",
+        "en": "Pu'er Tea & Tea Horse Road"
+      },
+      "area": {
+        "zh": "普洱",
+        "en": "Pu'er"
+      },
+      "scene_img": "assets/yunnan/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雲南普洱茶歷史上常被壓製成「餅茶」或「磚茶」。請問這種特殊包裝形態在古代馬幫運輸中最主要的實用考量是什麼？",
+        "q_en": "Yunnan Pu'er tea has historically been compressed into 'cakes' or 'bricks'. What was the primary practical reason for this shape during horse caravan transport?",
+        "options": [
+          {
+            "zh": "節省體積並防止駝運時破損碎裂",
+            "en": "Saving volume and preventing breakage during transport"
+          },
+          {
+            "zh": "便於向朝廷按塊計算繳納茶稅",
+            "en": "Facilitating block counts for imperial tea taxes"
+          },
+          {
+            "zh": "避免茶葉在潮濕環境中發酵變質",
+            "en": "Preventing tea from fermenting in damp air"
+          },
+          {
+            "zh": "防止敵對馬幫偷竊並標記商號",
+            "en": "Preventing theft and marking merchant logos"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "馬幫馱運物資需經過險峻山路，空間與防震非常重要。",
+        "hint_en": "Caravans navigated rough mountain trails; space efficiency and durability were critical."
+      },
+      "culture_card": {
+        "zh": "將散茶經過蒸壓製成緊壓茶（茶餅或茶磚），能極大縮減體積，便於在滇藏線陡峭狹窄的山路上使用馬匹馱運，同時減少茶葉碎裂散落，並在漫長旅途中產生獨特的後發酵。",
+        "en": "Compressing loose tea into dense bricks or cakes reduced volume and prevented damage on bumpy horse routes to Tibet, while allowing gradual post-fermentation along the journey."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

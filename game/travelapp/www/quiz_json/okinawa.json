@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "oki_hc034",
+    "oki_hc018",
+    "oki_hc002",
+    "oki_hc009",
+    "oki_hc026",
+    "oki_hc004",
+    "oki_hc016",
+    "oki_hc007",
+    "oki_hc030",
+    "oki_hc019",
+    "oki_hc039",
+    "oki_hc027",
+    "oki_hc003",
+    "oki_hc042",
+    "oki_hc029",
     "oki_380",
     "oki_006",
     "oki_115",
@@ -96,22 +111,7 @@
     "oki_270",
     "oki_291",
     "oki_066",
-    "oki_271",
-    "oki_350",
-    "oki_028",
-    "oki_253",
-    "oki_017",
-    "oki_255",
-    "oki_296",
-    "oki_500",
-    "oki_302",
-    "oki_303",
-    "oki_064",
-    "oki_275",
-    "oki_484",
-    "oki_120",
-    "oki_227",
-    "oki_497"
+    "oki_271"
   ],
   "spots": [
     {
@@ -30849,6 +30849,3056 @@
         "tip_zh": "正餐時段好選擇｜可跟周邊順路景點排在同一區動線（可點：豬軟骨麵（Soki …）",
         "tip_en": "Heartier dining option · Pace your ordering so you have room for sides or mains (Focus: noodles & broth)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "oki_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "首里城",
+        "en": "Shuri Castle"
+      },
+      "area": {
+        "zh": "那霸市",
+        "en": "Naha City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "琉球王國的核心政治中心首里城，其主殿建築融合了哪兩個地區的建築特色，形成了獨特的琉球宮殿樣式？",
+        "q_en": "As the political center of the Ryukyu Kingdom, Shuri Castle's main hall unique architectural style blends influences from which two regions?",
+        "options": [
+          {
+            "zh": "中國與日本",
+            "en": "China and Japan"
+          },
+          {
+            "zh": "朝鮮與葡萄牙",
+            "en": "Korea and Portugal"
+          },
+          {
+            "zh": "泰國與印尼",
+            "en": "Thailand and Indonesia"
+          },
+          {
+            "zh": "美國與西班牙",
+            "en": "USA and Spain"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "主殿的雙層屋簷與正面唐破風結合了明清宮殿與日式城郭結構。",
+        "hint_en": "The main hall combines Chinese Ming/Qing dynasty style with Japanese castle structure."
+      },
+      "culture_card": {
+        "zh": "首里城主殿融合了中國的龍柱、唐破風與日本的建築工法，象徵琉球王國在東亞海洋貿易中吸收多元文化的獨特歷史位置。",
+        "en": "Shuri Castle's main hall combines Chinese dragon pillars with Japanese architectural techniques, symbolizing the Ryukyu Kingdom's cultural synthesis through maritime trade."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "今歸仁城跡",
+        "en": "Nakijin Castle Remains"
+      },
+      "area": {
+        "zh": "今歸仁村",
+        "en": "Nakijin Village"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "14世紀琉球進入「三山時代」，島上割據為三個王國。請問最終統一琉球並建立尚氏王朝的是哪一個政權？",
+        "q_en": "During the 14th-century Sanzan period, Okinawa was split into three kingdoms. Which kingdom eventually unified the island under the Sho Dynasty?",
+        "options": [
+          {
+            "zh": "中山王國",
+            "en": "Chuzan Kingdom"
+          },
+          {
+            "zh": "北山王國",
+            "en": "Hokuzan Kingdom"
+          },
+          {
+            "zh": "南山王國",
+            "en": "Nanzan Kingdom"
+          },
+          {
+            "zh": "西山王國",
+            "en": "Seizan Kingdom"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "巴志（尚巴志）原為該國君主，先攻滅北山再滅南山完成統一。",
+        "hint_en": "Sho Hashi was ruler of this central realm before defeating the North and South."
+      },
+      "culture_card": {
+        "zh": "三山時代（北山、中山、南山）持續數百年，直到1429年中山國王尚巴志統一三山，建立琉球王國，開啟第一尚氏王朝的黃金貿易時代。",
+        "en": "The Sanzan period ended in 1429 when Sho Hashi of Chuzan unified the three realms, establishing the consolidated Ryukyu Kingdom."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國際通",
+        "en": "Kokusai Dori"
+      },
+      "area": {
+        "zh": "那霸市",
+        "en": "Naha City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩房頂與門口常擺設辟邪的「風獅爺」（Shisa）。在傳統成對擺設中，張嘴與閉嘴的風獅爺分別代表什麼涵義？",
+        "q_en": "Okinawan house roofs and gates often feature paired Shisa statues. What do the open-mouthed and closed-mouthed Shisa traditionally symbolize?",
+        "options": [
+          {
+            "zh": "張口招福招財、閉口咬住福氣",
+            "en": "Open invites good fortune; closed retains it"
+          },
+          {
+            "zh": "張口代表母獅、閉口代表公獅",
+            "en": "Open represents female; closed represents male"
+          },
+          {
+            "zh": "張口用於祈雨、閉口用於避風",
+            "en": "Open prays for rain; closed shields wind"
+          },
+          {
+            "zh": "張口迎接賓客、閉口警示外敵",
+            "en": "Open welcomes guests; closed warns enemies"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "張嘴的普遍被視為公獅（招福吐災），閉嘴的為母獅（守財納福）。",
+        "hint_en": "The open-mouthed one is typically male (welcoming good), closed-mouthed is female (keeping good inside)."
+      },
+      "culture_card": {
+        "zh": "沖繩風獅爺（Shisa）源自中國獅子文化，經琉球本土化後成為鎮宅避邪神獸。張口公獅吐出災厄、招攬福氣，閉口母獅保留家財與祥瑞。",
+        "en": "Derived from Chinese guardian lions, Okinawan Shisa evolved locally: the open-mouthed male banishes evil, while the closed-mouthed female protects family wealth."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金武町",
+        "en": "Kin Town"
+      },
+      "area": {
+        "zh": "國頭郡",
+        "en": "Kunigami District"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩知名平民美食「塔可飯」（Taco Rice）結合了墨西哥風味與米飯，這道料理當初發明的背景是什麼？",
+        "q_en": "The famous local dish Taco Rice combines Mexican flavors with rice. What historical background led to its creation?",
+        "options": [
+          {
+            "zh": "為滿足美軍士兵胃口並提供便宜飽足的餐點",
+            "en": "To satisfy US soldiers with affordable, filling meals"
+          },
+          {
+            "zh": "琉球王朝時期朝貢貿易從中南美洲傳入",
+            "en": "Introduced from South America via Ryukyu trade"
+          },
+          {
+            "zh": "二戰前日本移民從墨西哥帶回的傳統料理",
+            "en": "A traditional dish brought back by pre-WWII emigrants"
+          },
+          {
+            "zh": "1970年代沖繩海洋博覽會研發的觀光料理",
+            "en": "Created as a tourism dish for the 1970s Ocean Expo"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "發源地位於美軍基地漢森營附近的金武町餐館。",
+        "hint_en": "It was invented near Camp Hansen in Kin Town."
+      },
+      "culture_card": {
+        "zh": "1984年金武町的餐館老闆為了讓消費能力有限的駐日美軍吃得飽，將美軍喜愛的塔可肉醬與起司鋪在白飯上，形成了這道美日融合的代表性美食。",
+        "en": "In 1984, a Kin Town restaurant owner created Taco Rice to provide US servicemen near Camp Hansen with a cheap, hearty meal combining American tacos with local rice."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "齋場御嶽",
+        "en": "Sefa Utaki"
+      },
+      "area": {
+        "zh": "南城市",
+        "en": "Nanjo City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "琉球神道聖地「齋場御嶽」是昔日國家級祭祀場所。在琉球王國時期，這個地方曾實施何種嚴格的宗教禁忌？",
+        "q_en": "Sefa Utaki was the most sacred site in the Ryukyu Kingdom. During kingdom times, what strict religious taboo applied here?",
+        "options": [
+          {
+            "zh": "男性嚴禁進入（連國王都需女裝象徵性進入）",
+            "en": "Men were strictly forbidden (kings wore female attire to enter)"
+          },
+          {
+            "zh": "禁止任何祝女（Noro）神職人員祈禱",
+            "en": "Noro priestesses were forbidden from praying"
+          },
+          {
+            "zh": "僅限日落後的深夜才能進入參拜",
+            "en": "Entry was permitted only late at night"
+          },
+          {
+            "zh": "禁止使用自然巨石作為拜所",
+            "en": "Using natural rock formations was prohibited"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "琉球傳統信仰以女性為最高神職人員（聞得大君）。",
+        "hint_en": "Traditional Ryukyuan religion placed women in supreme spiritual authority."
+      },
+      "culture_card": {
+        "zh": "琉球傳統信仰為母系神權系統，最高神官「聞得大君」皆由女性擔任。齋場御嶽曾是男子禁地，國王參拜時甚至需要換上女性服飾以示敬意。",
+        "en": "Ryukyuan religion was female-dominated. Sefa Utaki was strictly off-limits to men; even the King had to symbolically wear women's clothing during royal rituals."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "首里酒造聚落",
+        "en": "Shuri Distillery District"
+      },
+      "area": {
+        "zh": "那霸市",
+        "en": "Naha City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩獨特蒸餾酒「泡盛」（Awamori）歷史悠久，至今釀造該酒仍堅持採用哪一種特定原料米與麴菌？",
+        "q_en": "Awamori is Okinawa's traditional distilled spirit. Which raw rice and mold are strictly used to produce it today?",
+        "options": [
+          {
+            "zh": "泰國籼米與黑麴菌",
+            "en": "Thai Indica rice and black koji mold"
+          },
+          {
+            "zh": "日本越光米與白麴菌",
+            "en": "Japanese Koshihikari rice and white koji"
+          },
+          {
+            "zh": "北海道糯米與黃麴菌",
+            "en": "Hokkaido glutinous rice and yellow koji"
+          },
+          {
+            "zh": "台灣蓬萊米與紅麴菌",
+            "en": "Taiwanese Ponlai rice and red koji"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "反映了琉球與東南亞暹羅王國貿易的歷史淵源。",
+        "hint_en": "It reflects Ryukyu's historical trade with Siam (Thailand)."
+      },
+      "culture_card": {
+        "zh": "泡盛已有600年歷史，技術源自東南亞。使用泰國長粒籼米與適合亞熱帶高溫的黑麴菌釀造，蒸餾後酒香濃郁，越陳越香（稱為古酒）。",
+        "en": "Awamori relies on Thai Indica rice and black koji mold suitable for tropical climates—a legacy of 15th-century maritime trade between Ryukyu and Siam."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "識名園",
+        "en": "Shikinaen"
+      },
+      "area": {
+        "zh": "那霸市",
+        "en": "Naha City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩山坡常見外形如龜甲的大型家族墓葬「龜甲墓」（Kamekō-baka），其獨特形狀象徵著哪一種生死哲學？",
+        "q_en": "Large 'turtle-back tombs' are common on Okinawan hillsides. What unique philosophy of life and death does their shape represent?",
+        "options": [
+          {
+            "zh": "象徵母體子宮，代表死後歸還母親懷抱",
+            "en": "Symbolizing a womb, returning to the mother's embrace upon death"
+          },
+          {
+            "zh": "象徵神龜壽命，祈求後代航海萬歲",
+            "en": "Symbolizing turtles to pray for long seafaring lives"
+          },
+          {
+            "zh": "象徵防禦盾牌，抵抗戰亂邪靈侵入",
+            "en": "Symbolizing a shield to ward off dark spirits"
+          },
+          {
+            "zh": "象徵城堡結構，顯赫逝者貴族身分",
+            "en": "Symbolizing a castle representing aristocratic rank"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "反映了「從何處來，便回到何處去」的母體回歸思想。",
+        "hint_en": "Reflects the belief of returning to where life originally came from."
+      },
+      "culture_card": {
+        "zh": "龜甲墓引進自中國華南地區，墓室頂部模仿女性子宮造型，隱喻人在去世後重新回歸母體懷抱（胎內回歸），是沖繩祖先崇拜的重要象徵。",
+        "en": "Introduced from Southern China, turtle-back tombs resemble a mother's womb, symbolizing the deceased returning to their maternal origin after death."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩市",
+        "en": "Okinawa City"
+      },
+      "area": {
+        "zh": "沖繩市",
+        "en": "Okinawa City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩夏季代表性的傳統民俗舞蹈「エイサー」（Eisa），起源於舊盆節期間，其最初的主要功能與目的為何？",
+        "q_en": "Eisa is Okinawa's iconic summer folk dance performed during the Bon Festival. What was its original purpose?",
+        "options": [
+          {
+            "zh": "迎送祖先靈魂並祈求家宅平安",
+            "en": "Welcoming and sending off ancestral spirits while praying for safety"
+          },
+          {
+            "zh": "慶祝稻米豐收與遠航平安歸來",
+            "en": "Celebrating rice harvests and safe voyages"
+          },
+          {
+            "zh": "模仿琉球武士戰場廝殺的舞姿",
+            "en": "Reenacting Ryukyu samurai battle moves"
+          },
+          {
+            "zh": "為國王登基大典進行宮廷表演",
+            "en": "Performing court rituals for the King's coronation"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "相當於日本本島的「盂蘭盆舞」（Bon Odori），與念佛祭祀相關。",
+        "hint_en": "Equivalent to mainland Japan's Bon dance for honoring ancestors."
+      },
+      "culture_card": {
+        "zh": "Eisa舞蹈最早是舊盆節（農曆七月十五）最後一天青年團敲鼓踩街的儀式，用以唱頌念佛歌曲，將返世探親的祖先靈魂平安送回彼岸。",
+        "en": "Eisa originated as a Bon Festival ritual where local youth danced and beat drums through streets to honor and safely send off ancestral spirits."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "嘉手納町",
+        "en": "Kadena Town"
+      },
+      "area": {
+        "zh": "中頭郡",
+        "en": "Nakagami District"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1605年野國總管將蕃薯（紅芋）從中國福建引進沖繩，救活無數饑荒民眾。這項重要作物在當時被稱作什麼？",
+        "q_en": "In 1605, Noguni Sōkan introduced sweet potatoes from Fujian to Okinawa, saving countless lives. What was this crop called back then?",
+        "options": [
+          {
+            "zh": "唐芋（Kara-imo）",
+            "en": "Kara-imo (Chinese Potato)"
+          },
+          {
+            "zh": "薩摩芋（Satsuma-imo）",
+            "en": "Satsuma-imo"
+          },
+          {
+            "zh": "琉球芋（Ryukyu-imo）",
+            "en": "Ryukyu-imo"
+          },
+          {
+            "zh": "西洋芋（Seiyo-imo）",
+            "en": "Seiyo-imo"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「唐」代表中國，後來傳入日本薩摩藩才改稱薩摩芋。",
+        "hint_en": "'Kara' refers to China; it was named Satsuma-imo only after reaching mainland Japan."
+      },
+      "culture_card": {
+        "zh": "野國總管從明朝福建帶回「唐芋」藤苗，耐風抗颱且適合貧瘠土壤，成為沖繩重要主食。隨後由儀間真常擴大種植並傳入鹿兒島，演變為日後的「薩摩芋」。",
+        "en": "Noguni Sōkan brought 'Kara-imo' (China potato) from Fujian in 1605. Resistant to typhoons, it became a staple and later spread to mainland Japan as 'Satsuma-imo'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "糸滿漁港",
+        "en": "Itoman Fishing Port"
+      },
+      "area": {
+        "zh": "糸滿市",
+        "en": "Itoman City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年端午節前後，沖繩海邊漁港會舉辦傳統龍舟競渡「爬龍舟」（Hārī）。這項祭典主要祈求何種願望？",
+        "q_en": "Around the Dragon Boat Festival, Okinawan ports hold traditional 'Hārī' races. What is the primary spiritual purpose of this event?",
+        "options": [
+          {
+            "zh": "祈求航海安全與漁獲豐收",
+            "en": "Praying for maritime safety and abundant fish catches"
+          },
+          {
+            "zh": "祈求雨水豐沛與消除火災",
+            "en": "Praying for heavy rain and fire prevention"
+          },
+          {
+            "zh": "祈求武藝高強與國家統一",
+            "en": "Praying for martial arts skill and national unity"
+          },
+          {
+            "zh": "祈求驅趕流行病與招財進寶",
+            "en": "Praying to banish epidemics and bring wealth"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "糸滿等地為傳統海人（漁民）聚落，生活與海洋息息相關。",
+        "hint_en": "Itoman is a traditional seafaring community heavily reliant on the ocean."
+      },
+      "culture_card": {
+        "zh": "沖繩爬龍舟（Hārī）源自600年前中國傳入的龍舟文化，但在沖繩演變成海神祭（Unai）。漁民向海神（Nirai Kanai）祈求海上作業安全與滿載而歸。",
+        "en": "Okinawan Hārī races derived from Chinese dragon boat traditions 600 years ago, serving as a sea deity ritual to pray for safe seafaring and fruitful catches."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "首里城",
+        "en": "Shuri Castle"
+      },
+      "area": {
+        "zh": "那霸市",
+        "en": "Naha City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "首里城正殿前有一對歷史悠久的大龍柱。與中國傳統宮殿建築中對望的龍柱不同，首里城的雙龍柱面朝方向有何獨特之處？",
+        "q_en": "Shuri Castle features a pair of historic dragon pillars in front of the main hall. Unlike traditional Chinese palaces where dragons face each other, which direction do the dragon pillars at Shuri Castle face?",
+        "options": [
+          {
+            "zh": "正面朝外面向廣場",
+            "en": "Facing forward toward the courtyard"
+          },
+          {
+            "zh": "互相背對朝向兩側",
+            "en": "Back-to-back facing sideways"
+          },
+          {
+            "zh": "朝向天空仰望",
+            "en": "Facing upward toward the sky"
+          },
+          {
+            "zh": "朝向正殿內部",
+            "en": "Facing inward toward the main hall"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "龍頭朝向正前方，象徵迎接入城者與國王的威嚴。",
+        "hint_en": "The dragon heads face straight forward, symbolizing welcoming visitors and royal authority."
+      },
+      "culture_card": {
+        "zh": "首里城大龍柱於1546年建立，面朝正面廣場，反映琉球王國結合中日特色的獨特石雕藝術文化。",
+        "en": "Built in 1546, Shuri Castle's dragon pillars face forward toward the main courtyard, blending Chinese and Japanese architectural styles into Ryukyuan art."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "壺屋陶藝街",
+        "en": "Tsuboya Yachimun Street"
+      },
+      "area": {
+        "zh": "那霸市",
+        "en": "Naha City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在沖繩建築屋頂或門口常可看見成對的風獅爺（Shisa）。關於這對風獅爺的分工與張嘴閉嘴之傳統意涵，下列何者正確？",
+        "q_en": "Paired Shisa statues are commonly seen on Okinawan rooftops and gates. What is the traditional meaning behind their open and closed mouths?",
+        "options": [
+          {
+            "zh": "張嘴招福、閉嘴守財",
+            "en": "Open mouth invites good fortune; closed mouth keeps good fortune in"
+          },
+          {
+            "zh": "張嘴咬錢、閉嘴吐氣",
+            "en": "Open mouth bites money; closed mouth breathes out"
+          },
+          {
+            "zh": "張嘴代表雌性、閉嘴代表雄性",
+            "en": "Open mouth represents female; closed mouth represents male"
+          },
+          {
+            "zh": "張嘴驅逐疾病、閉嘴祈求降雨",
+            "en": "Open mouth expels disease; closed mouth prays for rain"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "一般認為張嘴（雄性）用來嚇跑惡靈與招福，閉嘴（雌性）用來守住福氣。",
+        "hint_en": "Generally, the open-mouthed Shisa scares off evil spirits and invites good fortune, while the closed-mouthed one retains good fortune."
+      },
+      "culture_card": {
+        "zh": "沖繩風獅爺源自中國石獅子文化，經琉球時代演變為在地守護神，通常張嘴者為雄性象徵招福驅邪，閉嘴者為雌性守住財福。",
+        "en": "Originating from Chinese stone lions, Okinawan Shisa evolved into local guardians; open-mouthed male Shisa ward off evil and invite fortune, while closed-mouthed female Shisa retain good luck."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "泡盛酒造",
+        "en": "Awamori Distilleries"
+      },
+      "area": {
+        "zh": "沖繩全域",
+        "en": "Okinawa Region"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩在地名酒「泡盛」具有數百年歷史。釀造傳統泡盛時，歷史上習慣採用哪一種主要原料米與特定的麴菌進行發酵？",
+        "q_en": "Awamori is a traditional Okinawan distilled spirit with centuries of history. Which specific type of rice and mold is traditionally used in its brewing process?",
+        "options": [
+          {
+            "zh": "泰國長粒米與黑麴菌",
+            "en": "Thai Indica rice and black koji mold"
+          },
+          {
+            "zh": "日本越光米與白麴菌",
+            "en": "Japanese Koshihikari rice and white koji mold"
+          },
+          {
+            "zh": "臺灣蓬萊米與黃麴菌",
+            "en": "Taiwanese Horai rice and yellow koji mold"
+          },
+          {
+            "zh": "北海道糯米與紅麴菌",
+            "en": "Hokkaido glutinous rice and red koji mold"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "琉球王國透過與東南亞的貿易引進長粒米，並利用耐高溫的黑麴菌釀酒。",
+        "hint_en": "The Ryukyu Kingdom imported Indica rice via Southeast Asian trade and used heat-resistant black koji mold."
+      },
+      "culture_card": {
+        "zh": "泡盛是日本最古老的蒸餾酒，因大航海時代琉球與暹羅（泰國）貿易，自15世紀起便使用泰國Indica米與黑麴釀造。",
+        "en": "Awamori is Japan's oldest distilled spirit, traditionally crafted since the 15th century using Thai Indica rice and black koji due to Ryukyu's maritime trade with Siam."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "齋場御嶽",
+        "en": "Sefa Utaki"
+      },
+      "area": {
+        "zh": "南城市",
+        "en": "Nanjo City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "琉球神道信仰中的聖地被稱為「御嶽」（Utaki）。在琉球王國時期，最高聖地「齋場御嶽」傳統上有何嚴格的禁忌規範？",
+        "q_en": "Sacred spaces in Ryukyuan religion are known as Utaki. During the Ryukyu Kingdom era, what strict traditional taboo was enforced at Sefa Utaki?",
+        "options": [
+          {
+            "zh": "男子全面禁止進入",
+            "en": "Men were strictly forbidden from entering"
+          },
+          {
+            "zh": "禁止攜帶金屬器具",
+            "en": "Metal utensils were completely prohibited"
+          },
+          {
+            "zh": "夜間必須保持火燭通明",
+            "en": "Torches had to remain lit all night"
+          },
+          {
+            "zh": "平民每個月必須朝聖一次",
+            "en": "Commoners were required to visit monthly"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "琉球民間信仰由女性神職人員（祝女 Noro）主導，最高聖地曾嚴禁男子進入，連國王也需換女裝才能進入。",
+        "hint_en": "Ryukyuan indigenous religion was led by female priestesses (Noro); men were strictly banned, and even the king had to dress as a woman to enter."
+      },
+      "culture_card": {
+        "zh": "齋場御嶽是琉球第一聖地，由最高神女「聞得大君」掌管，展現琉球王國以女性神職人員為核心的母權信仰文化。",
+        "en": "Sefa Utaki is the most sacred Ryukyuan site, managed historically by the chief priestess (Kikoe-o-gimi), reflecting a unique female-led spiritual culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "久茂地交差點",
+        "en": "Kumoji Intersection"
+      },
+      "area": {
+        "zh": "那霸市",
+        "en": "Naha City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年十月舉辦的「那霸大綱挽」是沖繩代表性祭典。活動結束後，現場參與民眾通常會爭相做什麼事情來祈求平安？",
+        "q_en": "Held every October, the Naha Giant Tug-of-War is an iconic Okinawan festival. What do participants traditionally do right after the contest ends?",
+        "options": [
+          {
+            "zh": "剪下一段大繩帶回家當護身符",
+            "en": "Cut off a piece of the rope as a good luck charm"
+          },
+          {
+            "zh": "將大繩拋入海中獻給海神",
+            "en": "Throw the giant rope into the sea for the sea god"
+          },
+          {
+            "zh": "繞著大繩跳三線琴舞蹈",
+            "en": "Dance around the rope playing Sanshin"
+          },
+          {
+            "zh": "把大繩燒毀以驅除穢氣",
+            "en": "Burn the rope to purify evil spirits"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "大會允許民眾砍下小段草繩帶回家，據說能帶來一整年健康與好運。",
+        "hint_en": "Participants are allowed to cut off pieces of the rope to bring home for good fortune and health throughout the year."
+      },
+      "culture_card": {
+        "zh": "那霸大綱挽曾列入金氏世界紀錄，象徵東（勝）西（勝）兩隊祈求豐收和平安，活動後民眾分剪繩子作為護身符已成獨特習俗。",
+        "en": "Once holding a Guinness World Record, the Naha Tug-of-War represents prayers for good harvest; taking home a piece of the rope is a cherished tradition."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩在地食堂",
+        "en": "Okinawan Local Shokudo"
+      },
+      "area": {
+        "zh": "沖繩全域",
+        "en": "Okinawa Region"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩名菜「苦瓜炒豆腐」（Goya Champuru）常加入罐裝午餐肉（Spam）。這種飲食組合的形成與下列哪一段歷史背景息息相關？",
+        "q_en": "The popular dish Goya Champuru often includes canned Spam. Which historical event led to the integration of Spam into Okinawan cuisine?",
+        "options": [
+          {
+            "zh": "二戰後美軍託管期間物資傳入",
+            "en": "Post-WWII U.S. military administration period"
+          },
+          {
+            "zh": "琉球王國向明治政府進貢飲食",
+            "en": "Tribute gifts to the Meiji government during Ryukyu Kingdom"
+          },
+          {
+            "zh": "大航海時代西班牙商人傳入",
+            "en": "Introduction by Spanish traders during the Age of Discovery"
+          },
+          {
+            "zh": "1970年代日本世博會推廣飲食",
+            "en": "Culinary promotion during the 1970s Japan World Expo"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "美軍進駐後，軍糧罐頭午餐肉（Pork）大量流入民間，融入當地炒菜文化。",
+        "hint_en": "Following U.S. military presence, canned pork luncheon meat entered local kitchens and merged with traditional stir-fries."
+      },
+      "culture_card": {
+        "zh": "沖繩料理結合傳統琉球風味與美軍駐紮帶來的西洋美式食材（如罐頭午餐肉、起司），形成獨特的「美琉融合」飲食文化。",
+        "en": "Okinawan cuisine uniquely blends traditional Ryukyuan ingredients with American post-war food culture, such as canned Spam and cheese."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩住宅街區",
+        "en": "Okinawan Residential Streets"
+      },
+      "area": {
+        "zh": "沖繩全域",
+        "en": "Okinawa Region"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩住宅區的丁字路口或巷弄牆角常嵌有「石敢當」石碑。根據沖繩民間傳說，魔物（Majimun）具有何種特性，因此需要設立石敢當？",
+        "q_en": "Stone tablets engraved with 'Ishigantou' are often placed at T-junctions in Okinawa. According to local folklore, what characteristic of evil spirits (Majimun) makes these tablets necessary?",
+        "options": [
+          {
+            "zh": "魔物只能沿著直線前行",
+            "en": "Spirits can only travel in a straight line"
+          },
+          {
+            "zh": "魔物極度害怕石材顏色",
+            "en": "Spirits are extremely terrified of stone color"
+          },
+          {
+            "zh": "魔物無法在白天發揮力量",
+            "en": "Spirits lose their power during daylight"
+          },
+          {
+            "zh": "魔物只會在水邊聚集",
+            "en": "Spirits only gather near water sources"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "民間傳說魔物（Majimun）只會走直路，撞到石敢當就會碎裂消散。",
+        "hint_en": "Folklore says evil spirits can only walk in straight lines and shatter upon hitting an Ishigantou tablet."
+      },
+      "culture_card": {
+        "zh": "「石敢當」源自中國福建，在沖繩發揚光大。在地傳說魔物 Majimun 只能直線行走，故在路口設置石塊用以辟邪鎮宅。",
+        "en": "Originating from Fujian and widely adopted in Okinawa, Ishigantou tablets guard street corners based on the belief that evil spirits (Majimun) travel only straight."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "民謠酒場",
+        "en": "Okinawan Minyo Pubs"
+      },
+      "area": {
+        "zh": "那霸市",
+        "en": "Naha City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩傳統樂器「三線」（Sanshin）是沖繩民謠的心臟。這款樂器最早自中國傳入琉球時，其琴身琴頭包覆的獨特皮革原料為何？",
+        "q_en": "The traditional Okinawan instrument 'Sanshin' is the heart of local folk music. When introduced from China to Ryukyu, what material was traditionally used to cover its soundbox?",
+        "options": [
+          {
+            "zh": "緬甸蟒蛇皮",
+            "en": "Python skin"
+          },
+          {
+            "zh": "鯊魚皮",
+            "en": "Shark skin"
+          },
+          {
+            "zh": "牛皮",
+            "en": "Cowhide"
+          },
+          {
+            "zh": "山羊皮",
+            "en": "Goatskin"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "三線的前身是三弦，音箱雙面張貼蛇皮（蛇皮線），造就其獨特的音色。",
+        "hint_en": "Derived from the Chinese sanxian, the Sanshin's soundbox is covered with python skin, producing its distinct twang."
+      },
+      "culture_card": {
+        "zh": "14世紀由福州傳入琉球的三弦演變為「三線」，琴身蒙上蛇皮，後傳至日本本島發展為三味線（Shamisen），是琉球音樂的重要靈魂。",
+        "en": "Imported from China in the 14th century, the python-skin Sanshin evolved into Okinawa's signature instrument and later inspired the mainland Japanese Shamisen."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩市青年會祭典場",
+        "en": "Okinawa City Youth Association Grounds"
+      },
+      "area": {
+        "zh": "沖繩市",
+        "en": "Okinawa City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩傳統太鼓舞「Eisa」（エイサー）通常在農曆七月「舊盆」期間舉行。這項傳統舞蹈活動最初的主要宗教與文化宗旨為何？",
+        "q_en": "The traditional Okinawan drum dance 'Eisa' is typically performed during the Lunar Bon Festival (Kyobon). What was the original religious and cultural purpose of this dance?",
+        "options": [
+          {
+            "zh": "迎送祖靈並祈求家內安全",
+            "en": "Welcoming and sending off ancestral spirits while praying for safety"
+          },
+          {
+            "zh": "慶祝海神誕生與出航平安",
+            "en": "Celebrating the birth of the sea god and safe voyages"
+          },
+          {
+            "zh": "祈求稻米降雨豐收",
+            "en": "Praying for rainfall and rice harvests"
+          },
+          {
+            "zh": "驅趕夏季猖獗的毒蛇",
+            "en": "Driving away venomous snakes during summer"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "青年會於舊盆最後一天（Ukui）穿梭巷弄擊鼓跳舞，撫慰並送別祖先靈魂。",
+        "hint_en": "Youth groups dance through streets on the final day of Bon (Ukui) to honor and send off ancestral spirits."
+      },
+      "culture_card": {
+        "zh": "Eisa 是沖繩舊盆（農曆七月十五前後）的念佛踊演變而來的傳統舞蹈，青年們擊鼓跳舞巡迴各家，為祖靈送行並祝福社區健康。",
+        "en": "Eisa originated from Buddhist chants during the Obon period; youth groups perform dynamic drum dances to entertain and send off ancestral spirits."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "久高島與沖繩聚落",
+        "en": "Kudaka Island & Okinawan Villages"
+      },
+      "area": {
+        "zh": "沖繩全域",
+        "en": "Okinawa Region"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩民間傳統文化中，除了官方掌管祭祀的「祝女」（Noro）外，深植於平民日常生活、負責占卜與靈媒諮詢的民間女性靈媒被稱作什麼？",
+        "q_en": "In Okinawan folk culture, besides the official priestesses (Noro), what are the private female shamans who provide divination and spiritual advice to common folk called?",
+        "options": [
+          {
+            "zh": "Yuta (靈媒)",
+            "en": "Yuta"
+          },
+          {
+            "zh": "Itako (潮來)",
+            "en": "Itako"
+          },
+          {
+            "zh": "Miko (巫女)",
+            "en": "Miko"
+          },
+          {
+            "zh": "Kannushi (神主)",
+            "en": "Kannushi"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "沖繩有句俗諺「醫術找醫生，靈異找Yuta」，指的就是這些民間民間巫女/靈媒。",
+        "hint_en": "A local proverb says 'Consult a doctor for illness, consult Yuta for spiritual matters.'"
+      },
+      "culture_card": {
+        "zh": "Yuta 是沖繩民間的民間靈媒，多為女性，在經歷「Kamidaari」（神憑依/靈病）後通靈，為民眾處理家事、除煞與占卜，至今仍影響當地生活。",
+        "en": "Yuta are traditional Okinawan female shamans who undergo spiritual awakening (Kamidaari) to act as spiritual advisors, diviners, and healers in community life."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "首里城",
+        "en": "Shuri Castle"
+      },
+      "area": {
+        "zh": "那霸市",
+        "en": "Naha City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "首里城正殿融合了中國與日本的建築風格。請問正殿前兩根巨大的石雕龍柱，其頭部朝向與中國明清皇宮龍柱有何不同？",
+        "q_en": "Shuri Castle combines Chinese and Japanese architectural styles. How do the heads of the giant stone dragon pillars in front of the Main Hall differ from those in Chinese imperial palaces?",
+        "options": [
+          {
+            "zh": "兩龍對視相望",
+            "en": "Facing each other"
+          },
+          {
+            "zh": "兩龍面向正面",
+            "en": "Facing forward"
+          },
+          {
+            "zh": "頭部朝向天空",
+            "en": "Facing the sky"
+          },
+          {
+            "zh": "頭部朝向地面",
+            "en": "Facing the ground"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "中國皇宮的龍柱多為相對而視，首里城正殿的龍柱則是面向前方迎賓。",
+        "hint_en": "Chinese palace dragon pillars usually face each other, whereas Shuri Castle's face forward to welcome guests."
+      },
+      "culture_card": {
+        "zh": "首里城正殿的正面雙龍柱面向前方，象徵國王至高無上的權威與迎賓之意，是琉球獨特的石雕工藝特色。",
+        "en": "The dragon pillars at Shuri Castle face forward to symbolize royal authority and hospitality, reflecting a unique Ryukyuan stone carving style."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩風獅爺",
+        "en": "Okinawan Shisa"
+      },
+      "area": {
+        "zh": "全沖繩",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在沖繩到處可見成雙成對的風獅爺（Shisa）。根據在地傳統習俗，張開嘴巴與閉著嘴巴的風獅爺各自代表什麼涵義？",
+        "q_en": "Paired Shisa statues are seen everywhere in Okinawa. According to local tradition, what do the open-mouthed and closed-mouthed Shisa represent?",
+        "options": [
+          {
+            "zh": "張口驅邪納福，閉口留住財氣",
+            "en": "Open wards off evil/attracts fortune; closed keeps good fortune in"
+          },
+          {
+            "zh": "張口吸收陽氣，閉口吐出陰氣",
+            "en": "Open absorbs Yang energy; closed emits Yin energy"
+          },
+          {
+            "zh": "張口招引雨水，閉口抵禦颱風",
+            "en": "Open invites rain; closed defends against typhoons"
+          },
+          {
+            "zh": "張口祈求豐收，閉口慶祝和平",
+            "en": "Open prays for good harvest; closed celebrates peace"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "張嘴的風獅爺一般為雄性，負責招福驅邪；閉嘴的為雌性，負責守住家中的福氣與財運。",
+        "hint_en": "The open-mouthed Shisa is usually male to ward off evil, while the closed-mouthed is female to keep good fortune inside."
+      },
+      "culture_card": {
+        "zh": "沖繩風獅爺源自中國獅子文化，發展為在地屋頂與家門口的守護神。雄獅張口代表把災禍嚇跑並迎來好運，雌獅閉口則能守住家中的財富與幸福。",
+        "en": "Derived from Chinese stone lions, Shisa became Okinawan household guardians. The open-mouthed male scares off evil and invites fortune, while the closed-mouthed female holds wealth inside."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "齋場御嶽",
+        "en": "Sefa-Utaki"
+      },
+      "area": {
+        "zh": "南城市",
+        "en": "Nanjo City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "齋場御嶽是琉球王國最高級別的聖地。在琉球王國時期，這裡嚴格實行男子禁入制度，連國王進去前都必須做什麼事？",
+        "q_en": "Sefa-Utaki is the most sacred site of the Ryukyu Kingdom. Historically off-limits to men, what did even the King have to do before entering?",
+        "options": [
+          {
+            "zh": "易服偽裝成女性",
+            "en": "Disguise himself in women's attire"
+          },
+          {
+            "zh": "赤腳步行三天三夜",
+            "en": "Walk barefoot for three days"
+          },
+          {
+            "zh": "割髮剃鬚以示虔誠",
+            "en": "Shave his head and beard"
+          },
+          {
+            "zh": "蒙上雙眼由女官牽引",
+            "en": "Be blindfolded and led by female officials"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "琉球信仰以女性神職人員（祝女）為主，聖地位格極高，連國王都需換上女裝才能進入。",
+        "hint_en": "Ryukyuan religion centered on female priestesses (Noro). Even the King had to dress as a woman to enter the sacred space."
+      },
+      "culture_card": {
+        "zh": "琉球傳統信仰「神女（祝女）」制度中女性擁有最高神權。齋場御嶽曾嚴禁男性進入，連國王欲入內參拜都需換穿女性服飾以示敬畏。",
+        "en": "In Ryukyuan animist religion, female priestesses held supreme spiritual authority. Sefa-Utaki was strictly forbidden to men; even kings wore women's clothing to enter."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "塔可飯發源地",
+        "en": "Birthplace of Taco Rice"
+      },
+      "area": {
+        "zh": "金武町",
+        "en": "Kin Town"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩著名的美日融合美食「塔可飯（Taco Rice）」於1984年誕生於金武町。當初餐廳老闆發明這道菜的主要目的是什麼？",
+        "q_en": "Okinawa's famous fusion dish 'Taco Rice' was created in Kin Town in 1984. What was the main reason the restaurant owner invented this dish?",
+        "options": [
+          {
+            "zh": "為美軍提供飽足且平價的餐點",
+            "en": "To offer US soldiers affordable and filling meals"
+          },
+          {
+            "zh": "推廣沖繩在地生產的白米",
+            "en": "To promote locally produced Okinawan rice"
+          },
+          {
+            "zh": "響應日本政府的米食復興運動",
+            "en": "To support a national rice campaign in Japan"
+          },
+          {
+            "zh": "取代成本過高的傳統沖繩麵",
+            "en": "To replace expensive traditional Okinawa Soba"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "金武町緊鄰美軍基地，老闆為了讓美軍士兵用便宜價格吃飽，將墨西哥塔可餅餡料鋪在米飯上。",
+        "hint_en": "Located near a US base, the creator wanted to serve young GIs generous portions at low prices using rice as a base."
+      },
+      "culture_card": {
+        "zh": "塔可飯由金武町「Parlor Senri」創辦人儀保松三發明，將墨西哥捲餅餡料結合米飯，成為戰後沖繩美軍文化與日本主食融合的代表性美食。",
+        "en": "Invented by Matsuzo Gibo in Kin Town, Taco Rice combines Mexican taco fillings with rice, representing post-WWII Okinawan-American culinary fusion."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩龜甲墓",
+        "en": "Okinawan Turtle-back Tombs"
+      },
+      "area": {
+        "zh": "全沖繩",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩街頭常能看到規模龐大的「龜甲墓」。這種墓葬建築的外型除了象徵烏龜長壽之外，在傳統民俗中還有何深層象徵意義？",
+        "q_en": "Large 'Turtle-back Tombs' (Kameko-bama) are a common sight in Okinawa. Beyond symbolizing longevity, what is their deep symbolic meaning in local tradition?",
+        "options": [
+          {
+            "zh": "象徵回歸母體的子宮",
+            "en": "Symbolizing a return to the mother's womb"
+          },
+          {
+            "zh": "象徵抵禦強風的盾牌",
+            "en": "Symbolizing a shield against strong winds"
+          },
+          {
+            "zh": "象徵航向仙境的寶船",
+            "en": "Symbolizing a treasure boat to paradise"
+          },
+          {
+            "zh": "象徵國王至高無上的皇冠",
+            "en": "Symbolizing the king's royal crown"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "龜甲墓拱起的造型代表母親的子宮，意指人死後「生於母體，死後回歸母體」。",
+        "hint_en": "The curved roof of the tomb represents a mother's womb, symbolizing the idea that humans return to where they came from upon death."
+      },
+      "culture_card": {
+        "zh": "龜甲墓源自中國華南地區並在琉球發展出在地特色，其形狀隱喻母體子宮，體現沖繩人「從何處來，便回何處去」的生死觀念。",
+        "en": "Introduced from South China and adapted locally, Kameko-bama tombs shaped like a mother's womb reflect the Okinawan view of returning to the womb in death."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩民宅屏風牆",
+        "en": "Okinawan Himpun Screen Wall"
+      },
+      "area": {
+        "zh": "全沖繩",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在傳統沖繩民宅的大門與主屋之間，常設有一道名為「Himpun」的石牆屏風。這道牆除了遮擋視線外，民俗上有何主要功能？",
+        "q_en": "Traditional Okinawan houses often feature a stone screen wall called 'Himpun' between the gate and main house. Besides privacy, what is its main folk function?",
+        "options": [
+          {
+            "zh": "阻擋直線行走邪靈（魔物）入侵",
+            "en": "To block evil spirits (Majimun) that move in straight lines"
+          },
+          {
+            "zh": "儲存颱風來襲時的急救物資",
+            "en": "To store emergency supplies during typhoons"
+          },
+          {
+            "zh": "供家中女性專用的祈禱場所",
+            "en": "To serve as a private prayer area for women"
+          },
+          {
+            "zh": "記錄家族世代歷代祖先功績",
+            "en": "To record the family's ancestral achievements"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳説沖繩的邪靈「Majimun」只能走直線，這道屏風能迫使邪靈轉彎而無法進入家門。",
+        "hint_en": "Local lore says evil spirits ('Majimun') can only walk in straight lines, so the Himpun blocks their path into the home."
+      },
+      "culture_card": {
+        "zh": "「Himpun（屏風）」源自中文「屏風」，是沖繩傳統住宅的核心防禦建築，民俗相信邪靈「Majimun」只會直行，石牆能有效阻擋魔物入宅。",
+        "en": "Derived from the Chinese word for screen ('Pingfeng'), 'Himpun' stone walls protect Okinawan homes based on the belief that evil spirits ('Majimun') only travel straight."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩香片茶",
+        "en": "Okinawan Sanpin-cha"
+      },
+      "area": {
+        "zh": "全沖繩",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩人日常最愛喝的飲料「Sanpin-cha（香片茶）」，名字其實源自於中國福建何種茶飲的方言發音？",
+        "q_en": "Okinawa's favorite everyday drink 'Sanpin-cha' derives its name from the dialect pronunciation of which Chinese tea from Fujian?",
+        "options": [
+          {
+            "zh": "香片茶（茉莉花茶）",
+            "en": "Jasmine Tea (Xiangpian)"
+          },
+          {
+            "zh": "鐵觀音茶",
+            "en": "Tieguanyin Tea"
+          },
+          {
+            "zh": "武夷岩茶",
+            "en": "Wuyi Rock Tea"
+          },
+          {
+            "zh": "白毫銀針茶",
+            "en": "Baihao Yinzhen Tea"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "Sanpin-cha 發音正是閩南語或福州話中的「香片（Xiangpian）」演變而來。",
+        "hint_en": "'Sanpin' is the Okinawan pronunciation of 'Xiangpian' (Jasmine tea) brought by trade with Fujian."
+      },
+      "culture_card": {
+        "zh": "琉球王國時期與中國福建貿易往來頻繁，將福建的「香片茶」引進島上，發音演變為在地稱呼「Sanpin-cha」，至今仍是沖繩自動販賣機的銷量王者。",
+        "en": "Trade with Fujian during the Ryukyu Kingdom era brought Jasmine tea ('Xiangpian') to Okinawa, adapted locally as 'Sanpin-cha', now a staple drink."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩Eisa太鼓舞",
+        "en": "Okinawan Eisa Dance"
+      },
+      "area": {
+        "zh": "全沖繩",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年農曆舊盆節期間，沖繩青年會走上街頭跳起熱血的「Eisa太鼓舞」。這項傳統民俗活動最初成立的主要信仰目的是什麼？",
+        "q_en": "During the lunar Bon Festival, young Okinawans perform the vibrant 'Eisa' drum dance in the streets. What was the original religious purpose of this tradition?",
+        "options": [
+          {
+            "zh": "迎接祖先靈魂回家並進行迎送送靈",
+            "en": "To welcome and send off ancestral spirits"
+          },
+          {
+            "zh": "祈求海面平靜與漁獲豐收",
+            "en": "To pray for calm seas and bountiful fishing"
+          },
+          {
+            "zh": "慶祝琉球國王登基與冊封典禮",
+            "en": "To celebrate the ascension of the Ryukyu King"
+          },
+          {
+            "zh": "驅趕夏季盛行的傳染病疫情",
+            "en": "To drive away summer infectious epidemics"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "Eisa 舞蹈是沖繩舊盆節（盂蘭盆節）的經典儀式，藉由鼓聲與舞蹈迎送祖靈。",
+        "hint_en": "Eisa is a traditional Bon Festival ritual where powerful drumming guides and honors ancestral spirits during their annual return."
+      },
+      "culture_card": {
+        "zh": "Eisa 舞蹈起源於琉球時代念佛宗的迎靈儀式，青年們在舊盆節最後一天（烏庫伊）敲鼓踩街，將回到人間的祖靈平安送回彼岸。",
+        "en": "Emerging from Buddhist chants, Eisa is performed during the Kyu-Bon festival to welcome ancestral spirits and safely guide them back to the spirit world."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國頭村（北部山原地區）",
+        "en": "Kunigami Village (Yambaru Region)"
+      },
+      "area": {
+        "zh": "國頭郡",
+        "en": "Kunigami District"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩北部山原地區特有的天然紀念物「沖繩秧雞（Yambaru Kuina）」，為何直到 1981 年才被科學界正式發現與命名？",
+        "q_en": "Why was the Okinawa Rail (Yambaru Kuina), a natural monument endemic to northern Okinawa, officially discovered by science only in 1981?",
+        "options": [
+          {
+            "zh": "牠是不會飛且夜間棲息樹上的特有鳥類",
+            "en": "It is a flightless bird that roosts in trees at night"
+          },
+          {
+            "zh": "牠只生活在深海離島的無人岩礁上",
+            "en": "It only lives on uninhabited reefs of outer islands"
+          },
+          {
+            "zh": "牠能隨季節變化完全改變羽毛顏色",
+            "en": "It changes feather colors completely by season"
+          },
+          {
+            "zh": "牠平時潛伏於地底洞穴中極難捕捉",
+            "en": "It burrows underground in hidden cave networks"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種鳥不會飛行，白天在茂密樹林地面活動，夜晚則睡在樹枝上以躲避天敵，極隱密。",
+        "hint_en": "The Okinawa Rail is flightless, living secretly on the dense forest floor by day and sleeping in high tree branches at night to avoid predators."
+      },
+      "culture_card": {
+        "zh": "沖繩秧雞是日本唯一的無飛翔能力秧雞科鳥類，僅分布於沖繩本島北部「山原」原始森林中，因夜宿高樹且極為警戒，長期被視為傳說中的鳥類。",
+        "en": "Japan's only flightless rail species, the Okinawa Rail survives exclusively in Yambaru's rainforests, remaining elusive by sleeping in trees at night."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩豬肉飲食文化",
+        "en": "Okinawan Pork Culinary Culture"
+      },
+      "area": {
+        "zh": "全沖繩",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩民間有一句著名俗語描述當地人對豬肉的熱愛：「豬除了哪個部分之外，全部都可以吃」？這反映了琉球獨特的飲食智慧。",
+        "q_en": "A famous Okinawan saying describes their love for pork: 'Every part of the pig can be eaten except...' Which part completes this quote?",
+        "options": [
+          {
+            "zh": "豬叫聲",
+            "en": "Its squeak"
+          },
+          {
+            "zh": "豬蹄爪",
+            "en": "Its hooves"
+          },
+          {
+            "zh": "豬尾巴",
+            "en": "Its tail"
+          },
+          {
+            "zh": "豬內臟",
+            "en": "Its entrails"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "沖繩諺語為「鳴き聲以外は全部食べる」，意即除了「叫聲」之外連豬皮、豬耳、豬血都入菜。",
+        "hint_en": "The famous phrase states that nothing is wasted—literally every part except the pig's squeak ('nakigoe') is cooked and eaten."
+      },
+      "culture_card": {
+        "zh": "受中國飲食習慣影響，琉球王國時期養豬業盛行。沖繩人將豬肉活用至極致，從耳朵（Mimigaa）到豬蹄（Tebichi）皆為珍饈，「除了叫聲皆可食」成為沖繩代表性美食名言。",
+        "en": "Influenced by Chinese culinary tradition, Okinawans utilize every part of the pig—from ears (Mimigaa) to trotters (Tebichi)—coining the phrase 'Eat everything except its squeak.'"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "首里城",
+        "en": "Shuri Castle"
+      },
+      "area": {
+        "zh": "那霸市",
+        "en": "Naha City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "傳統中國宮殿建築多座北朝南，但首里城正殿卻座東朝西。請問這樣的特別設計主要原因為何？",
+        "q_en": "Traditional Chinese palaces face south, but Shuri Castle's main hall faces west. What is the primary reason for this unique orientation?",
+        "options": [
+          {
+            "zh": "面向中國明朝皇帝展現敬意",
+            "en": "To show respect facing the Chinese Emperor"
+          },
+          {
+            "zh": "配合首里山地形與風水佈局",
+            "en": "To align with Shuri hill terrain and feng shui"
+          },
+          {
+            "zh": "避免夏季強烈颱風正面侵襲",
+            "en": "To avoid direct hits from summer typhoons"
+          },
+          {
+            "zh": "方便監控西方登陸的外國船隻",
+            "en": "To monitor foreign ships landing from the west"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "琉球王國當時與西方的大國維持著宗藩冊封關係。",
+        "hint_en": "The Ryukyu Kingdom maintained a tributary status with a major empire to its west."
+      },
+      "culture_card": {
+        "zh": "首里城正殿座東朝西，旨在面向宗主國中國（明清時期），並接待來自福州的冊封使節，展現對中國皇帝的崇高敬意。",
+        "en": "Shuri Castle faces west toward China to honor the Chinese emperor and welcome investiture envoys arriving from Fuzhou."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩風獅爺",
+        "en": "Okinawa Shisa"
+      },
+      "area": {
+        "zh": "全沖繩",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在沖繩屋頂或門口常見成雙成對的「Shisa」（風獅爺）。請問通常張嘴與閉嘴的獅子分別代表什麼含意？",
+        "q_en": "Pair of Shisa statues are common on rooftops in Okinawa. What do the open-mouthed and closed-mouthed lions represent?",
+        "options": [
+          {
+            "zh": "張嘴招福、閉嘴守財",
+            "en": "Open for fortune, closed for keeping wealth"
+          },
+          {
+            "zh": "張嘴公獅驅邪、閉嘴母獅納福",
+            "en": "Open male wards evil, closed female holds fortune"
+          },
+          {
+            "zh": "張嘴代表白天、閉嘴代表夜晚",
+            "en": "Open means day, closed means night"
+          },
+          {
+            "zh": "張嘴迎客、閉嘴警示敵意",
+            "en": "Open welcomes guests, closed warns enemies"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "一般認為張嘴的是公獅，負責把邪氣嚇走；閉嘴的是母獅。",
+        "hint_en": "Open-mouthed is generally considered male to scare off evil, while closed-mouthed is female."
+      },
+      "culture_card": {
+        "zh": "沖繩風獅爺多為一對，張嘴的公獅負責吐出邪氣與驅魔，閉嘴的母獅則象徵把福氣與財富留在家門內。",
+        "en": "Shisa usually come in pairs: the open-mouthed male frightens off evil spirits, while the closed-mouthed female retains good fortune."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "石敢當",
+        "en": "Ishiganmae"
+      },
+      "area": {
+        "zh": "全沖繩",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在沖繩的路口或丁字路口牆角，常會看到刻有「石敢當」的石碑。請問這個在地習俗主要作用是什麼？",
+        "q_en": "Stone tablets engraved with 'Ishiganmae' are often seen at T-junctions in Okinawa. What is the main purpose of this local custom?",
+        "options": [
+          {
+            "zh": "標示古代王室巡行路徑",
+            "en": "Marking ancient royal procession routes"
+          },
+          {
+            "zh": "阻擋只能直行的惡鬼 Majimun",
+            "en": "Blocking the straight-walking evil spirit Majimun"
+          },
+          {
+            "zh": "紀念明朝移居沖繩的三十六姓",
+            "en": "Honoring Thirty-Six Families from Ming China"
+          },
+          {
+            "zh": "作為船隻導航與測量界石",
+            "en": "Serving as navigation and boundary stones"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "傳說當地的魔物只能走直線，遇到路口轉彎處容易撞進民宅。",
+        "hint_en": "Local legends say evil spirits can only walk in straight lines and crash into houses at junctions."
+      },
+      "culture_card": {
+        "zh": "沖繩民間信仰認為名為「Majimun」的魔鬼只能走直線，在丁字路口立「石敢當」能粉碎直衝而來的魔鬼與邪氣。",
+        "en": "Okinawan folk belief holds that spirits called 'Majimun' only walk straight; Ishiganmae stones at T-junctions smash spirits hitting them."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "齋場御嶽",
+        "en": "Sefa-utaki"
+      },
+      "area": {
+        "zh": "南城市",
+        "en": "Nanjo City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "齋場御嶽是琉球王國最高等級的聖地。在琉球王朝時期，這裡有哪一項極為嚴格的宗教禁忌？",
+        "q_en": "Sefa-utaki was the most sacred site in the Ryukyu Kingdom. During the kingdom era, what strict religious taboo applied here?",
+        "options": [
+          {
+            "zh": "完全禁止男性進入包括國王",
+            "en": "Total ban on males including the King"
+          },
+          {
+            "zh": "嚴禁使用任何鐵器與火源",
+            "en": "Strict ban on using iron and fire"
+          },
+          {
+            "zh": "只有外國使節才允許參拜",
+            "en": "Only foreign envoys allowed to enter"
+          },
+          {
+            "zh": "夜間禁止舉辦任何祭祀活動",
+            "en": "Nighttime rituals strictly forbidden"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "琉球的神職人員「聞得大君」皆為女性，該聖地曾是男性的禁區。",
+        "hint_en": "Ryukyuan high priestesses (Kikoe-ogimi) were female, making the site off-limits for men."
+      },
+      "culture_card": {
+        "zh": "琉球神道重視女性神力（Onari-gami）。過去齋場御嶽連國王要進去都必須男扮女裝，男子嚴禁進入聖域。",
+        "en": "Ryukyuan Shinto centered on female spiritual power. Historically, men, even kings, were strictly forbidden from entering Sefa-utaki."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩麵",
+        "en": "Okinawa Soba"
+      },
+      "area": {
+        "zh": "全沖繩",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩名產「Okinawa Soba」（沖繩麵）曾差點不能使用「Soba」這個名字，其最主要原因為何？",
+        "q_en": "Okinawa's signature dish 'Okinawa Soba' almost lost the right to use the word 'Soba'. What was the primary reason?",
+        "options": [
+          {
+            "zh": "原料完全不含蕎麥粉",
+            "en": "Contains zero buckwheat flour"
+          },
+          {
+            "zh": "高湯使用豬骨而非鰹魚",
+            "en": "Broth uses pork bone instead of bonito"
+          },
+          {
+            "zh": "麵條顏色呈黃色而非灰色",
+            "en": "Noodles are yellow instead of gray"
+          },
+          {
+            "zh": "在日本本土屬於註冊商標",
+            "en": "It was a registered trademark in mainland Japan"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "日文「Soba」標準定義是指由某種穀物磨粉製作的麵條，但沖繩麵100%使用小麥粉。",
+        "hint_en": "Japanese fair trade rules required 'Soba' to contain buckwheat, whereas Okinawan noodles use 100% wheat."
+      },
+      "culture_card": {
+        "zh": "日本公正交易委員會曾規定「Soba」必須含有30%以上蕎麥粉，但沖繩麵100%由小麥粉製作。經當地爭取，1978年特許保留此名稱。",
+        "en": "Japanese regulation required 'Soba' to contain at least 30% buckwheat, but Okinawa Soba uses 100% wheat flour. Special approval was granted in 1978."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "塔可飯",
+        "en": "Taco Rice"
+      },
+      "area": {
+        "zh": "金武町",
+        "en": "Kin Town"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩特色美食「塔可飯」（Taco Rice）結合了墨西哥塔可餡料與米飯。請問這道菜最初發明的背景為何？",
+        "q_en": "Okinawa's famous dish 'Taco Rice' combines Mexican taco toppings with rice. What was the background of its invention?",
+        "options": [
+          {
+            "zh": "美軍駐軍時期為提供美軍大份量又便宜的餐點",
+            "en": "Created to offer cheap and filling meals for US Marines"
+          },
+          {
+            "zh": "明朝使節傳入墨西哥醬料後的在地改良",
+            "en": "Local adaptation of Mexican sauce brought by Ming envoys"
+          },
+          {
+            "zh": "日本第二次世界大戰期間米糧配給替代品",
+            "en": "Rice substitute during WWII rationing in Japan"
+          },
+          {
+            "zh": "琉球宮廷大廚為招待南美洲外賓所發明",
+            "en": "Invented by royal chefs for South American guests"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這道菜起源於美軍基地「漢森營」門口的金武町餐館。",
+        "hint_en": "It originated in Kin Town outside US Marine Corps Camp Hansen in 1984."
+      },
+      "culture_card": {
+        "zh": "1984年金武町餐館「Parlor Senri」老闆儀保松三，為了讓消費力有限的美軍士兵能吃飽，將墨西哥塔可肉醬蓋在白飯上發明了這道美食。",
+        "en": "Invented in 1984 by Matsuzo Gibo near Camp Hansen, Taco Rice combined cheap Mexican ingredients with local rice to satisfy hungry US Marines."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩太鼓舞",
+        "en": "Eisa Dance"
+      },
+      "area": {
+        "zh": "全沖繩",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每逢舊盆節（農曆七月），沖繩青年會穿著傳統服飾在街頭巡演「Eisa太鼓舞」。請問這項表演原先的宗教意義為何？",
+        "q_en": "During the Old Bon festival, Okinawan youths perform 'Eisa' dance in the streets. What was the original religious meaning of this dance?",
+        "options": [
+          {
+            "zh": "迎送祖靈並祈求家宅平安",
+            "en": "Welcoming and sending off ancestral spirits"
+          },
+          {
+            "zh": "祈求豐收與感謝海神賜予魚獲",
+            "en": "Praying for good harvest and thanking the sea god"
+          },
+          {
+            "zh": "慶祝琉球國王登基的新年儀式",
+            "en": "New Year ritual celebrating royal coronation"
+          },
+          {
+            "zh": "驅趕夏季過後傳染疾病的惡鬼",
+            "en": "Expelling evil spirits causing summer diseases"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "Eisa 舞主要在舊盆節的最後一天（烏姬盆）晚上巡遊，與祭祀先人有關。",
+        "hint_en": "Eisa is closely tied to the Bon Festival rituals for dead ancestors."
+      },
+      "culture_card": {
+        "zh": "Eisa（エイサー）起源於念佛踴，傳統上在農曆七月舊盆節期間舉行，青年穿梭巷弄打鼓跳舞，旨在安撫與送別回鄉的祖靈。",
+        "en": "Originating from Buddhist chants, Eisa dance is performed during the Old Bon festival to honor, entertain, and see off visiting ancestral spirits."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "龜甲墓",
+        "en": "Turtle-back Tombs"
+      },
+      "area": {
+        "zh": "全沖繩",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩傳統墓葬建築常見形似龜殼的「龜甲墓」（Kameko-baku）。請問這種獨特的陵墓外觀象徵著什麼哲學思想？",
+        "q_en": "Okinawan traditional tombs feature a characteristic turtle-back shape. What philosophical concept does this unique structure symbolize?",
+        "options": [
+          {
+            "zh": "象徵母體子宮，代表死後回歸母親懷抱",
+            "en": "Symbolizes mother's womb, representing returning to origin"
+          },
+          {
+            "zh": "象徵玄武神獸，用以庇佑子孫長壽百歲",
+            "en": "Symbolizes Genbu deity for longevity of descendants"
+          },
+          {
+            "zh": "象徵琉球王國的航海防衛要塞",
+            "en": "Symbolizes naval defence fortresses of Ryukyu"
+          },
+          {
+            "zh": "象徵避開颱風侵襲的堅固防禦結構",
+            "en": "Symbolizes storm-resistant defensive architecture"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種來自中國華南地區的墓葬型態，傳達了「從何處來，回何處去」的生命輪迴意象。",
+        "hint_en": "Originating from South China, it conveys the idea of returning to the place of birth."
+      },
+      "culture_card": {
+        "zh": "沖繩龜甲墓源自中國華南地區，其外形模仿女性子宮，象徵人死後「回歸母胎（歸真）」的生死觀與對母親的敬意。",
+        "en": "Originating in South China, turtle-back tombs in Okinawa mimic a mother's womb, symbolizing that death is a return to the womb of origin."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "久米村",
+        "en": "Kume Village"
+      },
+      "area": {
+        "zh": "那霸市",
+        "en": "Naha City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明朝時期，明太祖派遣「久米三十六姓」移居琉球久米村。這批技術移民對琉球王國最大的歷史貢獻為何？",
+        "q_en": "During the Ming Dynasty, Emperor Taizu sent the 'Thirty-Six Families of Kume' to Ryukyu. What was their main historical contribution?",
+        "options": [
+          {
+            "zh": "負責外交文書、造船技術與跨國貿易管理",
+            "en": "Managing diplomatic documents, shipbuilding, and trade"
+          },
+          {
+            "zh": "建立琉球第一支正規海軍部隊",
+            "en": "Establishing the first regular Ryukyuan navy"
+          },
+          {
+            "zh": "傳入甘蔗種植與黑糖提煉技術",
+            "en": "Introducing sugarcane cultivation and brown sugar refining"
+          },
+          {
+            "zh": "教授琉球皇室傳統空手道武術",
+            "en": "Teaching traditional Karate martial arts to Ryukyuan royals"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這批移民具備高等知識與航海能力，成為琉球王國大航海時代的智囊。",
+        "hint_en": "These skilled immigrants handled administration, seafaring, and international relations."
+      },
+      "culture_card": {
+        "zh": "明朝移民「久米三十六姓」居住於那霸久米村，為琉球王國帶來造船、航海、漢語翻譯及外交官僚體系，是琉球貿易鼎盛期的關鍵幕後推手。",
+        "en": "The '36 Families of Kume' brought crucial expertise in navigation, translation, and diplomacy, driving the prosperous maritime trading era of Ryukyu."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩香片茶",
+        "en": "Okinawan Sanpin-cha"
+      },
+      "area": {
+        "zh": "全沖繩",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩人極度喜愛喝名為「Sanpin-cha」的茶飲，隨處可見販賣機銷售。請問「Sanpin」這個名稱來源為何？",
+        "q_en": "Okinawans love drinking 'Sanpin-cha', widely sold in vending machines. What is the origin of the name 'Sanpin'?",
+        "options": [
+          {
+            "zh": "源自福州話『香片』的發音",
+            "en": "Derived from Fuzhounese pronunciation of 'Xiangpian'"
+          },
+          {
+            "zh": "源自琉球王國三品官員專用茶",
+            "en": "Derived from tea reserved for 3rd-rank royal officials"
+          },
+          {
+            "zh": "意指包含三種主要草本植物調配",
+            "en": "Refers to a blend of three main herbal plants"
+          },
+          {
+            "zh": "美軍引進三種品牌茶葉複合名稱",
+            "en": "Combined name from three brands introduced by US military"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種茶實際上就是茉莉花茶（Jasmine tea），源自琉球與中國福建的貿易。",
+        "hint_en": "The tea is jasmine tea, which arrived via trade with Fujian, China."
+      },
+      "culture_card": {
+        "zh": "「Sanpin-cha」即茉莉花茶，名稱直接轉譯自福州方言的「香片」（Xiangpian）。琉球王國時期從福建進口大量香片茶，進而成為沖繩代表性的庶民飲料。",
+        "en": "'Sanpin-cha' is jasmine tea, derived phonetically from the Fuzhou dialect word 'Xiangpian'. Imported from Fujian during the Ryukyu era, it became a local staple."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "首里城",
+        "en": "Shuri Castle"
+      },
+      "area": {
+        "zh": "那霸市",
+        "en": "Naha City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "琉球國王室的居住地「首里城」，其建築風格融合了中國與日本的特色。請問正殿建築主要朝向哪個方位，以表達對中國皇帝的臣服與敬意？",
+        "q_en": "Shuri Castle, the royal residence of the Ryukyu Kingdom, blends Chinese and Japanese architectural styles. Which direction does the Main Hall face to show respect to the Chinese Emperor?",
+        "options": [
+          {
+            "zh": "正東方",
+            "en": "East"
+          },
+          {
+            "zh": "正西方",
+            "en": "West"
+          },
+          {
+            "zh": "正南方",
+            "en": "South"
+          },
+          {
+            "zh": "正北方",
+            "en": "North"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "琉球王國曾為中國朝貢國，建築面向中國大陸方向。",
+        "hint_en": "The Ryukyu Kingdom was a tributary state of China, so the hall faces China."
+      },
+      "culture_card": {
+        "zh": "首里城正殿坐東朝西，不同於中國紫禁城的坐北朝南，象徵對中國朝貢與貿易的尊重。",
+        "en": "Unlike Beijing's Forbidden City which faces south, Shuri Castle's main hall faces west, signifying respect towards China for trade and tribute."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "風獅爺",
+        "en": "Shisa Guardian Lions"
+      },
+      "area": {
+        "zh": "沖繩全境",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩屋頂與門口常見的守護神「風獅爺（Shisa）」，通常成雙成對。請問張開嘴巴的風獅爺代表什麼含義與性別？",
+        "q_en": "Shisa statues are ubiquitous guardians in Okinawa, usually placed in pairs. What is the meaning and gender associated with the open-mouthed Shisa?",
+        "options": [
+          {
+            "zh": "雄性，招福進寶",
+            "en": "Male, welcoming good fortune"
+          },
+          {
+            "zh": "雌性，守住財富",
+            "en": "Female, keeping fortune in"
+          },
+          {
+            "zh": "雄性，驅趕惡靈",
+            "en": "Male, warding off evil"
+          },
+          {
+            "zh": "雌性，祈求子嗣",
+            "en": "Female, praying for fertility"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "張嘴吸入福氣，閉嘴把財福留在家裡。",
+        "hint_en": "The open mouth invites good luck, while the closed mouth keeps good fortune inside."
+      },
+      "culture_card": {
+        "zh": "沖繩風獅爺源自中國石獅，張嘴的雄獅負責招福與吐出惡氣，閉嘴的雌獅則負責把福氣與財富留在家裡。",
+        "en": "Originating from Chinese stone lions, the open-mouthed male Shisa invites good fortune, while the closed-mouthed female holds fortune inside."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "齋場御嶽",
+        "en": "Sefa-Utaki"
+      },
+      "area": {
+        "zh": "南城市",
+        "en": "Nanjo City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "齋場御嶽是琉球王國最高的聖地。在琉球傳統信仰中，此處曾嚴格禁止哪類群體進入，連國王若要進入也必須換穿女裝？",
+        "q_en": "Sefa-Utaki is the most sacred site of the Ryukyu Kingdom. In traditional Ryukyuan religion, which group was strictly forbidden to enter, forcing even the king to cross-dress as a woman?",
+        "options": [
+          {
+            "zh": "男性",
+            "en": "Men"
+          },
+          {
+            "zh": "外國使節",
+            "en": "Foreign diplomats"
+          },
+          {
+            "zh": "平民百姓",
+            "en": "Commoners"
+          },
+          {
+            "zh": "未成年者",
+            "en": "Minors"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "琉球神道信仰是由女性祭司（聞得大君與祝女）所主導。",
+        "hint_en": "Ryukyuan Indigenous religion was dominated by female high priestesses."
+      },
+      "culture_card": {
+        "zh": "琉球信仰屬於母系神權社會，最高神職「聞得大君」由女性擔任。聖地「御嶽」長期禁止男子進入，連國王也需男扮女裝才能踏入。",
+        "en": "Ryukyuan religion was female-centric. High priestesses led spiritual rituals, and holy Utaki sites strictly banned men, requiring kings to wear women's robes to enter."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "苦瓜雜炒",
+        "en": "Goya Champuru"
+      },
+      "area": {
+        "zh": "沖繩全境",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩傳統名菜「苦瓜雜炒（Goya Champuru）」常加入罐頭午餐肉（Spam）。這種特殊的飲食組合是在什麼歷史背景下產生的？",
+        "q_en": "The famous dish Goya Champuru often features canned Spam. Under what historical background did this unique culinary integration occur?",
+        "options": [
+          {
+            "zh": "二戰後美軍託管時期",
+            "en": "Post-WWII US Military administration"
+          },
+          {
+            "zh": "明朝貿易帶來",
+            "en": "Ming Dynasty trade era"
+          },
+          {
+            "zh": "日本明治維新時期",
+            "en": "Meiji Restoration era"
+          },
+          {
+            "zh": "荷蘭東印度公司引進",
+            "en": "Dutch East India Company import"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與二戰後美國在沖繩駐軍帶入的物資有關。",
+        "hint_en": "Related to the supplies brought by US military forces stationed after World War II."
+      },
+      "culture_card": {
+        "zh": "二戰後沖繩物資缺乏，駐日美軍的肉類罐頭（Spam）流入民間，與當地苦瓜、島豆腐結合，演變成現今的靈魂美食「Champuru」。",
+        "en": "Post-WWII food shortages led to canned Spam from US military bases entering local kitchens, combining with bitter melon and island tofu into iconic soul food."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "琉球三線",
+        "en": "Ryukyuan Sanshin"
+      },
+      "area": {
+        "zh": "沖繩全境",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩代表性傳統樂器「三線」，琴身蒙皮與本州三味線使用貓皮或狗皮不同。請問傳統的琉球三線是用什麼動物皮製作？",
+        "q_en": "The traditional Ryukyuan instrument Sanshin differs from mainland Japan's Shamisen in terms of drum skin. What animal skin is traditionally used for Sanshin?",
+        "options": [
+          {
+            "zh": "緬甸蟒蛇皮",
+            "en": "Python skin"
+          },
+          {
+            "zh": "鯊魚皮",
+            "en": "Shark skin"
+          },
+          {
+            "zh": "牛皮",
+            "en": "Cowhide"
+          },
+          {
+            "zh": "山羊皮",
+            "en": "Goat skin"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "源自中國傳入的「三弦」，使用爬蟲類的皮。",
+        "hint_en": "Derived from Chinese Sanxian, using a reptile's skin."
+      },
+      "culture_card": {
+        "zh": "三線傳承自14世紀從中國傳入的「三弦」，鼓身包覆蟒蛇皮。傳至日本本州後才演變為使用貓皮或狗皮的三味線。",
+        "en": "The Sanshin evolved from the 14th-century Chinese Sanxian using Burmese python skin. When it spread to mainland Japan, it adapted into the Shamisen using cat or dog skin."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩龜甲墓",
+        "en": "Turtle-back Tombs"
+      },
+      "area": {
+        "zh": "沖繩全境",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沖繩各地常見造型獨特的「龜甲墓」，這種墓葬建築風格主要受到哪裡的風水文化影響？其外觀象徵著什麼意涵？",
+        "q_en": "Okinawa's distinct turtle-back tombs are widespread. Where did this architectural style originate from via Fengshui, and what does its shape symbolize?",
+        "options": [
+          {
+            "zh": "中國福建，象徵回歸母體",
+            "en": "Fujian, China; symbolizing return to the womb"
+          },
+          {
+            "zh": "韓國濟州，象徵長壽龜甲",
+            "en": "Jeju, Korea; symbolizing longevity turtle shell"
+          },
+          {
+            "zh": "薩摩藩，象徵武士盾牌",
+            "en": "Satsuma Clan; symbolizing samurai shield"
+          },
+          {
+            "zh": "東南亞，象徵海洋保護",
+            "en": "Southeast Asia; symbolizing ocean protection"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "源自中國東南沿海地區的傳統墓葬文化。",
+        "hint_en": "Derived from traditional tomb designs in southeastern coastal China."
+      },
+      "culture_card": {
+        "zh": "龜甲墓引進自中國福建，墓頂拱起形如子宮與龜甲，象徵人死後「回歸母體」，是琉球傳統祖先崇拜的重要建築。",
+        "en": "Introduced from Fujian, China, turtle-back tombs mimic the shape of a womb, representing the concept of returning to the mother's womb upon death."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "竹富島傳統聚落",
+        "en": "Taketomi Traditional Village"
+      },
+      "area": {
+        "zh": "八重山群島竹富町",
+        "en": "Taketomi Town, Yaeyama Islands"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "竹富島保留了完美的琉球傳統房屋，屋頂多為紅瓦且周圍築有矮石牆（Gusuku）。請問這種石牆與矮屋設計主要的功能是什麼？",
+        "q_en": "Taketomi Island preserves traditional Ryukyuan houses with red-tiled roofs and low stone walls. What is the main functional purpose of these low stone walls and low-rise designs?",
+        "options": [
+          {
+            "zh": "抵禦強烈颱風侵襲",
+            "en": "Resisting strong typhoons"
+          },
+          {
+            "zh": "防止野生蛇類爬入",
+            "en": "Preventing snakes from entering"
+          },
+          {
+            "zh": "防止外敵海盜入侵",
+            "en": "Defending against pirate attacks"
+          },
+          {
+            "zh": "維持室內恆溫避暑",
+            "en": "Maintaining cool indoor temperatures"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "沖繩夏秋季節常面對的自然災害。",
+        "hint_en": "A natural disaster frequently faced by Okinawa during summer and autumn."
+      },
+      "culture_card": {
+        "zh": "沖繩地處颱風要道，傳統建築採用矮房、重紅瓦塗水泥，並用珊瑚礁石堆砌防風牆（Hinpun與石垣），以強固結構抵禦颱風侵襲。",
+        "en": "Okinawa lies in the typhoon belt. Traditional homes feature low structures, heavy red tiles sealed with mortar, and coral stone walls to withstand fierce typhoon winds."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "沖繩艾薩舞",
+        "en": "Eisa Dance"
+      },
+      "area": {
+        "zh": "沖繩全境",
+        "en": "All Okinawa"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年舊盆節（農曆七月中元節）期間，沖繩青年會穿著傳統服飾敲鼓跳「艾薩舞（Eisa）」。請問這項傳統祭典舞蹈最初的宗教目的是什麼？",
+        "q_en": "During the Old Bon Festival, Okinawan youth perform the vibrant Eisa drum dance. What was the original religious purpose of this traditional festival dance?",
+        "options": [
+          {
+            "zh": "送別祖先靈魂返回冥界",
+            "en": "Escorting ancestor spirits back to the afterlife"
+          },
+          {
+            "zh": "祈求航海安全與漁獲",
+            "en": "Praying for safe navigation and rich catches"
+          },
+          {
+            "zh": "慶祝琉球國王登基",
+            "en": "Celebrating Ryukyu king's coronation"
+          },
+          {
+            "zh": "驅趕夏季的傳染病",
+            "en": "Warding off summer infectious diseases"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與盂蘭盆節（中元節）追思祖先的傳統密不可分。",
+        "hint_en": "Inseparably linked to the Obon tradition of honoring ancestors."
+      },
+      "culture_card": {
+        "zh": "艾薩舞（Eisa）起於淨土宗念佛歌舞，在舊盆節最後一天（烏鬼/送靈日）於街頭邊擊鼓邊跳舞，旨在安撫並送別返家探親的祖靈。",
+        "en": "Originating from Buddhist chants, Eisa is performed on the final night of the Old Bon festival to honor and send off ancestral spirits returning to the afterlife."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "壺屋通",
+        "en": "Tsuboya Yachiun Street"
+      },
+      "area": {
+        "zh": "那霸市",
+        "en": "Naha City"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1682年琉球國王將分散各地的陶工集中至那霸「壺屋」，形成了沖繩陶藝（Yachiun）重鎮。請問當時朝廷整合陶業主要是為了配合什麼目的？",
+        "q_en": "In 1682, the Ryukyu king consolidated potters in Naha's Tsuboya district to develop pottery (Yachiun). What was the primary purpose of integrating the pottery industry at that time?",
+        "options": [
+          {
+            "zh": "振興外銷貿易與王府用器需求",
+            "en": "Revitalizing export trade and royal household demand"
+          },
+          {
+            "zh": "替美軍提供大量生活容器",
+            "en": "Supplying military containers for US forces"
+          },
+          {
+            "zh": "製作抗震住宅的屋頂紅瓦",
+            "en": "Producing earthquake-proof roof tiles"
+          },
+          {
+            "zh": "防止朝鮮陶藝技術外流",
+            "en": "Preventing Korean pottery technology leaks"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "琉球王國以海洋貿易立國，且王府需要精美禮器與外銷商品。",
+        "hint_en": "The Ryukyu Kingdom relied on maritime trade and needed luxury goods and exports."
+      },
+      "culture_card": {
+        "zh": "1682年琉球王府為提升陶器品質與效率，整合了來自薩摩、朝鮮與中國技術的陶工於壺屋，燒製盛酒器、外銷貿易品及日常生活器具。",
+        "en": "In 1682, the Ryukyu royal government gathered skilled potters in Tsuboya, blending Korean, Chinese, and Japanese techniques to produce export items and royal tableware."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "oki_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "野國總管宮",
+        "en": "Noguni Sokan Shrine"
+      },
+      "area": {
+        "zh": "嘉手納町",
+        "en": "Kadena Town"
+      },
+      "scene_img": "assets/okinawa/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "日本本州稱地瓜為「薩摩芋（Satsumaimo）」，但其實地瓜是先從中國傳入琉球後才傳至薩摩。請問1605年將地瓜苗帶回琉球拯救飢荒的歷史人物是誰？",
+        "q_en": "While mainland Japan calls sweet potatoes 'Satsuma-imo', they were first brought to Ryukyu from China. Who was the historical figure that brought sweet potato seedlings to Ryukyu in 1605, saving the island from famine?",
+        "options": [
+          {
+            "zh": "野國總管",
+            "en": "Noguni Sokan"
+          },
+          {
+            "zh": "尚巴志",
+            "en": "Sho Hashi"
+          },
+          {
+            "zh": "儀間真常",
+            "en": "Gima Shinjo"
+          },
+          {
+            "zh": "蔡溫",
+            "en": "Sai On"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "嘉手納町設有紀念他的神社與雕像，稱為「甘藠之祖」。",
+        "hint_en": "A shrine and statue dedicated to him as the ancestor of sweet potatoes are located in Kadena Town."
+      },
+      "culture_card": {
+        "zh": "1605年琉球進貢船官員「野國總管」自中國福建將甘藠（地瓜）帶回沖繩。地瓜適應沖繩多颱風土地，成功拯救飢荒，隨後經由琉球傳入薩摩（今鹿兒島）。",
+        "en": "In 1605, Ryukyuan official Noguni Sokan introduced sweet potatoes from Fujian, China. The drought- and typhoon-resistant crop ended local famines before spreading to Satsuma, Japan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

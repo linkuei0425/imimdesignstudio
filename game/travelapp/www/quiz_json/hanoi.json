@@ -9,9 +9,24 @@
     "en": "Vietnam"
   },
   "theme_color": "#15803d",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "han_hc014",
+    "han_hc025",
+    "han_hc007",
+    "han_hc047",
+    "han_hc009",
+    "han_hc030",
+    "han_hc006",
+    "han_hc034",
+    "han_hc028",
+    "han_hc041",
+    "han_hc002",
+    "han_hc032",
+    "han_hc024",
+    "han_hc022",
+    "han_hc042",
     "han_094",
     "han_314",
     "han_062",
@@ -96,22 +111,7 @@
     "han_219",
     "han_079",
     "han_177",
-    "han_139",
-    "han_468",
-    "han_035",
-    "han_121",
-    "han_015",
-    "han_031",
-    "han_122",
-    "han_038",
-    "han_309",
-    "han_134",
-    "han_218",
-    "han_194",
-    "han_245",
-    "han_228",
-    "han_403",
-    "han_305"
+    "han_139"
   ],
   "spots": [
     {
@@ -30861,6 +30861,3056 @@
         "tip_zh": "道地餐食路線｜建議依口味濃淡、辣度與同行人數調整份量",
         "tip_en": "Suited for a full meal or sharing · Pair mains with a refreshing drink or soup",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "han_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "39號雞蛋咖啡館",
+        "en": "Café Giang"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內著名的「雞蛋咖啡」最早誕生於1940年代。當時主廚因法屬時期物資匱乏，使用了哪種替代原料來取代昂貴且短缺的鮮奶？",
+        "q_en": "Hanoi's famous egg coffee was created in the 1940s. Due to wartime shortages under French rule, which ingredient was used to substitute fresh milk?",
+        "options": [
+          {
+            "zh": "蛋黃打發泡沫",
+            "en": "Whipped egg yolks"
+          },
+          {
+            "zh": "椰奶濃縮液",
+            "en": "Coconut cream"
+          },
+          {
+            "zh": "大豆磨製豆漿",
+            "en": "Soybean milk"
+          },
+          {
+            "zh": "煉乳與米漿",
+            "en": "Condensed milk and rice milk"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種做法創造出如同卡布奇諾般綿密的奶泡口感。",
+        "hint_en": "This technique creates a rich, creamy foam texture similar to a cappuccino."
+      },
+      "culture_card": {
+        "zh": "創辦人阮文江曾在河內索菲特傳奇大飯店擔任酒保，因牛奶短缺而打發蛋黃與糖，研發出這道代表河內的特色飲品。",
+        "en": "Founder Nguyen Van Giang created this signature Hanoi beverage by whipping egg yolks with sugar during a fresh milk shortage while working at the Metropole Hotel."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "還劍湖",
+        "en": "Hoan Kiem Lake"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "還劍湖是河內的核心地標，其名稱源於15世紀黎太祖黎利擊退明軍後，將一把神奇寶劍歸還給哪位傳說中的神靈？",
+        "q_en": "Hoan Kiem Lake's name stems from a 15th-century legend where Emperor Le Loi returned a magical sword after defeating invaders to which mythical creature?",
+        "options": [
+          {
+            "zh": "金龜神",
+            "en": "Golden Turtle God"
+          },
+          {
+            "zh": "九尾仙狐",
+            "en": "Nine-tailed Fox"
+          },
+          {
+            "zh": "南海龍王",
+            "en": "Dragon King"
+          },
+          {
+            "zh": "朱雀神獸",
+            "en": "Vermilion Bird"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "湖中央的「龜塔」即是為了紀念這位神靈而建。",
+        "hint_en": "The Turtle Tower in the middle of the lake was built to honor this deity."
+      },
+      "culture_card": {
+        "zh": "傳說黎太祖藉由順天劍的力量驅逐外敵，戰勝後划船於湖上，大金龜浮出水面收回寶劍，湖名遂由「綠水湖」改為「還劍湖」。",
+        "en": "Legend says Emperor Le Loi used the Shun Thien sword to defeat invaders. After victory, a giant golden turtle emerged from the lake to reclaim the sword, renaming the lake 'Returned Sword Lake'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "一柱寺",
+        "en": "One Pillar Pagoda"
+      },
+      "area": {
+        "zh": "巴亭區",
+        "en": "Ba Dinh District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "興建於1049年的河內一柱寺造型極具特色。這座寺廟是李太宗夢見觀世音菩薩抱著嬰兒坐在什麼植物上而設計建造的？",
+        "q_en": "Built in 1049, the One Pillar Pagoda features a unique structure. Emperor Ly Thai Tong designed it after dreaming of the Goddess of Mercy holding a baby on which plant?",
+        "options": [
+          {
+            "zh": "蓮花",
+            "en": "Lotus flower"
+          },
+          {
+            "zh": "竹林",
+            "en": "Bamboo forest"
+          },
+          {
+            "zh": "牡丹",
+            "en": "Peony"
+          },
+          {
+            "zh": "菩提",
+            "en": "Bodhi tree"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座建築象徵著從水中升起的純潔聖物。",
+        "hint_en": "The architecture mimics a pure sacred bloom rising out of the water."
+      },
+      "culture_card": {
+        "zh": "一柱寺以單根石柱支撐木製佛堂立於池中，外觀宛如一朵自水面綻放的蓮花，是越南最著名的皇家佛教建築之一。",
+        "en": "Built on a single stone pillar rising from a lotus pond, the pagoda resembles a blooming lotus blossom and remains one of Vietnam's most iconic historic Buddhist temples."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內文廟",
+        "en": "Temple of Literature"
+      },
+      "area": {
+        "zh": "棟多區",
+        "en": "Dong Da District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內文廟創建於1070年，不僅供奉孔子，更是越南歷史上的第一所最高學府。請問這所國立學府在歷史上稱作什麼？",
+        "q_en": "Founded in 1070, the Temple of Literature honors Confucius and served as Vietnam's first national university. What was this university historically named?",
+        "options": [
+          {
+            "zh": "國子監",
+            "en": "Imperial Academy (Quoc Tu Giam)"
+          },
+          {
+            "zh": "太學府",
+            "en": "Taixue Academy"
+          },
+          {
+            "zh": "翰林院",
+            "en": "Hanlin Academy"
+          },
+          {
+            "zh": "崇文館",
+            "en": "Chongwen Hall"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "許多越南學生在考試前會來此祭拜，祈求學業順利。",
+        "hint_en": "Many Vietnamese students visit here before major exams to pray for academic success."
+      },
+      "culture_card": {
+        "zh": "河內文廟內立有82座石龜背負的科舉進士碑，記錄了黎朝至莫朝期間的科舉功名，已被列入世界記憶遺產。",
+        "en": "The Temple of Literature hosts 82 doctor laureate stelae perched on stone turtles, recording civil service exam graduates from the Le and Mac dynasties."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "昇龍水上木偶劇院",
+        "en": "Thang Long Water Puppet Theatre"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "越南國寶級傳統藝術「水上木偶戲」起源於紅河三角洲。最初農民是在何種情境下發展出這種兼具娛樂與祈福的表演？",
+        "q_en": "Vietnam's traditional water puppetry originated in the Red River Delta. Under what conditions did local farmers originally develop this unique performance?",
+        "options": [
+          {
+            "zh": "稻田季豐水期淹水時",
+            "en": "Flooded rice paddies in rainy season"
+          },
+          {
+            "zh": "皇宮御花園池塘慶典",
+            "en": "Royal palace garden ponds"
+          },
+          {
+            "zh": "海水倒灌時的避難舟",
+            "en": "Evacuation boats during coastal tides"
+          },
+          {
+            "zh": "山區溪流氾濫修堤時",
+            "en": "Riverbank dam repairs during floods"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "操偶師隱藏在竹簾後方，站立於水中操作木偶。",
+        "hint_en": "Puppeteers stand waist-deep in water behind a bamboo screen to operate the wooden puppets."
+      },
+      "culture_card": {
+        "zh": "11世紀時，紅河三角洲農民利用淹水的稻田作為舞台，以竹竿與隱藏繩索操控木偶，演繹鄉村生活、民間傳說與農耕文化。",
+        "en": "Dating back to the 11th century, farmers in the Red River Delta used flooded rice fields as stages, using underwater rods and strings to tell folklore and everyday stories."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "龍編橋",
+        "en": "Long Bien Bridge"
+      },
+      "area": {
+        "zh": "龍編區",
+        "en": "Long Bien District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "橫跨紅河的龍編橋於1902年通車，是法屬時期河內最重要的鐵路橋樑。這座由法國工程公司Daydé & Pillé建造的橋樑常被誤傳是由誰設計？",
+        "q_en": "Opened in 1902 across the Red River, the Long Bien Bridge was a key rail link. Designed by Daydé & Pillé, it is frequently misattributed to which famous architect?",
+        "options": [
+          {
+            "zh": "居斯塔夫·艾菲爾",
+            "en": "Gustave Eiffel"
+          },
+          {
+            "zh": "柯比意",
+            "en": "Le Corbusier"
+          },
+          {
+            "zh": "奧古斯特·羅丹",
+            "en": "Auguste Rodin"
+          },
+          {
+            "zh": "夏爾·加尼葉",
+            "en": "Charles Garnier"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位法國工程師以建造巴黎著名地標鐵塔而聞名於世。",
+        "hint_en": "This French engineer is world-famous for constructing Paris's iconic iron tower."
+      },
+      "culture_card": {
+        "zh": "龍編橋曾是法屬印度支那最長的鋼鐵橋樑，因其獨特的懸臂結構而被民間誤認為是艾菲爾的作品，經歷越戰多次轟炸仍屹立不倒。",
+        "en": "Once the longest steel bridge in French Indochina, its distinctive cantilever structure led to popular rumors attributing it to Gustave Eiffel. It survived heavy bombing during the Vietnam War."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "昇龍皇城",
+        "en": "Imperial Citadel of Thang Long"
+      },
+      "area": {
+        "zh": "巴亭區",
+        "en": "Ba Dinh District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西元1010年李太祖李公蘊將首都遷至河內，並命名為「昇龍（Thăng Long）」。根據歷史記載，「昇龍」這個名字的由來是什麼？",
+        "q_en": "In 1010, Emperor Ly Thai To moved the capital to Hanoi and named it 'Thang Long'. According to historical accounts, what inspired the name 'Thang Long'?",
+        "options": [
+          {
+            "zh": "看見黃龍自紅河騰空飛昇",
+            "en": "Seeing a golden dragon ascending into the sky"
+          },
+          {
+            "zh": "山勢起伏如同蟠龍臥嶺",
+            "en": "Mountain ridges resembling a resting dragon"
+          },
+          {
+            "zh": "河道彎曲宛如巨龍蜿蜒",
+            "en": "Winding rivers shaped like a serpent dragon"
+          },
+          {
+            "zh": "夢中巨龍賜予建城圖騰",
+            "en": "A dream dragon presenting a city plan"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一個與帝王登基及吉兆吉祥相關的飛龍傳說。",
+        "hint_en": "This royal legend involves an auspicious sign of a dragon flying into the heavens."
+      },
+      "culture_card": {
+        "zh": "李太祖遷都至此時，親眼看見一條黃龍從皇家御舟旁飛昇入雲，認為此乃大吉之兆，便將首都命名為「昇龍」，即今日河內的前身。",
+        "en": "Upon arriving at the new site, Emperor Ly Thai To reportedly saw a golden dragon ascending into the clouds above his royal boat, prompting him to name the capital 'Thang Long' (Rising Dragon)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "聖母無原罪天主教堂（河內大教堂）",
+        "en": "St. Joseph's Cathedral"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "佇立於舊城區的河內大教堂興建於1886年，採取新哥德式建築風格。其外觀設計特別模仿了法國巴黎的哪一座經典教堂？",
+        "q_en": "Built in 1886 in the Old Quarter, St. Joseph's Cathedral features Neo-Gothic architecture. Its exterior was specifically modeled after which famous church in Paris?",
+        "options": [
+          {
+            "zh": "巴黎聖母院",
+            "en": "Notre-Dame de Paris"
+          },
+          {
+            "zh": "聖心堂",
+            "en": "Sacre-Coeur"
+          },
+          {
+            "zh": "馬德萊娜教堂",
+            "en": "La Madeleine"
+          },
+          {
+            "zh": "聖禮拜堂",
+            "en": "Sainte-Chapelle"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "雙塔對稱的結構與這座法國塞納河畔的鐘樓地標極為相似。",
+        "hint_en": "Its twin bell towers strongly resemble the landmark cathedral on the Seine River."
+      },
+      "culture_card": {
+        "zh": "河內大教堂是河內最古老的教堂之一，由法國殖民當局建造於毀棄的報天塔原址上，其鐘樓與拱門造型高度致敬巴黎聖母院。",
+        "en": "St. Joseph's Cathedral is one of Hanoi's oldest churches. Built by French authorities on the site of the former Bao Thien Pagoda, its facade reflects Notre-Dame de Paris."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內三十六古街",
+        "en": "Hanoi Old Quarter"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內三十六古街自15世紀以來即是商業重鎮，街道多以「Hàng」字開頭。「Hàng」在越南語中的原始含義是什麼？",
+        "q_en": "Hanoi's Old Quarter has been a commercial hub since the 15th century, with street names starting with 'Hang'. What does 'Hang' originally mean in Vietnamese?",
+        "options": [
+          {
+            "zh": "商品或行會門市",
+            "en": "Merchandise or guild shop"
+          },
+          {
+            "zh": "狹窄的防禦巷弄",
+            "en": "Narrow defense alley"
+          },
+          {
+            "zh": "皇家祭祀通道",
+            "en": "Royal sacrificial pathway"
+          },
+          {
+            "zh": "沿河停泊的碼頭",
+            "en": "Riverside boat dock"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "每個街區在過去皆由特定的工匠行會進駐販售特定貨物。",
+        "hint_en": "Each street was historically designated for a specific guild selling a single type of goods."
+      },
+      "culture_card": {
+        "zh": "「Hàng」意為商品或店鋪。古街依照工匠行會劃分，如 Hàng Bạc（銀器街）、Hàng Gai（絲綢街），反映了河內數百年來的傳統手工業歷史。",
+        "en": "'Hang' translates to merchandise or goods. Each street housed specific artisan guilds, such as Hang Bac (Silver Street) or Hang Gai (Silk Street), reflecting centuries of craftsmanship."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "香蓮烤肉米線店",
+        "en": "Bun Cha Huong Lien"
+      },
+      "area": {
+        "zh": "海華區",
+        "en": "Hai Ba Trung District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內經典美食「烤肉米線（Bún Chả）」在2016年因美國前總統歐巴馬與名廚波登在此用餐而聲名大噪。這道料理傳統上炭烤哪兩種豬肉組合？",
+        "q_en": "Hanoi's iconic dish 'Bun Cha' gained global fame in 2016 when President Obama dined with Anthony Bourdain. What two pork preparations are traditionally charcoal-grilled for this dish?",
+        "options": [
+          {
+            "zh": "豬肉丸與切片五花肉",
+            "en": "Pork patties and sliced pork belly"
+          },
+          {
+            "zh": "豬絞肉與烤豬腳切片",
+            "en": "Minced pork and sliced pig trotter"
+          },
+          {
+            "zh": "豬里肌肉與醃豬皮絲",
+            "en": "Pork tenderloin and shredded pig skin"
+          },
+          {
+            "zh": "豬肋排與香腸切片",
+            "en": "Pork ribs and sliced sausage"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種組合搭配沾醬、青木瓜片與新鮮生菜一同食用。",
+        "hint_en": "This combo is served immersed in a warm dipping sauce with green papaya and fresh herbs."
+      },
+      "culture_card": {
+        "zh": "傳統 Bún chả 由炭火烤製的絞肉餅（Chả viên）與五花肉片（Chả miếng）組成，搭配魚露基底甜酸沾醬與米線，是代表河內午餐飲食文化的靈魂美食。",
+        "en": "Traditional Bun Cha consists of charcoal-grilled pork patties and sliced pork belly served in a diluted fish sauce dipping bowl with rice vermicelli and herbs, representing Hanoi's lunch culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "還劍湖",
+        "en": "Hoan Kiem Lake"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於河內市中心著名的「還劍湖」，其名稱源於十五世紀黎朝開國君主黎利的大劍傳說。根據傳統典故，黎利皇帝在擊退外敵後，將神劍歸還給了哪一位神祇？",
+        "q_en": "Hoan Kiem Lake in central Hanoi gets its name from a 15th-century legend involving King Le Loi. After defeating foreign invaders, to which mythical deity did the king return the magic sword?",
+        "options": [
+          {
+            "zh": "金龜神",
+            "en": "Golden Turtle God"
+          },
+          {
+            "zh": "九尾狐神",
+            "en": "Nine-tailed Fox God"
+          },
+          {
+            "zh": "白虎神",
+            "en": "White Tiger God"
+          },
+          {
+            "zh": "朱雀神",
+            "en": "Vermilion Bird God"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "湖中央建有紀念此傳說的石塔，其名稱與此靈龜有關。",
+        "hint_en": "A small tower in the middle of the lake honors this sacred reptilian deity."
+      },
+      "culture_card": {
+        "zh": "黎太祖黎利借得神劍「順天」擊退明軍，建國後乘船遊湖，金龜神浮出水面收回神劍，此湖因而由「綠水湖」改名為「還劍湖」。",
+        "en": "King Le Loi used the magical sword 'Thuan Thien' to defeat Ming forces. After victory, a golden giant turtle emerged to reclaim the sword, giving the lake its current name."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "文廟－國子監",
+        "en": "Temple of Literature"
+      },
+      "area": {
+        "zh": "棟多區",
+        "en": "Dong Da District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "建於 1070 年的河內文廟－國子監是越南第一所國立大學。院內矗立著數十座雕刻在石龜背上的石碑，這些石碑在當時主要具備什麼歷史與文化功能？",
+        "q_en": "Founded in 1070, Hanoi's Temple of Literature housed Vietnam's first national university. Stone stelae mounted on turtles record various details. What was their main historical purpose?",
+        "options": [
+          {
+            "zh": "刻錄科舉合格進士姓名以表彰功名",
+            "en": "Record names of imperial exam graduates to honor them"
+          },
+          {
+            "zh": "記載皇帝巡幸地方的詔書內容",
+            "en": "Inscribe royal edicts issued during imperial visits"
+          },
+          {
+            "zh": "記錄與外國政府簽訂的貿易協定",
+            "en": "Detail trade agreements signed with foreign nations"
+          },
+          {
+            "zh": "記錄寺廟歷年奉獻者的捐款金額",
+            "en": "List financial donations made by temple patrons"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "石碑上記錄著黎朝與莫朝科舉考試考中的學者姓名與籍貫。",
+        "hint_en": "The stelae list the names and birthplaces of scholars who passed royal examinations."
+      },
+      "culture_card": {
+        "zh": "文廟現存 82 座進士碑，立於石龜背上象徵長壽與堅毅，已被聯合國教科文組織列為世界記憶遺產，記錄了 1442 至 1779 年間的科舉精英。",
+        "en": "The 82 doctorate stelae seated on stone turtles symbolize longevity and honor 1,304 graduates from imperial examinations between 1442 and 1779."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雞蛋咖啡（Café Giảng）",
+        "en": "Egg Coffee (Cafe Giang)"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內知名特色飲品「雞蛋咖啡」最早創立於 1940 年代。當時在索菲特大飯店擔任調酒師的創辦人阮文江，之所以使用打發蛋黃替代牛奶，主要原因為何？",
+        "q_en": "Hanoi's famous egg coffee was created in the 1940s by Nguyen Van Giang, a bartender at the Grand Hotel Metropole. What was the main reason he substituted whisked egg yolks for milk?",
+        "options": [
+          {
+            "zh": "戰時物資匱乏導致鮮奶極度短缺",
+            "en": "Wartime shortages made fresh milk scarce"
+          },
+          {
+            "zh": "皇帝下令禁止民間食用乳製品",
+            "en": "An imperial ban on dairy consumption"
+          },
+          {
+            "zh": "蛋黃能有效消除咖啡豆的毒性",
+            "en": "Egg yolks neutralized coffee bean toxins"
+          },
+          {
+            "zh": "當時蛋黃價格比鮮奶昂貴",
+            "en": "Egg yolks were far pricier than milk"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "第一次法屬印度支那戰爭期間物資匱乏，鮮奶屬於昂貴稀缺物資。",
+        "hint_en": "During the First Indochina War, fresh milk was extremely scarce and expensive."
+      },
+      "culture_card": {
+        "zh": "創辦人將蛋黃與砂糖、煉乳打發成濃稠泡沫浮於濃縮咖啡上，創造出質感滑順如卡布奇諾的獨特風味，成為河內代表性飲食文化。",
+        "en": "Facing milk shortages during wartime, Giang whipped egg yolks with condensed milk and sugar to mimic creamy foam, creating Hanoi's signature beverage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "獨柱寺",
+        "en": "One Pillar Pagoda"
+      },
+      "area": {
+        "zh": "巴亭區",
+        "en": "Ba Dinh District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於巴亭區的獨柱寺建於 1049 年，外形宛如立於池中的一朵蓮花。根據歷史文獻記載，李朝李太宗皇帝當初決定建造這座造形奇特的寺廟，主要源於何種契機？",
+        "q_en": "Built in 1049, the One Pillar Pagoda resembles a lotus blossoming out of a pond. According to historical records, what inspired Emperor Ly Thai Tong to build this uniquely shaped temple?",
+        "options": [
+          {
+            "zh": "夢見觀世音菩薩坐在蓮花上賜予男嬰",
+            "en": "A dream of Avalokiteshvara gifting a son on a lotus"
+          },
+          {
+            "zh": "打勝仗後接收到天帝的石碑神諭",
+            "en": "A divine oracle found on a stele after war victory"
+          },
+          {
+            "zh": "避開紅河大洪水侵襲的防禦考量",
+            "en": "An architectural precaution against severe flooding"
+          },
+          {
+            "zh": "接待來自波斯帝國外交使節的要求",
+            "en": "A special request from visiting Persian ambassadors"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "皇帝因長期無嗣而苦惱，隨後在夢中獲得菩薩感應。",
+        "hint_en": "The childless emperor experienced a vivid dream involving a Buddhist deity."
+      },
+      "culture_card": {
+        "zh": "李太宗夢見觀音菩薩坐在蓮花座上抱著男嬰遞給他，不久後後宮果真誕生皇子，皇帝遂建造獨柱寺以表感恩與虔誠信仰。",
+        "en": "Emperor Ly Thai Tong dreamed of Guan Yin sitting on a lotus and handing him a baby boy. Soon after, a prince was born, prompting the temple's construction."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內陶瓷馬賽克壁畫",
+        "en": "Hanoi Ceramic Mosaic Mural"
+      },
+      "area": {
+        "zh": "西湖區與還劍區",
+        "en": "Tay Ho & Hoan Kiem Districts"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "沿著紅河堤防延伸的「河內陶瓷馬賽克壁畫」全長將近 4 公里，榮獲金氏世界紀錄。這項大規模的公共藝術集體創作工程，當初是為了慶祝河內的哪一個重要事件？",
+        "q_en": "Stretching nearly 4 km along the Red River dike, the Hanoi Ceramic Mosaic Mural holds a Guinness World Record. What major historical event was this project created to commemorate?",
+        "options": [
+          {
+            "zh": "河內建城（昇龍）1000 週年",
+            "en": "The 1000th anniversary of Hanoi (Thang Long)"
+          },
+          {
+            "zh": "越南獨立宣言發表 50 週年",
+            "en": "The 50th anniversary of Vietnam's Independence"
+          },
+          {
+            "zh": "美軍撤離河內 30 週年紀念",
+            "en": "The 30th anniversary of US troop withdrawal"
+          },
+          {
+            "zh": "紅河大洪水防治工程竣工",
+            "en": "The completion of Red River flood defenses"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "紀念 1010 年李太祖遷都昇龍至 2010 年滿一千年的千禧盛事。",
+        "hint_en": "It celebrated the 1000-year mark since Ly Thai To moved the capital in 1010."
+      },
+      "culture_card": {
+        "zh": "壁畫於 2010 年完工，由記者兼藝術家 Nguyễn Thu Thủy 發起，採用越南著名缽場（Bát Tràng）陶瓷村的瓷磚，展示越南歷史與藝術圖騰。",
+        "en": "Completed in 2010 for Hanoi's millenary anniversary, the mural uses tiles from the famous Bat Trang ceramic village to depict Vietnamese historic themes."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "昇龍皇城",
+        "en": "Imperial Citadel of Thang Long"
+      },
+      "area": {
+        "zh": "巴亭區",
+        "en": "Ba Dinh District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西元 1010 年，李朝開國皇帝李太祖決定將首都從華閭遷往今天的河內，並將新首都命名為「昇龍」。根據傳統典故，這個新地名的由來與哪一個景象有關？",
+        "q_en": "In 1010, Emperor Ly Thai To moved the capital from Hoa Lu to modern-day Hanoi, naming it 'Thang Long'. According to legend, what vision inspired this new name?",
+        "options": [
+          {
+            "zh": "看見金龍從紅河騰空升起飛向天空",
+            "en": "A golden dragon soaring into the sky from the river"
+          },
+          {
+            "zh": "看見巨大的鳳凰停棲在大木棉樹上",
+            "en": "A giant phoenix perching on a massive kapok tree"
+          },
+          {
+            "zh": "看見黃金龜在河岸邊留下神秘文字",
+            "en": "A golden turtle writing mystical scripts on the bank"
+          },
+          {
+            "zh": "看見五彩祥雲繞著黃金山峰旋轉",
+            "en": "Five-colored clouds swirling above a golden peak"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「昇龍」（Thăng Long）字面上的意思即為「升起飛翔的巨龍」。",
+        "hint_en": "'Thang Long' translates directly to 'Soaring Dragon'."
+      },
+      "culture_card": {
+        "zh": "李太祖御舟抵達城下時，看見黃龍自舟旁升天，認為此乃天降祥瑞大吉之兆，便將新都命名為「昇龍」，開啟了河內千年的首都歷史。",
+        "en": "When Ly Thai To arrived at the new site, he reported seeing a golden dragon rising into the clouds, taking it as a divine omen to name the city Thang Long."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "聖若瑟天主堂",
+        "en": "St. Joseph Cathedral"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1886 年竣工的聖若瑟天主堂是河內最古老的天主教教堂，擁有濃厚的巴黎聖母院新哥德式風格。這座教堂在十九世紀末興建時，是拆毀了哪一座歷史古蹟後建成的？",
+        "q_en": "Completed in 1886, St. Joseph Cathedral is Hanoi's oldest church, featuring Neo-Gothic architecture. What historic landmark was demolished by French authorities to build it?",
+        "options": [
+          {
+            "zh": "報天塔（報天寺）",
+            "en": "Bao Thien Pagoda"
+          },
+          {
+            "zh": "鎮國寺木塔",
+            "en": "Tran Quoc Wooden Stupa"
+          },
+          {
+            "zh": "昇龍皇城午門",
+            "en": "Meridian Gate of Thang Long"
+          },
+          {
+            "zh": "香寺大雄寶殿",
+            "en": "Main Hall of Perfume Pagoda"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這曾是一座宋代李朝時期興建的名塔古寺，被視為當時安南四大器之一。",
+        "hint_en": "It was an ancient Ly Dynasty pagoda formerly recognized as a major national treasure."
+      },
+      "culture_card": {
+        "zh": "法國殖民當局為了確立統治權威與宣揚天主教信仰，拆毀了已有數百年歷史的李朝報天寺與報天塔，並在其原址上興建了這座新哥德式大教堂。",
+        "en": "Colonial authorities demolished the historic 11th-century Bao Thien Pagoda to clear space for the construction of St. Joseph Cathedral in the late 19th century."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鱧魚鍋（Chả Cá Lả Vọng）",
+        "en": "Cha Ca La Vong"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內百年老店「鱧魚鍋」（Chả Cá Lả Vọng）以薑黃烤魚配蒔蘿聞名。這道名菜的發源地在法治時期除了是餐館外，還曾秘密扮演了何種重要歷史角色？",
+        "q_en": "Hanoi's iconic dish Cha Ca La Vong features turmeric-marinated fish with dill. Beyond being an eatery, what secret historical role did this restaurant play during French colonial rule?",
+        "options": [
+          {
+            "zh": "抗法革命志士秘密籌劃與會面的據點",
+            "en": "A meeting hub for anti-colonial freedom fighters"
+          },
+          {
+            "zh": "印支共產黨秘密印製地下報紙的印刷廠",
+            "en": "A secret printing press for communist underground newspapers"
+          },
+          {
+            "zh": "接收同盟國秘密物資投放的物資轉運站",
+            "en": "A drop-off depot for Allied forces supply air-drops"
+          },
+          {
+            "zh": "逃亡宮廷皇族避難與藏匿金條的秘密金庫",
+            "en": "A safehouse hiding royal refugees and gold reserves"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "店主段氏家族常招待愛國志士，借用餐館熱鬧人潮作為掩護進行秘密討論。",
+        "hint_en": "The Doan family used the busy restaurant traffic as cover to host revolutionaries."
+      },
+      "culture_card": {
+        "zh": "19 世紀末法治時期，段氏家族在客廳門口擺放雕魚神仙「姜太公」（Lả Vọng）雕像作為暗號，此處成為抗法愛國志士密謀交流的秘密聚會所。",
+        "en": "The Doan family hosted anti-French revolutionaries, using the statue of Jiang Ziya (La Vong) outside as a secret signpost for insurgent gatherers."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "龍編橋",
+        "en": "Long Bien Bridge"
+      },
+      "area": {
+        "zh": "龍編區",
+        "en": "Long Bien District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "跨越紅河的「龍編橋」於 1902 年通車，曾以法屬印度支那總督保羅·杜默命名。這座百年的鋼鐵大橋在越戰期間屢遭美軍轟炸卻屢毀屢修，在現代越南歷史中象徵著什麼？",
+        "q_en": "Opened in 1902 across the Red River, Long Bien Bridge was named after Governor Paul Doumer. Repeatedly bombed during the Vietnam War but constantly rebuilt, what does it symbolize in modern history?",
+        "options": [
+          {
+            "zh": "越南人民不屈不撓的精神與堅毅象徵",
+            "en": "The resilience and indomitable spirit of Vietnam"
+          },
+          {
+            "zh": "法越兩國永久和平與外交睦鄰條約",
+            "en": "Permanent Franco-Vietnamese peace and harmony"
+          },
+          {
+            "zh": "十九世紀工業革命在亞洲的最大成就",
+            "en": "The greatest Asian triumph of the Industrial Revolution"
+          },
+          {
+            "zh": "越南封建王朝時期最高超的鋼鐵技術",
+            "en": "Peak steel metallurgy during Vietnam's feudal eras"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "即使橋身斷裂多次，河內市民仍火速搭建臨時橋板維持物資運輸通暢。",
+        "hint_en": "Despite repeated air strikes, locals hastily restored its structure to keep supplies moving."
+      },
+      "culture_card": {
+        "zh": "龍編橋由法國 Daydé & Pillé 公司設計興建，越戰期間是北越物資運輸心臟線。雖慘遭十四次轟炸，河內人仍不屈不撓維修，成為河內堅韌精神的符號。",
+        "en": "Designed by Daydé & Pillé, Long Bien Bridge was a critical supply vein during the Vietnam War. Bombarded 14 times, its resilient restoration embodied Hanoi's toughness."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "昇龍水上木偶劇院",
+        "en": "Thang Long Water Puppet Theatre"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "越南獨特的傳統民間藝術「水上木偶戲」起源於十一世紀的紅河三角洲農村。當初農民在淹水的稻田與池塘中發明這種表演，其最初的社會功能與動機為何？",
+        "q_en": "Vietnam's unique art form, Water Puppetry, originated in the 11th century in the Red River Delta. What was the main initial motivation for farmers to perform puppets on water?",
+        "options": [
+          {
+            "zh": "農閒時的娛樂活動並利用水面掩蓋操控機關",
+            "en": "Post-harvest entertainment while hiding puppet mechanisms"
+          },
+          {
+            "zh": "向神明祈求消災解厄的專用密宗儀式",
+            "en": "An esoteric ritual reserved strictly for warding off demons"
+          },
+          {
+            "zh": "訓練水軍官兵在水下作戰的擬真戰術演練",
+            "en": "Tactical underwater combat training for naval soldiers"
+          },
+          {
+            "zh": "向宮廷官員展示水利工程成果的動態模型",
+            "en": "Dynamic engineering models showcasing irrigation to royalty"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "水面不僅提供了天然的背景舞台，還能隱藏操偶師的雙手與支撐木桿。",
+        "hint_en": "The water surface effectively concealed the rods and levers controlled by puppeteers."
+      },
+      "culture_card": {
+        "zh": "紅河三角洲經常發生水患，農民在淹水稻田中就地取材，利用水面掩蓋木偶底部的拉線與竹竿機關，結合歌謠演繹農耕生活與民間傳說，成為獨一無二的文化遺產。",
+        "en": "Originating in flooded rice paddies, farmers used water to hide the underwater rods and strings controlling puppets. The performances depicted rural life and ancient folklore."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內",
+        "en": "Hanoi"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內市中心的還劍湖傳說與哪位越南歷史君王有關？他在15世紀利用神龜賜予的寶劍擊退明朝軍隊後將劍歸還。",
+        "q_en": "Hoan Kiem Lake in central Hanoi is tied to which Vietnamese king, who returned a magical sword given by a giant turtle after defeating the Ming army in the 15th century?",
+        "options": [
+          {
+            "zh": "黎利 (Lê Lợi)",
+            "en": "Lê Lợi"
+          },
+          {
+            "zh": "丁部領 (Đinh Bộ Lĩnh)",
+            "en": "Đinh Bộ Lĩnh"
+          },
+          {
+            "zh": "李太祖 (Lý Thái Tổ)",
+            "en": "Lý Thái Tổ"
+          },
+          {
+            "zh": "阮惠 (Nguyễn Huệ)",
+            "en": "Nguyễn Huệ"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是後黎朝的開國皇帝，建立了越南歷史上的黎朝。",
+        "hint_en": "He was the founder of the Later Lê Dynasty of Vietnam."
+      },
+      "culture_card": {
+        "zh": "相傳黎利在此湖將神劍歸還給金龜神，「還劍湖」因而得名。湖中的龜塔也成為河內的精神象徵之一。",
+        "en": "Legend says Lê Lợi returned the divine sword to the Golden Turtle God here, naming it 'Lake of the Restored Sword'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內",
+        "en": "Hanoi"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內著名的特色飲品「蛋咖啡」最早是在1940年代因應何種物資短缺，由法式飯店調酒師發明出來的替換方案？",
+        "q_en": "Hanoi's famous Egg Coffee was created in the 1940s by a hotel bartender as an ingenious substitute during a severe shortage of which ingredient?",
+        "options": [
+          {
+            "zh": "鮮牛奶 (Fresh milk)",
+            "en": "Fresh milk"
+          },
+          {
+            "zh": "砂糖 (Granulated sugar)",
+            "en": "Granulated sugar"
+          },
+          {
+            "zh": "咖啡豆 (Coffee beans)",
+            "en": "Coffee beans"
+          },
+          {
+            "zh": "可可粉 (Cocoa powder)",
+            "en": "Cocoa powder"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時因為第一次印度支那戰爭物資匱乏，很難取得乳製品。",
+        "hint_en": "Fresh dairy products were scarce during the First Indochina War."
+      },
+      "culture_card": {
+        "zh": "創始人阮文 Giang 當時在索菲特大都市飯店任職，因缺奶而打發蛋黃加糖與濃縮咖啡結合，創造出濃郁如卡布奇諾的滑順口感。",
+        "en": "Nguyen Van Giang whipped egg yolks with sugar to replace milk, creating a dense, rich froth similar to a cappuccino."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內",
+        "en": "Hanoi"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內著名的歷史地標「一柱寺」興建於11世紀，其獨特的木造單柱結構是為了摹擬哪一種象徵純潔的佛教花卉？",
+        "q_en": "Built in the 11th century, Hanoi's landmark One Pillar Pagoda was designed on a single wooden pillar to resemble which flower symbolic of purity in Buddhism?",
+        "options": [
+          {
+            "zh": "荷花 (Lotus)",
+            "en": "Lotus"
+          },
+          {
+            "zh": "櫻花 (Cherry blossom)",
+            "en": "Cherry blossom"
+          },
+          {
+            "zh": "梅花 (Plum blossom)",
+            "en": "Plum blossom"
+          },
+          {
+            "zh": "蘭花 (Orchid)",
+            "en": "Orchid"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "李太宗因夢見觀音菩薩手抱嬰兒坐在這朵花上升天而建寺。",
+        "hint_en": "Emperor Lý Thái Tông dreamed of Avalokiteshvara seated on this flower before having a son."
+      },
+      "culture_card": {
+        "zh": "一柱寺建於1049年，整座寺廟座落在池塘中央的單一石柱上，宛如一朵從水面綻放盛開的水中荷花。",
+        "en": "Built in 1049, the wooden pagoda sits atop a stone pillar rising out of a pond, mimicking a blooming lotus flower."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內",
+        "en": "Hanoi"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "創建於1070年的河內文廟歷史悠久，除了供奉至聖先師孔子之外，這裡也是越南歷史上的第一座什麼機構？",
+        "q_en": "Founded in 1070, the Temple of Literature in Hanoi honors Confucius and is famous for historically housing Vietnam's very first what?",
+        "options": [
+          {
+            "zh": "國家最高學府國子監 (National university)",
+            "en": "National university"
+          },
+          {
+            "zh": "西式綜合醫院 (Western hospital)",
+            "en": "Western hospital"
+          },
+          {
+            "zh": "外國領事館 (Foreign consulate)",
+            "en": "Foreign consulate"
+          },
+          {
+            "zh": "皇家造幣廠 (Royal mint)",
+            "en": "Royal mint"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這裡是古代越南培養科舉人才與貴族子弟的高等教育場所。",
+        "hint_en": "It was the elite institute for educating mandarins and royal scholars for centuries."
+      },
+      "culture_card": {
+        "zh": "文廟內的「國子監」創立於1076年，廟內保留了82座刻有進士姓名與籍貫的石龜碑，為世界紀錄遺產。",
+        "en": "Established in 1076 inside the temple, Quốc Tử Giám holds 82 turtle steles recording the names of royal examination graduates."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內",
+        "en": "Hanoi"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "公元1010年李太祖將國都遷至河內時，因傳說看見黃金瑞獸騰空飛翔，而將這座新都城命名為什麼？",
+        "q_en": "When Emperor Lý Thái Tổ moved the capital to Hanoi in 1010, he named the new city 'Thăng Long' after seeing a vision of what flying into the sky?",
+        "options": [
+          {
+            "zh": "黃龍 (Golden Dragon)",
+            "en": "Golden Dragon"
+          },
+          {
+            "zh": "鳳凰 (Phoenix)",
+            "en": "Phoenix"
+          },
+          {
+            "zh": "仙鶴 (Crane)",
+            "en": "Crane"
+          },
+          {
+            "zh": "麒麟 (Qilin)",
+            "en": "Qilin"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「Thăng Long」翻譯成中文的意思是「昇龍」。",
+        "hint_en": "'Thăng Long' literally translates to 'Ascending Dragon'."
+      },
+      "culture_card": {
+        "zh": "李太祖遷都華閭至河內時，稱在此看見金龍飛昇，因而將河內古稱命名為「昇龍」，皇城遺跡至今獲選為世界遺產。",
+        "en": "Emperor Lý Thái Tổ saw a golden dragon ascending from the Red River, prompting him to rename the capital Thăng Long."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內",
+        "en": "Hanoi"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "坐落於老城區的聖若瑟大教堂興建於19世紀末，其哥德復興式建築風格主要模仿了法國巴黎的哪一座教堂？",
+        "q_en": "Built in the late 19th century, St. Joseph's Cathedral in Hanoi's Old Quarter was designed in a Neo-Gothic style modeled after which famous church in Paris?",
+        "options": [
+          {
+            "zh": "巴黎聖母院 (Notre-Dame de Paris)",
+            "en": "Notre-Dame de Paris"
+          },
+          {
+            "zh": "聖心堂 (Sacre-Coeur)",
+            "en": "Sacre-Coeur"
+          },
+          {
+            "zh": "聖禮拜堂 (Sainte-Chapelle)",
+            "en": "Sainte-Chapelle"
+          },
+          {
+            "zh": "瑪德蓮教堂 (La Madeleine)",
+            "en": "La Madeleine"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該教堂擁有雙塔鐘樓與鐘樓門面，與巴黎塞納河畔的最著名大教堂極為相似。",
+        "hint_en": "It shares a twin-tower façade similar to the famous landmark on the Seine River."
+      },
+      "culture_card": {
+        "zh": "聖若瑟大教堂於1886年開堂，是河內最古老的教堂，立面雙塔設計幾乎完美縮小複製了巴黎聖母院的樣貌。",
+        "en": "Opened in 1886, St. Joseph's Cathedral is Hanoi's oldest church, featuring twin bell towers resembling Notre-Dame de Paris."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內",
+        "en": "Hanoi"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "越南國寶級傳統表演藝術「水上木偶戲」最早起源於11世紀的紅河三角洲，最初是在什麼場所中演出的？",
+        "q_en": "The traditional Vietnamese water puppetry originated in the Red River Delta in the 11th century. Where were these performances originally held?",
+        "options": [
+          {
+            "zh": "淹水的稻田與池塘 (Flooded rice paddies and ponds)",
+            "en": "Flooded rice paddies and ponds"
+          },
+          {
+            "zh": "皇宮內廷大廳 (Imperial palace halls)",
+            "en": "Imperial palace halls"
+          },
+          {
+            "zh": "佛教寺廟講堂 (Buddhist temple lecture halls)",
+            "en": "Buddhist temple lecture halls"
+          },
+          {
+            "zh": "地方市集廣場 (Marketplace squares)",
+            "en": "Marketplace squares"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "農夫在每年的季風季節與收穫季節後，以自然水面作為表演舞台娛樂鄉里。",
+        "hint_en": "Farmers used the natural water after harvests or rainstorms as a stage to entertain neighbors."
+      },
+      "culture_card": {
+        "zh": "農民站在腰深的水中操控木偶，利用水面掩蓋操控桿與繩索，創造出木偶在水上靈巧躍動的驚奇視覺效果。",
+        "en": "Puppeteers stood waist-deep in water behind screens, hiding bamboo poles to make puppets appear to float on water."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內",
+        "en": "Hanoi"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "跨越紅河的鐵橋「龍編橋」於1902年落成，在法殖時期被稱為印度支那的艾菲爾鐵塔，其最初是以哪位法國總督命名？",
+        "q_en": "Completed in 1902, Long Biên Bridge across the Red River was known as the Eiffel Tower of Indochina. It was originally named after which French Governor-General?",
+        "options": [
+          {
+            "zh": "保羅·杜默 (Paul Doumer)",
+            "en": "Paul Doumer"
+          },
+          {
+            "zh": "雅克·法雷爾 (Jacques Farell)",
+            "en": "Jacques Farell"
+          },
+          {
+            "zh": "羅伯特·布爾布隆 (Robert de Bourboulon)",
+            "en": "Robert de Bourboulon"
+          },
+          {
+            "zh": "亨利·里維耶爾 (Henri Rivière)",
+            "en": "Henri Rivière"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位總督後來返回法國，並於1931年當選為法國總統。",
+        "hint_en": "This Governor-General later returned to France and became the President of France in 1931."
+      },
+      "culture_card": {
+        "zh": "龍編橋由法國 Daydé & Pillé 公司建造，長達1.68公里。日後成為越南戰爭中河內堅韌不拔的重要歷史見證。",
+        "en": "Originally named Paul Doumer Bridge, this 1.68km steel bridge was a marvel of French engineering and a symbol of Hanoi's resilience."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內",
+        "en": "Hanoi"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內著名古街區俗稱「三十六條街」，歷史上每條街道名稱皆以「Hàng」開頭，這個詞在越南語中代表什麼意思？",
+        "q_en": "Hanoi's famous Old Quarter is known for its 36 streets, each historically starting with the word 'Hàng'. What does 'Hàng' mean in Vietnamese?",
+        "options": [
+          {
+            "zh": "商品或行商行業 (Merchandise or Craft Trade)",
+            "en": "Merchandise or Craft Trade"
+          },
+          {
+            "zh": "英雄人物姓名 (Heroic person name)",
+            "en": "Heroic person name"
+          },
+          {
+            "zh": "宗教神祇名稱 (Religious deity name)",
+            "en": "Religious deity name"
+          },
+          {
+            "zh": "數字編號順序 (Sequential numbers)",
+            "en": "Sequential numbers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "例如 Hàng Bạc 意思是銀器街，Hàng Gai 是絲綢街。",
+        "hint_en": "For example, Hàng Bạc means Silver Street, while Hàng Gai means Silk Street."
+      },
+      "culture_card": {
+        "zh": "古街區由工匠行會形成，每條街集中販售特定商品（如鞋、糖、竹器），「Hàng」即代表該街專營的貨品類別。",
+        "en": "Each street was established by craft guilds specializing in specific trades, with 'Hàng' designating the item produced or sold."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內",
+        "en": "Hanoi"
+      },
+      "area": {
+        "zh": "越南",
+        "en": "Vietnam"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在河內民俗傳統與在地禁忌中，逢重要考試或農曆月初時，在地人通常會避免食用哪種食材以防帶來壞運氣？",
+        "q_en": "In local Hanoi folklore and traditional taboos, people strictly avoid eating which food on the first day of the lunar month or before exams to prevent bad luck?",
+        "options": [
+          {
+            "zh": "鴨肉與鴨胎蛋 (Duck meat and Balut)",
+            "en": "Duck meat and Balut"
+          },
+          {
+            "zh": "雞肉絲河粉 (Chicken Pho)",
+            "en": "Chicken Pho"
+          },
+          {
+            "zh": "越南法式麵包 (Bánh mì)",
+            "en": "Bánh mì"
+          },
+          {
+            "zh": "炸春捲 (Fried Spring Rolls)",
+            "en": "Fried Spring Rolls"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "民間有「月初吃這類禽肉會帶來一整個月份霉運」的說法。",
+        "hint_en": "Local proverbs say eating this meat early in the month causes ill fortune throughout the month."
+      },
+      "culture_card": {
+        "zh": "河內人認為鴨肉（Thịt vịt）與鴨胎蛋象徵「散財」與「倒楣（xui xẻo）」，通常只會在月末吃以吃掉壞運，月初及大考前則大忌。",
+        "en": "Duck meat is associated with bad luck in Northern Vietnam, so locals avoid it at the month's start, preferring to eat it only at month-end to 'wash away' bad luck."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "一柱寺",
+        "en": "One Pillar Pagoda"
+      },
+      "area": {
+        "zh": "巴亭區",
+        "en": "Ba Dinh District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "建於11世紀的河內一柱寺造型宛如一朵池中蓮花。請問當初李朝皇帝李太宗建造這座寺廟的主要緣由是什麼？",
+        "q_en": "Built in the 11th century, Hanoi's One Pillar Pagoda resembles a lotus in a pond. What was the primary reason Emperor Ly Thai Tong constructed it?",
+        "options": [
+          {
+            "zh": "夢見觀音菩薩賜子",
+            "en": "Dreaming of Avalokiteshvara granting a son"
+          },
+          {
+            "zh": "慶祝戰勝外族入侵",
+            "en": "Celebrating victory over foreign invaders"
+          },
+          {
+            "zh": "祈求稻米年度豐收",
+            "en": "Praying for an abundant rice harvest"
+          },
+          {
+            "zh": "紀念皇后誕辰紀念",
+            "en": "Commemorating the Empress's birthday"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳說皇帝夢見菩薩坐在蓮花座上抱著一名男孩遞給他。",
+        "hint_en": "Legend says the emperor dreamed of the deity sitting on a lotus holding out a baby boy to him."
+      },
+      "culture_card": {
+        "zh": "一柱寺（Chùa Một Cột）建於1049年，李太宗因久無子嗣，夢見觀音菩薩手抱男嬰坐在蓮花池上。隨後求子得驗，遂興建這座聳立於單一石柱上的蓮花造型寺廟以表達謝意。",
+        "en": "Built in 1049, the One Pillar Pagoda was erected by Emperor Ly Thai Tong. Childless for a long time, he dreamt that Avalokiteshvara gave him a son while seated on a lotus, prompting him to construct this unique lotus-shaped temple."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內文廟",
+        "en": "Temple of Literature"
+      },
+      "area": {
+        "zh": "棟多區",
+        "en": "Dong Da District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內文廟於1070年由李聖宗創立，院內立有許多刻著科舉合格者姓名的石龜碑。請問這座建築歷史上的重要功能為何？",
+        "q_en": "Founded in 1070 by King Ly Thanh Tong, the Temple of Literature houses stone steles on turtles. What was its historically significant role?",
+        "options": [
+          {
+            "zh": "越南第一所皇家國子監",
+            "en": "Vietnam's first national university"
+          },
+          {
+            "zh": "典藏佛教經書的總寺",
+            "en": "Central repository for Buddhist scriptures"
+          },
+          {
+            "zh": "法治時代的最高法院",
+            "en": "Supreme Court during colonial era"
+          },
+          {
+            "zh": "接待外國使節的賓館",
+            "en": "Royal guesthouse for foreign envoys"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座建築最初祭祀孔子，並於此培養國家菁英人才。",
+        "hint_en": "Initially dedicated to Confucius, this site was used to educate the nation's elite scholars."
+      },
+      "culture_card": {
+        "zh": "河內文廟（Văn Miếu）於1076年設立了越南首座國立大學「國子監」（Quốc Tử Giám）。院內的82座進士碑立於石龜之上，記錄了1442至1779年間科舉合格者的姓名，象徵對知識與教育的至高尊重。",
+        "en": "The Temple of Literature hosted Vietnam's first national university, Quoc Tu Giam, founded in 1076. The 82 doctor steles atop stone turtles record the names of exam graduates from 1442 to 1779, honoring academic achievements."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雞蛋咖啡發源地",
+        "en": "Giang Cafe"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內獨特的「雞蛋咖啡」口感濃醇，深受遊客喜愛。請問1940年代當初創辦人研發出這種調飲的主要歷史背景原因為何？",
+        "q_en": "Hanoi's iconic egg coffee is rich and creamy. What was the historical background behind its invention by the founder in the 1940s?",
+        "options": [
+          {
+            "zh": "戰爭期間鮮奶嚴重短缺",
+            "en": "Severe fresh milk shortage during war"
+          },
+          {
+            "zh": "皇帝下令開發宮廷甜品",
+            "en": "Royal decree to create palace desserts"
+          },
+          {
+            "zh": "為了掩蓋劣質豆的苦味",
+            "en": "To mask the bitterness of bad beans"
+          },
+          {
+            "zh": "順應法國人的節慶習俗",
+            "en": "Following a French holiday custom"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "創辦人阮文江當時在索菲特傳奇大飯店擔任調酒師，因為某種乳製品難以取得而發明替換法。",
+        "hint_en": "Founder Nguyen Van Giang, a bartender at the Sofitel Metropole, used an alternative because a daily dairy product was scarce."
+      },
+      "culture_card": {
+        "zh": "雞蛋咖啡（Cà phê trứng）由阮文江（Nguyen Van Giang）於1946年第一次法越戰爭期間發明。當時鮮奶極度短缺，他便將打發的蛋黃與濃縮牛奶結合，倒入濃烈黑咖啡中，創造出帶有卡士達質感的河內代表性飲品。",
+        "en": "Egg coffee was invented in 1946 by Nguyen Van Giang during the First Indochina War. Facing a severe fresh milk shortage, he whipped egg yolks with condensed milk as a substitute, crafting a creamy, custard-like Hanoi delicacy."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "還劍湖",
+        "en": "Hoan Kiem Lake"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "還劍湖是河內市中心的核心地標，其名稱源於15世紀黎太祖黎利的神話傳說。請問他當初將什麼物品歸還給神龜？",
+        "q_en": "Hoan Kiem Lake is a central landmark in Hanoi. Its name originates from a 15th-century legend of Emperor Le Loi. What object did he return to the Golden Turtle God?",
+        "options": [
+          {
+            "zh": "驅逐外敵的順天神劍",
+            "en": "The magical sword used to fight invaders"
+          },
+          {
+            "zh": "傳國玉璽與黃金印信",
+            "en": "The imperial jade seal and gold stamp"
+          },
+          {
+            "zh": "鎮壓水災的碧玉神笛",
+            "en": "The jade flute used to calm floods"
+          },
+          {
+            "zh": "象徵王權的黃金寶冠",
+            "en": "The golden crown symbolizing royalty"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這件兵器幫助他成功擊退了明朝軍隊。",
+        "hint_en": "This weapon helped him successfully defeat the Ming dynasty invaders."
+      },
+      "culture_card": {
+        "zh": "還劍湖（Hồ Hoàn Kiếm）意為「歸還神劍之湖」。傳說15世紀黎朝開國君主黎利借助神龜借給他的「順天劍」擊退明軍後，在此遊湖時金龜神浮出水面收回神劍，故得此名。",
+        "en": "Hoan Kiem Lake translates to 'Lake of the Restored Sword.' Legend holds that Emperor Le Loi used a magical sword granted by the Golden Turtle God to defeat Ming invaders, later returning the sword to the turtle in this lake."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "聖若瑟天主堂",
+        "en": "St. Joseph's Cathedral"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內聖若瑟天主堂擁有哥德復興式建築風格。請問這座教堂在19世紀末興建時，曾拆毀了當地原本的什麼重要建築歷史遺址？",
+        "q_en": "St. Joseph's Cathedral features Neo-Gothic architecture. When built in the late 19th century, what historic site was demolished to make room for it?",
+        "options": [
+          {
+            "zh": "報天塔與報恩寺遺跡",
+            "en": "Bao Thien Tower and Bao En Temple site"
+          },
+          {
+            "zh": "李朝時期皇宮東側廂房",
+            "en": "East wing of the Ly Dynasty palace"
+          },
+          {
+            "zh": "鎮國寺的木造十三層塔",
+            "en": "Tran Quoc Pagoda's 13-story wooden tower"
+          },
+          {
+            "zh": "昇龍城古老北門防禦塔",
+            "en": "Ancient North Gate tower of Thang Long"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "被拆除的是一座李朝時期興建、曾高達幾十公尺的著名佛教古塔與寺院。",
+        "hint_en": "The destroyed site was a famous Buddhist pagoda tower and temple complex dating back to the Ly Dynasty."
+      },
+      "culture_card": {
+        "zh": "聖若瑟天主堂於1886年完工，模仿巴黎聖母院風格建造。然而，法國殖民當局在興建前拆毀了建於1057年的「報天塔」（Tháp Báo Thiên）與報恩寺遺址，這段歷史紀錄了殖民擴張對本土古蹟的破壞。",
+        "en": "Completed in 1886, St. Joseph's Cathedral was modeled after Notre-Dame de Paris. However, French colonial authorities destroyed the historic 11th-century Bao Thien Tower and temple complex to build it, marking a poignant chapter in Hanoi's history."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "昇龍水上木偶劇院",
+        "en": "Thang Long Water Puppet Theatre"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "水上木偶戲是越南國寶級傳統表演，起源於紅河三角洲地區。請問最初當地農民是在什麼環境與契機下發展出這種藝術形式？",
+        "q_en": "Water puppetry is a Vietnamese traditional art originating in the Red River Delta. Under what conditions did local farmers originally develop this art?",
+        "options": [
+          {
+            "zh": "淹水的稻田與淹水池塘中",
+            "en": "In flooded rice paddies and ponds"
+          },
+          {
+            "zh": "皇家宮廷池塘的慶典活動",
+            "en": "During festivals in royal palace ponds"
+          },
+          {
+            "zh": "沿海漁船上的海上娛樂",
+            "en": "As maritime entertainment on fishing boats"
+          },
+          {
+            "zh": "山區溪流中的祭祀儀式",
+            "en": "During ritual ceremonies in mountain streams"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "農夫在季節性水患或收成後利用現成的積水水池娛樂大家。",
+        "hint_en": "Farmers used flooded fields after harvests to entertain their community."
+      },
+      "culture_card": {
+        "zh": "水上木偶戲（Múa rối nước）起源於11世紀的紅河三角洲。每當季風季水稻田淹水時，農民站在水中隱藏在竹簾後，利用長竹竿與繩索操縱水面上的木偶，演出神話傳說與農家日常生活。",
+        "en": "Water puppetry originated in the 11th century in the Red River Delta. During seasonal floods, farmers stood waist-deep in water behind bamboo screens, manipulating puppets over the water using long poles to portray folklore and rural life."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "龍編橋",
+        "en": "Long Bien Bridge"
+      },
+      "area": {
+        "zh": "龍編區",
+        "en": "Long Bien District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "橫跨紅河的龍編橋建於法國殖民時期，曾是印度支那最長的鐵橋。請問這座鋼鐵大橋在建橋時採用了哪種獨特的結構特色？",
+        "q_en": "Spanning the Red River, Long Bien Bridge was built during the French colonial era. What unique structural feature characterized its original design?",
+        "options": [
+          {
+            "zh": "懸臂式鋼鐵結構設計",
+            "en": "Cantilever steel truss structure design"
+          },
+          {
+            "zh": "雙層旋轉式開合橋面",
+            "en": "Double-deck rotating bascule bridge"
+          },
+          {
+            "zh": "純石砌拱橋無鋼筋加固",
+            "en": "Pure stone arch without steel reinforcement"
+          },
+          {
+            "zh": "全吊索式鋼纜懸索橋",
+            "en": "Fully suspended cable-stayed bridge"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該橋經常被誤傳為艾菲爾設計，其懸臂鋼樑交錯宛如龍脊。",
+        "hint_en": "Often misattributed to Eiffel, it features cantilevered steel spans resembling a dragon spine."
+      },
+      "culture_card": {
+        "zh": "龍編橋（Cầu Long Biên）於1902年通車，由法國Daydé & Pillé公司興建，採用懸臂鋼樑設計。這座大橋在越戰期間多次遭美軍轟炸又反覆修復，被稱為河內「不屈不撓」的精神象徵。",
+        "en": "Opened in 1902, the Long Bien Bridge was built by the French company Daydé & Pillé using steel cantilevers. Heavily bombed during the Vietnam War and repeatedly restored, it stands as a symbol of Hanoi's resilience."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "昇龍皇城",
+        "en": "Imperial Citadel of Thang Long"
+      },
+      "area": {
+        "zh": "巴亭區",
+        "en": "Ba Dinh District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1010年李太宗將首都遷至此地並命名為「昇龍」。請問「昇龍（Thăng Long）」這個地名的歷史由來與什麼傳說景觀有關？",
+        "q_en": "In 1010, King Ly Thai To moved the capital here and named it Thang Long. What legend inspired the historical origin of the name 'Thang Long'?",
+        "options": [
+          {
+            "zh": "看見黃龍自紅河騰空飛升",
+            "en": "Seeing a golden dragon soar into the sky"
+          },
+          {
+            "zh": "神龜在湖中吐出金光龍氣",
+            "en": "Golden turtle breathing dragon aura in the lake"
+          },
+          {
+            "zh": "山脈地形宛如巨龍盤旋",
+            "en": "Mountain terrain resembling a coiling dragon"
+          },
+          {
+            "zh": "天降祥雲化作雙龍拱月",
+            "en": "Auspicious clouds turning into twin dragons"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "國王在皇家船隻抵達新都岸邊時，看到了象徵吉祥的神獸飛向空中。",
+        "hint_en": "The king saw a mythical auspicious creature soaring into the air when his boat arrived."
+      },
+      "culture_card": {
+        "zh": "1010年李太祖（Ly Thai To）將首都從華閭遷至大羅時，傳說他在紅河岸邊親眼目睹一條黃龍飛升入天，認為是極佳祥兆，便將新都命名為「昇龍」（Thăng Long），即今河內。",
+        "en": "When King Ly Thai To relocated the capital from Hoa Lu in 1010, he reportedly saw a golden dragon ascending into the sky over the Red River. Taking this as an auspicious sign, he named the new capital 'Thang Long' (Ascending Dragon)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內古街區（三十六條街）",
+        "en": "Hanoi Old Quarter"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內老城區以「三十六條街」聞名，多數街道名稱開頭帶有「Hàng」字。請問這個「Hàng」字在歷史傳統上代表什麼含義？",
+        "q_en": "Hanoi's Old Quarter is famous for its '36 Streets,' with most street names starting with 'Hàng'. What does 'Hàng' historically represent?",
+        "options": [
+          {
+            "zh": "特定商品或行會手工業",
+            "en": "Specific merchandise or craft guild"
+          },
+          {
+            "zh": "殖民時期軍隊駐紮營區",
+            "en": "Colonial military encampment area"
+          },
+          {
+            "zh": "歷史上幾位著名將領姓氏",
+            "en": "Surnames of famous historical generals"
+          },
+          {
+            "zh": "皇家供奉神明的水陸廟宇",
+            "en": "Water and land temples for royal deities"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「Hàng」的意思是「貨物」或「店舖」，例如 Hàng Bạc 是銀器街。",
+        "hint_en": "'Hàng' means merchandise or store; for example, Hàng Bạc translates to Silver Street."
+      },
+      "culture_card": {
+        "zh": "河內古街區自15世紀起發展出工匠與商人的專門行會區。「Hàng」在越南語中意為「商品」或「店鋪」，街道常以販售項目命名，如 Hàng Bạc（銀器街）、Hàng Bông（棉花街），反映了昔日集散市場的盛況。",
+        "en": "Since the 15th century, Hanoi's Old Quarter has been organized around artisan guilds. 'Hàng' translates to 'merchandise' or 'craft.' Streets were named after their traded goods, such as Hàng Bạc (Silver Street) or Hàng Bông (Cotton Street)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鎮國寺",
+        "en": "Tran Quoc Pagoda"
+      },
+      "area": {
+        "zh": "西湖區",
+        "en": "Tay Ho District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於西湖畔的鎮國寺是河內最古老的寺廟，庭院中有一棵神聖的菩提樹。請問這棵菩提樹的歷史來源為何？",
+        "q_en": "Located on West Lake, Tran Quoc Pagoda is Hanoi's oldest temple. It features a sacred Bodhi tree in its courtyard. What is its historical origin?",
+        "options": [
+          {
+            "zh": "1959年印度總統贈送的剪枝",
+            "en": "A cutting gifted by India's President in 1959"
+          },
+          {
+            "zh": "李朝開國皇帝親手栽種古樹",
+            "en": "Ancient tree planted by the Ly founder"
+          },
+          {
+            "zh": "法國殖民政府引進的植物",
+            "en": "Plant species introduced by French colonizers"
+          },
+          {
+            "zh": "泰國國王於建寺時特別獻贈",
+            "en": "Special gift from the King of Thailand at foundation"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這棵樹分枝自釋迦牟尼佛得道的印度菩提樹本株。",
+        "hint_en": "This tree grew from a cutting taken from the original Bodhi tree under which the Buddha achieved enlightenment."
+      },
+      "culture_card": {
+        "zh": "鎮國寺庭院中的菩提樹，是1959年印度總統拉傑德拉·普拉薩德（Rajendra Prasad）訪越時所贈送。該樹分枝來自印度佛陀得道的原始菩提樹枝條，具有至高無上的宗教象徵意義。",
+        "en": "The Bodhi tree at Tran Quoc Pagoda was a gift from Indian President Rajendra Prasad during his visit in 1959. It was grafted from the original sacred Bodhi tree in Bodh Gaya, India, under which the Buddha attained enlightenment."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "還劍湖",
+        "en": "Hoan Kiem Lake"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "傳說中15世紀黎朝開國君主黎利在還劍湖將神劍歸還給哪一位神靈，此湖因而得名「還劍湖」？",
+        "q_en": "According to 15th-century legend, Emperor Le Loi returned a magical sword to which deity at this lake?",
+        "options": [
+          {
+            "zh": "金龜神",
+            "en": "Golden Turtle God"
+          },
+          {
+            "zh": "九尾狐神",
+            "en": "Nine-tailed Fox God"
+          },
+          {
+            "zh": "白馬神",
+            "en": "White Horse God"
+          },
+          {
+            "zh": "赤龍神",
+            "en": "Red Dragon God"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這隻神獸在越南文化中象徵長壽與神聖，湖中甚至建有以牠命名的塔。",
+        "hint_en": "This sacred creature symbolizes longevity in Vietnamese culture and has a tower named after it in the lake."
+      },
+      "culture_card": {
+        "zh": "還劍湖舊稱綠水湖。傳說黎朝開國皇帝黎利靠神劍擊退明軍後，在此游湖時遇金龜神要求歸還神劍，因而改名還劍湖，湖中的龜塔也成為河內精神象徵。",
+        "en": "Formerly known as Luc Thuy Lake, it was renamed after Emperor Le Loi returned a sacred sword to the Golden Turtle God following his victory over Ming forces. Turtle Tower remains a Hanoi icon."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "一柱寺",
+        "en": "One Pillar Pagoda"
+      },
+      "area": {
+        "zh": "巴亭區",
+        "en": "Ba Dinh District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內著名地標「一柱寺」興建於11世紀李朝，其獨特的單柱水池造型係模仿哪種象徵純潔的植物？",
+        "q_en": "Built in the 11th century during the Ly Dynasty, the iconic structure of the One Pillar Pagoda was designed to resemble which flower?",
+        "options": [
+          {
+            "zh": "牡丹花",
+            "en": "Peony"
+          },
+          {
+            "zh": "蓮花",
+            "en": "Lotus"
+          },
+          {
+            "zh": "桃花",
+            "en": "Peach Blossom"
+          },
+          {
+            "zh": "梅花",
+            "en": "Plum Blossom"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這種花卉生長於水中，也是越南的國花與佛教純潔的象徵。",
+        "hint_en": "This aquatic flower is Vietnam's national flower and a Buddhist symbol of purity."
+      },
+      "culture_card": {
+        "zh": "一柱寺由李太宗於1049年建造。相傳皇帝年老無子，夢見觀音菩薩手抱男嬰坐在蓮花台上，隨後得子，便下令建造這座立於獨柱之上、形如水中蓮花的寺廟。",
+        "en": "Built by Emperor Ly Thai Tong in 1049 after dreaming of Avalokiteshvara handing him a baby boy while seated on a lotus, the pagoda was designed to look like a lotus blossoming from a pond."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "昇龍皇城",
+        "en": "Imperial Citadel of Thang Long"
+      },
+      "area": {
+        "zh": "巴亭區",
+        "en": "Ba Dinh District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西元1010年李太祖將首都遷至河內，因傳說看見黃龍騰空飛起而將此地命名為「昇龍」，即今日何處？",
+        "q_en": "In 1010, Emperor Ly Thai To moved the capital to Hanoi and named it 'Thang Long' after seeing a golden dragon ascend. What site is this?",
+        "options": [
+          {
+            "zh": "古螺城",
+            "en": "Co Loa Citadel"
+          },
+          {
+            "zh": "西都城",
+            "en": "Tay Do Citadel"
+          },
+          {
+            "zh": "昇龍皇城",
+            "en": "Imperial Citadel of Thang Long"
+          },
+          {
+            "zh": "順化皇城",
+            "en": "Hue Imperial City"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "這座世界文化遺產至今仍保留著千年歷史的城門與遺跡。",
+        "hint_en": "This UNESCO World Heritage site retains ancient gates and architectural relics."
+      },
+      "culture_card": {
+        "zh": "李太祖於1010年將首都從華閭遷至河內，稱其為「昇龍」（意為騰飛的巨龍）。昇龍皇城連續多個世紀作為越南政經中心，於2010年被列入世界文化遺產。",
+        "en": "Emperor Ly Thai To relocated the capital from Hoa Lu to Hanoi in 1010, naming it Thang Long ('Ascending Dragon'). It served as the political center for centuries and became a UNESCO site in 2010."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "文廟-國子監",
+        "en": "Temple of Literature"
+      },
+      "area": {
+        "zh": "董多區",
+        "en": "Dong Da District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內文廟創立於11世紀，為越南第一所國家學府，寺內立有許多石龜背負的石碑，主要記錄了什麼？",
+        "q_en": "Established in the 11th century as Vietnam's first national university, what do the stone stelae resting on turtle backs at the Temple of Literature record?",
+        "options": [
+          {
+            "zh": "歷代皇帝功績",
+            "en": "Imperial Feats"
+          },
+          {
+            "zh": "戰役戰功清單",
+            "en": "Military Victories"
+          },
+          {
+            "zh": "佛經與道教咒語",
+            "en": "Buddhist Texts"
+          },
+          {
+            "zh": "科舉進士姓名",
+            "en": "Names of Royal Exam Graduates"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "這些石碑用來榮耀通過國家最高考試並取得功名的學子。",
+        "hint_en": "These stelae honor scholars who passed the prestigious royal examinations."
+      },
+      "culture_card": {
+        "zh": "河內文廟建於1070年，祭祀孔子，並於1076年設立國子監。院內的「進士碑」共82座，立於石龜背上，記載了15至18世紀科舉考試過關的進士名冊。",
+        "en": "Built in 1070 to honor Confucius, it housed Vietnam's first university in 1076. The 82 Doctor's Stelae atop stone turtles record the names of successful civil service exam graduates from 1484 to 1780."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "昇龍水上木偶劇院",
+        "en": "Thang Long Water Puppet Theatre"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "越南國寶級傳統表演藝術「水上木偶戲」最早起源於紅河三角洲，最初是農民在什麼情境下發展出來的？",
+        "q_en": "Where did performers originally stage the unique Vietnamese traditional art of water puppetry in the Red River Delta?",
+        "options": [
+          {
+            "zh": "稻田淹水休耕時",
+            "en": "Flooded rice paddies during downtime"
+          },
+          {
+            "zh": "皇宮御花園池塘",
+            "en": "Royal palace gardens"
+          },
+          {
+            "zh": "寺廟祝壽法會中",
+            "en": "Temple birthday ceremonies"
+          },
+          {
+            "zh": "海邊漁民祭海儀式",
+            "en": "Coastal fishing rituals"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與農民日常的農墾生活及雨季積水密切相關。",
+        "hint_en": "It is closely related to rice farming and seasonal flooding in rural villages."
+      },
+      "culture_card": {
+        "zh": "水上木偶戲源自11世紀紅河三角洲的水稻文化。農民在雨季稻田淹水休耕時，站在水中操縱木偶表演娛樂鄉里，後來演變為越南最具特色的國寶級民俗藝能。",
+        "en": "Originating in the 11th century in the Red River Delta, farmers stood waist-deep in flooded rice paddies to manipulate wooden puppets, turning seasonal floods into artistic entertainment."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "Giang Cafe",
+        "en": "Giang Cafe"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內特色美食「雞蛋咖啡」於1940年代由阮文江發明，當時是因為缺乏哪種原料才以蛋黃打發替代？",
+        "q_en": "Created in the 1940s by Nguyen Van Giang, egg coffee was invented as a substitute due to a war shortage of which ingredient?",
+        "options": [
+          {
+            "zh": "鮮奶油",
+            "en": "Fresh Cream"
+          },
+          {
+            "zh": "鮮牛奶",
+            "en": "Fresh Milk"
+          },
+          {
+            "zh": "蔗糖",
+            "en": "Cane Sugar"
+          },
+          {
+            "zh": "椰奶",
+            "en": "Coconut Milk"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "法屬時期這類乳品非常稀缺，因此調酒師創常用蛋黃打發出濃稠奶泡感。",
+        "hint_en": "Dairy was scarce during the war, so an bartender whipped egg yolks to recreate a creamy foam."
+      },
+      "culture_card": {
+        "zh": "1946年第一次印度支那戰爭期間，在索菲特傳奇大飯店擔任調酒師的阮文江因鮮奶短缺，創新使用蛋黃、糖與煉乳打發成濃稠泡沫加入咖啡，發明了經典的河內雞蛋咖啡。",
+        "en": "During milk shortages in 1946, bartender Nguyen Van Giang whipped egg yolk with sugar and condensed milk as a milk substitute, creating Hanoi's famous Egg Coffee (Cà phê trứng)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內老城區",
+        "en": "Hanoi Old Quarter"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "河內三十六古街的街道名稱多以「Hang」開頭，這個詞在越南語中的原始含意指的是什麼？",
+        "q_en": "In the Hanoi Old Quarter, most street names begin with the prefix 'Hang'. What did this word originally signify?",
+        "options": [
+          {
+            "zh": "工匠的姓氏",
+            "en": "Artisans' surnames"
+          },
+          {
+            "zh": "運河航道名稱",
+            "en": "Canal route names"
+          },
+          {
+            "zh": "販售的商品名稱",
+            "en": "Merchandise names"
+          },
+          {
+            "zh": "防衛城門編號",
+            "en": "Defensive gate numbers"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "例如 Hang Bac 意為銀器街、Hang Gai 意為絲綢街。",
+        "hint_en": "For example, Hang Bac meant Silver Street and Hang Gai meant Silk Street."
+      },
+      "culture_card": {
+        "zh": "「Hang」在越南語中意為「商品」或「店鋪」。三十六古街自15世紀以來是工匠與商人按行業聚居之處，每條街均以當時販售的專業商品命名（如打鐵、鞋履、絲綢等）。",
+        "en": "The prefix 'Hang' translates to 'merchandise' or 'shop'. Since the 15th century, craft guilds settled on specific streets named after their main trade (e.g., Hang Bac for silver, Hang Gai for silk)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "聖若瑟大教堂",
+        "en": "St. Joseph's Cathedral"
+      },
+      "area": {
+        "zh": "還劍區",
+        "en": "Hoan Kiem District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "興建於1886年的河內聖若瑟大教堂採取新哥德式建築風格，其外觀設計主要參考了法國哪座著名教堂？",
+        "q_en": "Built in 1886 in Neo-Gothic style, the facade of St. Joseph's Cathedral in Hanoi was heavily inspired by which famous French cathedral?",
+        "options": [
+          {
+            "zh": "巴黎聖母院",
+            "en": "Notre-Dame de Paris"
+          },
+          {
+            "zh": "夏特爾大教堂",
+            "en": "Chartres Cathedral"
+          },
+          {
+            "zh": "蘭斯大教堂",
+            "en": "Reims Cathedral"
+          },
+          {
+            "zh": "斯特拉斯堡大教堂",
+            "en": "Strasbourg Cathedral"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座法國地標擁有標誌性的雙鐘樓與玫瑰花窗，也是雨果小說的主角場所。",
+        "hint_en": "This famous landmark in Paris features twin bell towers and rose windows."
+      },
+      "culture_card": {
+        "zh": "聖若瑟大教堂是河內最古老的教堂，於1886年聖誕節落成。其雙塔與方形正面風格模仿了巴黎聖母院，建築基地原為越南歷史悠久的報天寺遺跡。",
+        "en": "Opened on Christmas Day 1886, St. Joseph's Cathedral was designed to resemble Notre-Dame de Paris. It was built over the ruins of the ancient Bao Thien Pagoda."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "龍編橋",
+        "en": "Long Bien Bridge"
+      },
+      "area": {
+        "zh": "龍編區",
+        "en": "Long Bien District"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "跨越紅河的龍編橋於法治時期興建完成，曾是法屬印度支那最長的橋梁，請問民間常誤傳其設計者為誰？",
+        "q_en": "Spanning the Red River, the Long Bien Bridge was built during French rule. Popular myth often incorrectly attributes its design to whom?",
+        "options": [
+          {
+            "zh": "勒·柯比意",
+            "en": "Le Corbusier"
+          },
+          {
+            "zh": "奧古斯特·羅丹",
+            "en": "Auguste Rodin"
+          },
+          {
+            "zh": "保羅·杜默",
+            "en": "Paul Doumer"
+          },
+          {
+            "zh": "居斯塔夫·艾菲爾",
+            "en": "Gustave Eiffel"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "這位著名的法國工程師以設計巴黎最具代表性的鐵塔而聞名於世。",
+        "hint_en": "This French engineer is world-famous for designing Paris's iconic iron tower."
+      },
+      "culture_card": {
+        "zh": "龍編橋由法國 Daydé & Pillé 公司於1898-1902年間興建，民間常因鋼鐵懸臂結構而誤傳為艾菲爾（Eiffel）設計。這座橋在越戰期間屢遭轟炸卻始終屹立不搖，被譽為河內不屈精神的象徵。",
+        "en": "Built between 1898 and 1902 by French firm Daydé & Pillé, popular myth wrongly attributes it to Gustave Eiffel. Repeatedly bombed during the Vietnam War, it remains a symbol of Hanoi's resilience."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "han_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "河內年節文化",
+        "en": "Hanoi Tet Culture"
+      },
+      "area": {
+        "zh": "全區",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/hanoi/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在河內傳統文化與農曆過年期間，當地民眾習慣購買枝頭帶有綠葉與幼果的哪種植物擺放家中以祈求吉利？",
+        "q_en": "During Tet (Lunar New Year) in Hanoi, locals traditionally buy potted trees with ripe fruit and green leaves to bring prosperity. Which tree is it?",
+        "options": [
+          {
+            "zh": "蘋果樹",
+            "en": "Apple tree"
+          },
+          {
+            "zh": "金桔樹",
+            "en": "Kumquat tree"
+          },
+          {
+            "zh": "石榴樹",
+            "en": "Pomegranate tree"
+          },
+          {
+            "zh": "檸檬樹",
+            "en": "Lemon tree"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這種柑橘類植物滿樹黃澄澄的果實，象徵豐收、富貴與子孫繁衍。",
+        "hint_en": "This citrus tree with bright orange fruit symbolizes wealth, luck, and fertility."
+      },
+      "culture_card": {
+        "zh": "北部越南（如河內）過年時家家戶戶必擺放「金桔樹」與「桃花」。結滿果實的金桔象徵五福臨門與多子多孫；相較之下，南部越南過年則偏好擺放黃色的梅花（Hoa Mai）。",
+        "en": "In Northern Vietnam (Hanoi), kumquat trees and peach blossoms (Hoa Dao) are essential for Tet celebrations. The fruit-laden kumquat tree symbolizes prosperity, fertility, and happiness for the family."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

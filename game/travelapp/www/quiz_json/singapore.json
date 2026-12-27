@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "sin_hc027",
+    "sin_hc022",
+    "sin_hc013",
+    "sin_hc015",
+    "sin_hc026",
+    "sin_hc018",
+    "sin_hc047",
+    "sin_hc012",
+    "sin_hc034",
+    "sin_hc017",
+    "sin_hc020",
+    "sin_hc045",
+    "sin_hc025",
+    "sin_hc031",
+    "sin_hc050",
     "sin_321",
     "sin_221",
     "sin_417",
@@ -96,22 +111,7 @@
     "sin_143",
     "sin_498",
     "sin_444",
-    "sin_400",
-    "sin_038",
-    "sin_266",
-    "sin_167",
-    "sin_193",
-    "sin_253",
-    "sin_214",
-    "sin_134",
-    "sin_490",
-    "sin_208",
-    "sin_455",
-    "sin_258",
-    "sin_149",
-    "sin_051",
-    "sin_481",
-    "sin_276"
+    "sin_400"
   ],
   "spots": [
     {
@@ -30855,6 +30855,3056 @@
         "tip_zh": "份量與飽足感較足｜建議先抓好食量再加點配菜或主食（可點：黑胡椒螃蟹）",
         "tip_en": "Suited for a full meal or sharing · Pair mains with a refreshing drink or soup (Focus: fresh seafood)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "sin_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "魚尾獅公園",
+        "en": "Merlion Park"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "Downtown Core"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "根據十七世紀《馬來紀年》記載，十三世紀的蘇門答臘王子桑尼拉烏他馬來到這座島嶼時，因目睹何種野生動物而將此地命名為「Singapura」（獅城）？",
+        "q_en": "According to the Malay Annals, which wild animal did Prince Sang Nila Utama spot upon arriving on the island in the 13th century, leading to the name Singapura?",
+        "options": [
+          {
+            "zh": "獅子",
+            "en": "Lion"
+          },
+          {
+            "zh": "孟加拉虎",
+            "en": "Bengal Tiger"
+          },
+          {
+            "zh": "海豚",
+            "en": "Dolphin"
+          },
+          {
+            "zh": "巨蜥",
+            "en": "Monitor Lizard"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座城市的英文名稱 Singapore 即衍生自梵文中的「獅子」（Singa）與「城」（Pura）。",
+        "hint_en": "The name Singapore derives from the Sanskrit words 'Singa' (lion) and 'Pura' (city)."
+      },
+      "culture_card": {
+        "zh": "傳說桑尼拉烏他馬王子看見的其實可能是馬來亞虎而非獅子，因為新加坡歷史上並無原生獅子。然而「獅城」名稱自此沿用至今，魚尾獅也成為象徵新加坡漁村過去與獅城傳奇的國家標誌。",
+        "en": "Legend says Prince Sang Nila Utama likely saw a Malayan tiger, as lions were not native to Singapore. However, the name stuck, and the Merlion was created to symbolize Singapore's fishing origins and lion city legend."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "牛車水美食街",
+        "en": "Chinatown Food Street"
+      },
+      "area": {
+        "zh": "牛車水",
+        "en": "Chinatown"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡國菜「海南雞飯」是由早年來自海南島的移民傳入並改良。請問當初海南移民在炊煮雞飯時，習慣加入哪種在地植物葉片以提升獨特香氣？",
+        "q_en": "Hainanese chicken rice was introduced and adapted by immigrants in Singapore. Which local plant leaf did cooks add to the rice to create its distinct aromatic flavor?",
+        "options": [
+          {
+            "zh": "香茅葉",
+            "en": "Lemongrass leaf"
+          },
+          {
+            "zh": "斑蘭葉",
+            "en": "Pandan leaf"
+          },
+          {
+            "zh": "咖哩葉",
+            "en": "Curry leaf"
+          },
+          {
+            "zh": "薄荷葉",
+            "en": "Mint leaf"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這種綠色葉片在東南亞甜點與料理中極為常見，帶有特殊的甜香芋香味。",
+        "hint_en": "This green leaf is widely used in Southeast Asian desserts and cooking for its sweet, fragrant aroma."
+      },
+      "culture_card": {
+        "zh": "海南雞飯源自海南島的文昌雞料理。早年海南移民來到南洋後，利用在地盛產的斑蘭葉與雞油、蒜頭一起炊煮米飯，創造出香氣濃郁的經典新加坡風味。",
+        "en": "Originating from Hainan's Wenchang chicken, Hainanese immigrants in Singapore combined chicken fat, garlic, and local pandan leaves to cook rice, creating Singapore's iconic flavor profile."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新加坡全區",
+        "en": "Singapore Islandwide"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Central Region"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡於1992年頒布了著名的「口香糖禁令」。請問當時政府決定嚴格禁止口香糖進口與販售，主要是為了防止何種大眾運輸系統遭受頻繁破壞？",
+        "q_en": "In 1992, Singapore enacted a famous ban on chewing gum. Which public transportation system was the government primarily trying to protect from disruption and vandalism?",
+        "options": [
+          {
+            "zh": "地鐵系統",
+            "en": "MRT system"
+          },
+          {
+            "zh": "雙層巴士",
+            "en": "Double-decker buses"
+          },
+          {
+            "zh": "纜車系統",
+            "en": "Cable car system"
+          },
+          {
+            "zh": "觀光郵輪",
+            "en": "Sightseeing cruises"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時經常有民眾將殘渣黏在該系統的自動門感應器上，導致車門無法正常開閉。",
+        "hint_en": "Vandals frequently stuck leftover gum on the platform door sensors, disrupting regular operations."
+      },
+      "culture_card": {
+        "zh": "1987年新加坡地鐵（MRT）通車後，惡意人士常將口香糖黏在車門感應器上，導致列車延誤與龐大維護成本。政府隨後頒布禁令，至今僅允許具醫療用途的口香糖憑處方購買。",
+        "en": "After the MRT opened in 1987, vandals frequently stuck gum on train door sensors, causing delays. This led to the 1992 ban, which today only permits therapeutic gum with a prescription."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘇丹回教堂",
+        "en": "Sultan Mosque"
+      },
+      "area": {
+        "zh": "甘榜格南",
+        "en": "Kampong Glam"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於甘榜格南的蘇丹回教堂擁有巨型金色圓頂。仔細觀察會發現圓頂底座鑲嵌了一圈黑色環帶，請問該環帶是由何種日常物品廢棄物打造而成？",
+        "q_en": "The golden dome of Sultan Mosque features a distinct black ring at its base. What everyday waste item was collected from poor devotees to build this decorative structure?",
+        "options": [
+          {
+            "zh": "陶瓷瓦片",
+            "en": "Ceramic tiles"
+          },
+          {
+            "zh": "銅製硬幣",
+            "en": "Copper coins"
+          },
+          {
+            "zh": "玻璃醬油瓶",
+            "en": "Glass soy sauce bottles"
+          },
+          {
+            "zh": "鐵製罐頭",
+            "en": "Iron cans"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "建築師特別收集貧困穆斯林捐贈的玻璃瓶，確保所有信徒無論貧富都能為建造教堂做出貢獻。",
+        "hint_en": "The architect collected glass bottles from poor Muslims so every devotee, regardless of wealth, could contribute."
+      },
+      "culture_card": {
+        "zh": "1928年重修蘇丹回教堂時，建築師 Denis Santry 設計了由玻璃醬油瓶底座組成的圓頂基座。這項設計讓缺乏資金的貧民也能捐贈瓶子參與建堂，展現了強烈的社群包容性。",
+        "en": "During the 1928 rebuild, architect Denis Santry used the ends of glass soy sauce bottles at the dome's base, allowing poorer community members to contribute and feel part of the mosque's creation."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬里安曼興都廟",
+        "en": "Sri Mariamman Temple"
+      },
+      "area": {
+        "zh": "牛車水",
+        "en": "Chinatown"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "坐落於牛車水的新加坡最古老興都廟「馬里安曼興都廟」，每年十月都會舉辦吸引萬人矚目的傳統宗教盛事「踏火節」。請問此儀式英文稱作什麼？",
+        "q_en": "Located in Chinatown, Singapore's oldest Hindu temple, Sri Mariamman Temple, hosts an annual fire-walking festival every October. What is this traditional festival called?",
+        "options": [
+          {
+            "zh": "踏火節",
+            "en": "Thimithi"
+          },
+          {
+            "zh": "大寶森節",
+            "en": "Thaipusam"
+          },
+          {
+            "zh": "屠妖節",
+            "en": "Deepavali"
+          },
+          {
+            "zh": "衛塞節",
+            "en": "Vesak"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "信徒會赤腳走過赤紅的炭火路以祈求神明庇佑與許願答謝。",
+        "hint_en": "Devotees walk barefoot across a bed of burning red embers to fulfill vows and seek blessings."
+      },
+      "culture_card": {
+        "zh": "馬里安曼興都廟建於1827年，主祀女神馬里安曼。每年舉辦的踏火節（Thimithi）中，信徒從甘榜格南步行至此，並赤腳走過長達4公尺的燒熱炭火坑，展現無畏的虔誠信仰。",
+        "en": "Built in 1827, Sri Mariamman Temple honors the goddess Mariamman. During Thimithi, devotees walk 4 kilometers to the temple and cross a 4-meter bed of burning coals to demonstrate their faith."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "萊佛士酒店",
+        "en": "Raffles Hotel"
+      },
+      "area": {
+        "zh": "政府大廈",
+        "en": "City Hall"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "聞名全球的雞尾酒「新加坡司令」於20世紀初在萊佛士酒店發明。請問當時調酒師設計這款粉紅色甜酒，主要是為了掩飾何種社會背景下的行為？",
+        "q_en": "The Singapore Sling was created at Raffles Hotel in the early 20th century. Why did the bartender design this pink, juice-like cocktail for hotel guests?",
+        "options": [
+          {
+            "zh": "避開高額酒稅",
+            "en": "Evading high alcohol taxes"
+          },
+          {
+            "zh": "女性公開飲酒",
+            "en": "Women drinking alcohol in public"
+          },
+          {
+            "zh": "掩蓋烈酒品質",
+            "en": "Masking poor quality liquor"
+          },
+          {
+            "zh": "偽裝醫療藥酒",
+            "en": "Disguising medicinal tonic"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "在當年的社交禮儀中，女士在公共場合喝烈酒被視為不合時宜且不端莊的行為。",
+        "hint_en": "During that era, etiquette dictated that women should not consume alcohol in public spaces."
+      },
+      "culture_card": {
+        "zh": "1915年，萊佛士酒店長廊酒吧調酒師嚴崇文（Ngiam Tong Boon）發明了新加坡司令。因當時女性禁在公開場合飲酒，他將琴酒與櫻桃白蘭地混合果汁調成粉紅色，讓女性能優雅地「喝果汁」。",
+        "en": "In 1915, Long Bar bartender Ngiam Tong Boon crafted the Singapore Sling. Since women could not publicly drink alcohol, he masked gin and cherry brandy as fruit juice, letting them drink socially without scrutiny."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "坤成路土生華人屋",
+        "en": "Koon Seng Road Peranakan Houses"
+      },
+      "area": {
+        "zh": "加東與如切",
+        "en": "Katong / Joo Chiat"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在加東地區可看到豐富的娘惹文化遺產。19至20世紀初，富裕的土生華人喜歡在店屋外牆貼滿花卉彩繪瓷磚展現財富。請問這些瓷磚當時多半從何處進口？",
+        "q_en": "In Katong, wealthy Peranakans decorated their shophouses with bright floral tiles as a sign of affluence. From where were most of these decorative tiles imported at the time?",
+        "options": [
+          {
+            "zh": "歐洲",
+            "en": "Europe"
+          },
+          {
+            "zh": "澳洲",
+            "en": "Australia"
+          },
+          {
+            "zh": "美洲",
+            "en": "Americas"
+          },
+          {
+            "zh": "非洲",
+            "en": "Africa"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這些瓷磚又稱為「馬約利卡瓷磚」（Majolica tiles），多來自英國、比利時及德國。",
+        "hint_en": "Known as Majolica tiles, many were sourced from Britain, Belgium, and Germany."
+      },
+      "culture_card": {
+        "zh": "土生華人（Peranakan）融合了華人與馬來文化。1920年代，發跡的土生華人商人大量引進歐洲及日本進口的手繪彩瓷瓷磚裝飾房屋門面，融合西洋馬約利卡工藝與傳統祥瑞圖騰。",
+        "en": "Peranakans blended Chinese and Malay traditions. In the 1920s, affluent Peranakans imported European Majolica and Japanese glazed tiles to adorn shophouse facades with auspicious motifs."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新加坡國家博物館",
+        "en": "National Museum of Singapore"
+      },
+      "area": {
+        "zh": "博物館區",
+        "en": "Museum District"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡國旗左上角由新月與五顆五角星組成。新月象徵新興國家，而這五顆星則分別代表民主、和平、進步、正義以及哪一項建國核心價值？",
+        "q_en": "Singapore's national flag features a crescent moon and five stars. The stars represent democracy, peace, progress, justice, and which other core national value?",
+        "options": [
+          {
+            "zh": "繁榮",
+            "en": "Prosperity"
+          },
+          {
+            "zh": "團結",
+            "en": "Unity"
+          },
+          {
+            "zh": "自由",
+            "en": "Freedom"
+          },
+          {
+            "zh": "平等",
+            "en": "Equality"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "這項價值強調不分種族、語言與宗教，所有新加坡公民皆享有同等權利與機會。",
+        "hint_en": "This value emphasizes equal rights and opportunities for all citizens regardless of race or religion."
+      },
+      "culture_card": {
+        "zh": "新加坡國旗於1959年自治時設計。紅色代表同胞愛與平等，白色象徵純潔與美德；五顆星代表民主（Democracy）、和平（Peace）、進步（Progress）、正義（Justice）與平等（Equality）。",
+        "en": "Unveiled in 1959, Singapore's flag uses red for universal brotherhood and white for purity. The five stars embody Democracy, Peace, Progress, Justice, and Equality for a multicultural nation."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "虎豹別墅",
+        "en": "Haw Par Villa"
+      },
+      "area": {
+        "zh": "巴西班珍",
+        "en": "Pasir Panjang"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於巴西班珍的「虎豹別墅」以展現傳統民間故事與「十殿閻羅」雕塑著名的奇特主題公園。請問這座充滿神話警世意味的園區是由哪位著名藥商兄弟所建造？",
+        "q_en": "Haw Par Villa is a unique theme park famous for depicting Chinese mythology and the Ten Courts of Hell. Which famous pharmaceutical duo built this park in 1937?",
+        "options": [
+          {
+            "zh": "虎標萬金油創辦人",
+            "en": "Tiger Balm founders"
+          },
+          {
+            "zh": "餘仁生中藥創辦人",
+            "en": "Eu Yan Sang founders"
+          },
+          {
+            "zh": "白花油藥廠創辦人",
+            "en": "White Flower Oil founders"
+          },
+          {
+            "zh": "鷹標風油精創辦人",
+            "en": "Eagle Brand founders"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這對華商兄弟胡文虎與胡文豹以販售知名草本止痛軟膏起家。",
+        "hint_en": "Brothers Aw Boon Haw and Aw Boon Par built their fortune on a iconic herbal pain-relief ointment."
+      },
+      "culture_card": {
+        "zh": "虎豹別墅建於1937年，由萬金油創辦人胡文虎出資興建。園內刻畫超過1,000座雕像與巨型立體模型，旨在推廣傳統道德觀念與中華文化傳奇，至今免費開放供大眾參觀。",
+        "en": "Built in 1937 by Aw Boon Haw (co-creator of Tiger Balm), Haw Par Villa features over 1,000 statues depicting Chinese folklore and moral lessons, created to preserve cultural values."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "老巴剎",
+        "en": "Lau Pa Sat"
+      },
+      "area": {
+        "zh": "濱海灣",
+        "en": "Marina Bay"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名的老巴剎（意為舊市場）是一座擁有精美維多利亞風格鑄鐵結構的歷史建築。請問這座八角形建築的金屬框架當年是在哪裡鑄造後才運抵新加坡組裝的？",
+        "q_en": "Lau Pa Sat is an iconic octagonal food market featuring Victorian cast-iron architecture. In which country were these ornate iron components cast before being shipped to Singapore?",
+        "options": [
+          {
+            "zh": "英格蘭",
+            "en": "England"
+          },
+          {
+            "zh": "蘇格蘭",
+            "en": "Scotland"
+          },
+          {
+            "zh": "法國",
+            "en": "France"
+          },
+          {
+            "zh": "德國",
+            "en": "Germany"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這些精細的金屬支柱於1890年代由格拉斯哥的鑄造廠製造。",
+        "hint_en": "The intricate iron supports were fabricated in a foundry located in Glasgow during the 1890s."
+      },
+      "culture_card": {
+        "zh": "老巴剎前身為1824年建立的直落亞逸集市。1894年由工程師 James MacRitchie 重新設計成八角形結構，其精緻的維多利亞鑄鐵構件全數於蘇格蘭格拉斯哥預製後海運至新加坡組裝。",
+        "en": "Originally Telok Ayer Market, Lau Pa Sat was redesigned in 1894 by James MacRitchie into an octagonal hall. Its Victorian cast-iron parts were prefabricated in Glasgow, Scotland, and assembled on site."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "魚尾獅公園",
+        "en": "Merlion Park"
+      },
+      "area": {
+        "zh": "濱海灣",
+        "en": "Marina Bay"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "根據傳說，十四世紀的三佛齊王子桑尼拉·烏他馬在登陸這座島嶼時，因目擊了一隻神秘的異獸，而將此地命名為「Singhapura」（獅城）。請問這座島嶼更早期的古稱是什麼？",
+        "q_en": "Legend says 14th-century prince Sang Nila Utama named the island 'Singhapura' after spotting a mysterious beast. What was the island's earlier ancient name?",
+        "options": [
+          {
+            "zh": "淡馬錫",
+            "en": "Temasek"
+          },
+          {
+            "zh": "坤甸",
+            "en": "Pontianak"
+          },
+          {
+            "zh": "勃泥",
+            "en": "Bruni"
+          },
+          {
+            "zh": "占碑",
+            "en": "Jambi"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個古稱在爪哇語中意為「海城」。",
+        "hint_en": "This ancient Javanese name translates to 'Sea Town'."
+      },
+      "culture_card": {
+        "zh": "新加坡在爪哇史詩中被稱為「Temasek」（淡馬錫），意為海城。14世紀室利佛逝王子登陸後看見似獅猛獸，遂改名為Singhapura（梵語：獅子城），這也是新加坡英文名Singapore的由來。",
+        "en": "Singapore was historically recorded as 'Temasek' (Sea Town). In the 14th century, Prince Sang Nila Utama renamed it Singhapura ('Lion City' in Sanskrit) after spotting a lion-like creature, forming the basis for 'Singapore'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "萊佛士酒店",
+        "en": "Raffles Hotel"
+      },
+      "area": {
+        "zh": "行政區",
+        "en": "Civic District"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "萊佛士酒店 Long Bar 調酒師嚴崇文於20世紀初創立了著名雞尾酒「新加坡司令」（Singapore Sling）。請問當時這款調酒最初的設計用意為何？",
+        "q_en": "Bartender Ngiam Tong Boon created the famous 'Singapore Sling' at Raffles Hotel in the early 20th century. What was the original purpose of this cocktail?",
+        "options": [
+          {
+            "zh": "讓女性能在公開場合優雅飲酒",
+            "en": "Let women drink alcohol socially disguised as juice"
+          },
+          {
+            "zh": "供大英帝國海軍禦寒防濕",
+            "en": "Keep British naval officers warm and dry"
+          },
+          {
+            "zh": "作為防範瘧疾的藥用飲料",
+            "en": "Serve as a medicinal drink against malaria"
+          },
+          {
+            "zh": "慶祝英國國王壽辰特調",
+            "en": "Celebrate the British Monarch's birthday"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時殖民地社會禮節禁止女性在公開場合飲酒，因此這款酒被調成粉紅果汁模樣。",
+        "hint_en": "Etiquette at the time prohibited women from drinking alcohol in public, so it was disguised as pink fruit juice."
+      },
+      "culture_card": {
+        "zh": "1910年代 Colonial 社會中，女性在公開場所飲酒被視為不合禮節。調酒師嚴崇文利用杜松子酒、櫻桃白蘭地與果汁調出粉紅色澤的「新加坡司令」，讓女性能看似喝果汁般自在享用酒精飲料。",
+        "en": "In the 1910s, public alcohol consumption by women was socially discouraged. Bartender Ngiam Tong Boon masked gin and cherry brandy with fruit juices to create a pink drink that looked like juice, allowing women to drink socially."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "麥士威熟食中心",
+        "en": "Maxwell Food Centre"
+      },
+      "area": {
+        "zh": "牛車水",
+        "en": "Chinatown"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "麥士威熟食中心的海南雞飯是新加坡代表美食。這道料理源自中國海南島的文昌雞，但在新加坡經過移民演變後，最關鍵的風味特徵是什麼？",
+        "q_en": "Hainanese Chicken Rice at Maxwell Food Centre evolved from Hainan's Wenchang chicken. What key culinary adaptation characterizes the Singaporean version?",
+        "options": [
+          {
+            "zh": "用雞油與雞湯炊煮香米飯",
+            "en": "Rice cooked with chicken fat and broth"
+          },
+          {
+            "zh": "拌入大量泰式酸辣醬汁",
+            "en": "Mixing in heavy Thai hot and sour sauce"
+          },
+          {
+            "zh": "使用炭火慢燉全雞至骨肉分離",
+            "en": "Charcoal stewing until meat falls off bone"
+          },
+          {
+            "zh": "加入大量椰奶燉煮雞肉",
+            "en": "Cooking chicken in rich coconut milk broth"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "靈魂不在於雞肉本身，而是浸潤了雞油與香料結晶的那碗飯。",
+        "hint_en": "The soul of the dish lies not just in the chicken, but in the rice cooked with poultry oil and aromatics."
+      },
+      "culture_card": {
+        "zh": "早年海南移民來到新加坡，將原鄉的白斬文昌雞改良。新加坡海南雞飯的精髓在於利用浸雞產生的濃郁雞湯、雞油加上斑蘭葉與蒜頭炊煮米飯，搭配特製辣椒醬與黑醬油，成為在地國寶級美食。",
+        "en": "Early Hainanese immigrants adapted their home region's poached Wenchang chicken in Singapore. The signature rice is fried in chicken fat and aromatics then cooked in chicken broth with pandan leaves, creating Singapore's national dish."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "加東與如切",
+        "en": "Katong and Joo Chiat"
+      },
+      "area": {
+        "zh": "加東",
+        "en": "Katong"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "如切與加東區保留了豐富的土生華人（Peranakan）文化。請問「娘惹」（Nyonya）在傳統海峽華人社群中，主要是指稱哪一個族群身分？",
+        "q_en": "Joo Chiat and Katong showcase rich Peranakan heritage. In traditional Straits Chinese culture, what does the term 'Nyonya' specifically refer to?",
+        "options": [
+          {
+            "zh": "土生華人女性",
+            "en": "Peranakan female"
+          },
+          {
+            "zh": "馬來皇室貴族",
+            "en": "Malay royal nobility"
+          },
+          {
+            "zh": "印度籍女性商賈",
+            "en": "Female Indian merchant"
+          },
+          {
+            "zh": "宮廷首席女廚師",
+            "en": "Royal court female chef"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與之相對的男性稱為「峇峇」（Baba）。",
+        "hint_en": "The male counterpart of this term is called 'Baba'."
+      },
+      "culture_card": {
+        "zh": "土生華人（Peranakan）是早期中國移民與馬來半島當地女性通婚的後裔。男性稱為「峇峇」（Baba），女性稱為「娘惹」（Nyonya）。他們融合了中華與馬來文化，形成獨特的建築風格、服飾（可峇雅）與飲食文化。",
+        "en": "Peranakans are descendants of early Chinese immigrants who intermarried with local Malays. Males are called 'Baba' and females 'Nyonya'. They created a distinct hybrid culture spanning vibrant architecture, Kebaya attire, and unique cuisine."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "烏節路",
+        "en": "Orchard Road"
+      },
+      "area": {
+        "zh": "烏節",
+        "en": "Orchard"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡以法律嚴格著稱。為了維護公共環境衛生與大眾運輸系統運作，新加坡政府自1992年起實施了哪項著名的消費與進口禁令？",
+        "q_en": "Known for strict laws, Singapore implemented a famous import and sales ban in 1992 to maintain public cleanliness and MRT operations. What item was banned?",
+        "options": [
+          {
+            "zh": "口香糖",
+            "en": "Chewing gum"
+          },
+          {
+            "zh": "塑膠吸管",
+            "en": "Plastic straws"
+          },
+          {
+            "zh": "瓶裝礦泉水",
+            "en": "Bottled water"
+          },
+          {
+            "zh": "電子煙與雪茄",
+            "en": "E-cigarettes and cigars"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "因為常有人將這類黏性廢棄物黏在地鐵車門感應器上造成故障。",
+        "hint_en": "People used to stick this sticky waste onto MRT door sensors, causing train disruptions."
+      },
+      "culture_card": {
+        "zh": "1992年新加坡頒布口香糖禁令，禁止進口與銷售口香糖。主因是當時有民眾將口香糖黏在剛開通的地鐵車門感應器上，導致列車延誤與維護成本高昂。目前僅有醫療或戒菸用途的口香糖能在藥局憑處方購買。",
+        "en": "In 1992, Singapore banned the import and sale of chewing gum. The law was enacted after vandals stuck used gum on MRT train door sensors, disrupting services. Today, only approved dental or nicotine medicinal gums are sold at pharmacies."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘇丹回教堂",
+        "en": "Sultan Mosque"
+      },
+      "area": {
+        "zh": "甘榜格南",
+        "en": "Kampong Glam"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "甘榜格南的蘇丹回教堂圓頂下有一圈黑色帶狀裝飾，仔細觀察會發現是由許多玻璃瓶底砌成。請問當時採用這種設計的背後歷史由來為何？",
+        "q_en": "Sultan Mosque's dome base features a black ring made of glass bottle bottoms. What was the historical reason behind this unique architectural feature?",
+        "options": [
+          {
+            "zh": "讓貧困信徒也能為建廟貢獻心力",
+            "en": "Allowed poor devotees to contribute to construction"
+          },
+          {
+            "zh": "作為防震與避雷的建材",
+            "en": "Served as shockproof and lightning insulation"
+          },
+          {
+            "zh": "用於收集雨水以供洗禮",
+            "en": "Used for collecting rainwater for ablution"
+          },
+          {
+            "zh": "阻止鳥類在圓頂下方築巢",
+            "en": "Prevented birds from nesting under the dome"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "建築師希望無論貧富都能參與建造這座宏偉的清真寺。",
+        "hint_en": "The architect wanted all Muslims regardless of wealth to contribute to the construction."
+      },
+      "culture_card": {
+        "zh": "1924年重建蘇丹回教堂時，建築師Denis Santry設計將貧民捐贈的舊玻璃醬油瓶與飲料瓶底嵌入金色圓頂下方。這樣的設計讓無法捐獻巨資的貧窮穆斯林也能為清真寺建設做出貢獻，象徵全體社區的團結。",
+        "en": "During the 1924 rebuild of Sultan Mosque, architect Denis Santry collected glass bottle bases donated by poor Muslims and incorporated them beneath the golden domes, ensuring that devotees of all financial backgrounds contributed to the building."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬里安曼興都廟",
+        "en": "Sri Mariamman Temple"
+      },
+      "area": {
+        "zh": "牛車水",
+        "en": "Chinatown"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "牛車水的馬里安曼興都廟是新加坡最古老的印度教寺廟。該廟每年舉行吸引數千信徒參與的「踐火節」（Thimithi），信徒會進行什麼儀式？",
+        "q_en": "Sri Mariamman Temple, Singapore's oldest Hindu temple, hosts the annual Thimithi festival. What ritual do devotees perform during this grand event?",
+        "options": [
+          {
+            "zh": "赤腳走過熾熱的炭火地毯",
+            "en": "Walking barefoot over burning hot coals"
+          },
+          {
+            "zh": "手持火把繞行寺廟七圈",
+            "en": "Carrying torches around the temple 7 times"
+          },
+          {
+            "zh": "將鮮花與牛奶倒入河流",
+            "en": "Pouring fresh flowers and milk into the river"
+          },
+          {
+            "zh": "背負鐵鉤針刺的神轎",
+            "en": "Carrying heavy kavadi with hooks piercing skin"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一項展現虔誠信念與誓願的跨越熾熱鋪道的儀式。",
+        "hint_en": "Devotees test their faith and vow purity by walking across a glowing hot surface."
+      },
+      "culture_card": {
+        "zh": "馬里安曼興都廟建於1827年，主祀具庇佑與治癒能力的瑪麗安曼女神。每年10至11月間舉辦的踐火節（Thimithi），信徒會赤腳踏過長達4公尺的熾熱炭火坑，以證明虔誠並尋求女神祈福。",
+        "en": "Built in 1827, Sri Mariamman Temple honors the goddess of healing. During the annual Thimithi festival in autumn, Hindu devotees walk barefoot across a 4-meter pit of hot embers to demonstrate faith and seek divine blessings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "虎豹別墅",
+        "en": "Haw Par Villa"
+      },
+      "area": {
+        "zh": "巴西班珍",
+        "en": "Pasir Panjang"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "由虎標萬金油創辦人胡文虎兄弟建造的「虎豹別墅」，園區內最具特色且帶有強烈民間信仰與警世意味的展區是什麼？",
+        "q_en": "Built by the Tiger Balm founders Aw brothers, Haw Par Villa is famous for a vivid sculptural exhibition depicting afterlife judgment. What is it?",
+        "options": [
+          {
+            "zh": "十殿閻羅",
+            "en": "Ten Courts of Hell"
+          },
+          {
+            "zh": "三國演義",
+            "en": "Romance of the Three Kingdoms"
+          },
+          {
+            "zh": "八仙過海",
+            "en": "Eight Immortals Crossing the Sea"
+          },
+          {
+            "zh": "西遊記天宮",
+            "en": "Journey to the West Heavenly Palace"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這處展區以極具震撼力的雕塑展示因果報應與地獄審判。",
+        "hint_en": "This exhibition uses graphic sculptures to portray karmic retribution and hellish trials."
+      },
+      "culture_card": {
+        "zh": "虎豹別墅由胡文虎與胡文豹於1937年建造，意在弘揚中華傳統道德觀。園內最知名的「十殿閻羅」（Ten Courts of Hell）洞穴展區，以生動甚至驚悚的雕塑展示各種罪行在死後所受的懲罰，是許多新加坡人的童年陰影與文化記憶。",
+        "en": "Built in 1937 by Aw Boon Haw and Aw Boon Par to promote traditional values, Haw Par Villa is famous for the 'Ten Courts of Hell'. Its vivid and gruesome dioramas depicting punishments for sins in the afterlife remain an iconic cultural landmark."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "樟宜禮拜堂與博物館",
+        "en": "Changi Chapel and Museum"
+      },
+      "area": {
+        "zh": "樟宜",
+        "en": "Changi"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "第二次世界大戰期間，新加坡曾被日本佔領並改名為「昭南島」（Syonan-to）。請問現今樟宜禮拜堂與博物館主要是紀念哪一段歷史？",
+        "q_en": "During WWII, Singapore was occupied by Japan and renamed 'Syonan-to'. What historical memory does the Changi Chapel and Museum primarily commemorate?",
+        "options": [
+          {
+            "zh": "盟軍戰俘與平民被拘留的歲月",
+            "en": "Years of Allied POWs and civilian internment"
+          },
+          {
+            "zh": "萊佛士登陸與條約簽署過程",
+            "en": "Raffles landing and treaty signing process"
+          },
+          {
+            "zh": "明朝鄭和下西洋的補給站歷史",
+            "en": "Ming Admiral Zheng He's supply station era"
+          },
+          {
+            "zh": "自由港開埠初期的貿易繁榮",
+            "en": "Trade prosperity during early free port days"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座博物館展示了二戰時期監獄收容人員的書信、照片與手寫日記。",
+        "hint_en": "This museum displays letters, photos, and personal diaries from wartime prisoners."
+      },
+      "culture_card": {
+        "zh": "1942至1945年日據時期（昭南島時期），樟宜監獄被用作關押數萬名盟軍戰俘與平民拘留者的集中營。樟宜禮拜堂與博物館記錄了戰俘在極端艱苦環境下的苦難、韌性與信仰，是新加坡二戰歷史的重要紀念地。",
+        "en": "During the Japanese occupation (1942–1945), Changi became an internment site for tens of thousands of Allied POWs and civilians. The Changi Chapel and Museum honors their resilience, daily struggles, and faith during this traumatic era."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "老巴剎",
+        "en": "Lau Pa Sat"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "Downtown Core"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於新加坡金融區的老巴剎（Lau Pa Sat）建造於19世紀，其最具代表性的維多利亞風格八角形鑄鐵結構，最初是從哪裡鑄造並運抵新加坡的？",
+        "q_en": "Lau Pa Sat in the Financial District features an iconic Victorian octagonal cast-iron structure built in the 19th century. Where was this ironwork originally cast?",
+        "options": [
+          {
+            "zh": "蘇格蘭",
+            "en": "Scotland"
+          },
+          {
+            "zh": "英格蘭",
+            "en": "England"
+          },
+          {
+            "zh": "法國",
+            "en": "France"
+          },
+          {
+            "zh": "荷蘭",
+            "en": "Netherlands"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該鑄鐵構件來自英國北方以重工業與鋼鐵製造聞名的地區格拉斯哥。",
+        "hint_en": "The prefabricated cast-iron components were shipped from Glasgow, a major industrial hub."
+      },
+      "culture_card": {
+        "zh": "老巴剎（直落亞逸集市）建於1894年，由工程師James MacRitchie設計。其精美的八角形建築與維多利亞式雕花鑄鐵支柱是在蘇格蘭格拉斯哥鑄造後，跨海運抵新加坡組裝，如今已成為商業區中經典的飲食文化地標。",
+        "en": "Lau Pa Sat (Telok Ayer Market), built in 1894 and designed by James MacRitchie, features an elegant octagonal shape. Its intricate Victorian cast-iron columns were pre-fabricated in Glasgow, Scotland, and shipped to Singapore for assembly."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "魚尾獅公園",
+        "en": "Merlion Park"
+      },
+      "area": {
+        "zh": "濱海灣",
+        "en": "Marina Bay"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "傳說中14世紀的蘇門答臘王子桑尼拉烏他馬登陸這座島嶼時，因誤將何種動物看成獅子，而將此地命名為「Singapura」（意為獅子城）？",
+        "q_en": "According to legend, which animal did the 14th-century Sumatran prince Sang Nila Utama mistake for a lion, leading him to name the island 'Singapura'?",
+        "options": [
+          {
+            "zh": "馬來虎",
+            "en": "Malayan Tiger"
+          },
+          {
+            "zh": "雲豹",
+            "en": "Clouded Leopard"
+          },
+          {
+            "zh": "水獺",
+            "en": "Otter"
+          },
+          {
+            "zh": "太陽熊",
+            "en": "Sun Bear"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種大型貓科動物歷史上曾棲息於馬來半島與新加坡，但該島從未有過原生獅子。",
+        "hint_en": "This big cat species historically inhabited the Malay Peninsula and Singapore, whereas lions were never native to the island."
+      },
+      "culture_card": {
+        "zh": "「Singapura」源自梵文「Singa」（獅子）與「Pura」（城）。王子當時看到的極可能是馬來虎，這段傳承演變成今日新加坡標誌性的魚尾獅意象。",
+        "en": "'Singapura' comes from Sanskrit 'Singa' (lion) and 'Pura' (city). Prince Sang Nila Utama likely spotted a Malayan Tiger, inspiring the national identity and iconic Merlion."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "牛車水",
+        "en": "Chinatown"
+      },
+      "area": {
+        "zh": "牛車水",
+        "en": "Chinatown"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡華人聚居區「牛車水」（Chinatown）的中文名稱由來，主要與早期該地區的哪項生活歷史情境有關？",
+        "q_en": "What historical aspect of daily life gave Singapore's Chinatown its Chinese name 'Niu Che Shui' (Bullock-Cart Water)?",
+        "options": [
+          {
+            "zh": "用牛車馱運井水生活",
+            "en": "Transporting fresh well water using bullock carts"
+          },
+          {
+            "zh": "每年舉行牛車賽跑慶典",
+            "en": "Holding annual bullock cart racing festivals"
+          },
+          {
+            "zh": "用牛車運送茶葉出口",
+            "en": "Hauling tea leaves for export via bullock carts"
+          },
+          {
+            "zh": "製革廠使用牛車載運貨物",
+            "en": "Using bullock carts to transport goods for tanneries"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時該區缺乏自來水系統，居民需靠牛隻拉車前往安祥山運取淡水。",
+        "hint_en": "Before piped water existed, residents relied on bullock carts to haul fresh drinking water from Ann Siang Hill wells."
+      },
+      "culture_card": {
+        "zh": "19世紀牛車水尚未普及自來水，清晨常有牛車前往安祥山載運井水供居民使用，「牛車拉水」便成為此區深植人心的在地名稱。",
+        "en": "In the 19th century, before piped water was introduced, bullock carts hauled fresh water from wells around Ann Siang Hill to the district, giving Chinatown its local name 'Niu Che Shui'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新加坡地鐵",
+        "en": "Singapore MRT"
+      },
+      "area": {
+        "zh": "新加坡全區",
+        "en": "Singapore"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡於1992年頒布嚴格的口香糖進口與銷售禁令，最初促使政府採取此項極端政策的直接公共設施事件是什麼？",
+        "q_en": "Singapore introduced a strict ban on chewing gum in 1992. What immediate public infrastructure issue prompted this law?",
+        "options": [
+          {
+            "zh": "地鐵車門遭黏貼口香糖致故障",
+            "en": "Gum stuck on MRT train door sensors causing system disruptions"
+          },
+          {
+            "zh": "樟宜機場跑道遭受口香糖污染",
+            "en": "Gum littering airport runways posing safety hazards"
+          },
+          {
+            "zh": "公車座椅遭大規模黏貼破壞",
+            "en": "Widespread vandalism of public bus seating"
+          },
+          {
+            "zh": "動物園野生動物誤食口香糖致死",
+            "en": "Zoo animals choking on discarded gum"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時剛開通不久的高科技捷運系統，頻繁因門縫感應器被黏上廢棄口香糖而停擺。",
+        "hint_en": "The newly opened mass transit system suffered frequent service delays when door sensors were jammed by discarded gum."
+      },
+      "culture_card": {
+        "zh": "1980年代末期，少數破壞者將口香糖黏在地鐵車門感應器上造成班次延誤。政府為確保大眾運輸效率與環境整潔，於1992年全面禁止口香糖進口與販售。",
+        "en": "In the late 1980s, vandals stuck chewing gum on MRT door sensors, disrupting train service. To ensure public transport efficiency and clean streets, Singapore banned chewing gum in 1992."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘇丹回教堂",
+        "en": "Sultan Mosque"
+      },
+      "area": {
+        "zh": "甘榜格南",
+        "en": "Kampong Glam"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於甘榜格南的蘇丹回教堂，其金色圓頂下方有一圈由黑色材質構成的基座。這段黑色圓頂基座是用什麼材料建造的？",
+        "q_en": "At the Sultan Mosque in Kampong Glam, what material forms the black ring around the base of the golden domes?",
+        "options": [
+          {
+            "zh": "貧民捐贈的醬油玻璃瓶底",
+            "en": "Glass bottle bases donated by poor devotees"
+          },
+          {
+            "zh": "煤炭混製的防潮瀝青磚",
+            "en": "Moisture-proof asphalt bricks mixed with coal"
+          },
+          {
+            "zh": "印度進口的黑色花崗岩",
+            "en": "Black granite imported from India"
+          },
+          {
+            "zh": "早期海盜船拆卸的鐵炮彈",
+            "en": "Iron cannonballs salvaged from old pirate ships"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "建築師特別收集貧窮信徒提供的日常廢棄玻璃容器，確保每位穆斯林都能為建造這座回教堂做出貢獻。",
+        "hint_en": "The architect collected everyday glass containers from poor devotees so that all Muslims could contribute to the mosque."
+      },
+      "culture_card": {
+        "zh": "重建蘇丹回教堂時，為了讓貧困的穆斯林也能參與建堂，建築師收集了他們捐贈的醬油瓶底部玻璃塊，收集並鑲嵌在圓頂底座，象徵群策群力與平等精神。",
+        "en": "During the mosque's reconstruction, glass bottle bases donated by low-income devotees were built into the dome bases, ensuring every community member contributed regardless of wealth."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新加坡金融區",
+        "en": "Financial District"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "Downtown Core"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "從地理經度來看新加坡應屬於 GMT+7 時區，但現行標準時間卻是 GMT+8。請問新加坡是在哪一年為了與馬來西亞同步商業運作而調整時區？",
+        "q_en": "Geographically located in GMT+7, Singapore actually uses GMT+8. In which year did Singapore adjust its timezone to match Malaysia's for business synchronization?",
+        "options": [
+          {
+            "zh": "1965年",
+            "en": "1965"
+          },
+          {
+            "zh": "1982年",
+            "en": "1982"
+          },
+          {
+            "zh": "1995年",
+            "en": "1995"
+          },
+          {
+            "zh": "2000年",
+            "en": "2000"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這次時間調整發生在1980年代初期，目的是簡化兩國間的金融與商業交易時程。",
+        "hint_en": "This timezone change occurred in the early 1980s to align business and stock exchange operating hours between both countries."
+      },
+      "culture_card": {
+        "zh": "新加坡在歷史上曾多次變更時區。1982年1月1日，馬來西亞西馬將時間撥快半小時（GMT+8），新加坡為了維持雙邊貿易與金融市場同步，也同步調快30分鐘。",
+        "en": "On January 1, 1982, Peninsular Malaysia moved its clock ahead by 30 minutes to GMT+8. Singapore matched this shift immediately to streamline financial and commercial exchanges."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "老巴剎",
+        "en": "Lau Pa Sat"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "Downtown Core"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於金融區的歷史建築「老巴剎」（Lau Pa Sat）以獨特的八角形結構聞名，其建材中的精緻鑄鐵柱是在19世紀從哪裡特地運來的？",
+        "q_en": "Lau Pa Sat, a historic octagonal market in the financial district, features ornate cast-iron columns. Where were these columns imported from in the 19th century?",
+        "options": [
+          {
+            "zh": "蘇格蘭",
+            "en": "Scotland"
+          },
+          {
+            "zh": "法國",
+            "en": "France"
+          },
+          {
+            "zh": "荷蘭",
+            "en": "Netherlands"
+          },
+          {
+            "zh": "中國廣東",
+            "en": "Guangdong, China"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座維多利亞風格鐵結構是由知名建築師羅賓遜設計，組件於英國格拉斯哥鑄造後運抵新加坡。",
+        "hint_en": "Designed by James MacRitchie, the Victorian cast-iron structure was prefabricated in Glasgow before being shipped overseas."
+      },
+      "culture_card": {
+        "zh": "老巴剎建於1894年，是東南亞現存最古老的維多利亞式鑄鐵建築。其美麗的花紋鑄鐵柱全數在蘇格蘭格拉斯哥鑄造，再漂洋過海組裝而成。",
+        "en": "Built in 1894, Lau Pa Sat is Southeast Asia's oldest surviving Victorian cast-iron structure. Its ornate iron columns were forged in Glasgow, Scotland, and shipped to Singapore."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "海南雞飯名店區",
+        "en": "Hainanese Chicken Rice Spots"
+      },
+      "area": {
+        "zh": "新加坡全區",
+        "en": "Singapore"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡國菜「海南雞飯」由海南移民引進後經過在地化改良，其最標誌性的在地特色是搭配了哪種獨特蘸醬與烹煮方式？",
+        "q_en": "Hainanese Chicken Rice was adapted by Hainanese immigrants in Singapore. What is its signature local adaptation in terms of sauce and rice preparation?",
+        "options": [
+          {
+            "zh": "雞油辣醬與雞湯香蘭葉蒜香飯",
+            "en": "Chili sauce with chicken oil & fragrant rice cooked in chicken broth with pandan"
+          },
+          {
+            "zh": "濃郁咖哩醬與椰汁香米飯",
+            "en": "Rich curry sauce & jasmine rice cooked in coconut milk"
+          },
+          {
+            "zh": "沙爹花生醬與竹筒蒸飯",
+            "en": "Satay peanut sauce & bamboo steamed rice"
+          },
+          {
+            "zh": "甜麵醬與大蔥裹飯",
+            "en": "Sweet bean sauce & scallion wrapped rice"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "海南原版的白斬雞多佐以蒜泥橘子汁，但在新加坡演變出以鮮紅辣椒、老薑、雞油與黑甜醬結合的經典配方。",
+        "hint_en": "While the Hainan original used calamansi and garlic, Singapore's version added a punchy red chili sauce, ginger paste, and sweet dark soy sauce."
+      },
+      "culture_card": {
+        "zh": "海南移民將文昌雞做法帶入星洲後，因應當地熱帶氣候調整，改用雞油、香蘭葉與蒜頭炊煮米飯，並研發出香辣提味的新加坡特色鮮紅辣椒醬。",
+        "en": "Hainanese immigrants adapted Wenchang chicken by cooking rice in chicken fat, garlic, and pandan leaves, paired with a tangy, spicy red chili sauce created for the local palate."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "加東歷史街區",
+        "en": "Katong Historic District"
+      },
+      "area": {
+        "zh": "加東與如切",
+        "en": "Katong and Joo Chiat"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡傳統店屋（Shophouse）前方常見一條連貫的行人遮陽避雨走廊，這種法定建築結構在地被稱作什麼？",
+        "q_en": "Traditional shophouses in Singapore feature a continuous covered walkway along the front for pedestrians. What is this architectural feature locally called?",
+        "options": [
+          {
+            "zh": "五腳基（Five-foot way）",
+            "en": "Five-foot way"
+          },
+          {
+            "zh": "騎樓天井（Skylight Corridor）",
+            "en": "Skylight Corridor"
+          },
+          {
+            "zh": "涼廊（Veranda）",
+            "en": "Veranda"
+          },
+          {
+            "zh": "十步廊（Ten-step Arcade）",
+            "en": "Ten-step Arcade"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "名稱源自萊佛士市區規劃法規中要求的走廊寬度（5英尺）。",
+        "hint_en": "The name stems from Stamford Raffles' urban planning ordinance requiring walkways to be 5 feet wide."
+      },
+      "culture_card": {
+        "zh": "1822年萊佛士頒布都市計畫，規定所有店屋前方必須留出寬5英尺的公共走廊，供行人避雨遮陽。馬來語稱為「Kaki Lima」，華語音譯為「五腳基」。",
+        "en": "Under Raffles' 1822 Town Plan, shophouses were mandated to include a 5-foot-wide covered walkway for public pedestrian use, locally called 'Five-foot way' (Kaki Lima)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新加坡公共社區",
+        "en": "Singapore Public Housing Estates"
+      },
+      "area": {
+        "zh": "新加坡全區",
+        "en": "Singapore"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在新加坡嚴格的都市環境衛生與野生動物法規中，若民眾未經許可在公共場所「餵食野鴿」，最高可處以多少新幣的巨額罰金？",
+        "q_en": "Under Singapore's strict urban public health and wildlife laws, what is the maximum fine for illegally feeding wild pigeons in public spaces?",
+        "options": [
+          {
+            "zh": "500新幣",
+            "en": "500 SGD"
+          },
+          {
+            "zh": "2,000新幣",
+            "en": "2,000 SGD"
+          },
+          {
+            "zh": "10,000新幣",
+            "en": "10,000 SGD"
+          },
+          {
+            "zh": "50,000新幣",
+            "en": "50,000 SGD"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "新加坡對維護環境衛生執法極嚴，野鴿過度繁殖會傳播疾病，罰款金額高達五位數。",
+        "hint_en": "To control disease vectors, Singapore imposes heavy five-digit fines under the Wildlife Act for feeding wild birds."
+      },
+      "culture_card": {
+        "zh": "新加坡被譽為「細罰之城」（Fine City）。根據《野生動物法案》，非法餵食野鴿初犯最高可處以10,000新加坡元罰款，旨在防止野生鳥類滋生與維護公共衛生。",
+        "en": "Known as a 'Fine City', Singapore's Wildlife Act allows fines up to 10,000 SGD for feeding wild pigeons to curb bird overpopulation and protect public hygiene."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "麥士威熟食中心",
+        "en": "Maxwell Food Centre"
+      },
+      "area": {
+        "zh": "牛車水",
+        "en": "Chinatown"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡的街頭小販文化（Hawker Culture）於哪一年正式被聯合國教科文組織列入「人類非物質文化遺產代表作名錄」？",
+        "q_en": "In which year was Singapore's Hawker Culture officially inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity?",
+        "options": [
+          {
+            "zh": "2010年",
+            "en": "2010"
+          },
+          {
+            "zh": "2015年",
+            "en": "2015"
+          },
+          {
+            "zh": "2020年",
+            "en": "2020"
+          },
+          {
+            "zh": "2023年",
+            "en": "2023"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "這項里程碑榮譽是在全球經歷嚴重疫情期間的年底（2020年12月）獲得頒布的。",
+        "hint_en": "This milestone recognition was officially announced in December during the global pandemic year."
+      },
+      "culture_card": {
+        "zh": "2020年12月，新加坡小販文化成功列入聯合國教科文組織非物質文化遺產。小販中心不僅提供庶民美食，更融合多元種族飲食文化，是新加坡社會凝聚力的重要基石。",
+        "en": "In December 2020, Singapore's Hawker Culture was added to the UNESCO Intangible Cultural Heritage list, celebrated as a multicultural dining tradition and community dining room."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "魚尾獅公園",
+        "en": "Merlion Park"
+      },
+      "area": {
+        "zh": "濱海灣",
+        "en": "Marina Bay"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡地標魚尾獅結合了獅頭與魚身，其中魚尾象徵早期作為漁村的歷史，請問「獅頭」源自哪一段歷史傳說？",
+        "q_en": "Singapore's iconic Merlion combines a lion head and a fish body. While the tail represents its history as a fishing village, what historical legend inspired the lion head?",
+        "options": [
+          {
+            "zh": "室利佛逝王子看見神獸並命名「獅城」",
+            "en": "Srivijaya prince's legend of naming 'Singapura'"
+          },
+          {
+            "zh": "萊佛士爵士登陸時目擊獅子出現",
+            "en": "Sir Stamford Raffles sighting a lion upon landing"
+          },
+          {
+            "zh": "明朝鄭和下西洋時賜予的皇家圖騰",
+            "en": "Royal totem bestowed by Zheng He of the Ming Dynasty"
+          },
+          {
+            "zh": "荷蘭殖民者劃定貿易港時的徽章",
+            "en": "Emblem used by Dutch colonizers for the trading port"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與十三世紀室利佛逝王國的桑尼拉烏他瑪王子（Sang Nila Utama）建立「Singapura」的傳說有關。",
+        "hint_en": "It relates to the 13th-century Srivijaya prince Sang Nila Utama who founded 'Singapura'."
+      },
+      "culture_card": {
+        "zh": "新加坡舊稱「淡馬錫」（Temasek，馬來語意為海城）。傳說13世紀室利佛逝王國王子桑尼拉烏他瑪登陸此島時看到一隻異獸（被認為是獅子），遂將該地命名為「Singapura」（梵文意為獅子城），魚尾獅標誌即結合了此傳說與早期漁村歷史。",
+        "en": "Singapore was anciently named Temasek ('Sea Town'). Legend says 13th-century Srivijayan Prince Sang Nila Utama spotted a strange beast (believed to be a lion) upon landing and named the island 'Singapura' ('Lion City' in Sanskrit). The Merlion combines this legend with Singapore's fishing village origins."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新加坡大眾捷運系統",
+        "en": "Singapore MRT"
+      },
+      "area": {
+        "zh": "新加坡全區",
+        "en": "Singapore"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡於 1992 年頒布嚴格的口香糖禁令，最初是因為民眾隨意丟棄口香糖渣，嚴重干擾了哪項新設施的門鎖運行？",
+        "q_en": "Singapore introduced a strict ban on chewing gum in 1992. The ban was triggered by discarded gum interfering with which newly built infrastructure?",
+        "options": [
+          {
+            "zh": "大眾捷運系統（MRT）車門感應器",
+            "en": "Mass Rapid Transit (MRT) train door sensors"
+          },
+          {
+            "zh": "樟宜機場自動步行電扶梯",
+            "en": "Changi Airport automated moving walkways"
+          },
+          {
+            "zh": "政府組屋的公共電梯車廂門",
+            "en": "Public Housing (HDB) elevator doors"
+          },
+          {
+            "zh": "新加坡海關自動通關閘門",
+            "en": "Customs automated immigration gates"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時該大眾運輸工具剛通車不久，黏在車門上的口香糖導致車門無法正常關閉，造成嚴重延誤。",
+        "hint_en": "The newly opened public transit system suffered severe delays when gum stuck on train doors prevented them from closing."
+      },
+      "culture_card": {
+        "zh": "1980年代末新加坡捷運系統（MRT）通車後，有破壞者將口香糖黏在車門感應器上，導致列車停駛與嚴重延誤。政府因此於1992年頒布實施口香糖進口與販售禁令。目前僅有經醫師開立處方的醫療用口香糖（如戒菸戒毒口香糖）可合法購買。",
+        "en": "After Singapore's MRT system opened in the late 1980s, vandals stuck gum on door sensors, causing train stoppages and severe delays. The government banned the import and sale of chewing gum in 1992. Today, only prescribed therapeutic gum (e.g., nicotine gum) is allowed."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "天天海南雞飯",
+        "en": "Tian Tian Hainanese Chicken Rice"
+      },
+      "area": {
+        "zh": "牛車水",
+        "en": "Chinatown"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名美食海南雞飯由早期海南移民傳入新加坡，在在地演變過程中，店家習慣使用哪種植物葉片與雞湯一同烹煮白米飯？",
+        "q_en": "Hainanese Chicken Rice was brought by immigrants to Singapore. During its local adaptation, which local plant leaf became essential to cook with chicken broth for the rice?",
+        "options": [
+          {
+            "zh": "斑蘭葉（Pandan Leaf）",
+            "en": "Pandan Leaf"
+          },
+          {
+            "zh": "芭蕉葉（Banana Leaf）",
+            "en": "Banana Leaf"
+          },
+          {
+            "zh": "咖哩葉（Curry Leaf）",
+            "en": "Curry Leaf"
+          },
+          {
+            "zh": "檸檬草葉（Lemongrass Leaf）",
+            "en": "Lemongrass Leaf"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "一種在東南亞廣泛用於甜點與烹調、帶有獨特芋香與草本香氣的綠色長葉。",
+        "hint_en": "A long green leaf widely used in Southeast Asian desserts and savory dishes, providing a distinctive earthy and nutty aroma."
+      },
+      "culture_card": {
+        "zh": "海南雞飯源自海南島的文昌雞飯，早期海南移民來到新馬後進行改良。新加坡式雞飯的靈魂在於「雞油飯」，將米飯先用雞油炒香，再加入雞湯、薑、蒜以及東南亞常見的斑蘭葉一同蒸煮，使米飯呈現金黃誘人且散發獨特香氣。",
+        "en": "Hainanese Chicken Rice originated from Wenchang chicken rice in Hainan, China, and was adapted by early immigrants. The soul of Singaporean chicken rice is the scented rice, sautéed in chicken fat then cooked with chicken broth, ginger, garlic, and local Pandan leaves for a rich aroma."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新加坡政府大樓",
+        "en": "City Hall"
+      },
+      "area": {
+        "zh": "市政區",
+        "en": "Civic District"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡雖然以英語為主要通用的工作與教學語言，但根據憲法規定，其國歌《前進吧，新加坡》必須使用哪種語言演唱？",
+        "q_en": "Although English is Singapore's primary language for business and education, which language must the national anthem 'Majulah Singapura' be sung in by constitutional law?",
+        "options": [
+          {
+            "zh": "馬來語",
+            "en": "Malay"
+          },
+          {
+            "zh": "華語",
+            "en": "Mandarin"
+          },
+          {
+            "zh": "泰米爾語",
+            "en": "Tamil"
+          },
+          {
+            "zh": "英語",
+            "en": "English"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "馬來語在新加坡憲法中被定為「國語」（National Language），具象徵性歷史地位。",
+        "hint_en": "Malay holds the constitutional status of Singapore's 'National Language' due to historical reasons."
+      },
+      "culture_card": {
+        "zh": "新加坡憲法規定馬來語為象徵性的「國語」，以尊重其作為原住民歷史語言的地位。因此國歌《前進吧，新加坡》（Majulah Singapura）與軍警口令皆必須使用馬來語。新加坡同時擁有四種官方語言：英語、華語、馬來語和泰米爾語。",
+        "en": "Singapore's constitution designates Malay as the national language to honor its indigenous heritage. Thus, the national anthem 'Majulah Singapura' and military drill commands are in Malay. Singapore recognizes four official languages: English, Mandarin, Malay, and Tamil."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "土生文化館",
+        "en": "Peranakan Museum"
+      },
+      "area": {
+        "zh": "市政區",
+        "en": "Civic District"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡獨特的「土生華人（峇峇娘惹）」文化，是十五至十七世紀來自中國的移民與東南亞在地哪一族群通婚後所孕育出的文化？",
+        "q_en": "Singapore's unique Peranakan (Baba Nyonya) culture emerged from intermarriage between 15th-17th century Chinese immigrants and which local ethnic group?",
+        "options": [
+          {
+            "zh": "馬來人",
+            "en": "Malay"
+          },
+          {
+            "zh": "印度人",
+            "en": "Indian"
+          },
+          {
+            "zh": "葡萄牙人",
+            "en": "Portuguese"
+          },
+          {
+            "zh": "泰國人",
+            "en": "Thai"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "男性後裔稱為「峇峇」（Baba），女性後裔稱為「娘惹」（Nyonya），結合了中國傳統與馬來風尚。",
+        "hint_en": "Male descendants are called 'Baba' and female 'Nyonya', combining Chinese traditions with local Malay elements."
+      },
+      "culture_card": {
+        "zh": "土生華人（Peranakan）主要指明清時期移居馬六甲、檳城及新加坡的華人與在地馬來女性通婚的後裔。他們融合了中華傳統習俗與馬來語言、飲食及服飾（如可巴雅 Kebaya 與娘惹糕），創造出精緻且獨一無二的海峽華人文化。",
+        "en": "Peranakans are descendants of early Chinese immigrants who settled in the Straits Settlements and married local Malay women. They created a vibrant hybrid culture combining Chinese customs with Malay language, cuisine, and fashion (such as the Kebaya and Nyonya kueh)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蘇丹回教堂",
+        "en": "Sultan Mosque"
+      },
+      "area": {
+        "zh": "甘榜格南",
+        "en": "Kampong Glam"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "甘榜格南的「蘇丹回教堂」金色圓頂下方有一圈由黑色玻璃瓶底砌成的環帶，當時設計師採用此做法的主要歷史原因為何？",
+        "q_en": "Below the golden dome of Sultan Mosque in Kampong Glam lies a ring made of black glass bottle bases. What was the main historical reason for this design?",
+        "options": [
+          {
+            "zh": "讓貧困的穆斯林信徒也能捐贈物品參與建堂",
+            "en": "To allow poor Muslims to contribute items towards the construction"
+          },
+          {
+            "zh": "增強圓頂結構的耐震度與防水密封性",
+            "en": "To enhance earthquake resistance and waterproof sealing of the dome"
+          },
+          {
+            "zh": "利用玻璃折射原理增加回教堂室內採光",
+            "en": "To use glass reflection to brighten the interior of the mosque"
+          },
+          {
+            "zh": "作為擋風防潮的熱帶建築實驗工法",
+            "en": "To serve as a tropical architectural trial for wind and moisture protection"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "建築師希望這座教堂不僅是富豪的貢獻，更能凝聚整座社區所有階層穆斯林的心血。",
+        "hint_en": "The architect wanted to ensure that poorer community members could also contribute to the building, not just the wealthy."
+      },
+      "culture_card": {
+        "zh": "1928年重建蘇丹回教堂時，愛爾蘭建築師德尼斯·桑德里（Denis Santry）在金色圓頂下設計了一圈玻璃瓶環帶。這些瓶子全部由社區中的貧困穆斯林收集捐贈，讓所有人不分貧富都能為這座神聖建築貢獻心力，體現社區團結精神。",
+        "en": "During the 1928 rebuild of Sultan Mosque, Irish architect Denis Santry incorporated a belt of glass bottle ends beneath the golden dome. Collected and donated by poor Muslims in the community, this ensured every believer, regardless of wealth, could contribute to the mosque's construction."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "老巴剎",
+        "en": "Lau Pa Sat"
+      },
+      "area": {
+        "zh": "市中心/金融區",
+        "en": "Downtown / Financial District"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡歷史悠久的地標美食中心「老巴剎」，其極具特色的八角形維多利亞式鑄鐵結構，十九世紀時是由哪裡預製並海運而來？",
+        "q_en": "Lau Pa Sat, a landmark food centre, features a unique octagonal Victorian cast-iron structure. Where was this ironwork prefabricated and shipped from in the 19th century?",
+        "options": [
+          {
+            "zh": "蘇格蘭格拉斯哥",
+            "en": "Glasgow, Scotland"
+          },
+          {
+            "zh": "英格蘭倫敦",
+            "en": "London, England"
+          },
+          {
+            "zh": "荷蘭阿姆斯特丹",
+            "en": "Amsterdam, Netherlands"
+          },
+          {
+            "zh": "法國馬賽",
+            "en": "Marseille, France"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該地在十九世紀曾是大英帝國著名的重工業與鑄鐵製造中心，位於蘇格蘭。",
+        "hint_en": "This city was a famous heavy industry and iron-founding center of the British Empire in Scotland."
+      },
+      "culture_card": {
+        "zh": "「老巴剎」（Telok Ayer Market）建於1894年，由著名工程師詹姆斯·麥克里奇（James MacRitchie）設計。其精美的八角形鑄鐵支柱與細緻雕飾是在蘇格蘭格拉斯哥鑄造後，跨越重洋運抵新加坡組裝，是東南亞現存最古老的維多利亞式鐵製建築之一。",
+        "en": "Built in 1894 and designed by engineer James MacRitchie, Lau Pa Sat (Telok Ayer Market) features intricate octagonal cast-iron elements prefabricated in Glasgow, Scotland, and shipped to Singapore. It remains one of the oldest Victorian cast-iron structures in Southeast Asia."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "維達帕提雅卡拉曼興都廟",
+        "en": "Sri Srinivasa Perumal Temple"
+      },
+      "area": {
+        "zh": "小印度",
+        "en": "Little India"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在新加坡舉行的興都教盛大節慶「大寶森節」，信徒常穿刺身體並背負金屬鐵架「卡瓦第」遊行，這是為了敬奉哪一位神明？",
+        "q_en": "During the Hindu festival Thaipusam in Singapore, devotees pierce their bodies and carry heavy 'Kavadi' frames in procession. Which deity are they honoring?",
+        "options": [
+          {
+            "zh": "穆魯干神（Lord Murugan）",
+            "en": "Lord Murugan"
+          },
+          {
+            "zh": "濕婆神（Lord Shiva）",
+            "en": "Lord Shiva"
+          },
+          {
+            "zh": "毗濕奴神（Lord Vishnu）",
+            "en": "Lord Vishnu"
+          },
+          {
+            "zh": "梵天神（Lord Brahma）",
+            "en": "Lord Brahma"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "祂是濕婆神與雪山神女的次子，象徵戰神與智慧神，常手持長矛（Vel）。",
+        "hint_en": "He is the son of Lord Shiva and Goddess Parvati, representing war, victory, and wisdom, often depicted holding a spear (Vel)."
+      },
+      "culture_card": {
+        "zh": "大寶森節（Thaipusam）是泰米爾興都教徒的重大節慶。信徒為表達還願、感謝或贖罪，會進行嚴格禁食與祈禱，並以金屬針穿過舌頭或雙頰，背負飾有孔雀羽毛的重型鐵架「卡瓦第」（Kavadi）從小印度遊行至神廟，展現極致的虔誠信仰。",
+        "en": "Thaipusam is a major Tamil Hindu festival dedicated to Lord Murugan. To fulfill vows or show gratitude, devotees undergo strict fasting and cleansing, pierce their bodies with hooks and skewers, and carry heavy ornate metal frames ('Kavadi') in a colorful procession through Little India."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中峇魯歷史街區",
+        "en": "Tiong Bahru Historic Estate"
+      },
+      "area": {
+        "zh": "中峇魯",
+        "en": "Tiong Bahru"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡歷史社區「中峇魯」（Tiong Bahru）的名稱相當特別，其中「Tiong」來自閩南語的「塚」，而「Bahru」在馬來語中是什麼意思？",
+        "q_en": "The name of Singapore's historic neighborhood 'Tiong Bahru' blends languages: 'Tiong' comes from Hokkien for 'cemetery/tomb'. What does 'Bahru' mean in Malay?",
+        "options": [
+          {
+            "zh": "新的",
+            "en": "New"
+          },
+          {
+            "zh": "市場",
+            "en": "Market"
+          },
+          {
+            "zh": "花園",
+            "en": "Garden"
+          },
+          {
+            "zh": "山丘",
+            "en": "Hill"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "代表「新創立的」或「新發展的」，與英語中的 'New' 同義。",
+        "hint_en": "It means 'newly created' or 'new', equivalent to 'New' in English."
+      },
+      "culture_card": {
+        "zh": "中峇魯（Tiong Bahru）名稱展現新加坡語言融合特色。「Tiong」為閩南語「塚」（墳墓）的音譯，因該區19世紀曾是墓園；「Bahru」則是馬來語「新」的意思。合起來即「新墓園」，後來該區在1930年代被改良信託局改建為新加坡第一個公共住宅區。",
+        "en": "Tiong Bahru's name reflects Singapore's linguistic blending: 'Tiong' is the Hokkien word for 'cemetery' (as it was a burial ground in the 19th century), while 'Bahru' is Malay for 'new'. Together meaning 'New Cemetery', it was transformed in the 1930s into Singapore's first public housing estate."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "麥士威熟食中心",
+        "en": "Maxwell Food Centre"
+      },
+      "area": {
+        "zh": "牛車水",
+        "en": "Chinatown"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡的熟食中心文化於 2020 年列入聯合國教科文組織非物質文化遺產，在地人習慣在用餐前用什麼小物品擺在桌上記名「佔位」？",
+        "q_en": "Singapore's Hawker Culture was inscribed on the UNESCO Intangible Cultural Heritage list in 2020. What small item do locals famously use to 'chope' (reserve) a table?",
+        "options": [
+          {
+            "zh": "小包面紙",
+            "en": "Packet of tissue paper"
+          },
+          {
+            "zh": "金屬鑰匙圈",
+            "en": "Metal keychain"
+          },
+          {
+            "zh": "折疊雨傘",
+            "en": "Folding umbrella"
+          },
+          {
+            "zh": "空礦泉水瓶",
+            "en": "Empty water bottle"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "一種在小販中心非常便利且廉價的個人衛生用品，展現新加坡獨特的互信佔位社會文化。",
+        "hint_en": "A cheap, convenient personal hygiene product commonly bought in hawker centres, representing a unique local social trust phenomenon."
+      },
+      "culture_card": {
+        "zh": "新加坡熟食中心有獨特的「Chope（佔位）」文化。顧客在點餐前會將一小包面紙（或名片、門禁卡）放在空桌上表示「此桌已有主人」。這項不成文的在地默契展現了新加坡極高的社會治安與獨特的熟食文化生活方式。",
+        "en": "Singapore's hawker centers feature a unique practice called 'chope' (reserving seats). Diners place a small packet of tissue paper (or a business card) on a table before ordering food. This unwritten social norm reflects high public safety and Singapore's distinctive hawker lifestyle."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "魚尾獅公園",
+        "en": "Merlion Park"
+      },
+      "area": {
+        "zh": "濱海灣",
+        "en": "Marina Bay"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡標誌性的「魚尾獅」雕像象徵著國家的歷史由來。請問雕像的「獅頭」與「魚尾」分別代表著什麼樣的歷史涵意？",
+        "q_en": "The iconic Merlion statue symbolizes Singapore's origin. What do the lion head and fish tail represent respectively?",
+        "options": [
+          {
+            "zh": "獅子城與古稱淡馬錫的漁村",
+            "en": "Singapura and ancient fishing village Temasek"
+          },
+          {
+            "zh": "英國殖民者與南洋移民歷史",
+            "en": "British colonizers and Nanyang migrants"
+          },
+          {
+            "zh": "東印度公司與蘇丹王室盟約",
+            "en": "East India Company and Sultanate alliance"
+          },
+          {
+            "zh": "印度教神話與馬來民間傳說",
+            "en": "Hindu mythology and Malay folklore"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "魚尾象徵新加坡最早作為漁村的古稱「淡馬錫」（Temasek），獅頭則代表「獅城」（Singapura）。",
+        "hint_en": "The tail symbolizes ancient Temasek (fishing village), while the head represents Singapura (Lion City)."
+      },
+      "culture_card": {
+        "zh": "魚尾獅由新加坡旅遊局於 1964 年設計，融合了新加坡古稱「淡馬錫」（爪哇語意為海城）的漁村歷史，以及巨港王子看見獅子的「Singapura」傳說。",
+        "en": "Designed in 1964 for the tourism board, the Merlion combines Temasek (Sea Town) heritage with the legend of Prince Sang Nila Utama naming the island Singapura (Lion City)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新加坡地鐵系統",
+        "en": "Singapore MRT System"
+      },
+      "area": {
+        "zh": "中部地區",
+        "en": "Central Region"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡於 1992 年頒布了著名的「口香糖禁令」。當時政府決定全面禁止進口與售賣口香糖的最主要原因是什麼？",
+        "q_en": "Singapore banned chewing gum in 1992. What was the primary practical reason behind the government's strict prohibition?",
+        "options": [
+          {
+            "zh": "防止殘渣黏貼地鐵車門導致感應故障",
+            "en": "Preventing door sensor glitches on the MRT system"
+          },
+          {
+            "zh": "減少化學添加物對國人健康的危害",
+            "en": "Reducing chemical additives harmful to public health"
+          },
+          {
+            "zh": "保護野生鳥類避免誤食廢棄黏膠",
+            "en": "Protecting wild birds from choking on discarded gum"
+          },
+          {
+            "zh": "降低國人糖分攝取以控制糖尿病",
+            "en": "Lowering sugar intake to combat diabetes risks"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這項政策與大眾運輸系統的正常維運以及公共衛生維護息息相關。",
+        "hint_en": "The policy was directly tied to public transport efficiency and civic cleanliness."
+      },
+      "culture_card": {
+        "zh": "1990 年代初期，經常有人將口香糖黏在地鐵車門感應器上導致系統大停擺。建國總理李光耀隨後推動禁令，嚴禁進口與販售口香糖，目前僅開放醫療用途口香糖。",
+        "en": "Vandals sticking gum on MRT train door sensors caused severe service disruptions. Prime Minister Lee Kuan Yew enacted the strict ban in 1992, allowing only medicinal gum today."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "政府大廈大草場",
+        "en": "The Padang"
+      },
+      "area": {
+        "zh": "市政區",
+        "en": "Civic District"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "儘管英語是新加坡的主要商業與行政語言，但新加坡的國歌《前進吧，新加坡！》至今憲法規定必須使用哪種語言演唱？",
+        "q_en": "Although English is widely used for business, in which official language must the national anthem 'Majulah Singapura' be sung?",
+        "options": [
+          {
+            "zh": "馬來語",
+            "en": "Malay"
+          },
+          {
+            "zh": "華語",
+            "en": "Mandarin"
+          },
+          {
+            "zh": "淡米爾語",
+            "en": "Tamil"
+          },
+          {
+            "zh": "英語",
+            "en": "English"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種語言是新加坡的國語（National Language），承載著憲法上的國語地位。",
+        "hint_en": "This language holds the constitutional status of Singapore's National Language."
+      },
+      "culture_card": {
+        "zh": "新加坡有四種官方語言（華語、英語、馬來語、淡米爾語），但憲法規定「馬來語」為國語。國歌《Majulah Singapura》由朱比爾·賽義德創作，法律規定必須以馬來語演唱。",
+        "en": "Singapore has four official languages, but Malay is the designated National Language. By law, the anthem written by Zubir Said must be sung strictly in Malay."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "萊佛士坊",
+        "en": "Raffles Place"
+      },
+      "area": {
+        "zh": "金融區",
+        "en": "Financial District"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "地理上新加坡位於東經 103 度，應屬於 UTC+7 時區。請問新加坡政府在 1982 年將官方時區調整為 UTC+8 的主要原因為何？",
+        "q_en": "Geographically located at UTC+7, Singapore changed its standard time to UTC+8 in 1982. What was the main driver for this decision?",
+        "options": [
+          {
+            "zh": "配合馬來西亞統一時間以促進金融商業",
+            "en": "Aligning time with Malaysia for economic convenience"
+          },
+          {
+            "zh": "配合第二次世界大戰時期日據時代規定",
+            "en": "Inheriting military time standard from WWII occupation"
+          },
+          {
+            "zh": "促進與日本東京證券交易所同步開盤",
+            "en": "Synchronizing stock market opening with Tokyo"
+          },
+          {
+            "zh": "維持與英國倫敦整整半天的時區換算",
+            "en": "Maintaining a clean half-day math with London"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "此舉與鄰國東馬（沙巴、砂拉越）與西馬的時間統一政策息息相關。",
+        "hint_en": "This move was synchronized with neighboring Malaysia's nationwide time standardization."
+      },
+      "culture_card": {
+        "zh": "1982年馬來西亞將西馬時間調快30分鐘與東馬一致，新加坡為了保持雙邊商業貿易、金融市場與大眾交通溝通順暢，隨即跟進調為 UTC+8。",
+        "en": "In 1982, Malaysia advanced Peninsular time by 30 minutes to match East Malaysia. Singapore followed suit to align business, financial, and transport schedules."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "麥士威熟食中心",
+        "en": "Maxwell Food Centre"
+      },
+      "area": {
+        "zh": "牛車水",
+        "en": "Chinatown"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新加坡代表美食「海南雞飯」是由早年來自海南島的移民改良而成。請問這道菜在海南當地的傳統原型是哪道名菜？",
+        "q_en": "Singapore's famous Hainanese Chicken Rice was adapted by Chinese immigrants. What was its original traditional dish in Hainan?",
+        "options": [
+          {
+            "zh": "文昌雞",
+            "en": "Wenchang Chicken"
+          },
+          {
+            "zh": "加積鴨",
+            "en": "Jiaji Duck"
+          },
+          {
+            "zh": "東山羊",
+            "en": "Dongshan Mutton"
+          },
+          {
+            "zh": "和樂蟹",
+            "en": "Hele Crab"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "原版菜色使用海南當地四大名菜之一的禽類，白斬做法佐以雞油飯糰。",
+        "hint_en": "The original relies on one of Hainan's four famous dishes, traditionally served with rice balls cooked in chicken fat."
+      },
+      "culture_card": {
+        "zh": "海南雞飯源自海南省文昌市的名菜「文昌雞」。20世紀初海南移民來到新馬後，因應當地食材調整，將白斬雞搭配以香茅、斑蘭葉與雞油烹煮的米飯，成為代表性美食。",
+        "en": "Hainanese chicken rice originated from 'Wenchang Chicken' in Hainan. 20th-century migrants adapted the recipe using local chicken and fragrant pandan-infused rice."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "瑪麗安曼興都廟",
+        "en": "Sri Mariamman Temple"
+      },
+      "area": {
+        "zh": "牛車水",
+        "en": "Chinatown"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於牛車水的新加坡最古老興都廟「瑪麗安曼興都廟」，其入口高聳且雕刻著無數神祇的塔門在南印度建築中稱作什麼？",
+        "q_en": "Sri Mariamman Temple in Chinatown is Singapore's oldest Hindu temple. What is its ornate entrance tower called in South Indian architecture?",
+        "options": [
+          {
+            "zh": "哥普蘭 (Gopuram)",
+            "en": "Gopuram"
+          },
+          {
+            "zh": "曼達帕 (Mandapa)",
+            "en": "Mandapa"
+          },
+          {
+            "zh": "維馬納 (Vimana)",
+            "en": "Vimana"
+          },
+          {
+            "zh": "斯圖帕 (Stupa)",
+            "en": "Stupa"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是達羅毗荼式建築（Dravidian style）中最顯眼的彩繪多層雕刻塔門。",
+        "hint_en": "This colorful, multi-tiered sculptural tower is a hallmark of Dravidian architecture."
+      },
+      "culture_card": {
+        "zh": "建於 1827 年的瑪麗安曼興都廟為新加坡國家古蹟。入口的「哥普蘭（Gopuram）」共有六層，上面雕飾著印度教神祇與傳說生物，具有極高藝術價值。",
+        "en": "Built in 1827, Sri Mariamman Temple features a six-tiered 'Gopuram' tower adorned with intricate sculptures of Hindu deities, serving as an architectural landmark."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "老巴剎",
+        "en": "Lau Pa Sat"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "Downtown Core"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名美食景點「老巴剎」擁有獨特的八角形維多利亞式建築，請問這批維細的鑄鐵支柱構件最初是在 19 世紀從哪裡預製運來的？",
+        "q_en": "Lau Pa Sat features a iconic octagonal Victorian structure. Where were these prefabricated cast-iron columns imported from in the 19th century?",
+        "options": [
+          {
+            "zh": "蘇格蘭格拉斯哥",
+            "en": "Glasgow, Scotland"
+          },
+          {
+            "zh": "英格蘭倫敦",
+            "en": "London, England"
+          },
+          {
+            "zh": "法國巴黎",
+            "en": "Paris, France"
+          },
+          {
+            "zh": "荷蘭阿姆斯特丹",
+            "en": "Amsterdam, Netherlands"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座工業革命時期的鑄鐵結構是由位於英國北部著名的鐵鑄重鎮製造後海運而來。",
+        "hint_en": "The industrial-era ironwork was fabricated in a famous Scottish foundry and shipped overseas."
+      },
+      "culture_card": {
+        "zh": "老巴剎（意為老市場）由工程師麥里芝（James MacRitchie）設計，於 1894 年重建。其精緻的鑄鐵架構在蘇格蘭格拉斯哥鍛造後，經海運至新加坡組裝。",
+        "en": "Designed by James MacRitchie and rebuilt in 1894, Lau Pa Sat's ornate cast-iron framework was prefabricated in Glasgow, Scotland, and shipped to Singapore for assembly."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "虎豹別墅",
+        "en": "Haw Par Villa"
+      },
+      "area": {
+        "zh": "巴西班讓",
+        "en": "Pasir Panjang"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "「虎豹別墅」是一座以中華神話與「十殿閻羅」雕像聞名的奇幻公園。請問這座園區最初是由販售哪種知名藥品的企業家兄弟建造？",
+        "q_en": "Haw Par Villa is famous for its colorful Chinese folklore and 'Ten Courts of Hell'. Which famous product made the brothers who built it wealthy?",
+        "options": [
+          {
+            "zh": "虎標萬金油",
+            "en": "Tiger Balm"
+          },
+          {
+            "zh": "保濟丸",
+            "en": "Po Chai Pills"
+          },
+          {
+            "zh": "枇杷膏",
+            "en": "Nin Jiom Pei Pa Koa"
+          },
+          {
+            "zh": "白花油",
+            "en": "Pak Fah Yeow"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "園區名稱中的「虎」與「豹」來自創辦人胡文虎、胡文豹兄弟，該產品至今仍是著名家用成藥。",
+        "hint_en": "The park is named after brothers Aw Boon Haw and Aw Boon Par, famous for their ointment."
+      },
+      "culture_card": {
+        "zh": "虎豹別墅由虎標萬金油創辦人胡文虎於 1937 年為弟弟胡文豹建造，園內展示逾千尊中華民間故事與道德戒律的彩色雕像，其中「十殿閻羅」最受矚目。",
+        "en": "Built in 1937 by Aw Boon Haw for his brother Aw Boon Par (creators of Tiger Balm), the park features over 1,000 statues teaching traditional Chinese morality and folklore."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "加東與如切",
+        "en": "Joo Chiat and Katong"
+      },
+      "area": {
+        "zh": "東海岸",
+        "en": "East Coast"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在加東一帶盛行的「娘惹文化」（Peranakan）融合了中華與東南亞風情。請問「峇峇」（Baba）這個詞彙在該文化中專指什麼？",
+        "q_en": "Peranakan culture in Katong blends Chinese and Malay traditions. What does the term 'Baba' specifically refer to in this heritage?",
+        "options": [
+          {
+            "zh": "土生土長的男性後裔",
+            "en": "Straits-born male descendants"
+          },
+          {
+            "zh": "土生土長的女性後裔",
+            "en": "Straits-born female descendants"
+          },
+          {
+            "zh": "家族中最高年長的女性",
+            "en": "The matriarch of the family"
+          },
+          {
+            "zh": "來自中國祖籍地的移民",
+            "en": "First-generation Chinese immigrants"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "土生華人男性稱為「峇峇」（Baba），女性則稱為「娘惹」（Nyonya）。",
+        "hint_en": "Male descendants are called 'Baba', whereas female descendants are called 'Nyonya'."
+      },
+      "culture_card": {
+        "zh": "土生華人（Peranakan）是 15 至 17 世紀間來到海峽殖民地的華人移民與當地馬來女性通婚的後裔。男性稱為「峇峇」（Baba），女性稱為「娘惹」（Nyonya）。",
+        "en": "Peranakans are descendants of early Chinese immigrants who settled in the Straits and intermarried with local Malays. Males are called 'Baba' and females 'Nyonya'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "sin_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "福康寧公園",
+        "en": "Fort Canning Park"
+      },
+      "area": {
+        "zh": "博物館區",
+        "en": "Museum District"
+      },
+      "scene_img": "assets/singapore/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "根據《馬來紀年》記載，巨港王子桑尼拉烏他馬在登陸島嶼時看見異獸，將此地命名為 Singapura。請問 Singapura 詞源來自何種語言？",
+        "q_en": "According to the Malay Chronicles, Prince Sang Nila Utama spotted a beast and named the island Singapura. What language is this name derived from?",
+        "options": [
+          {
+            "zh": "梵語",
+            "en": "Sanskrit"
+          },
+          {
+            "zh": "阿拉伯語",
+            "en": "Arabic"
+          },
+          {
+            "zh": "葡萄牙語",
+            "en": "Portuguese"
+          },
+          {
+            "zh": "荷蘭語",
+            "en": "Dutch"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個古老語種對東南亞諸多早期王國的命名有深遠影響，「Singa」意為獅子，「Pura」意為城市。",
+        "hint_en": "This ancient language heavily influenced early South East Asian terms; 'Singa' means lion and 'Pura' means city."
+      },
+      "culture_card": {
+        "zh": "Singapura 來自梵語（Sanskrit）的「Singha」（獅子）與「Pura」（城），合稱「獅子城」。雖然新加坡歷史上並無原生獅子，但此名稱沿用至今成為國名。",
+        "en": "Singapura comes from the Sanskrit words 'Singha' (lion) and 'Pura' (city). Though lions were never native to Singapore, the name has endured for centuries."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

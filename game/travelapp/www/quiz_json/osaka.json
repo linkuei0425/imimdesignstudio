@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "osa_hc041",
+    "osa_hc037",
+    "osa_hc016",
+    "osa_hc045",
+    "osa_hc043",
+    "osa_hc013",
+    "osa_hc026",
+    "osa_hc039",
+    "osa_hc044",
+    "osa_hc036",
+    "osa_hc015",
+    "osa_hc031",
+    "osa_hc009",
+    "osa_hc005",
+    "osa_hc027",
     "osa_354",
     "osa_122",
     "osa_174",
@@ -96,22 +111,7 @@
     "osa_190",
     "osa_453",
     "osa_140",
-    "osa_090",
-    "osa_210",
-    "osa_145",
-    "osa_330",
-    "osa_346",
-    "osa_417",
-    "osa_109",
-    "osa_348",
-    "osa_147",
-    "osa_328",
-    "osa_016",
-    "osa_305",
-    "osa_143",
-    "osa_153",
-    "osa_242",
-    "osa_102"
+    "osa_090"
   ],
   "spots": [
     {
@@ -30864,6 +30864,3056 @@
         "tip_zh": "在地風味正餐｜想吃得紮實一點時，很適合排在午晚餐時段",
         "tip_en": "Filling local meal · Works well as a main lunch or dinner stop in the area",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "osa_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大阪城",
+        "en": "Osaka Castle"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "16世紀末興建大阪城的安土桃山時代名將是誰？這座城堡曾是日本政治與軍事運作的重要核心。",
+        "q_en": "Which prominent warlord built Osaka Castle in the late 16th century, making it a central political hub?",
+        "options": [
+          {
+            "zh": "豐臣秀吉",
+            "en": "Toyotomi Hideyoshi"
+          },
+          {
+            "zh": "德川家康",
+            "en": "Tokugawa Ieyasu"
+          },
+          {
+            "zh": "織田信長",
+            "en": "Oda Nobunaga"
+          },
+          {
+            "zh": "武田信玄",
+            "en": "Takeda Shingen"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是繼織田信長之後統一日本的「太閤」。",
+        "hint_en": "He was the grand unifier of Japan who succeeded Oda Nobunaga."
+      },
+      "culture_card": {
+        "zh": "大阪城由豐臣秀吉於1583年動工興建，耗時多年打造出雄偉的天守閣與深廣的護城河，象徵豐臣政權的權勢頂峰。",
+        "en": "Osaka Castle was commissioned by Toyotomi Hideyoshi in 1583, showcasing massive stone walls and golden decorations symbolising his supreme power."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "御堂筋",
+        "en": "Midosuji Avenue"
+      },
+      "area": {
+        "zh": "大阪市",
+        "en": "Osaka City"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "與東京等關東地區「靠左站立」不同，大阪民眾搭乘電扶梯時，習慣站立在電扶梯的哪一側？",
+        "q_en": "Unlike Tokyo where people stand on the left side of escalators, which side do Osaka locals traditionally stand on?",
+        "options": [
+          {
+            "zh": "靠右站立",
+            "en": "Right side"
+          },
+          {
+            "zh": "靠左站立",
+            "en": "Left side"
+          },
+          {
+            "zh": "居中站立",
+            "en": "Middle side"
+          },
+          {
+            "zh": "隨意站立",
+            "en": "Random side"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這項習慣據傳起源於1970年大阪萬國博覽會與阪急電鐵推廣國際規範。",
+        "hint_en": "This habit spread widely during the 1970 Osaka Expo to align with international standards."
+      },
+      "culture_card": {
+        "zh": "關西地區（特別是大阪）搭乘電扶梯普遍習慣「站右讓左」，這與東京的「站左讓右」形成鮮明對比，反映了大阪獨特的歷史文化脈絡。",
+        "en": "In Osaka and the Kansai region, standing on the right side of escalators is standard etiquette, contrasting directly with Tokyo's left-side rule."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大阪天滿宮",
+        "en": "Osaka Tenmangu Shrine"
+      },
+      "area": {
+        "zh": "北區",
+        "en": "Kita Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大阪著名的「天神祭」是日本三大祭典之一，請問該祭典主要祭祀哪一位學問與雷神之神？",
+        "q_en": "Osaka's famous Tenjin Matsuri is one of Japan's top three festivals. Which deity of scholarship is venerated here?",
+        "options": [
+          {
+            "zh": "菅原道真",
+            "en": "Sugawara no Michizane"
+          },
+          {
+            "zh": "平將門",
+            "en": "Taira no Masakado"
+          },
+          {
+            "zh": "德川家康",
+            "en": "Tokugawa Ieyasu"
+          },
+          {
+            "zh": "安倍晴明",
+            "en": "Abe no Seimei"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "日本學生在考前經常前往天滿宮祈求這位平安時代學術大師的庇佑。",
+        "hint_en": "Students across Japan pray to this Heian-period scholar for academic success."
+      },
+      "culture_card": {
+        "zh": "大阪天神祭已有千年以上歷史，每年夏天舉行陸渡御與船渡御，並以璀璨的花火大會吸引超過百萬人潮前來共襄盛舉。",
+        "en": "With over 1,000 years of history, Tenjin Matsuri features grand land and river processions honoring Sugawara no Michizane."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黑門市場",
+        "en": "Kuromon Market"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大阪在江戶時代因物產聚集與物流發達，而獲得了以下哪一個著稱全日本的歷史別稱？",
+        "q_en": "During the Edo period, Osaka became a hub for domestic trade, earning which famous historical nickname?",
+        "options": [
+          {
+            "zh": "天下廚房",
+            "en": "Kitchen of the Nation"
+          },
+          {
+            "zh": "水都花園",
+            "en": "Water Garden City"
+          },
+          {
+            "zh": "陸路總樞",
+            "en": "Land Logistics Hub"
+          },
+          {
+            "zh": "北國糧倉",
+            "en": "Northern Granary"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個稱呼源自各地藩國在此設立米倉與將物產運往大阪交易的盛況。",
+        "hint_en": "This title reflects how goods and rice from across Japan were gathered and traded here."
+      },
+      "culture_card": {
+        "zh": "江戶時代的大阪被稱為「天下廚房」（天下の台所），各地的優質食材與物資集中於此，造就了大阪繁榮的商賈文化與獨特的食文化。",
+        "en": "Dubbed 'Tenka no Daisokoro' (Kitchen of the Nation) during the Edo era, Osaka served as the logistical heart of Japan's food trade."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "道頓堀",
+        "en": "Dotonbori"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大阪代表美食章魚燒（Takoyaki）在1930年代發明時，其前身是用醬油風味牛肉演變而來的哪種點心？",
+        "q_en": "Before takoyaki was created in the 1930s, which soy-sauce-flavored beef snack served as its direct predecessor?",
+        "options": [
+          {
+            "zh": "廣播燒",
+            "en": "Radio-yaki"
+          },
+          {
+            "zh": "明石燒",
+            "en": "Akashi-yaki"
+          },
+          {
+            "zh": "文字燒",
+            "en": "Monja-yaki"
+          },
+          {
+            "zh": "銅鑼燒",
+            "en": "Dora-yaki"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這款點心的名字與當時剛普及的新型科技傳媒有關。",
+        "hint_en": "This snack's name comes from a trendy technological innovation of the 1930s."
+      },
+      "culture_card": {
+        "zh": "章魚燒創始店「會津屋」創辦人遠藤留吉最早製作內餡為牛肉與魔芋的「廣播燒」（Radio-yaki），後來受兵庫縣明石燒啟發，改加入章魚才演化成如今的章魚燒。",
+        "en": "Takoyaki evolved from 'Radio-yaki', a round snack filled with beef and konjac. Founder Tomekichi Endo later swapped beef for octopus in 1935."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "戎橋",
+        "en": "Ebisubashi Bridge"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "聳立在道頓堀戎橋旁的跑跑人廣告牌背景，除跑道外，還結合了大阪城與哪兩個地標建築？",
+        "q_en": "Beside Osaka Castle and the running track, which landmark architectural symbols are depicted on the Glico Sign?",
+        "options": [
+          {
+            "zh": "通天閣與京瓷巨蛋",
+            "en": "Tsutenkaku and Kyocera Dome"
+          },
+          {
+            "zh": "東京鐵塔與金閣寺",
+            "en": "Tokyo Tower and Kinkaku-ji"
+          },
+          {
+            "zh": "梅田藍天大樓與阿倍野",
+            "en": "Umeda Sky Building and Abeno"
+          },
+          {
+            "zh": "姬路城與東大寺",
+            "en": "Himeji Castle and Todai-ji"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "背景展示了大阪地標：一座是浪速區的老鐵塔，一座是九條的體育巨蛋。",
+        "hint_en": "The backdrop showcases an iconic iron tower and a major sports dome in Osaka."
+      },
+      "culture_card": {
+        "zh": "著名的固力果跑跑人霓虹燈板自1935年起設立，現已來到第六代。背景結合了大阪城、通天閣與京瓷巨蛋等代表性地標。",
+        "en": "First installed in 1935, the iconic Glico Running Man sign features Osaka Castle, Tsutenkaku Tower, and Kyocera Dome in its iconic background."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "住吉大社",
+        "en": "Sumiyoshi Taisha"
+      },
+      "area": {
+        "zh": "住吉區",
+        "en": "Sumiyoshi Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "住吉大社本殿建築風格極具特色，是完全不採用中國唐朝風格傳入前、日本最古老的神社建築樣式之一，稱為？",
+        "q_en": "Sumiyoshi Taisha's main hall features one of Japan's oldest shrine architectural styles pre-dating Chinese influence, named what?",
+        "options": [
+          {
+            "zh": "住吉造",
+            "en": "Sumiyoshi-zukuri"
+          },
+          {
+            "zh": "大社造",
+            "en": "Taisha-zukuri"
+          },
+          {
+            "zh": "神明造",
+            "en": "Shinmei-zukuri"
+          },
+          {
+            "zh": "流造",
+            "en": "Nagare-zukuri"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該建築樣式名稱直接包含了這個神社自身的名稱。",
+        "hint_en": "The architectural style directly shares the name of this shrine."
+      },
+      "culture_card": {
+        "zh": "住吉大社本殿構造為「住吉造」，與伊勢神宮的「神明造」、出雲大社的「大社造」並列為日本三大最古老的神社建築樣式，被指定為國寶。",
+        "en": "Sumiyoshi-zukuri is a National Treasure style featuring straight gable roofs and red-painted pillars, representing pure ancient Japanese architecture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "通天閣",
+        "en": "Tsutenkaku Tower"
+      },
+      "area": {
+        "zh": "浪速區",
+        "en": "Naniwa Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新世界區域的通天閣在1912年興建第一代塔身時，是模仿巴黎的艾菲爾鐵塔與哪座名勝建築結合設計？",
+        "q_en": "When the original Tsutenkaku was built in 1912, its design combined the Eiffel Tower with which Paris landmark?",
+        "options": [
+          {
+            "zh": "凱旋門",
+            "en": "Arc de Triomphe"
+          },
+          {
+            "zh": "羅浮宮",
+            "en": "Louvre Museum"
+          },
+          {
+            "zh": "巴黎聖母院",
+            "en": "Notre-Dame Cathedral"
+          },
+          {
+            "zh": "萬神殿",
+            "en": "Pantheon"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座建築位於巴黎香謝麗舍大道西端，呈拱門造型。",
+        "hint_en": "This monument stands at the western end of the Champs-Élysées in Paris."
+      },
+      "culture_card": {
+        "zh": "初代通天閣於1912年建造，基座模仿巴黎凱旋門，上方則參考艾菲爾鐵塔，當時以高64公尺被譽為「直通天空的高樓」。",
+        "en": "Built in 1912, the first Tsutenkaku combined the Arc de Triomphe as its base with the Eiffel Tower on top, symbolizing Osaka's modernization."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新世界",
+        "en": "Shinsekai"
+      },
+      "area": {
+        "zh": "浪速區",
+        "en": "Naniwa Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在大阪品嚐傳統串炸（Kushikatsu）時，為了公眾衛生與在地飲食禮儀，店家嚴格禁止客人做出什麼行為？",
+        "q_en": "When enjoying traditional kushikatsu in Osaka, what specific action is strictly forbidden due to hygiene etiquette?",
+        "options": [
+          {
+            "zh": "沾醬二次沾取",
+            "en": "Double-dipping into the sauce"
+          },
+          {
+            "zh": "用手拿著食用",
+            "en": "Eating with hands"
+          },
+          {
+            "zh": "點超過五串炸物",
+            "en": "Ordering over five skewers"
+          },
+          {
+            "zh": "搭配生高麗菜",
+            "en": "Eating raw cabbage"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "公用醬汁水槽是大家共用的，咬過的食物絕不能再次放回醬汁中。",
+        "hint_en": "Since the dipping sauce container is shared among diners, bitten food must not touch it again."
+      },
+      "culture_card": {
+        "zh": "大阪串炸店鋪通常提供公共特調醬汁，「禁止二次沾醬」（二度漬け禁止）是最知名的在地文化。若嫌醬汁不夠，可用店家附赠的生高麗菜葉舀取醬汁淋上。",
+        "en": "'No double-dipping' is a strict cultural rule in Osaka kushikatsu joints. If you need extra sauce, use a cabbage leaf to scoop sauce onto your skewer."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "國立文樂劇場",
+        "en": "National Bunraku Theatre"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大阪是日本傳統木偶劇「文樂」的發源地。請問正式表演中，通常由幾位人形遣（操偶師）共同操作一尊木偶？",
+        "q_en": "Osaka is the birthplace of Bunraku puppet theater. How many puppeteers typically operate a single puppet on stage?",
+        "options": [
+          {
+            "zh": "三人",
+            "en": "Three puppeteers"
+          },
+          {
+            "zh": "一人",
+            "en": "One puppeteer"
+          },
+          {
+            "zh": "二人",
+            "en": "Two puppeteers"
+          },
+          {
+            "zh": "四人",
+            "en": "Four puppeteers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "分別負責頭部與右手、左手、以及雙腳的細緻動作。",
+        "hint_en": "They control the head/right arm, left arm, and feet respectively."
+      },
+      "culture_card": {
+        "zh": "文樂（人形淨瑠璃）於江戶時代在大阪發展成熟，已被列入聯合國教科文組織非物質文化遺產。「三人操偶」技術能使木偶展現極其細膩逼真的情感表達。",
+        "en": "Bunraku originated in Osaka during the Edo period. Recognized by UNESCO, it uniquely uses three puppeteers for one puppet to achieve lifelike movements."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大阪城",
+        "en": "Osaka Castle"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大阪城由豐臣秀吉於十六世紀興建，但在1615年哪一場歷史關鍵戰役中慘遭大火焚毀，隨後才由德川幕府大規模重建？",
+        "q_en": "Osaka Castle was built by Toyotomi Hideyoshi in the 16th century, but burned down in 1615 during which key battle before Tokugawa rebuild?",
+        "options": [
+          {
+            "zh": "大阪夏之陣",
+            "en": "Siege of Osaka (Summer)"
+          },
+          {
+            "zh": "關原之戰",
+            "en": "Battle of Sekigahara"
+          },
+          {
+            "zh": "本能寺之變",
+            "en": "Honno-ji Incident"
+          },
+          {
+            "zh": "川中島之戰",
+            "en": "Battles of Kawanakajima"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：這是豐臣家徹底覆滅、德川幕府鞏固政權的最後一戰。",
+        "hint_en": "Hint: This was the final battle that destroyed the Toyotomi clan and solidified the Tokugawa shogunate."
+      },
+      "culture_card": {
+        "zh": "大阪城由豐臣秀吉始建於 1583 年，1615 年「大阪夏之陣」中豐臣家敗亡，城池付之一炬。今人所見石牆與護城河多為德川幕府重建後的遺構。",
+        "en": "Built by Toyotomi Hideyoshi in 1583, Osaka Castle burned down in the 1615 Summer Siege. Today's stone walls and moats are legacy from Tokugawa's reconstruction."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黑門市場",
+        "en": "Kuromon Market"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "江戶時代的大阪被稱為「天下廚房」，這項美譽主要是因為當時大阪在全日本扮演了哪種至關重要的經濟與地理角色？",
+        "q_en": "Edo-period Osaka was dubbed the 'Kitchen of the Nation.' Why did it earn this title relative to its economic and geographical role?",
+        "options": [
+          {
+            "zh": "全國米糧與物資集散地",
+            "en": "National hub for rice & goods hub"
+          },
+          {
+            "zh": "宮廷御廚專屬培養基地",
+            "en": "Imperial chef training ground"
+          },
+          {
+            "zh": "日本唯一的對外貿易港",
+            "en": "Japan's sole foreign trade port"
+          },
+          {
+            "zh": "海外香料進口加工中心",
+            "en": "Overseas spice processing center"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：當時各藩水運送米至大阪藏屋敷進行交易與金融運作。",
+        "hint_en": "Hint: Feudal domains shipped rice via waterways to Osaka warehouses for trading and finance."
+      },
+      "culture_card": {
+        "zh": "江戶時代大阪因發達的水運，成為日本全國米糧與物資集中交易的商業中心，因而得名「天下廚房」（天下の台所），奠定其飲食文化基石。",
+        "en": "Osaka was named 'Kitchen of the Nation' in the Edo period as its water transport networks made it Japan's primary commercial hub for rice and goods trading."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大阪天滿宮",
+        "en": "Osaka Tenmangu Shrine"
+      },
+      "area": {
+        "zh": "北區",
+        "en": "Kita Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "名列日本三大祭典之一的大阪「天神祭」歷史悠久，祭典中神輿渡海巡遊，請問該祭典主要奉祀的學問之神是哪一位歷史人物？",
+        "q_en": "As one of Japan's Top 3 Festivals, Osaka's Tenjin Matsuri features river processions. Which deity of learning is honored here?",
+        "options": [
+          {
+            "zh": "菅原道真",
+            "en": "Sugawara no Michizane"
+          },
+          {
+            "zh": "德川家康",
+            "en": "Tokugawa Ieyasu"
+          },
+          {
+            "zh": "織田信長",
+            "en": "Oda Nobunaga"
+          },
+          {
+            "zh": "平將門",
+            "en": "Taira no Masakado"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：他也是日本平安時代著名文人，死後被神格化為天滿天神。",
+        "hint_en": "Hint: A famous Heian-period scholar who was deified as Tenman Tenjin after his death."
+      },
+      "culture_card": {
+        "zh": "天神祭源於 951 年，祭祀平安時代學者菅原道真。祭典焦點是陸渡御與川渡御（船隊巡遊），搭配堂島川上的陸上與水上煙火打上，氣勢磅礡。",
+        "en": "Dating back to 951, Tenjin Matsuri honors Sugawara no Michizane. Its highlights include land and river processions with vibrant fireworks over the Dojima River."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "通天閣",
+        "en": "Tsutenkaku Tower"
+      },
+      "area": {
+        "zh": "浪速區",
+        "en": "Naniwa Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "座落於大阪新世界的著名地標通天閣，裡面供奉著幸運之神「比利肯」。根據在地傳統冷知識，參拜時觸摸神像何處能帶來好運？",
+        "q_en": "Tsutenkaku Tower in Shinsekai houses Billiken, the God of Good Fortune. According to local lore, touching which part brings good luck?",
+        "options": [
+          {
+            "zh": "腳底板",
+            "en": "Soles of his feet"
+          },
+          {
+            "zh": "大肚子",
+            "en": "His big belly"
+          },
+          {
+            "zh": "長耳朵",
+            "en": "His long ears"
+          },
+          {
+            "zh": "頭頂心",
+            "en": "Top of his head"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：因為祂手短拿不到自己的這個部位，需要別人幫忙擦拭。",
+        "hint_en": "Hint: His arms are too short to reach this body part, so visitors help scratch it for him."
+      },
+      "culture_card": {
+        "zh": "比利肯（Billiken）最初由美國藝術家設計，1912 年傳入大阪新世界後深受喜愛。相傳祂的手太短搆不到腳底，只要幫祂刮腳底就能實現願望。",
+        "en": "Originating from an American artist, Billiken became a beloved Osaka icon in 1912. Since his arms are short, scratching his foot soles is said to grant wishes."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新世界",
+        "en": "Shinsekai"
+      },
+      "area": {
+        "zh": "浪速區",
+        "en": "Naniwa Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在大阪新世界等地的傳統店家品嚐在地美食「串炸」時，桌上會擺放共用醬汁盒。請問顧客必須嚴格遵守的在地飲食禁忌是什麼？",
+        "q_en": "When eating fried skewers (Kushikatsu) in Shinsekai with shared sauce vats, what is the strict local dining etiquette rule?",
+        "options": [
+          {
+            "zh": "禁止二次沾醬",
+            "en": "No double dipping"
+          },
+          {
+            "zh": "禁止用右手拿串",
+            "en": "No holding skewers with right hand"
+          },
+          {
+            "zh": "一口必須吃兩串",
+            "en": "Must eat two skewers per bite"
+          },
+          {
+            "zh": "醬汁必須用湯匙舀",
+            "en": "Must ladle sauce with a spoon"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：醬汁盒為多位客人共用，咬過之後再沾極度不衛生。",
+        "hint_en": "Hint: The sauce container is shared among guests, so dipping after a bite is unhygienic."
+      },
+      "culture_card": {
+        "zh": "大阪串炸「二度漬け禁止」（禁止沾第二次醬汁）是一項衛生傳統。若沾一次醬汁不夠，可用隨附的高麗菜葉舀取醬汁淋在串炸上。",
+        "en": "The 'No Double Dipping' rule for Kushikatsu is a cardinal Osaka dining custom. If extra sauce is needed, use cabbage leaves to scoop sauce onto the skewer."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大阪地鐵",
+        "en": "Osaka Metro"
+      },
+      "area": {
+        "zh": "全區",
+        "en": "Citywide"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "與東京等關東地區電扶梯習慣「靠左站立」不同，大阪人習慣「靠右站立」。這項獨特習慣據傳與1970年舉辦的哪場國際盛事有關？",
+        "q_en": "Unlike Tokyo where people stand on the left on escalators, Osaka stands on the right. This habit stems from which 1970 international event?",
+        "options": [
+          {
+            "zh": "大阪萬國博覽會",
+            "en": "Osaka Expo '70"
+          },
+          {
+            "zh": "夏季奧林匹克運動會",
+            "en": "Summer Olympic Games"
+          },
+          {
+            "zh": "亞太經濟合作會議",
+            "en": "APEC Summit"
+          },
+          {
+            "zh": "世界球類錦標賽",
+            "en": "World Ball Championships"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：當時為了迎合歐美世界主流習慣，阪急電鐵率先宣導靠右站立。",
+        "hint_en": "Hint: Hankyu Railway promoted right-standing to match Western standards for international visitors."
+      },
+      "culture_card": {
+        "zh": "1970 年大阪舉辦世博會，阪急電鐵為配合國際旅客慣例（國際多為右站左行），於梅田站宣導電扶梯「靠右站立」，此習慣隨之深植於關西地區。",
+        "en": "During Osaka Expo '70, Hankyu Railway promoted standing on the right to align with international habits, establishing Kansai's unique escalator etiquette."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "四天王寺",
+        "en": "Shitennoji Temple"
+      },
+      "area": {
+        "zh": "天王寺區",
+        "en": "Tennoji Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "創立於公元593年的四天王寺是日本最古老的官辦寺院之一。請問當時興建這座聖地的飛鳥時代皇族聖德太子，其主要目的是什麼？",
+        "q_en": "Founded in 593 AD, Shitennoji is one of Japan's oldest official temples. What was Prince Shotoku's main goal in building it?",
+        "options": [
+          {
+            "zh": "祈求四天王保佑佛法與平定動亂",
+            "en": "Pray to 4 Heavenly Kings for victory & peace"
+          },
+          {
+            "zh": "紀念與大唐帝國建立外交關係",
+            "en": "Commemorate diplomatic ties with Tang Dynasty"
+          },
+          {
+            "zh": "作為皇室成員逝世後的皇家墓園",
+            "en": "Serve as royal mausoleum for emperors"
+          },
+          {
+            "zh": "集中存放由百濟引進的佛教經書",
+            "en": "Store Buddhist scriptures imported from Baekje"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：他在對抗廢佛派物部氏前許願，戰勝後履行誓言興建寺院。",
+        "hint_en": "Hint: He vowed to erect a temple to the Four Heavenly Kings if victorious against the anti-Buddhist Mononobe clan."
+      },
+      "culture_card": {
+        "zh": "聖德太子在蘇我氏與物部氏的崇佛派爭鬥中勝出後興建四天王寺，採用典型的「四天王寺式」伽藍配置（中門、塔、金堂、講堂成一直線），為日本佛教史重要里程碑。",
+        "en": "Founded by Prince Shotoku after defeating the anti-Buddhist faction, Shitennoji features a symmetric straight-line layout, representing a milestone in Japanese Buddhist history."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "會津屋",
+        "en": "Aizuya"
+      },
+      "area": {
+        "zh": "西成區",
+        "en": "Nishinari Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大阪著名美食章魚燒紅遍全球，但其最初的前身是1930年代發明的「收音機燒」。請問當時這種小吃裡面主要包的內餡是什麼？",
+        "q_en": "Takoyaki originated from 'Radio-yaki' invented in the 1930s. What was the main filling inside Radio-yaki before octopus was used?",
+        "options": [
+          {
+            "zh": "醬油滷牛筋與蒟蒻",
+            "en": "Soy-braised beef tendon & konjac"
+          },
+          {
+            "zh": "豬肉與炒高麗菜",
+            "en": "Pork & stir-fried cabbage"
+          },
+          {
+            "zh": "紅豆餡與白玉糰子",
+            "en": "Red bean paste & dango"
+          },
+          {
+            "zh": "烤起司與洋蔥丁",
+            "en": "Grilled cheese & diced onion"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：早期章魚昂貴，店家採用牛筋蒟蒻（土手燒風味）作為內餡。",
+        "hint_en": "Hint: Octopus was pricey back then, so beef tendon with konjac (Dotesyaki style) was used."
+      },
+      "culture_card": {
+        "zh": "1933 年會津屋創辦人以當時最時尚的物品「收音機」命名發明了「收音機燒」（內包牛筋蒟蒻）。直到 1935 年受明石燒啟發才改放入章魚，演變成現代章魚燒。",
+        "en": "In 1933, Aizuya invented 'Radio-yaki' (filled with beef tendon and konjac) named after high-tech radios. Inspired by Akashiyaki in 1935, octopus was introduced, creating Takoyaki."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "道頓堀",
+        "en": "Dotonbori"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "佇立於道頓堀的「格力高跑跑人」招牌是大阪地標。創辦人江崎利一當初設計跑者雙手高舉衝刺的標誌時，靈感源自什麼景象？",
+        "q_en": "The Glico Running Man sign in Dotonbori is an iconic landmark. What inspired founder Riichi Ezaki to design this goal-crossing runner?",
+        "options": [
+          {
+            "zh": "看見神社境內孩童越過終點線",
+            "en": "Children crossing a shrine race finish line"
+          },
+          {
+            "zh": "觀賞首屆東京奧運馬拉松決賽",
+            "en": "Watching Tokyo Olympic marathon finals"
+          },
+          {
+            "zh": "參觀法國巴黎羅浮宮勝利女神像",
+            "en": "Statue of Nike of Samothrace in Paris"
+          },
+          {
+            "zh": "回憶自己年輕時在軍中跑步模樣",
+            "en": "Memories of his own military running days"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：創辦人在神社看見小朋友玩跑陣遊戲時，抵達終點高舉雙手的活力姿態。",
+        "hint_en": "Hint: The founder saw local kids playing at a shrine, raising their hands in triumph at the finish."
+      },
+      "culture_card": {
+        "zh": "1921 年格力高創辦人江崎利一在安居神社看到孩童衝刺跨過終點的姿態，認為這象徵健康與活力，便以此姿態作為焦糖軟糖的品牌標誌，於 1935 年在道頓堀設立大型看板。",
+        "en": "In 1921, founder Riichi Ezaki saw kids triumphantly crossing a race finish line at a shrine. Symbolizing health and energy, this pose became Glico's signature logo set up in Dotonbori in 1935."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "住吉大社",
+        "en": "Sumiyoshi Taisha"
+      },
+      "area": {
+        "zh": "住吉區",
+        "en": "Sumiyoshi Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "住吉大社是全日本住吉神社的總本社，神社入口處有一座半圓弧型的拱橋「太鼓橋」。傳說踩踏過這座陡峭的橋樑具有何種宗教意涵？",
+        "q_en": "Sumiyoshi Taisha features the arched 'Taiko-bashi' bridge at its entrance. What religious meaning does crossing this steep bridge carry?",
+        "options": [
+          {
+            "zh": "洗滌身心罪愆與穢氣",
+            "en": "Purify the body and mind of impurities"
+          },
+          {
+            "zh": "祈求航海商業財運亨通",
+            "en": "Pray for maritime trade and wealth"
+          },
+          {
+            "zh": "斬斷爛桃花與不順人緣",
+            "en": "Sever toxic personal relationships"
+          },
+          {
+            "zh": "預測來年農作物豐收情況",
+            "en": "Predict the annual crop harvest outcome"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "提示：橫跨神池的橋樑象徵著從俗世進入神域前的身心淨化（祓除）。",
+        "hint_en": "Hint: Spanning the sacred pond, the bridge symbolizes purification (harae) before entering divine grounds."
+      },
+      "culture_card": {
+        "zh": "住吉大社的太鼓橋（反橋）最大傾斜度達 44 度，橫跨連接俗世與神域的水池。走過陡峭的橋面象徵著洗淨身上的穢氣與罪過，以清淨之身參拜住吉三神。",
+        "en": "With a steep 44-degree incline, Sumiyoshi Taisha's Taiko Bridge spans the pond between the secular and sacred realms. Crossing it purifies worshippers of sins before prayer."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大阪城",
+        "en": "Osaka Castle"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "象徵大阪歷史與權力的象徵「大阪城」，最初是在16世紀由哪一位戰國時代名將下令修建，作為統治日本的政權中心？",
+        "q_en": "Symbolizing Osaka's power and history, which Sengoku-period warlord commissioned the construction of Osaka Castle in the 16th century?",
+        "options": [
+          {
+            "zh": "豐臣秀吉",
+            "en": "Toyotomi Hideyoshi"
+          },
+          {
+            "zh": "織田信長",
+            "en": "Oda Nobunaga"
+          },
+          {
+            "zh": "德川家康",
+            "en": "Tokugawa Ieyasu"
+          },
+          {
+            "zh": "伊達政宗",
+            "en": "Date Masamune"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位將領曾完成日本全國統一，並被尊稱為「太閤」。",
+        "hint_en": "This leader unified Japan and was respectfully referred to as Taiko."
+      },
+      "culture_card": {
+        "zh": "大阪城由豐臣秀吉於1583年開始動工興建，當時動用全國大名支援。現今看到的城堡天守閣為1931年以鋼筋混凝土重建的第三代建築。",
+        "en": "Osaka Castle construction began in 1583 under Toyotomi Hideyoshi. The main keep seen today is its third reconstruction built in 1931."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新世界串炸",
+        "en": "Shinsekai Kushikatsu"
+      },
+      "area": {
+        "zh": "浪速區",
+        "en": "Naniwa Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "來到大阪通天閣附近的新世界品嚐在地名產「串炸」時，醬汁盒通常為顧客公用，店家嚴格實施的在地飲食禁忌為何？",
+        "q_en": "When enjoying traditional Kushikatsu in Shinsekai, Osaka, what strict local dining etiquette rule applies to the shared sauce containers?",
+        "options": [
+          {
+            "zh": "嚴禁二次沾醬",
+            "en": "No double dipping"
+          },
+          {
+            "zh": "必須自備沾醬",
+            "en": "Bring your own sauce"
+          },
+          {
+            "zh": "醬汁需淋在白飯上",
+            "en": "Pour sauce over rice"
+          },
+          {
+            "zh": "串炸不可沾醬",
+            "en": "Do not use sauce"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "基於衛生考量，咬過一口的食材絕不能再放入公共醬汁盒中。",
+        "hint_en": "For hygiene reasons, food that has been bitten into must never be dipped into the shared container again."
+      },
+      "culture_card": {
+        "zh": "大阪串炸文化強調衛生與分享，公共醬汁桶「嚴禁二次沾醬」（二度漬け禁止）。若醬汁不夠，可用店家附贈的高麗菜葉舀取醬汁淋在串炸上。",
+        "en": "Kushikatsu etiquette strictly forbids double dipping into communal sauce containers. If more sauce is needed, use cabbage leaves to scoop extra sauce onto your food."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "四天王寺",
+        "en": "Shitennoji Temple"
+      },
+      "area": {
+        "zh": "天王寺區",
+        "en": "Tennoji Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於大阪的四天王寺創立於西元593年，是日本最古老的官導寺院之一。這座歷史悠久的佛教寺廟是由哪一位歷史人物所建立？",
+        "q_en": "Founded in 593 AD in Osaka, Shitennoji is one of Japan's oldest official temples. Which historical figure established it?",
+        "options": [
+          {
+            "zh": "聖德太子",
+            "en": "Prince Shotoku"
+          },
+          {
+            "zh": "空海大師",
+            "en": "Kukai"
+          },
+          {
+            "zh": "鑑真和尚",
+            "en": "Jianzhen"
+          },
+          {
+            "zh": "最澄大師",
+            "en": "Saicho"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是日本飛鳥時代的皇族政務官，印在早期日圓鈔票上的著名人物。",
+        "hint_en": "He was a famous imperial prince and regent of the Asuka period depicted on early yen banknotes."
+      },
+      "culture_card": {
+        "zh": "四天王寺由聖德太子所建，用以祭祀佛法四大天王。寺院採用「四天王寺式」伽藍配置，南北一字排開，展現極高古建築藝術價值。",
+        "en": "Shitennoji was founded by Prince Shotoku to honor the Four Heavenly Kings. It features a famous symmetric layout known as the Shitennoji-style Garan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "梅田站電扶梯",
+        "en": "Umeda Escalator Culture"
+      },
+      "area": {
+        "zh": "北區",
+        "en": "Kita Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "與東京「搭乘電扶梯靠左站立」不同，大阪民眾習慣靠右站立。這個特殊的區域習慣主要源於1970年的哪一項盛大國際活動推廣？",
+        "q_en": "Unlike Tokyo where people stand on the left on escalators, Osaka locals stand on the right. This unique habit was mainly popularized during which 1970 event?",
+        "options": [
+          {
+            "zh": "大阪世界博覽會",
+            "en": "Osaka World Expo"
+          },
+          {
+            "zh": "東京奧運會",
+            "en": "Tokyo Olympics"
+          },
+          {
+            "zh": "札幌冬奧會",
+            "en": "Sapporo Winter Olympics"
+          },
+          {
+            "zh": "關西國際機場啟用禮",
+            "en": "Kansai Airport Opening"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一場在萬博紀念公園舉辦的大型世界級展覽活動。",
+        "hint_en": "This major international exposition was held at Expo '70 Commemorative Park."
+      },
+      "culture_card": {
+        "zh": "1967年阪急電鐵梅田站呼籲民眾靠右站立，並在1970年大阪世界博覽會期間順應歐美國際慣例推廣「靠右站立、左側通行」，此習慣沿用至今成為關西獨特特色。",
+        "en": "Promoted by Hankyu Railway and popularized during the 1970 Osaka World Expo to match European standards, standing on the right became a signature Kansai trait."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大阪天滿宮",
+        "en": "Osaka Tenmangu Shrine"
+      },
+      "area": {
+        "zh": "北區",
+        "en": "Kita Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "名列「日本三大祭」之一的大阪天神祭，擁有超過千年的歷史。這項傳統祭典主要是在祭祀哪一位被奉為「學問之神」的歷史人物？",
+        "q_en": "Ranked among Japan's Top Three Festivals, Osaka's Tenjin Matsuri has over 1,000 years of history. Which deity of learning does it honor?",
+        "options": [
+          {
+            "zh": "菅原道真",
+            "en": "Sugawara no Michizane"
+          },
+          {
+            "zh": "平將門",
+            "en": "Taira no Masakado"
+          },
+          {
+            "zh": "安倍晴明",
+            "en": "Abe no Seimei"
+          },
+          {
+            "zh": "楠木正成",
+            "en": "Kusunoki Masashige"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是平安時代著名的學者與政治家，神社內常有梅花與銅牛雕像。",
+        "hint_en": "He was a famous scholar and politician in the Heian period; shrines dedicated to him often feature plum blossoms and cattle statues."
+      },
+      "culture_card": {
+        "zh": "每年7月24與25日舉辦的大阪天神祭祭祀菅原道真，祭典重頭戲為「陸渡御」與在大川上進行的「船渡御」，搭配夜間花火，場面極為壯觀。",
+        "en": "Held every July 24-25, Tenjin Matsuri honors Sugawara no Michizane, featuring land processions, boat rituals on the Okawa river, and spectacular fireworks."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "會津屋",
+        "en": "Aizuya"
+      },
+      "area": {
+        "zh": "西成區",
+        "en": "Nishinari Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大阪著名美食「章魚燒」享譽國際，其前身起源於1930年代的「收音機燒」（ラジオ焼き），最初裡面的餡料並非章魚而是什麼？",
+        "q_en": "Osaka's famous snack takoyaki evolved from 1930s 'Radio-yaki'. What was the original main filling before octopus was used?",
+        "options": [
+          {
+            "zh": "滷牛筋與蒟蒻",
+            "en": "Beef tendon and konjac"
+          },
+          {
+            "zh": "豬肉與洋蔥",
+            "en": "Pork and onion"
+          },
+          {
+            "zh": "起司與玉米",
+            "en": "Cheese and corn"
+          },
+          {
+            "zh": "蝦仁與高麗菜",
+            "en": "Shrimp and cabbage"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時使用的是關西家庭常料理的醬油燉煮牛肉部位與黑色蒟蒻塊。",
+        "hint_en": "It used soy-braised beef cuts and black konjac blocks, popular in Kansai home cooking."
+      },
+      "culture_card": {
+        "zh": "章魚燒創始店「會津屋」創辦人遠藤留吉於1933年發明「收音機燒」（包牛筋與蒟蒻），1935年受明石燒啟發改放入章魚，演變成今日的大阪章魚燒。",
+        "en": "Tomekichi Endo of Aizuya invented Radio-yaki (stuffed with beef and konjac) in 1933, later replacing the beef with octopus in 1935 to create modern Takoyaki."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "住吉大社",
+        "en": "Sumiyoshi Taisha"
+      },
+      "area": {
+        "zh": "住吉區",
+        "en": "Sumiyoshi Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大阪的住吉大社是全日本住吉神社的總本社，其本殿建築採用日本最古老的神社建築樣式之一。這種特殊的建築樣式被稱為什麼？",
+        "q_en": "Osaka's Sumiyoshi Taisha is the head shrine of all Sumiyoshi shrines. What is the name of its ancient architectural style?",
+        "options": [
+          {
+            "zh": "住吉造",
+            "en": "Sumiyoshi-zukuri"
+          },
+          {
+            "zh": "大社造",
+            "en": "Taisha-zukuri"
+          },
+          {
+            "zh": "神明造",
+            "en": "Shinmei-zukuri"
+          },
+          {
+            "zh": "流造",
+            "en": "Nagare-zukuri"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該樣式名稱直接以該神社名字命名，屋頂為直線切妻造型。",
+        "hint_en": "This style shares its name directly with the shrine and features straight gabled roofs."
+      },
+      "culture_card": {
+        "zh": "「住吉造」與出雲大社的「大社造」、伊勢神宮的「神明造」並稱為日本最古老的神社建築樣式，柱子刷成朱紅色、牆壁漆成純白色為其特徵。",
+        "en": "Sumiyoshi-zukuri is one of Japan's oldest shrine architectural styles, characterized by red-painted pillars, white walls, and straight gabled roofs."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "難波八阪神社",
+        "en": "Namba Yasaka Shrine"
+      },
+      "area": {
+        "zh": "浪速區",
+        "en": "Naniwa Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "難波八阪神社以巨大的「獅子殿」聞名，這座高達12公尺的巨大獅子頭造型建築，在在地信仰中象徵著什麼特殊的宗教寓意？",
+        "q_en": "Namba Yasaka Shrine is famous for its 12-meter-tall giant lion head building. What religious meaning does this lion head symbolize?",
+        "options": [
+          {
+            "zh": "張大口吞噬厄運",
+            "en": "Swallowing evil spirits to bring good luck"
+          },
+          {
+            "zh": "發出吼聲祈求降雨",
+            "en": "Roaring to pray for rain"
+          },
+          {
+            "zh": "招引海外商人發財",
+            "en": "Attracting overseas merchants"
+          },
+          {
+            "zh": "鎮壓震災保佑平順",
+            "en": "Suppressing earthquakes"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "巨大的張嘴設計被認為能「吸走邪氣」，帶來勝運與財運。",
+        "hint_en": "The wide open mouth is believed to swallow bad spirits and bring victory and prosperity."
+      },
+      "culture_card": {
+        "zh": "難波八阪神社建於1974年的「獅子殿」高12公尺、寬11公尺。獅子張開的大口象徵吸走苦難與惡運，吸引許多希望祈求學業與商買成功的人潮。",
+        "en": "Built in 1974, the Lion Hall stands 12 meters tall. Its wide open lion mouth symbolically swallows evil spirits, bringing good fortune and academic success."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黑門市場",
+        "en": "Kuromon Market"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大阪知名觀光與飲食地標「黑門市場」，在明治時期以前原本被稱為「圓明寺市場」。後來之所以改名為「黑門市場」是因為什麼原因？",
+        "q_en": "Before the Meiji era, Osaka's Kuromon Market was known as Emmeiji Market. Why was it renamed 'Kuromon' (Black Gate) Market?",
+        "options": [
+          {
+            "zh": "附近的圓明寺有黑色山門",
+            "en": "Nearby Emmeiji temple had a black gate"
+          },
+          {
+            "zh": "市場商家均塗黑門面",
+            "en": "Merchants painted their storefronts black"
+          },
+          {
+            "zh": "曾遭火災門扉被燒黑",
+            "en": "Gates were blackened by a fire"
+          },
+          {
+            "zh": "販售黑色海鮮聞名",
+            "en": "Famous for selling black seafood"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個地名靈感來自於市場東北側一座寺廟建築的門樓顏色。",
+        "hint_en": "The name came from the color of the main gate of a local temple located northeast of the market."
+      },
+      "culture_card": {
+        "zh": "黑門市場起源於江戶時代，因市場附近有一座名叫圓明寺的大型寺院，其山門塗成黑色，因此民眾習慣稱此市場為「黑門市場」。",
+        "en": "Kuromon Market got its name from Emmeiji Temple which once stood nearby, famous for its distinctively black-painted main entrance gate."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "道頓堀固力果看板",
+        "en": "Dotonbori Glico Sign"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大阪道頓堀極具代表性的「固力果跑跑人」巨型看板，自1935年創立以來。跑跑人腳下傳統背景描繪的大阪地標中不包含下列何者？",
+        "q_en": "Osaka Dotonbori's famous Glico Man running sign was first erected in 1935. Which landmark is NOT traditionally depicted in its background?",
+        "options": [
+          {
+            "zh": "東京鐵塔",
+            "en": "Tokyo Tower"
+          },
+          {
+            "zh": "大阪城",
+            "en": "Osaka Castle"
+          },
+          {
+            "zh": "海游館",
+            "en": "Kaiyukan"
+          },
+          {
+            "zh": "通天閣",
+            "en": "Tsutenkaku"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "選項中有一個地標位於東京，而非關西地區。",
+        "hint_en": "One of the options is located in Tokyo rather than the Kansai region."
+      },
+      "culture_card": {
+        "zh": "固力果跑跑人看板目前為第六代（LED版本），背景田徑跑道後方繪有大阪城、海游館、京瓷巨蛋以及通天閣等四大關西在地代表性建築。",
+        "en": "The current 6th-generation LED Glico Sign showcases four key Osaka landmarks in its background: Osaka Castle, Kaiyukan, Kyocera Dome, and Tsutenkaku."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大阪城",
+        "en": "Osaka Castle"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西元1583年由戰國三傑之一發起興建，作為統治日本據點與展現權勢的大阪城，是由哪位名將所建？",
+        "q_en": "Who was the famous Sengoku warlord that initiated the construction of Osaka Castle in 1583 as his center of power?",
+        "options": [
+          {
+            "zh": "豐臣秀吉",
+            "en": "Toyotomi Hideyoshi"
+          },
+          {
+            "zh": "織田信長",
+            "en": "Oda Nobunaga"
+          },
+          {
+            "zh": "德川家康",
+            "en": "Tokugawa Ieyasu"
+          },
+          {
+            "zh": "伊達政宗",
+            "en": "Date Masamune"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是繼織田信長之後完成日本形式上統一的大名，幼名日吉丸。",
+        "hint_en": "He unified Japan after Oda Nobunaga and was previously named Hiyoshimaru."
+      },
+      "culture_card": {
+        "zh": "大阪城由豐臣秀吉於1583年開始動工興建，當時動用了數萬名民工與巨石。現存的天守閣是在1931年以鋼筋水泥第三次重建的成果。",
+        "en": "Osaka Castle construction began in 1583 under Toyotomi Hideyoshi. The current main keep was rebuilt for the third time in 1931 using ferroconcrete."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大阪站",
+        "en": "Osaka Station"
+      },
+      "area": {
+        "zh": "北區",
+        "en": "Kita Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在日本搭乘手扶梯時關東與關西習慣不同。與東京習慣靠左站立不同，大阪在地人搭乘手扶梯時習慣站在哪一側？",
+        "q_en": "Escalator etiquette varies between Kanto and Kansai. Unlike Tokyo where people stand on the left, which side do Osaka locals stand on?",
+        "options": [
+          {
+            "zh": "右側",
+            "en": "Right side"
+          },
+          {
+            "zh": "左側",
+            "en": "Left side"
+          },
+          {
+            "zh": "中間",
+            "en": "Middle"
+          },
+          {
+            "zh": "隨意兩側",
+            "en": "Either side randomly"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1970年大阪萬國博覽會期間為了順應國際標準而推廣站立於這一側。",
+        "hint_en": "This side was promoted during the 1970 Osaka Expo to match international standards."
+      },
+      "culture_card": {
+        "zh": "關西地方（以大阪為中心）站立於手扶梯右側的習慣，普遍認為是在1970年大阪萬博舉辦時，為了迎合國際「站右讓左」的習慣而沿用至今。",
+        "en": "The habit of standing on the right side of escalators in Osaka is believed to have originated during the 1970 Osaka Expo to align with international habits."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "道頓堀",
+        "en": "Dotonbori"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "熱鬧的大訪景點「道頓堀」運河，其名稱其實是源自於江戶時代私資開鑿這條運河的哪位商人姓名？",
+        "q_en": "The famous Dotonbori Canal in Osaka gets its name from which Edo-period merchant who privately funded its excavation?",
+        "options": [
+          {
+            "zh": "安井道頓",
+            "en": "Yasui Doton"
+          },
+          {
+            "zh": "鴻池善右衛門",
+            "en": "Konoike Zenemon"
+          },
+          {
+            "zh": "住友政友",
+            "en": "Sumitomo Masatomo"
+          },
+          {
+            "zh": "淀屋常安",
+            "en": "Yodoya Joan"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "運河名字前兩個字「道頓」即是這位商人的名字。",
+        "hint_en": "The first two characters of the canal's name 'Doton' are his personal name."
+      },
+      "culture_card": {
+        "zh": "安井道頓於1612年開始投資開鑿運河以連接木津川與東橫堀川，雖然他在大阪夏之陣中戰死，但運河最終由其族人完成，後人遂以其名命名為「道頓堀」。",
+        "en": "Yasui Doton began excavating the canal in 1612. Although he died in the Siege of Osaka, the project was finished by his relatives, who named it Dotonbori in his honor."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新世界",
+        "en": "Shinsekai"
+      },
+      "area": {
+        "zh": "浪速區",
+        "en": "Naniwa Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在大阪新世界品嚐在地名產「串炸」（Kushikatsu）時，店家最嚴格禁止的用餐禮儀是什麼？",
+        "q_en": "When dining on traditional skewers (Kushikatsu) in Osaka's Shinsekai, what is the most strictly forbidden dining rule?",
+        "options": [
+          {
+            "zh": "沾醬二次沾取",
+            "en": "Double dipping in sauce"
+          },
+          {
+            "zh": "使用竹籤用餐",
+            "en": "Eating with bamboo skewers"
+          },
+          {
+            "zh": "點選高麗菜葉",
+            "en": "Ordering raw cabbage"
+          },
+          {
+            "zh": "搭配啤酒飲用",
+            "en": "Drinking beer with food"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "公用醬汁桶是多數顧客共用的，咬過一口後不能再次放回醬汁桶。",
+        "hint_en": "Sauce containers are shared among customers, so food touched by mouth cannot return to the sauce."
+      },
+      "culture_card": {
+        "zh": "串炸店的醬汁是公共提供的，為了衛生安全，發明了「禁止二次沾醬」（二度漬け禁止）的規矩。若沾醬不足，可用附贈的高麗菜葉舀取醬汁淋在串炸上。",
+        "en": "Because sauce containers are shared in traditional Kushikatsu shops, 'No double dipping' is strictly enforced for hygiene. Use cabbage leaves to scoop extra sauce if needed."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "四天王寺",
+        "en": "Shitennoji Temple"
+      },
+      "area": {
+        "zh": "天王寺區",
+        "en": "Tennoji Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於大阪市天王寺區，西元593年由聖德太子建立、被認定為日本最古老官設佛教寺院的是哪座寺廟？",
+        "q_en": "Located in Tennoji Ward and founded by Prince Shotoku in 593 AD, which temple is recognized as Japan's oldest officially built Buddhist temple?",
+        "options": [
+          {
+            "zh": "四天王寺",
+            "en": "Shitennoji Temple"
+          },
+          {
+            "zh": "法隆寺",
+            "en": "Horyuji Temple"
+          },
+          {
+            "zh": "清水寺",
+            "en": "Kiyomizudera Temple"
+          },
+          {
+            "zh": "東大寺",
+            "en": "Todaiji Temple"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "寺名包含「四大天王」的意思，象徵祈求四天王鎮護國家。",
+        "hint_en": "The name references the Four Heavenly Kings who protect the realm."
+      },
+      "culture_card": {
+        "zh": "四天王寺由聖德太子建造，其「四天王寺式」伽藍配置將中門、五重塔、金堂、講堂呈一直線排列，為日本最古老的建築佈局樣式之一。",
+        "en": "Shitennoji was built by Prince Shotoku. Its 'Shitennoji-style' layout places the inner gate, five-story pagoda, main hall, and lecture hall in a straight line."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "黑門市場",
+        "en": "Kuromon Ichiba Market"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "被譽為大阪廚房的「黑門市場」，名稱由來是因為明治時期附近哪一座寺院擁有黑色大門而得名？",
+        "q_en": "Known as Osaka's Kitchen, Kuromon Market derived its name from the black gate of which nearby temple during the Meiji era?",
+        "options": [
+          {
+            "zh": "圓明寺",
+            "en": "Emmeiji Temple"
+          },
+          {
+            "zh": "法善寺",
+            "en": "Hozenji Temple"
+          },
+          {
+            "zh": "一心寺",
+            "en": "Isshinji Temple"
+          },
+          {
+            "zh": "四天王寺",
+            "en": "Shitennoji Temple"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座寺廟原本名為圓明寺，其黑漆大門非常著名。",
+        "hint_en": "The temple was named Emmeiji, famous for its grand black-painted gate."
+      },
+      "culture_card": {
+        "zh": "黑門市場原本被稱為「圓明寺市場」，因圓明寺東北側有一座漆成黑色的山門，民眾逐漸改稱為「黑門市場」。圓明寺在明治時代被燒毀，但名稱保留了下來。",
+        "en": "Kuromon Market was originally called Emmeiji Market. People began calling it Kuromon (Black Gate) due to Emmeiji's famous black gate. The temple burned down in the Meiji period."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大阪天滿宮",
+        "en": "Osaka Tenmangu Shrine"
+      },
+      "area": {
+        "zh": "北區",
+        "en": "Kita Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "名列日本三大祭典之一的大阪天滿宮「天神祭」，主要是在每年夏季祭祀哪一位日本著名的學問之神？",
+        "q_en": "Osaka's Tenjin Matsuri, ranked among Japan's top three festivals, is held annually in summer to honor which deity of scholarship?",
+        "options": [
+          {
+            "zh": "菅原道真",
+            "en": "Sugawara no Michizane"
+          },
+          {
+            "zh": "德川家康",
+            "en": "Tokugawa Ieyasu"
+          },
+          {
+            "zh": "平將門",
+            "en": "Taira no Masakado"
+          },
+          {
+            "zh": "楠木正成",
+            "en": "Kusunoki Masashige"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是平安時代著名的學者與政治家，被尊稱為天滿大自在天神。",
+        "hint_en": "He was a famous Heian-period scholar and statesman venerated as Tenman Tenjin."
+      },
+      "culture_card": {
+        "zh": "天神祭擁有超過千年的歷史，於每年7月24日與25日舉行。祭典重頭戲為「陸渡御」與在大川上進行的「船渡御」，並伴隨壯觀的水上煙火。",
+        "en": "Tenjin Matsuri has over 1,000 years of history, held on July 24-25. Key highlights include land and river processions (Funawatoyo) featuring colorful boat parades and fireworks."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "通天閣",
+        "en": "Tsutenkaku Tower"
+      },
+      "area": {
+        "zh": "浪速區",
+        "en": "Naniwa Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "通天閣供奉著能帶來幸運的「比利肯神像」（Billiken），傳說撫摸神像的哪個部位能帶來好運？",
+        "q_en": "Tsutenkaku Tower houses the lucky deity 'Billiken'. According to local folklore, touching which part of his body brings good luck?",
+        "options": [
+          {
+            "zh": "腳底板",
+            "en": "Soles of the feet"
+          },
+          {
+            "zh": "大耳朵",
+            "en": "Big ears"
+          },
+          {
+            "zh": "圓肚子",
+            "en": "Round belly"
+          },
+          {
+            "zh": "頭頂心",
+            "en": "Top of the head"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "比利肯神像呈坐姿、雙腳伸直，手夠不到這個部位。",
+        "hint_en": "Billiken sits with straight legs, making this part hard for him to scratch himself."
+      },
+      "culture_card": {
+        "zh": "比利肯（Billiken）最早於1908年由美國藝術家設計，1912年隨第一代通天閣與新世界遊樂園設立傳入大阪，因傳聞幫手夠不到腳底的他「搓腳底板」能實現願望而大受歡迎。",
+        "en": "Billiken was created in 1908 by an American artist and brought to Osaka in 1912. Legend says scratching the soles of his feet brings good luck because his short arms cannot reach them."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "今宮戎神社",
+        "en": "Imamiya Ebisu Shrine"
+      },
+      "area": {
+        "zh": "浪速區",
+        "en": "Naniwa Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "關西商人盛大參與的今宮戎神社「十日戎」祭典中，信徒會購買掛滿吉祥物的哪種植物枝條回家祈求商賣繁盛？",
+        "q_en": "During the 'Toka Ebisu' festival at Imamiya Ebisu Shrine, worshippers buy branches of which plant decorated with charms for business success?",
+        "options": [
+          {
+            "zh": "福笹（聖竹）",
+            "en": "Fukusasa (Lucky Bamboo)"
+          },
+          {
+            "zh": "松枝",
+            "en": "Pine branch"
+          },
+          {
+            "zh": "櫻花枝",
+            "en": "Cherry blossom branch"
+          },
+          {
+            "zh": "楊柳枝",
+            "en": "Willow branch"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種植物象徵節節高升與柔韌不屈，日文稱為「笹」。",
+        "hint_en": "This plant symbolizes resilience and rapid growth, known as 'Sasa' in Japanese."
+      },
+      "culture_card": {
+        "zh": "每年1月9日至11日舉辦的「十日戎」吸引百萬商人參拜。參拜者接過免費竹枝（福笹）後，會向「福娘」購買掛飾（吉兆）飾於竹枝上，祈求生意興隆。",
+        "en": "Held Jan 9–11, Toka Ebisu attracts over a million business owners. Visitors receive a Fukusasa (bamboo branch) and buy miniature auspicious items attached by 'Fukumusume' (Lucky Maidens)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "會津屋",
+        "en": "Aizuya"
+      },
+      "area": {
+        "zh": "西成區",
+        "en": "Nishinari Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1935年創立章魚燒的名店「會津屋」，當初是受到哪種放牛肉與魔芋的傳統小吃啟發而研發出章魚燒？",
+        "q_en": "Invented in 1935 by the shop Aizuya, octopus-filled Takoyaki was inspired by which beef-and-konjac precursor snack?",
+        "options": [
+          {
+            "zh": "廣播燒（Rajio-yaki）",
+            "en": "Rajio-yaki"
+          },
+          {
+            "zh": "明石燒（Akashi-yaki）",
+            "en": "Akashi-yaki"
+          },
+          {
+            "zh": "好心燒（Okonomiyaki）",
+            "en": "Okonomiyaki"
+          },
+          {
+            "zh": "文字燒（Monjayaki）",
+            "en": "Monjayaki"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "其名稱來自當時極為時髦的新發明——廣播收音機。",
+        "hint_en": "Its name comes from the trendiest new invention at the time: the radio."
+      },
+      "culture_card": {
+        "zh": "章魚燒創始店會津屋創辦人遠藤留吉原本販售包牛肉醬油蒟蒻的「廣播燒」，後來受客人啟發改放入章魚，創製出不加醬汁就很夠味的原味章魚燒。",
+        "en": "Aizuya founder Tomekichi Endo originally sold 'Rajio-yaki' filled with beef and konjac. Inspired by Hyogo's Akashi-yaki, he replaced beef with octopus in 1935, creating Takoyaki."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大阪城",
+        "en": "Osaka Castle"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大阪城最初由豐臣秀吉建造時，主體天守閣的外觀配色與現存白色漆面不同。請問豐臣時期天守閣主要採用什麼顏色搭配？",
+        "q_en": "When Osaka Castle was originally built by Toyotomi Hideyoshi, its exterior color scheme differed from the current white tower. What was its main color combination?",
+        "options": [
+          {
+            "zh": "黑漆金箔",
+            "en": "Black lacquer with gold leaf"
+          },
+          {
+            "zh": "朱紅青翠",
+            "en": "Vermilion red and turquoise"
+          },
+          {
+            "zh": "純白灰泥",
+            "en": "Pure white plaster"
+          },
+          {
+            "zh": "藍靛銀飾",
+            "en": "Indigo blue with silver decor"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "豐臣秀吉酷愛黃金與權力象徵，當時的外牆極具威嚴感。",
+        "hint_en": "Hideyoshi was fond of gold and power symbols, giving the outer walls a commanding presence."
+      },
+      "culture_card": {
+        "zh": "豐臣秀吉建造的大阪城天守閣外牆以黑漆木板為主，並鑲嵌大量金箔飾件；德川幕府攻滅豐臣氏重建後，才改為現今所見的白色灰泥牆面。",
+        "en": "Hideyoshi's original castle featured black lacquered walls adorned with gold leaf. After the Tokugawa shogunate destroyed it and rebuilt the castle, it was changed to white plaster walls."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "道頓堀",
+        "en": "Dotonbori"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "道頓堀著名的「固力果跑者」招牌深受遊客喜愛。這款糖果當年初創時，標榜吃下一顆糖所提供的熱量剛好足夠讓人跑多少距離？",
+        "q_en": "The famous Glico Running Man sign in Dotonbori is iconic. When the candy was first created, one piece was advertised to provide energy to run how far?",
+        "options": [
+          {
+            "zh": "300公尺",
+            "en": "300 meters"
+          },
+          {
+            "zh": "1公里",
+            "en": "1 kilometer"
+          },
+          {
+            "zh": "3公里",
+            "en": "3 kilometers"
+          },
+          {
+            "zh": "5公里",
+            "en": "5 kilometers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "創辦人計算過15.4卡路里的熱量剛好可讓成人跑完這個距離。",
+        "hint_en": "The founder calculated that 15.4 calories was enough energy for an adult to run this distance."
+      },
+      "culture_card": {
+        "zh": "江崎固力果創辦人計算出每顆糖果含15.4卡路里，剛好是身高165公分成人跑步300公尺消耗的熱量，「一粒300米」因而成為其經典標語。",
+        "en": "Glico's founder calculated that one 15.4-calorie candy provides enough energy for a person to run 300 meters, leading to the famous slogan '300 meters in one piece.'"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大阪天滿宮",
+        "en": "Osaka Temmangu Shrine"
+      },
+      "area": {
+        "zh": "北區",
+        "en": "Kita Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "名列日本三大祭典之一的大阪天神祭每年七月舉行。祭典後半段最熱鬧且最具特色的重頭戲是在舊淀川上進行的哪種儀式？",
+        "q_en": "Osaka's Tenjin Matsuri is one of Japan's top three festivals. What unique ritual performed on the Okawa River serves as its main highlight?",
+        "options": [
+          {
+            "zh": "船渡御",
+            "en": "Funawatorigyo (River procession)"
+          },
+          {
+            "zh": "陸渡御",
+            "en": "Rikuwatorigyo (Land procession)"
+          },
+          {
+            "zh": "山車巡行",
+            "en": "Float parade"
+          },
+          {
+            "zh": "流燈放水",
+            "en": "Floating lantern release"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是由上百艘船隻在水面上交會巡航的壯觀水上儀式。",
+        "hint_en": "It is a grand river procession featuring over a hundred boats traversing the water."
+      },
+      "culture_card": {
+        "zh": "天神祭的「船渡御」是神明搭乘神輿登船巡航舊淀川的古老儀式，上百艘船隻伴隨太鼓聲與花火，展現大阪水都的獨特風情。",
+        "en": "The 'Funawatorigyo' during Tenjin Matsuri is an ancient ritual where sacred palanquins board boats to sail down the river, accompanied by traditional drums and fireworks."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "元祖章魚燒會津屋",
+        "en": "Aizuya (Takoyaki Origin)"
+      },
+      "area": {
+        "zh": "西成區",
+        "en": "Nishinari Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大阪代表美食章魚燒在1935年發明前，其前身是一種裡面包裹醬燒牛肉與魔芋的街頭小吃。請問這種前身小吃當時被稱為什麼？",
+        "q_en": "Before takoyaki was invented in 1935, its predecessor was a street snack filled with seasoned beef and konjac. What was it called?",
+        "options": [
+          {
+            "zh": "收音機燒",
+            "en": "Radio-yaki"
+          },
+          {
+            "zh": "明石燒",
+            "en": "Akashiyaki"
+          },
+          {
+            "zh": "廣島燒",
+            "en": "Hiroshimayaki"
+          },
+          {
+            "zh": "文字燒",
+            "en": "Monjayaki"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時這項發明借用了那年代最摩登昂貴的流行家電名稱。",
+        "hint_en": "It borrowed its name from the most trendy and expensive home electronic item of that era."
+      },
+      "culture_card": {
+        "zh": "會津屋創辦人遠藤留吉最早開發出「收音機燒（ラヂオ燒）」，當時收音機屬高檔流行物。後來受明石燒啟發改加入章魚，才演變為今日的章魚燒。",
+        "en": "Tomekichi Endo invented 'Radio-yaki', named after the luxurious radio of the era. Inspired by Akashiyaki, he later replaced beef with octopus, birthing modern Takoyaki."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "四天王寺",
+        "en": "Shitennoji Temple"
+      },
+      "area": {
+        "zh": "天王寺區",
+        "en": "Tennoji Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "由聖德太子於西元593年建立的四天王寺是日本最古老官寺之一。負責建造這座古寺並延續千年的建築公司「金剛組」擁有什麼世界紀錄？",
+        "q_en": "Built by Prince Shotoku in 593 AD, Shitennoji is one of Japan's oldest official temples. What world record does Kongo Gumi, the firm that built it, hold?",
+        "options": [
+          {
+            "zh": "全球最古老企業",
+            "en": "World's oldest continuously operating company"
+          },
+          {
+            "zh": "建造最高木塔",
+            "en": "Builder of the tallest wooden pagoda"
+          },
+          {
+            "zh": "擁有最多專利",
+            "en": "Owner of the most patents"
+          },
+          {
+            "zh": "全球最多員工",
+            "en": "World's largest employer"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這家專營神社寺院修建的工匠家族企業營運了超過1400年。",
+        "hint_en": "This temple construction family business operated for over 1,400 years."
+      },
+      "culture_card": {
+        "zh": "金剛組成立於西元578年，受聖德太子之邀從百濟前往日本建造四天王寺，經營長達千餘年，被金氏世界紀錄認證為世界上歷史最悠久的公司。",
+        "en": "Founded in 578 AD, Kongo Gumi was invited from Baekje by Prince Shotoku to build Shitennoji. It is recognized by Guinness World Records as the world's oldest operating company."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "通天閣",
+        "en": "Tsutenkaku Tower"
+      },
+      "area": {
+        "zh": "浪速區",
+        "en": "Naniwa Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "新世界通天閣供奉著摸腳底就能帶來幸運的「比利肯神」（Billiken）。這尊深受大阪人喜愛的幸運之神，最初其實源自於哪一個國家？",
+        "q_en": "Tsutenkaku enshrines 'Billiken', a charm god whose feet bring good luck when rubbed. Which country did this beloved charm god originally come from?",
+        "options": [
+          {
+            "zh": "美國",
+            "en": "United States"
+          },
+          {
+            "zh": "印度",
+            "en": "India"
+          },
+          {
+            "zh": "中國",
+            "en": "China"
+          },
+          {
+            "zh": "泰國",
+            "en": "Thailand"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一位女性藝術家在20世紀初於北美創作出來的神祇形象。",
+        "hint_en": "It was created by a female artist in North America in the early 20th century."
+      },
+      "culture_card": {
+        "zh": "Billiken 由美國藝術家 Florence Pretz 於1908年設計並申請專利，傳入日本後在大阪新世界樂園掀起熱潮，如今已成為大阪民間信仰的一部分。",
+        "en": "Billiken was designed and patented in 1908 by American artist Florence Pretz. Introduced to Osaka, it became a popular icon and part of local folk culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "關西電梯禮儀（在地文化）",
+        "en": "Kansai Escalator Etiquette"
+      },
+      "area": {
+        "zh": "全大阪市",
+        "en": "All Osaka City"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "與東京搭乘手扶梯習慣靠左站立不同，大阪人習慣靠右站立讓出左側。這種在地獨特的習慣傳聞起源於1970年舉辦的哪一項國際盛事？",
+        "q_en": "Unlike Tokyo where people stand on the left of escalators, Osakans stand on the right. This local habit is said to originate from which 1970 international event?",
+        "options": [
+          {
+            "zh": "大阪萬國博覽會",
+            "en": "Osaka World Expo 1970"
+          },
+          {
+            "zh": "大阪夏季奧運",
+            "en": "Osaka Summer Olympics"
+          },
+          {
+            "zh": "關西國際機場啟用",
+            "en": "Kansai Airport Opening"
+          },
+          {
+            "zh": "天王寺博覽會",
+            "en": "Tennoji Exposition"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時為了迎合國際標準（如歐洲靠右），阪急電鐵推廣了這一站立習慣。",
+        "hint_en": "Hankyu Railway promoted right-standing during this event to align with international standards."
+      },
+      "culture_card": {
+        "zh": "1970年大阪舉辦萬國博覽會時，為了配合外國遊客習慣並宣導電梯安全，阪急電鐵呼籲乘客「靠右站立、空出左側」，此習慣隨後深植於關西地區。",
+        "en": "During the 1970 Osaka Expo, Hankyu Railway encouraged passengers to 'stand right, keep left' to match international norms, establishing Kansai's unique escalator rule."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "法善寺橫丁",
+        "en": "Hozenji Yokocho"
+      },
+      "area": {
+        "zh": "中央區",
+        "en": "Chuo Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於法善寺橫丁的「水掛不動尊」神像全身覆滿綠色苔蘚。這個獨特的景觀是因為參拜者在許願時都會對著神像執行什麼特定動作？",
+        "q_en": "The 'Mizukake Fudo' statue in Hozenji Yokocho is completely covered in green moss. What specific action by worshippers caused this unique look?",
+        "options": [
+          {
+            "zh": "潑水澆灌",
+            "en": "Splashing water on it"
+          },
+          {
+            "zh": "塗抹綠茶粉",
+            "en": "Smearing green tea powder"
+          },
+          {
+            "zh": "獻祭青苔",
+            "en": "Offering live moss"
+          },
+          {
+            "zh": "淋上清酒",
+            "en": "Pouring sake over it"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "二次大戰後有一位女性信徒虔誠地對著神像執行了這個動作，隨後流傳開來。",
+        "hint_en": "After WWII, a female believer performed this gesture devoutly, starting a widespread tradition."
+      },
+      "culture_card": {
+        "zh": "二戰後一名婦人前來許願時將水潑向不動明王神像，據說願望實現後大家紛紛效法。長年累月的潑水使得神像長滿厚厚的綠色苔蘚。",
+        "en": "After WWII, a woman splashed water on the Fudo Myoo statue while praying. As her wish came true, others copied the act, eventually growing a thick layer of green moss on the statue."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "新世界串炸街",
+        "en": "Shinsekai Kushikatsu District"
+      },
+      "area": {
+        "zh": "浪速區",
+        "en": "Naniwa Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在大阪新世界品嚐在地特色美食「串炸」（Kushikatsu）時，店家內有一條極為嚴格且必須遵守的傳統用餐禁忌，請問是下列何者？",
+        "q_en": "When dining on Kushikatsu in Osaka's Shinsekai district, there is a strict traditional rule that customers must follow. What is it?",
+        "options": [
+          {
+            "zh": "禁止沾第二次醬汁",
+            "en": "No double dipping in the sauce"
+          },
+          {
+            "zh": "禁止使用筷子食用",
+            "en": "No eating with chopsticks"
+          },
+          {
+            "zh": "禁止將竹籤留在桌上",
+            "en": "No leaving skewers on the table"
+          },
+          {
+            "zh": "禁止點相同種類串炸",
+            "en": "No ordering identical skewers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "因為桌上的醬汁盒是所有顧客共用的，出自公共衛生考量。",
+        "hint_en": "This hygiene rule exists because sauce containers are shared among customers."
+      },
+      "culture_card": {
+        "zh": "大阪串炸店的醬汁是公用的，因此「禁止沾第二次醬汁（二度漬け禁止）」成為鐵律。若咬過後還想加醬，可以用旁邊附贈的高麗菜葉舀醬汁塗抹。",
+        "en": "Because sauce vats are shared, 'No double dipping' is a strict rule. If more sauce is needed after taking a bite, customers use cabbage leaves to scoop sauce onto their food."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "osa_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "住吉大社",
+        "en": "Sumiyoshi Taisha"
+      },
+      "area": {
+        "zh": "住吉區",
+        "en": "Sumiyoshi Ward"
+      },
+      "scene_img": "assets/osaka/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "住吉大社是全日本住吉神社的總本社，神社內有一座拱度極陡的紅色「反橋」（太鼓橋）。走過這座橋在傳統信仰中具有什麼特別的宗教意義？",
+        "q_en": "Sumiyoshi Taisha features a famously steep red bridge called 'Sorihashi'. What religious significance does walking over this bridge hold in tradition?",
+        "options": [
+          {
+            "zh": "淨化身心與罪障",
+            "en": "Purifying the body, mind, and sins"
+          },
+          {
+            "zh": "祈求良緣美滿",
+            "en": "Praying for a good marriage"
+          },
+          {
+            "zh": "祝願考運亨通",
+            "en": "Wishing for academic success"
+          },
+          {
+            "zh": "象徵財源滾滾",
+            "en": "Symbolizing wealth accumulation"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "踏上神聖境域前，藉由跨越拱橋洗滌世俗的穢氣。",
+        "hint_en": "Crossing the arched bridge cleanses worldly impurities before entering the sacred space."
+      },
+      "culture_card": {
+        "zh": "住吉大社的「反橋」最大傾角達44度，傳說走過這座橋能洗淨身上的邪氣與罪障，作為參拜神明前淨化身心的修行步驟。",
+        "en": "The steep 'Sorihashi' bridge (44-degree incline) at Sumiyoshi Taisha is believed to cleanse visitors of impurities and sins before they approach the sacred shrines."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

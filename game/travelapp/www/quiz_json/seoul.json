@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "seo_hc030",
+    "seo_hc024",
+    "seo_hc039",
+    "seo_hc031",
+    "seo_hc015",
+    "seo_hc022",
+    "seo_hc009",
+    "seo_hc023",
+    "seo_hc003",
+    "seo_hc018",
+    "seo_hc036",
+    "seo_hc050",
+    "seo_hc021",
+    "seo_hc026",
+    "seo_hc020",
     "seo_318",
     "seo_486",
     "seo_094",
@@ -96,22 +111,7 @@
     "seo_259",
     "seo_062",
     "seo_324",
-    "seo_031",
-    "seo_045",
-    "seo_207",
-    "seo_332",
-    "seo_495",
-    "seo_121",
-    "seo_195",
-    "seo_292",
-    "seo_294",
-    "seo_174",
-    "seo_050",
-    "seo_145",
-    "seo_484",
-    "seo_303",
-    "seo_481",
-    "seo_247"
+    "seo_031"
   ],
   "spots": [
     {
@@ -30851,6 +30851,3056 @@
         "tip_zh": "在地風味正餐｜想吃得紮實一點時，很適合排在午晚餐時段",
         "tip_en": "Filling local meal · Works well as a main lunch or dinner stop in the area (Focus: noodles & broth)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "seo_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "景福宮",
+        "en": "Gyeongbokgung Palace"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於首爾鐘路區的景福宮是朝鮮王朝的正宮。這座由開國功臣鄭道傳命名為「景福」的宮殿，其名稱取自中國古典文獻《詩經》，意涵為何？",
+        "q_en": "Gyeongbokgung Palace, the main royal palace of the Joseon Dynasty located in Jongno-gu, Seoul, was named by founding scholar Jeong Do-jeon. Derived from the Chinese Classic of Poetry, what does 'Gyeongbok' mean?",
+        "options": [
+          {
+            "zh": "國泰民安之宮",
+            "en": "Palace of Peace and Prosperity"
+          },
+          {
+            "zh": "福澤綿長之宮",
+            "en": "Palace Greatly Blessed by Heaven"
+          },
+          {
+            "zh": "輝煌威嚴之宮",
+            "en": "Palace of Splendor and Majesty"
+          },
+          {
+            "zh": "永恆和平之宮",
+            "en": "Palace of Eternal Peace"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "名稱源自《詩經·大雅·既醉》中的「既醉以酒，既飽以德，君子萬年，介爾景福」。",
+        "hint_en": "The name originates from the Classic of Poetry: 'May the sovereign enjoy abundant blessings and longevity.'"
+      },
+      "culture_card": {
+        "zh": "景福宮建於1395年，是太祖李成桂建立朝鮮王朝後建造的第一座正宮。「景福」意為祈求國王與國家獲得浩大福澤。宮殿曾在壬辰倭亂中付之一炬，廢棄兩百多年後於19世紀末由興宣大院君重建。",
+        "en": "Built in 1395, Gyeongbokgung was the first main palace of the Joseon Dynasty founded by King Taejo. 'Gyeongbok' signifies praying for immense blessings for the king and nation. Burnt down during the Imjin War, it lay ruined for over 200 years until reconstructed in the late 19th century."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北村韓屋村",
+        "en": "Bukchon Hanok Village"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北村韓屋村保留了大量傳統韓屋。韓屋獨特的地板採暖系統「溫突」（Ondol）至今仍深遠影響韓國人的生活方式。請問溫突原始的採暖運作原理為何？",
+        "q_en": "Bukchon Hanok Village preserves traditional Korean houses featuring 'Ondol,' a unique underfloor heating system. What was the original operating principle of Ondol?",
+        "options": [
+          {
+            "zh": "地下天然熱泉水循環傳熱",
+            "en": "Underground natural hot spring circulation"
+          },
+          {
+            "zh": "利用廚房灶坑煙道加熱石板",
+            "en": "Heating stone slabs via kitchen stove flues"
+          },
+          {
+            "zh": "在牆壁夾層燃燒木炭傳熱",
+            "en": "Burning charcoal within double-layered walls"
+          },
+          {
+            "zh": "將屋頂太陽能集熱傳至室內",
+            "en": "Transferring roof solar heat into indoors"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "結合廚房炊事與臥室地熱，熱氣通過床底石板下方的煙道導出。",
+        "hint_en": "It combines cooking heat with room heating by channeling smoke beneath floor slabs."
+      },
+      "culture_card": {
+        "zh": "溫突（Ondol）是韓國傳統底層建築地熱系統。古代韓屋在灶坑燒柴煮飯時，產生的熱氣與煙霧會順著地板下的煙道（Gudeol）流動，加熱上方的石板與泥土，使室內長時間保持溫暖。這也是韓國人習慣坐卧地上的主因。",
+        "en": "Ondol is Korea's traditional underfloor heating system. Smoke and heat from the kitchen stove passed through subfloor flues (Gudeol), heating stone slabs and layer clay to keep rooms warm for hours. This deeply shaped the Korean habit of sitting and sleeping directly on the floor."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "清溪川",
+        "en": "Cheonggyecheon Stream"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "清溪川橫貫首爾市中心，在1970年代曾被覆蓋為高架道路，2005年完成整治復原。請問在朝鮮王朝時期，清溪川的主要歷史功能為何？",
+        "q_en": "Cheonggyecheon Stream flows through central Seoul. Covered by an elevated highway in the 1970s and restored in 2005, what was its primary historical function during the Joseon Dynasty?",
+        "options": [
+          {
+            "zh": "王室專用的皇家運河",
+            "en": "Royal private transport canal"
+          },
+          {
+            "zh": "防洪與排放污水的生活排水溝",
+            "en": "Natural drainage for flooding and sewage"
+          },
+          {
+            "zh": "軍事防禦用的外部護城河",
+            "en": "Outer defensive moat for military use"
+          },
+          {
+            "zh": "江南農田主要灌溉水渠",
+            "en": "Main irrigation channel for southern farmland"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "舊稱「開川」，是漢陽京城自然地形形成的水道，用來疏導雨水與居民生活廢水。",
+        "hint_en": "Formerly named 'Gaecheon', it was a natural channel used to drain rainwater and domestic wastewater in Hanyang."
+      },
+      "culture_card": {
+        "zh": "清溪川在朝鮮時代被稱為「開川」（意為開鑿之川），是漢陽城內重要的排水溝渠。太宗與世宗時期曾多次開墾與疏浚，以防止豪雨水患並排走都市污水。日治與戰後因污染嚴重被覆蓋，直至2003-2005年方成功開拓恢復為現代親水公園。",
+        "en": "During the Joseon Dynasty, Cheonggyecheon was called 'Gaecheon' (opened stream) and served as Hanyang's primary drainage. Kings ordered dredging projects to prevent flooding and manage sewage. Covered during mid-20th century modernization, it was famously restored between 2003 and 2005 as an urban green space."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南山首爾塔",
+        "en": "Namsan Seoul Tower"
+      },
+      "area": {
+        "zh": "龍山區",
+        "en": "Yongsan-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在首爾旅遊或與韓國人互動時，使用紅筆書寫活人的姓名被視為極大的民俗禁忌。這項在地文化忌諱最主要的歷史淵源為何？",
+        "q_en": "When traveling in Seoul, writing a living person's name in red ink is considered a major taboo. What is the primary historical origin behind this cultural tradition?",
+        "options": [
+          {
+            "zh": "朝鮮時代紅墨水為國王專用",
+            "en": "Red ink was reserved exclusively for the King"
+          },
+          {
+            "zh": "傳統戶籍與墓碑中紅字記錄亡者",
+            "en": "Red ink was traditionally used to record deceased names"
+          },
+          {
+            "zh": "紅色象徵經濟虧損與赤字",
+            "en": "Red represents financial deficits and loss"
+          },
+          {
+            "zh": "古時官吏標記死刑犯的記號",
+            "en": "Red was used by ancient officials to mark convicts"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這項習俗與殯葬文化及族譜紀錄中對已故親人的標示有關。",
+        "hint_en": "This custom stems from funeral rites and family registries where deceased names were marked in red."
+      },
+      "culture_card": {
+        "zh": "在韓國傳統文化中，紅字通常用於在族譜、戶籍或墓碑上記錄「已故人士」的名字，或在出殯前於申報文書上書寫死者姓名。因此用紅筆寫活人的名字被視為不吉利，暗示詛咒或招致死亡，在現代韓國職場與學校仍需嚴格避免。",
+        "en": "In traditional Korean culture, red ink was used to write the names of the deceased in registries, coffins, or tombstones. Thus, writing a living person's name in red is seen as bad luck or a curse, and remains a strict taboo in modern everyday life."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "梨泰院",
+        "en": "Itaewon"
+      },
+      "area": {
+        "zh": "龍山區",
+        "en": "Yongsan-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "首爾著名經典美食「部隊鍋」（Budae Jjigae）誕生於韓戰後物資匱乏的年代。這道結合韓式辣湯與西式加工肉品的料理，其核心食材起初源自何處？",
+        "q_en": "'Budae Jjigae' (Army Stew), a popular Seoul dish combining Korean and Western ingredients, originated during the post-Korean War period. Where did its core ingredients initially come from?",
+        "options": [
+          {
+            "zh": "朝鮮宮廷御膳房剩餘食材",
+            "en": "Leftovers from Joseon royal kitchens"
+          },
+          {
+            "zh": "駐韓美軍基地流出的罐頭加工肉品",
+            "en": "Surplus canned meats from US military bases"
+          },
+          {
+            "zh": "沿海漁民吃剩的魚貨海鮮",
+            "en": "Unsold catch left over by coastal fishermen"
+          },
+          {
+            "zh": "冬至祭祀後盛大宴席的剩菜",
+            "en": "Remaining dishes from Winter Solstice banquets"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "「部隊」指的是軍隊基地，食材包括午餐肉（Spam）、香腸及起司。",
+        "hint_en": "'Budae' means military unit; key ingredients include Spam, hot dogs, and processed cheese."
+      },
+      "culture_card": {
+        "zh": "韓戰結束後，韓國物資極度短缺。靠近美軍基地（如龍山基地或議政府）的居民將美軍剩餘的午餐肉（Spam）、熱狗香腸、罐裝豆類與起司，加入韓式苦椒醬、泡菜與高湯一同燉煮，發明了名為「部隊鍋」的融合美食。",
+        "en": "Following the Korean War, food was scarce. Locals living near US military posts (such as Yongsan Base) gathered surplus American rations—Spam, hot dogs, baked beans, and cheese—and stewed them with gochujang and kimchi, giving birth to the famous Budae Jjigae."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "宗廟",
+        "en": "Jongmyo Shrine"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於鐘路區的宗廟是 UNESCO 世界文化遺產，供奉朝鮮王朝歷代國王與王妃的神主牌位。請問宗廟的建築佈局與祭禮主要受哪種思想體系深刻影響？",
+        "q_en": "Jongmyo Shrine in Jongno-gu is a UNESCO World Heritage site housing spirit tablets of Joseon kings and queens. Which belief system deeply influenced its architectural layout and rituals?",
+        "options": [
+          {
+            "zh": "大乘佛教思想",
+            "en": "Mahayana Buddhism"
+          },
+          {
+            "zh": "傳統薩滿教信仰",
+            "en": "Traditional Shamanism"
+          },
+          {
+            "zh": "儒家宗法思想",
+            "en": "Confucian patriarchal ideology"
+          },
+          {
+            "zh": "天道教哲學",
+            "en": "Cheondoism philosophy"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "朝鮮王朝立國以「崇儒排佛」為治國方針，宗廟即為禮治忠孝的象徵。",
+        "hint_en": "The Joseon Dynasty adopted 'Neo-Confucianism' as its state ideology, making the shrine a emblem of filial piety."
+      },
+      "culture_card": {
+        "zh": "宗廟建於1394年，是朝鮮王朝恪守儒家禮制所建立的皇家祠堂。宮殿風格極其莊嚴簡約，無華麗雕飾。每年5月舉行的「宗廟祭禮」與「宗廟祭禮樂」被列入 UNESCO 人類無形文化遺產，五百多年來幾乎完整延續了傳統禮樂精神。",
+        "en": "Built in 1394, Jongmyo is a royal Confucian shrine dedicated to ancestor worship. Its architecture emphasizes solemnity and restraint. The annual Jongmyo Jerye ceremony and its music are registered on UNESCO's Intangible Cultural Heritage list, preserving 500-year-old royal rituals."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東大門（興仁之門）",
+        "en": "Dongdaemun (Heunginjimun Gate)"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "興仁之門（東大門）是首爾漢陽都城八大門之一，擁有首爾四大門中唯一的半圓形「甕城」外牆結構。建造這座半圓形外牆的主要軍事目的為何？",
+        "q_en": "Heunginjimun (Dongdaemun) is one of Seoul's main historic gates, featuring a unique semi-circular 'Ongseong' outer wall. What was the primary military purpose of building this curved wall?",
+        "options": [
+          {
+            "zh": "阻擋北方寒冷季風侵襲",
+            "en": "Blocking freezing northern winter winds"
+          },
+          {
+            "zh": "保護城門免受敵軍直接衝撞攻破",
+            "en": "Protecting the gate from direct enemy ramming"
+          },
+          {
+            "zh": "作為國王校閱軍隊的觀景看台",
+            "en": "Serving as a platform for royal military review"
+          },
+          {
+            "zh": "劃分貴族與平民的進出通道",
+            "en": "Dividing entry routes for nobles and commoners"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "東大門地勢低窪且較易受攻打，半圓形結構可在城門外形成一道死角防禦圈。",
+        "hint_en": "The east side of Seoul was geographically vulnerable, so a secondary wall enclosed the entrance to create a kill zone."
+      },
+      "culture_card": {
+        "zh": "興仁之門（東大門）建於1396年，東側地勢較漢陽城其他區域低窪平坦，軍事防禦力較弱。因此特別建造了半圓形的「甕城」環繞城門外圍。當敵軍攻入甕城內部時，城牆上的守軍可從三面居高臨下伏擊敵軍，大大增強城門防禦力。",
+        "en": "Built in 1396, Dongdaemun stood on low, vulnerable ground compared to other gates. To strengthen its defense, an 'Ongseong' (curved outer wall) was constructed around the entrance. If invaders breached the outer gate, defenders atop the walls could attack them from three sides."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西大門刑務所歷史館",
+        "en": "Seodaemun Prison History Hall"
+      },
+      "area": {
+        "zh": "西大門區",
+        "en": "Seodaemun-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西大門刑務所建立於1908年日治時期前夕，現已被改建為歷史紀念館。在韓國近現代史中，這座監獄建築主要用於何種歷史目的？",
+        "q_en": "Built in 1908 just prior to the Japanese colonial era, Seodaemun Prison is now a historical museum. What was its primary function during modern Korean history?",
+        "options": [
+          {
+            "zh": "囚禁與審訊韓國獨立運動人士",
+            "en": "Imprisoning and interrogating Korean independence activists"
+          },
+          {
+            "zh": "專門收容外國商人的居留所",
+            "en": "Holding center for foreign merchants"
+          },
+          {
+            "zh": "二戰期間盟軍戰俘營地",
+            "en": "Allied prisoner of war camp in WWII"
+          },
+          {
+            "zh": "存放朝鮮國庫珍寶的地下庫房",
+            "en": "Underground vault for Joseon treasury treasures"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "許多反抗日本殖民統治的著名獨立運動家（如柳寬順）曾被拘禁於此。",
+        "hint_en": "Many famous anti-colonial freedom fighters, including Yu Gwan-sun, were incarcerated here."
+      },
+      "culture_card": {
+        "zh": "西大門刑務所是日本帝國主義用來鎮壓韓國獨立運動的象徵設施。無數獨立運動家與民主人士在此遭受酷刑與監禁，包括三一運動的代表人物柳寬順烈士。現轉型為歷史館，展示近代韓國爭取獨立與民主的苦難歷史。",
+        "en": "Seodaemun Prison was built by Japanese colonial authorities to suppress Korean independence movements. Countless activists, including 19-year-old martyr Yu Gwan-sun of the March 1st Movement, were imprisoned and tortured here. It now serves as a memorial honoring their sacrifice."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "乙支路平壤冷麵",
+        "en": "Euljiro Pyongyang Naengmyeon"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "首爾老城區（如乙支路）聞名的「平壤冷麵」深受大眾喜愛。在朝鮮半島北方傳統風俗中，這種以蕎麥麵條搭配冰涼清湯的美食，最初主要是在哪個季節食用？",
+        "q_en": "Pyongyang-style cold noodles, famous in old Seoul districts like Euljiro, are hugely popular. In traditional northern Korean custom, in which season was this dish originally eaten?",
+        "options": [
+          {
+            "zh": "炎熱酷暑的盛夏",
+            "en": "Hot summer season"
+          },
+          {
+            "zh": "春耕播種的早春",
+            "en": "Early spring sowing season"
+          },
+          {
+            "zh": "雪花飄落的嚴冬",
+            "en": "Snowy deep winter season"
+          },
+          {
+            "zh": "秋收慶典的中秋",
+            "en": "Mid-Autumn harvest season"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "傳統上蕎麥在晚秋收穫，且冬天容易取得天然冰雪，搭配溫暖的地熱房間食用。",
+        "hint_en": "Buckwheat was harvested in late autumn, and ice was naturally available during cold winters."
+      },
+      "culture_card": {
+        "zh": "平壤冷麵源自北方的平安道。傳統上，冷麵是「冬天」的季節美食。因為蕎麥在晚秋採收，新鮮蕎麥麵條香味最濃；冬天戶外冰雪容易取得，人們坐在溫熱的「溫突」地熱房裡吃著冰涼的冷麵，體驗「冰火兩重天」的獨特美味。",
+        "en": "Pyongyang Naengmyeon originated in northern Korea as a winter delicacy. Buckwheat was freshly harvested in late autumn, and natural ice was abundant in winter. People enjoyed eating ice-cold noodles while sitting inside cozy, Ondol-heated rooms."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "德壽宮",
+        "en": "Deoksugung Palace"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "德壽宮擁有首爾古宮中少見的新古典主義西式石造建築「石造殿」。請問這座西式宮殿是在什麼樣的歷史背景下興建的？",
+        "q_en": "Deoksugung Palace features Seokjojeon, a rare neoclassical Western-style stone building among Seoul's palaces. Under what historical context was this Western palace constructed?",
+        "options": [
+          {
+            "zh": "世宗大王為接待明朝使節興建",
+            "en": "Built by King Sejong for Ming Dynasty envoys"
+          },
+          {
+            "zh": "大韓帝國高宗推行近代化改革的象徵",
+            "en": "Symbol of Emperor Gojong's modernization during the Korean Empire"
+          },
+          {
+            "zh": "日治時期總督府強制改建的官邸",
+            "en": "Governor-General residence rebuilt during Japanese rule"
+          },
+          {
+            "zh": "韓戰後美軍援助興建的指揮部",
+            "en": "Command headquarters built with US aid after Korean War"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "1897年高宗宣布建立「大韓帝國」並稱帝，試圖通過自主近代化維護國家主權。",
+        "hint_en": "In 1897, King Gojong declared the 'Korean Empire' and initiated self-strengthening modernization reforms."
+      },
+      "culture_card": {
+        "zh": "石造殿於1910年竣工，由英國建築師設計，是大韓帝國高宗皇帝宣示自主近代化與國家主權的產物。德壽宮因此展現了韓國傳統木造韓屋宮殿與西洋新古典主義石造建築並存的獨特歷史景觀。",
+        "en": "Completed in 1910 and designed by a British architect, Seokjojeon was built under Emperor Gojong to symbolize the Korean Empire's sovereign modernization. Today, Deoksugung uniquely displays traditional Korean timber structures alongside Western neoclassical architecture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "景福宮",
+        "en": "Gyeongbokgung Palace"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "景福宮作為朝鮮王朝的正宮，其名稱由鄭道傳取自《詩經》，請問「景福」這兩個字代表什麼意涵？",
+        "q_en": "As the principal royal palace of the Joseon Dynasty, Gyeongbokgung was named after a line in the Book of Songs. What does 'Gyeongbok' mean?",
+        "options": [
+          {
+            "zh": "君王萬歲與國泰民安",
+            "en": "Long live the king and peace"
+          },
+          {
+            "zh": "祈求國王與百姓皆享大福",
+            "en": "Praying for great fortune for king and people"
+          },
+          {
+            "zh": "永遠光照東方的聖德",
+            "en": "Eternal light illuminating the East"
+          },
+          {
+            "zh": "日出東方且永保太平",
+            "en": "Sun rising in the east with peace"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "「景」有大或光明之意，「福」代表福氣。",
+        "hint_en": "'Gyeong' means great or bright, and 'Bok' means good fortune."
+      },
+      "culture_card": {
+        "zh": "景福宮建於1395年，名稱出自《詩經》「君子萬年，介爾景福」，意為祈求國王與全體百姓都能享受無盡的大福。",
+        "en": "Built in 1395, Gyeongbokgung's name derives from the Classic of Poetry, wishing the king and his people abundant happiness and fortune."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "梨泰院與龍山區",
+        "en": "Itaewon & Yongsan-gu"
+      },
+      "area": {
+        "zh": "龍山區",
+        "en": "Yongsan-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "韓國著名美食「部隊鍋」（Budae Jjigae）的誕生與韓戰密切相關，請問其最初的主要食材來源為何？",
+        "q_en": "Korean 'Army Stew' (Budae Jjigae) has a history tied to the Korean War. What was the original source of its primary ingredients?",
+        "options": [
+          {
+            "zh": "宮廷廚師私藏的乾糧",
+            "en": "Rations saved by royal chefs"
+          },
+          {
+            "zh": "美軍基地剩餘的午餐肉與香腸",
+            "en": "Surplus canned meats and sausages from US bases"
+          },
+          {
+            "zh": "沿海漁民交換的鹹魚罐頭",
+            "en": "Salted fish cans traded by coastal fishermen"
+          },
+          {
+            "zh": "日本殖民時期留下的軍糧",
+            "en": "Military rations left from Japanese colonial rule"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "「部隊」指的是駐韓美軍基地。",
+        "hint_en": "'Budae' refers to the US military units stationed in Korea."
+      },
+      "culture_card": {
+        "zh": "韓戰結束後物資匱乏，民眾利用駐韓美軍基地流出的午餐肉、熱狗香腸，加入韓式辣醬與泡菜熬煮，演變成今日著名的部隊鍋。",
+        "en": "Post-Korean War food shortages led locals to combine surplus US military spam and sausages with Korean chili paste and kimchi, creating Budae Jjigae."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北村韓屋村",
+        "en": "Bukchon Hanok Village"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於景福宮與昌德宮之間的北村韓屋村，在朝鮮王朝時期主要是哪一個社會階層的聚集居住地？",
+        "q_en": "Located between Gyeongbokgung and Changdeokgung, which social class primarily resided in Bukchon during the Joseon Dynasty?",
+        "options": [
+          {
+            "zh": "外國使節與商人",
+            "en": "Foreign envoys and merchants"
+          },
+          {
+            "zh": "兩班貴族與高官",
+            "en": "Yangban nobility and high officials"
+          },
+          {
+            "zh": "平民百姓與手工業者",
+            "en": "Commoners and artisans"
+          },
+          {
+            "zh": "宮廷奴婢與侍衛",
+            "en": "Royal servants and guards"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這群人是朝鮮時代的統治階級與特權階級。",
+        "hint_en": "This group represents the ruling elite class of the Joseon era."
+      },
+      "culture_card": {
+        "zh": "北村因夾在兩座皇宮之間，地理位置極佳，在朝鮮時代是最高統治階層「兩班」貴族與王親國戚集中的高級住宅區。",
+        "en": "Situated between two major palaces, Bukchon was the premier residential neighborhood for the 'Yangban' nobility and royal relatives during Joseon."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仁寺洞",
+        "en": "Insadong"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "走進首爾仁寺洞傳統文化街，會發現當地的星巴克門市招牌與眾不同，請問其最大特色為何？",
+        "q_en": "Visiting the Insadong traditional cultural street in Seoul, you will notice a unique Starbucks store sign. What is its distinctive feature?",
+        "options": [
+          {
+            "zh": "完全使用韓文諺文標示",
+            "en": "Written entirely in Hangul script"
+          },
+          {
+            "zh": "使用朝鮮木雕雕刻而成",
+            "en": "Carved out of Joseon traditional wood"
+          },
+          {
+            "zh": "採用韓服圖騰作為背景",
+            "en": "Features hanbok patterns in background"
+          },
+          {
+            "zh": "招牌顏色全改為古銅色",
+            "en": "Signboard color changed entirely to bronze"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "為保護在地傳統文化，全球極少數不使用英文標誌的門市。",
+        "hint_en": "To preserve local heritage, it is one of the rare stores globally without English text on its main sign."
+      },
+      "culture_card": {
+        "zh": "仁寺洞星巴克於2001年開幕，是全球第一間使用非英文（韓文「스타벅스」）拼寫招牌的星巴克門市，旨在維護傳統街區的文化氛圍。",
+        "en": "Opened in 2001, the Insadong Starbucks was the world's first branch to feature a non-English Hangul signboard ('스타벅스') to honor local heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "普信閣",
+        "en": "Bosingak Belfry"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年跨年夜首爾普信閣都會舉行盛大的敲鐘祈福儀式。請問敲鐘儀式總共會敲響銅鐘幾次？",
+        "q_en": "Every New Year's Eve, a famous bell-ringing ceremony takes place at Bosingak Belfry in Seoul. How many times is the bell struck?",
+        "options": [
+          {
+            "zh": "12次",
+            "en": "12 times"
+          },
+          {
+            "zh": "33次",
+            "en": "33 times"
+          },
+          {
+            "zh": "108次",
+            "en": "108 times"
+          },
+          {
+            "zh": "99次",
+            "en": "99 times"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "源自佛教三十三天（忉利天）的概念，象徵為全國祈福。",
+        "hint_en": "Originating from the 33 heavens in Buddhist cosmology, symbolizing blessing the nation."
+      },
+      "culture_card": {
+        "zh": "普信閣跨年敲鐘敲響33次，源於佛教「三十三天」的說法，代表向全韓國33個方位傳達平安與祝福，亦承襲朝鮮時代城門開閉的晨鐘定時。",
+        "en": "Striking 33 times on New Year's Eve comes from the 33 heavens of Buddhist cosmology, broadcasting peace and good fortune to all directions."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "宗廟",
+        "en": "Jongmyo Shrine"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "首爾宗廟是聯合國教科文組織列名世界文化遺產，請問宗廟主要祭祀與保存的是什麼？",
+        "q_en": "Jongmyo Shrine is a UNESCO World Heritage site in Seoul. What does it primarily enshrine and preserve?",
+        "options": [
+          {
+            "zh": "朝鮮歷代國王與王妃的神主牌位",
+            "en": "Spirit tablets of Joseon kings and queens"
+          },
+          {
+            "zh": "高麗時代的佛教高僧舍利",
+            "en": "Buddhist relics of Goryeo monks"
+          },
+          {
+            "zh": "三國時代戰爭殉難的神祇",
+            "en": "Deities of Three Kingdoms war martyrs"
+          },
+          {
+            "zh": "檀君開國神話的神靈",
+            "en": "Deities of Dangun founding mythology"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一座儒家皇家宗廟，祭祀朝鮮王朝的歷代君主。",
+        "hint_en": "It is a Confucian royal shrine dedicated to the Joseon royal lineage."
+      },
+      "culture_card": {
+        "zh": "宗廟是供奉朝鮮王朝歷代國王與王妃神主牌位的儒家皇家祠堂，其保存的「宗廟祭禮」與「宗廟祭禮樂」亦被列為人類無形文化遺產。",
+        "en": "Jongmyo is the primary Confucian shrine for Joseon kings and queens, where ancient royal ancestral rituals (Jongmyo Jerye) are still preserved."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "清溪川",
+        "en": "Cheonggyecheon Stream"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "貫穿首爾市中心的清溪川曾於1950至70年代被水泥填平並興建高架道路，後來在何時展開歷史還原與生態復育工程？",
+        "q_en": "Cheonggyecheon in central Seoul was covered by elevated highways from the 1950s-70s. When was the restoration project launched to uncover it?",
+        "options": [
+          {
+            "zh": "1988年漢城奧運期間",
+            "en": "During 1988 Seoul Olympics"
+          },
+          {
+            "zh": "2003年展開復育計畫",
+            "en": "Restoration started in 2003"
+          },
+          {
+            "zh": "2018年平昌冬奧前夕",
+            "en": "Prior to 2018 PyeongChang Winter Olympics"
+          },
+          {
+            "zh": "1997年亞洲金融風暴時",
+            "en": "During the 1997 Asian Financial Crisis"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "由時任首爾市長李明博主導推動。",
+        "hint_en": "Initiated under the leadership of then-Seoul Mayor Lee Myung-bak."
+      },
+      "culture_card": {
+        "zh": "清溪川在拆除高架道路後於2003年展開全面復育，2005年重新開放，成功將現代工業污染廢道轉化為都市綠洲與文化歷史地標。",
+        "en": "Dismantling the elevated highway, the Cheonggyecheon restoration began in 2003 and reopened in 2005, turning a concrete road back into an urban eco-park."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "N首爾塔與傳統民俗",
+        "en": "N Seoul Tower & Local Folklore"
+      },
+      "area": {
+        "zh": "龍山區",
+        "en": "Yongsan-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在韓國寫明信片或簽名時，在地民間民俗傳統中極為忌諱用什麼顏色的筆書寫活人的姓名？",
+        "q_en": "When writing postcards or signing in South Korea, what color ink is traditionally considered taboo for writing a living person's name?",
+        "options": [
+          {
+            "zh": "紅色",
+            "en": "Red"
+          },
+          {
+            "zh": "黑色",
+            "en": "Black"
+          },
+          {
+            "zh": "藍色",
+            "en": "Blue"
+          },
+          {
+            "zh": "黃色",
+            "en": "Yellow"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "古代記載亡者姓名或執行死刑判決時多用此色。",
+        "hint_en": "Historically, this color was used to record the names of the deceased or death sentences."
+      },
+      "culture_card": {
+        "zh": "韓國傳統民俗中，紅色墨水過去專用於撰寫戶籍上的死者姓名或死刑犯名單，因此用紅筆寫活人姓名被視為帶來詛咒與不吉利。",
+        "en": "In Korean culture, writing a living person's name in red ink is avoided because red was historically used to record the names of deceased people on registers."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西大門刑務所歷史館",
+        "en": "Seodaemun Prison History Hall"
+      },
+      "area": {
+        "zh": "西大門區",
+        "en": "Seodaemun-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西大門刑務所建立於20世紀初期，這座歷史建築主要見證了韓國哪一段艱辛的現代歷史？",
+        "q_en": "Established in the early 20th century, Seodaemun Prison History Hall stands as a testament to which period in Korean modern history?",
+        "options": [
+          {
+            "zh": "日本殖民統治與獨立運動歷史",
+            "en": "Japanese colonial rule and independence movement"
+          },
+          {
+            "zh": "朝鮮王朝開國君臣權力鬥爭",
+            "en": "Joseon dynasty royal founding struggles"
+          },
+          {
+            "zh": "韓戰時期美軍駐紮特別管轄",
+            "en": "US military special governance during the Korean War"
+          },
+          {
+            "zh": "韓美締結同盟協議的談判地",
+            "en": "Negotiation site for the US-Korea alliance treaty"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "此處關押並酷刑虐待了無數韓國獨立運動人士（如柳寬順）。",
+        "hint_en": "Numerous Korean independence activists (e.g., Ryu Gwan-sun) were imprisoned here."
+      },
+      "culture_card": {
+        "zh": "西大門刑務所由日本於1908年興建，用以關押抵抗日本殖民統治的韓國獨立運動人士。戰後轉為歷史博物館，提醒後人莫忘獨立先烈的犧牲。",
+        "en": "Built by Japanese authorities in 1908 to detain Korean freedom fighters, Seodaemun Prison is now a historic museum commemorating independence martyrs."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東大門設計廣場 (DDP)",
+        "en": "Dongdaemun Design Plaza (DDP)"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東大門設計廣場（DDP）興建之前，該地原為興仁之門附近的運動場，施工挖掘時發現了什麼重要歷史遺跡？",
+        "q_en": "Before Dongdaemun Design Plaza (DDP) was built on the former stadium site near Heunginjimun, what historic ruins were unearthed during excavation?",
+        "options": [
+          {
+            "zh": "朝鮮時代漢城府城牆與軍營遺跡",
+            "en": "Joseon-era Seoul City Wall and military camp ruins"
+          },
+          {
+            "zh": "高麗時期的皇室避難宮殿遺址",
+            "en": "Goryeo-era royal refuge palace site"
+          },
+          {
+            "zh": "百濟時代的青銅器遺跡與石塚",
+            "en": "Baekje-era bronze artifacts and stone tombs"
+          },
+          {
+            "zh": "新羅時代的佛寺塔基與石佛像",
+            "en": "Silla-era Buddhist temple foundation and stone statues"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "出土了朝鮮時代下島監軍營與漢陽都城城牆。",
+        "hint_en": "Joseon-era Hadogam military site and Seoul City Wall sections were uncovered."
+      },
+      "culture_card": {
+        "zh": "2009年興建DDP拆除東大門運動場時，地下挖出了朝鮮時代的漢陽都城城牆與軍事機關「下島監」遺跡，目前這些古蹟被妥善留在DDP歷史文化公園中展出。",
+        "en": "During DDP construction in 2009, ancient Seoul City Wall sections and the Joseon Hadogam military camp were uncovered, now preserved in the DDP Historic Park."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "景福宮",
+        "en": "Gyeongbokgung Palace"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "朝鮮王朝正宮景福宮在歷史上曾遭受嚴重破壞。請翻閱史冊，景福宮是在哪一次歷史事件中遭到全面焚毀，並維持廢墟狀態長達近三百年？",
+        "q_en": "Gyeongbokgung, the main royal palace of the Joseon Dynasty, was severely destroyed in history. During which event was it completely burned down and left in ruins for nearly 300 years?",
+        "options": [
+          {
+            "zh": "壬辰倭亂（萬曆朝鮮之役）",
+            "en": "Imjin War (Japanese Invasions of 1592)"
+          },
+          {
+            "zh": "丙子胡亂",
+            "en": "Manchu Invasion of Korea"
+          },
+          {
+            "zh": "甲午改革",
+            "en": "Gabo Reform"
+          },
+          {
+            "zh": "韓戰（朝鮮戰爭）",
+            "en": "Korean War"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "發生於16世紀末日軍入侵朝鮮半島期間。",
+        "hint_en": "It occurred during the Japanese invasion of the Korean Peninsula in the late 16th century."
+      },
+      "culture_card": {
+        "zh": "景福宮建於1395年，是太祖李成桂興建的正宮。1592年壬辰倭亂爆發時宮殿全毀，之後的朝鮮國王長期將昌德宮作為離宮兼主宮使用，直到1865年興宣大院君才主持重建景福宮。",
+        "en": "Built in 1395 as the main palace of Joseon, Gyeongbokgung was burned down during the Imjin War in 1592. It remained abandoned for nearly 300 years until Heungseon Daewongun spearheaded its reconstruction in 1865."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北村韓屋村",
+        "en": "Bukchon Hanok Village"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "首爾著名的「北村韓屋村」保存了大量傳統韓屋。請問「北村」這個地名的由來，是因為該區域位於首爾哪兩條重要水路與地標的北側？",
+        "q_en": "The famous Bukchon Hanok Village preserves many traditional Korean houses. What is the origin of the name 'Bukchon' (North Village)?",
+        "options": [
+          {
+            "zh": "位於清溪川與鐘路之北",
+            "en": "North of Cheonggyecheon Stream and Jongno"
+          },
+          {
+            "zh": "位於漢江與南山之北",
+            "en": "North of Han River and Namsan Mountain"
+          },
+          {
+            "zh": "位於北漢山與城牆之北",
+            "en": "North of Bukhansan Mountain and City Wall"
+          },
+          {
+            "zh": "位於駱山與東大門之北",
+            "en": "North of Naksan Mountain and Dongdaemun"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "它地位於景福宮與昌德宮之間，剛好在市中心主要河流與商業大道的北方。",
+        "hint_en": "Situated between Gyeongbokgung and Changdeokgung, it lies north of the city center's primary stream and main road."
+      },
+      "culture_card": {
+        "zh": "北村因位於清溪川與鐘路以北而得名。在朝鮮時代，這裡緊鄰兩座主要宮殿，是兩班貴族與王室宗親集居的高級住宅區，如今成為體驗韓屋建築美的核心街區。",
+        "en": "Bukchon earned its name due to its location north of Cheonggyecheon Stream and Jongno. During the Joseon Dynasty, it served as an elite residential area for high-ranking noblemen (Yangban) and royal relatives."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "部隊鍋由來",
+        "en": "Budae Jjigae Origin"
+      },
+      "area": {
+        "zh": "首爾全區",
+        "en": "Seoul Metropolitan Area"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "韓式美食「部隊鍋」如今風靡全球，這道菜餚最早誕生於韓戰過後。當時當地居民運用了哪一種主要食材來源來熬煮這道湯品？",
+        "q_en": "Budae Jjigae (Army Stew) is popular worldwide today. Originating after the Korean War, what was the primary source of ingredients used by locals to make this dish?",
+        "options": [
+          {
+            "zh": "美軍基地物資如午餐肉與熱狗腸",
+            "en": "Surplus US military supplies like SPAM and hot dogs"
+          },
+          {
+            "zh": "宮廷宴席剩餘的高級牛肉殘渣",
+            "en": "Leftover premium beef from royal banquets"
+          },
+          {
+            "zh": "漁港廢棄的海鮮雜會與頭尾",
+            "en": "Discarded seafood scraps from fishing ports"
+          },
+          {
+            "zh": "秋收後農民留下的野草菜根",
+            "en": "Wild herbs and vegetable roots post-harvest"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這道菜名中的「部隊」正是指駐韓美軍軍營。",
+        "hint_en": "The term 'Budae' in the dish's name literally refers to military troops or bases."
+      },
+      "culture_card": {
+        "zh": "韓戰結束後，首爾與議政府一帶物資匱乏。居民將美軍基地流出的罐頭午餐肉、香腸與起司，加入韓式泡菜與苦椒醬熬煮，意外創造出這道混搭文化濃厚的名菜「部隊鍋」。",
+        "en": "Following the Korean War, food was scarce in Seoul and Uijeongbu. Locals combined surplus US military rations—canned SPAM, hot dogs, and cheese—with traditional kimchi and gochujang paste, creating Budae Jjigae."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "德壽宮石牆路",
+        "en": "Deoksugung Stonewall Walk"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "首爾著名的「德壽宮石牆路」風景優美，但在韓國情侶之間卻流傳著一個著名的民間迷信與忌諱。請問這個傳統禁忌是什麼？",
+        "q_en": "The beautiful Deoksugung Stonewall Walk is a famous spot in Seoul, but a popular urban legend exists among Korean couples. What is this famous taboo?",
+        "options": [
+          {
+            "zh": "情侶一起走這條路最終會走向分手",
+            "en": "Couples who walk it together will eventually break up"
+          },
+          {
+            "zh": "踩到石牆縫隙的陰影會帶來壞運",
+            "en": "Stepping on stone gaps brings bad luck"
+          },
+          {
+            "zh": "在牆邊合照會導致當年考試落榜",
+            "en": "Taking photos near the wall leads to exam failure"
+          },
+          {
+            "zh": "攜手走完石牆路一年內無法出國",
+            "en": "Walking through it prevents foreign travel for a year"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這與以前這條路盡頭曾經設有處理離婚事務的家庭法院有關。",
+        "hint_en": "This myth is tied to the historical presence of the Family Court (handling divorces) at the end of the path."
+      },
+      "culture_card": {
+        "zh": "都市傳說認為情侶牽手走完德壽宮石牆路必會分手。這是因為過去首爾家庭法院位於這條路的盡頭，夫妻協議離婚時必須一同步行經過這條石牆路，因而演變成後來的迷信。",
+        "en": "Urban legend says couples walking the Deoksugung Stonewall Walk will break up. Historically, the Seoul Family Court was situated at the end of this road, meaning divorcing couples had to walk down it together."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南山烽燧臺",
+        "en": "Namsan Bongsudae Signal Fire Tower"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在首爾南山塔旁保有朝鮮時代的「烽燧臺」。在當時沒有電訊設備的年代，朝廷主要透過烽火的數量來傳達軍情，若點燃「一支」烽火代表什麼狀況？",
+        "q_en": "Beside Namsan Tower stands the Joseon-era Beacon Fire Station. In an era without telecommunications, how was a single lit smoke/fire beacon interpreted?",
+        "options": [
+          {
+            "zh": "國家邊境平安無事",
+            "en": "Peace and no abnormal activity at the border"
+          },
+          {
+            "zh": "發現敵軍接近邊境",
+            "en": "Enemy forces approaching the border"
+          },
+          {
+            "zh": "邊境地區發生交戰",
+            "en": "Active battle occurring at the border"
+          },
+          {
+            "zh": "敵軍攻破邊界城門",
+            "en": "Enemy forces breaching border fortress gates"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "烽火數量越多代表軍情越緊急，一支是最低的常態等級。",
+        "hint_en": "More beacons signaled higher distress; a single beacon represented the lowest baseline level."
+      },
+      "culture_card": {
+        "zh": "朝鮮時代的南山烽燧臺是全國五大烽火網絡的終點匯集處。當時制定了五級訊號系統：點燃1座表示邊境和平；2座為發現敵軍；3座為接近邊境；4座為侵入邊境；5座則代表交戰中。",
+        "en": "Namsan Bongsudae served as the central hub for Joseon's nationwide beacon system. A 5-signal system was used: 1 smoke/fire meant peace, while 5 indicated active combat with invading forces."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仁寺洞韓文星巴克",
+        "en": "Insadong Hangul Starbucks"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "仁寺洞是首爾著名的文化街區，為了保護韓國傳統文化與韓文特色，該區設立了特殊的店面招牌規範。請問這裡發生了哪項全球獨有的現象？",
+        "q_en": "Insadong is a famous cultural district in Seoul. To preserve Korean cultural heritage, special signage rules were set. What unique phenomenon occurred here?",
+        "options": [
+          {
+            "zh": "星巴克出現全球首座純韓文招牌",
+            "en": "Starbucks opened its first shop with a pure Hangul sign"
+          },
+          {
+            "zh": "麥當勞招牌全部改為木雕材質",
+            "en": "McDonald's signs were replaced with wooden carvings"
+          },
+          {
+            "zh": "超商不得使用任何LED燈光招牌",
+            "en": "Convenience stores are banned from using LED lights"
+          },
+          {
+            "zh": "所有店家必須穿著傳統韓服營業",
+            "en": "All shopkeepers must wear traditional Hanbok while working"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這涉及一家國際知名美式連鎖咖啡品牌首次改變其英文標誌拼寫。",
+        "hint_en": "This involved a famous American coffee chain altering its English alphabet logo for the first time."
+      },
+      "culture_card": {
+        "zh": "2001年星巴克在仁寺洞開幕時，當地市民團體為了維護傳統街區風貌，爭取讓星巴克掛上「스타벅스」（Starbucks）純韓文招牌，這是星巴克在全球歷史上第一次使用非英文字母的招牌。",
+        "en": "When Starbucks opened in Insadong in 2001, local preservation efforts led to the creation of the world's first Starbucks sign written in a non-Latin alphabet, using native Hangul script (스타벅스)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "宗廟",
+        "en": "Jongmyo Shrine"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "首爾宗廟是聯合國教科文組織世界文化遺產，專為供奉朝鮮王朝國王與王妃牌位而建。請問這裡每年定期舉辦的哪一項儀式是世界上保存最完整的皇家祭祀活動？",
+        "q_en": "Jongmyo Shrine is a UNESCO World Heritage site built to house spirit tablets of Joseon kings and queens. Which annual ceremony held here is the world's most complete preserved royal ritual?",
+        "options": [
+          {
+            "zh": "宗廟大祭與宗廟祭禮樂",
+            "en": "Jongmyo Jerye and Jeryeak (Royal Ancestral Ritual & Music)"
+          },
+          {
+            "zh": "開天節祭天典禮",
+            "en": "Gaecheonjeol Heavenly Ritual"
+          },
+          {
+            "zh": "端午節水祭活動",
+            "en": "Dano Water Festival"
+          },
+          {
+            "zh": "寒食節掃墓大典",
+            "en": "Hansik Tomb Cleaning Ceremony"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這項儀式同時包含儒家禮儀祭典與古典宮廷音樂舞蹈演譯。",
+        "hint_en": "This event combines Confucian ritual ceremonies with classical court music and dance performances."
+      },
+      "culture_card": {
+        "zh": "「宗廟大祭」是朝鮮時代延續至今的皇家祭祖儀式，每年五月初一舉行。儀式伴隨嚴謹的「宗廟祭禮樂」與「佾舞」，被聯合國教科文組織列為人類非物質文化遺產。",
+        "en": "Jongmyo Jerye is a royal ancestral ceremony dating back to the Joseon era, held annually on the first Sunday of May. Accompanied by refined court music (Jeryeak) and dance, it is a UNESCO Intangible Cultural Heritage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "清溪川",
+        "en": "Cheonggyecheon Stream"
+      },
+      "area": {
+        "zh": "中區與鐘路區",
+        "en": "Jung-gu & Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "貫穿首爾市中心的清溪川在朝鮮時代原為自然排水河道。戰後因都市化被加蓋高架道路，直到哪一位首爾市長推動大膽的城區復育計畫才重見天日？",
+        "q_en": "Cheonggyecheon running through central Seoul was originally a natural stream. Covered by an elevated highway post-war, which Seoul Mayor spearheaded its ambitious restoration project?",
+        "options": [
+          {
+            "zh": "李明博",
+            "en": "Lee Myung-bak"
+          },
+          {
+            "zh": "朴元淳",
+            "en": "Park Won-soon"
+          },
+          {
+            "zh": "吳世勳",
+            "en": "Oh Se-hoon"
+          },
+          {
+            "zh": "盧武鉉",
+            "en": "Roh Moo-hyun"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位市長後來在2008年當選為大韓民國第17任總統。",
+        "hint_en": "This mayor later became the 17th President of South Korea in 2008."
+      },
+      "culture_card": {
+        "zh": "清溪川在韓戰後圍繞著貧民窟與高架道路。2003年當時的首爾市長李明博推動工程，拆除高架橋並重引河水，於2005年成功將其轉化為首爾市中心最具代表性的生態親水公園。",
+        "en": "After the Korean War, Cheonggyecheon was covered by concrete and an elevated highway. In 2003, Mayor Lee Myung-bak launched a massive project removing the highway and restoring the natural stream by 2005."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西大門刑務所歷史館",
+        "en": "Seodaemun Prison History Hall"
+      },
+      "area": {
+        "zh": "西大門區",
+        "en": "Seodaemun-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "首爾的西大門刑務所建立於1908年，是韓國近現代史的重要見證地。請問這座監獄最初是由哪一個機構/政權興建，用來囚禁與鎮壓韓國獨立運動人士？",
+        "q_en": "Built in 1908, Seodaemun Prison is a crucial historical site in Korea. Which regime constructed this prison to incarcerate and suppress Korean independence activists?",
+        "options": [
+          {
+            "zh": "日本統監府（日治時期機構）",
+            "en": "Japanese Residency-General in Korea"
+          },
+          {
+            "zh": "清朝駐韓公使館",
+            "en": "Qing Dynasty Legation"
+          },
+          {
+            "zh": "美軍政廳",
+            "en": "US Army Military Government"
+          },
+          {
+            "zh": "大韓帝國皇室",
+            "en": "Korean Empire Imperial Household"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該時期為日本正式吞併朝鮮半島前的殖民控制機構。",
+        "hint_en": "This entity was the Japanese colonial institution prior to the official annexation of Korea."
+      },
+      "culture_card": {
+        "zh": "西大門刑務所由日本統監府於1908年興建（原名京城監獄）。在日本殖民統治期間，無數抗日獨立運動家（如柳寬順）在此遭受酷刑與關押，現已轉型為展示近現代人權與獨立運動歷史的博物館。",
+        "en": "Built by the Japanese Residency-General in 1908, Seodaemun Prison was used to imprison and torture Korean freedom fighters (such as Ryu Gwan-sun). Today, it stands as a historical museum advocating peace and human rights."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "韓國傳統餐桌禮儀",
+        "en": "Korean Table Etiquette"
+      },
+      "area": {
+        "zh": "首爾全區",
+        "en": "Seoul Metropolitan Area"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在首爾體驗傳統韓式餐桌文化時，有許多源自儒家傳統的用餐禮儀。請問下列哪一種行為在韓國傳統餐桌上被視為相當不禮貌且觸犯忌諱的行為？",
+        "q_en": "When experiencing traditional Korean dining in Seoul, Confucian etiquette rules apply. Which of the following actions is considered disrespectful and taboo in Korean culture?",
+        "options": [
+          {
+            "zh": "端起飯碗離地貼著嘴邊吃",
+            "en": "Lifting the rice bowl from the table to eat"
+          },
+          {
+            "zh": "使用長匙羹來喝湯與舀飯",
+            "en": "Using a long spoon to eat soup and rice"
+          },
+          {
+            "zh": "長輩動箸後晚輩才開始用餐",
+            "en": "Waiting for elders to pick up utensils before eating"
+          },
+          {
+            "zh": "雙手向長輩斟酒或端接酒杯",
+            "en": "Using both hands when pouring or receiving drinks from elders"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與部分華人文化中「捧碗吃飯」代表禮貌不同，韓國傳統認為端碗像乞丐求食。",
+        "hint_en": "Unlike some Asian cultures where holding the bowl is polite, Korean custom associates lifting bowls with begging."
+      },
+      "culture_card": {
+        "zh": "韓國傳統飲食文化中，飯碗與湯碗必須平放在桌上，使用匙羹進食；端起飯碗被視為不雅且像乞丐的舉止。此外，晚輩必須等長輩開始動筷後才能開動，並且不能直接對著長輩正面飲酒。",
+        "en": "In Korean dining etiquette, food bowls must remain on the table while eating with a spoon. Lifting your bowl is considered uncouth. Additionally, younger guests must defer to elders before starting to eat."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "景福宮",
+        "en": "Gyeongbokgung Palace"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "朝鮮王朝建立者李成桂建造了景福宮，這個名稱是由開國功臣鄭道傳所取。請選出「景福」這兩個字最初是出自中國哪一本古典經籍典故？",
+        "q_en": "King Taejo, founder of the Joseon Dynasty, built Gyeongbokgung Palace. Its name was chosen by scholar Jeong Do-jeon. From which classical text was the name 'Gyeongbok' derived?",
+        "options": [
+          {
+            "zh": "《詩經》",
+            "en": "Classic of Poetry (Shijing)"
+          },
+          {
+            "zh": "《論語》",
+            "en": "Analects of Confucius"
+          },
+          {
+            "zh": "《道德經》",
+            "en": "Tao Te Ching"
+          },
+          {
+            "zh": "《史記》",
+            "en": "Records of the Grand Historian"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「君子萬年，介爾景福」出自詩經大雅典故。",
+        "hint_en": "The phrase 'May you enjoy great blessings' originates from the Classic of Poetry."
+      },
+      "culture_card": {
+        "zh": "「景福」一詞出自《詩經·大雅·鴛鴦》中的「君子萬年，介爾景福」，意為祈求君王與國家獲得無盡的福氣與繁榮。",
+        "en": "The name 'Gyeongbok' is derived from the Classic of Poetry, signifying a prayer for the king and the nation to enjoy boundless blessings and prosperity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "龍山區（部隊鍋由來）",
+        "en": "Yongsan District (Budae Jigae Origin)"
+      },
+      "area": {
+        "zh": "龍山區",
+        "en": "Yongsan-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "韓國著名美食「部隊鍋」是在韓戰結束後應運而生的特色料理。請問這道料理最初的主要食材來源與下列哪一個機構或地點密切相關？",
+        "q_en": "Budae Jigae (Army Stew) emerged after the Korean War. Which entity or location was the primary source of its original ingredients?",
+        "options": [
+          {
+            "zh": "美軍駐扎基地",
+            "en": "US Military Bases"
+          },
+          {
+            "zh": "宮廷御膳房",
+            "en": "Royal Court Kitchens"
+          },
+          {
+            "zh": "漁港碼頭市場",
+            "en": "Seaport Fish Markets"
+          },
+          {
+            "zh": "寺廟素食廚房",
+            "en": "Buddhist Temple Kitchens"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "食材包含火腿、午餐肉與起司等進口儲備物資。",
+        "hint_en": "Ingredients included surplus military rations like ham, SPAM, and processed cheese."
+      },
+      "culture_card": {
+        "zh": "韓戰後物資匱乏，當地居民將美軍基地流出的午餐肉、香腸與起司結合韓國泡菜與辣醬烹煮，創造出獨特的部隊鍋文化。",
+        "en": "After the Korean War, scarcity led locals to combine surplus US military rations like SPAM and sausages with local kimchi and chili paste, creating Army Stew."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北村韓屋村",
+        "en": "Bukchon Hanok Village"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "現今看到的北村韓屋村並非完全是朝鮮時代留下的老屋，大部分是1930年代因應都市化而改造的住宅。請問當時是採用何種建築設計特徵？",
+        "q_en": "Most buildings in Bukchon Hanok Village were modernized in the 1930s during urbanization. What architectural feature characterized these updated hanoks?",
+        "options": [
+          {
+            "zh": "高密度小型改良韓屋",
+            "en": "High-density modified small hanoks"
+          },
+          {
+            "zh": "多層樓西洋式磚造建築",
+            "en": "Multi-story Western brick buildings"
+          },
+          {
+            "zh": "完全無屋頂的露天庭院",
+            "en": "Roofless open-air courtyards"
+          },
+          {
+            "zh": "鋼筋混凝土造傳統大宅",
+            "en": "Reinforced concrete large mansions"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "愛國建築業者鄭世權推廣這種適合現代城市居住的密集韓屋結構。",
+        "hint_en": "Developer Jeong Se-gwon promoted dense, standardized hanoks suited for modern urban life."
+      },
+      "culture_card": {
+        "zh": "1930年代建築家鄭世權買下北村土地，將大戶人家土地分割建造「改良型韓屋」，融入玻璃窗與水管等近代設施，防止日籍移民壟斷住宅。",
+        "en": "In the 1930s, developer Jeong Se-gwon partitioned large lots into high-density 'modernized hanoks' equipped with modern facilities to preserve Korean housing identity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "南山 N 首爾塔與烽燧臺",
+        "en": "Namsan Mountain Beacon Station"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在 Joseon 朝鮮時代，南山頂上設有重要軍事設施「烽燧臺」。請問當時主要利用幾座烽火臺組成的系統向中央傳達全境和平與警報狀態？",
+        "q_en": "During the Joseon Dynasty, Namsan featured a beacon system (Bongsu) for military signal communication. How many beacon mounds comprised this central hub?",
+        "options": [
+          {
+            "zh": "5座烽火臺",
+            "en": "5 beacon mounds"
+          },
+          {
+            "zh": "10座烽火臺",
+            "en": "10 beacon mounds"
+          },
+          {
+            "zh": "3座烽火臺",
+            "en": "3 beacon mounds"
+          },
+          {
+            "zh": "12座烽火臺",
+            "en": "12 beacon mounds"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "全國分為五路烽火訊號，南山作為終點設有相應數量的烽燧。",
+        "hint_en": "Nationwide signals converged on Namsan, which housed five signal stations corresponding to five channels."
+      },
+      "culture_card": {
+        "zh": "朝鮮時代的全國烽燧制度以南山為終點，共設5座烽燧臺。平時升起1道煙表示平安，敵軍逼近時則根據緊急程度升起2至5道煙火傳遞軍情。",
+        "en": "The Joseon signal system converged at Namsan's 5 beacon mounds. One smoke plume indicated peace, while 2 to 5 signals alerted the central government to impending danger."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "韓國在地書寫禁忌",
+        "en": "Korean Red Ink Taboo"
+      },
+      "area": {
+        "zh": "首爾全區",
+        "en": "Seoul Citywide"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在韓國旅遊或生活時，用紅筆書寫活人的名字被視為相當不禮貌且不吉利的禁忌。請問這種習俗最初與下列哪一種傳統歷史背景有關？",
+        "q_en": "In South Korea, writing a living person's name in red ink is considered taboo. What historical tradition is the main origin of this belief?",
+        "options": [
+          {
+            "zh": "紅字用於記載亡者姓名",
+            "en": "Red ink was used for deceased names"
+          },
+          {
+            "zh": "紅墨水過去代表高額稅金",
+            "en": "Red ink represented high taxes"
+          },
+          {
+            "zh": "紅色是奴隸專用的標記",
+            "en": "Red color was reserved for slaves"
+          },
+          {
+            "zh": "紅筆在古代象徵科舉落榜",
+            "en": "Red ink signified failing civil exams"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳統上訃聞、戶籍登記或墓碑文字常使用紅字標記去世的人。",
+        "hint_en": "Traditionally, red ink was reserved for register records or tombstones of deceased individuals."
+      },
+      "culture_card": {
+        "zh": "韓國傳統上會在牌位、墓碑或訃告上用紅字書寫去世者的名字，因此用紅筆寫活人的名字被認為是在詛咒對方死亡或帶來極大不幸。",
+        "en": "In Korea, red ink is traditionally used for tombstones and death notices. Writing a living person's name in red ink is thus seen as a bad omen evoking death."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "宗廟",
+        "en": "Jongmyo Shrine"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "世界文化遺產「宗廟」是供奉朝鮮王朝歷代國王與王妃神主牌位之地。其中正殿（Jeongjeon）具有哪項著名的建築結構特色？",
+        "q_en": "Jongmyo Shrine, a UNESCO World Heritage site, holds spirit tablets of Joseon royalty. What is a key architectural feature of its main hall (Jeongjeon)?",
+        "options": [
+          {
+            "zh": "亞洲最長的木造單體建築",
+            "en": "Asia's longest single wooden building"
+          },
+          {
+            "zh": "韓國唯一的九層石塔建築",
+            "en": "Korea's only nine-story stone pagoda"
+          },
+          {
+            "zh": "完全採用全玻璃外牆結構",
+            "en": "A fully glass-curtain structure"
+          },
+          {
+            "zh": "圓頂拱門式的石造大廳",
+            "en": "A domed stone arch hall"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "隨著歷代君主逝世需要擴建，正殿橫向不斷延長。",
+        "hint_en": "The hall was expanded horizontally over time as more kingly spirit tablets were added."
+      },
+      "culture_card": {
+        "zh": "宗廟正殿隨著供奉牌位增加而多次橫向擴建，最終形成長達101公尺的宏偉木造建築，是亞洲現存最長的單體傳統木造結構。",
+        "en": "Expanding laterally to accommodate royal spirit tablets, Jongmyo's Jeongjeon reached 101 meters, making it Asia's longest single traditional wooden building."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "清溪川",
+        "en": "Cheonggyecheon Stream"
+      },
+      "area": {
+        "zh": "中區／鐘路區",
+        "en": "Jung-gu / Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "貫穿首爾市中心的清溪川曾歷經重大歷史變遷。請問在20世紀後半期（1950至1970年代），這條河流曾經面臨了什麼樣的命運？",
+        "q_en": "Cheonggyecheon Stream in central Seoul underwent massive transformations. What happened to this river during the mid-20th century modernization (1950s-1970s)?",
+        "options": [
+          {
+            "zh": "被水泥封頂覆蓋建高架橋",
+            "en": "Covered with concrete for an elevated highway"
+          },
+          {
+            "zh": "被改造成軍事水下防空基地",
+            "en": "Converted into a military submarine base"
+          },
+          {
+            "zh": "開鑿成可通航大型商船運河",
+            "en": "Dredged into a deep canal for cargo ships"
+          },
+          {
+            "zh": "引海水灌溉成為人工鹹水湖",
+            "en": "Filled with seawater as an artificial saltwater lake"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "朝鮮戰爭後成為污染嚴重的區域，隨後被覆蓋成為現代化交通要道。",
+        "hint_en": "After the war, polluted waters were covered with concrete to build elevated roads."
+      },
+      "culture_card": {
+        "zh": "韓戰後清溪川兩岸聚集貧民棚戶，水質嚴重污染。政府自1958年起將其封頂填平並興建高架道路，直到2003年才展開歷史性的拆除復原工程。",
+        "en": "Post-war pollution led Seoul to cover Cheonggyecheon with concrete and build an elevated highway from 1958. It was restored into a public urban stream in 2005."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "漢陽都城（首爾城牆）",
+        "en": "Hanyangdoseong (Seoul City Wall)"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "朝鮮王朝遷都漢陽（首爾）後，沿著圍繞漢陽的「內四山」山脊修建了漢陽都城。請問下列哪一座山「不屬於」這四座保護首都的內四山？",
+        "q_en": "Built along the ridge of Seoul's four inner mountains (Naesasan), Hanyangdoseong protected the capital. Which mountain is NOT one of these four inner mountains?",
+        "options": [
+          {
+            "zh": "漢拏山",
+            "en": "Hallasan"
+          },
+          {
+            "zh": "白岳山（北岳山）",
+            "en": "Baegaksan (Bugaksan)"
+          },
+          {
+            "zh": "駱山",
+            "en": "Naksan"
+          },
+          {
+            "zh": "仁王山",
+            "en": "Inwangsan"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座山位於濟州島，是韓國最高峰，並非首爾市區的山脈。",
+        "hint_en": "This mountain is located on Jeju Island, far south of Seoul."
+      },
+      "culture_card": {
+        "zh": "漢陽都城圍繞的首爾「內四山」分別為：北面的白岳山、東面的駱山、南面的南山（木覓山）與西面的仁王山。漢拏山則位於濟州島。",
+        "en": "Seoul's inner four mountains (Naesasan) are Baegaksan (North), Naksan (East), Namsan (South), and Inwangsan (West). Hallasan is located on Jeju Island."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仁寺洞",
+        "en": "Insadong"
+      },
+      "area": {
+        "zh": "鐘路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名文化街區「仁寺洞」以傳統工藝與古董聞名。請問「仁寺洞」這個地名的由來，最初是由日治時期哪兩個鄰近舊地名組合而成的？",
+        "q_en": "Insadong is famous for traditional crafts and antiques. During the Japanese colonial period, its current name was created by combining the names of which two old villages?",
+        "options": [
+          {
+            "zh": "寬仁洞與寺洞",
+            "en": "Kwanin-dong and Sa-dong"
+          },
+          {
+            "zh": "仁川洞與寺剎洞",
+            "en": "Incheon-dong and Sa-chal-dong"
+          },
+          {
+            "zh": "仁義洞與大寺洞",
+            "en": "Inui-dong and Dae-sa-dong"
+          },
+          {
+            "zh": "仁壽洞與福寺洞",
+            "en": "Insu-dong and Bok-sa-dong"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "取第一個地名的「仁」字與第二個地名的「寺」字組合而成。",
+        "hint_en": "It took the character 'In' from the first village and 'Sa' from the second village."
+      },
+      "culture_card": {
+        "zh": "1914年日治時期進行行政區域整合時，將當地的「寬仁洞」（Kwanin-dong）與「寺洞」（Sa-dong）各取一字，合併命名為「仁寺洞」。",
+        "en": "In 1914, during Japanese administrative reorganizations, Insadong was named by combining characters from two neighboring areas: Kwanin-dong and Sa-dong."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西大門刑務所歷史館",
+        "en": "Seodaemun Prison History Hall"
+      },
+      "area": {
+        "zh": "西大門區",
+        "en": "Seodaemun-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "西大門刑務所建於1908年，是韓國近代歷史的重要見證地。請問這座監獄最初是由哪一個政權為了鎮壓韓國獨立運動人士而建造的？",
+        "q_en": "Built in 1908, Seodaemun Prison is a landmark of modern Korean history. Which regime originally constructed this prison to suppress Korean independence activists?",
+        "options": [
+          {
+            "zh": "日本帝國殖民當局",
+            "en": "Japanese Colonial Authorities"
+          },
+          {
+            "zh": "鄂圖曼帝國政府",
+            "en": "Ottoman Imperial Empire"
+          },
+          {
+            "zh": "清朝駐韓公署",
+            "en": "Qing Dynasty Envoys"
+          },
+          {
+            "zh": "俄羅斯帝國駐軍",
+            "en": "Russian Imperial Troops"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座現代監獄最初名為京城監獄，是日本侵略韓國期間關押抗日義士之地。",
+        "hint_en": "Originally named Keijo Prison, it was built by Japan to imprison freedom fighters."
+      },
+      "culture_card": {
+        "zh": "西大門刑務所於1908年由日本殖民當局建成（初名京城監獄），無數韓國獨立運動家（如柳寬順）在此遭受酷刑與殉難，現轉型為歷史教育紀念館。",
+        "en": "Built in 1908 by Japanese authorities, Seodaemun Prison jailed and tortured many independence activists (such as Yu Gwan-sun). It now serves as a historical museum."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "景福宮",
+        "en": "Gyeongbokgung Palace"
+      },
+      "area": {
+        "zh": "鍾路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "景福宮為朝鮮王朝的第一座正宮，請問其宮殿名稱源自中國哪一部經典古籍中的「君子萬年，介爾景福」？",
+        "q_en": "Gyeongbokgung was the main palace of the Joseon Dynasty. Which ancient Chinese classic is its name derived from?",
+        "options": [
+          {
+            "zh": "《詩經》",
+            "en": "Classic of Poetry (Shijing)"
+          },
+          {
+            "zh": "《論語》",
+            "en": "Analects of Confucius"
+          },
+          {
+            "zh": "《道德經》",
+            "en": "Tao Te Ching"
+          },
+          {
+            "zh": "《易經》",
+            "en": "I Ching (Book of Changes)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這部典籍是中國最早的詩歌總集，名稱包含「詩」字。",
+        "hint_en": "This text is the oldest existing collection of Chinese poetry."
+      },
+      "culture_card": {
+        "zh": "景福宮興建於1395年，由開國功臣鄭道傳命名。名稱出自《詩經·大雅·既醉》中的「君子萬年，介爾景福」，意為祈求君王萬壽無疆、國家享有洪福與長治久安。",
+        "en": "Built in 1395, Gyeongbokgung was named by scholar Jeong Do-jeon based on a stanza from the Classic of Poetry, wishing the monarch great fortune and enduring peace for the dynasty."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "仁寺洞星巴克",
+        "en": "Insadong Starbucks"
+      },
+      "area": {
+        "zh": "鍾路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於首爾仁寺洞的星巴克門市具有獨特的文化特色，請問該門市在開業時創下了星巴克在全球的何種首例紀錄？",
+        "q_en": "The Starbucks location in Insadong, Seoul has a unique cultural feature. What global first did this store achieve when it opened?",
+        "options": [
+          {
+            "zh": "首間以非英文（韓文諺文）標示招牌的門市",
+            "en": "First store with a non-English (Korean Hangeul) sign"
+          },
+          {
+            "zh": "首間不販售咖啡僅提供韓國傳統茶的門市",
+            "en": "First store serving traditional Korean tea instead of coffee"
+          },
+          {
+            "zh": "首間建築全採用傳統韓屋結構興建的門市",
+            "en": "First store built entirely as a traditional Hanok house"
+          },
+          {
+            "zh": "首間全面禁止使用一次性塑膠杯的門市",
+            "en": "First store to completely ban single-use plastic cups"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這項特色與招牌上使用的韓國文字（諺文）有關。",
+        "hint_en": "This feature relates to the localized writing system used on the storefront sign."
+      },
+      "culture_card": {
+        "zh": "為了融入仁寺洞傳統文化街區的氛圍，該星巴克門市於2001年開幕時，成為星巴克在全球第一家不使用英文「STARBUCKS」、而是以當地語言（韓文「스타벅스」）製作外牆招牌的門市。",
+        "en": "To blend into Insadong's cultural district, this store opened in 2001 as the world's first Starbucks store to feature a sign written in a non-English script (Korean Hangeul)."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "德壽宮石牆路",
+        "en": "Deoksugung Stonewall Path"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "漫步於首爾德壽宮外著名的石牆路景致優美，但在韓國在地都市傳說中，這條街道對於哪種對象有著分手的文化禁忌？",
+        "q_en": "Deoksugung Stone-wall Road offers scenic views, but according to local urban legend, which group faces a breakup curse here?",
+        "options": [
+          {
+            "zh": "一同牽手走過的情侶",
+            "en": "Couples walking together hand in hand"
+          },
+          {
+            "zh": "共同創業的新創夥伴",
+            "en": "Business partners starting a new venture"
+          },
+          {
+            "zh": "結伴同行的同班同學",
+            "en": "Classmates walking together"
+          },
+          {
+            "zh": "攜手旅遊的母女",
+            "en": "Mothers and daughters traveling together"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個禁忌起源於過去路末曾設有處理離婚訴訟的首爾家庭法院。",
+        "hint_en": "This legend stems from the fact that the Seoul Family Court dealing with divorces was once located at the end of this path."
+      },
+      "culture_card": {
+        "zh": "韓國民間傳說「情侶一起走過德壽宮石牆路就會分手」。這個傳說源於過去石牆路盡頭曾是首爾家庭法院所在地，許多夫妻走過此路前往離婚，因而演變成情侶禁忌地。",
+        "en": "Local legend holds that couples walking the Deoksugung Stonewall Path will break up. This originated because the Seoul Family Court handling divorce cases was historically situated at the end of this road."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "部隊鍋歷史由來",
+        "en": "Budae Jjigae Origin"
+      },
+      "area": {
+        "zh": "龍山區",
+        "en": "Yongsan-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "韓國經典美食「部隊鍋」（Budae Jjigae）風靡全球，請問這道料理最初是在何種歷史背景下演變而來的？",
+        "q_en": "The famous Korean dish Budae Jjigae (Army Stew) evolved under which historic context using surplus ingredients?",
+        "options": [
+          {
+            "zh": "韓戰結束後利用美軍物資物盡其用",
+            "en": "Resource scarcity after the Korean War using U.S. base surplus"
+          },
+          {
+            "zh": "日治時期為了抵抗糧食配給制度",
+            "en": "Resistance against food rationing during Japanese rule"
+          },
+          {
+            "zh": "1988年漢城奧運期間為接待外賓發明",
+            "en": "Invented to accommodate foreign guests for the 1988 Seoul Olympics"
+          },
+          {
+            "zh": "朝鮮王朝末期因應皇室禦寒飲食需求",
+            "en": "Royal winter dietary needs during the late Joseon Dynasty"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "料理名稱中的「部隊」指的是美軍基地，發源於戰後的物資匱乏期。",
+        "hint_en": "The term 'Budae' refers to military units, originating during post-war shortages."
+      },
+      "culture_card": {
+        "zh": "部隊鍋源自1950年代韓戰剛結束時期。當時韓國物資極度匱乏，居民將美軍基地周邊流出的午餐肉、熱狗腸等剩餘食材，加入韓國傳統苦椒醬與泡菜煮成濃湯，演變為今日的特色美食。",
+        "en": "Budae Jjigae originated after the Korean War in the 1950s. Facing food shortages, locals collected surplus American military rations like Spam and hot dogs, stewing them with kimchi and gochujang sauce."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "首爾南山烽燧台",
+        "en": "Namsan Beacon Mound"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "現今首爾地標 N 首爾塔所在的南山山頂，在朝鮮王朝時期設有哪項重要的國家級設施，用以傳遞全國警報？",
+        "q_en": "Namsan, where N Seoul Tower stands, housed which critical national facility during the Joseon Dynasty to broadcast alerts?",
+        "options": [
+          {
+            "zh": "烽燧台（煙火警報系統）",
+            "en": "Bongsu (Beacon Fire Station)"
+          },
+          {
+            "zh": "青銅報時巨鐘",
+            "en": "Grand Bronze Timetelling Bell"
+          },
+          {
+            "zh": "水力天文觀測儀",
+            "en": "Hydraulic Astronomical Observational Clock"
+          },
+          {
+            "zh": "軍事旗幟傳訊塔",
+            "en": "Military Signal Flag Tower"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種設施透過白天燃煙、夜晚點火來向中央遠距離傳播敵情。",
+        "hint_en": "This system used smoke by day and fire by night to send long-distance signals."
+      },
+      "culture_card": {
+        "zh": "南山烽燧台是朝鮮王朝全國烽火聯絡網絡的終點中心。各地邊境若有敵情，會透過各地山頭的烽火台逐級傳遞，最後匯集至首爾南山，日間施煙、夜間點火向朝廷回報情況。",
+        "en": "Namsan Beacon Station was the central hub of Joseon's national beacon system. Border signals were relayed across mountain peaks using smoke during daytime and fire at night, reaching Namsan to warn the central government."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北村韓屋村",
+        "en": "Bukchon Hanok Village"
+      },
+      "area": {
+        "zh": "鍾路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "鄰近景福宮與昌德宮的首爾北村韓屋村，在朝鮮王朝時期主要是由哪一個社會階層居住的尊貴社區？",
+        "q_en": "Located between Gyeongbokgung and Changdeokgung, Bukchon Hanok Village was primarily inhabited by which social class during the Joseon Dynasty?",
+        "options": [
+          {
+            "zh": "王族與兩班貴族官員",
+            "en": "Royal family members and Yangban noble officials"
+          },
+          {
+            "zh": "外國商人與通譯官",
+            "en": "Foreign merchants and official interpreters"
+          },
+          {
+            "zh": "平民百姓與手工藝匠",
+            "en": "Commoners and artisan craftsmen"
+          },
+          {
+            "zh": "宮廷僧侶與御醫",
+            "en": "Court monks and royal physicians"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該區域夾於兩座主要皇宮之間，地勢極佳，居住者為當時統治階級的貴族。",
+        "hint_en": "Situated between two main palaces, this prime location was occupied by the ruling elite."
+      },
+      "culture_card": {
+        "zh": "北村因位於清溪川與鍾路以北而得名。在朝鮮王朝時期，因鄰近宮殿，此處一直是王族、高官與兩班貴族聚居的高級住宅區，留下了豐富的古蹟與傳統韓屋建築群。",
+        "en": "Named Bukchon ('Northern Village') for its position north of Cheonggyecheon, it was the traditional residential area for Joseon royal family members and high-ranking Yangban aristocrats due to its proximity to the royal palaces."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "清溪川",
+        "en": "Cheonggyecheon"
+      },
+      "area": {
+        "zh": "中區",
+        "en": "Jung-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "橫貫首爾市中心的清溪川曾在20世紀中葉經歷何種轉變，直到2000年代初期才由市府團隊進行大規模拆除與生態復原？",
+        "q_en": "What transformed Cheonggyecheon in the mid-20th century before a massive municipal project restored it in the early 2000s?",
+        "options": [
+          {
+            "zh": "被水泥覆蓋並建為高架道路",
+            "en": "Covered over with concrete and turned into an elevated highway"
+          },
+          {
+            "zh": "被改建為軍事防禦護城運河",
+            "en": "Transformed into a military defense moat canal"
+          },
+          {
+            "zh": "被劃為禁止民眾進入的皇家保護區",
+            "en": "Designated as a restricted royal sanctuary zone"
+          },
+          {
+            "zh": "被改建為地下鐵路集水排水溝",
+            "en": "Converted into an underground subway drainage system"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "戰後為了經濟發展，這條河流被埋入地下並蓋上了繁忙的車道。",
+        "hint_en": "For post-war economic development, the stream was paved over with urban road infrastructure."
+      },
+      "culture_card": {
+        "zh": "韓戰後清溪川成為貧民窟且水質惡化。1950至1970年代韓國政府將其填平並興建高架道路。直到2003年至2005年間，首爾市政府推動現代都市復原工程，拆除高架橋重現了清溪川的河道與生態環境。",
+        "en": "After the Korean War, Cheonggyecheon deteriorated and was completely covered with concrete and an elevated highway by the 1970s. In 2003, a landmark urban restoration project removed the highway to restore the natural stream."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "宗廟",
+        "en": "Jongmyo Shrine"
+      },
+      "area": {
+        "zh": "鍾路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "被列為世界文化遺產的首爾宗廟，其主殿「正殿」在建築結構上有何顯著特色，使其成為亞洲最長的單一木造建築之一？",
+        "q_en": "What architectural feature makes the Main Hall (Jeongjeon) of Jongmyo Shrine one of the longest single wooden buildings in Asia?",
+        "options": [
+          {
+            "zh": "隨歷代君主神牌增加而多次向兩側橫向擴建",
+            "en": "Repeatedly expanded horizontally as more royal spirit tablets were enshrined"
+          },
+          {
+            "zh": "採用圓形穹頂結構以容納文武百官祭祀",
+            "en": "Designed with a circular domed structure to accommodate officials"
+          },
+          {
+            "zh": "建於高達十公尺的巨型石砌高台基座上",
+            "en": "Built upon a massive ten-meter-high elevated stone platform"
+          },
+          {
+            "zh": "擁有九層高且無釘連接的木造塔樓結構",
+            "en": "Features a nine-story nail-free wooden pagoda tower structure"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "因為後代君主過世後需要放置牌位，殿堂必須不斷向左右延伸。",
+        "hint_en": "As rulers passed away, the building had to be extended sideways to accommodate new tablets."
+      },
+      "culture_card": {
+        "zh": "宗廟是供奉朝鮮王朝歷代國王與王后神主牌位的皇室祭祀場所。正殿最初僅有7間，隨著歷代國王逝世牌位增多，建築歷經多次向橫向擴建，如今達到19間，呈現極具莊嚴與延伸感的獨特木構造型。",
+        "en": "Jongmyo is the royal ancestral shrine of the Joseon Dynasty. Originally built with 7 chambers, Jeongjeon (Main Hall) was repeatedly expanded sideways as monarchs died, growing to 19 chambers and creating an extraordinarily long wooden structure."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "興仁之門（東大門）",
+        "en": "Heunginjimun (East Gate)"
+      },
+      "area": {
+        "zh": "鍾路區",
+        "en": "Jongno-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "首爾興仁之門（東大門）與漢陽都城其他城門相比，其城門外特別圍繞了一道半圓形防禦城牆，這種防禦結構稱為什麼？",
+        "q_en": "Unlike other city gates of the Hanyang Capital City, Heunginjimun features a semi-circular outer protective wall. What is this structure called?",
+        "options": [
+          {
+            "zh": "甕城",
+            "en": "Ongseong (Barbican / Curved Outer Wall)"
+          },
+          {
+            "zh": "箭樓",
+            "en": "Arrow Tower"
+          },
+          {
+            "zh": "角樓",
+            "en": "Corner Watchtower"
+          },
+          {
+            "zh": "城壕",
+            "en": "Moat System"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這是一種像瓶甕形狀一樣圍繞城門、用以增強防禦與伏擊敵人的半圓形外城牆。",
+        "hint_en": "This curved outer wall encloses the gate area like a jar to trap and repel attackers."
+      },
+      "culture_card": {
+        "zh": "興仁之門是首爾八大城門中唯一設有「甕城」的城門。由於東部地形較為平坦低下、易受外敵入侵，因此特別建造半圓形的甕城包圍主城門，以雙重防線加強首都東側的軍事防守能力。",
+        "en": "Heunginjimun is the only Seoul city gate equipped with an Ongseong (barbican). Because the ground east of the city was low and flat, this semi-circular wall was added to surround the gate and reinforce defense against invaders."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "seo_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "西大門刑務所歷史館",
+        "en": "Seodaemun Prison History Hall"
+      },
+      "area": {
+        "zh": "西大門區",
+        "en": "Seodaemun-gu"
+      },
+      "scene_img": "assets/seoul/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "首爾西大門刑務所歷史館建立於20世紀初期，這座遺禦建築主要見證了韓國近代史上的哪一段歷史時期？",
+        "q_en": "Seodaemun Prison History Hall, constructed in the early 20th century, stands as a historical testimony to which period in modern Korean history?",
+        "options": [
+          {
+            "zh": "日本殖民統治與韓國獨立運動抗爭期",
+            "en": "Japanese colonial rule and Korean independence movement struggles"
+          },
+          {
+            "zh": "美軍託管政府劃定邊界時期",
+            "en": "U.S. military government administration period"
+          },
+          {
+            "zh": "朝鮮王朝開國建都與軍制改革期",
+            "en": "Founding of Joseon Dynasty and military reforms"
+          },
+          {
+            "zh": "韓戰期間聯合國軍基地駐紮期",
+            "en": "UN forces stationing period during the Korean War"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "許多參與「三一運動」等反抗外族殖民統治的愛國志士曾被囚禁於此。",
+        "hint_en": "Many Korean independence activists fighting foreign occupation (such as the March 1st Movement) were imprisoned here."
+      },
+      "culture_card": {
+        "zh": "西大門刑務所於1908年由日本殖民者興建（原稱京城監獄），用於關押並嚴刑拷打抗日獨立運動志士（如柳寬順）。如今轉型為歷史紀念館，展示韓國爭取獨立與民主轉型的艱辛過程。",
+        "en": "Built by Japanese authorities in 1908 as Keijo Prison, this site was used to incarcerate and torture Korean independence activists. It is now a history museum commemorating Korea's struggle for freedom and human rights."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

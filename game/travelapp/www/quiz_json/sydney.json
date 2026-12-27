@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "syd_hc008",
+    "syd_hc028",
+    "syd_hc004",
+    "syd_hc010",
+    "syd_hc031",
+    "syd_hc019",
+    "syd_hc048",
+    "syd_hc013",
+    "syd_hc027",
+    "syd_hc024",
+    "syd_hc041",
+    "syd_hc029",
+    "syd_hc049",
+    "syd_hc022",
+    "syd_hc018",
     "syd_384",
     "syd_268",
     "syd_312",
@@ -96,22 +111,7 @@
     "syd_048",
     "syd_319",
     "syd_034",
-    "syd_148",
-    "syd_106",
-    "syd_289",
-    "syd_441",
-    "syd_321",
-    "syd_233",
-    "syd_114",
-    "syd_500",
-    "syd_311",
-    "syd_286",
-    "syd_261",
-    "syd_119",
-    "syd_138",
-    "syd_055",
-    "syd_160",
-    "syd_194"
+    "syd_148"
   ],
   "spots": [
     {
@@ -30873,6 +30873,3056 @@
         "tip_zh": "氣氛偏放鬆｜想找個舒服角落休息或喝杯咖啡時很合適（亮點：現流海味）",
         "tip_en": "Cozy spot to unwind · Choose depending on whether you want savory plates or sweets (Focus: fresh seafood)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "syd_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雪梨歌劇院",
+        "en": "Sydney Opera House"
+      },
+      "area": {
+        "zh": "便利角",
+        "en": "Bennelong Point"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雪梨歌劇院標誌性的帆船造型屋頂由超過百萬片陶瓷面磚覆蓋。請問這些特殊的外牆面磚主要是在哪一個國家設計與生產的？",
+        "q_en": "The iconic sail-like roof of the Sydney Opera House is covered with over one million ceramic tiles. In which country were these tiles manufactured?",
+        "options": [
+          {
+            "zh": "瑞典",
+            "en": "Sweden"
+          },
+          {
+            "zh": "丹麥",
+            "en": "Denmark"
+          },
+          {
+            "zh": "澳洲",
+            "en": "Australia"
+          },
+          {
+            "zh": "德國",
+            "en": "Germany"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個國家以北歐工藝及 Höganäs 陶瓷品牌聞名。",
+        "hint_en": "This Scandinavian country is famous for ceramic craft by Höganäs."
+      },
+      "culture_card": {
+        "zh": "雪梨歌劇院屋頂使用了 1,056,006 片由瑞典 Höganäs 公司生產的陶瓷面磚，具有自潔與抗風化效果。",
+        "en": "The roof of the Sydney Opera House features 1,056,006 self-cleaning ceramic tiles made by Swedish company Höganäs."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雪梨港灣大橋",
+        "en": "Sydney Harbour Bridge"
+      },
+      "area": {
+        "zh": "雪梨港",
+        "en": "Sydney Harbour"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雪梨港灣大橋是雪梨最具代表性的地標之一，因其獨特的拱橋形狀與鋼鐵結構，在地居民經常給它取了哪一個有趣的暱稱？",
+        "q_en": "The Sydney Harbour Bridge is a key icon of the city. Due to its arch design and steel structure, what humorous nickname do locals give it?",
+        "options": [
+          {
+            "zh": "衣架",
+            "en": "The Coathanger"
+          },
+          {
+            "zh": "大弓",
+            "en": "The Great Bow"
+          },
+          {
+            "zh": "鐵馬鞍",
+            "en": "The Iron Saddle"
+          },
+          {
+            "zh": "衣帽架",
+            "en": "The Hat Rack"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個暱稱源自日常生活掛衣服用的工具名稱。",
+        "hint_en": "The nickname comes from an everyday tool used for hanging clothes."
+      },
+      "culture_card": {
+        "zh": "雪梨港灣大橋因為宏偉的拱形結構而被雪梨人親切地稱為「衣架」（The Coathanger），於 1932 年通車。",
+        "en": "The Sydney Harbour Bridge is affectionately nicknamed 'The Coathanger' by locals due to its arch design, opening in 1932."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "岩石區",
+        "en": "The Rocks"
+      },
+      "area": {
+        "zh": "岩石區",
+        "en": "The Rocks"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雪梨最古老的歷史街區「岩石區」（The Rocks），其名稱由來與早期英國流放犯人在當地就地取材的何種建築石材有關？",
+        "q_en": "The historic precinct 'The Rocks' is Sydney's oldest neighborhood. Its name originates from which building stone used by early British convicts?",
+        "options": [
+          {
+            "zh": "黃砂岩",
+            "en": "Yellow Sandstone"
+          },
+          {
+            "zh": "黑花崗岩",
+            "en": "Black Granite"
+          },
+          {
+            "zh": "灰石灰岩",
+            "en": "Grey Limestone"
+          },
+          {
+            "zh": "大理石",
+            "en": "Marble"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種黃色石材構成了雪梨早期許多殖民建築的經典基調。",
+        "hint_en": "This yellow stone forms the hallmark aesthetic of Sydney's early colonial architecture."
+      },
+      "culture_card": {
+        "zh": "岩石區因早期犯人開採當地的黃砂岩（Sandstone）來建造房屋與街道而得名，是雪梨歐洲殖民歷史的起點。",
+        "en": "The Rocks was named after the local yellow sandstone quarried by early convicts to build houses and roads, forming Sydney's early history."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "邦代海灘",
+        "en": "Bondi Beach"
+      },
+      "area": {
+        "zh": "邦代",
+        "en": "Bondi"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "世界聞名的衝浪勝地「邦代海灘」（Bondi Beach），其名稱源自澳洲原住民語言「Boondi」，請問這個詞彙原本代表什麼意思？",
+        "q_en": "The world-famous 'Bondi Beach' derives its name from the Indigenous word 'Boondi.' What did this word originally describe?",
+        "options": [
+          {
+            "zh": "海水拍打岩石的碎浪聲",
+            "en": "Noise of water breaking over rocks"
+          },
+          {
+            "zh": "廣闊無垠的金黃色沙灘",
+            "en": "Vast stretches of golden sand"
+          },
+          {
+            "zh": "鯨魚游過的平靜海灣",
+            "en": "Calm bay where whales pass"
+          },
+          {
+            "zh": "強風吹拂的海岸懸崖",
+            "en": "Coastal cliffs blown by strong winds"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個名稱與波浪撞擊岸邊地形產生的聲音有關。",
+        "hint_en": "The name relates to the acoustic sound made by crashing waves on rocks."
+      },
+      "culture_card": {
+        "zh": "Bondi 源自原住民語 Boondi，意為「碎浪拍打岩石的聲音」，精確描述了該海灘海浪洶湧的地理特色。",
+        "en": "Bondi comes from the Indigenous word Boondi, meaning 'noise of water breaking over rocks,' capturing the dynamic waves of the beach."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雪梨咖啡文化",
+        "en": "Sydney Coffee Culture"
+      },
+      "area": {
+        "zh": "雪梨市中心",
+        "en": "Sydney CBD"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "風靡全球的「澳式小白咖啡」（Flat White）據傳於 1980 年代誕生於澳洲與紐西蘭。請問這種咖啡的核心特色是什麼？",
+        "q_en": "The globally popular 'Flat White' coffee emerged in Australia and New Zealand during the 1980s. What is its core characteristic?",
+        "options": [
+          {
+            "zh": "雙份濃縮咖啡搭配細緻微奶泡",
+            "en": "Espresso with silky microfoam milk"
+          },
+          {
+            "zh": "黑咖啡加入大量冷鮮奶油",
+            "en": "Black coffee with thick cold cream"
+          },
+          {
+            "zh": "滴濾咖啡加上鮮奶與肉桂粉",
+            "en": "Drip coffee with milk and cinnamon"
+          },
+          {
+            "zh": "濃縮咖啡加上打發植物奶霜",
+            "en": "Espresso with whipped plant-based cream"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這款咖啡強調奶泡極薄且質地滑順，能完美凸顯濃縮咖啡的香氣。",
+        "hint_en": "This coffee highlights a thin layer of velvety microfoam that enhances the espresso flavor."
+      },
+      "culture_card": {
+        "zh": "Flat White 結合了濃縮咖啡與質地極為滑順的微奶泡（Microfoam），起源於 1980 年代澳紐咖啡館，成為雪梨咖啡文化的代表。",
+        "en": "Flat White features espresso topped with smooth microfoam milk, emerging from 1980s ANZ cafe culture to become a Sydney icon."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "維多利亞女王大廈",
+        "en": "Queen Victoria Building"
+      },
+      "area": {
+        "zh": "雪梨市中心",
+        "en": "Sydney CBD"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於雪梨市中心的「維多利亞女王大廈」（QVB）竣工於 1898 年，其充滿古典美感的拱門與宏偉圓頂屬於哪一種建築風格？",
+        "q_en": "Located in central Sydney, the Queen Victoria Building (QVB) opened in 1898. Which architectural style describes its grand domes and arches?",
+        "options": [
+          {
+            "zh": "羅馬復興式",
+            "en": "Neo-Romanesque"
+          },
+          {
+            "zh": "哥德復興式",
+            "en": "Gothic Revival"
+          },
+          {
+            "zh": "巴洛克式",
+            "en": "Baroque"
+          },
+          {
+            "zh": "現代極簡主義",
+            "en": "Modernist Minimalism"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種風格以圓拱、厚重石牆與壯觀的中央圓頂為顯著特徵。",
+        "hint_en": "This style is characterized by round arches, heavy masonry, and a grand central dome."
+      },
+      "culture_card": {
+        "zh": "QVB 採用羅馬復興式（Romanesque Revival）建築風格，擁有精美彩繪玻璃與花崗岩柱，曾差點被拆除後精心修復。",
+        "en": "The QVB was built in the Romanesque Revival style, featuring intricate stained glass and granite columns, restored to past glory."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "丹尼森堡",
+        "en": "Fort Denison"
+      },
+      "area": {
+        "zh": "雪梨港",
+        "en": "Sydney Harbour"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雪梨港內的「丹尼森堡」（Fort Denison）在殖民早期曾被犯人稱為「縮肚島」（Pinchgut Island），這個暱稱的真實由來為何？",
+        "q_en": "Fort Denison in Sydney Harbour was known to convicts as 'Pinchgut Island.' What was the historical origin of this moniker?",
+        "options": [
+          {
+            "zh": "犯人被孤立處罰時僅分配微薄口糧",
+            "en": "Convicts were isolated with meager rations"
+          },
+          {
+            "zh": "島嶼地型兩端寬廣而中間極為狹窄",
+            "en": "The island shape was narrow in the middle"
+          },
+          {
+            "zh": "海面強烈的冷風常讓人感到胃部痙攣",
+            "en": "Chilly harbor winds caused stomach cramps"
+          },
+          {
+            "zh": "島上盛產一種味道極酸澀的野果",
+            "en": "The island grew sour fruits that pinched the stomach"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "該暱稱反映了受懲罰犯人在島上麵包與水受限的艱困飲食處境。",
+        "hint_en": "The nickname reflects the harsh conditions of convicts isolated with restricted bread and water."
+      },
+      "culture_card": {
+        "zh": "丹尼森堡早年曾作為孤立違規犯人的小島，因配給僅有麵包和水讓犯人挨餓縮肚，故得名 Pinchgut Island。",
+        "en": "Fort Denison was used to isolate unruly convicts with minimal rations of bread and water, earning the nickname 'Pinchgut Island'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雪梨同志驕傲大遊行",
+        "en": "Sydney Gay and Lesbian Mardi Gras"
+      },
+      "area": {
+        "zh": "達令赫斯特",
+        "en": "Darlinghurst"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年吸引數十萬人參加的「雪梨同志驕傲大遊行」（Sydney Mardi Gras），在 1978 年首次舉辦時的本質與初衷為何？",
+        "q_en": "The Sydney Gay and Lesbian Mardi Gras draws huge crowds annually. What was the nature and original goal of the first event in 1978?",
+        "options": [
+          {
+            "zh": "平權爭取的民權抗議遊行",
+            "en": "Civil rights protest march"
+          },
+          {
+            "zh": "商業贊助的海灘音樂嘉年華",
+            "en": "Commercial beach music festival"
+          },
+          {
+            "zh": "慶祝新同性婚姻法案通過",
+            "en": "Celebration of new marriage legislation"
+          },
+          {
+            "zh": "市政府主辦的觀光宣傳節慶",
+            "en": "City-sponsored tourism festival"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "最初的活動伴隨警民衝突，旨在促進夜間娛樂合法化與同性戀去罪化。",
+        "hint_en": "The initial event involved clashes with police and sought civil rights decriminalization."
+      },
+      "culture_card": {
+        "zh": "1978 年的首次遊行旨在紀念紐約石牆事件並訴求民權與去罪化，雖然當時遭到警方逮捕，如今已演變為全球最大慶典之一。",
+        "en": "First held in 1978 to demand civil rights and decriminalization, it faced arrests then but has grown into a world-famous celebration."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "海德公園營房",
+        "en": "Hyde Park Barracks"
+      },
+      "area": {
+        "zh": "雪梨市中心",
+        "en": "Sydney CBD"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "名列聯合國教科文組織世界遺產的「海德公園營房」（Hyde Park Barracks），於 1819 年落成時的主要功能是什麼？",
+        "q_en": "The UNESCO World Heritage-listed Hyde Park Barracks opened in 1819. What was its primary original function?",
+        "options": [
+          {
+            "zh": "集中居住與管理男性流放犯人",
+            "en": "Housing and managing male convicts"
+          },
+          {
+            "zh": "儲存英國皇家海軍的彈藥庫",
+            "en": "Royal Navy ammunition storehouse"
+          },
+          {
+            "zh": "新南威爾斯總督的行政官邸",
+            "en": "Governor's administrative residence"
+          },
+          {
+            "zh": "歐洲新移民抵達時的臨時檢疫所",
+            "en": "Quarantine station for new European immigrants"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這棟建築由著名犯人建築師法蘭西斯·格林威設計，用來安頓公共工程犯人。",
+        "hint_en": "Designed by convict architect Francis Greenway to house convicts working on public projects."
+      },
+      "culture_card": {
+        "zh": "海德公園營房是澳洲殖民時期為集中收容男性犯人所建的代表性建築，紀錄了早期犯人制度的運作歷史。",
+        "en": "Hyde Park Barracks was built to house male convicts, serving as a key site documenting Australia's convict system."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "麥覺理夫人之椅",
+        "en": "Mrs Macquarie's Chair"
+      },
+      "area": {
+        "zh": "雪梨皇家植物園",
+        "en": "Royal Botanic Garden Sydney"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雪梨皇家植物園岬角上的「麥覺理夫人之椅」（Mrs Macquarie's Chair）是由天然砂岩手工鑿成，當初鑿建這座座椅的緣由為何？",
+        "q_en": "Carved directly into sandstone in the Royal Botanic Garden, what was the original reason for creating 'Mrs Macquarie's Chair'?",
+        "options": [
+          {
+            "zh": "供總督夫人休憩並俯瞰港灣船隻",
+            "en": "For the Governor's wife to relax and view harbor ships"
+          },
+          {
+            "zh": "供殖民地牧師進行戶外宗教佈道",
+            "en": "For colonial ministers to hold outdoor sermons"
+          },
+          {
+            "zh": "作為港口防禦系統的軍事警戒哨",
+            "en": "As a military lookout post for harbor defense"
+          },
+          {
+            "zh": "供植物學家觀察港灣潮汐與植物",
+            "en": "For botanists to observe tides and flora"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "總督麥覺理為其妻子伊莉莎白建造此椅，因為她熱愛坐在這裡欣賞港灣風景。",
+        "hint_en": "Governor Macquarie had it carved for his wife Elizabeth, who loved sitting there to watch the harbor."
+      },
+      "culture_card": {
+        "zh": "麥覺理夫人之椅於 1810 年由犯人為總督夫人 Elizabeth 鑿刻，這裡如今是拍攝雪梨歌劇院與港灣大橋同框的最佳景點。",
+        "en": "Carved in 1810 by convicts for Governor Macquarie's wife Elizabeth, it remains a famous vantage point to view the Opera House and Harbour Bridge."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雪梨歌劇院",
+        "en": "Sydney Opera House"
+      },
+      "area": {
+        "zh": "雪梨",
+        "en": "Sydney"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "20世紀極具代表性的建築雪梨歌劇院，其著名的白色帆船造型屋頂，據傳建築師約恩·烏松最初受何種日常事物的幾何切割啟發？",
+        "q_en": "The iconic sail-like roof of the Sydney Opera House was inspired by the geometric slicing of which everyday object by architect Jørn Utzon?",
+        "options": [
+          {
+            "zh": "剝開的香蕉皮",
+            "en": "Peeled banana skins"
+          },
+          {
+            "zh": "切開的柳橙幾何球體",
+            "en": "Sliced segments of an orange sphere"
+          },
+          {
+            "zh": "椰子殼的碎裂外觀",
+            "en": "Cracked coconut shells"
+          },
+          {
+            "zh": "棕櫚葉的自然褶皺",
+            "en": "Natural folds of palm leaves"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這種水果具有完美的球體結構，能被均勻分割成弧形片狀。",
+        "hint_en": "This fruit has a spherical shape that can be uniformly divided into arched segments."
+      },
+      "culture_card": {
+        "zh": "丹麥建築師約恩·烏松（Jørn Utzon）在設計雪梨歌劇院時遇到了結構工程難題，最終他從剝柳橙皮的過程中獲得靈感，發現將一個完美球體切割成不同弧度的三角薄殼，便能組合成雄偉的屋頂結構。",
+        "en": "Architect Jørn Utzon solved the complex structural challenge of the Opera House roofs by realizing that all the shells could be derived from the surface of a single sphere, famously demonstrated using an orange."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雪梨港灣大橋",
+        "en": "Sydney Harbour Bridge"
+      },
+      "area": {
+        "zh": "雪梨",
+        "en": "Sydney"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雪梨港灣大橋於1932年大蕭條時期竣工，是雪梨的重要地標。在地居民因為其獨特的鋼鐵拱橋造型，給了這座大橋什麼著名的親切暱稱？",
+        "q_en": "Completed during the Great Depression in 1932, the Sydney Harbour Bridge earned what famous affectionate nickname from locals due to its steel arch design?",
+        "options": [
+          {
+            "zh": "大衣架",
+            "en": "The Coathanger"
+          },
+          {
+            "zh": "鐵雨傘",
+            "en": "The Iron Umbrella"
+          },
+          {
+            "zh": "巨型捕鼠籠",
+            "en": "The Giant Mousetrap"
+          },
+          {
+            "zh": "彎曲的彩虹",
+            "en": "The Curved Rainbow"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個暱稱來自衣櫃裡用來掛衣服的常見日常用品。",
+        "hint_en": "This nickname comes from a common household item used in wardrobes to hang clothes."
+      },
+      "culture_card": {
+        "zh": "雪梨港灣大橋因其高聳的鋼鐵拱頂形狀酷似晾掛衣物的衣架，因而被澳洲人親切地稱為「大衣架」（The Coathanger）。它曾長期保持世界最高的鋼鐵拱橋紀錄。",
+        "en": "Because of its distinctive arch shape, Sydney locals fondly refer to the Sydney Harbour Bridge as 'The Coathanger'. It stood as a symbol of hope and modern engineering during the Great Depression."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "岩石區",
+        "en": "The Rocks"
+      },
+      "area": {
+        "zh": "雪梨",
+        "en": "Sydney"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雪梨最古老的歷史街區「岩石區」（The Rocks）保留了許多早期砂岩建築。請問該區域在18世紀末英國人抵達時，最早是用作什麼用途？",
+        "q_en": "The Rocks is Sydney's oldest historic neighborhood filled with sandstone buildings. What was its original purpose when the British arrived in the late 18th century?",
+        "options": [
+          {
+            "zh": "原住民貿易集市",
+            "en": "Indigenous trading market"
+          },
+          {
+            "zh": "英國流放犯人的墾殖據點",
+            "en": "British convict settlement site"
+          },
+          {
+            "zh": "皇家海軍專用船塢",
+            "en": "Royal Navy exclusive dockyard"
+          },
+          {
+            "zh": "黃金採掘礦工營地",
+            "en": "Gold prospectors' camp"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "第一艦隊（First Fleet）於1788年抵達雪梨灣後，在此建立了歐洲人在澳洲的第一個登陸據點。",
+        "hint_en": "After the First Fleet arrived in Sydney Cove in 1788, this was the site of the first European penal settlement."
+      },
+      "culture_card": {
+        "zh": "1788年英國第一艦隊抵達雪梨港後，在岩石區建立了第一個英國罪犯流放地。由於當地主要為黃砂岩丘陵，囚犯們就地取材挖掘石塊興建房屋，因而得名「岩石區」（The Rocks）。",
+        "en": "The Rocks was the site of Australia's first European settlement established by the British in 1788. Convicts cut stone from the sandstone cliffs to construct early houses and storehouses, giving the area its name."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "邦代海灘",
+        "en": "Bondi Beach"
+      },
+      "area": {
+        "zh": "雪梨",
+        "en": "Sydney"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "享譽全球的邦代海灘（Bondi Beach）是澳洲衝浪文化的發源地之一。請問「Bondi」這個名字源自澳洲原住民語言，原本代表什麼含義？",
+        "q_en": "World-famous Bondi Beach is a heartland of Australian surf culture. What does the Aboriginal word 'Bondi' originally mean?",
+        "options": [
+          {
+            "zh": "陽光照耀的金黃沙灘",
+            "en": "Golden beach bathed in sunlight"
+          },
+          {
+            "zh": "海浪拍打岩石的碎裂聲",
+            "en": "Sound of water breaking over rocks"
+          },
+          {
+            "zh": "聚集海豚的平靜海灣",
+            "en": "Calm bay frequented by dolphins"
+          },
+          {
+            "zh": "風吹過沙丘的呼喚聲",
+            "en": "Whisper of wind passing through sand dunes"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這個詞彙與海浪衝擊岸邊發出的強烈聲響有關。",
+        "hint_en": "The word is associated with the sound of ocean waves hitting the shore."
+      },
+      "culture_card": {
+        "zh": "「Bondi」一詞源自當地原住民語言（Boondi/Boondai），意為「海浪拍打岩石的聲音」或「飛濺的浪花」，完美描述了這片海岸海浪澎湃的天然特徵。",
+        "en": "The name 'Bondi' originates from an Aboriginal word meaning 'sound of water breaking over rocks' or 'noise made by the breaking of waves', describing the beach's dramatic natural surf."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雪梨咖啡文化",
+        "en": "Sydney Coffee Culture"
+      },
+      "area": {
+        "zh": "雪梨",
+        "en": "Sydney"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澳式白咖啡（Flat White）已成為雪梨乃至全澳洲咖啡文化的代表。這款咖啡的核心特色在於濃縮咖啡搭配了何種特殊處理的牛奶？",
+        "q_en": "The Flat White is an iconic staple of Sydney's coffee scene. What key characteristic defines the milk added to the espresso shot in a Flat White?",
+        "options": [
+          {
+            "zh": "打入粗氣泡的高聳鮮奶油",
+            "en": "Thick, airy foam with stiff whipped cream"
+          },
+          {
+            "zh": "質地極致綿密細緻的微奶泡",
+            "en": "Silky microfoam with tiny uniform bubbles"
+          },
+          {
+            "zh": "完全不加熱打泡的高溫鮮奶",
+            "en": "Steamed hot milk completely without foam"
+          },
+          {
+            "zh": "甜煉乳與全脂奶的混合濃汁",
+            "en": "A mixture of condensed milk and whole milk"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這種牛奶泡沫非常質地平滑、幾乎看不見大氣泡，與卡布奇諾的粗泡不同。",
+        "hint_en": "Unlike the thick froth on a cappuccino, this milk layer is velvety smooth with barely visible bubbles."
+      },
+      "culture_card": {
+        "zh": "Flat White 起源於20世紀1980年代的澳洲與紐西蘭，特色是將濃縮咖啡融入質地極為細緻、如絲綢般綿密的「微奶泡」（Microfoam），使咖啡口感極其滑順且奶香味濃郁。",
+        "en": "Developed in Australia and New Zealand during the 1980s, the Flat White consists of espresso blended with microfoam—steamed milk with tiny, barely visible bubbles—creating a rich, velvety texture without heavy froth."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "丹尼森堡",
+        "en": "Fort Denison"
+      },
+      "area": {
+        "zh": "雪梨",
+        "en": "Sydney"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於雪梨港中央的丹尼森堡（Fort Denison）曾是軍事要塞，但在殖民早年卻被稱為「捏餅島」（Pinchgut），這是源自於什麼歷史原因？",
+        "q_en": "Fort Denison in Sydney Harbour was once a military fortification, but earlier carried the local nickname 'Pinchgut'. What historic reason birthed this name?",
+        "options": [
+          {
+            "zh": "島上地形狹長如捏緊的餅乾",
+            "en": "The island's shape resembled pinched dough"
+          },
+          {
+            "zh": "犯人在此受罰僅發微量麵包與水",
+            "en": "Convicts were isolated there on meager bread and water rations"
+          },
+          {
+            "zh": "早期居民擅長製作傳統糕餅",
+            "en": "Early settlers manufactured traditional baked goods on site"
+          },
+          {
+            "zh": "海盜常在此攔截糧食商船",
+            "en": "Pirates frequently intercepted food supply ships nearby"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "「Pinchgut」是當時航海俚語，形容因食物不足而肚子餓得縮緊。",
+        "hint_en": "The term 'Pinchgut' was nautical slang referring to extreme hunger that makes the belly pinch in."
+      },
+      "culture_card": {
+        "zh": "在雪梨建城初期，丹尼森堡所在的石島被用作單獨監禁重犯的地方。犯人被流放到這座孤島上，每天只能領取極限數量的麵包與水，餓得腹部抽縮，因此獲得了「Pinchgut」（捏腸/捏餅島）的俗稱。",
+        "en": "In early colonial times, difficult convicts were marooned on this rocky island as punishment, surviving on tiny rations of bread and water. The nautical slang 'Pinchgut' reflected their severe hunger."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "海德公園營房",
+        "en": "Hyde Park Barracks"
+      },
+      "area": {
+        "zh": "雪梨",
+        "en": "Sydney"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "名列聯合國教科文組織世界遺產的海德公園營房，由法蘭西斯·格林威設計。這位對雪梨早期建築貢獻卓著的建築師，當初是以什麼身份來到澳洲？",
+        "q_en": "Designed by Francis Greenway, the UNESCO World Heritage Hyde Park Barracks is a classic. Under what status did this renowned architect originally arrive in Australia?",
+        "options": [
+          {
+            "zh": "英國派駐總督",
+            "en": "British appointed Governor"
+          },
+          {
+            "zh": "被流放的罪犯",
+            "en": "Transportation convict"
+          },
+          {
+            "zh": "隨軍海軍工程官",
+            "en": "Naval military engineer"
+          },
+          {
+            "zh": "自由移民商人",
+            "en": "Free settler merchant"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "他因在英國犯下偽造文書罪而被判處流放押送至新南威爾斯州。",
+        "hint_en": "He was sentenced to transportation to New South Wales after being convicted of financial forgery in England."
+      },
+      "culture_card": {
+        "zh": "法蘭西斯·格林威（Francis Greenway）因偽造文書被判處14年流放澳洲。總督麥覺理（Lachlan Macquarie）賞識其建築才華，任命他為殖民地首席建築師，海德公園營房即為其代表作，他也成為首位印在澳洲鈔票上的罪犯建築師。",
+        "en": "Francis Greenway arrived in Sydney as a convict sentenced for forgery. Governor Macquarie recognized his talents and appointed him Civil Architect, leading him to design several of Sydney's landmark Georgian public buildings."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澳紐軍團餅乾歷史",
+        "en": "ANZAC Biscuit Tradition"
+      },
+      "area": {
+        "zh": "雪梨",
+        "en": "Sydney"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澳洲經典甜點「澳紐軍團餅乾」（ANZAC Biscuits）背後有深刻的歷史故事。第一次世界大戰期間，婦女製作這款餅乾寄給前線士兵的主要原因是什麼？",
+        "q_en": "The iconic ANZAC Biscuit holds deep historical meaning in Australia. During WWI, what main reason prompted women to bake and send these specific biscuits to front-line troops?",
+        "options": [
+          {
+            "zh": "熱量極高能快速補充戰鬥力",
+            "en": "High calorie content for fast battlefield energy"
+          },
+          {
+            "zh": "耐儲存且不易在長途海運中變質",
+            "en": "Long shelf life preventing spoilage during lengthy sea travel"
+          },
+          {
+            "zh": "食材成本最低廉符合戰時配給",
+            "en": "Lowest ingredient cost fitting wartime rations"
+          },
+          {
+            "zh": "符合軍方嚴格規範的唯一合法點心",
+            "en": "The only legal snack authorized by military code"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這款餅乾不添加雞蛋，避免在幾個月的海上運輸過程中腐壞。",
+        "hint_en": "These biscuits do not contain eggs, preventing them from spoiling during months at sea."
+      },
+      "culture_card": {
+        "zh": "一戰期間，士兵的妻子與母親們製作以燕麥、麵粉、糖、椰絲和糖蜜組成的餅乾。由於不含易變質的雞蛋，這款餅乾能在耗時數月的海上運輸中保持新鮮不壞，成為寄託鄉愁與支持軍隊的象徵。",
+        "en": "During WWI, women created ANZAC biscuits using oats, flour, desiccated coconut, and golden syrup. Because they contained no eggs, they would not spoil during the long sea voyages to Australian troops abroad."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雪梨繽紛路演",
+        "en": "Vivid Sydney"
+      },
+      "area": {
+        "zh": "雪梨",
+        "en": "Sydney"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年南半球冬季登場的「雪梨繽紛路演」（Vivid Sydney），會將雪梨歌劇院等建築投影上璀璨光雕。這項盛事最早創辦的主要初衷是什麼？",
+        "q_en": "Every Southern Hemisphere winter, 'Vivid Sydney' illuminates the city with light projections. What was the primary motivation behind founding this festival?",
+        "options": [
+          {
+            "zh": "慶祝英國國王官方壽辰",
+            "en": "Celebrating the British Monarch's Official Birthday"
+          },
+          {
+            "zh": "刺激淡季旅遊業與推廣節能燈光技術",
+            "en": "Boosting winter tourism and promoting energy-efficient lighting tech"
+          },
+          {
+            "zh": "紀念雪梨港大橋竣工紀念日",
+            "en": "Commemorating the Sydney Harbour Bridge completion"
+          },
+          {
+            "zh": "為當地藝術家籌措創作基金",
+            "en": "Raising grants and funds for local indigenous artists"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "冬季（5月至6月）是雪梨傳統的旅遊淡季，需要活動吸引人潮。",
+        "hint_en": "Winter (May–June) is traditionally a slow travel season in Sydney that needed a major draw."
+      },
+      "culture_card": {
+        "zh": "Vivid Sydney 創辦於2009年，最初目的旨在於冬季淡季吸引遊客並推廣高效率LED照明技術。如今已發展為南半球規模最大、集燈光、音樂與創意思想於一身的全球年度盛會。",
+        "en": "Vivid Sydney was launched in 2009 as a smart energy light festival designed to drive winter tourism to Sydney's central business district during quiet cold months, growing into the Southern Hemisphere's largest festival of light and music."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "維多利亞女王大廈",
+        "en": "Queen Victoria Building (QVB)"
+      },
+      "area": {
+        "zh": "雪梨",
+        "en": "Sydney"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於市中心的維多利亞女王大廈（QVB）建於19世紀末，採用羅曼復興式建築風格。這座雄偉建築當初興建的主要目的是什麼？",
+        "q_en": "Located in central Sydney, the late 19th-century Queen Victoria Building (QVB) features Romanesque Revival architecture. What was its original primary purpose?",
+        "options": [
+          {
+            "zh": "作為市政廳與最高法院辦公處",
+            "en": "Serving as Town Hall and Supreme Court offices"
+          },
+          {
+            "zh": "作為綜合市場並紀念女王登基六十週年",
+            "en": "Serving as a marketplace and honoring the Queen's Diamond Jubilee"
+          },
+          {
+            "zh": "作為皇家海軍南半球總司令部",
+            "en": "Serving as Royal Navy South Pacific Headquarters"
+          },
+          {
+            "zh": "作為雪梨中央鐵路總站的乘客候車大廳",
+            "en": "Serving as passenger waiting hall for Sydney Central Station"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這座建築兼具商業販售功能與慶祝維多利亞女王金禧/鑽禧的紀念意義。",
+        "hint_en": "The landmark combined commercial market stalls with a tribute to Queen Victoria's landmark reign."
+      },
+      "culture_card": {
+        "zh": "維多利亞女王大廈於1898年完工，旨在為雪梨提供一座現代化市場，同時紀念維多利亞女王登基鑽禧（60週年）。雖然20世紀中葉曾面臨拆除危機，但最終獲修復並成為雪梨最著名的歷史購物中心。",
+        "en": "Completed in 1898, the QVB was built to replace existing market stalls and to honor Queen Victoria's Diamond Jubilee. After surviving threats of demolition in the 1970s, it was restored into a world-class heritage shopping gallery."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "悉尼歌劇院",
+        "en": "Sydney Opera House"
+      },
+      "area": {
+        "zh": "便利朗角",
+        "en": "Bennelong Point"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "悉尼歌劇院由丹麥建築師約恩·烏松設計，其標誌性的白色屋頂帆船造型，靈感主要來自於以下哪種日常常見的事物？",
+        "q_en": "The Sydney Opera House was designed by Danish architect Jørn Utzon. What everyday object inspired its iconic white sail-like roof design?",
+        "options": [
+          {
+            "zh": "剝開的橘子皮",
+            "en": "Peeled orange segments"
+          },
+          {
+            "zh": "海浪的波紋",
+            "en": "Ocean wave ripples"
+          },
+          {
+            "zh": "飛翔的貝殼",
+            "en": "Flying seashells"
+          },
+          {
+            "zh": "椰子殼的剖面",
+            "en": "Halved coconut shells"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "建築師在剝水果時獲得了將球面幾何形狀切割應用於屋頂結構的靈感。",
+        "hint_en": "The architect was inspired by peeling a piece of fruit to solve the spherical geometry of the roof."
+      },
+      "culture_card": {
+        "zh": "烏松利用一顆球體的切片解決了歌劇院拱頂的複雜幾何建造問題，這被稱為「球體解法」（Spherical Solution）。",
+        "en": "Utzon solved the complex construction geometry of the vaults by using sections from a single sphere, known as the 'Spherical Solution.'"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "悉尼港灣大橋",
+        "en": "Sydney Harbour Bridge"
+      },
+      "area": {
+        "zh": "岩石區",
+        "en": "The Rocks"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1932年悉尼港灣大橋舉行正式剪綵儀式時，在新南威爾斯州州長準備剪綵前，突然發生了哪一件震驚全場的歷史插曲？",
+        "q_en": "During the official opening of the Sydney Harbour Bridge in 1932, what shocking historical incident occurred just before the Premier cut the ribbon?",
+        "options": [
+          {
+            "zh": "一名騎馬男子用軍刀搶先砍斷彩帶",
+            "en": "A man on horseback slashed the ribbon with a sword first"
+          },
+          {
+            "zh": "大橋燈光系統突然全面走火短路",
+            "en": "The bridge lighting system short-circuited"
+          },
+          {
+            "zh": "一群企鵝闖入儀式現場引發混亂",
+            "en": "A waddle of penguins burst into the ceremony"
+          },
+          {
+            "zh": "強風將剪綵用的黃金剪刀吹落海中",
+            "en": "Strong winds blew the golden scissors into the harbor"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "保守派人士法蘭西斯·德·格魯特騎馬衝出，搶先以軍刀斬斷綵帶。",
+        "hint_en": "Francis de Groot, a conservative officer on horseback, rode forward and slashed the ribbon with his sword."
+      },
+      "culture_card": {
+        "zh": "德·格魯特抗議州長朗恩的左派政治立場，認為應由英國皇室代表剪綵，因而搶先出手，隨後他被逮捕並送去精神檢定。",
+        "en": "De Groot protested Premier Lang's politics, believing a royal family representative should cut it. He was arrested immediately after the stunt."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "維多利亞女王大廈",
+        "en": "Queen Victoria Building"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "Sydney CBD"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "維多利亞女王大廈頂樓存放著一封英女王伊莉莎白二世於1986年撰寫的密封信件。根據指示，這封信將在幾年被打開？",
+        "q_en": "Inside the QVB, there is a sealed letter written by Queen Elizabeth II in 1986. According to her instructions, in which year can it finally be opened?",
+        "options": [
+          {
+            "zh": "2085年",
+            "en": "2085"
+          },
+          {
+            "zh": "2030年",
+            "en": "2030"
+          },
+          {
+            "zh": "2050年",
+            "en": "2050"
+          },
+          {
+            "zh": "2100年",
+            "en": "2100"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這封信寫給悉尼市長與市民，預計在撰寫後的第99年（2085年）公開。",
+        "hint_en": "Addressed to the Lord Mayor and citizens of Sydney, it is to be opened 99 years after it was written (2085)."
+      },
+      "culture_card": {
+        "zh": "這封信被鎖在大廈最高處的玻璃櫃中，就連女王當時的私人秘書也不知道裡面的具體內容。",
+        "en": "Sealed in a glass case at the top of the building, even the Queen's private secretaries do not know the exact contents of the letter."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "丹尼森堡",
+        "en": "Fort Denison"
+      },
+      "area": {
+        "zh": "悉尼港",
+        "en": "Sydney Harbour"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "悉尼港內的丹尼森堡曾被早期流放犯人稱為「捏肚島」（Pinchgut），這個帶有懲罰色彩的俗稱來源於以下何者？",
+        "q_en": "Fort Denison in Sydney Harbour was nicknamed 'Pinchgut' by early convicts. What is the origin of this ominous moniker?",
+        "options": [
+          {
+            "zh": "犯人被單獨禁閉且僅能分得麵包與水",
+            "en": "Convicts were confined with only bread and water rations"
+          },
+          {
+            "zh": "島上盛產一種會咬人肚皮的海蟹",
+            "en": "The island was home to crabs that bit people's bellies"
+          },
+          {
+            "zh": "該島的地形極為狹窄宛如人腰",
+            "en": "The island's coastline is extremely narrow like a waist"
+          },
+          {
+            "zh": "犯人在此受刑時必須繫緊鐵製腰帶",
+            "en": "Convicts were forced to wear tight iron belts while punished"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「Pinchgut」是指流放犯人在這座孤島上遭受嚴酷禁閉與配給限制造成的飢餓感。",
+        "hint_en": "'Pinchgut' referred to the starvation suffered by convicts isolated there on light rations of bread and water."
+      },
+      "culture_card": {
+        "zh": "18世紀末，違反殖民地紀律的犯人會被囚禁於這座岩石小島，僅靠少許麵包與水度日，因而得名「捏肚島」。",
+        "en": "In the late 18th century, unruly convicts were marooned on this rocky outcrop on starvation rations, leading to the slang name 'Pinchgut.'"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "邦代海灘",
+        "en": "Bondi Beach"
+      },
+      "area": {
+        "zh": "東郊",
+        "en": "Eastern Suburbs"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1938年邦代海灘發生了著名的「黑色星期日」事件。當時數百位泳客突然被離岸流捲入海中，這事件促進了澳洲哪項文化的發展？",
+        "q_en": "In 1938, the famous 'Black Sunday' occurred at Bondi Beach when hundreds of swimmers were washed out to sea. What Australian cultural institution did this event help solidify?",
+        "options": [
+          {
+            "zh": "衝浪救生員（Surf Lifesaving）組織與規範",
+            "en": "Surf Lifesaving organization standards"
+          },
+          {
+            "zh": "全澳洲海灘強制穿著全身潛水衣規定",
+            "en": "Mandatory full-body wetsuit laws"
+          },
+          {
+            "zh": "防鯊魚防護網的全面強制鋪設法案",
+            "en": "Mandatory installation of shark nets"
+          },
+          {
+            "zh": "海灘水上摩托車救援隊的創立",
+            "en": "Creation of jet-ski rescue teams"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當天數百名泳客被離岸流捲走，救生員在大規模救援中救起大部分人，奠定了救生員的專業制度。",
+        "hint_en": "Lifesavers rescued hundreds from a sudden flash rip, raising public recognition and standardization for Australian surf lifesaving."
+      },
+      "culture_card": {
+        "zh": "1938年2月6日，強大的離岸流襲擊邦代海灘，80名救生員奮力救起250多人，使志願衝浪救生員成為澳洲海灘文化的標誌。",
+        "en": "On Feb 6, 1938, a series of rogue waves and flash rips dragged 300 swimmers away; 80 lifesavers saved over 250, cementing the iconic status of Aussie surf lifesavers."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "岩石區歷史街區",
+        "en": "The Rocks Historic Precinct"
+      },
+      "area": {
+        "zh": "岩石區",
+        "en": "The Rocks"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澳洲與紐西蘭長期爭奪「澳式白咖啡」（Flat White）的發明權。在悉尼，這種義式咖啡文化的崛起主要歸功於二戰後哪國移民？",
+        "q_en": "Australia and New Zealand both claim the invention of the Flat White. In Sydney, the rise of espresso coffee culture is mainly credited to post-WWII immigrants from which country?",
+        "options": [
+          {
+            "zh": "義大利",
+            "en": "Italy"
+          },
+          {
+            "zh": "希臘",
+            "en": "Greece"
+          },
+          {
+            "zh": "法國",
+            "en": "France"
+          },
+          {
+            "zh": "西班牙",
+            "en": "Spain"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "二戰後大量南歐移民帶來了濃縮咖啡機（Espresso），徹底改變了澳洲原本以喝茶為主的習慣。",
+        "hint_en": "Post-WWII Southern European migration brought espresso machines, revolutionizing Australia's tea-dominant drinking culture."
+      },
+      "culture_card": {
+        "zh": "義大利移民將濃縮咖啡萃取技術與蒸汽打發微泡沫鮮奶結合，發展出適合當地口味的 Flat White，成為澳式咖啡文化的基石。",
+        "en": "Italian immigrants brought espresso machines, leading to the creation of the Flat White—steamed microfoam milk over espresso—now a staple of Aussie coffee culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "海德公園營房",
+        "en": "Hyde Park Barracks"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "Sydney CBD"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "悉尼的世界遺產「海德公園營房」由囚犯建築師法蘭西斯·格林威設計。由於其出色的建築設計，總督麥覺理給予了格林威什麼回報？",
+        "q_en": "The UNESCO-listed Hyde Park Barracks was designed by convict architect Francis Greenway. What reward did Governor Macquarie grant him for his exceptional design?",
+        "options": [
+          {
+            "zh": "無條件赦免並恢復自由身",
+            "en": "An absolute pardon and full freedom"
+          },
+          {
+            "zh": "獲封為英國皇家爵士爵位",
+            "en": "A royal knighthood"
+          },
+          {
+            "zh": "獲贈悉尼港邊的黃金地皮",
+            "en": "A prime land plot near the harbor"
+          },
+          {
+            "zh": "任命為新南威爾斯海軍司令",
+            "en": "Appointment as Commander of the NSW Navy"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "格林威原本因偽造文書罪被流放至澳洲，因為傑出的建築貢獻獲得麥覺理總督特赦。",
+        "hint_en": "Greenway was originally transported for forgery; his architectural brilliance earned him a full pardon from Governor Macquarie."
+      },
+      "culture_card": {
+        "zh": "法蘭西斯·格林威是澳洲史上最著名的流放犯建築師，他的肖像甚至曾被印在澳洲第一版10澳幣紙鈔上。",
+        "en": "Francis Greenway is Australia's most famous convict architect, and his portrait even featured on the original Australian $10 banknote."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "牛津街",
+        "en": "Oxford Street"
+      },
+      "area": {
+        "zh": "達令赫斯特",
+        "en": "Darlinghurst"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年吸引數十萬人參加的「悉尼同志大遊行」（Mardi Gras），其最早於1978年舉辦時的性質是什麼？",
+        "q_en": "The world-renowned Sydney Gay and Lesbian Mardi Gras began in 1978. What was the original nature of this event when it first took place?",
+        "options": [
+          {
+            "zh": "爭取民權與抗議警察暴力的夜晚遊行",
+            "en": "A night street protest for civil rights against police harassment"
+          },
+          {
+            "zh": "響應英國皇室造訪的慶祝嘉年華",
+            "en": "A royal celebration carnival for the British Monarchy"
+          },
+          {
+            "zh": "雪梨歌劇院落成五週年的籌款活動",
+            "en": "A fundraising gala for the Sydney Opera House 5th anniversary"
+          },
+          {
+            "zh": "國際狂歡節日巡迴雪梨站的商業表演",
+            "en": "A commercial tour stop for an international parade"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1978年的第一屆活動並非歡樂派對，而是一次遭到警察鎮壓與逮捕的平權抗議遊行。",
+        "hint_en": "The inaugural 1978 event was not a party, but a civil rights march that ended in violent police arrests."
+      },
+      "culture_card": {
+        "zh": "1978年6月24日夜晚的示威活動雖以53名抗議者被捕告終，卻激發了澳洲同志權益運動，演變成今日全球規模最大的多元性別慶典之一。",
+        "en": "The 1978 protest resulted in 53 arrests, sparking Australia's LGBTQ+ rights movement and evolving into one of the world's largest pride celebrations."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "總督府與岩石區",
+        "en": "Government House & The Rocks"
+      },
+      "area": {
+        "zh": "岩石區",
+        "en": "The Rocks"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1808年在悉尼發生的澳洲歷史上唯一一次成功軍事政變「朗姆酒叛亂」（Rum Rebellion），其主要導火線與以下何者有關？",
+        "q_en": "Australia's only successful military coup, the 'Rum Rebellion' of 1808 in Sydney, was primarily triggered by conflict over what issue?",
+        "options": [
+          {
+            "zh": "軍官團壟斷朗姆酒交易與總督的禁令衝突",
+            "en": "Monopolization of the rum trade by the NSW Corps vs the Governor's ban"
+          },
+          {
+            "zh": "流放犯人要求分配土地與建立議會制度",
+            "en": "Convicts demanding land allocation and parliament"
+          },
+          {
+            "zh": "英國政府企圖將悉尼港出售給法國商人",
+            "en": "The British government trying to sell Sydney Harbour to France"
+          },
+          {
+            "zh": "總督強制徵收當地所有黃金礦產作為國稅",
+            "en": "The Governor seizing all gold production as royal taxes"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時軍官團控制了朗姆酒這項等同貨幣的交易媒介，總督布萊（William Bligh）試圖取締而引發叛亂。",
+        "hint_en": "The NSW Corps controlled rum, which acted as a currency. Governor William Bligh's attempt to curb their monopoly sparked the revolt."
+      },
+      "culture_card": {
+        "zh": "朗姆酒叛亂中，曾經歷「叛艦喋血記」的布萊總督再次被推翻並被拘禁了兩年，反映出早期殖民地軍官與政府之間的利益撕裂。",
+        "en": "Governor William Bligh (famous from the Mutiny on the Bounty) was overthrown again during the Rum Rebellion over his fight against the military's alcohol monopoly."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "悉尼塔",
+        "en": "Sydney Tower Eye"
+      },
+      "area": {
+        "zh": "市中心",
+        "en": "Sydney CBD"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "悉尼所在的土地原為原住民加迪加爾（Gadigal）部落的家園。在傳統土地歡迎儀式中，通常會使用哪種煙霧儀式進行淨化與祝福？",
+        "q_en": "The Sydney basin is the traditional land of the Gadigal people. In traditional Welcome to Country ceremonies, what natural material is burned in a Smoking Ceremony for cleansing?",
+        "options": [
+          {
+            "zh": "原生桉樹（尤加利）樹葉",
+            "en": "Native Eucalyptus leaves"
+          },
+          {
+            "zh": "乾燥的茶樹樹皮",
+            "en": "Dried Paperbark tree bark"
+          },
+          {
+            "zh": "原產檀香木碎屑",
+            "en": "Native Sandalwood shavings"
+          },
+          {
+            "zh": "乾燥的高粱草與野花",
+            "en": "Dried kangaroo grass and wildflowers"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "澳洲原住民使用燃燒這種富含精油的傳統樹葉所產生的煙霧來驅邪與迎賓。",
+        "hint_en": "Indigenous Australians burn these oil-rich native leaves to produce cleansing smoke that welcomes guests and wards off bad spirits."
+      },
+      "culture_card": {
+        "zh": "煙霧儀式（Smoking Ceremony）是澳洲原住民的古老傳統儀式，透過燃燒桉樹葉產生的濃煙淨化區域並祝福客人，現常用於雪梨官方重要盛事開場。",
+        "en": "The Smoking Ceremony is an ancient Aboriginal custom where native eucalyptus leaves are burnt to cleanse space and bless visitors, now often featured in Sydney official events."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "悉尼歌劇院",
+        "en": "Sydney Opera House"
+      },
+      "area": {
+        "zh": "環形碼頭",
+        "en": "Circular Quay"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "悉尼歌劇院經典的帆船屋頂在施工期間曾面臨幾何工程難題，丹麥建築師約恩·烏松最後是受什麼靈感啟發才成功切割出均勻的弧形幾何結構？",
+        "q_en": "The iconic shell design of the Sydney Opera House faced major engineering challenges. What inspired architect Jørn Utzon to solve the complex geometry of the roof?",
+        "options": [
+          {
+            "zh": "剝開的香蕉皮",
+            "en": "Peeled banana skin"
+          },
+          {
+            "zh": "三維切片的橙子球體",
+            "en": "Sections of a peeled orange sphere"
+          },
+          {
+            "zh": "航行中的帆船幾何",
+            "en": "Sailing vessel geometry"
+          },
+          {
+            "zh": "海浪拍打岸邊的波紋",
+            "en": "Ocean wave patterns"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這個靈感來自於一種常見的水果，所有頂棚弧面皆來自同一個圓球切割面。",
+        "hint_en": "The inspiration came from a common fruit, where all roof shells were derived from a single sphere."
+      },
+      "culture_card": {
+        "zh": "約恩·烏松（Jørn Utzon）發明的「球體幾何解法」（Spherical Solution），將所有拱頂弧面看作同一個圓球體切出來的碎片，不僅克服了當時電腦難以計算的工程瓶頸，也創造了20世紀建築史上的奇蹟。",
+        "en": "Architect Jørn Utzon created the 'Spherical Solution', taking all roof shells from the surface of a single sphere. This groundbreaking idea solved complex structural problems and created a 20th-century architectural masterpiece."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "悉尼港灣大橋",
+        "en": "Sydney Harbour Bridge"
+      },
+      "area": {
+        "zh": "悉尼港",
+        "en": "Sydney Harbour"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "悉尼港灣大橋於1932年完工通車，是悉尼極具代表性的地標之一。因其巨大的拱形鋼骨結構與特有形狀，在地居民常給這座大橋取了哪一個親切暱稱？",
+        "q_en": "Opened in 1932, the Sydney Harbour Bridge is one of the city's most famous landmarks. Due to its distinctive arch shape, what affectionate nickname do locals give to it?",
+        "options": [
+          {
+            "zh": "巨大的衣架",
+            "en": "The Coathanger"
+          },
+          {
+            "zh": "鋼鐵之弧",
+            "en": "The Iron Arch"
+          },
+          {
+            "zh": "港灣大雨傘",
+            "en": "The Harbour Umbrella"
+          },
+          {
+            "zh": "天空鐵橋",
+            "en": "Sky Bridge"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個暱稱取自家居生活常見用來掛衣服的工具。",
+        "hint_en": "This nickname comes from a common household object used to hang clothing."
+      },
+      "culture_card": {
+        "zh": "悉尼港灣大橋被當地人親切地稱為「衣架」（The Coathanger）。大橋在大蕭條時期動工建造，創造了數千個就業機會，成為當時澳洲人度過經濟危機的精神與經濟支柱。",
+        "en": "Locals affectionately call the Sydney Harbour Bridge 'The Coathanger'. Built during the Great Depression, its construction provided thousands of jobs and became a symbol of economic resilience for Australia."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "維多利亞女王大廈",
+        "en": "Queen Victoria Building (QVB)"
+      },
+      "area": {
+        "zh": "悉尼市中心",
+        "en": "Sydney CBD"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "維多利亞女王大廈內部保存了一封伊麗莎白二世女王於1986年撰寫的密封親筆信。這封信被嚴格指示必須等到哪一年才能由當時的悉尼市長拆封閱讀？",
+        "q_en": "Inside the QVB, a sealed letter written by Queen Elizabeth II in 1986 is kept in a vault. In which year is the Lord Mayor of Sydney instructed to finally unseal and read it?",
+        "options": [
+          {
+            "zh": "2035年",
+            "en": "Year 2035"
+          },
+          {
+            "zh": "2050年",
+            "en": "Year 2050"
+          },
+          {
+            "zh": "2085年",
+            "en": "Year 2085"
+          },
+          {
+            "zh": "2100年",
+            "en": "Year 2100"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "這封信要求封存近一個世紀，年份為2080年代的中期。",
+        "hint_en": "The letter is sealed for nearly a century, set to be opened in the mid-2080s."
+      },
+      "culture_card": {
+        "zh": "1986年大樓整修重新開放時，伊麗莎白二世女王留下一封寫給悉尼市民的密封信件。信件藏於大廈頂層的玻璃櫃內，交代2085年的悉尼市長才能拆封並向市民宣讀內容。",
+        "en": "When the QVB was restored in 1986, Queen Elizabeth II penned a sealed letter to Sydney citizens. It is stored in a glass case and explicitly instructs the Lord Mayor of Sydney to open and read it in 2085."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "岩石區",
+        "en": "The Rocks"
+      },
+      "area": {
+        "zh": "岩石區",
+        "en": "The Rocks"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於悉尼港旁的岩石區是歐洲移民在澳洲的第一個定居點。1788年英國第一艦隊登陸時，這片區域最早主要被規劃用來安置哪一類人群？",
+        "q_en": "The Rocks was the site of the first European settlement in Australia. When the British First Fleet arrived in 1788, who was this area primarily created to house?",
+        "options": [
+          {
+            "zh": "英國流放犯人",
+            "en": "British convicts"
+          },
+          {
+            "zh": "皇家海軍高級軍官",
+            "en": "Royal Navy senior officers"
+          },
+          {
+            "zh": "歐洲淘金熱移民",
+            "en": "Gold rush pioneers"
+          },
+          {
+            "zh": "自由貿易商賈",
+            "en": "Free trade merchants"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "澳洲早期現代歷史與英國的流放刑罰制度密不可分。",
+        "hint_en": "Australia's modern settlement history began as a penal colony for Great Britain."
+      },
+      "culture_card": {
+        "zh": "1788年亞瑟·菲利普船長率領第一艦隊抵達，將岩石區作為流放犯人的營地。這裡由砂岩搭建的房屋與小巷，記錄了澳洲從流放地發展為國際大都市的歷史變遷。",
+        "en": "Captain Arthur Phillip landed in 1788 and established a convict settlement at The Rocks. Its sandstone buildings and narrow laneways bear witness to Sydney's origin as a British penal colony."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "悉尼咖啡文化",
+        "en": "Sydney Coffee Culture"
+      },
+      "area": {
+        "zh": "薩里山",
+        "en": "Surry Hills"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "悉尼擁有享譽全球的獨立咖啡文化，風靡世界的「澳白咖啡」（Flat White）據傳便誕生於此。這種獨特的濃縮咖啡飲食傳統主要歸功於二戰後哪一地區的移民潮？",
+        "q_en": "Sydney is world-famous for its independent coffee culture, including the iconic 'Flat White'. This espresso tradition was largely introduced by post-WWII immigrants from which region?",
+        "options": [
+          {
+            "zh": "南歐（義大利與希臘）",
+            "en": "Southern Europe (Italy & Greece)"
+          },
+          {
+            "zh": "東歐（波蘭與捷克）",
+            "en": "Eastern Europe (Poland & Czech)"
+          },
+          {
+            "zh": "西歐（法國與比利時）",
+            "en": "Western Europe (France & Belgium)"
+          },
+          {
+            "zh": "北歐（瑞典與丹麥）",
+            "en": "Northern Europe (Sweden & Denmark)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這批移民帶來了強烈的義式濃縮（Espresso）咖啡機與悠閒的咖啡館社群文化。",
+        "hint_en": "These immigrants brought espresso machines and a vibrant cafe lifestyle to Australia."
+      },
+      "culture_card": {
+        "zh": "第二次世界大戰後，大量義大利與希臘移民來到悉尼，引進了濃縮咖啡機與咖啡館文化。這徹底改變了習慣喝英式紅茶的澳洲人，進而孕育出高品質的「澳式咖啡文化」。",
+        "en": "Post-WWII Italian and Greek immigration revolutionized Australian drinking habits. They brought espresso machines to Sydney, laying the foundation for Australia's renowned specialty coffee culture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "邦代海灘",
+        "en": "Bondi Beach"
+      },
+      "area": {
+        "zh": "邦代",
+        "en": "Bondi"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "邦代海灘是澳洲最知名的衝浪勝地之一。「Bondi」這個名字源自澳洲原住民方言「Boondi」，這個字在原住民語言中用來形容哪種自然現象？",
+        "q_en": "Bondi Beach is one of Australia's most famous beaches. The name 'Bondi' originates from the Indigenous word 'Boondi,' which describes which natural phenomenon?",
+        "options": [
+          {
+            "zh": "海浪翻滾拍打岩石的巨響",
+            "en": "Water breaking over rocks"
+          },
+          {
+            "zh": "微風吹拂海面產生的細碎波紋",
+            "en": "Gentle breeze over waves"
+          },
+          {
+            "zh": "陽光照耀在金色沙灘上的光芒",
+            "en": "Sunlight reflecting on gold sand"
+          },
+          {
+            "zh": "潮汐退去後留在沙灘上的貝殼",
+            "en": "Shells left behind by low tide"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "原住民以擬聲或象徵方式描述海浪撞擊岸邊的巨大聲音。",
+        "hint_en": "The word describes the loud sound of ocean waves crashing against the shore."
+      },
+      "culture_card": {
+        "zh": "「Bondi」或「Boondi」在澳洲原住民語言中意為「水破於石上的聲音」或「海浪崩裂的聲響」。這座海灘不僅有美麗沙灘，也是1907年成立的全球最早救生衝浪俱樂部之一發源地。",
+        "en": "'Bondi' or 'Boondi' is an Aboriginal word meaning 'water breaking over rocks' or the sound of breaking waves. It is also home to one of the world's oldest Surf Life Saving Clubs, established in 1907."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "海德公園軍營",
+        "en": "Hyde Park Barracks"
+      },
+      "area": {
+        "zh": "悉尼市中心",
+        "en": "Sydney CBD"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "名列世界遺產的海德公園軍營由囚犯出身的建築師法蘭西斯·格林威設計。這座建築在19世紀初期建成時，其最主要的設立功能為何？",
+        "q_en": "Designed by convict architect Francis Greenway, the UNESCO World Heritage-listed Hyde Park Barracks was built in the early 19th century for what primary purpose?",
+        "options": [
+          {
+            "zh": "集中收容與管理男性囚犯勞工",
+            "en": "Housing and managing male convicts"
+          },
+          {
+            "zh": "總督專屬的軍務指揮總部",
+            "en": "Governor's military headquarters"
+          },
+          {
+            "zh": "皇家海軍兵工廠與彈藥庫",
+            "en": "Royal Navy arsenal and depot"
+          },
+          {
+            "zh": "新移民臨時救濟與醫療中心",
+            "en": "Immigrant relief and medical center"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這裡曾是英國政府為了集中管理流放至新南威爾斯的男犯人而建造的居住設施。",
+        "hint_en": "It was built by the colonial government to lodge male convicts working in government gangs."
+      },
+      "culture_card": {
+        "zh": "海德公園軍營於1819年啟用，是為了收容被流放到殖民地的男性囚犯。建築師格林威本身也是囚犯，因建築才華獲總督賞識與重用。如今這裡記錄了澳洲早期流放體系的歷史發展。",
+        "en": "Opened in 1819, the barracks housed male convicts. Architect Francis Greenway was himself a convict who gained a pardon through his architectural work. Today it stands as a window into Australia's convict history."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "悉尼同性戀狂歡節",
+        "en": "Sydney Gay and Lesbian Mardi Gras"
+      },
+      "area": {
+        "zh": "達令赫斯特",
+        "en": "Darlinghurst"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年在牛津街舉辦的「悉尼 Mardi Gras」是全球最具規模的平權慶典之一。這項年度盛事最早於1978年舉辦時，其本質與最初發起原因為何？",
+        "q_en": "Held on Oxford Street, the Sydney Mardi Gras is one of the world's largest LGBTQ+ events. When it was first held in 1978, what was its original nature and motivation?",
+        "options": [
+          {
+            "zh": "爭取民權與抗議警察壓迫的街頭遊行",
+            "en": "Civil rights protest against police oppression"
+          },
+          {
+            "zh": "響應國際音樂節的商業慶祝舞會",
+            "en": "Commercial dance party for a music festival"
+          },
+          {
+            "zh": "悉尼市政府舉辦的冬季觀光推廣",
+            "en": "Winter tourism event by Sydney Council"
+          },
+          {
+            "zh": "澳洲建國紀念日的民間文藝踩街",
+            "en": "Cultural parade for Australia National Day"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "活動最初並非歡樂的大型嘉年華，而是帶有政治訴求與抗議色彩的民權運動。",
+        "hint_en": "It started not as a party, but as a political protest for civil rights that faced police response."
+      },
+      "culture_card": {
+        "zh": "1978年6月的夜晚，一群活動家發起街頭遊行以響應石牆事件並要求去刑事化，卻遭遇警方逮捕。這場抗議成為澳洲LGBTQ+權利運動的里程碑，後來演變成全球知名的歡慶與平權盛事。",
+        "en": "In June 1978, activists marched to demand civil rights and solidarity with Stonewall, resulting in violent police arrests. This protest became a milestone for Australian LGBTQ+ rights, evolving into today's celebrated festival."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "卡德曼小屋",
+        "en": "Cadmans Cottage"
+      },
+      "area": {
+        "zh": "岩石區",
+        "en": "The Rocks"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "建於1816年的「卡德曼小屋」是悉尼市中心現存最古老住宅建築。這座小屋最初興建時，主要作為哪一個 colonial 官員職位的官方官邸？",
+        "q_en": "Built in 1816, Cadmans Cottage is the oldest surviving residential building in Sydney CBD. For which colonial official post was this cottage originally built?",
+        "options": [
+          {
+            "zh": "政府水務水手長（Government Coxswain）",
+            "en": "Government Coxswain"
+          },
+          {
+            "zh": "悉尼港海關總檢查官",
+            "en": "Sydney Port Chief Inspector"
+          },
+          {
+            "zh": "殖民地皇家監獄長",
+            "en": "Colonial Prison Master"
+          },
+          {
+            "zh": "總督府首席植物學家",
+            "en": "Governor's Chief Botanist"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個職位負責管理政府的船隻、水手與港口交通。",
+        "hint_en": "This official was in charge of government boats, crew, and water transport."
+      },
+      "culture_card": {
+        "zh": "卡德曼小屋建於1816年，曾是政府水手長（Government Coxswain）的住所。最後一位以此身份居住在此的是前囚犯約翰·卡德曼（John Cadman）。當時小屋緊鄰沙灘海岸線，如今因填海造陸已距離海邊數十公尺。",
+        "en": "Built in 1816, the cottage housed the Government Coxswain. Its most famous occupant was ex-convict John Cadman. Originally built on the water's edge, land reclamation has since pushed the shoreline meters away."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "悉尼燈光音樂節",
+        "en": "Vivid Sydney"
+      },
+      "area": {
+        "zh": "悉尼港周邊",
+        "en": "Sydney Harbour Precinct"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年5月至6月登場的「Vivid Sydney」是南半球規模最大的燈光與音樂節。這項活動最早於2009年創辦時，政府設立該節慶的主要經濟與旅遊目的為何？",
+        "q_en": "Held annually in May-June, 'Vivid Sydney' is the Southern Hemisphere's largest light festival. When launched in 2009, what was the primary tourism objective for establishing it?",
+        "options": [
+          {
+            "zh": "振興淡季（冬季）市中心觀光與消費",
+            "en": "Boost Sydney CBD tourism during off-peak winter"
+          },
+          {
+            "zh": "慶祝悉尼港灣大橋落成百週年",
+            "en": "Celebrate the centenary of Sydney Harbour Bridge"
+          },
+          {
+            "zh": "推廣太陽能與節能照明技術",
+            "en": "Promote solar energy & LED technology"
+          },
+          {
+            "zh": "配合南半球英式橄欖球聯賽開幕",
+            "en": "Align with the Rugby League season opening"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "悉尼的冬季（5-6月）原本是旅遊淡季，政府希望吸引遊客在夜間走出戶外。",
+        "hint_en": "May and June are winter months in Australia, traditionally a low season for local businesses."
+      },
+      "culture_card": {
+        "zh": "「Vivid Sydney」始於2009年，旨在解決悉尼冬季旅遊淡季人潮稀少的問題。透過將悉尼歌劇院、港灣大橋等建築投射絢麗光雕，該節慶如今每年吸引數百萬遊客，成為結合藝術、科技與商業的國際盛會。",
+        "en": "Launched in 2009 to drive tourism during Sydney's quiet winter season, Vivid Sydney turns iconic landmarks into light canvases. It has grown into a world-leading festival attracting millions of visitors every year."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雪梨歌劇院",
+        "en": "Sydney Opera House"
+      },
+      "area": {
+        "zh": "環形碼頭",
+        "en": "Circular Quay"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名的雪梨歌劇院由丹麥建築師約恩·烏松設計，其標誌性的屋頂造型靈感來自於自然的何種元素？",
+        "q_en": "The famous Sydney Opera House was designed by Danish architect Jørn Utzon. What natural element inspired its iconic roof design?",
+        "options": [
+          {
+            "zh": "海浪的波紋",
+            "en": "Ocean wave ripples"
+          },
+          {
+            "zh": "飛翔的鳥類翅膀",
+            "en": "Flying bird wings"
+          },
+          {
+            "zh": "剝開的柑橘皮切片",
+            "en": "Peeled orange segments"
+          },
+          {
+            "zh": "盛開的蓮花花瓣",
+            "en": "Blooming lotus petals"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "建築師在切水果時得到了將複雜曲面拆解為球面幾何形狀的靈感。",
+        "hint_en": "The architect derived the spherical geometry while peeling a fruit."
+      },
+      "culture_card": {
+        "zh": "雪梨歌劇院於1973年落成，其著名的「殼片」屋頂設計複雜，烏松利用將柑橘皮剝成完美球面幾何切片的原理，解決了當時的建築工程難題。",
+        "en": "Completed in 1973, the Opera House's 'shells' solved major engineering challenges when Utzon used the geometry of peeling an orange into perfect spherical segments."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雪梨港灣大橋",
+        "en": "Sydney Harbour Bridge"
+      },
+      "area": {
+        "zh": "岩石區與北雪梨",
+        "en": "The Rocks & North Sydney"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雪梨港灣大橋於1932年正式通車，是雪梨著名的地標建築。因其獨特的鋼鐵拱橋造型，當地居民給了它什麼親切暱稱？",
+        "q_en": "Opened in 1932, the Sydney Harbour Bridge is a famous landmark. What affectionate nickname did locals give it due to its shape?",
+        "options": [
+          {
+            "zh": "鐵拱門",
+            "en": "The Iron Arch"
+          },
+          {
+            "zh": "衣架",
+            "en": "The Coathanger"
+          },
+          {
+            "zh": "捕鼠器",
+            "en": "The Mousetrap"
+          },
+          {
+            "zh": "大衣夾",
+            "en": "The Clothes Peg"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這個暱稱與家家戶戶衣櫥裡用來掛衣服的工具同名。",
+        "hint_en": "The nickname is the same as the household object used to hang clothing."
+      },
+      "culture_card": {
+        "zh": "雪梨港灣大橋被當地人親切地稱為「衣架」（The Coathanger）。大橋在經濟大蕭條時期建造，為當時數以千計的工人提供了就業機會。",
+        "en": "Locals affectionately call the Sydney Harbour Bridge 'The Coathanger'. Built during the Great Depression, it provided thousands of jobs for unemployed workers."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "麥覺理夫人座椅",
+        "en": "Mrs Macquarie's Chair"
+      },
+      "area": {
+        "zh": "皇家植物園",
+        "en": "Royal Botanic Garden"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於雪梨皇家植物園的「麥覺理夫人座椅」是一座由手工雕刻的石椅，當初建造這座石椅的主要目的是什麼？",
+        "q_en": "\"Mrs Macquarie's Chair\" in the Royal Botanic Garden is a hand-carved stone seat. What was the main purpose of carving it?",
+        "options": [
+          {
+            "zh": "讓總督夫人觀賞港灣風景與等待船隻",
+            "en": "For the governor's wife to view the harbor and watch for ships"
+          },
+          {
+            "zh": "紀念英國女王巡視雪梨港",
+            "en": "To commemorate the Queen's visit to Sydney Harbour"
+          },
+          {
+            "zh": "作為第一座殖民地法院的審判席",
+            "en": "To serve as the judge's seat for the first colonial court"
+          },
+          {
+            "zh": "供流放罪犯休息的監工觀察台",
+            "en": "To work as an overseer station for convicts"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "新南威爾斯總督為他的妻子雕刻這座座椅，讓她能舒適地眺望大海。",
+        "hint_en": "The Governor of New South Wales had it carved for his wife to comfortably gaze out at the sea."
+      },
+      "culture_card": {
+        "zh": "麥覺理夫人座椅雕刻於1810年，總督麥覺理為安慰懷念家鄉的妻子伊莉莎白，特別雕刻此椅讓她能坐在露岩上看著英國來船並欣賞港灣全景。",
+        "en": "Carved in 1810, Governor Macquarie had this seat crafted for his homesick wife Elizabeth, providing a panoramic view of the harbor to watch for ships from Britain."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "岩石區",
+        "en": "The Rocks"
+      },
+      "area": {
+        "zh": "岩石區",
+        "en": "The Rocks"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "著名的「岩石區」（The Rocks）是歐洲移民在澳洲的第一個落腳點，在18世紀末這裡最初主要居住著什麼樣的群體？",
+        "q_en": "\"The Rocks\" was the first European settlement in Australia. In the late 18th century, what group primarily inhabited this area?",
+        "options": [
+          {
+            "zh": "來自世界各地的淘金客",
+            "en": "Gold prospectors from around the world"
+          },
+          {
+            "zh": "自由貿易商人與海盜",
+            "en": "Free trade merchants and pirates"
+          },
+          {
+            "zh": "皇家植物學家與探險隊",
+            "en": "Royal botanists and expedition teams"
+          },
+          {
+            "zh": "英國流放罪犯與軍官",
+            "en": "British convicts and military officers"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "澳洲在18世紀末作為英國的海外流放地而建立。",
+        "hint_en": "Australia was established as a British penal colony in the late 18th century."
+      },
+      "culture_card": {
+        "zh": "1788年「第一艦隊」登陸後，岩石區成為澳洲第一個歐洲定居點。最初這裡充斥著罪犯、士兵與破舊石屋，如今已演變為歷史氣息濃厚的文創觀光區。",
+        "en": "Following the arrival of the First Fleet in 1788, The Rocks became Australia's first European settlement, initially housed by convicts and military guards."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雪梨咖啡文化",
+        "en": "Sydney Coffee Culture"
+      },
+      "area": {
+        "zh": "市中心與薩里山",
+        "en": "CBD & Surry Hills"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "澳洲咖啡文化舉世聞名，其中「澳式白咖啡」（Flat White）據傳於1980年代在雪梨誕生。它與傳統拿鐵的主要差異為何？",
+        "q_en": "Australia's coffee culture is famous worldwide. The \"Flat White\" allegedly emerged in Sydney in the 1980s. How does it mainly differ from a latte?",
+        "options": [
+          {
+            "zh": "加入香草糖漿與鮮奶油",
+            "en": "Added vanilla syrup and whipped cream"
+          },
+          {
+            "zh": "奶泡層較薄且質地如絲綢般細緻",
+            "en": "Thinner microfoam layer with a silky texture"
+          },
+          {
+            "zh": "使用濃縮冷萃咖啡為基底",
+            "en": "Uses cold brew coffee base"
+          },
+          {
+            "zh": "完全不加濃縮咖啡只加蒸牛奶",
+            "en": "Contains no espresso, only steamed milk"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這款咖啡的名稱「Flat」意指表面平整、沒有高聳粗糙大奶泡。",
+        "hint_en": "The word 'Flat' in its name refers to the smooth surface without thick coarse foam."
+      },
+      "culture_card": {
+        "zh": "Flat White 起源於澳紐，特色在於使用雙份濃縮咖啡搭配細緻的微奶泡（microfoam），與傳統拿鐵相比，濃縮風味更突出、奶泡更為平整細滑。",
+        "en": "Originating in Australia and NZ, Flat White features espresso with smooth microfoam, offering a stronger coffee flavor and smoother texture than a standard latte."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "邦代海灘",
+        "en": "Bondi Beach"
+      },
+      "area": {
+        "zh": "邦代",
+        "en": "Bondi"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "享譽國際的「邦代海灘」（Bondi Beach）名稱源自澳洲原住民語「Boondi」，這個詞彙原本代表什麼自然現象？",
+        "q_en": "World-famous \"Bondi Beach\" gets its name from an Australian Aboriginal word, \"Boondi\". What did it originally mean?",
+        "options": [
+          {
+            "zh": "海浪拍打岩石的碎浪聲",
+            "en": "Sound of water breaking over rocks"
+          },
+          {
+            "zh": "金色沙灘與強烈陽光",
+            "en": "Golden sand and bright sunlight"
+          },
+          {
+            "zh": "鯊魚聚集的深水海灣",
+            "en": "Bay where sharks gather"
+          },
+          {
+            "zh": "鯨魚噴水與遷徙的地方",
+            "en": "Place where whales spout water"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個詞描述的是水流與海岸岩石碰撞發出的巨響。",
+        "hint_en": "The word describes the loud noise produced by ocean currents striking coastal rocks."
+      },
+      "culture_card": {
+        "zh": "「Bondi」在當地原住民語中意為「海浪拍打岩石發出的巨響」。邦代海灘不僅是衝浪勝地，亦在1907年誕生了全球第一個衝浪救生俱樂部。",
+        "en": "'Bondi' is an Aboriginal word meaning 'sound of water breaking over rocks'. The beach is home to the world's first Surf Lifesaving Club, founded in 1907."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "維多利亞女王大廈",
+        "en": "Queen Victoria Building (QVB)"
+      },
+      "area": {
+        "zh": "雪梨市中心",
+        "en": "Sydney CBD"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於雪梨市中心著名的維多利亞女王大廈（QVB）興建於19世紀末，這座美麗的建築在1980年代改建為現今何種設施？",
+        "q_en": "Built in the late 19th century, the Queen Victoria Building (QVB) was saved from demolition in the 1980s and converted into what facility?",
+        "options": [
+          {
+            "zh": "市立公共圖書館",
+            "en": "Municipal public library"
+          },
+          {
+            "zh": "國家歷史博物館",
+            "en": "National History Museum"
+          },
+          {
+            "zh": "精品購物中心",
+            "en": "Luxury shopping center"
+          },
+          {
+            "zh": "市政府行政大樓",
+            "en": "City Hall administrative building"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "這座充滿拜占庭式穹頂與彩色玻璃的建築，現在是名牌與咖啡館林立的高級商場。",
+        "hint_en": "This building with stained glass and domes is now a high-end complex of fashion boutiques and cafes."
+      },
+      "culture_card": {
+        "zh": "QVB建於1898年，曾做為市場與辦公室，一度面臨拆除命運。1980年代經過精心修復後，保留了浪漫的羅馬復興式風格，轉型為雪梨最美麗的購物中心。",
+        "en": "Built in 1898, the QVB faced demolition until a major restoration in the 1980s preserved its Romanesque Revival grandeur, turning it into a iconic shopping center."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "牛津街",
+        "en": "Oxford Street"
+      },
+      "area": {
+        "zh": "達令赫斯特",
+        "en": "Darlinghurst"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年的「雪梨同志大遊行」（Sydney Mardi Gras）是全球規模最大的多元性別盛會之一，這項活動最早於1978年發源自何種性質？",
+        "q_en": "The annual Sydney Mardi Gras is one of the world's largest LGBTQ+ events. How did it originate in 1978 along Oxford Street?",
+        "options": [
+          {
+            "zh": "春季狂歡嘉年華",
+            "en": "Spring carnival"
+          },
+          {
+            "zh": "海軍艦隊慶功派對",
+            "en": "Navy victory party"
+          },
+          {
+            "zh": "大學生畢業狂歡",
+            "en": "College graduation revelry"
+          },
+          {
+            "zh": "爭取平權的民權抗議遊行",
+            "en": "Civil rights protest for equality"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "活動最初並非歡樂的嘉年華，而是為了抗議針對少數群體的歧視與警察暴力。",
+        "hint_en": "It began not as a party, but as a political protest against discrimination and police violence."
+      },
+      "culture_card": {
+        "zh": "1778年6月24日深夜，一群示威者在牛津街進行和平遊行爭取平權，卻遭到警察逮捕與暴力對待。這場抗議成為雪梨 Gay & Lesbian Mardi Gras 的開端。",
+        "en": "In June 1978, a night protest on Oxford Street demanding equal rights met police violence, sparking the movement that evolved into Sydney's world-famous Mardi Gras."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "澳紐軍團紀念館",
+        "en": "Anzac Memorial"
+      },
+      "area": {
+        "zh": "海德公園",
+        "en": "Hyde Park"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於海德公園內的澳紐軍團紀念館（Anzac Memorial）建於1930年代，主要是為了紀念在哪一場戰爭中犧牲的澳紐軍人？",
+        "q_en": "Located in Hyde Park, the Anzac Memorial built in the 1930s commemorates Australian and New Zealand soldiers who sacrificed their lives in which war?",
+        "options": [
+          {
+            "zh": "第一次世界大戰",
+            "en": "World War I"
+          },
+          {
+            "zh": "英布戰爭",
+            "en": "Boer War"
+          },
+          {
+            "zh": "第二次世界大戰",
+            "en": "World War II"
+          },
+          {
+            "zh": "韓戰",
+            "en": "Korean War"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這場戰爭中的「加里波利之戰」（Gallipoli Campaign）形塑了澳洲現代國家認同。",
+        "hint_en": "The Gallipoli Campaign during this war played a pivotal role in shaping Australian national identity."
+      },
+      "culture_card": {
+        "zh": "海德公園的 Anzac Memorial 於1934年落成，以裝飾風藝術（Art Deco）風格建構，紀念一戰中遠赴海外參戰的 ANZAC（澳紐軍團）官兵與其犧牲精神。",
+        "en": "Opened in 1934, the Art Deco Anzac Memorial in Hyde Park honors the Australian and New Zealand Army Corps (ANZAC) who served and gave their lives in World War I."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "syd_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "雪梨港",
+        "en": "Sydney Harbour"
+      },
+      "area": {
+        "zh": "雪梨港區",
+        "en": "Sydney Harbour"
+      },
+      "scene_img": "assets/sydney/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "雪梨每年冬季舉辦的盛會「雪梨光影節」（Vivid Sydney）除了震撼的港灣燈光秀外，還結合了哪兩大核心主題元素？",
+        "q_en": "Held annually in winter, \"Vivid Sydney\" features stunning harbor light shows. What two other core elements does it integrate?",
+        "options": [
+          {
+            "zh": "美食啤酒與極限運動",
+            "en": "Food & beer and extreme sports"
+          },
+          {
+            "zh": "前衛音樂與創新思想",
+            "en": "Contemporary music and innovative ideas"
+          },
+          {
+            "zh": "傳統土著舞蹈與沙灘排球",
+            "en": "Traditional Aboriginal dance and beach volleyball"
+          },
+          {
+            "zh": "街頭馬戲與古典歌劇",
+            "en": "Street circus and classical opera"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "這項慶典涵蓋三個核心單元：Vivid Light、Vivid Music 與 Vivid ____。",
+        "hint_en": "The festival is built around three pillars: Vivid Light, Vivid Music, and Vivid ____."
+      },
+      "culture_card": {
+        "zh": "Vivid Sydney 始於2009年，是南半球最大的光影音樂思想節。三大柱石為 Light（燈光藝術投影）、Music（現場音樂演出）與 Ideas（跨界創新論壇）。",
+        "en": "Launched in 2009, Vivid Sydney is the Southern Hemisphere's largest light, music, and ideas festival, celebrating creativity through projections, live shows, and talks."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

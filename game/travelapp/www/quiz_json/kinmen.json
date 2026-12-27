@@ -9,9 +9,24 @@
     "en": "Taiwan"
   },
   "theme_color": "#7c2d12",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "kin_hc003",
+    "kin_hc037",
+    "kin_hc044",
+    "kin_hc032",
+    "kin_hc049",
+    "kin_hc011",
+    "kin_hc041",
+    "kin_hc029",
+    "kin_hc024",
+    "kin_hc017",
+    "kin_hc018",
+    "kin_hc035",
+    "kin_hc002",
+    "kin_hc015",
+    "kin_hc006",
     "kin_340",
     "kin_108",
     "kin_373",
@@ -96,22 +111,7 @@
     "kin_303",
     "kin_500",
     "kin_492",
-    "kin_385",
-    "kin_038",
-    "kin_133",
-    "kin_431",
-    "kin_438",
-    "kin_034",
-    "kin_480",
-    "kin_174",
-    "kin_184",
-    "kin_325",
-    "kin_265",
-    "kin_045",
-    "kin_055",
-    "kin_001",
-    "kin_002",
-    "kin_003"
+    "kin_385"
   ],
   "spots": [
     {
@@ -30827,6 +30827,3056 @@
         "tip_zh": "適合正餐或分食｜點餐時可搭配一兩道招牌與解膩湯品或飲品",
         "tip_en": "Solid meal stop · Adjust dish count, richness, and spice level to your group (Focus: fresh seafood)",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "kin_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門風獅爺",
+        "en": "Kinmen Wind Lion God"
+      },
+      "area": {
+        "zh": "金沙鎮",
+        "en": "Jinsha Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門各村落常見的「風獅爺」石雕，最初設立的最主要歷史與地理原因是什麼？",
+        "q_en": "What was the primary historical and geographical reason for erecting Wind Lion God statues in Kinmen villages?",
+        "options": [
+          {
+            "zh": "鎮風止煞以對抗強烈東北季風",
+            "en": "Warding off strong winter winds and evil spirits"
+          },
+          {
+            "zh": "祈求海神降雨以解除旱災",
+            "en": "Praying to sea gods for rain during droughts"
+          },
+          {
+            "zh": "紀念古戰役勝利的英雄雕像",
+            "en": "Commemorating heroic victories in past battles"
+          },
+          {
+            "zh": "標示民間私人土地的邊界",
+            "en": "Marking boundaries of private properties"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "金門因歷史伐木使得植被減少，冬季東北季風極其強烈。",
+        "hint_en": "Deforestation in Kinmen left the island exposed to harsh winter monsoons."
+      },
+      "culture_card": {
+        "zh": "風獅爺是金門獨特的人文景觀。因明末清初林木砍伐殆盡，強勁的東北季風夾帶沙塵肆虐，居民便設立風獅爺鎮風辟邪，成為當地的守護神。",
+        "en": "Wind Lion Gods are unique cultural guardians of Kinmen. Created after widespread deforestation led to severe monsoon sandstorms, locals set up these statues for spiritual protection."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "水頭得月樓",
+        "en": "Deyuelou Tower in Shuitou"
+      },
+      "area": {
+        "zh": "金城鎮",
+        "en": "Jincheng Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "水頭聚落著名的「得月樓」洋樓建築群中，高聳的鎗樓當初主要是為了防範什麼而建造？",
+        "q_en": "In the famous Deyuelou Western-style building complex in Shuitou, what was the tall gun tower primarily built to defend against?",
+        "options": [
+          {
+            "zh": "海賊與強盜的劫掠侵擾",
+            "en": "Pirate and bandit raids"
+          },
+          {
+            "zh": "外國正規軍隊登陸搶佔",
+            "en": "Foreign army invasions"
+          },
+          {
+            "zh": "肆虐沿海的強烈颱風風災",
+            "en": "Severe typhoon damage along the coast"
+          },
+          {
+            "zh": "山區棲息的野生猛獸攻擊",
+            "en": "Wild animal attacks from the mountains"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "南洋經商致富的金門僑民返鄉興建豪宅，容易吸引沿海匪徒注意。",
+        "hint_en": "Wealthy overseas Chinese merchants returning home were frequent targets for coastal bandits."
+      },
+      "culture_card": {
+        "zh": "得月樓建於1931年，由水頭鄉紳黃輝煌起造。高逾11公尺的鎗樓設有鑄鐵槍孔與逃生地下通道，展現早期金門僑鄉應對海盜劫掠的防衛智慧。",
+        "en": "Built in 1931 by wealthy merchant Huang Hui-huang, the 11-meter-tall Deyuelou tower featured iron gun ports and underground escape tunnels to protect against pirate raids."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門高粱酒史",
+        "en": "History of Kinmen Kaoliang Liquor"
+      },
+      "area": {
+        "zh": "金城鎮",
+        "en": "Jincheng Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1950年代胡璉將軍提倡「以高粱換大米」政策促成高粱酒誕生，當時的主要目的為何？",
+        "q_en": "In the 1950s, General Hu Lian promoted the 'exchange sorghum for rice' policy. What was its main purpose?",
+        "options": [
+          {
+            "zh": "解決糧食短缺並籌措軍費與水資源",
+            "en": "Solving food shortages, raising military funds, and conserving water"
+          },
+          {
+            "zh": "外銷歐洲市場以賺取龐大外匯",
+            "en": "Exporting to European markets for foreign exchange"
+          },
+          {
+            "zh": "消耗過剩的高粱農作物廢料",
+            "en": "Consuming surplus sorghum crop waste"
+          },
+          {
+            "zh": "取代質地不佳的乾淨飲用水",
+            "en": "Replacing poor quality drinking water"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "高粱極耐旱，用高粱釀酒販售並向居民換取白米，能一舉解決軍民多重困境。",
+        "hint_en": "Sorghum is drought-resistant; exchanging rice for harvested sorghum helped feed troops and fund local defense."
+      },
+      "culture_card": {
+        "zh": "金門地質乾旱不適合種稻。胡璉將軍鼓勵民眾種植耐旱的高粱，再由軍方以大米兌換高粱來釀製高粱酒，成功的經濟循環造就了如今著名的金門高粱酒產業。",
+        "en": "Kinmen's dry soil was unsuitable for rice. General Hu Lian encouraged farmers to grow drought-resistant sorghum, trading rice for sorghum to brew liquor, founding a iconic local industry."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門廣東粥",
+        "en": "Kinmen Guangdong Porridge"
+      },
+      "area": {
+        "zh": "金城鎮",
+        "en": "Jincheng Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門道地的傳統美食「廣東粥」在烹飪做法上有個極具特色之處，請選出正確描述。",
+        "q_en": "Kinmen's traditional authentic Guangdong Porridge has a distinct cooking characteristic. Which description is correct?",
+        "options": [
+          {
+            "zh": "將白米長時間熬煮至完全無粒狀的「糜」",
+            "en": "Simmering rice until grains completely dissolve into broth"
+          },
+          {
+            "zh": "加入黑砂糖與紅豆熬煮成甜風味濃粥",
+            "en": "Cooking with brown sugar and red beans into sweet porridge"
+          },
+          {
+            "zh": "使用大量鮮奶與起司做為濃郁湯底",
+            "en": "Using heavy milk and cheese as a rich soup base"
+          },
+          {
+            "zh": "僅放入海鮮完全不添加任何肉類食材",
+            "en": "Using only seafood without adding any meat ingredients"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "金門廣東粥又稱「粥糜」，肉眼幾乎看不見完整的米粒形狀。",
+        "hint_en": "Also known as 'Congee Paste', you can barely see intact rice grains in the porridge."
+      },
+      "culture_card": {
+        "zh": "金門廣東粥承襲閩南傳統「見水不見米」的粥糜作法，將白米熬煮至徹底融於湯中，再加入肉丸、豬肝、雞蛋與油條，是金門極具代表性的特色早餐。",
+        "en": "Kinmen-style Guangdong Porridge follows the traditional Minnan technique of simmering rice until fully dissolved into the broth, served with meatballs, pork liver, eggs, and fried dough sticks."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "慈湖軌條砦",
+        "en": "Cihu Rail Spikes"
+      },
+      "area": {
+        "zh": "金寧鄉",
+        "en": "Jinning Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門海岸線常可看見成排傾斜面海的鐵軌截段（軌條砦），這些軍事設施主要作用為何？",
+        "q_en": "Along Kinmen's coastlines, rows of angled steel rail spikes face the sea. What was their primary military function?",
+        "options": [
+          {
+            "zh": "阻擋敵軍兩棲登陸艇與船隻進攻",
+            "en": "Preventing enemy amphibious landing craft raids"
+          },
+          {
+            "zh": "防止沿海沙灘水土流失與崩塌",
+            "en": "Preventing coastal sand erosion and collapse"
+          },
+          {
+            "zh": "供當地漁船在夜間繫泊綁纜繩",
+            "en": "Mooring local fishing boats at night"
+          },
+          {
+            "zh": "方便軍人觀測海浪與潮汐變化",
+            "en": "Observing ocean waves and tide changes"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這些鐵軌末端通常削成尖銳狀，傾斜45度指向海面。",
+        "hint_en": "The steel beams are sharpened at the tips and set into concrete at a 45-degree angle facing the ocean."
+      },
+      "culture_card": {
+        "zh": "「軌條砦」是金門戰備時期的海岸防禦工事，利用廢棄鐵軌切段嵌入水泥塊中，尖端朝向海面，旨在趁漲潮時卡住或刺破敵方兩棲登陸船隻的船底。",
+        "en": "Rail spikes ('Guitiaozhai') were anti-landing military obstacles built along beaches. Sharpened iron rails set in concrete angled outward to impale enemy craft during high tide."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門菜刀傳統",
+        "en": "Kinmen Steel Knife Heritage"
+      },
+      "area": {
+        "zh": "金湖鎮",
+        "en": "Jinhu Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "享譽盛名的「金門鋼刀」擁有極高的鋒利度與耐用度，其最著名的原始鍛造原料來源為何？",
+        "q_en": "The famous Kinmen Steel Knives are highly durable and sharp. What is their most iconic original raw material?",
+        "options": [
+          {
+            "zh": "砲戰時期單打雙不打落下的宣傳彈與廢彈殼",
+            "en": "Propaganda artillery shell casings dropped during cold war bombardment"
+          },
+          {
+            "zh": "沈沒在金門近海古商船所殘留的鐵器",
+            "en": "Iron artifacts salvaged from ancient shipwrecks"
+          },
+          {
+            "zh": "拆卸國軍廢棄戰車與裝甲車的厚重鋼板",
+            "en": "Thick steel armor plates dismantled from retired military tanks"
+          },
+          {
+            "zh": "從日本與德國進口的頂級合金鋼材",
+            "en": "Premium alloy steel imported from Japan and Germany"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "八二三砲戰及後續單打雙不打時期，數十萬發彈藥落入金門。",
+        "hint_en": "Hundreds of thousands of artillery shells rained down on Kinmen during the 823 Artillery Battle."
+      },
+      "culture_card": {
+        "zh": "金門鋼刀以砲戰留下的砲彈殼鍛造聞名。由於宣傳彈鋼質極佳，一顆彈殼約可製成數十把優質菜刀，成為戰爭殘留物轉化為和平工藝品的代表作。",
+        "en": "Kinmen knives are renowned for being forged from artillery shell casings. High-grade steel from propaganda shells was transformed by local blacksmiths into legendary cutlery."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "山后民俗文化村",
+        "en": "Shanhou Folk Culture Village"
+      },
+      "area": {
+        "zh": "金沙鎮",
+        "en": "Jinsha Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在金門傳統閩南聚落中，古厝屋頂的「燕尾脊」在清代社會中代表著何種特殊意義？",
+        "q_en": "In Kinmen's traditional Minnan architecture, what special status did the swallowtail roof ridge signify in Qing society?",
+        "options": [
+          {
+            "zh": "家族中有考取功名或獲頒官爵者",
+            "en": "Family members earned imperial civil exam degrees or official titles"
+          },
+          {
+            "zh": "該戶人家主要職業為遠洋船員或海商",
+            "en": "The household belonged to ocean sailors or maritime traders"
+          },
+          {
+            "zh": "建築專門用來供奉神明與祠堂神位",
+            "en": "The building was exclusively dedicated to worshipping deities"
+          },
+          {
+            "zh": "代表該戶人家家中無男丁承襲家業",
+            "en": "Signifying a family with no male heirs"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳統建築層級嚴格，平民百姓的屋頂通常只能建造平緩的「馬背」。",
+        "hint_en": "Strict architectural rules dictated that commoners could only build rounded 'saddleback' roofs."
+      },
+      "culture_card": {
+        "zh": "閩南建築屋頂分為「燕尾」與「馬背」。清代只有中舉考取功名或有官爵者，家中大厝才能興建向上揚起的燕尾脊，象徵至高無上的尊榮與身分地位。",
+        "en": "Traditional Minnan roofs feature either 'swallowtails' or 'saddlebacks'. In the Qing Dynasty, only families with official degrees or titles were permitted to build upward-curved swallowtail ridges."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "烈嶼風雞文化",
+        "en": "Lieyu Wind Rooster Heritage"
+      },
+      "area": {
+        "zh": "烈嶼鄉",
+        "en": "Lieyu Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "烈嶼鄉（小金門）村落屋頂或村口常見白雞造型裝置，此吉祥物最重要的辟邪功能為何？",
+        "q_en": "In Lieyu Township (Little Kinmen), white rooster statues line roofs and crossroads. What is their key protective function?",
+        "options": [
+          {
+            "zh": "鎮風防砂並啄食破壞木造建築的白蟻",
+            "en": "Suppressing wind/sandstorms and eating wood-destroying termites"
+          },
+          {
+            "zh": "驅趕野生毒蛇並防止海上水鬼登陸",
+            "en": "Warding off venomous snakes and frogmen infiltrators"
+          },
+          {
+            "zh": "祈求農家養殖的家禽不染瘟疫疾病",
+            "en": "Praying for livestock to stay disease-free"
+          },
+          {
+            "zh": "引導迷航的漁船在夜間順利歸航",
+            "en": "Guiding lost fishing boats safely back to harbor at night"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "民間傳說公雞能晨鳴破曉驅魔，且啄食害蟲也是其本能。",
+        "hint_en": "Roosters are believed to drive away evil at dawn and naturally peck away insect pests."
+      },
+      "culture_card": {
+        "zh": "烈嶼（小金門）以「風雞」為地標吉祥物。泥塑白雞置於屋頂或村口，傳說公雞能鎮壓風沙，且專克危害木造民居的白蟻與邪煞，地位如同大金門的風獅爺。",
+        "en": "Lieyu (Little Kinmen) reveres the 'Wind Rooster'. Placed on rooftops, these white bird statues ward off strong winds and are believed to consume wooden-house-destroying termites."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "建功嶼與鄭成功",
+        "en": "Jiangong Island and Koxinga"
+      },
+      "area": {
+        "zh": "金城鎮",
+        "en": "Jincheng Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明末清初鄭成功以金門為軍事基地時，何種行為間接導致金門樹林盡毀、引發長期風沙？",
+        "q_en": "When Koxinga used Kinmen as a base in the late Ming dynasty, what action inadvertently caused severe deforestation and sandstorms?",
+        "options": [
+          {
+            "zh": "大量砍伐樹木造船以打造龐大水師軍艦",
+            "en": "Massive deforestation to build a large naval fleet"
+          },
+          {
+            "zh": "過度引水灌溉導致地表土地嚴重的鹽鹼化",
+            "en": "Over-irrigation leading to severe soil salinization"
+          },
+          {
+            "zh": "大規模開採花崗石以築造城牆防衛工事",
+            "en": "Extensive granite mining for city wall fortifications"
+          },
+          {
+            "zh": "實施大面積燒山開墾以種塑糧食農作物",
+            "en": "Widespread slash-and-burn clearing for crop planting"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "鄭成功率領強大艦隊渡海東征台灣、攻打荷蘭人。",
+        "hint_en": "Koxinga needed a massive armada to cross the strait to expel the Dutch from Taiwan."
+      },
+      "culture_card": {
+        "zh": "鄭成功抗清並東征台灣時，在金門林邊伐木築造數百艘戰艦，加上清軍「遷界令」焚毀村落樹林，致使金門植被破壞殆盡，淪為風沙肆虐之島，直到現代才完成造林。",
+        "en": "To build naval warships for his Taiwan expedition, Koxinga cut down vast forests in Kinmen. Combined with Qing Dynasty scorched-earth policies, the island became a barren wind-swept landscape."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "古寧頭戰史館",
+        "en": "Guningtou Battle Museum"
+      },
+      "area": {
+        "zh": "金寧鄉",
+        "en": "Jinning Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1949年發生的「古寧頭戰役」對現代台灣歷史極具關鍵意義，這場戰役最終結果為何？",
+        "q_en": "The Battle of Guningtou in 1949 was a pivotal turning point in modern Taiwanese history. What was its outcome?",
+        "options": [
+          {
+            "zh": "國軍成功擊退登陸敵軍，奠定台海分治局勢",
+            "en": "ROC forces successfully repelled the landing troops, securing Taiwan Strait cross-strait status quo"
+          },
+          {
+            "zh": "雙方簽署停戰協定並將金門劃為共同管理區",
+            "en": "Both sides signed an armistice making Kinmen a jointly managed zone"
+          },
+          {
+            "zh": "解放軍成功全面佔領金門並建立前線基地",
+            "en": "The PLA successfully occupied Kinmen completely as a forward base"
+          },
+          {
+            "zh": "金門宣告獨立成為國際公認的自由中立區",
+            "en": "Kinmen declared independence as an internationally recognized neutral zone"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這場持續56小時的戰役，被視為台海局勢穩定的第一戰。",
+        "hint_en": "This 56-hour battle is considered the foundational clash stabilizing the Taiwan Strait divide."
+      },
+      "culture_card": {
+        "zh": "1949年10月古寧頭戰役爆發，國軍靠著「金門之熊」M5A1戰車與反擊戰術歷經三晝夜血戰成功擊退登陸敵軍，遏止了攻勢，守住金門與台灣的後續安全與穩定。",
+        "en": "In October 1949, ROC forces repelled an amphibious invasion at Guningtou after 3 days of intense fighting. Supported by M5A1 tanks ('Bear of Kinmen'), the victory secured the island and Taiwan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門風獅爺",
+        "en": "Kinmen Wind Lion Gods"
+      },
+      "area": {
+        "zh": "金沙鎮",
+        "en": "Jinsha Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門村落常能在村口或屋頂看見型態各異的風獅爺。這項獨特的民間信仰，最初主要是為了鎮壓何種自然災害與煞氣？",
+        "q_en": "Wind Lion Gods can often be seen at village entrances in Kinmen. What natural disaster and evil spirit were they originally built to ward off?",
+        "options": [
+          {
+            "zh": "東北季風與風沙",
+            "en": "Northeast monsoon and windblown sand"
+          },
+          {
+            "zh": "海水倒灌與海嘯",
+            "en": "Seawater intrusion and tsunamis"
+          },
+          {
+            "zh": "山洪暴發與泥石流",
+            "en": "Flash floods and mudslides"
+          },
+          {
+            "zh": "地震與火山噴發",
+            "en": "Earthquakes and volcanic eruptions"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "金門因歷史上林木大量被砍伐，每逢秋冬強風吹襲、黃沙飛揚，居民因而立獅鎮風。",
+        "hint_en": "Due to historical deforestation, Kinmen suffered from harsh autumn and winter winds and flying sand, leading locals to erect stone lions to curb the wind."
+      },
+      "culture_card": {
+        "zh": "風獅爺是金門最具代表性的守護神。古代金門植被遭破壞後風害嚴重，居民便設立風獅爺以「鎮風止煞」，如今已演變成具各村特色的藝術與信仰圖騰。",
+        "en": "The Wind Lion God is Kinmen's iconic guardian deity. After historical deforestation caused severe wind hazards, villagers erected these statues to block the wind. Today, they represent local spiritual culture and unique village craftsmanship."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "得月樓",
+        "en": "Deyue Gun Tower"
+      },
+      "area": {
+        "zh": "金城鎮",
+        "en": "Jincheng Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "水頭聚落的「得月樓」高聳挺拔，為防禦海盜而建。樓內設計了許多陷阱與特殊防禦構造，請問下列何者是其防禦特色？",
+        "q_en": "Located in Shuitou Village, Deyue Gun Tower was built for defense against pirates. Which of the following is one of its distinctive defensive features?",
+        "options": [
+          {
+            "zh": "欺敵用的假冒主樓與地下坑道",
+            "en": "Deceptive fake main tower and underground tunnels"
+          },
+          {
+            "zh": "全棟採用吊橋式入口與護城河",
+            "en": "Drawbridge entrance and surrounding moat"
+          },
+          {
+            "zh": "牆面塗滿麻油使海盜無法攀爬",
+            "en": "Walls coated with sesame oil to prevent climbing"
+          },
+          {
+            "zh": "樓頂設有大型投石機與水車",
+            "en": "Large catapults and waterwheels on the roof"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "建築師特別設計了一棟看似主樓的假洋樓來誘騙海盜，真正的槍樓則隱藏在旁。",
+        "hint_en": "The builder designed a fake Western-style house to trick pirates, while the real gun tower was hidden next to it."
+      },
+      "culture_card": {
+        "zh": "得月樓建於1931年，由水頭鄉親黃輝煌在印尼經商致富後籌建。當時沿海治安不佳、海盜橫行，因此結合了洋樓美學與強大防禦構造（如假樓、槍孔、暗道）。",
+        "en": "Built in 1931 by wealthy merchant Huang Hui-huang upon his return from Indonesia, Deyue Gun Tower blends Western aesthetics with heavy defenses—including a decoy building, gun holes, and escape tunnels—to counter coastal piracy."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門鋼刀",
+        "en": "Kinmen Steel Knives"
+      },
+      "area": {
+        "zh": "金寧鄉",
+        "en": "Jinning Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馳名中外的金門鋼刀鋒利耐用，其最著名的特色是利用歷史戰爭留下的何種特殊原料打磨製作而成？",
+        "q_en": "World-renowned Kinmen steel knives are famous for their sharpness and durability. What unique raw material left over from war is used to make them?",
+        "options": [
+          {
+            "zh": "八二三砲戰遺留的炮彈彈頭與彈殼",
+            "en": "Artillery shells left from the 823 Artillery Battle"
+          },
+          {
+            "zh": "二戰時期沉沒軍艦的鋼板",
+            "en": "Steel plates from sunken WWII warships"
+          },
+          {
+            "zh": "明末鄭成功軍隊遺留的兵器殘片",
+            "en": "Weapon fragments left by Koxinga's army"
+          },
+          {
+            "zh": "古寧頭戰役廢棄的戰車履帶",
+            "en": "Abandoned tank tracks from the Battle of Guningtou"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "冷戰期間數十萬發落入金門的鋼鐵砲彈，成就了今日精鍛鋼刀的頂級原料。",
+        "hint_en": "Hundreds of thousands of steel shells rained on Kinmen during Cold War artillery battles, providing premium material for forged knives."
+      },
+      "culture_card": {
+        "zh": "1958年「八二三砲戰」及後續單打雙不打時期，中國大陸向金門發射了數十萬發炮彈。金門鐵匠發揮巧思，將質量優良的炮彈鋼材锻造為耐用菜刀，化戰爭陰霾為地方文創名產。",
+        "en": "During the 1958 823 Artillery Battle and subsequent shelling, hundreds of thousands of steel shells landed on Kinmen. Local blacksmiths ingeniously forged the high-grade steel into durable kitchen knives, transforming wartime remnants into a famous local craft."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門高粱酒",
+        "en": "Kinmen Kaoliang Liquor"
+      },
+      "area": {
+        "zh": "金城鎮",
+        "en": "Jincheng Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1950年代胡璉將軍推行「高粱換米」政策，鼓勵農民種植耐旱的高粱以釀酒。當時實施這項政策的主要目的是什麼？",
+        "q_en": "In the 1950s, General Hu Lian promoted the 'Sorghum for Rice' policy, encouraging farmers to grow sorghum for liquor. What was the main purpose?",
+        "options": [
+          {
+            "zh": "解決糧食短缺並充實財政收入",
+            "en": "Solve food shortages and enrich fiscal revenue"
+          },
+          {
+            "zh": "為了向東南亞國家出口優質名酒",
+            "en": "Export premium liquor to Southeast Asian countries"
+          },
+          {
+            "zh": "替代印尼進口的昂貴香料",
+            "en": "Replace expensive spices imported from Indonesia"
+          },
+          {
+            "zh": "消滅當地因氣候產生的植物病蟲害",
+            "en": "Eradicate local crop pests caused by climate"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時金門土地貧瘠缺水，用釀酒盈餘向台灣購買大米，既能填飽肚子又能籌措軍費。",
+        "hint_en": "Kinmen's soil was arid; exchanging high-margin sorghum liquor for imported Taiwanese rice solved hunger and generated fiscal revenue."
+      },
+      "culture_card": {
+        "zh": "1950年代駐軍指揮官胡璉將軍發現金門地質耐旱適合種高粱，便發起「以高粱換大米」，讓農民用高粱換取等量大米，酒廠盈餘則投入地方建設與防務，奠定金門高粱酒的傳奇基石。",
+        "en": "In the 1950s, General Hu Lian initiated the 'Sorghum for Rice' program. Farmers exchanged drought-resistant sorghum for rice, and profits from the distillery funded public infrastructure and defense, laying the foundation for Kinmen's famous liquor industry."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "太武山",
+        "en": "Taiwu Mountain"
+      },
+      "area": {
+        "zh": "太武山",
+        "en": "Taiwu Mountain"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明末清初鄭成功以金門為根據地造船練兵。當時大肆砍伐島上樹木造艦，導致金門後來面臨了長達數百年的何種環境危機？",
+        "q_en": "In the late Ming dynasty, Koxinga used Kinmen as a base to build ships and train troops. Massive deforestation for shipbuilding led to what environmental crisis for centuries?",
+        "options": [
+          {
+            "zh": "嚴重水土流失與水荒沙禍",
+            "en": "Severe soil erosion, water shortages, and sandstorms"
+          },
+          {
+            "zh": "地層下陷與海水倒灌",
+            "en": "Land subsidence and seawater intrusion"
+          },
+          {
+            "zh": "大規模酸雨與土壤鹽鹼化",
+            "en": "Widespread acid rain and soil salinization"
+          },
+          {
+            "zh": "火山灰覆蓋與溫泉乾涸",
+            "en": "Volcanic ash coverage and hot springs drying up"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "大量樹木被砍伐後缺乏植被固沙保水，使島嶼轉變為狂風沙暴肆虐的荒涼環境。",
+        "hint_en": "The removal of lush forests destroyed water retention and vegetation, leaving the island vulnerable to severe sandstorms and drought."
+      },
+      "culture_card": {
+        "zh": "鄭成功抗清期間在金門料羅灣等地大舉伐木建造戰艦，使原本林木茂密的金門成為童山濯濯之地。風沙害肆虐數百年，直到戰後國軍大規模造林才恢復綠意。",
+        "en": "During his anti-Qing campaign, Koxinga cut down vast forests in Kinmen to build warships, turning the green island into barren land. Severe sandstorms persisted for centuries until post-war military reforestation restored its greenery."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "山后民俗文化村",
+        "en": "Shanhou Folk Culture Village"
+      },
+      "area": {
+        "zh": "金沙鎮",
+        "en": "Jinsha Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "山后民俗文化村擁有十八棟排列整齊的閩南古厝。這批宏偉建築群是由清代赴海外經商致富的王氏家族在何處發跡後返鄉興建？",
+        "q_en": "Shanhou Folk Culture Village features 18 neatly arranged Minnan-style houses. Where did the Wang family make their fortune before returning to build them?",
+        "options": [
+          {
+            "zh": "日本神戶",
+            "en": "Kobe, Japan"
+          },
+          {
+            "zh": "新加坡",
+            "en": "Singapore"
+          },
+          {
+            "zh": "菲律賓馬尼拉",
+            "en": "Manila, Philippines"
+          },
+          {
+            "zh": "印度尼西亞雅加達",
+            "en": "Jakarta, Indonesia"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "王國珍與王敬祥父子在東亞的貿易港口城市發跡，並資助過孫中山先生的革命事業。",
+        "hint_en": "The Wang father and son built their business empire in a Japanese port city and even funded Sun Yat-sen's revolutionary activities."
+      },
+      "culture_card": {
+        "zh": "山后民俗文化村建於清光緒26年（1900年），由旅日華僑王國珍、王敬祥父子發跡於日本神戶後，歷時25年集資興建，展現極高規矩的「十八間」閩南雙落大厝陣列。",
+        "en": "Completed in 1900, Shanhou Folk Culture Village was funded by overseas Chinese merchants Wang Guo-zhen and Wang Jing-xiang, who built a trading empire in Kobe, Japan. It showcases 18 perfectly aligned traditional Minnan courtyard houses."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "邱良功母節孝坊",
+        "en": "Chastity Archway for Qiu Liang-gong's Mother"
+      },
+      "area": {
+        "zh": "金城鎮",
+        "en": "Jincheng Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "國家一級古蹟「邱良功母節孝坊」柱下立有八隻石獅，其中有一隻特別彩繪顯眼、被視為「石獅爺伯」神明供奉。請問它是哪一隻？",
+        "q_en": "Among the eight stone lions at the Chastity Archway for Qiu Liang-gong's Mother, one is painted vividly and worshiped as a deity. Which one is it?",
+        "options": [
+          {
+            "zh": "聖旨牌下方的石獅母親（彩繪青獅）",
+            "en": "The blue painted mother lion below the imperial plaque"
+          },
+          {
+            "zh": "最左側抱著小獅子的雌獅",
+            "en": "The leftmost lioness holding a cub"
+          },
+          {
+            "zh": "最右側踏著錦球的雄獅",
+            "en": "The rightmost male lion stepping on a silk ball"
+          },
+          {
+            "zh": "背面正中央支撐牌坊的石獅",
+            "en": "The stone lion supporting the archway in the rear center"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "八隻石獅中唯一塗有青色彩繪的石獅，傳說是風獅爺的總管。",
+        "hint_en": "It is the only stone lion among the eight painted in blue and is believed to be the leader of all Wind Lion Gods."
+      },
+      "culture_card": {
+        "zh": "邱良功母節孝坊興建於清嘉慶17年（1812年），牌坊下共八隻石獅。其中一隻彩繪藍青色的石獅被尊稱為「石獅爺伯」，相傳為風獅爺之首，每逢聖誕節慶皆有香火祭拜。",
+        "en": "Erected in 1812, the archway features eight stone lions. One vibrant blue lion, venerated as 'Shi Shi Ye Bo' (the chief of Wind Lion Gods), receives direct worship and offerings from local residents."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門貢糖",
+        "en": "Kinmen Tribute Candy (Gongtang)"
+      },
+      "area": {
+        "zh": "金城鎮",
+        "en": "Jincheng Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門名產「貢糖」入口即化，口感獨特。關於「貢糖」名稱的由來，除了曾作為貢品獻給皇帝外，還與製作過程中的哪項動作有關？",
+        "q_en": "Kinmen's famous 'Gongtang' melts in your mouth. Besides being a tribute to the emperor, the name 'Gong' is also associated with which action in its making?",
+        "options": [
+          {
+            "zh": "人工用木槌敲打花生與麥芽糖（摃）",
+            "en": "Pounding peanuts and maltose with a wooden mallet ('Gong')"
+          },
+          {
+            "zh": "將糖漿放入大鍋中沸騰滾煮（濞）",
+            "en": "Boiling syrup in a large pot"
+          },
+          {
+            "zh": "用竹籤將花生糖反覆搓揉（擰）",
+            "en": "Twisting peanut candy repeatedly with bamboo sticks"
+          },
+          {
+            "zh": "放在石磨上緩慢研磨（研）",
+            "en": "Grinding slowly on a stone mill"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "台語或閩南語中，「敲打」的動作發音與「貢」十分相似。",
+        "hint_en": "In the Hokkien language, the action of pounding with a mallet sounds like 'Gong'."
+      },
+      "culture_card": {
+        "zh": "貢糖相傳曾是進貢朝廷的珍品。另有一說是閩南語的「摃」（用鎚敲打），意指師傅在製作過程中需以人力持木槌反覆捶打花生與麥芽糖，使餡料極度細緻酥鬆。",
+        "en": "Gongtang translates to 'tribute candy' presented to emperors. Alternatively, 'Gong' refers to the Hokkien word for pounding: artisans beat roasted peanuts and maltose with heavy mallets to create its signature crumbly texture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北山播音牆",
+        "en": "Beishan Broadcast Wall"
+      },
+      "area": {
+        "zh": "金寧鄉",
+        "en": "Jinning Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北山播音牆是冷戰時期金門對中國大陸進行心戰喊話的前哨。當時播音牆最常用哪位著名歌手柔美的歌聲與聲音進行廣播宣傳？",
+        "q_en": "The Beishan Broadcast Wall was a psychological warfare outpost facing Mainland China. Whose soft voice and songs were most famous for being played here?",
+        "options": [
+          {
+            "zh": "鄧麗君",
+            "en": "Teresa Teng"
+          },
+          {
+            "zh": "鳳飛飛",
+            "en": "Fong Fei-fei"
+          },
+          {
+            "zh": "蔡琴",
+            "en": "Tsai Chin"
+          },
+          {
+            "zh": "美黛",
+            "en": "Mei Dai"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "華語歌壇一代巨星，有「軍中情人」之稱，對對岸廣播喊話「親愛的同胞...」。",
+        "hint_en": "An iconic pop superstar dubbed the 'Sweetheart of the Armed Forces', famous for her gentle greetings across the strait."
+      },
+      "culture_card": {
+        "zh": "北山播音牆設有48組大喇叭，聲波可穿透海洋遠達數公里。冷戰時期台灣國軍利用著名歌手鄧麗君甜美感人的歌聲與廣播喊話，對對岸進行心理戰攻勢。",
+        "en": "Equipped with 48 giant loudspeakers reaching miles across the sea, the Beishan Broadcast Wall used the sweet songs and broadcasting messages of pop icon Teresa Teng for psychological propaganda during the Cold War."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "閩南古厝建築",
+        "en": "Traditional Minnan Architecture"
+      },
+      "area": {
+        "zh": "金沙鎮",
+        "en": "Jinsha Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "觀賞金門傳統閩南古厝時，屋頂線條極具特色。傳統上，只有考取功名官位或中舉人的大戶人家，屋頂才能採用何種造形？",
+        "q_en": "Traditional Minnan houses in Kinmen feature distinct rooflines. Traditionally, which roof style was strictly reserved for official scholars or wealthy gentry?",
+        "options": [
+          {
+            "zh": "翹角起翹的燕尾脊",
+            "en": "Swallowtail roof ridge with upturned ends"
+          },
+          {
+            "zh": "圓潤平緩的馬背脊",
+            "en": "Saddleback roof ridge with smooth curves"
+          },
+          {
+            "zh": "平頂式的混凝土陸頂",
+            "en": "Flat concrete roof top"
+          },
+          {
+            "zh": "歇山頂式的重簷結構",
+            "en": "Double-eave hip-and-gable roof structure"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "屋脊兩端如燕子尾巴般陡峭上揚，代表尊貴與功名地位。",
+        "hint_en": "The roof ridge ends flare upward dramatically like a swallow's tail, signifying high official status."
+      },
+      "culture_card": {
+        "zh": "金門古厝屋脊主要分「燕尾」與「馬背」。古代等級森嚴，「燕尾脊」（高翹上揚）僅限舉人、官宦或宗祠使用；一般平民百姓的民居則多使用曲面圓潤的「馬背脊」。",
+        "en": "Traditional Kinmen rooflines fall into 'Swallowtail' and 'Saddleback' styles. Class rules dictated that upturned Swallowtail ridges were strictly reserved for officials, scholars, and ancestral shrines, while commoners used Saddleback roofs."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門",
+        "en": "Kinmen"
+      },
+      "area": {
+        "zh": "金沙鎮",
+        "en": "Jinsha Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門各地隨處可見姿態各異的「風獅爺」，請問當初金門居民廣設風獅爺的最主要歷史與自然原因是什麼？",
+        "q_en": "Distinctive Wind Lion Gods are scattered across Kinmen. What was the primary historical and environmental reason for locals to erect them?",
+        "options": [
+          {
+            "zh": "防禦東北季風引起的風沙與鎮煞",
+            "en": "To ward off strong monsoonal sandstorms and evil spirits"
+          },
+          {
+            "zh": "驅逐入侵海賊並作為海防地標",
+            "en": "To repel pirate invasions and serve as coastal markers"
+          },
+          {
+            "zh": "祈求農作物雨水充足與防止洪水",
+            "en": "To pray for abundant rainfall and prevent floods"
+          },
+          {
+            "zh": "標示各姓氏宗族村落的領地界線",
+            "en": "To demarcate territorial boundaries of family clans"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "明清時期金門因大量伐木導致森林破壞，每逢秋冬便承受強烈風沙襲擊。",
+        "hint_en": "Deforestation during the Ming and Qing dynasties left Kinmen exposed to harsh seasonal winds."
+      },
+      "culture_card": {
+        "zh": "風獅爺是金門的守護神。由於昔日砍伐森林造船及兵禍，導致金門林木盡失，狂風沙暴肆虐。居民因而設立風獅爺以鎮風止煞，逐漸演變為在地獨特的民間信仰與人文景觀。",
+        "en": "Wind Lion Gods serve as Kinmen's village guardians. Severe deforestation in history left the island vulnerable to violent monsoons and sandstorms. Villagers erected these statues to appease the wind gods, creating a unique local cultural tradition."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門",
+        "en": "Kinmen"
+      },
+      "area": {
+        "zh": "金寧鄉",
+        "en": "Jinning Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1950年代胡璉將軍在金門推行「以高粱換米」政策，奠定了金門高粱酒的產業基礎。當時推動此政策的核心動機為何？",
+        "q_en": "In the 1950s, General Hu Lien promoted the 'exchange sorghum for rice' policy in Kinmen. What was the core motivation behind this strategy?",
+        "options": [
+          {
+            "zh": "解決糧食短缺與燃料匱乏雙重問題",
+            "en": "To resolve dual shortages of food and cooking fuel"
+          },
+          {
+            "zh": "外銷高粱酒至歐美賺取外匯物資",
+            "en": "To export sorghum liquor to Western nations for foreign exchange"
+          },
+          {
+            "zh": "改善當地土壤使其適合栽種水稻",
+            "en": "To rehabilitate local soil for future rice cultivation"
+          },
+          {
+            "zh": "配合軍方進行抗旱農業實驗轉型",
+            "en": "To conduct military agricultural experiments on drought resistance"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "金門土壤貧瘠缺水，但高粱耐悍，釀酒後的剩餘高粱桿還可以拿來當作炊煮的柴火。",
+        "hint_en": "Kinmen's soil was arid; sorghum was drought-resistant, and its leftover stalks provided much-needed firewood."
+      },
+      "culture_card": {
+        "zh": "胡璉將軍發現金門土地貧瘠適合種高粱，便鼓勵農民種高粱換取等值大米。釀酒後的高粱桿還可做做燃料，解決了軍民吃米與燒柴的難題，同時創立了享譽國際的金門高粱酒產業。",
+        "en": "General Hu Lien encouraged farmers to grow drought-resistant sorghum in exchange for imported rice. The distilled sorghum yielded famous liquor, while the dry stalks served as cooking fuel, solving crucial food and energy crises."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門鋼刀",
+        "en": "Kinmen Knife"
+      },
+      "area": {
+        "zh": "金寧鄉",
+        "en": "Jinning Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "享譽中外的金門鋼刀以堅固耐用著稱。請問金門鐵匠最初是用什麼特殊的原料來打造這些高品質的菜刀？",
+        "q_en": "Kinmen steel knives are world-famous for their durability. What unique raw material did Kinmen blacksmiths originally use to forge them?",
+        "options": [
+          {
+            "zh": "砲擊留下的廢棄鋼彈殼",
+            "en": "Spent steel artillery shells left from bombardments"
+          },
+          {
+            "zh": "沈沒軍艦拆卸的鋼鐵船板",
+            "en": "Steel plates salvaged from sunken warships"
+          },
+          {
+            "zh": "舊式鐵路淘汰的車軌鋼條",
+            "en": "Discarded steel rails from old railway tracks"
+          },
+          {
+            "zh": "明代海防遺留的古青銅砲",
+            "en": "Ancient bronze cannons left over from Ming dynasty coastal forts"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這項特色與「八二三砲戰」及後續幾十年的單打雙不打歷史背景密不可分。",
+        "hint_en": "This specialty is closely linked to the 823 Artillery Battle and decades of cross-strait shelling."
+      },
+      "culture_card": {
+        "zh": "金門在歷次砲戰中承受了數十萬發砲彈。在地鐵匠發現砲彈殼鋼質極為優良、堅硬耐磨，便將廢棄彈殼鍛造為家用菜刀，「金門鋼刀」因而成為轉化戰爭痕跡為和平實用工藝的代表物。",
+        "en": "Hundreds of thousands of artillery shells rained on Kinmen during cross-strait conflicts. Local blacksmiths recycled the high-grade steel from spent shell casings into exceptional kitchen knives, transforming war debris into world-renowned craft objects."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "水頭聚落",
+        "en": "Shuitou Village"
+      },
+      "area": {
+        "zh": "金城鎮",
+        "en": "Jincheng Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門水頭聚落興建了許多中西合璧的「洋樓」，如著名的得月樓。這些精美洋樓的主要資金來源為何？",
+        "q_en": "Shuitou Village in Kinmen features many blended Western-style houses like Deyue Tower. What was the main source of funding for these grand buildings?",
+        "options": [
+          {
+            "zh": "僑民在東南亞經商致富後寄回的僑匯",
+            "en": "Remittances sent back by overseas emigrants who became wealthy in Southeast Asia"
+          },
+          {
+            "zh": "明清兩代朝廷頒發的功名獎勵金",
+            "en": "Imperial monetary rewards granted for academic degrees during Ming and Qing dynasties"
+          },
+          {
+            "zh": "國軍駐紮期間發放的地主土地補償",
+            "en": "Land compensation paid to local landlords during military occupation"
+          },
+          {
+            "zh": "清末開放通商口岸後的關稅稅收",
+            "en": "Customs revenue generated after treaty ports opened in the late Qing dynasty"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "金門是著名的僑鄉，許多鄉親在19世紀末至20世紀初下南洋（如新加坡、馬來西亞）打拼。",
+        "hint_en": "Kinmen is a renowned hometown for overseas Chinese who migrated to Nanyang (Southeast Asia) to make their fortunes."
+      },
+      "culture_card": {
+        "zh": "清末民初許多金門人赴東南亞淘金（俗稱「下南洋」），經商致富後將資金寄回故鄉興建大厝與洋樓。「得月樓」不僅展現巴洛克與閩南建築融合之美，更具備防範強盜劫掠的防禦槍樓功能。",
+        "en": "In the late 19th and early 20th centuries, many Kinmen locals migrated to Southeast Asia. Successful merchants remitted funds home to build Western-style 'Yanglou'. Deyue Tower stands out for its fusion of baroque and Minnan design, equipped with gun ports for defense against pirates."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "中秋博狀元餅",
+        "en": "Mid-Autumn Mooncake Dice Game"
+      },
+      "area": {
+        "zh": "金門縣",
+        "en": "Kinmen County"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門地區每逢中秋節都會舉辦盛大的「博狀元餅」民俗活動。根據傳統典故，這項骰子遊戲最初由誰發明以撫慰士兵鄉愁？",
+        "q_en": "During Mid-Autumn Festival, Kinmen holds the 'Mooncake Dice Game'. According to folklore, who originally created this game to relieve soldiers' homesickness?",
+        "options": [
+          {
+            "zh": "鄭成功部將洪旭",
+            "en": "Hong Xu, a general under Koxinga (Zheng Chenggong)"
+          },
+          {
+            "zh": "施琅將軍",
+            "en": "General Shi Lang"
+          },
+          {
+            "zh": "戚繼光將軍",
+            "en": "General Qi Jiguang"
+          },
+          {
+            "zh": "周德興侯爵",
+            "en": "Marquis Zhou Dexing"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這項活動源於明末清初鄭成功以金門、廈門為反清復明基地時期。",
+        "hint_en": "This tradition originated during the late Ming dynasty when Koxinga used Kinmen and Xiamen as military bases."
+      },
+      "culture_card": {
+        "zh": "相傳明末鄭成功駐守金門時，部將洪旭為撫慰中秋佳節思鄉的離妻別子之情，發明了投擲骰子競爭狀元、榜眼等科舉頭銜餅食的遊戲，此俗延續至今成為金門最具代表性的中秋傳統。",
+        "en": "Legend has it that Hong Xu, a commander under Koxinga, invented this mooncake dice game during Mid-Autumn Festival to soothe homesick soldiers stationed in Kinmen. Players roll six dice to win cakes named after traditional imperial exam titles."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "山后民俗文化村",
+        "en": "Shanhou Folk Culture Village"
+      },
+      "area": {
+        "zh": "金沙鎮",
+        "en": "Jinsha Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "在金門閩南傳統建築中，屋頂屋脊的型態有嚴格規範。傳統上，只有具備什麼條件的家族屋舍才能興建翹首的「燕尾脊」？",
+        "q_en": "In Kinmen's traditional Minnan architecture, roof ridge styles followed strict rules. Traditionally, which requirement allowed a family to build a flared 'swallowtail roof'?",
+        "options": [
+          {
+            "zh": "家族成員曾考取科舉功名或官職",
+            "en": "Family members who passed imperial civil service exams or held official posts"
+          },
+          {
+            "zh": "擁有百畝以上土地的當地首富",
+            "en": "The wealthiest locals owning over a hundred acres of land"
+          },
+          {
+            "zh": "村落中擔任宗族族長或長老者",
+            "en": "Appointed clan leaders or village elders"
+          },
+          {
+            "zh": "曾捐資興建宮廟與學堂的慈善家",
+            "en": "Philanthropists who funded local temples and academies"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "封建時代建築規制嚴格，屋脊形狀（燕尾脊與馬背）象徵著屋主的社會階級地位。",
+        "hint_en": "Feudal building codes were strict; ridge shapes (swallowtail vs. saddleback) indicated social status."
+      },
+      "culture_card": {
+        "zh": "閩南傳統建築中，「燕尾脊」屋脊兩端如燕尾般向上昂起，唯有考取功名或獲授官職者的宅第或廟宇祠堂方能建造；平民百姓的住宅屋脊則多採用較為圓潤平緩的「馬背」型態。",
+        "en": "In traditional Minnan architecture, the upward-curved 'swallowtail roof' was reserved exclusively for homes of imperial scholars, government officials, or temples/ancestral halls. Commoners' houses used rounded 'saddleback' ridges."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "慈湖海岸",
+        "en": "Cihu Coastline"
+      },
+      "area": {
+        "zh": "金寧鄉",
+        "en": "Jinning Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門海岸線常可看見一排排傾斜面向海洋的鐵軌樁「軌條砦」。在軍事防衛上，這些軌條砦的主要功能是什麼？",
+        "q_en": "Along Kinmen's coastlines, rows of angled steel rail stakes called 'Gui-tiao-zhai' are visible. What was their primary military function?",
+        "options": [
+          {
+            "zh": "於漲潮時刺穿並阻擋敵方登陸艇",
+            "en": "To impale and obstruct enemy landing craft during high tide"
+          },
+          {
+            "zh": "攔截海上漂流的敵軍水雷與物資",
+            "en": "To intercept drifting naval mines and enemy supplies"
+          },
+          {
+            "zh": "作為夜間海岸守衛的射擊參考座標",
+            "en": "To serve as target coordinates for night-watch gunners"
+          },
+          {
+            "zh": "防止海岸沙灘遭海浪侵蝕而坍塌",
+            "en": "To prevent coastal beach erosion from wave action"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這些鐵軌截段經削尖後斜插於水泥底座上，呈45度角朝向大海。",
+        "hint_en": "These cut railroad tracks were sharpened and fixed into concrete bases at a 45-degree angle facing the ocean."
+      },
+      "culture_card": {
+        "zh": "「軌條砦」是金門海岸特殊的戰地景觀。國軍將廢棄鐵軌裁切成段並削尖，傾斜45度嵌入混凝土塊中佈置於潮間帶。當敵軍登陸艇在高潮時欲強行靠岸，船底就會被隱沒在水下的尖銳鐵軌刺穿破壞。",
+        "en": "Gui-tiao-zhai (anti-landing spikes) are iconic battlefield installations along Kinmen's coast. Cut steel rails were sharpened and embedded into concrete blocks facing seaward. During high tide, these submerged spikes would breach the hulls of invading landing vessels."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金城老街",
+        "en": "Jincheng Old Street"
+      },
+      "area": {
+        "zh": "金城鎮",
+        "en": "Jincheng Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "來到金門必嘗的名勝美食「廣東粥」，其煮法與台灣本島的稀飯極為不同。金門廣東粥最顯著的傳統烹調特色是什麼？",
+        "q_en": "A must-try dish in Kinmen is Guangdong Porridge, which differs greatly from Taiwan island's congee. What is its most distinctive cooking characteristic?",
+        "options": [
+          {
+            "zh": "將米粒大火熬煮至完全融化無粒感",
+            "en": "Boiling rice over high heat until grains completely dissolve into a smooth stock"
+          },
+          {
+            "zh": "加入高粱酒與羊肉長時間燉煮",
+            "en": "Simmering with sorghum liquor and mutton for extended hours"
+          },
+          {
+            "zh": "以麵粉取代米粒製作成濃稠糊狀",
+            "en": "Substituting wheat flour for rice grains to create a thick paste"
+          },
+          {
+            "zh": "煮熟後加冰塊做成冷食甜粥",
+            "en": "Chilling cooked porridge with ice cubes to serve as a sweet cold dessert"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "金門人常稱廣東粥為「粥無米」，吃的時候需要用湯匙舀著喝。",
+        "hint_en": "Locals describe this congee as 'porridge without grains', meant to be supped smoothly with a spoon."
+      },
+      "culture_card": {
+        "zh": "金門廣東粥承襲廣東順德的做法，將白米長時間滾煮至米粒徹底化開融合於湯汁中，稱為「糜」。享用時加入豬肉丸、豬肝、雞蛋與肉片，並搭配現炸香酥油條沾著吃，是在地標誌性的早餐飲食文化。",
+        "en": "Kinmen Guangdong Porridge inherits Shunde culinary techniques, boiling rice until the grains dissolve entirely into a creamy liquid broth known as 'Mi'. Served with pork meatballs, liver, egg, and crispy fried dough sticks (Youtiao), it is an iconic local breakfast standard."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "蔡厝古道",
+        "en": "Caicuo Ancient Trail"
+      },
+      "area": {
+        "zh": "金沙鎮",
+        "en": "Jinsha Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門傳統美食「擦餅」（潤餅）的由來有一段溫馨典故。相傳是明代哪位勤政文官的妻子，為了讓忙於公務無暇用膳的丈夫能邊握筆邊用餐而發明的？",
+        "q_en": "Kinmen's traditional popiah (thin spring rolls) has a touching back-story. Legend says whose wife invented it so her busy government official husband could eat while writing?",
+        "options": [
+          {
+            "zh": "蔡復一",
+            "en": "Cai Fuyi"
+          },
+          {
+            "zh": "丘葵",
+            "en": "Qiu Kui"
+          },
+          {
+            "zh": "許獬",
+            "en": "Xu Xie"
+          },
+          {
+            "zh": "盧若騰",
+            "en": "Lu Ruoteng"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這位明代名臣出生於金門蔡厝，曾官至總督，因日夜勤於朝政而名留青史。",
+        "hint_en": "This famous Ming dynasty statesman hailed from Caicuo, Kinmen, serving as Viceroy and renowned for his endless devotion to duty."
+      },
+      "culture_card": {
+        "zh": "明代金門名臣蔡復一公務繁重，常廢寢忘食。其妻心疼丈夫，遂將麵粉烘烤成薄餅皮，包入切細的各式蔬菜與肉絲捲成條狀，讓蔡復一能一手握筆批公文、一手拿著食用。這項傳統美食在金門便被稱為「擦餅」或「七餅」。",
+        "en": "During the Ming Dynasty, official Cai Fuyi was so overworked he often skipped meals. His caring wife made thin flour wrappers filled with finely sliced vegetables and meat, rolling them so he could hold paper with one hand and eat with the other. This became Kinmen's signature Popiah ('Cabiang')."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門縣",
+        "en": "Kinmen County"
+      },
+      "area": {
+        "zh": "金門縣",
+        "en": "Kinmen County"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "明朝洪武二十年（1387年），江夏侯周德興在此築城設防，並取名為「金門」。請問「金門」這個名稱的背後寓意為何？",
+        "q_en": "In 1387 during the Ming Dynasty, Marquis Zhou Dexing built fortifications here and named it 'Kinmen'. What is the symbolic meaning behind the name 'Kinmen'?",
+        "options": [
+          {
+            "zh": "固若金湯，雄鎮海門",
+            "en": "Impregnable as gold, majestically guarding the maritime gate"
+          },
+          {
+            "zh": "金沙遍地，富貴之門",
+            "en": "Golden sands everywhere, the doorway to wealth"
+          },
+          {
+            "zh": "金龍盤繞，紫氣東門",
+            "en": "Golden dragons encircling, the eastern gate of auspicious omen"
+          },
+          {
+            "zh": "金光閃耀，門庭若市",
+            "en": "Shining in gold, a bustling gateway of endless traffic"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這個名稱強調了該島對於東南沿海海防的重要戰略屏障地位。",
+        "hint_en": "The name emphasizes the island's vital strategic position as a fortress safeguarding the southeastern coast."
+      },
+      "culture_card": {
+        "zh": "明太祖朱元璋命江夏侯周德興籌設東南海防，於浯洲（金門舊稱）建城防備倭寇。因其地形險要，具備「固若金湯，雄鎮海門」之勢，遂命名為「金門城」，此即「金門」名稱之歷史由來。",
+        "en": "In 1387, Emperor Zhu Yuanzhang dispatched Marquis Zhou Dexing to reinforce coastal defenses against pirates. Recognizing Wuzhou's strategic value, Zhou fortified the island and named it 'Kinmen', abbreviated from 'Impregnable as gold, guarding the sea gate'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "水頭聚落",
+        "en": "Shuitou Village"
+      },
+      "area": {
+        "zh": "金門",
+        "en": "Kinmen"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門因常年遭受強烈東北季風吹襲，居民自明清時期起便會在村落重要出入口設置「風獅爺」。請問風獅爺在在地傳統民俗信仰中最主要的侍奉功能為何？",
+        "q_en": "Due to strong year-round northeast monsoon winds, residents in Kinmen have set up Wind Lion Gods at village entrances since the Ming and Qing dynasties. What is their primary traditional spiritual purpose?",
+        "options": [
+          {
+            "zh": "鎮風辟邪與守護村落",
+            "en": "Warding off wind and evil spirits"
+          },
+          {
+            "zh": "祈求降雨與農業豐收",
+            "en": "Praying for rain and bountiful harvests"
+          },
+          {
+            "zh": "招財進寶與商業繁榮",
+            "en": "Attracting wealth and business prosperity"
+          },
+          {
+            "zh": "庇佑考生金榜題名",
+            "en": "Blessing students with exam success"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與金門特殊的地理環境及嚴重的風害有關。",
+        "hint_en": "It is related to Kinmen's unique geography and severe wind damage."
+      },
+      "culture_card": {
+        "zh": "風獅爺是金門獨特的村落守護神。由於早期金門森林遭砍伐殆盡，季風夾帶飛砂害慘居民，因而立石獅以鎮風煞，逐漸演變為具備防邪、鎮煞與守護村落安全信仰的在地象徵。",
+        "en": "The Wind Lion God is a unique village guardian in Kinmen. Deforestation in early times led to severe sandstorms from monsoons, prompting locals to set up stone lions to suppress the wind, which evolved into a key cultural icon."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "得月樓",
+        "en": "Deyue Gun Tower"
+      },
+      "area": {
+        "zh": "金門",
+        "en": "Kinmen"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "水頭聚落著名的「得月樓」建於1931年，由出洋致富的鄉賢捐建。這座高聳的洋樓建築附設防禦槍樓，在當時主要是為了抵禦何種威脅而興建？",
+        "q_en": "Built in 1931 by wealthy overseas emigrants, the iconic Deyue Gun Tower in Shuitou Village features defensive gun ports. What primary threat was it built to defend against?",
+        "options": [
+          {
+            "zh": "沿海強盜與海賊劫掠",
+            "en": "Coastal pirates and bandits"
+          },
+          {
+            "zh": "強烈颱風與海水倒灌",
+            "en": "Severe typhoons and storm surges"
+          },
+          {
+            "zh": "敵對姓氏宗族的械鬥",
+            "en": "Armed conflicts between rival clans"
+          },
+          {
+            "zh": "外籍殖民軍隊的入侵",
+            "en": "Invasions by foreign colonial forces"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "當時南洋僑民寄錢回鄉顯赫，容易吸引賊人覬覦。",
+        "hint_en": "Remittances sent back by successful overseas emigrants made villages targets for criminals."
+      },
+      "culture_card": {
+        "zh": "得月樓由金門僑商黃輝煌出資興建，當時金門治安不佳、盜匪猖獗，因此建築設有密閉槍眼、地下逃生通道與坑道防禦構造，是金門僑鄉文化與防禦建築的經典代表。",
+        "en": "Funded by overseas merchant Huang Hui-huang, Deyue Tower was built during a period of rampant piracy. It features gun ports and escape tunnels, epitomizing Kinmen's diaspora defense architecture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門酒廠",
+        "en": "Kinmen Kaoliang Liquor Inc."
+      },
+      "area": {
+        "zh": "金門",
+        "en": "Kinmen"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1950年代金門推行「用高粱換稻米」政策，鼓勵農民種植耐旱的高粱以維持糧食供應。這項軍政時期推動的農藝政策，無意間催生了金門哪項知名產業？",
+        "q_en": "In the 1950s, Kinmen implemented the 'Sorghum for Rice' policy, encouraging farmers to grow drought-resistant sorghum. Which famous local industry was unintentionally birthed by this military-era policy?",
+        "options": [
+          {
+            "zh": "金門高粱酒釀造業",
+            "en": "Kinmen Kaoliang Liquor brewing"
+          },
+          {
+            "zh": "手工高粱麵線產業",
+            "en": "Handmade sorghum noodle production"
+          },
+          {
+            "zh": "高粱牛肉乾加工業",
+            "en": "Sorghum beef jerky processing"
+          },
+          {
+            "zh": "高粱貢糖製造業",
+            "en": "Sorghum peanut candy manufacturing"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "胡璉將軍推動此政策，既解決糧食問題又籌措軍費。",
+        "hint_en": "General Hu Lien promoted this policy to solve food shortages and raise military funds."
+      },
+      "culture_card": {
+        "zh": "1950年代金門防衛司令官胡璉將軍考量金門土壤貧瘠缺水，鼓勵居民種植耐旱高粱，並由軍方購置釀酒，換取同等重量白米給農民。此舉奠定了金門高粱酒產業的蓬勃發展。",
+        "en": "In the 1950s, General Hu Lien encouraged farmers to grow drought-resistant sorghum, trading it for equal weights of rice. This initiative established Kinmen's world-renowned Kaoliang liquor industry."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門鋼刀廠",
+        "en": "Kinmen Knife Factory"
+      },
+      "area": {
+        "zh": "金門",
+        "en": "Kinmen"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門極具特色的名產「金門鋼刀」遠近馳名，製刀師傅利用卓越工藝打造高品質刀具。請問製作這種鋼刀最經典的原始鋼鐵材料來源為何？",
+        "q_en": "Famous worldwide for their sharpness and durability, Kinmen steel knives are crafted using legendary blacksmith techniques. What is the classic source of raw steel for these knives?",
+        "options": [
+          {
+            "zh": "八二三砲戰的軍用砲彈殼",
+            "en": "Artillery shell casings from the Aug 23 Artillery Battle"
+          },
+          {
+            "zh": "沉沒古商船的沉船鐵材",
+            "en": "Iron salvaged from ancient sunken merchant ships"
+          },
+          {
+            "zh": "廢棄的退役國軍坦克裝甲",
+            "en": "Armor plates from decommissioned military tanks"
+          },
+          {
+            "zh": "開鑿戰地坑道廢棄的鐵軌",
+            "en": "Discarded railway tracks from tunnel construction"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "來自冷戰對峙時期對岸打過來的數十萬發砲彈。",
+        "hint_en": "They come from hundreds of thousands of artillery shells fired during the Cold War confrontation."
+      },
+      "culture_card": {
+        "zh": "金門鋼刀早期採用八二三砲戰時期中國大陸射擊金門的砲彈（特別是宣傳彈）殼鍛造。由於彈殼鋼質極為精良優質，打造出的刀具堅固耐用，成為轉化戰爭痕跡為文化工藝的代表。",
+        "en": "Kinmen knives were originally forged from steel artillery shells fired at Kinmen during the 1958 Aug 23 Artillery Battle. The high-grade steel makes exceptionally durable knives, transforming symbols of war into crafts."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "瓊林聚落",
+        "en": "Qionglin Village"
+      },
+      "area": {
+        "zh": "金門",
+        "en": "Kinmen"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "瓊林聚落是金門最具代表性的傳統宗族聚落之一，保存了豐富的國定古蹟與家廟宗祠文化。請問瓊林聚落歷史上主要以哪一個姓氏的宗族族人為主體？",
+        "q_en": "Qionglin Village is one of Kinmen's most iconic clan settlements, featuring well-preserved ancestral shrines and national monuments. Which surname represents the primary clan residing here?",
+        "options": [
+          {
+            "zh": "蔡氏宗族",
+            "en": "Cai (Tsai) Clan"
+          },
+          {
+            "zh": "陳氏宗族",
+            "en": "Chen Clan"
+          },
+          {
+            "zh": "李氏宗族",
+            "en": "Li Clan"
+          },
+          {
+            "zh": "王氏宗族",
+            "en": "Wang Clan"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "明熹宗曾賜名「瓊林」，聚落內有「七房八祠」著名景觀。",
+        "hint_en": "Emperor Tianqi of Ming bestowed the name 'Qionglin'; it is famous for 'seven branches and eight shrines'."
+      },
+      "culture_card": {
+        "zh": "瓊林原名「平林」，因明朝時期蔡獻臣文采卓越，明熹宗御賜御名改為「瓊林」。聚落內以蔡氏宗親為主，擁有多座規格嚴謹的家廟宗祠，每年春秋兩季祭祖儀式保留完整閩南古禮。",
+        "en": "Originally named Pinglin, it was renamed Qionglin by Ming Emperor Tianqi to honor scholar Cai Xian-chen. Dominated by the Cai clan, it preserves grand ancestral shrines and classic Minnan sacrificial rituals."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "邱良功母節孝坊",
+        "en": "Arch of Qiu Liang-gong's Mother"
+      },
+      "area": {
+        "zh": "金門",
+        "en": "Kinmen"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "傳統金門閩南聚落中，民居屋頂常見「燕尾脊」與「馬背」造型。在古時封建制度與禮制規範下，能夠興建昂揚翹起之「燕尾脊」的屋主多半具備何種身分？",
+        "q_en": "Traditional Minnan architecture in Kinmen features 'Swallowtail' and 'Saddleback' roofs. Under ancient feudal laws, which status allowed homeowners to construct a high-curved 'Swallowtail' roof?",
+        "options": [
+          {
+            "zh": "考取功名官爵或中舉者",
+            "en": "Scholars passing imperial exams or government officials"
+          },
+          {
+            "zh": "累積巨額財富的在地商人",
+            "en": "Local merchants who accumulated immense wealth"
+          },
+          {
+            "zh": "擁有廣大農田的土地地主",
+            "en": "Landlords owning extensive agricultural land"
+          },
+          {
+            "zh": "擔任寺廟主持的出家僧侶",
+            "en": "Buddhist monks serving as temple abbot"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "屬於朝廷封建禮制中對科舉功名者的專屬榮譽象徵。",
+        "hint_en": "It was an exclusive honor under imperial law for those who succeeded in civil service exams."
+      },
+      "culture_card": {
+        "zh": "在閩南建築禮制中，「燕尾脊」代表極高社會地位，僅有中舉考取功名者或官員宅第、宗祠寺廟方能興建；一般平民百姓住宅則僅能使用圓潤的「馬背」屋脊。",
+        "en": "In traditional Minnan architecture, the curved Swallowtail roof signified high rank and was reserved for officials, imperial exam passers, and shrines, while commoners used rounded Saddleback roofs."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金城老街",
+        "en": "Jincheng Old Street"
+      },
+      "area": {
+        "zh": "金門",
+        "en": "Kinmen"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門在地傳統美食「廣東粥」以「見米不見米」的名號聞名遐邇。這種將白米熬煮至徹底融於湯汁中的特殊飲食文化，在當地傳統上通常被稱作什麼？",
+        "q_en": "Kinmen's famous local dish 'Cantonese Porridge' is known for 'seeing no rice grains'. What is the traditional local term used to describe this ultra-smooth, fully dissolved rice porridge?",
+        "options": [
+          {
+            "zh": "粥糜",
+            "en": "Zhou Mi (Rice Congee Puree)"
+          },
+          {
+            "zh": "米糊",
+            "en": "Mi Hu (Rice Paste)"
+          },
+          {
+            "zh": "泡飯",
+            "en": "Pao Fan (Soup Rice)"
+          },
+          {
+            "zh": "稀飯",
+            "en": "Xi Fan (Thin Rice Soup)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "形容將米粒熬煮至糜爛融化的精緻食藝狀態。",
+        "hint_en": "Refers to the state where rice is simmered until completely broken down into broth."
+      },
+      "culture_card": {
+        "zh": "金門廣東粥講究「粥糜」技藝，將大米加入高湯長時間大火熬煮至米粒完全化開無形，搭配肉丸、豬肝、魚片與炸油條食用，是金門深具代表性的傳統早點飲食。",
+        "en": "Kinmen Cantonese Porridge emphasizes the art of 'Zhou Mi', simmering rice in broth until grains dissolve completely. Served with meatballs, liver, fish, and fried dough sticks, it's a signature breakfast."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北山播音牆",
+        "en": "Beishan Broadcast Wall"
+      },
+      "area": {
+        "zh": "金門",
+        "en": "Kinmen"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於金門古寧頭地區的「北山播音牆」，在冷戰軍事對峙時期是極重要的心理戰前線。當時播音牆最常播放哪一位著名華語女歌手的歌聲與喊話內容？",
+        "q_en": "Located in Guningtou, the Beishan Broadcast Wall was a critical psychological warfare outpost during the Cold War. Whose iconic voice was most frequently broadcast across the strait to Mainland China?",
+        "options": [
+          {
+            "zh": "鄧麗君",
+            "en": "Teresa Teng"
+          },
+          {
+            "zh": "鳳飛飛",
+            "en": "Fong Fei-fei"
+          },
+          {
+            "zh": "蔡琴",
+            "en": "Tsai Chin"
+          },
+          {
+            "zh": "江蕙",
+            "en": "Jody Chiang"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "素有「軍中情人」之稱，歌聲甜美享譽海內外。",
+        "hint_en": "Known as the 'Sweetheart of the Armed Forces', famous for her sweet vocals worldwide."
+      },
+      "culture_card": {
+        "zh": "北山播音牆設有48顆大喇叭，聲音可穿透海岸傳達數十公里。冷戰期間由著名歌手鄧麗君錄製心戰廣播詞並播放《甜蜜蜜》等歌曲，向對岸展開柔性心戰喊話。",
+        "en": "Equipped with 48 huge loudspeakers, the Beishan Broadcast Wall transmitted voice messages and classic hits like 'Tian Mi Mi' by Teresa Teng across the sea as part of Cold War psychological warfare."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "翟山坑道",
+        "en": "Zhaishan Tunnel"
+      },
+      "area": {
+        "zh": "金門",
+        "en": "Kinmen"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "國軍在八二三砲戰後開鑿的「翟山坑道」，是一座深入花崗岩地層的戰備水道工程。這座地底坑道在冷戰時期興建的最核心軍事防衛功能是什麼？",
+        "q_en": "Excavated into solid granite after the 1958 artillery battle, Zhaishan Tunnel is a legendary underground military waterway. What was its core strategic purpose during the Cold War?",
+        "options": [
+          {
+            "zh": "供小艇進入掩蔽與裝卸補給物資",
+            "en": "Providing shelter and supply unloading for small naval craft"
+          },
+          {
+            "zh": "秘密儲存核生化戰略武器",
+            "en": "Secretly storing nuclear and chemical weapons"
+          },
+          {
+            "zh": "設立戰時最高指揮官臨時官邸",
+            "en": "Serving as an underground bunker for the commander-in-chief"
+          },
+          {
+            "zh": "設置大型雷達追蹤敵軍艦隊",
+            "en": "Housing long-range radar to track enemy naval fleets"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與坑道內部設計呈「A」字型的水道通道有關。",
+        "hint_en": "Related to the 'A'-shaped internal water trench designed for naval transport vessels."
+      },
+      "culture_card": {
+        "zh": "翟山坑道於1963年動工，耗時3年開鑿完成。坑道內含A字型水道，能容納42艘小艇駛入掩蔽，避免國軍補給船隻在海面上補給時遭遇敵方砲火猛烈轟炸。",
+        "en": "Construction of Zhaishan Tunnel began in 1963. Its A-shaped waterway accommodated up to 42 supply boats, protecting naval transport operations from enemy artillery fire along the open coast."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "浯島城隍廟",
+        "en": "Wudao City God Temple"
+      },
+      "area": {
+        "zh": "金門",
+        "en": "Kinmen"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門每年農曆四月十二日都會舉辦盛大的「浯島城隍迎城隍」繞境慶典，吸引萬千信眾參與。這項百年民俗活動最初是為了紀念歷史上的何種事件？",
+        "q_en": "Every year on the 12th day of the 4th lunar month, Kinmen holds the grand 'Wudao City God Parade'. What historical event does this centuries-old religious celebration originally commemorate?",
+        "options": [
+          {
+            "zh": "清代總兵署署治與城隍遷治後浦",
+            "en": "The relocation of the military headquarters and City God to Houpu in the Qing dynasty"
+          },
+          {
+            "zh": "成功擊退海盜圍攻的宗教奇蹟",
+            "en": "A religious miracle celebrating the defeat of invading pirate fleets"
+          },
+          {
+            "zh": "化解當地嚴重鼠疫的祈福感恩",
+            "en": "Gratitude for dispelling a severe local bubonic plague"
+          },
+          {
+            "zh": "明朝正式設置金門守禦千戶所",
+            "en": "The official establishment of the Kinmen Fort Battalion during the Ming Dynasty"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "與康熙年間金門總兵將政治中心轉移至後浦（今金城）有關。",
+        "hint_en": "It relates to the Qing General relocating the administrative capital to Houpu (now Jincheng)."
+      },
+      "culture_card": {
+        "zh": "金門每年農曆四月十二日都會舉辦盛大的「浯島城隍迎城隍」繞境慶典，吸引萬千信眾參與。這項百年民俗活動最初是為了紀念歷史上的何種事件？",
+        "en": "Every year on the 12th day of the 4th lunar month, Kinmen holds the grand 'Wudao City God Parade'. What historical event does this centuries-old religious celebration originally commemorate?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門風獅爺",
+        "en": "Kinmen Wind Lion God"
+      },
+      "area": {
+        "zh": "金門縣",
+        "en": "Kinmen County"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門聚落中常見造型各異的「風獅爺」，請問當初居民大量設立風獅爺的最主要歷史原因為何？",
+        "q_en": "Distinctive Wind Lion Gods are found across Kinmen. What was the primary historical reason locals erected them?",
+        "options": [
+          {
+            "zh": "鎮壓強勁東北季風與風沙",
+            "en": "To suppress strong northeast winds and sandstorms"
+          },
+          {
+            "zh": "祈求海上漁獲豐收滿載",
+            "en": "To pray for bountiful fishing harvests at sea"
+          },
+          {
+            "zh": "紀念抗清名將鄭成功功績",
+            "en": "To commemorate General Koxinga's historical deeds"
+          },
+          {
+            "zh": "防範山林火災與野獸侵襲",
+            "en": "To prevent wildfire outbreaks and wild animal attacks"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "金門因早期森林伐盡加上地形平坦，冬天風沙極大。",
+        "hint_en": "Kinmen suffered severe winter dust storms due to historic deforestation and flat terrain."
+      },
+      "culture_card": {
+        "zh": "明清時期金門因砍伐樹木煉鹽及戰亂，致使植被破壞，東北季風帶來嚴重的風沙害。居民遂在村落風口設立「風獅爺」作為鎮風止煞的信仰圖騰。",
+        "en": "During the Ming and Qing dynasties, deforestation and war left Kinmen exposed to brutal northeast monsoons. Villagers erected Wind Lion Gods at windward entrances as spiritual guardians against dust storms."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "得月樓",
+        "en": "Deyue Tower"
+      },
+      "area": {
+        "zh": "水頭聚落",
+        "en": "Shuitou Village"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "水頭聚落著名的「得月樓」是由出海致富的僑民所建，除了展現財力外，該建築還具備哪項核心防禦功能？",
+        "q_en": "The famous Deyue Tower in Shuitou Village was built by wealthy overseas Chinese. Besides displaying wealth, what was its core defense function?",
+        "options": [
+          {
+            "zh": "防範強盜與海盜騷擾襲擊",
+            "en": "Defending against pirates and bandit raids"
+          },
+          {
+            "zh": "作為指引船隻進港的燈塔",
+            "en": "Serving as a lighthouse for incoming ships"
+          },
+          {
+            "zh": "存放大量鴉片與海外商品",
+            "en": "Storing imported opium and overseas trade goods"
+          },
+          {
+            "zh": "提供軍隊緊急避難與駐紮",
+            "en": "Providing emergency shelter for military troops"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1930年代東南亞返鄉華僑富甲一方，常成為沿海匪徒覬覦的目標。",
+        "hint_en": "In the 1930s, rich overseas Chinese returning from Southeast Asia were prime targets for coastal pirates."
+      },
+      "culture_card": {
+        "zh": "得月樓建於1931年，由水頭黃氏僑商建造。當時金門治安不佳，海盜肆虐，因此建造高達11.25公尺的防禦槍樓，設有 gun-holes（槍孔）與暗道以抵禦匪寇。",
+        "en": "Built in 1931 by overseas merchant Huang Xi-yan, Deyue Tower stands 11.25 meters high. Equipped with gun slits and secret escape routes, it was designed to defend the family against rampant pirate raids."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門高粱酒",
+        "en": "Kinmen Kaoliang Liquor"
+      },
+      "area": {
+        "zh": "金城鎮",
+        "en": "Jincheng Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1950年代軍方在金門推行「以糧換酒」政策鼓勵種植高粱，這項歷史決策最初主要是為了解決何種困境？",
+        "q_en": "In the 1950s, the military implemented the 'Grain for Liquor' policy in Kinmen. What crisis was this initiative originally aimed at solving?",
+        "options": [
+          {
+            "zh": "解決糧食短缺與籌措軍費",
+            "en": "Solving food shortages and raising military funds"
+          },
+          {
+            "zh": "外銷歐洲賺取外匯外包",
+            "en": "Exporting to Europe to earn foreign currency"
+          },
+          {
+            "zh": "改善土壤重金屬污染問題",
+            "en": "Remediating heavy metal pollution in local soil"
+          },
+          {
+            "zh": "應對過度肥沃導致的倒伏",
+            "en": "Preventing crop lodging caused by overly fertile soil"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "由胡璉將軍推動，用高粱換取白米，並將釀酒收益留作防衛經費。",
+        "hint_en": "Promoted by General Hu Lian, it exchanged imported rice for locally grown sorghum and funded defense."
+      },
+      "culture_card": {
+        "zh": "1950年代金門土地貧瘠、米糧短缺。司令官胡璉將軍鼓勵農民種植耐旱的高粱，並以等重的大米向農民收購高粱釀酒，既解決了軍民糧食問題，又創立了金門高粱酒產業。",
+        "en": "In the 1950s, General Hu Lian tackled food scarcity on arid Kinmen by encouraging farmers to grow drought-tolerant sorghum. The military traded rice for sorghum to brew liquor, solving food shortages while founding Kinmen's legendary spirits industry."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "博狀元餅",
+        "en": "Mid-Autumn Bo Bing (Mooncake Dice Game)"
+      },
+      "area": {
+        "zh": "金門縣",
+        "en": "Kinmen County"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門獨特的民俗活動「中秋博狀元餅」，相傳最初是明鄭時期哪位將領為紓解駐軍思鄉之情而發明的？",
+        "q_en": "Kinmen's unique Mid-Autumn 'Bo Bing' dice game was reportedly invented during the Ming-Zheng period by which general to soothe homesick soldiers?",
+        "options": [
+          {
+            "zh": "洪旭",
+            "en": "Hong Xu"
+          },
+          {
+            "zh": "施琅",
+            "en": "Shi Lang"
+          },
+          {
+            "zh": "劉國軒",
+            "en": "Liu Guoxuan"
+          },
+          {
+            "zh": "陳永華",
+            "en": "Chen Yonghua"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "他是鄭成功的部將，擔任中提督，金門後浦人。",
+        "hint_en": "He was a general under Koxinga and a native of Houpu, Kinmen."
+      },
+      "culture_card": {
+        "zh": "相傳明鄭時期，鄭成功部將洪旭在金門屯兵時，為撫慰士兵在中秋佳節的思鄉情懷，結合科舉制度發明了「博狀元餅」骰子遊戲，流傳至今成為金門最具代表性的中秋民俗。",
+        "en": "Legend has it that during the Ming Dynasty, General Hong Xu created the Bo Bing dice game based on the imperial examination system. It helped relieve homesickness among stationed troops during Mid-Autumn Festival, becoming a prized local tradition."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "山后民俗文化村",
+        "en": "Shanhou Folk Culture Village"
+      },
+      "area": {
+        "zh": "金沙鎮",
+        "en": "Jinsha Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "山后民俗文化村擁有完整的十八間閩南傳統大厝，這批展現棋盤式規畫的古厝是由哪個氏族出資興建？",
+        "q_en": "Shanhou Folk Culture Village features 18 traditional Minnan courtyard houses in a grid layout. Which family clan funded their construction?",
+        "options": [
+          {
+            "zh": "山后王氏家族",
+            "en": "Shanhou Wang Clan"
+          },
+          {
+            "zh": "珠山薛氏家族",
+            "en": "Zhushan Xue Clan"
+          },
+          {
+            "zh": "水頭黃氏家族",
+            "en": "Shuitou Huang Clan"
+          },
+          {
+            "zh": "瓊林蔡氏家族",
+            "en": "Qionglin Cai Clan"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "旅日僑商王國珍、王壽成父子耗時25年興建並贈予族人。",
+        "hint_en": "Japan-based overseas merchants Wang Guo-zhen and his son spent 25 years building them for their clan."
+      },
+      "culture_card": {
+        "zh": "山后聚落的「十八間」建於清光緒年間（1876-1900年），為旅日僑商王國珍及其子王壽成發跡後，回饋鄉里籌建的族人住宅。包含16棟二落大厝、1棟宗祠與1棟學堂，建築風格極為典雅一致。",
+        "en": "Built between 1876 and 1900, these 18 Minnan residences were funded by Japan-based merchants Wang Guo-zhen and his son. Designed as a unified complex including 16 dual-courtyard houses, an ancestral hall, and a school, they represent peak Minnan architecture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北山播音牆",
+        "en": "Beishan Broadcast Wall"
+      },
+      "area": {
+        "zh": "金寧鄉",
+        "en": "Jinning Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於古寧頭的北山播音牆曾是冷戰前哨站，請問當時心戰喊話經常播放哪位華語軍中情人歌手的歌聲？",
+        "q_en": "The Beishan Broadcast Wall was a Cold War outpost. Whose famous singing voice was frequently played for psychological warfare across the strait?",
+        "options": [
+          {
+            "zh": "鄧麗君",
+            "en": "Teresa Teng"
+          },
+          {
+            "zh": "鳳飛飛",
+            "en": "Fong Fei-fei"
+          },
+          {
+            "zh": "崔苔菁",
+            "en": "Tracy Cui"
+          },
+          {
+            "zh": "江蕙",
+            "en": "Jody Chiang"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "擁有「甜歌后」美譽，曾親赴金門播音站向對岸廣播。",
+        "hint_en": "Known as Asia's eternal pop queen, she personally visited Kinmen to broadcast messages."
+      },
+      "culture_card": {
+        "zh": "北山播音牆建於1967年，設有48組大喇叭，聲波可穿透十幾公里遠直達廈門。冷戰時期常播放鄧麗君的歌曲與喊話，如《甜蜜蜜》、《何日君再來》，是兩岸對峙時期的特殊歷史見證。",
+        "en": "Built in 1967 with 48 giant loudspeakers, the Beishan Broadcast Wall beamed sound up to 10 kilometers across the strait to Xiamen. Teresa Teng's iconic voice and greetings were played regularly as part of psychological warfare operations."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門菜刀",
+        "en": "Kinmen Steel Knives"
+      },
+      "area": {
+        "zh": "金城鎮",
+        "en": "Jincheng Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門著名的特產「金門菜刀」以質地堅硬鋒利著稱，請問當地鋼刀名店最初主要是利用何種原料來鍛造？",
+        "q_en": "Kinmen steel knives are world-famous for their sharpness and durability. What raw material was traditionally used to forge them?",
+        "options": [
+          {
+            "zh": "戰時留下的廢棄單兵砲彈殼",
+            "en": "Artillery shell casings left behind from war"
+          },
+          {
+            "zh": "沈船遺跡提煉的進口鋼材",
+            "en": "Imported steel salvaged from historical shipwrecks"
+          },
+          {
+            "zh": "沉澱於海底的天然鐵礦砂",
+            "en": "Natural iron ore deposits gathered from the seabed"
+          },
+          {
+            "zh": "廢棄戰車與裝甲車的履帶",
+            "en": "Decommissioned caterpillar tracks from military tanks"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "八二三砲戰期間，數十萬發砲彈落入金門，提供了絕佳的高碳鋼原料。",
+        "hint_en": "Hundreds of thousands of artillery shells fired during the 823 Artillery Bombardment supplied high-grade steel."
+      },
+      "culture_card": {
+        "zh": "1958年「八二三砲戰」及後續單打雙不打期間，解放軍向金門發射近百萬發砲彈。金門刀匠（如吳宗山）發現砲彈鋼質極佳，便將廢棄彈殼熔鍛成鋒利耐用的菜刀，變戰火廢棄物為名產。",
+        "en": "During the 1958 823 Artillery Battle and subsequent bi-daily shelling, nearly a million shells rained on Kinmen. Local blacksmiths discovered the steel in these shells was exceptionally strong, transforming war remnants into famous handcrafted kitchen knives."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "古寧頭石蚵文化",
+        "en": "Guningtou Stone Oyster Culture"
+      },
+      "area": {
+        "zh": "金寧鄉",
+        "en": "Jinning Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "古寧頭一帶擁有近四百年的傳統養殖產業「石蚵」，請問這些鮮美石蚵主要是附著在何種介質上生長？",
+        "q_en": "Guningtou has a nearly 400-year history of stone oyster farming. What substrate are these oysters grown on in the tidal flats?",
+        "options": [
+          {
+            "zh": "花崗岩石條",
+            "en": "Granite stone slabs"
+          },
+          {
+            "zh": "竹竿與繩網",
+            "en": "Bamboo poles and rope nets"
+          },
+          {
+            "zh": "水泥養殖柱",
+            "en": "Concrete cultivation pillars"
+          },
+          {
+            "zh": "廢棄木造船板",
+            "en": "Discarded wooden boat planks"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "利用金門在地豐富的硬質石材立於潮間帶，讓蚵苗自然附著。",
+        "hint_en": "Locally quarried durable stone slabs are driven into intertidal mudflats."
+      },
+      "culture_card": {
+        "zh": "金門養蚵已有四百年歷史，蚵農將花崗岩條石豎立於潮間帶泥灘中（稱為「蚵石」），隨潮汐起落讓野生活蚵自然附著生長。石蚵體型較小但肉質緊實Q彈，是金門蚵仔麵線與蚵嗲的核心食材。",
+        "en": "Kinmen's stone oyster farming dates back 400 years. Farmers plant granite slabs upright in intertidal mudflats. Wild oysters attach naturally as tides ebb and flow, yielding small, firm, and flavorful oysters prized in local dishes like oyster vermicelli."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "翟山坑道",
+        "en": "Zhaishan Tunnel"
+      },
+      "area": {
+        "zh": "金城鎮",
+        "en": "Jincheng Township"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "翟山坑道為金門極具代表性的軍事花崗岩工程，這座直通大海的水道坑道在戰時主要具備哪種功能？",
+        "q_en": "Zhaishan Tunnel is an iconic military granite engineering marvel. What was the primary wartime function of this coastal water tunnel?",
+        "options": [
+          {
+            "zh": "停泊與隱蔽小艇補給物資",
+            "en": "Mooring and hiding small supply motorboats"
+          },
+          {
+            "zh": "儲存戰術核子武器與彈藥",
+            "en": "Storing tactical nuclear weapons and ordnance"
+          },
+          {
+            "zh": "提煉海水淡化與儲備飲水",
+            "en": "Desalinating seawater and storing drinking water"
+          },
+          {
+            "zh": "建造地下飛機跑道與機庫",
+            "en": "Constructing underground runways and air hangars"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "坑道內呈A字型水工結構，可供小艇在炮火封鎖下順利進入搶灘運補。",
+        "hint_en": "Its A-shaped waterway allowed supply boats to dock safely under artillery fire."
+      },
+      "culture_card": {
+        "zh": "翟山坑道於1961年開鑿，歷時5年開鑿完成。全區深入花崗岩壁，坑道內包含陸道與A字型水道，能容納42艘小艇停泊。當海岸遭敵軍砲火封鎖時，小艇可將補給物資由海路隱蔽運抵坑道內。",
+        "en": "Excavated into solid granite starting in 1961, Zhaishan Tunnel took five years to complete. Its A-shaped waterway accommodated up to 42 supply boats, enabling vital naval supply operations under heavy enemy artillery blockades."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "kin_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "金門貢糖",
+        "en": "Kinmen Gongtang (Peanut Candy)"
+      },
+      "area": {
+        "zh": "金門縣",
+        "en": "Kinmen County"
+      },
+      "scene_img": "assets/kinmen/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "金門傳統名產「貢糖」香酥可口，其名稱由來除了曾進貢朝廷外，還與製作時敲打花生糖的哪種閩南語動作有關？",
+        "q_en": "Kinmen's traditional peanut candy 'Gongtang' is legendary. Besides being a royal tribute, its name relates to which Hokkien action used during production?",
+        "options": [
+          {
+            "zh": "槌打（摃）",
+            "en": "Pounding / Hammering (Gòng)"
+          },
+          {
+            "zh": "烘烤（焙）",
+            "en": "Baking / Roasting (Bèi)"
+          },
+          {
+            "zh": "揉捏（搓）",
+            "en": "Kneading / Rolling (Cuō)"
+          },
+          {
+            "zh": "蒸煮（炊）",
+            "en": "Steaming / Boiling (Chuī)"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "閩南語中，用木槌用力敲打重擊的動作讀音為「摃」。",
+        "hint_en": "In the Hokkien dialect, pounding cooked peanuts with wooden mallets is called 'gòng'."
+      },
+      "culture_card": {
+        "zh": "「貢糖」名稱由來有二：一為名產曾作為進貢朝廷的御用名點；二是因為製作過程中，需以人工持木槌持續「摃」（閩南語意為敲打）擊炒熟的花生與麥芽糖，使之細緻綿密、入口即化。",
+        "en": "The name 'Gongtang' has dual origins: first, it was offered as a tribute ('Gòng') to imperial courts; second, craftsmen repeatedly pounded ('gòng' in Hokkien) roasted peanuts and maltose with wooden mallets to create its signature melt-in-your-mouth texture."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]

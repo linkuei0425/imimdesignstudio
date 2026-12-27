@@ -9,9 +9,24 @@
     "en": ""
   },
   "theme_color": "#0f2b2c",
-  "pool_size": 500,
+  "pool_size": 550,
   "session_draw_count": 100,
   "session_draw_ids": [
+    "mat_hc036",
+    "mat_hc007",
+    "mat_hc001",
+    "mat_hc045",
+    "mat_hc030",
+    "mat_hc047",
+    "mat_hc019",
+    "mat_hc033",
+    "mat_hc014",
+    "mat_hc012",
+    "mat_hc017",
+    "mat_hc011",
+    "mat_hc044",
+    "mat_hc020",
+    "mat_hc013",
     "mat_336",
     "mat_439",
     "mat_147",
@@ -96,22 +111,7 @@
     "mat_116",
     "mat_324",
     "mat_049",
-    "mat_473",
-    "mat_067",
-    "mat_416",
-    "mat_275",
-    "mat_142",
-    "mat_446",
-    "mat_234",
-    "mat_088",
-    "mat_107",
-    "mat_442",
-    "mat_034",
-    "mat_156",
-    "mat_281",
-    "mat_484",
-    "mat_001",
-    "mat_002"
+    "mat_473"
   ],
   "spots": [
     {
@@ -30857,6 +30857,3056 @@
         "tip_zh": "份量與飽足感較足｜建議先抓好食量再加點配菜或主食",
         "tip_en": "Good anchor for lunch or dinner · Easy to combine with nearby sights",
         "next_move_hint": "用餐後順路銜接"
+      }
+    },
+    {
+      "id": "mat_hc001",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "芹壁聚落",
+        "en": "Qinbi Village"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖北竿的芹壁聚落保存了極為完整的閩東傳統建築，其石屋外觀方正、屋頂用石頭壓瓦，這種獨特的建築形式在當地常被稱為什麼構造？",
+        "q_en": "Qinbi Village in Beigan preserves traditional Mindong architecture with square stone houses and stones pressing down roof tiles. What is this unique house style commonly called?",
+        "options": [
+          {
+            "zh": "印斗式",
+            "en": "Seal-style (Yindou)"
+          },
+          {
+            "zh": "土樓式",
+            "en": "Tulou-style"
+          },
+          {
+            "zh": "合院式",
+            "en": "Courtyard-style"
+          },
+          {
+            "zh": "高腳式",
+            "en": "Stilt-style"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種建築外型宛如方形的花崗岩印章，因而得名。",
+        "hint_en": "The house shape resembles a square granite official seal, giving it this name."
+      },
+      "culture_card": {
+        "zh": "芹壁石屋採用花崗岩砌成，外觀方正如印章，故稱「印斗式」屋頂。屋頂以花崗岩石塊壓住瓦片（稱為「人字砌」或「丁字砌」），主要目的是防範東北季風吹落屋瓦。",
+        "en": "Qinbi stone houses are built with granite in a square shape reminiscent of a traditional seal, named 'Yindou style'. Roof tiles are weighted down with stones to withstand fierce northeast winds."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc002",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "擺暝文化祭",
+        "en": "Baiming Cultural Festival"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "「擺暝」是馬祖一年中最熱鬧的元宵傳統祭典，「擺暝」在閩東方言中的字面意思是什麼？反映了當地夜晚陳列供品祭神、祈求平安的習俗。",
+        "q_en": "\"Baiming\" is Matsu's grandest Lantern Festival ritual. What does the term \"Baiming\" literally mean in the Mindong dialect, reflecting the custom of setting up offerings at night?",
+        "options": [
+          {
+            "zh": "排夜（夜晚擺設供品）",
+            "en": "Arranging night offerings"
+          },
+          {
+            "zh": "白晝（白天祈福）",
+            "en": "Daytime praying"
+          },
+          {
+            "zh": "百安（百事平安）",
+            "en": "A hundred blessings"
+          },
+          {
+            "zh": "拜明（崇拜光明）",
+            "en": "Worshipping light"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「暝」在閩南語或閩東語中都代表夜晚。",
+        "hint_en": "\"Ming\" in Fujian dialects refers to the evening or night time."
+      },
+      "culture_card": {
+        "zh": "「擺暝」在福州閩東方言中意為「在夜晚陳列供品」。這是馬祖最盛大的年度慶典，從元宵節前後開始，各村落廟宇會在深夜擺置豐盛供品祭祀神明，並舉行迎神遶境與燒馬糧活動。",
+        "en": "'Baiming' means 'setting up offerings at night' in the Fuzhou Mindong dialect. It is Matsu's most important festival, marked by late-night temple rituals, processions, and burning horse feed for divine troops."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc003",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "八八坑道",
+        "en": "Tunnel 88"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "南竿極具代表性的「八八坑道」，最初是軍方鑿穿花崗岩打造的戰備坑道。請問該坑道之所以命名為「八八」，主要是為了慶祝當時哪一位人物的八十八歲壽誕？",
+        "q_en": "Tunnel 88 in Nangan was originally a military tunnel dug through granite. Why was it named \"88\"? It was to celebrate whose 88th birthday at the time?",
+        "options": [
+          {
+            "zh": "蔣介石",
+            "en": "Chiang Kai-shek"
+          },
+          {
+            "zh": "蔣經國",
+            "en": "Chiang Ching-kuo"
+          },
+          {
+            "zh": "嚴家淦",
+            "en": "Yen Chia-kan"
+          },
+          {
+            "zh": "朱紹良",
+            "en": "Zhu Shaoliang"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "坑道於民國63年（1974年）完工，適逢當時國家元首88歲大壽。",
+        "hint_en": "Completed in 1974, coinciding with the 88th birthday of the head of state at the time."
+      },
+      "culture_card": {
+        "zh": "八八坑道早年為戰術指揮部與戰車坑道，因完工時適逢前總統蔣介石88歲壽誕，故命名為「八八坑道」。戰地政務解除後，因坑道內溫濕度恆定，現作為馬祖酒廠儲藏高粱酒與老酒的極佳酒窖。",
+        "en": "Tunnel 88 was built into solid granite for military use. It was named after Chiang Kai-shek's 88th birthday upon completion in 1974. Today, its stable temperature and humidity make it an ideal aging cellar for local spirits."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc004",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東湧燈塔",
+        "en": "Dongyong Lighthouse"
+      },
+      "area": {
+        "zh": "東引鄉",
+        "en": "Dongyin Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於東引的「東湧燈塔」建造於清光緒年間，純白身軀聳立於懸崖上，極具十八世紀英倫園林風格。請問當初主導設計與興建該燈塔的是哪一個機構？",
+        "q_en": "Built during the late Qing Dynasty, Dongyong Lighthouse in Dongyin features 18th-century British architectural flair. Which organization originally designed and built it?",
+        "options": [
+          {
+            "zh": "大清海關總稅務司",
+            "en": "Qing Maritime Customs"
+          },
+          {
+            "zh": "英國皇家海軍",
+            "en": "British Royal Navy"
+          },
+          {
+            "zh": "福建巡撫衙門",
+            "en": "Fujian Governor's Office"
+          },
+          {
+            "zh": "馬尾造船廠",
+            "en": "Mawei Shipyard"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "清末中國海關稅務主要由英國籍總稅務司赫德（Robert Hart）掌控。",
+        "hint_en": "Qing Customs was managed by British Inspector General Robert Hart in the late 19th century."
+      },
+      "culture_card": {
+        "zh": "東湧燈塔（東引燈塔）興建於1904年，因英國輪船「蘇伯輪」在附近海域觸礁沉沒，清廷遂由英籍總稅務司赫德主導設計興建燈塔。燈塔與守塔員宿舍純白精緻，已被列為國定古蹟。",
+        "en": "Built in 1904 after the British ship 'Sobraon' wrecked nearby, the Qing Maritime Customs (managed by Sir Robert Hart) constructed this white brick lighthouse, now designated a National Historic Site."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc005",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬祖境天后宮",
+        "en": "Matsu Jin Tianhou Temple"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "相傳宋朝林默娘（媽祖）背負父親屍身入海投救，後遺體漂流至南竿島。當地居民感念其孝心予以安葬，今廟內仍保留了據傳放置其靈穴的什麼特色結構？",
+        "q_en": "Legend says Lin Moniang's body drifted to Nangan after trying to save her father. Villagers buried her with honors. What special structural feature inside the temple marks her purported tomb?",
+        "options": [
+          {
+            "zh": "媽祖靈穴壓石棺木",
+            "en": "Mazu Tomb Stone Sarcophagus"
+          },
+          {
+            "zh": "純金鑄造的神轎",
+            "en": "Pure gold palanquin"
+          },
+          {
+            "zh": "地下水文湧泉井",
+            "en": "Underground spring well"
+          },
+          {
+            "zh": "玉石雕刻的衣冠塚",
+            "en": "Jade cenotaph"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "神案前有一座被鳳紋雕花石板覆蓋的傳統石穴墓塚痕跡。",
+        "hint_en": "In front of the main altar, there is a legendary stone tomb covered by carved stone slabs."
+      },
+      "culture_card": {
+        "zh": "馬祖地名即源於「媽祖」。傳說林默娘遺體漂流至南竿鳳頭山麓，鄉民感佩將其厚葬。廟內殿中的「媽祖靈穴」即為傳說中的聖體安葬處，每次翻修廟宇時靈穴皆保持完好不可隨意移動。",
+        "en": "The name 'Matsu' derives directly from the goddess Mazu. Legend holds her body floated to Nangan and was buried here. The 'Mazu Sacred Tomb' is preserved directly in front of the main shrine altar."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc006",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "繼光餅文化",
+        "en": "Jiguang Cake Culture"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖特色美食「繼光餅」中間有一個圓孔，傳說是由明朝抗倭名將戚繼光發明。請問當初將餅穿孔串起的目的是為了方便士兵進行什麼行動？",
+        "q_en": "Jiguang Cake has a hole in the middle, reportedly invented by Ming general Qi Jiguang. What was the main purpose of putting the cakes on a string for soldiers?",
+        "options": [
+          {
+            "zh": "佩掛胸前方便長途行軍食用",
+            "en": "Wearing on chest for easy long-march eating"
+          },
+          {
+            "zh": "掛在樹上做為暗號識別",
+            "en": "Hanging on trees as signals"
+          },
+          {
+            "zh": "懸掛於船桅防止鼠咬",
+            "en": "Hanging on masts against rats"
+          },
+          {
+            "zh": "浸泡醬汁增加保存期限",
+            "en": "Soaking in sauce for preservation"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "古代士兵急行軍時無法隨時生火做飯，需要把乾糧帶在身上。",
+        "hint_en": "Soldiers on rapid marches needed portable dry rations without starting fires to cook."
+      },
+      "culture_card": {
+        "zh": "繼光餅又稱為「馬祖漢堡」。明朝戚繼光率軍剿滅東南沿海倭寇時，研發出這種麵餅，中間穿孔用繩索串起掛在士兵胸前，作為行軍時方便進食且不易腐壞的乾糧糧餉。",
+        "en": "Known as the 'Matsu Hamburger,' Jiguang Cake was created by Ming Dynasty General Qi Jiguang. The hole allowed hard-baked cakes to be strung together and worn on soldiers' chests for convenient field rations."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc007",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "芹壁天后宮",
+        "en": "Qinbi Tianhou Temple"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北竿芹壁聚落的天后宮內除了供奉媽祖外，還有一位極具特色的在地守護神「鐵甲元帥」。請問這位傳奇色彩濃厚的「鐵甲元帥」指的是哪一種動物神祇？",
+        "q_en": "Besides Mazu, Qinbi Tianhou Temple in Beigan worships a unique local guardian god known as \"Marshal Tiejia\". Which animal is this legendary deity?",
+        "options": [
+          {
+            "zh": "青蛙",
+            "en": "Frog"
+          },
+          {
+            "zh": "烏龜",
+            "en": "Turtle"
+          },
+          {
+            "zh": "黑狗",
+            "en": "Black dog"
+          },
+          {
+            "zh": "穿山甲",
+            "en": "Pangolin"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳說這位元帥喜愛喝高粱酒，且台語/閩東語稱其為「蛙神」。",
+        "hint_en": "Legend has it that this frog god likes drinking Kaoliang liquor."
+      },
+      "culture_card": {
+        "zh": "「鐵甲元帥」指的就是青蛙神。芹壁天后宮陪祀鐵甲元帥由來已久，傳說祂曾多次顯靈保護村落（如解救漁民、指點造船），在當地居民心中擁有極高的地位，甚至有專屬的祝壽儀式。",
+        "en": "Marshal Tiejia is a frog deity revered in Qinbi. According to local folklore, the Frog God has protected villagers from pirate attacks and guided lost boats, earning deep veneration in Beigan."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc008",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "介壽獅子市場",
+        "en": "Jieshou Lion Market"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖傳統早餐「鼎邊糊」源自福州移民飲食文化。請問製作這道小吃時，是將米漿淋在鼎（大鍋）的什麼位置滾熟後，再刮入湯中配煮？",
+        "q_en": "\"Dingbianhu\", a traditional Matsu breakfast, originated from Fuzhou immigrants. Where is the rice slurry poured onto the wok during cooking before being scraped into the soup?",
+        "options": [
+          {
+            "zh": "熱鍋的邊緣沿壁流下",
+            "en": "Slid down along the hot upper rim"
+          },
+          {
+            "zh": "沸騰湯汁的正中央",
+            "en": "Center of the boiling soup"
+          },
+          {
+            "zh": "鍋底的蒸籠隔板上",
+            "en": "Steamer plate at bottom"
+          },
+          {
+            "zh": "鍋蓋內側的鐵盤上",
+            "en": "Iron tray inside lid"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「鼎」是指大鐵鍋，「鼎邊」即為鍋邊。",
+        "hint_en": "'Ding' means wok, and 'Dingbian' literally refers to the rim of the wok."
+      },
+      "culture_card": {
+        "zh": "鼎邊糊（又稱鍋邊糊）是福州與馬祖傳統小吃。製作時先將高湯在鍋中煮沸，再將研磨好的米漿淋在熱大鍋的乾鍋邊上，燙熟形成薄片後刮入湯中，加入海鮮與蔬菜一同煮熟。",
+        "en": "Dingbianhu is a signature Fuzhou-Matsu dish. Rice slurry is poured around the heated upper rim of a large wok. Once quickly seared into thin rice sheets, it is scraped into the boiling seafood broth."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc009",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "阿婆魚麵",
+        "en": "Apo Fish Noodle"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖的傳統美食「魚麵」是昔日漁民為保存過剩漁獲而發明的智慧。請問傳統魚麵主要是混合魚肉與哪種澱粉打成麵糰、切絲晾乾而成？",
+        "q_en": "Traditional Matsu \"Fish Noodles\" were created to preserve excess fish catches. What starch is traditionally kneaded together with fish meat before slicing and drying?",
+        "options": [
+          {
+            "zh": "太白粉（樹薯粉）",
+            "en": "Tapioca starch"
+          },
+          {
+            "zh": "麵粉（小麥粉）",
+            "en": "Wheat flour"
+          },
+          {
+            "zh": "蓬萊米粉",
+            "en": "Japonica rice flour"
+          },
+          {
+            "zh": "綠豆粉",
+            "en": "Mung bean starch"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種澱粉能讓魚肉麵條保持絕佳的Q彈與黏著度，常用於製作肉圓或芋圓。",
+        "hint_en": "This starch provides a springy texture, commonly used in boba pearls and taro balls."
+      },
+      "culture_card": {
+        "zh": "馬祖傳統魚麵以新鮮鮸魚或鰻魚肉為主料，去皮去骨後絞碎，加入太白粉（樹薯粉）與少許鹽巴反覆揉搓成麵糰，經擀平、烘烤、切絲與日光曬乾，可長久保存且口感鮮Q。",
+        "en": "Matsu fish noodles use fresh fish meat (such as eel or croaker) beaten with tapioca starch. The dough is rolled thin, lightly baked, sliced into noodles, and sun-dried for long storage."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc010",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "閩東風火山牆建築",
+        "en": "Mindong Fireproof Gable Wall Architecture"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖廟宇建築常可見到輪廓高低起伏、造形如火焰或水波般的「風火山牆」。請問這種設計在歷史上的最主要實用功能是什麼？",
+        "q_en": "Matsu temples often feature dramatic, wave-like \"Fireproof Gable Walls\" (Feng-Huo Shan-Qiang). What was the primary practical function of this architectural design historically?",
+        "options": [
+          {
+            "zh": "阻隔火勢延燒與抵擋強風",
+            "en": "Prevent fire spread and block strong winds"
+          },
+          {
+            "zh": "收集雨水進行地表排水",
+            "en": "Collect rainwater for drainage"
+          },
+          {
+            "zh": "增加廟宇室內採光面積",
+            "en": "Increase indoor light"
+          },
+          {
+            "zh": "防範海盜登陸攀爬過牆",
+            "en": "Deter pirates from climbing over"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "馬祖海風強勁且古代木造或石造屋舍相連，防火與防風至關重要。",
+        "hint_en": "Strong sea winds and closely packed buildings made fire prevention and wind resistance essential."
+      },
+      "culture_card": {
+        "zh": "「風火山牆」是閩東建築的代表特色，其高出屋脊的馬背山牆造形誇張多變（如水波狀、火焰狀）。實用上能防止鄰家發生火災時火勢順風蔓延，同時減緩東北季風直接吹襲屋頂。",
+        "en": "Fireproof Gable Walls (Feng-Huo Shan-Qiang) are iconic in Mindong architecture. Rising higher than rooflines with artistic wave or flame silhouettes, they block fire from spreading between buildings and resist fierce winds."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc011",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "芹壁聚落",
+        "en": "Qinbi Village"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北竿芹壁聚落擁有保存完整的閩東石厝，村內守護神「鐵甲元帥」神格極為特殊，請問祂在在地民間信仰中是指哪種動物？",
+        "q_en": "Qinbi Village in Beigan features well-preserved Eastern Fujian stone houses. Which animal is worshipped as the local guardian deity known as 'General Iron Armor'?",
+        "options": [
+          {
+            "zh": "青蛙",
+            "en": "Frog"
+          },
+          {
+            "zh": "黑面琵鷺",
+            "en": "Black-faced Spoonbill"
+          },
+          {
+            "zh": "中華鳳頭燕鷗",
+            "en": "Chinese Crested Tern"
+          },
+          {
+            "zh": "石虎",
+            "en": "Leopard Cat"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "相傳此神明曾幫村落顯靈驅退海盜，天后宮前還立有許多刻有其形象的石雕。",
+        "hint_en": "Legend has it that this deity helped scare off pirates. Stone statues of this animal stand in front of the local temple."
+      },
+      "culture_card": {
+        "zh": "芹壁村的天后宮供奉著「鐵甲元帥」（青蛙神）。民間傳說青蛙曾於清代保護芹壁免受海盜襲擊，居民因而建立信仰，廟前的石雕與供桌上常可看見青蛙的雕像與祭品。",
+        "en": "Tianhou Temple in Qinbi honors 'General Iron Armor' (Frog Deity). Local legend says a frog helped defend Qinbi against pirate raids during the Qing Dynasty, earning eternal veneration from locals."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc012",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬祖擺暝文化",
+        "en": "Matsu Biyou Festival"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖一年中最熱鬧的傳統宗教節慶為「擺暝」，名列國家重要民俗。請問「擺暝」在福州方言中的本義為何？",
+        "q_en": "'Biyou' is Matsu's most celebrated traditional religious festival. What does the term 'Biyou' literally mean in the Fuzhou dialect?",
+        "options": [
+          {
+            "zh": "夜晚排滿供品祭神",
+            "en": "Displaying offerings at night"
+          },
+          {
+            "zh": "全村出巡徹夜驅邪",
+            "en": "Night-long village exorcism patrol"
+          },
+          {
+            "zh": "通宵出海捕魚祭海",
+            "en": "Overnight sea fishing ritual"
+          },
+          {
+            "zh": "元宵節跳火堆祈福",
+            "en": "Lantern Festival fire-jumping"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "「擺」是指陳列擺設，「暝」在福州話中意指夜晚。",
+        "hint_en": "'Bi' means to set out or display, while 'You' means night in the Fuzhou dialect."
+      },
+      "culture_card": {
+        "zh": "「擺暝」是馬祖元宵節期間最重要的民俗活動，福州話意思是「在夜晚陳列豐盛供品祭神」。各村廟宇會燈火通明、扛乩繞境、祈求新的一年風調雨順。",
+        "en": "'Biyou' is Matsu's signature Lantern Festival event, meaning 'setting up midnight offerings' in Fuzhou dialect. Local temples host night parades, divine palanquin rituals, and feasts to pray for prosperity."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc013",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東湧燈塔",
+        "en": "Dongyong Lighthouse"
+      },
+      "area": {
+        "zh": "東引鄉",
+        "en": "Dongyin Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "屹立於東引島懸崖邊的「東湧燈塔」興建於清光緒年間，白色英式風格極具特色。請問當初建造該燈塔的主因是什麼？",
+        "q_en": "Built during the Qing Dynasty on a cliff in Dongyin, Dongyong Lighthouse features a British style. What was the main reason for its construction?",
+        "options": [
+          {
+            "zh": "英輪蘇布倫號在此遇難",
+            "en": "Wreck of the British ship Sobraon"
+          },
+          {
+            "zh": "防範沿海海盜襲擊",
+            "en": "Defense against coastal pirates"
+          },
+          {
+            "zh": "清朝海軍作為對外訊號站",
+            "en": "Qing Navy communication station"
+          },
+          {
+            "zh": "迎接日本皇室巡視",
+            "en": "Welcoming Japanese royal visits"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1901年有一艘英國輪船在東引附近海域觸礁沉沒，促使清廷海關興建燈塔指引航道。",
+        "hint_en": "In 1901, a British steamship struck rocks and sank nearby, prompting the Qing Customs to construct a lighthouse."
+      },
+      "culture_card": {
+        "zh": "屹立於東引島懸崖邊的「東湧燈塔」興建於清光緒年間，白色英式風格極具特色。請問當初建造該燈塔的主因是什麼？",
+        "en": "Built during the Qing Dynasty on a cliff in Dongyin, Dongyong Lighthouse features a British style. What was the main reason for its construction?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc014",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "八八坑道",
+        "en": "Tunnel 88"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "南竿熱門景點「八八坑道」如今用於儲藏老酒與高粱酒，散發濃郁酒香。請問這座坑道最早建造的目的是什麼？",
+        "q_en": "Famous for aging kaoliang and old wine, Tunnel 88 in Nangan fills the air with liquor aroma. What was its original purpose?",
+        "options": [
+          {
+            "zh": "軍事避難與戰車坑道",
+            "en": "Military bunker & tank tunnel"
+          },
+          {
+            "zh": "民間藏酒與冰品冷庫",
+            "en": "Private wine store & cold storage"
+          },
+          {
+            "zh": "採礦開採花崗岩石材",
+            "en": "Granite mining quarry"
+          },
+          {
+            "zh": "避風港口與物料碼頭",
+            "en": "Typhoon shelter & cargo pier"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "早年戰備時期，軍方打通花崗岩山壁做為防禦坑道，後因濕度恆定移交酒廠儲酒。",
+        "hint_en": "Drilled out of solid granite during the Cold War military era, it was later repurposed due to its stable temperature and humidity."
+      },
+      "culture_card": {
+        "zh": "南竿熱門景點「八八坑道」如今用於儲藏老酒與高粱酒，散發濃郁酒香。請問這座坑道最早建造的目的是什麼？",
+        "en": "Famous for aging kaoliang and old wine, Tunnel 88 in Nangan fills the air with liquor aroma. What was its original purpose?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc015",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬祖境天后宮",
+        "en": "Nangan Matsu Temple"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "相傳媽祖（林默娘）投海救父後，遺體漂流至南竿島並葬於今「馬祖境天后宮」。廟內至今保存著何種獨特的歷史遺跡？",
+        "q_en": "Legend says Goddess Matsu's body drifted to Nangan after saving her father. What unique historical relic is preserved inside Nangan Matsu Temple?",
+        "options": [
+          {
+            "zh": "媽祖靈穴（石階棺穴）",
+            "en": "Sacred Tomb of Matsu"
+          },
+          {
+            "zh": "沉船殘骸製成的神轎",
+            "en": "Palanquin made from shipwreck"
+          },
+          {
+            "zh": "宋代御賜的黃金冠冕",
+            "en": "Song Dynasty golden crown"
+          },
+          {
+            "zh": "鄭成功親筆題字的匾額",
+            "en": "Placard written by Koxinga"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "廟內大殿前方地板下有一座相傳停放媽祖聖體的花崗岩石穴，至今依然保存完善。",
+        "hint_en": "Below the main hall lies a granite tomb cut into the floor, believed to be the spot where her body was first entombed."
+      },
+      "culture_card": {
+        "zh": "相傳媽祖（林默娘）投海救父後，遺體漂流至南竿島並葬於今「馬祖境天后宮」。廟內至今保存著何種獨特的歷史遺跡？",
+        "en": "Legend says Goddess Matsu's body drifted to Nangan after saving her father. What unique historical relic is preserved inside Nangan Matsu Temple?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc016",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "閩東傳統石厝",
+        "en": "Eastern Fujian Stone Houses"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖閩東石厝的屋頂常放置眾多石頭壓住瓦片（壓瓦石），並留有縫隙。請問這種屋頂構造在在地俗稱為什麼？",
+        "q_en": "Traditional Eastern Fujian houses in Matsu feature rocks placed loose on roof tiles. What primary function does this design serve?",
+        "options": [
+          {
+            "zh": "透氣散熱並防強風吹落瓦片",
+            "en": "Ventilation and preventing wind damage"
+          },
+          {
+            "zh": "排水防漏與防止雪塊堆積",
+            "en": "Water drainage and snow prevention"
+          },
+          {
+            "zh": "防禦海盜投擲石塊攻擊",
+            "en": "Defense against pirate stones"
+          },
+          {
+            "zh": "鎮宅辟邪的宗教特殊儀式",
+            "en": "Religious ritual for exorcism"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "馬祖海風強勁，屋瓦不固定死才能防風透氣，這種建築瓦片被稱為「會呼吸的瓦片」。",
+        "hint_en": "Matsu suffers strong coastal winds. Uncemented roof tiles weighted by rocks allow air circulation while preventing wind damage."
+      },
+      "culture_card": {
+        "zh": "馬祖閩東石厝的屋頂常放置眾多石頭壓住瓦片（壓瓦石），並留有縫隙。請問這種屋頂構造在在地俗稱為什麼？",
+        "en": "Traditional Eastern Fujian houses in Matsu feature rocks placed loose on roof tiles. What primary function does this design serve?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc017",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大坵島",
+        "en": "Daqiu Island"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "大坵島如今以自由覓食的野生梅花鹿聞名。請問這些梅花鹿最早是在什麼背景下被引進大坵島的？",
+        "q_en": "Daqiu Island is famous for free-roaming sika deer. Under what historical background were these deer originally introduced to the island?",
+        "options": [
+          {
+            "zh": "農務所引進養殖之軍用戰備肉源",
+            "en": "Military reserve meat source by farming lab"
+          },
+          {
+            "zh": "日本統治時期建立的野生保護區",
+            "en": "Wild nature reserve set by Japanese rule"
+          },
+          {
+            "zh": "明清時期海商進攻馬祖留下的寵物",
+            "en": "Pets left by Ming/Qing merchants"
+          },
+          {
+            "zh": "民間生態協會近年引進振興觀光",
+            "en": "Recent eco-tourism import by private orgs"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "民國60年代，馬祖農試所試育梅花鹿作為備荒戰備糧食，後撤軍時將鹿群野放於大坵島。",
+        "hint_en": "In the 1970s, deer were bred by agricultural labs as strategic meat reserves for troops, and released onto Daqiu when troops withdrew."
+      },
+      "culture_card": {
+        "zh": "大坵島如今以自由覓食的野生梅花鹿聞名。請問這些梅花鹿最早是在什麼背景下被引進大坵島的？",
+        "en": "Daqiu Island is famous for free-roaming sika deer. Under what historical background were these deer originally introduced to the island?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc018",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬祖魚麵",
+        "en": "Matsu Fish Noodles"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖傳統美食「魚麵」是將鮮魚肉魚漿與麵粉揉合曬乾而成。請問傳統上製作魚麵最常使用哪種在地海鮮魚類？",
+        "q_en": "Matsu's traditional 'Fish Noodles' are made by mixing fresh fish paste with flour and sun-drying. Which fish was traditionally used?",
+        "options": [
+          {
+            "zh": "鰻魚或黃魚",
+            "en": "Eel or Yellow Croaker"
+          },
+          {
+            "zh": "虱目魚或鮭魚",
+            "en": "Milkfish or Salmon"
+          },
+          {
+            "zh": "石斑魚或金目鱸",
+            "en": "Grouper or Sea Bass"
+          },
+          {
+            "zh": "秋刀魚或鯖魚",
+            "en": "Pacific Saury or Mackerel"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "過去馬祖海域盛產鰻魚與黃魚，居民將多餘的魚肉做成魚麵以便保存。",
+        "hint_en": "Matsu waters were historically rich in eels and croakers, leading locals to make fish noodles to preserve excess catch."
+      },
+      "culture_card": {
+        "zh": "馬祖傳統美食「魚麵」是將鮮魚肉魚漿與麵粉揉合曬乾而成。請問傳統上製作魚麵最常使用哪種在地海鮮魚類？",
+        "en": "Matsu's traditional 'Fish Noodles' are made by mixing fresh fish paste with flour and sun-drying. Which fish was traditionally used?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc019",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "芹壁聚落反共標語",
+        "en": "Qinbi Anti-Communist Slogans"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "漫步於芹壁石厝聚落，牆上常可見到歷史留下的冷戰政治標語。下列何者「不是」芹壁聚落牆上真實保存的標語？",
+        "q_en": "Walking through Qinbi, one can see Cold War military slogans carved on walls. Which of the following is NOT an actual slogan preserved in Qinbi?",
+        "options": [
+          {
+            "zh": "三民主義統一全球",
+            "en": "Unify the World with Three Principles"
+          },
+          {
+            "zh": "光復大陸",
+            "en": "Recover the Mainland"
+          },
+          {
+            "zh": "解救大陸同胞",
+            "en": "Rescue Mainland Compatriots"
+          },
+          {
+            "zh": "消滅朱毛漢奸",
+            "en": "Eliminate Zhu-Mao Traitors"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "牆上的標語多針對當時的戰術目標與政治呼籲，「統一全球」並非當時的官方口號。",
+        "hint_en": "Slogans targeted recovering the mainland and rescuing compatriots, not unifying the global world."
+      },
+      "culture_card": {
+        "zh": "漫步於芹壁石厝聚落，牆上常可見到歷史留下的冷戰政治標語。下列何者「不是」芹壁聚落牆上真實保存的標語？",
+        "en": "Walking through Qinbi, one can see Cold War military slogans carved on walls. Which of the following is NOT an actual slogan preserved in Qinbi?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc020",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北海坑道",
+        "en": "Beihai Tunnel"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "南竿「北海坑道」是深入花崗岩山壁開鑿的鬼斧神工地下水道。請問這座坑道在冷戰時期興建時的主要戰略用途為何？",
+        "q_en": "Beihai Tunnel in Nangan is a subterranean waterway carved into granite cliffs. What was its main strategic purpose during the Cold War?",
+        "options": [
+          {
+            "zh": "隱蔽游擊快艇並進行補給物料裝卸",
+            "en": "Concealing assault boats & loading supplies"
+          },
+          {
+            "zh": "作為潛艦的地下保修基地",
+            "en": "Underground submarine maintenance base"
+          },
+          {
+            "zh": "儲存高壓空軍航空燃油",
+            "en": "Storing high-pressure aviation fuel"
+          },
+          {
+            "zh": "作為陸軍砲兵重砲隱蔽陣地",
+            "en": "Concealed heavy artillery firing position"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座地下井字型水道能讓百餘艘登陸小艇停泊躲避砲火攻勢。",
+        "hint_en": "This underground grid waterway could shelter over a hundred small landing boats from artillery fire."
+      },
+      "culture_card": {
+        "zh": "南竿「北海坑道」是深入花崗岩山壁開鑿的鬼斧神工地下水道。請問這座坑道在冷戰時期興建時的主要戰略用途為何？",
+        "en": "Beihai Tunnel in Nangan is a subterranean waterway carved into granite cliffs. What was its main strategic purpose during the Cold War?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc021",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "芹壁聚落",
+        "en": "Qinbi Village"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖傳統閩東建築造型獨特，其中廟宇或大宅屋頂常有高聳彎曲的牆脊，兼具防火與防風功能。這種獨特的建築構造稱為什麼？",
+        "q_en": "Traditional Eastern Min architecture in Matsu features distinctive curved, raised roof walls that provide fire protection and wind resistance. What is this architectural element called?",
+        "options": [
+          {
+            "zh": "封火山牆",
+            "en": "Feng-huo Fire Wall"
+          },
+          {
+            "zh": "燕尾脊",
+            "en": "Swallowtail Roof"
+          },
+          {
+            "zh": "馬頭牆",
+            "en": "Horse-head Wall"
+          },
+          {
+            "zh": "懸山頂",
+            "en": "Overhanging Gable Roof"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "名稱含有「封火」二字，形似誇張的火苗抬升，主要用於防止火勢蔓延。",
+        "hint_en": "The name contains 'fire-seal', designed like exaggerated flames to block spreading fires."
+      },
+      "culture_card": {
+        "zh": "封火山牆是閩東建築的代表特徵，牆頭高過屋頂並向上揚起，造型多變如飛檐。除防火外，更能抵禦馬祖冬天的強勁東北季風。",
+        "en": "The Feng-huo Fire Wall is a signature feature of Eastern Min architecture. Raised above the roofline, it effectively blocks spreading fires and shields houses from harsh winter northeastern monsoons."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc022",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "芹壁天后宮",
+        "en": "Qinbi Tianhou Temple"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北竿芹壁聚落的天后宮除了供奉媽祖外，還有一位極具特色、深受居民敬仰且喜愛飲高粱酒的「鐵甲元帥」。請問祂的真實身份是什麼動物？",
+        "q_en": "Besides Mazu, Qinbi Tianhou Temple in Beigan worships the beloved 'Marshal Iron Armor' who is said to enjoy Kaoliang liquor. What animal is this deity?",
+        "options": [
+          {
+            "zh": "海龜",
+            "en": "Sea Turtle"
+          },
+          {
+            "zh": "青蛙",
+            "en": "Frog"
+          },
+          {
+            "zh": "黑頭烏龜",
+            "en": "Black Turtle"
+          },
+          {
+            "zh": "白鸛",
+            "en": "White Stork"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "福州話中稱這種兩棲動物為「蛙」，因保護聚落有功而被尊稱為元帥。",
+        "hint_en": "This amphibian is revered for protecting the village and is honored as a general."
+      },
+      "culture_card": {
+        "zh": "「鐵甲元帥」即為蛙神，在芹壁村已有上百年信仰歷史。傳說祂曾多次指引居民與保護村落，祭祀時信眾常以高粱酒供奉。",
+        "en": "Marshal Iron Armor is a Frog Deity with over a century of worship history in Qinbi. According to legend, he has guided and protected the village many times, and devotees often offer him Kaoliang liquor."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc023",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬祖全境廟宇",
+        "en": "Temples across Matsu Islands"
+      },
+      "area": {
+        "zh": "南竿鄉/北竿鄉",
+        "en": "Nangan & Beigan Townships"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖一年中最熱鬧的傳統節慶非元宵節莫屬，當地人稱為「擺擺」。居民會準備豐盛供品擺設於廟宇迎神。請問「擺擺」在福州話中的字面原意為何？",
+        "q_en": "The most grand traditional festival in Matsu during the Lantern Festival is locally called 'Bái-bǎi'. What does 'Bái-bǎi' literally mean in the Fuzhou dialect?",
+        "options": [
+          {
+            "zh": "搖晃神轎",
+            "en": "Swaying palanquins"
+          },
+          {
+            "zh": "繞境祈福",
+            "en": "Procession blessing"
+          },
+          {
+            "zh": "排設供品",
+            "en": "Displaying offerings"
+          },
+          {
+            "zh": "燃放鞭炮",
+            "en": "Setting off firecrackers"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "字面意思是指將精美豐富的祭品「陳列擺放」出來獻給神明。",
+        "hint_en": "Literally refers to neatly arranging and displaying rich offerings for the gods."
+      },
+      "culture_card": {
+        "zh": "「擺擺」（福州話音近Bái-bǎi）是馬祖元宵節最核心的宗教活動，各村廟宇會迎神巡遊、擺設極致豐盛的供品，熱鬧程度遠超過農曆新年。",
+        "en": "'Bái-bǎi' is the core religious celebration of the Lantern Festival in Matsu. Temples in every village hold grand processions and display lavish offerings, making it even more vibrant than Lunar New Year."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc024",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬祖傳統美饌",
+        "en": "Matsu Traditional Cuisine"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖名產「繼光餅」中間穿孔、烤至香酥，常用來夾蚵仔蛋食用。請問這道傳統麵食最初的由來與歷史上的哪一位明代抗倭名將有關？",
+        "q_en": "Matsu's popular snack 'Jiguang Cake' features a center hole and crisp texture. Which Ming Dynasty general, famous for fighting Japanese pirates, inspired its creation?",
+        "options": [
+          {
+            "zh": "鄭成功",
+            "en": "Koxinga"
+          },
+          {
+            "zh": "施琅",
+            "en": "Shi Lang"
+          },
+          {
+            "zh": "袁崇煥",
+            "en": "Yuan Chonghuan"
+          },
+          {
+            "zh": "戚繼光",
+            "en": "Qi Jiguang"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "餅的名字直接取自這位名將的名字後兩字，當年初創是為了軍隊便利攜帶乾糧。",
+        "hint_en": "The cake takes its exact name from this general, created as portable rations for military campaigns."
+      },
+      "culture_card": {
+        "zh": "相傳明朝名將戚繼光率軍追剿倭寇時，為縮短用餐時間，研發出中間穿孔、可用繩串掛於胸前的乾糧，後人便將此餅命名為「繼光餅」。",
+        "en": "Legend has it that Ming Dynasty General Qi Jiguang created these hole-punched sesame cakes so soldiers could string them together around their necks as quick combat rations."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc025",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "八八坑道",
+        "en": "Tunnel 88"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "南竿著名的「八八坑道」原本是軍方挖鑿的戰車坑道，因落成時正逢哪位歷史人物的八十八歲壽誕而得名？現今則作為窖藏高粱酒的絕佳場所。",
+        "q_en": "Tunnel 88 in Nangan was originally carved by the military as a tank tunnel. It was named to commemorate which historic figure's 88th birthday?",
+        "options": [
+          {
+            "zh": "蔣介石",
+            "en": "Chiang Kai-shek"
+          },
+          {
+            "zh": "蔣經國",
+            "en": "Chiang Ching-kuo"
+          },
+          {
+            "zh": "孫中山",
+            "en": "Sun Yat-sen"
+          },
+          {
+            "zh": "嚴家淦",
+            "en": "Yen Chia-kan"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這座坑道完工於西元1974年，恰逢當時的前總統八十八歲華誕。",
+        "hint_en": "The tunnel was completed in 1974, coinciding with the 88th birthday of the former president."
+      },
+      "culture_card": {
+        "zh": "八八坑道原為軍用戰車坑道，因內部濕度與溫度終年恆定（約15-20℃），軍方退守後轉由馬祖酒廠租用，成為絕佳的高粱酒與陳年老酒窖藏庫。",
+        "en": "Tunnel 88 was originally built for military operations. Its stable year-round temperature and humidity (around 15-20°C) make it an exceptional natural cellar for aging Kaoliang liquor."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc026",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬祖境天后宮",
+        "en": "Matsu Jin Tianhou Temple"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "相傳宋代孝女林默娘（媽祖）投海救父遇難後，遺體漂流至南竿島海岸，鄉民感佩其孝行而築陵立廟。「馬祖」這座群島的名稱由來即與此歷史傳說有何直接關聯？",
+        "q_en": "Legend has it that Lin Moniang's body drifted ashore at Nangan after saving her father. How is the name 'Matsu' directly connected to this historical legend?",
+        "options": [
+          {
+            "zh": "皇帝賜名為馬祖",
+            "en": "Bestowed by the Emperor"
+          },
+          {
+            "zh": "由「媽祖」諧音演變而來",
+            "en": "Derived homophonically from 'Mazu'"
+          },
+          {
+            "zh": "因地形像奔馬而命名",
+            "en": "Named after its horse-like shape"
+          },
+          {
+            "zh": "以最早開墾的將軍姓氏命名",
+            "en": "Named after the pioneering general's surname"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "「馬祖」與海神「媽祖」在閩南語或福州語音中極為相似，後因避諱或地名化而演變。",
+        "hint_en": "The name sound is extremely close to the deity 'Mazu' in local coastal dialects."
+      },
+      "culture_card": {
+        "zh": "南竿馬祖境天后宮內保留有傳說中媽祖的衣冠塚靈穴。地方文史紀錄顯示，「馬祖」地名即源自「媽祖」信仰，因諧音與地方習慣而演變為今日之「馬祖」。",
+        "en": "Matsu Jin Tianhou Temple houses the legendary burial tomb of Mazu. The name of the archipelago 'Matsu' directly originates from the deity 'Mazu' through local homphonic sound shifts."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc027",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鐵堡",
+        "en": "Iron Fort"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "南竿的「鐵堡」是一座突出於海邊的獨立岩礁堡壘，在兩岸軍事對峙時期為重要海防據點。此處曾有一項非常特別的軍中紀錄，請問是什麼？",
+        "q_en": "Iron Fort in Nangan is a rocky outpost used during cross-strait military confrontation. It holds a unique military distinction. What was it?",
+        "options": [
+          {
+            "zh": "完全由民間義勇軍駐守",
+            "en": "Manned entirely by civilian volunteers"
+          },
+          {
+            "zh": "全馬祖唯一沒有裝備大砲的碉堡",
+            "en": "The only bunker without artillery"
+          },
+          {
+            "zh": "駐守的軍犬擁有正式軍銜與階級",
+            "en": "The stationed military dogs held official military ranks"
+          },
+          {
+            "zh": "曾開辦全島第一家軍中福利社",
+            "en": "Housed the island's first military store"
+          }
+        ],
+        "answer": 2,
+        "hint_zh": "為了防止水鬼（對岸蛙人）夜間摸哨，這裏訓練了優秀的「四腳戰士」並授以軍階。",
+        "hint_en": "To deter frogmen, four-legged canine sentries were trained and given actual military ranks."
+      },
+      "culture_card": {
+        "zh": "鐵堡因地形險要且易守難攻，當年由精銳陸兵駐守。為防範敵方蛙人暗中滲透，堡內編制有軍犬協助警戒，且該處軍犬甚至享有政府發放俸給與軍階階級。",
+        "en": "Iron Fort was a critical coastal stronghold. To counter enemy frogmen infiltration, elite military guard dogs were stationed here and famously granted official military ranks and rations."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc028",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "莒光海岸岩礁",
+        "en": "Juguang Rocky Coastline"
+      },
+      "area": {
+        "zh": "莒光鄉",
+        "en": "Juguang Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖海岸岩礁上常見一種外形特殊的海鮮，因長相酷似龜爪或佛頭手勢而得名「佛手」或「筆架」。當地人在食用這種海產時，通常採用哪種特別的吃法？",
+        "q_en": "A unique seafood found on Matsu's rocky shores resembles turtle claws or a Buddha hand gesture, named 'Goose Foot Barnacle'. How do locals typically eat it?",
+        "options": [
+          {
+            "zh": "像嗑瓜子般咬開殼吃肉",
+            "en": "Cracking the shell like sunflower seeds"
+          },
+          {
+            "zh": "連殼磨粉泡茶飲用",
+            "en": "Grinding the shell into tea"
+          },
+          {
+            "zh": "整顆生吞食用",
+            "en": "Swallowing whole raw"
+          },
+          {
+            "zh": "僅能熬湯不可吃肉",
+            "en": "Boiling for broth without eating the meat"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "吃這種海鮮需要用牙齒輕咬硬殼邊緣，剝開後品嚐中間鮮甜的肉。",
+        "hint_en": "It requires using your front teeth to gently crack open the joint shell to reach the succulent meat inside."
+      },
+      "culture_card": {
+        "zh": "「佛手」（龜足）是馬祖極具代表性的潮間帶野生海鮮。煮熟後沿著硬殼縫隙像「嗑瓜子」一樣咬開，就能吃到多汁鮮美的小塊貝肉，是在地極佳的下酒菜。",
+        "en": "Goose Foot Barnacle (turtle barnacle) is a classic Matsu seafood harvested from rocky intertidal zones. Eaten by cracking the shell with one's teeth like sunflower seeds, it yields sweet and juicy meat."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc029",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "大埔聚落",
+        "en": "Dapu Village"
+      },
+      "area": {
+        "zh": "東莒鄉",
+        "en": "Dongju Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東莒大埔與芹壁等馬祖老聚落的石厝，主要採用在地產的什麼石材建造？屋牆砌法常採用「人字砌」或「工字砌」，極具防風與工藝價值。",
+        "q_en": "The traditional stone houses in old Matsu villages like Dapu and Qinbi are primarily built using which locally quarried stone material?",
+        "options": [
+          {
+            "zh": "玄武岩",
+            "en": "Basalt"
+          },
+          {
+            "zh": "花崗岩",
+            "en": "Granite"
+          },
+          {
+            "zh": "大理石",
+            "en": "Marble"
+          },
+          {
+            "zh": "頁岩",
+            "en": "Shale"
+          }
+        ],
+        "answer": 1,
+        "hint_zh": "馬祖列島地質主體由這種堅硬、帶有黃褐色或灰白色結晶的岩石構成。",
+        "hint_en": "The geological bedrock of the Matsu Islands is made up of this hard, crystalline igneous rock."
+      },
+      "culture_card": {
+        "zh": "馬祖傳統聚落俗稱「石頭屋」，大多就地取材使用硬度高的花崗岩石塊堆砌。匠師利用不同砌法如「人字砌」留出呼吸縫隙，能防強風又能保持通風乾燥。",
+        "en": "Traditional Matsu cottages are built using local granite. Craftsmen used techniques like herringbone patterns ('Ren' character style) to create sturdy, wind-resistant, and naturally breathable walls."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc030",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東湧燈塔",
+        "en": "Dongyong Lighthouse"
+      },
+      "area": {
+        "zh": "東引鄉",
+        "en": "Dongyin Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "東引島上的「東湧燈塔」興建於清光緒年間，白色的英式維多利亞建築聳立於峭壁上。請問當時清朝海關興建這座燈塔的主要歷史背景是什麼？",
+        "q_en": "The Dongyong Lighthouse on Dongyin Island was built during the late Qing dynasty in Victorian style. What was the main historical background for its construction by Qing Customs?",
+        "options": [
+          {
+            "zh": "清廷為對抗法軍進攻所設",
+            "en": "Built by Qing to counter French invasion"
+          },
+          {
+            "zh": "為了指引鄭成功艦隊東渡",
+            "en": "To guide Koxinga's fleet eastward"
+          },
+          {
+            "zh": "日俄戰爭期間為維護中立而建",
+            "en": "To maintain neutrality during Russo-Japanese War"
+          },
+          {
+            "zh": "英國郵輪蘇貝克號在附近觸礁沉沒",
+            "en": "British steamer Sobraon struck rocks and sank nearby"
+          }
+        ],
+        "answer": 3,
+        "hint_zh": "西元1901年有一艘著名的英國郵輪在東引附近濃霧中撞礁沉沒，促成燈塔起建。",
+        "hint_en": "In 1901, a famous British ocean liner hit a reef in fog near Dongyin, triggering the construction."
+      },
+      "culture_card": {
+        "zh": "1901年英國郵輪「蘇貝克號」（SS Sobraon）於東引附近觸礁沉沒，雖無人傷亡但震撼國際。清廷海關總稅務司赫德隨即籌建東湧燈塔，於1904年完工以確保航道安全。",
+        "en": "In 1901, the British steamer SS Sobraon ran aground off Dongyin Island. This high-profile shipwreck prompted the Qing Imperial Maritime Customs to build Dongyong Lighthouse in 1904."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc031",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "芹壁聚落",
+        "en": "Qinbi Village"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖最具代表性的傳統元宵節慶「擺暝」，其福州話原意為何？這項盛大民俗祭典包含了迎神、擺設供品與祈夢等神秘傳統。",
+        "q_en": "What does the literal Fuzhou dialect term 'Baiming', Matsu's iconic Lantern Festival tradition, mean?",
+        "options": [
+          {
+            "zh": "排夜祭神",
+            "en": "Arranging offerings through the night"
+          },
+          {
+            "zh": "百人宴會",
+            "en": "Banquet for a hundred people"
+          },
+          {
+            "zh": "擺設明燈",
+            "en": "Displaying bright lanterns"
+          },
+          {
+            "zh": "除夕守歲",
+            "en": "Staying up on New Year's Eve"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "福州話中的「擺」指擺設供品，「暝」則是指夜晚。",
+        "hint_en": "In the Fuzhou dialect, 'Bai' means arranging offerings, while 'Ming' refers to night."
+      },
+      "culture_card": {
+        "zh": "擺暝是馬祖元宵節最盛大的慶典。從正月十二起各村廟宇陸續展開，村民會在夜晚準備豐盛供品祭神，並有遶境與燒馬糧等傳統儀式。",
+        "en": "Baiming is the grandest Lantern Festival celebration in Matsu. Starting around the 12th day of the 1st lunar month, villagers setup lavish offerings at night, host parades, and burn fodder for divine steeds."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc032",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "芹壁天后宮",
+        "en": "Qinbi Tianhou Temple"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北竿芹壁村的天后宮供奉著一位極具特色的「鐵甲將軍」，神明指示其喜好烈酒與高粱。請問這位將軍的真實身分為何？",
+        "q_en": "The Tianhou Temple in Qinbi Village worships the unique 'Iron Armor General.' Who is this deity in reality?",
+        "options": [
+          {
+            "zh": "青蛙神",
+            "en": "Frog Deity"
+          },
+          {
+            "zh": "黑狗精",
+            "en": "Black Dog Spirit"
+          },
+          {
+            "zh": "巨龜將軍",
+            "en": "Giant Turtle General"
+          },
+          {
+            "zh": "白馬神",
+            "en": "White Horse God"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "福州話中蛙與鐵甲諧音，當地傳說牠曾顯靈擊退海盜保護村落。",
+        "hint_en": "In Fuzhou dialect, the word for frog sounds similar to iron armor. Legend says it protected the village from pirates."
+      },
+      "culture_card": {
+        "zh": "芹壁天后宮的「鐵甲將軍」即蛙神信仰，源自福建閩東武夷山一帶。據傳蛙神喜好飲酒與看戲，村中重大活動皆會請示其旨意。",
+        "en": "The 'Iron Armor General' at Qinbi Tianhou Temple is a Frog Deity originating from Wuyi Mountain in Fujian. Legend holds that he loves sorghum liquor and Chinese opera, and guides local village decisions."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc033",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "芹壁聚落建築群",
+        "en": "Qinbi Historic Settlement"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖閩東建築的屋頂邊緣常拔高聳立，形成曲折起伏的特殊牆面。這種設計除了美觀，古代最主要的防禦功能為何？",
+        "q_en": "Eastern Min architecture in Matsu features dramatic, curved high wall edges. Besides aesthetics, what was its main functional purpose in history?",
+        "options": [
+          {
+            "zh": "阻隔火勢蔓延",
+            "en": "Preventing the spread of fire"
+          },
+          {
+            "zh": "防禦海盜砲擊",
+            "en": "Defending against pirate cannonballs"
+          },
+          {
+            "zh": "收集雨水淡水",
+            "en": "Collecting rainwater"
+          },
+          {
+            "zh": "擋遮強烈季風",
+            "en": "Blocking strong monsoon winds"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種形狀宛如火焰升騰的牆面，名稱中帶有「風」與「火」字。",
+        "hint_en": "This wall shape resembles rising flames, and its name includes the characters for 'wind' and 'fire'."
+      },
+      "culture_card": {
+        "zh": "「風火山牆」是閩東建築代表特徵，屋脊高於屋頂並呈波浪或階梯狀。因早期木造房屋緊鄰，此高牆能有效阻止火災發生時火勢順風蔓延。",
+        "en": "The 'Fireproof Gable Wall' (Feng-Huo Shan-Qiang) is a signature feature of Eastern Min architecture. Elevated above the roof line, it was designed to prevent fires from spreading across tightly packed wooden homes."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc034",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬祖境天后宮",
+        "en": "Nangan Matsu Temple"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "傳說林默娘（媽祖）背負父親屍身羽化登仙後，遺體漂流至南竿島。當地村民敬仰其孝行遂建陵墓，現今這座「靈穴」位於何處？",
+        "q_en": "Legend says Lin Moniang (Mazu) washed ashore on Nangan Island after her death. Local villagers built a tomb for her. Where is this 'Sacred Tomb' located today?",
+        "options": [
+          {
+            "zh": "馬祖境天后宮殿內",
+            "en": "Inside Nangan Matsu Temple"
+          },
+          {
+            "zh": "枕戈待旦紀念公園",
+            "en": "Zhen Ge Dai Dan Memorial Park"
+          },
+          {
+            "zh": "北海坑道最深處",
+            "en": "Deep inside Beihai Tunnel"
+          },
+          {
+            "zh": "媽祖巨神像地底",
+            "en": "Underneath the Giant Mazu Statue"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "靈穴上方直接蓋了供奉媽祖主神的正殿，石棺就在神檯前。",
+        "hint_en": "The main hall of the temple was built directly over the tomb, right in front of the primary altar."
+      },
+      "culture_card": {
+        "zh": "馬祖境天后宮是馬祖信仰中心，宮殿內的神案下方即為傳說中媽祖衣冠塚靈穴。據傳靈穴曾多次進行修繕，但壓穴石板皆無法輕易移動。",
+        "en": "Nangan Matsu Temple is the spiritual heart of Matsu. Directly beneath the temple's main altar lies the sacred tomb of Mazu. Local lore states that the tomb slab remains immovable despite renovations."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc035",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "牛角聚落",
+        "en": "Niujiao Village"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖元宵節傳統的「風燈」外型多變，最經典的糊紙形狀象徵「平安吉祥」，請問其造型取材自哪一種日常物品或植物？",
+        "q_en": "Traditional Matsu Lantern Festival wind lanterns come in various paper-pasted shapes symbolizing safety. What everyday item or plant inspires the classic shape?",
+        "options": [
+          {
+            "zh": "酒罈（酒甕）",
+            "en": "Wine jar"
+          },
+          {
+            "zh": "葫蘆",
+            "en": "Gourd"
+          },
+          {
+            "zh": "竹筍",
+            "en": "Bamboo shoot"
+          },
+          {
+            "zh": "柿子",
+            "en": "Persimmon"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "造型中間圓鼓、上下收窄，在福州話中音同「平安」。",
+        "hint_en": "Bulging in the middle and narrowed at both ends, its name sounds like 'peace' in Fuzhou dialect."
+      },
+      "culture_card": {
+        "zh": "馬祖風燈以酒罈造型最為經典。福州話中「酒壺」與「平安」諧音，因此過年與擺暝期間掛起風燈，象徵著「添丁進財、歲歲平安」。",
+        "en": "The classic Matsu wind lantern takes the shape of a wine jar (酒壺). In Fuzhou dialect, the pronunciation for wine pot homophonically echoes peace and good fortune."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc036",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東湧燈塔",
+        "en": "Dongyong Lighthouse"
+      },
+      "area": {
+        "zh": "東引鄉",
+        "en": "Dongyin Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "坐落於東引島的「東湧燈塔」建於清光緒年間，展現濃厚的英式古典風格。當初興建這座燈塔的最主要歷史契機是什麼？",
+        "q_en": "Dongyong Lighthouse on Dongyin Island was built during the Qing Dynasty in English style. What historical event triggered its construction?",
+        "options": [
+          {
+            "zh": "英國輪船在此撞礁沉沒",
+            "en": "A British steamship struck reefs and sank"
+          },
+          {
+            "zh": "清廷對外開港通商要求",
+            "en": "Qing court opening ports to trade"
+          },
+          {
+            "zh": "鄭成功軍隊設哨防禦",
+            "en": "Koxinga forces establishing defense posts"
+          },
+          {
+            "zh": "日軍簽署馬關條約劃界",
+            "en": "Boundary marking after Treaty of Shimonoseki"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1901年英國郵輪「蘇班號」（S.S. Sobraon）在東引附近觸礁沉沒引發關切。",
+        "hint_en": "The wreck of the British P&O steamship S.S. Sobraon nearby in 1901 prompted its construction."
+      },
+      "culture_card": {
+        "zh": "1901年英國郵輪蘇班號在東湧附近海域觸礁，促使海關總稅務司赫德籌建燈塔。1904年落成的東湧燈塔至今仍指引航道，被譽為「東方引路人」。",
+        "en": "Following the grounding of the British steamship S.S. Sobraon in 1901, the Qing Maritime Customs commissioned Dongyong Lighthouse in 1904. It remains an active navigation aid and national historic site."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc037",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "山隴白馬尊王廟",
+        "en": "Shanlong Baima Zongwang Temple"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖列島民間信仰中，除了媽祖之外，廟宇覆蓋率最高、被視為移民原鄉福州地方守護神的神明是哪一位？",
+        "q_en": "Besides Mazu, which deity has the highest temple prevalence in Matsu as the ancestral patron god from Fuzhou?",
+        "options": [
+          {
+            "zh": "白馬尊王",
+            "en": "King Baima (White Horse King)"
+          },
+          {
+            "zh": "保生大帝",
+            "en": "Baosheng Emperor"
+          },
+          {
+            "zh": "玄天上帝",
+            "en": "Xuantian Emperor"
+          },
+          {
+            "zh": "開台聖王",
+            "en": "Koxinga"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "傳說這位神明曾射殺害人的巨鱔，騎著白馬廣受福州居民崇拜。",
+        "hint_en": "Legend says this deity shot a giant harmful eel and rode a white horse into combat."
+      },
+      "culture_card": {
+        "zh": "白馬尊王是馬祖普及率極高的神明，幾乎各村皆有尊王廟。其信仰起源於漢代閩越國三王子射鱔救民的傳說，是福州先民移居馬祖時攜來的香火。",
+        "en": "King Baima is one of the most widely worshipped patron deities in Matsu. Originating from ancient Minyue folklore, Fuzhou immigrants brought this faith to protect their seafaring lives."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc038",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "介壽獅子市場",
+        "en": "Jieshou Lions Market"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖特色美食「魚麵」過去是為了延長海鮮保存期限而研發。這種傳統麵條的主要成分中，除了麵粉外還必須加入哪種食材？",
+        "q_en": "Matsu's specialty 'Fish Noodles' were originally developed to preserve seafood. Besides flour, what key ingredient must be mixed in?",
+        "options": [
+          {
+            "zh": "新鮮魚肉泥",
+            "en": "Fresh fish paste"
+          },
+          {
+            "zh": "海帶粉末",
+            "en": "Kelp powder"
+          },
+          {
+            "zh": "蝦殼磨粉",
+            "en": "Ground shrimp shell"
+          },
+          {
+            "zh": "干貝高湯",
+            "en": "Scallop broth"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "將馬鮫魚（魚條）或鰻魚去皮去骨後打成泥，與太白粉攪拌揉成麵糰。",
+        "hint_en": "Eel or mackerel skin/bones are removed and beaten into paste before being mixed with starch."
+      },
+      "culture_card": {
+        "zh": "魚麵是馬祖早期漁村保存餘魚的智慧結晶。以新鮮魚肉泥混入麵粉與太白粉，經手工擀平、切條並曬乾保存，口感Q彈富有鮮味。",
+        "en": "Fish noodles reflect the preservation wisdom of historic Matsu fishing communities. Fresh fish paste is blended with tapioca and flour, rolled thin, sliced, and sun-dried to yield a chewy, savory noodle."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc039",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "北海坑道",
+        "en": "Beihai Tunnel"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "1960年代國軍在南竿開鑿工藝艱鉅的「北海坑道」，在冷戰對峙背景下，該水道最初開闢的主要戰術用途為何？",
+        "q_en": "Dug by the military in the 1960s, what was the primary tactical purpose of Nangan's Beihai Tunnel during the Cold War?",
+        "options": [
+          {
+            "zh": "隱蔽游擊快艇與補給船",
+            "en": "Hiding guerrilla speedboats and supply craft"
+          },
+          {
+            "zh": "儲藏極高年份高粱酒",
+            "en": "Storing aged sorghum liquor"
+          },
+          {
+            "zh": "作為軍民防空避難所",
+            "en": "Serving as an air-raid shelter for civilians"
+          },
+          {
+            "zh": "提供水陸兩棲坦克登陸",
+            "en": "Enabling amphibious tank landings"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "井字型交錯的水道可以直接連接大海，供小型艦艇匿蹤避敵。",
+        "hint_en": "The intersecting underground waterways directly connected to the ocean to conceal small naval vessels."
+      },
+      "culture_card": {
+        "zh": "北海坑道於1968年啟動「北海計劃」鑿建，純靠國軍工兵人工穿鑿堅硬的花崗岩而成。井字型坑道能容納百艘游擊快艇，展現當年嚴峻的戰備需求。",
+        "en": "Constructed in 1968 under Operation Beihai, soldiers manually blasted through tough granite to create a subterranean network capable of hiding over a hundred small naval craft."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc040",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "橋仔清天宮",
+        "en": "Qiaozi Qingtian Temple"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北竿橋仔村清天宮保留著全台罕見的「祈夢」民俗，信眾若想求取神明指點迷津，必須在廟中完成哪項極具特色的儀式？",
+        "q_en": "Qingtian Temple in Qiaozi Village preserves the rare custom of 'Dream Seeking'. What unique ritual must devotees perform inside the temple?",
+        "options": [
+          {
+            "zh": "睡在神桌下過夜求夢",
+            "en": "Sleep overnight under the altar for a dream"
+          },
+          {
+            "zh": "連續過火七天七夜",
+            "en": "Walk through fire for seven days"
+          },
+          {
+            "zh": "赤腳踏過千枚碎瓦",
+            "en": "Walk barefoot over broken tiles"
+          },
+          {
+            "zh": "在大門口懸掛風燈",
+            "en": "Hang wind lanterns at the front gate"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "信徒會在擺暝期間準備草席被褥，直接在神明座前入睡以獲得神示。",
+        "hint_en": "Devotees bring straw mats and bedding to sleep right before the divine altars during festival nights."
+      },
+      "culture_card": {
+        "zh": "馬祖「祈夢」民俗全台少見，以北竿橋仔村清天宮最著名。每逢元宵擺暝，信眾向神明祈禱後於廟內就寢，透過夢境解答人生疑惑，醒後再請乩童解夢。",
+        "en": "The 'Dream Seeking' ritual at Qiaozi Village's Qingtian Temple is a rare folk custom. Devotees sleep inside the temple during Baiming nights, seeking answers through divine dreams interpreted by mediums."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc041",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬祖境天后宮",
+        "en": "Matsu Tianhou Temple"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖的地名與媽祖信仰息息相關。傳說神明林默娘投海救父後，其靈身漂流至南竿島並安葬於何處，馬祖因而得名？",
+        "q_en": "The name 'Matsu' is tied to Goddess Mazu. Legend says Lin Moniang's body washed ashore at Nangan Island and was buried where?",
+        "options": [
+          {
+            "zh": "馬祖境天后宮靈穴",
+            "en": "The sacred tomb inside Matsu Tianhou Temple"
+          },
+          {
+            "zh": "芹壁天后宮",
+            "en": "Qinbi Tianhou Temple"
+          },
+          {
+            "zh": "東湧燈塔遺址",
+            "en": "Dongyong Lighthouse site"
+          },
+          {
+            "zh": "鐵堡岩石下",
+            "en": "Beneath the rocks of Iron Fort"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "廟內殿堂中央至今仍保留著傳說中媽祖衣冠塚的靈穴。",
+        "hint_en": "The temple still preserves the sacred tomb chamber in the center of its main hall."
+      },
+      "culture_card": {
+        "zh": "馬祖境天后宮是馬祖地區的信仰中心。相傳宋代林默娘投海救父後肉身漂流至南竿馬祖澳，鄉民感念其孝行將其厚葬於廟內靈穴中，該島亦因而命名為馬祖。",
+        "en": "Matsu Tianhou Temple is the spiritual center of the islands. Legend holds that Lin Moniang's body drifted to Nangan, where locals buried her in a sacred tomb, eventually naming the island 'Matsu'."
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc042",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "芹壁聚落",
+        "en": "Qinbi Village"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "被譽為地中海風情的芹壁聚落是經典閩東建築。為了防範東北季風帶來的強烈海風吹襲，當地石厝屋頂多採用何種特殊工法？",
+        "q_en": "Qinbi Village features classic Eastern Fujian stone houses. To withstand strong winter monsoons, what roof technique is traditionally used?",
+        "options": [
+          {
+            "zh": "將石頭壓在瓦片上（壓瓦石）",
+            "en": "Placing heavy stones on roof tiles (Roof-pressing stones)"
+          },
+          {
+            "zh": "水泥將屋瓦完全封死",
+            "en": "Sealing all tiles completely with concrete"
+          },
+          {
+            "zh": "興建高聳木造飛簷",
+            "en": "Building high wooden upturned eaves"
+          },
+          {
+            "zh": "使用重型金屬波浪板固定",
+            "en": "Securing tiles with heavy corrugated metal sheets"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種做法方便拆換破損瓦片，又能防止大風將屋瓦吹走。",
+        "hint_en": "This method allows easy tile replacement while preventing strong sea winds from blowing them away."
+      },
+      "culture_card": {
+        "zh": "被譽為地中海風情的芹壁聚落是經典閩東建築。為了防範東北季風帶來的強烈海風吹襲，當地石厝屋頂多採用何種特殊工法？",
+        "en": "Qinbi Village features classic Eastern Fujian stone houses. To withstand strong winter monsoons, what roof technique is traditionally used?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc043",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "芹壁天后宮",
+        "en": "Qinbi Tianhou Temple"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "北竿芹壁聚落有一位受到村民極度敬重且極具特色的守護神「鐵甲元帥」，請問這位神明在民間信仰中實際上是哪一種動物的化身？",
+        "q_en": "Qinbi Village venerates a unique local guardian deity named 'Marshal Tiejia' (Iron Armor). Which animal is this deity an incarnation of?",
+        "options": [
+          {
+            "zh": "青蛙",
+            "en": "Frog"
+          },
+          {
+            "zh": "黑熊",
+            "en": "Black Bear"
+          },
+          {
+            "zh": "白馬",
+            "en": "White Horse"
+          },
+          {
+            "zh": "海龜",
+            "en": "Sea Turtle"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "廟宇龍柱與牆面常可看到該動物的雕刻，甚至連獻給神明的供酒也常為其喜好的甜酒。",
+        "hint_en": "Carvings of this animal appear on temple pillars, and sweet wine is traditionally offered to it."
+      },
+      "culture_card": {
+        "zh": "北竿芹壁聚落有一位受到村民極度敬重且極具特色的守護神「鐵甲元帥」，請問這位神明在民間信仰中實際上是哪一種動物的化身？",
+        "en": "Qinbi Village venerates a unique local guardian deity named 'Marshal Tiejia' (Iron Armor). Which animal is this deity an incarnation of?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc044",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 1,
+        "code": "easy",
+        "label_zh": "入門",
+        "label_en": "Easy"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "介壽獅子市場",
+        "en": "Jieshou Lion Market"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖傳統美食「繼光餅」中間有個圓孔，常夾入蔥花蛋享用。歷史上這種餅最初是哪一位明代抗倭名將所發明的軍糧？",
+        "q_en": "The traditional food 'Jiguang Cake' has a center hole. Which Ming dynasty general invented it as portable rations for troops fighting coastal pirates?",
+        "options": [
+          {
+            "zh": "戚繼光",
+            "en": "Qi Jiguang"
+          },
+          {
+            "zh": "鄭成功",
+            "en": "Koxinga (Zheng Chenggong)"
+          },
+          {
+            "zh": "施琅",
+            "en": "Shi Lang"
+          },
+          {
+            "zh": "鄧子龍",
+            "en": "Deng Zilong"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "中間穿孔是為了用繩串起掛在士兵胸前方便行軍食用，餅名直接取自該名將名字。",
+        "hint_en": "The hole allowed soldiers to string the cakes together around their necks during marches; the food shares his name."
+      },
+      "culture_card": {
+        "zh": "馬祖傳統美食「繼光餅」中間有個圓孔，常夾入蔥花蛋享用。歷史上這種餅最初是哪一位明代抗倭名將所發明的軍糧？",
+        "en": "The traditional food 'Jiguang Cake' has a center hole. Which Ming dynasty general invented it as portable rations for troops fighting coastal pirates?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc045",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "白沙港與在地廟宇",
+        "en": "Baisha Port & Local Temples"
+      },
+      "area": {
+        "zh": "全馬祖",
+        "en": "Matsu Islands"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "「擺暝」是馬祖最盛大的傳統新春節慶祭典，已被列為國家重要民俗。請問「擺暝」二字在馬祖當地的福州方言中是什麼意思？",
+        "q_en": "'Baiming' is Matsu's grandest Spring Festival tradition. In the local Fuzhou dialect, what does the term 'Baiming' literally mean?",
+        "options": [
+          {
+            "zh": "在夜晚擺設豐富供品祭神",
+            "en": "Setting out rich offerings at night to worship deities"
+          },
+          {
+            "zh": "在海邊擺陣迎日出",
+            "en": "Gathering on the beach at night to welcome the sunrise"
+          },
+          {
+            "zh": "在廟前擺攤舉辦夜市",
+            "en": "Setting up night market stalls in front of temples"
+          },
+          {
+            "zh": "在船上擺放燈籠夜遊繞境",
+            "en": "Placing lanterns on boats for night sea parades"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "字面意思就是「在夜晚擺設供品」，活動通常從正月十二持續至元宵後。",
+        "hint_en": "It literally means 'arranging sacrificial offerings during the night' during the Lunar New Year period."
+      },
+      "culture_card": {
+        "zh": "「擺暝」是馬祖最盛大的傳統新春節慶祭典，已被列為國家重要民俗。請問「擺暝」二字在馬祖當地的福州方言中是什麼意思？",
+        "en": "'Baiming' is Matsu's grandest Spring Festival tradition. In the local Fuzhou dialect, what does the term 'Baiming' literally mean?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc046",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "馬祖民俗文物館",
+        "en": "Matsu Cultural Heritage Museum"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "與臺灣本島主要通行的臺灣閩南語（泉漳片）不同，馬祖鄉親在日常生活中所使用的傳統在地方言，屬於哪一種語系分支？",
+        "q_en": "Unlike Taiwanese Hokkien, what native dialect is traditionally spoken by the people of the Matsu Islands?",
+        "options": [
+          {
+            "zh": "閩東語（福州話）",
+            "en": "Eastern Min (Fuzhou dialect)"
+          },
+          {
+            "zh": "客家語",
+            "en": "Hakka language"
+          },
+          {
+            "zh": "閩北語（建州話）",
+            "en": "Northern Min dialect"
+          },
+          {
+            "zh": "潮州話",
+            "en": "Teochew dialect"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "馬祖祖先多來自長樂、連江、羅源等福建沿海地區，屬福州文化圈。",
+        "hint_en": "Matsu ancestors mostly migrated from Changle, Lianjiang, and Luoyuan in Fujian, sharing Fuzhou culture."
+      },
+      "culture_card": {
+        "zh": "與臺灣本島主要通行的臺灣閩南語（泉漳片）不同，馬祖鄉親在日常生活中所使用的傳統在地方言，屬於哪一種語系分支？",
+        "en": "Unlike Taiwanese Hokkien, what native dialect is traditionally spoken by the people of the Matsu Islands?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc047",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "鐵板聚落",
+        "en": "Tieban Village"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖元宵節時常掛出造型特殊的「馬祖風燈」，外型如八角形或酒壺。請問風燈紙剪上常出現的剪紙圖騰，傳統上象徵何種意涵？",
+        "q_en": "During Lantern Festival, unique 'Matsu Wind Lanterns' are hung. What do the traditional paper-cut patterns on these lanterns symbolize?",
+        "options": [
+          {
+            "zh": "祈求平安、添丁與吉慶",
+            "en": "Praying for peace, offspring, and good fortune"
+          },
+          {
+            "zh": "驅趕海怪與航海指標",
+            "en": "Warding off sea monsters and directing navigation"
+          },
+          {
+            "zh": "紀念古代官兵勝仗",
+            "en": "Commemorating ancient battle victories"
+          },
+          {
+            "zh": "標示家族財富等級",
+            "en": "Indicating family wealth status"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "風燈台語與福州話音近「添丁」，剪紙圖騰多包含喜鵲、雙喜或百壽圖。",
+        "hint_en": "The pronunciation of 'Wind Lantern' in Min dialect sounds like 'adding male offspring', featuring auspicious icons."
+      },
+      "culture_card": {
+        "zh": "馬祖元宵節時常掛出造型特殊的「馬祖風燈」，外型如八角形或酒壺。請問風燈紙剪上常出現的剪紙圖騰，傳統上象徵何種意涵？",
+        "en": "During Lantern Festival, unique 'Matsu Wind Lanterns' are hung. What do the traditional paper-cut patterns on these lanterns symbolize?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc048",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 2,
+        "code": "medium",
+        "label_zh": "進階",
+        "label_en": "Medium"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "阿婆魚麵店",
+        "en": "Ah-Po Fish Noodle Shop"
+      },
+      "area": {
+        "zh": "北竿鄉",
+        "en": "Beigan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "馬祖傳統名產「魚麵」體現了早期離島保存魚肉的飲食智慧。請問製作正統馬祖魚麵時，主要使用哪一種魚肉混入麵粉揉製？",
+        "q_en": "Matsu's specialty 'Fish Noodles' reflects island food preservation wisdom. Which fish meat is traditionally kneaded into flour to make these noodles?",
+        "options": [
+          {
+            "zh": "狗母魚或鰻魚",
+            "en": "Lizardfish or Eel"
+          },
+          {
+            "zh": "虱目魚或鮭魚",
+            "en": "Milkfish or Salmon"
+          },
+          {
+            "zh": "吳郭魚或鯖魚",
+            "en": "Tilapia or Mackerel"
+          },
+          {
+            "zh": "石斑魚或鮪魚",
+            "en": "Grouper or Tuna"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "這種魚新鮮時刺多，搗碎成魚漿後混入少許太白粉或麵粉，曬乾可長期保存。",
+        "hint_en": "This bony fish was pounded into paste and mixed with starch, then sun-dried for long storage."
+      },
+      "culture_card": {
+        "zh": "馬祖傳統名產「魚麵」體現了早期離島保存魚肉的飲食智慧。請問製作正統馬祖魚麵時，主要使用哪一種魚肉混入麵粉揉製？",
+        "en": "Matsu's specialty 'Fish Noodles' reflects island food preservation wisdom. Which fish meat is traditionally kneaded into flour to make these noodles?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc049",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "藍眼淚生態館",
+        "en": "Blue Tears Museum"
+      },
+      "area": {
+        "zh": "南竿鄉",
+        "en": "Nangan Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "每年春夏之交馬祖海域出現的「藍眼淚」奇景，在傳統馬祖老漁民的經驗中，常因伴隨著何種漁獲大量出現而稱為「丁香水」？",
+        "q_en": "The spring 'Blue Tears' phenomenon in Matsu was traditionally named 'Clove Water' by local fishermen because it coincided with which catch?",
+        "options": [
+          {
+            "zh": "丁香魚",
+            "en": "Anchovy (Clove Fish)"
+          },
+          {
+            "zh": "飛魚",
+            "en": "Flying Fish"
+          },
+          {
+            "zh": "烏魚",
+            "en": "Mullet"
+          },
+          {
+            "zh": "鯧魚",
+            "en": "Pomfret"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "老一輩漁民看到海面發藍光就知道這種小魚的捕撈季節到了。",
+        "hint_en": "Older fishermen knew the glowing blue sea signaled the harvesting season for these small fish."
+      },
+      "culture_card": {
+        "zh": "每年春夏之交馬祖海域出現的「藍眼淚」奇景，在傳統馬祖老漁民的經驗中，常因伴隨著何種漁獲大量出現而稱為「丁香水」？",
+        "en": "The spring 'Blue Tears' phenomenon in Matsu was traditionally named 'Clove Water' by local fishermen because it coincided with which catch?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
+      }
+    },
+    {
+      "id": "mat_hc050",
+      "category": "culture",
+      "question_angle": "history_trivia",
+      "difficulty": {
+        "level": 3,
+        "code": "hard",
+        "label_zh": "達人",
+        "label_en": "Hard"
+      },
+      "moods": [
+        "history"
+      ],
+      "spot_name": {
+        "zh": "東湧燈塔",
+        "en": "Dongyong Lighthouse"
+      },
+      "area": {
+        "zh": "東引鄉",
+        "en": "Dongyin Township"
+      },
+      "scene_img": "assets/matsu/culture_default.webp",
+      "rating": null,
+      "quiz": {
+        "q_zh": "位於東引的「東湧燈塔」建造於清光緒年間，純白英式風格極具特色。請問當初清朝海關建造這座燈塔的最主要歷史誘因為何？",
+        "q_en": "Built in the late Qing dynasty, Dongyong Lighthouse features a British style. What historical event prompted the Qing Customs to construct it?",
+        "options": [
+          {
+            "zh": "英國郵輪蘇班號撞礁沉沒事故",
+            "en": "The shipwreck of the British steamship P&O Sobraon"
+          },
+          {
+            "zh": "鄭成功水師登陸海戰需求",
+            "en": "Naval landing operations by Koxinga"
+          },
+          {
+            "zh": "清廷展示沿海築塔技術示範",
+            "en": "Qing court demonstrating coastal engineering projects"
+          },
+          {
+            "zh": "中法戰爭後簽署條約的要求",
+            "en": "Treaty requirements following the Sino-French War"
+          }
+        ],
+        "answer": 0,
+        "hint_zh": "1901年一艘英國輪船在東引附近遇難沉沒，促使清廷海關總稅務司赫德決定在此設塔。",
+        "hint_en": "In 1901, the British ship SS Sobraon ran aground nearby, prompting Qing Maritime Customs to erect the light."
+      },
+      "culture_card": {
+        "zh": "位於東引的「東湧燈塔」建造於清光緒年間，純白英式風格極具特色。請問當初清朝海關建造這座燈塔的最主要歷史誘因為何？",
+        "en": "Built in the late Qing dynasty, Dongyong Lighthouse features a British style. What historical event prompted the Qing Customs to construct it?"
+      },
+      "transit": {
+        "summary_zh": "歷史文化冷知識題",
+        "summary_en": "History & culture trivia",
+        "stay": "30 min",
+        "tip_zh": "搭配背景故事閱讀更能記住城市脈絡",
+        "tip_en": "Great context for on-site exploration",
+        "next_move_hint": "依同區動線移動"
       }
     }
   ]
