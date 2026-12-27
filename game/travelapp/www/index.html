@@ -549,7 +549,7 @@
     <div class="modal-card">
       <div class="modal-head">
         <strong id="modal-title">功能</strong>
-        <span id="quiz-timer" class="timer-pill" style="display:none;">15s</span>
+        <span id="quiz-timer" class="timer-pill" style="display:none;">20s</span>
         <button class="btn" type="button" id="modal-close">關閉</button>
       </div>
       <div class="modal-body" id="modal-body"></div>
@@ -1097,7 +1097,7 @@
       function startQuestionCountdown() {
         clearInterval(quizInterval);
         quizInterval = null;
-        let left = 15;
+        let left = 20;
         quizTimerEl.style.display = 'inline-block';
         quizTimerEl.textContent = `${left}s`;
         quizInterval = setInterval(() => {
