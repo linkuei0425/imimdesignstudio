@@ -412,11 +412,19 @@
       max-width: 420px;
       max-height: 88dvh;
       overflow-y: auto;
+      display: flex;
+      flex-direction: column;
       background: var(--panel);
       color: var(--text);
       border: 1px solid var(--panel-border);
       border-radius: 14px;
       padding: 16px;
+    }
+    .modal-head {
+      flex: 0 0 auto;
+    }
+    .ad-reward-bar {
+      flex: 0 0 auto;
     }
     .modal-head {
       display: flex;
@@ -436,9 +444,27 @@
       white-space: nowrap;
     }
     .modal-body {
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
       font-size: 14px;
       line-height: 1.55;
       color: var(--muted);
+      padding-right: 2px;
+    }
+    .quiz-q-text {
+      margin-bottom: 8px;
+      max-height: 24dvh;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: #f8fafc;
     }
     .city-select-list {
       display: flex;
@@ -510,6 +536,48 @@
       border-top: 1px dashed rgba(248, 113, 113, 0.25);
       color: #e2e8f0;
     }
+    .modal-tabs {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .modal-tab {
+      flex: 1;
+      border: 1px solid var(--panel-border);
+      background: var(--chip);
+      color: var(--muted);
+      border-radius: 10px;
+      padding: 7px 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .modal-tab.active {
+      background: #0284c7;
+      border-color: #38bdf8;
+      color: #fff;
+    }
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin: 8px 0 10px;
+    }
+    .stat-pill {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      padding: 8px 6px;
+      text-align: center;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .stat-pill strong {
+      display: block;
+      font-size: 15px;
+      color: #f8fafc;
+      margin-top: 2px;
+    }
   </style>
 </head>
 <body>
@@ -520,10 +588,11 @@
       <p>請先選擇語言後進入航線地圖<br>Choose language to enter the map</p>
       <div class="lang-intro">
         挑國家、選城市，挑戰 20 秒限時問答與 100 題航線關卡；收集飛機章、善用 3 次導遊提示與 3 顆愛心。
-        <span class="en">Pick a country &amp; city for 15s travel quizzes, 100-question runs, wing badges, 3 guide hints, and 3 lives.</span>
+        <span class="en">Pick a country &amp; city for 20s travel quizzes, 100-question runs, wing badges, 3 guide hints, and 3 lives.</span>
       </div>
       <button class="lang-choice primary" type="button" data-choose-lang="zh">🇹🇼 繁體中文版</button>
       <button class="lang-choice" type="button" data-choose-lang="en">🌐 English Version</button>
+      <a href="https://imimdesignstudio.com/game/privacy.html" target="_blank" rel="noopener noreferrer" style="margin-top:4px;font-size:12px;color:#94a3b8;text-decoration:underline;">🔒 隱私權政策 · Privacy Policy</a>
     </div>
   </div>
 
@@ -551,6 +620,8 @@
         <button class="btn" type="button" id="quiz-btn">🏆 排行 / 搶答</button>
         <button class="btn" type="button" id="passport-btn">🛂 護照</button>
         <button class="btn" type="button" id="export-btn">📤 匯出卡</button>
+        <button class="btn" type="button" id="privacy-btn">🔒 隱私權政策</button>
+        <button class="btn primary" type="button" id="deals-btn">📩 免費領取最新攻略跟旅遊優惠訊息</button>
       </div>
     </header>
 
@@ -625,6 +696,161 @@
       const STORAGE_TS_KEY = 'tq_life_ts_v5';
       const STORAGE_HINTS_KEY = 'tq_hints_v5';
       const STORAGE_CARDS_KEY = 'tq_reward_cards_v1';
+      const STORAGE_PROFILE_KEY = 'tq_profile_v1';
+      const STORAGE_WRONG_KEY = 'tq_wrong_bank_v1';
+
+      function getLocalDateStr(offsetDays = 0) {
+        const d = new Date();
+        d.setDate(d.getDate() + offsetDays);
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, '0');
+        const day = String(d.getDate()).padStart(2, '0');
+        return `${y}-${m}-${day}`;
+      }
+
+      let audioCtx = null;
+      function getAudioCtx() {
+        if (!audioCtx) {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (Ctx) audioCtx = new Ctx();
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume().catch(() => {});
+        }
+        return audioCtx;
+      }
+
+      function playTone(freq, duration = 0.12, type = 'sine', delay = 0, gainVal = 0.08) {
+        try {
+          const ctx = getAudioCtx();
+          if (!ctx) return;
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = type;
+          osc.frequency.value = freq;
+          gain.gain.setValueAtTime(0.0001, ctx.currentTime + delay);
+          gain.gain.exponentialRampToValueAtTime(gainVal, ctx.currentTime + delay + 0.015);
+          gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + delay + duration);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(ctx.currentTime + delay);
+          osc.stop(ctx.currentTime + delay + duration + 0.02);
+        } catch (_) {}
+      }
+
+      function triggerFeedback(kind) {
+        const haptics = window.Capacitor?.Plugins?.Haptics;
+        if (kind === 'correct') {
+          playTone(660, 0.1, 'sine', 0, 0.08);
+          playTone(880, 0.16, 'sine', 0.08, 0.08);
+          if (haptics?.impact) haptics.impact({ style: 'LIGHT' }).catch(() => {});
+          else navigator.vibrate?.(30);
+        } else if (kind === 'wrong') {
+          playTone(220, 0.18, 'triangle', 0, 0.09);
+          playTone(170, 0.22, 'triangle', 0.1, 0.08);
+          if (haptics?.notification) haptics.notification({ type: 'ERROR' }).catch(() => {});
+          else navigator.vibrate?.([40, 40, 60]);
+        } else if (kind === 'unlock') {
+          playTone(523.25, 0.12, 'sine', 0, 0.08);
+          playTone(659.25, 0.12, 'sine', 0.09, 0.08);
+          playTone(783.99, 0.22, 'sine', 0.18, 0.09);
+          if (haptics?.notification) haptics.notification({ type: 'SUCCESS' }).catch(() => {});
+          else navigator.vibrate?.([30, 30, 50]);
+        } else if (kind === 'checkin') {
+          playTone(587.33, 0.1, 'sine', 0, 0.07);
+          playTone(880, 0.18, 'sine', 0.08, 0.08);
+          if (haptics?.impact) haptics.impact({ style: 'MEDIUM' }).catch(() => {});
+          else navigator.vibrate?.(35);
+        }
+      }
+
+      let profile = {
+        score: 0,
+        bestScore: 0,
+        badgesCount: 0,
+        streakDays: 0,
+        lastCheckinDate: '',
+        checkedCities: []
+      };
+
+      function loadProfile() {
+        try {
+          const saved = JSON.parse(localStorage.getItem(STORAGE_PROFILE_KEY) || '{}') || {};
+          profile = {
+            score: Number(saved.score) || 0,
+            bestScore: Number(saved.bestScore) || 0,
+            badgesCount: Number(saved.badgesCount) || 0,
+            streakDays: Number(saved.streakDays) || 0,
+            lastCheckinDate: String(saved.lastCheckinDate || ''),
+            checkedCities: Array.isArray(saved.checkedCities) ? saved.checkedCities : []
+          };
+          score = profile.score;
+          badgesCount = profile.badgesCount;
+        } catch (_) {}
+      }
+
+      function saveProfile() {
+        profile.score = score;
+        profile.badgesCount = badgesCount;
+        if (score > profile.bestScore) profile.bestScore = score;
+        localStorage.setItem(STORAGE_PROFILE_KEY, JSON.stringify(profile));
+      }
+
+      function loadWrongBank() {
+        try {
+          return JSON.parse(localStorage.getItem(STORAGE_WRONG_KEY) || '{}') || {};
+        } catch (_) {
+          return {};
+        }
+      }
+
+      function saveWrongItem(cityId, item) {
+        if (!cityId || !item) return;
+        const bank = loadWrongBank();
+        const list = Array.isArray(bank[cityId]) ? bank[cityId] : [];
+        const qKey = item.q || item.enQ || '';
+        if (!qKey) return;
+        if (list.some((x) => x.q === qKey)) return;
+        list.unshift({
+          q: item.q || '',
+          enQ: item.enQ || item.q || '',
+          hint: item.hint || '',
+          hintEn: item.hintEn || item.hint || '',
+          ts: Date.now()
+        });
+        bank[cityId] = list.slice(0, 50);
+        localStorage.setItem(STORAGE_WRONG_KEY, JSON.stringify(bank));
+      }
+
+      function getCityWrongList(cityId) {
+        const bank = loadWrongBank();
+        return Array.isArray(bank[cityId]) ? bank[cityId] : [];
+      }
+
+      function clearCityWrongList(cityId) {
+        const bank = loadWrongBank();
+        delete bank[cityId];
+        localStorage.setItem(STORAGE_WRONG_KEY, JSON.stringify(bank));
+      }
+
+      const ADMOB_CFG = {
+        enabled: true,
+        testMode: true, // 上架正式打包前改成 false
+        rewardedUnitAndroid: 'ca-app-pub-8671014625554883/7317221264',
+        dailyLimit: 10
+      };
+
+      function todayAdKey() {
+        return `tq_ad_cnt_${new Date().toISOString().slice(0, 10)}`;
+      }
+
+      async function initAdMobOnce() {
+        const admob = window.Capacitor?.Plugins?.AdMob;
+        if (!admob || typeof admob.initialize !== 'function') return;
+        try {
+          await admob.initialize({ initializeForTesting: ADMOB_CFG.testMode });
+        } catch (_) {}
+      }
 
       const escapeHtml = (str) => String(str ?? '')
         .replace(/&/g, '&amp;')
@@ -1164,12 +1390,44 @@
       document.getElementById('modal-close').addEventListener('click', closeModal);
       modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
 
-      function showRewardedAd(reason, onRewarded) {
+      async function showRewardedAd(reason, onRewarded) {
+        if (!ADMOB_CFG.enabled) {
+          onRewarded();
+          return;
+        }
+        const statusEl = document.getElementById('ad-status-msg');
+        const used = Number(localStorage.getItem(todayAdKey()) || '0');
+        if (used >= ADMOB_CFG.dailyLimit) {
+          if (statusEl) statusEl.textContent = isEn ? 'Daily ad limit reached.' : '今日廣告獎勵次數已達上限';
+          return;
+        }
+
+        const admob = window.Capacitor?.Plugins?.AdMob;
+        if (admob && typeof admob.prepareRewardVideoAd === 'function' && typeof admob.showRewardVideoAd === 'function') {
+          try {
+            await initAdMobOnce();
+            if (statusEl) statusEl.textContent = isEn ? 'Loading ad...' : '正在載入廣告…';
+            await admob.prepareRewardVideoAd({
+              adId: ADMOB_CFG.rewardedUnitAndroid,
+              isTesting: ADMOB_CFG.testMode
+            });
+            const reward = await admob.showRewardVideoAd();
+            localStorage.setItem(todayAdKey(), String(used + 1));
+            if (statusEl) statusEl.textContent = '';
+            if (reward) onRewarded();
+            return;
+          } catch (_) {
+            if (statusEl) statusEl.textContent = isEn ? 'Ad unavailable, try again.' : '廣告暫時無法載入，請稍後再試';
+            return;
+          }
+        }
+
         if (typeof window.showRewardedAd === 'function' && window.showRewardedAd !== showRewardedAd) {
+          localStorage.setItem(todayAdKey(), String(used + 1));
           return window.showRewardedAd(reason, onRewarded);
         }
+
         let sec = 3;
-        const statusEl = document.getElementById('ad-status-msg');
         if (statusEl) statusEl.textContent = isEn ? `Playing ad... ${sec}s` : `廣告播放中... ${sec} 秒`;
         const t = setInterval(() => {
           sec -= 1;
@@ -1177,6 +1435,7 @@
           if (sec <= 0) {
             clearInterval(t);
             if (statusEl) statusEl.textContent = '';
+            localStorage.setItem(todayAdKey(), String(used + 1));
             onRewarded();
           }
         }, 1000);
@@ -1197,7 +1456,9 @@
             quizTimerEl.style.display = 'none';
             loseLife();
             const curItem = sessionQuestions[currentQuestionIdx];
+            triggerFeedback('wrong');
             if (curItem) {
+              saveWrongItem(getCurrentCityId(), curItem);
               blockWrongItems.push({ q: isEn ? curItem.enQ : curItem.q, tip: isEn ? curItem.hintEn : curItem.hint });
             }
             evaluate20BlockMilestone();
@@ -1297,6 +1558,7 @@
         const cityId = getCurrentCityId();
         const passed = blockCorrectCount >= PASS_CORRECT;
         const isNew = passed ? unlockCityCardTier(cityId, tier, blockCorrectCount) : false;
+        if (isNew) triggerFeedback('unlock');
 
         pendingMilestone = {
           tier,
@@ -1456,12 +1718,12 @@
 
         const item = sessionQuestions[currentQuestionIdx];
         const optsHtml = item.opts.map((opt, idx) =>
-          `<button class="btn" type="button" data-quiz-opt="${idx}" style="display:block;width:100%;text-align:left;margin-top:8px;padding:10px 12px;white-space:normal;line-height:1.4;"${lives === 0 ? ' disabled' : ''}>${escapeHtml(isEn ? opt.en : opt.zh)}</button>`
+          `<button class="btn" type="button" data-quiz-opt="${idx}" style="display:block;width:100%;text-align:left;margin-top:6px;padding:8px 11px;white-space:normal;line-height:1.35;"${lives === 0 ? ' disabled' : ''}>${escapeHtml(isEn ? opt.en : opt.zh)}</button>`
         ).join('');
 
         modalTitle.textContent = `${c.flag} ${isEn ? city.en : city.zh} (${currentQuestionIdx + 1}/${sessionQuestions.length})`;
         modalBody.innerHTML = `
-          <div style="margin-bottom:8px;">${escapeHtml(isEn ? item.enQ : item.q)}</div>
+          <div class="quiz-q-text">${escapeHtml(isEn ? item.enQ : item.q)}</div>
           <div id="quiz-opts">${optsHtml}</div>
           <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">
             <button class="btn" type="button" id="guide-hint-btn"></button>
@@ -1520,6 +1782,8 @@
               score += 10;
               badgesCount += 1;
               blockCorrectCount += 1;
+              saveProfile();
+              triggerFeedback('correct');
               syncHud();
               evaluate20BlockMilestone();
               fb.style.color = '#34d399';
@@ -1528,6 +1792,8 @@
               nextQTimer = setTimeout(goToNextQuestion, 1100);
             } else {
               loseLife();
+              saveWrongItem(getCurrentCityId(), item);
+              triggerFeedback('wrong');
               blockWrongItems.push({ q: isEn ? item.enQ : item.q, tip: isEn ? item.hintEn : item.hint });
               evaluate20BlockMilestone();
               fb.style.color = '#f87171';
@@ -1588,6 +1854,8 @@
         document.getElementById('quiz-btn').textContent = isEn ? '🏆 Rank / Quiz' : '🏆 排行 / 搶答';
         document.getElementById('passport-btn').textContent = isEn ? '🛂 Passport' : '🛂 護照';
         document.getElementById('export-btn').textContent = isEn ? '📤 Export' : '📤 匯出卡';
+        document.getElementById('privacy-btn').textContent = isEn ? '🔒 Privacy Policy' : '🔒 隱私權政策';
+        document.getElementById('deals-btn').textContent = isEn ? '📩 Free Travel Guides & Deals' : '📩 免費領取最新攻略跟旅遊優惠訊息';
         document.getElementById('guide-link-btn').textContent = isEn ? 'Travel Guides' : '自由行懶人包';
         if (!drawer.classList.contains('open')) {
           toggleToolsBtn.textContent = isEn ? 'Tools ▾' : '工具 ▾';
@@ -1620,13 +1888,36 @@
 
       checkinBtn.addEventListener('click', () => {
         stopQuizTimer();
-        badgesCount += 1;
-        syncHud();
         const city = getCurrentCityObj();
-        modalTitle.textContent = isEn ? 'Check-in' : '簽到成功';
-        modalBody.innerHTML = isEn
-          ? `Collected wing badge at ${escapeHtml(city.en)} (${badgesCount}).`
-          : `已在 ${escapeHtml(city.zh)} 收集飛機章（累計 ${badgesCount} 枚）。`;
+        const cityId = getCurrentCityId();
+        const today = getLocalDateStr(0);
+        const yesterday = getLocalDateStr(-1);
+        const alreadyToday = profile.lastCheckinDate === today;
+
+        let msg = '';
+        if (!alreadyToday) {
+          profile.streakDays = profile.lastCheckinDate === yesterday ? profile.streakDays + 1 : 1;
+          profile.lastCheckinDate = today;
+          badgesCount += 1;
+          if (!profile.checkedCities.includes(cityId)) profile.checkedCities.push(cityId);
+          saveProfile();
+          syncHud();
+          triggerFeedback('checkin');
+          msg = isEn
+            ? `Daily check-in at ${escapeHtml(city.en)}! Wing badge +1 (Streak: ${profile.streakDays} days, Cities: ${profile.checkedCities.length}).`
+            : `已在 ${escapeHtml(city.zh)} 完成今日簽到！飛機章 +1（連續 ${profile.streakDays} 天，已簽到 ${profile.checkedCities.length} 城）。`;
+        } else {
+          if (!profile.checkedCities.includes(cityId)) {
+            profile.checkedCities.push(cityId);
+            saveProfile();
+          }
+          msg = isEn
+            ? `Already checked in today! Current streak: ${profile.streakDays} days (Cities: ${profile.checkedCities.length}).`
+            : `今天已經簽到過囉！目前連續 ${profile.streakDays} 天（已簽到 ${profile.checkedCities.length} 城）。`;
+        }
+
+        modalTitle.textContent = isEn ? 'Check-in' : '簽到紀錄';
+        modalBody.innerHTML = msg;
         modal.classList.add('open');
       });
 
@@ -1637,7 +1928,7 @@
         renderCountries(currentCountry, false);
       });
       document.getElementById('quiz-btn').addEventListener('click', openCityPickerModal);
-      document.getElementById('passport-btn').addEventListener('click', async () => {
+      async function renderPassportModal(tab = 'cards') {
         stopQuizTimer();
         await loadRewardCardsBank();
         const city = getCurrentCityObj();
@@ -1645,30 +1936,65 @@
         const cityLabel = isEn ? city.en : city.zh;
         const cards = getCityCardsSpec(cityId);
         const unlocked = getCityUnlockedTiers(cityId);
+        const wrongList = getCityWrongList(cityId);
 
-        const cardsHtml = cards.map((card, i) => {
-          const tier = i + 1;
-          const ok = unlocked.has(tier);
-          const title = isEn ? card.title_en : card.title_zh;
-          const summary = isEn ? card.summary_en : card.summary_zh;
-          return `
-            <div class="reward-card-box${ok ? '' : ' locked'}">
-              <div style="font-weight:700;color:#f8fafc;">${escapeHtml(card.icon || '✈️')} ${tier * 20}題 · ${escapeHtml(title)} ${ok ? '✅' : '🔒'}</div>
-              <div style="margin-top:4px;font-size:12.5px;">${ok ? escapeHtml(summary) : (isEn ? 'Answer 16/20 in this block to unlock.' : '本段 20 題答對 16 題以上解鎖')}</div>
-              ${ok ? `<div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap;">
-                <button class="btn" type="button" data-copy-card="${i}">${isEn ? 'Copy' : '複製'}</button>
-                <button class="btn" type="button" data-img-card="${i}">${isEn ? 'Save Image' : '下載分享圖'}</button>
-                <a class="btn" href="${escapeHtml(getCityGuideUrl(cityId))}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">${isEn ? 'City Guide' : '本城懶人包'}</a>
-              </div>` : ''}
-            </div>
-          `;
-        }).join('');
+        const statsHtml = `
+          <div class="stat-grid">
+            <div class="stat-pill">${isEn ? 'Best Score' : '最高分'}<strong>${profile.bestScore}</strong></div>
+            <div class="stat-pill">${isEn ? 'Streak' : '連續簽到'}<strong>${profile.streakDays}${isEn ? 'd' : '天'}</strong></div>
+            <div class="stat-pill">${isEn ? 'Cities' : '解鎖城市'}<strong>${profile.checkedCities.length}</strong></div>
+          </div>
+          <div class="modal-tabs">
+            <button class="modal-tab${tab === 'cards' ? ' active' : ''}" type="button" data-pp-tab="cards">${isEn ? `Cards (${unlocked.size}/5)` : `收藏卡 (${unlocked.size}/5)`}</button>
+            <button class="modal-tab${tab === 'wrong' ? ' active' : ''}" type="button" data-pp-tab="wrong">${isEn ? `Review (${wrongList.length})` : `錯題本 (${wrongList.length})`}</button>
+          </div>
+        `;
+
+        let contentHtml = '';
+        if (tab === 'cards') {
+          contentHtml = cards.map((card, i) => {
+            const tier = i + 1;
+            const ok = unlocked.has(tier);
+            const title = isEn ? card.title_en : card.title_zh;
+            const summary = isEn ? card.summary_en : card.summary_zh;
+            return `
+              <div class="reward-card-box${ok ? '' : ' locked'}">
+                <div style="font-weight:700;color:#f8fafc;">${escapeHtml(card.icon || '✈️')} ${tier * 20}題 · ${escapeHtml(title)} ${ok ? '✅' : '🔒'}</div>
+                <div style="margin-top:4px;font-size:12.5px;">${ok ? escapeHtml(summary) : (isEn ? 'Answer 16/20 in this block to unlock.' : '本段 20 題答對 16 題以上解鎖')}</div>
+                ${ok ? `<div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap;">
+                  <button class="btn" type="button" data-copy-card="${i}">${isEn ? 'Copy' : '複製'}</button>
+                  <button class="btn" type="button" data-img-card="${i}">${isEn ? 'Save Image' : '下載分享圖'}</button>
+                  <a class="btn" href="${escapeHtml(getCityGuideUrl(cityId))}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">${isEn ? 'City Guide' : '本城懶人包'}</a>
+                </div>` : ''}
+              </div>
+            `;
+          }).join('');
+        } else {
+          if (wrongList.length === 0) {
+            contentHtml = `<div class="reward-card-box">${isEn ? 'No missed questions in this city yet!' : '這座城市目前沒有錯題紀錄，繼續保持！'}</div>`;
+          } else {
+            contentHtml = `
+              <div style="text-align:right;margin-bottom:6px;">
+                <button class="btn" type="button" id="clear-wrong-btn">${isEn ? 'Clear City Review' : '清除本城錯題'}</button>
+              </div>
+              ${wrongList.map((w) => `
+                <div class="reward-card-box">
+                  <div style="font-size:13px;color:#f8fafc;">${escapeHtml(isEn ? w.enQ : w.q)}</div>
+                  <div style="font-size:12px;color:#a7f3d0;margin-top:5px;">💡 ${escapeHtml(isEn ? w.hintEn : w.hint)}</div>
+                </div>
+              `).join('')}
+            `;
+          }
+        }
 
         modalTitle.textContent = isEn ? 'Passport' : '旅遊護照';
-        modalBody.innerHTML = `${isEn ? 'Location' : '目前位置'}：${escapeHtml(currentCountry)}·${escapeHtml(city.zh)}<br>${isEn ? 'Badges' : '飛機章'}：${badgesCount} · ${isEn ? 'Cards' : '收藏卡'}：${unlocked.size}/5${cardsHtml}`;
+        modalBody.innerHTML = `${isEn ? 'Location' : '目前位置'}：${escapeHtml(currentCountry)}·${escapeHtml(city.zh)} · ${isEn ? 'Badges' : '飛機章'}：${badgesCount}${statsHtml}${contentHtml}`;
         modal.classList.add('open');
         updateHeartBar();
 
+        modalBody.querySelectorAll('[data-pp-tab]').forEach((btn) => {
+          btn.addEventListener('click', () => renderPassportModal(btn.dataset.ppTab));
+        });
         modalBody.querySelectorAll('[data-copy-card]').forEach((btn) => {
           btn.addEventListener('click', async () => {
             const idx = Number(btn.dataset.copyCard);
@@ -1683,13 +2009,25 @@
             downloadRewardCardImage(cityLabel, cards[idx], cityId);
           });
         });
-      });
+        document.getElementById('clear-wrong-btn')?.addEventListener('click', () => {
+          clearCityWrongList(cityId);
+          renderPassportModal('wrong');
+        });
+      }
+
+      document.getElementById('passport-btn').addEventListener('click', () => renderPassportModal('cards'));
       document.getElementById('export-btn').addEventListener('click', () => {
         stopQuizTimer();
         const city = getCurrentCityObj();
         modalTitle.textContent = isEn ? 'Export Card' : '匯出卡';
         modalBody.innerHTML = `${escapeHtml(currentCountry)}·${escapeHtml(city.zh)} check-in card ready.`;
         modal.classList.add('open');
+      });
+      document.getElementById('privacy-btn').addEventListener('click', () => {
+        window.open('https://imimdesignstudio.com/game/privacy.html', '_blank', 'noopener,noreferrer');
+      });
+      document.getElementById('deals-btn').addEventListener('click', () => {
+        window.open('https://pse.is/a33lcw', '_blank', 'noopener,noreferrer');
       });
 
       let frame = 0;
@@ -1785,7 +2123,9 @@
       window.addEventListener('resize', renderTransform);
       setInterval(updateHeartBar, 1000);
 
+      initAdMobOnce();
       loadRewardCardsBank();
+      loadProfile();
       loadLivesState();
       syncHud();
       renderCountries('泰國', false);
