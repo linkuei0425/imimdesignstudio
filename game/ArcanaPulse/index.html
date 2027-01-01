@@ -351,6 +351,16 @@
     .modal.open { display: flex; }
     .modal-box { position: relative; width: 100%; max-width: 500px; max-height: 82dvh; overflow-y: auto; background: linear-gradient(180deg, rgba(24,31,52,0.98), rgba(13,17,30,0.98)); border: 1px solid var(--border); border-radius: 26px; padding: 24px; }
 
+    .app-footer {
+      margin-top: auto; padding: 14px 4px 6px; text-align: center;
+      font-size: 11.5px; color: var(--muted);
+    }
+    .app-footer a {
+      color: var(--gold); text-decoration: none; border-bottom: 1px dashed rgba(237,208,149,0.45);
+      padding-bottom: 1px;
+    }
+    .app-footer a:hover { color: var(--text); border-bottom-color: var(--gold); }
+
     .ad-slot {
       position: fixed; left: 0; right: 0; bottom: 0; z-index: 5;
       min-height: calc(var(--ad-height) + var(--safe-bottom));
@@ -426,6 +436,11 @@
       </div>
       <div id="subPanel"></div>
     </section>
+
+    <footer class="app-footer">
+      <a href="https://imimdesignstudio.com/game/privacy.html" target="_blank" rel="noopener noreferrer" id="privacyLink">隱私權政策</a>
+      <span> · 星軌命盤 ArcanaPulse</span>
+    </footer>
   </div>
 
   <div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="modal-box" id="modalBox"></div></div>
@@ -598,8 +613,116 @@
       "16_tower","17_star","18_moon","19_sun","20_judgement","21_world"
     ];
 
+    // ==================== Capacitor AdMob 整合（正式版 ID） ====================
+    const ADMOB_CONFIG = {
+      appId: "ca-app-pub-8671014625554883~4593605567",
+      bannerId: "ca-app-pub-8671014625554883/7680244382",
+      rewardedId: "ca-app-pub-8671014625554883/8909565571",
+      isTesting: false // 本機除錯時可暫改 true，上架 Google Play 請保持 false
+    };
+    let _admobReady = false;
+    let _admobBusy = false;
+
+    function getCapacitorAdMob() {
+      try {
+        if (window.Capacitor && typeof window.Capacitor.isNativePlatform === "function" && window.Capacitor.isNativePlatform()) {
+          return window.Capacitor.Plugins && window.Capacitor.Plugins.AdMob ? window.Capacitor.Plugins.AdMob : null;
+        }
+      } catch {}
+      return null;
+    }
+
+    async function initNativeAdMob() {
+      const AdMob = getCapacitorAdMob();
+      if (!AdMob || _admobReady) return;
+      try {
+        await AdMob.initialize({ initializeForTesting: ADMOB_CONFIG.isTesting });
+        // GDPR / UMP 同意流程（歐洲／英國／瑞士用戶）
+        try {
+          if (typeof AdMob.requestConsentInfo === "function") {
+            const consentInfo = await AdMob.requestConsentInfo();
+            if (consentInfo && consentInfo.isConsentFormAvailable && consentInfo.status === "REQUIRED" && typeof AdMob.showConsentForm === "function") {
+              await AdMob.showConsentForm();
+            }
+          }
+        } catch (e) { console.warn("UMP consent skipped:", e); }
+
+        // 顯示底部自適應橫幅廣告
+        try {
+          await AdMob.showBanner({
+            adId: ADMOB_CONFIG.bannerId,
+            adSize: "ADAPTIVE_BANNER",
+            position: "BOTTOM_CENTER",
+            margin: 0,
+            isTesting: ADMOB_CONFIG.isTesting
+          });
+          const slot = document.getElementById("adSlot");
+          if (slot) slot.textContent = "";
+        } catch (e) { console.warn("AdMob banner error:", e); }
+
+        _admobReady = true;
+      } catch (e) {
+        console.warn("AdMob init error:", e);
+      }
+    }
+
     function requireAd(_label, onPass) { if (typeof onPass === "function") onPass(); }
-    window.completeRewardedAd = () => { const cb = window._pendingAd; window._pendingAd = null; closeModal(); if (typeof cb === "function") cb(); };
+
+    window.completeRewardedAd = async () => {
+      if (_admobBusy) return;
+      const cb = window._pendingAd;
+      const AdMob = getCapacitorAdMob();
+
+      // 非原生 App（例如電腦／網頁預覽）直接放行方便測試
+      if (!AdMob) {
+        window._pendingAd = null;
+        closeModal();
+        if (typeof cb === "function") cb();
+        return;
+      }
+
+      _admobBusy = true;
+      const modalBtn = document.querySelector("#modalBox .btn");
+      const origBtnText = modalBtn ? modalBtn.textContent : "";
+      if (modalBtn) {
+        modalBtn.disabled = true;
+        modalBtn.textContent = lang === "zh" ? "載入廣告中，請稍候..." : "Loading ad...";
+      }
+
+      let rewarded = false;
+      let rewardListener = null;
+      try {
+        if (!_admobReady) await initNativeAdMob();
+        if (typeof AdMob.addListener === "function") {
+          rewardListener = await AdMob.addListener("onRewardedVideoAdReward", () => { rewarded = true; });
+        }
+        await AdMob.prepareRewardVideoAd({
+          adId: ADMOB_CONFIG.rewardedId,
+          isTesting: ADMOB_CONFIG.isTesting
+        });
+        const rewardRes = await AdMob.showRewardVideoAd();
+        if (rewardRes && (rewardRes.amount > 0 || rewardRes.type)) rewarded = true;
+      } catch (err) {
+        console.warn("Rewarded ad failed, fallback unlock:", err);
+        // 若當下無廣告填充或離線，仍友善解鎖避免卡死體驗
+        rewarded = true;
+      } finally {
+        try { if (rewardListener && typeof rewardListener.remove === "function") await rewardListener.remove(); } catch {}
+        _admobBusy = false;
+        if (modalBtn) {
+          modalBtn.disabled = false;
+          modalBtn.textContent = origBtnText;
+        }
+      }
+
+      if (rewarded) {
+        window._pendingAd = null;
+        closeModal();
+        if (typeof cb === "function") cb();
+      }
+    };
+
+    window.addEventListener("DOMContentLoaded", () => { initNativeAdMob(); });
 
     const MONTH_META = {
       ok:   { labelZh: "順", labelEn: "Flow", reasonZh: "節奏與流年主線合拍，適合把想法推一步、談合作或對外曝光。", actionZh: "挑 1 件最有感的事主動推進。" },
