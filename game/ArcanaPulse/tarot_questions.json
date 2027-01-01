@@ -1,0 +1,262 @@
+[
+  {
+    "id": "love_001",
+    "cat": "love",
+    "text": "這段關係目前該主動推進，還是先降溫觀察？",
+    "text_en": "Should I move this relationship forward now, or cool down and observe?",
+    "kws": [
+      "關係",
+      "推進",
+      "降溫",
+      "感情",
+      "曖昧"
+    ],
+    "kws_en": [
+      "relationship",
+      "forward",
+      "cool",
+      "love",
+      "dating"
+    ]
+  },
+  {
+    "id": "love_002",
+    "cat": "love",
+    "text": "對方心裡對我的真實想法與期待是什麼？",
+    "text_en": "What are their true feelings and expectations toward me right now?",
+    "kws": [
+      "對方",
+      "想法",
+      "期待",
+      "心裡",
+      "喜歡"
+    ],
+    "kws_en": [
+      "feelings",
+      "expectations",
+      "crush",
+      "partner",
+      "love"
+    ]
+  },
+  {
+    "id": "love_003",
+    "cat": "love",
+    "text": "我們最近的摩擦或冷戰，該怎麼破冰最自然？",
+    "text_en": "How can we naturally break the ice after our recent tension or cold war?",
+    "kws": [
+      "摩擦",
+      "冷戰",
+      "吵架",
+      "破冰",
+      "溝通"
+    ],
+    "kws_en": [
+      "tension",
+      "fight",
+      "cold",
+      "ice",
+      "communication"
+    ]
+  },
+  {
+    "id": "career_001",
+    "cat": "career",
+    "text": "目前這個專案或合作案值得全力投入嗎？",
+    "text_en": "Is this project or collaboration worth my full commitment right now?",
+    "kws": [
+      "專案",
+      "合作",
+      "投入",
+      "事業",
+      "接案"
+    ],
+    "kws_en": [
+      "project",
+      "collaboration",
+      "work",
+      "career",
+      "client"
+    ]
+  },
+  {
+    "id": "career_002",
+    "cat": "career",
+    "text": "近期適合談轉職、換跑道或爭取新舞台嗎？",
+    "text_en": "Is this a good time to switch jobs, pivot paths, or seek a bigger stage?",
+    "kws": [
+      "轉職",
+      "換跑道",
+      "離職",
+      "工作",
+      "面試"
+    ],
+    "kws_en": [
+      "job",
+      "career",
+      "pivot",
+      "switch",
+      "interview"
+    ]
+  },
+  {
+    "id": "career_003",
+    "cat": "career",
+    "text": "和主管或夥伴意見不同時，該堅持還是妥協？",
+    "text_en": "When disagreeing with my boss or partner, should I stand firm or compromise?",
+    "kws": [
+      "主管",
+      "夥伴",
+      "同事",
+      "溝通",
+      "職場"
+    ],
+    "kws_en": [
+      "boss",
+      "manager",
+      "partner",
+      "team",
+      "compromise"
+    ]
+  },
+  {
+    "id": "money_001",
+    "cat": "money",
+    "text": "這筆報價或財務決定，現在拍板安全嗎？",
+    "text_en": "Is it safe to lock in this quote or financial decision right now?",
+    "kws": [
+      "報價",
+      "財務",
+      "拍板",
+      "錢",
+      "價格"
+    ],
+    "kws_en": [
+      "quote",
+      "price",
+      "money",
+      "finance",
+      "decision"
+    ]
+  },
+  {
+    "id": "money_002",
+    "cat": "money",
+    "text": "最近該如何調整現金流與開支才不會卡帳？",
+    "text_en": "How should I adjust my cash flow and spending to stay comfortable?",
+    "kws": [
+      "現金流",
+      "開支",
+      "理財",
+      "帳",
+      "存錢"
+    ],
+    "kws_en": [
+      "cash",
+      "spending",
+      "budget",
+      "money",
+      "saving"
+    ]
+  },
+  {
+    "id": "money_003",
+    "cat": "money",
+    "text": "這個投資或副業機會的隱藏風險在哪裡？",
+    "text_en": "Where is the hidden risk in this investment or side-hustle opportunity?",
+    "kws": [
+      "投資",
+      "副業",
+      "風險",
+      "股票",
+      "賺錢"
+    ],
+    "kws_en": [
+      "invest",
+      "side",
+      "risk",
+      "stock",
+      "profit"
+    ]
+  },
+  {
+    "id": "health_001",
+    "cat": "health",
+    "text": "最近身心消耗的真正源頭是什麼？該怎麼回血？",
+    "text_en": "What is truly draining my energy lately, and how can I recharge?",
+    "kws": [
+      "身心",
+      "消耗",
+      "回血",
+      "累",
+      "壓力"
+    ],
+    "kws_en": [
+      "energy",
+      "drain",
+      "stress",
+      "rest",
+      "burnout"
+    ]
+  },
+  {
+    "id": "health_002",
+    "cat": "health",
+    "text": "睡眠與情緒起伏偏大，最該先調整哪個習慣？",
+    "text_en": "My sleep and mood have been fluctuating—which habit should I fix first?",
+    "kws": [
+      "睡眠",
+      "失眠",
+      "情緒",
+      "焦慮",
+      "作息"
+    ],
+    "kws_en": [
+      "sleep",
+      "insomnia",
+      "mood",
+      "anxiety",
+      "routine"
+    ]
+  },
+  {
+    "id": "choice_001",
+    "cat": "choice",
+    "text": "眼前的兩個選項，哪一條更符合我現階段的節奏？",
+    "text_en": "Between the two options in front of me, which fits my current pace better?",
+    "kws": [
+      "選項",
+      "決定",
+      "方向",
+      "選擇",
+      "猶豫"
+    ],
+    "kws_en": [
+      "options",
+      "choice",
+      "decision",
+      "direction",
+      "pace"
+    ]
+  },
+  {
+    "id": "choice_002",
+    "cat": "choice",
+    "text": "這件事一直卡關，是我該換方法還是再等時機？",
+    "text_en": "This keeps stalling—should I change my method or wait for better timing?",
+    "kws": [
+      "卡關",
+      "時機",
+      "方法",
+      "計畫",
+      "轉折"
+    ],
+    "kws_en": [
+      "stuck",
+      "timing",
+      "method",
+      "plan",
+      "pivot"
+    ]
+  }
+]
