@@ -309,6 +309,44 @@
     .name-stat small { display: block; font-size: 10.5px; color: var(--muted); }
     .name-stat strong { display: block; font-size: 14px; color: var(--gold); margin-top: 2px; }
 
+    .daily-hero-banner {
+      display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+      padding: 15px 18px; margin-bottom: 12px; border-radius: 22px; cursor: pointer;
+      background: linear-gradient(135deg, rgba(237,208,149,0.16) 0%, rgba(155,138,255,0.18) 100%);
+      border: 1.5px solid rgba(237,208,149,0.52);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.35), inset 0 0 0 1px rgba(255,255,255,0.06);
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+    .daily-hero-banner:hover { border-color: var(--gold); transform: translateY(-1px); }
+    .daily-color-dot {
+      display: inline-block; width: 10px; height: 10px; border-radius: 50%;
+      vertical-align: middle; margin-right: 4px; border: 1px solid rgba(255,255,255,0.45);
+    }
+    .daily-meters-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
+      width: 100%; margin-top: 8px;
+    }
+    @media (max-width: 520px) { .daily-meters-grid { grid-template-columns: 1fr; gap: 6px; } }
+    .daily-meter-item {
+      padding: 8px 10px; border-radius: 12px; background: rgba(7,10,18,0.45);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .daily-meter-top {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 11.5px; color: var(--muted); margin-bottom: 4px;
+    }
+    .daily-meter-top strong { color: var(--gold); font-size: 12px; }
+    .daily-do-avoid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+      width: 100%; margin-top: 8px;
+    }
+    @media (max-width: 520px) { .daily-do-avoid { grid-template-columns: 1fr; } }
+    .daily-tip-box {
+      padding: 8px 10px; border-radius: 12px; font-size: 12px; line-height: 1.5; color: var(--text);
+      background: rgba(7,10,18,0.42); border-left: 3px solid var(--ok);
+    }
+    .daily-tip-box.avoid { border-left-color: var(--risk); }
+
     .modal { position: fixed; inset: 0; background: rgba(4, 6, 12, 0.78); backdrop-filter: blur(12px); display: none; align-items: center; justify-content: center; padding: 18px; z-index: 50; }
     .modal.open { display: flex; }
     .modal-box { position: relative; width: 100%; max-width: 500px; max-height: 82dvh; overflow-y: auto; background: linear-gradient(180deg, rgba(24,31,52,0.98), rgba(13,17,30,0.98)); border: 1px solid var(--border); border-radius: 26px; padding: 24px; }
@@ -1297,7 +1335,7 @@
         subbrand:"星軌命盤", langBtn:"EN", nav:["1 入口","2 報告"],
         p1Title:"開啟你的星軌命盤", p1Sub:"輸入國曆生日即可生成生命靈數、塔羅出生牌與紫微命盤；選填時辰可解鎖完整宮位。",
         lblDate:"國曆生日（必填）", lblGender:"性別（紫微用）", optF:"女", optM:"男", lblHour:"出生時辰（選填）", optNoHour:"不確定時辰（先看靈數與塔羅）",
-        btnGen:"生成命盤檔案", btnQuickCouple:"雙人合盤（關係牌）", breakdown:"白話拆解", daily:"今日建議", couple:"雙人合盤", share:"匯出 9:16 分享卡",
+        btnGen:"生成命盤檔案", btnQuickCouple:"雙人合盤（關係牌）", breakdown:"白話拆解", daily:"今日運勢", couple:"雙人合盤", share:"今日運勢",
         lblFriction:"靈魂 × 現實反差度", radarTitle:"東西能量重疊雷達圖", radarNote:"紫＝內在靈數與塔羅；金＝現實紫微能量。",
         p3Title:"姓名補運與命名工作台", p3ContextDefault:"尚未載入命盤，先算生日可自動帶入缺數與五行局。",
         modePersonal:"個人姓名 / 改名", modeBrand:"品牌 / 店名 / 藝名", lblSurname:"姓氏", lblGiven:"名字", lblBrand:"品牌／店名／藝名", lblCandidates:"候選名對比（逗號分隔，選填）",
@@ -1344,7 +1382,22 @@
     const reduce1to9 = n => { let x = n; while (x > 9) x = sumDigits(x); return x || 9; };
     const mod22 = n => ((Number(n) % 22) + 22) % 22;
     const tarotImgPath = idx => `assets/tarot-webp/${TAROT_SLUGS[mod22(idx)]}.webp`;
-    const todayKey = () => new Date().toISOString().slice(0, 10);
+    const todayKey = () => {
+      const d = new Date();
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day}`;
+    };
+    const getTodayInfo = () => {
+      const d = new Date();
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      const wZh = ["週日", "週一", "週二", "週三", "週四", "週五", "週六"][d.getDay()];
+      const wEn = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][d.getDay()];
+      return { key: `${y}-${m}-${day}`, dotDate: `${y}.${m}.${day}`, weekdayZh: wZh, weekdayEn: wEn };
+    };
 
     function isMonthClickable(m) { return m <= currentMonth; }
     function currentYearUnlockKey(p) { return p ? `${p.dateStr}_${p.hour || ""}_${currentYear}` : ""; }
@@ -1374,25 +1427,208 @@
       `);
     };
 
-    function getMonthKey(p, month) { return ["ok", "warn", "risk"][(p.yearNum + month * 2) % 3]; }
+    const FLOW_MONTH_THEMES = {
+      1: {
+        name: "開創起頭",
+        ok: "新動能剛起，適合主動提案、開啟新習慣或小步試水溫。",
+        warn: "想法開始成形，先整理出 1 個明確起點，別同時開太多線。",
+        risk: "想衝但條件還沒齊，先別急著單打獨鬥或草率拍板。",
+        actOk: "鎖定 1 件新計畫先跨出第一步。",
+        actWarn: "寫下本月唯一主線，先小規模測試。",
+        actRisk: "先補齊資料與退路，下週再正式啟動。"
+      },
+      2: {
+        name: "協調合作",
+        ok: "溝通與默契在線，適合談合作、對齊期待或修復關係。",
+        warn: "節奏偏慢屬正常，多聽少搶話反而能看清對方底牌。",
+        risk: "容易因細節誤會或委屈隱忍產生心結，務必先降溫。",
+        actOk: "主動約關鍵夥伴對齊下一步分工。",
+        actWarn: "多留幾秒傾聽，確認共識再回覆。",
+        actRisk: "涉及承諾與人情先留緩衝，別硬吞。"
+      },
+      3: {
+        name: "表達曝光",
+        ok: "靈感與感染力佳，適合對外分享、展示作品或拓展人脈。",
+        warn: "點子多但容易發散，挑最有感的主題收斂成一句話。",
+        risk: "話說太快或承諾過滿容易引來雜音，發言前先過濾。",
+        actOk: "把近期成果整理曝光或主動提案。",
+        actWarn: "先完成 1 個小作品，別只停在發想。",
+        actRisk: "減少無效社交與情緒發言，守住專注。"
+      },
+      4: {
+        name: "秩序落地",
+        ok: "執行力與條理感穩健，適合建立 SOP、對帳與紮實收尾。",
+        warn: "屬於打地基與校準期，把排程、帳目與舊承諾理順最賺。",
+        risk: "瑣事堆積或規則卡死容易心煩，硬撐只會拉低效率。",
+        actOk: "把核心流程標準化，趁勢清完待辦。",
+        actWarn: "先做清單與對帳，確認細節再拍板。",
+        actRisk: "砍掉低優先雜事，先保住睡眠與底線。"
+      },
+      5: {
+        name: "彈性轉折",
+        ok: "適合換環境、跨界嚐鮮或調整打法，變動中藏著新機會。",
+        warn: "外部節奏變化快，保持備案彈性比死守舊計畫省力。",
+        risk: "行程易被打亂或一時衝動消費／換跑道，切忌情緒化。",
+        actOk: "挑 1 個新玩法或新圈層主動試水溫。",
+        actWarn: "分批做決定，重要行程預留備案時間。",
+        actRisk: "暫緩高風險變動，重要簽約多等一天。"
+      },
+      6: {
+        name: "關係承諾",
+        ok: "信任感與人緣加分，適合經營長期客戶、家人與親密關係。",
+        warn: "責任感偏重，顧好核心對象即可，不必想討好所有人。",
+        risk: "容易扛下不屬於自己的爛攤子或人情債，記得劃清界線。",
+        actOk: "主動關心核心夥伴，深化長期信任。",
+        actWarn: "把付出比例拉回平衡，也留時間給自己。",
+        actRisk: "溫柔拒絕超負荷要求，別用委屈換和氣。"
+      },
+      7: {
+        name: "沉澱覆盤",
+        ok: "洞察力特別敏銳，適合深度研究、覆盤策略與看穿盲點。",
+        warn: "適合放慢腳步整理思緒，暫時不需要急著對外給交代。",
+        risk: "容易想太多、自我懷疑或陷入鑽牛角尖，先抽離雜訊。",
+        actOk: "安排獨處時間覆盤，優化下一階段策略。",
+        actWarn: "把腦中顧慮寫成條列清單，逐項核對。",
+        actRisk: "少滑雜訊、早點睡覺，別在深夜做決定。"
+      },
+      8: {
+        name: "資源議價",
+        ok: "對價值與成果特別有感，適合談報價、收款或放大商業槓桿。",
+        warn: "帳目與成本要算清楚，守住報價底線比盲目接單更重要。",
+        risk: "財務拉鋸或過度加碼風險偏高，嚴控預算與現金流。",
+        actOk: "主動盤點籌碼，推動高回報任務或議價。",
+        actWarn: "寫出最低底線與預算上限，再談條件。",
+        actRisk: "暫緩大額支出與槓桿，先守住現金流。"
+      },
+      9: {
+        name: "收尾斷捨離",
+        ok: "階段成果適合總結交付，清掉舊包袱能替下一輪騰出空間。",
+        warn: "適合盤點這陣子的得失，把還沒收乾淨的承諾好好結案。",
+        risk: "抓著已消耗你的人事物不放只會更累，該停損就果斷收手。",
+        actOk: "完成階段結案與感謝，準備迎接新循環。",
+        actWarn: "列出該收尾的事項，一件一件畫上句點。",
+        actRisk: "果斷停損低效消耗，騰出休息與呼吸空間。"
+      }
+    };
+
+    const ZW_MONTH_PALACE_TIP = {
+      "命宮": "重心回到自己，先穩住個人節奏與主見",
+      "兄弟宮": "留意平輩與夥伴分工，講明交接最省力",
+      "夫妻宮": "牽動親密關係與長期合作，溝通宜先對焦期待",
+      "子女宮": "適合測試新作品與創意，投入先設停損",
+      "財帛宮": "聚焦現金流與報價底線，算清帳目再出手",
+      "疾厄宮": "留意睡眠與體力負荷，把休息排進課表",
+      "遷移宮": "適合外出曝光與跨圈交流，行程預留緩衝",
+      "交友宮": "篩選同頻人脈，婉拒模糊承諾與低效應酬",
+      "官祿宮": "集中火力打磨代表作，對齊職場交付標準",
+      "田宅宮": "整理居家與工作動線，環境定下來心就穩",
+      "福德宮": "重視內在充電與情緒留白，心情穩判斷才準",
+      "父母宮": "涉及長輩、主管或合約條款，白紙黑字最保險"
+    };
+
+    let _cachedZwChartKey = "";
+    let _cachedZwChart = null;
+    function getCachedZwChart(p) {
+      if (!p || !p.hasHour || !window.ZiWeiEngine) return null;
+      const key = `${p.dateStr}_${p.hour}_${p.gender}_${currentYear}`;
+      if (_cachedZwChartKey !== key) {
+        _cachedZwChartKey = key;
+        _cachedZwChart = window.ZiWeiEngine.buildZiweiChart(p.dateStr, p.hour, p.gender, currentYear);
+      }
+      return _cachedZwChart && _cachedZwChart.valid ? _cachedZwChart : null;
+    }
+
+    function getMonthlyZiweiInfo(p, month) {
+      const chart = getCachedZwChart(p);
+      if (!chart) return null;
+      const bIdx = (chart.liuYearBranchIdx + (month - 1)) % 12;
+      const pal = chart.palaces[bIdx];
+      if (!pal) return null;
+      const sha = evalFlowSha(chart, currentYear);
+      const hasLu = pal.stars.some(s => s.tags.includes("祿") || s.liuTags.includes("年祿"));
+      const hasQuanKe = pal.stars.some(s => s.tags.includes("權") || s.tags.includes("科"));
+      const hasJi = pal.stars.some(s => s.tags.includes("忌") || s.liuTags.includes("年忌"));
+      const hasSha = (pal.branch === sha.yangBranch) || (pal.branch === sha.tuoBranch);
+      const starName = pal.stars[0]?.name || "借對宮";
+      return { palaceName: pal.palaceName, branch: pal.branch, starName, hasLu, hasQuanKe, hasJi, hasSha };
+    }
+
+    function getMonthKey(p, month) {
+      const epMonth = reduce1to9(p.yearNum + month);
+      const missHit = p.missing.includes(epMonth);
+      let score = 0;
+
+      // 1. 流月數本身動能（非 % 3 固定循環）
+      if ([1, 3, 6, 8].includes(epMonth)) score += 1;
+      else if ([5, 9].includes(epMonth)) score -= 1;
+
+      // 2. 與本命／流年／缺數的真實互動
+      if (epMonth === p.life) score += 1;
+      if (epMonth === p.yearNum) score += 1;
+      if (missHit) score -= 1;
+
+      // 3. 紫微 12 宮逐月輪轉疊加四化與煞氣
+      const zwInfo = getMonthlyZiweiInfo(p, month);
+      if (zwInfo) {
+        if (zwInfo.hasLu) score += 2;
+        if (zwInfo.hasQuanKe) score += 1;
+        if (zwInfo.hasJi) score -= 2;
+        if (zwInfo.hasSha) score -= 1;
+      } else {
+        // 未填時辰時，依生日日期做微幅個人化偏移，避免所有人曲線完全一致
+        const dSeed = sumDigits(`${p.dateStr}${month}`);
+        if (score === 0 && dSeed % 5 === 0) score += 1;
+        else if (score === 0 && dSeed % 7 === 0) score -= 1;
+      }
+
+      if (score >= 1) return "ok";
+      if (score <= -1) return "risk";
+      return "warn";
+    }
 
     function buildMonthReason(p, month, t, zh) {
       const k = getMonthKey(p, month);
       const meta = MONTH_META[k];
       const epMonth = reduce1to9(p.yearNum + month);
-      const luName = t.palaces[p.ziweiIdx.lu];
-      const jiName = t.jiPalaces[p.ziweiIdx.ji];
+      const theme = FLOW_MONTH_THEMES[epMonth] || FLOW_MONTH_THEMES[1];
       const missHit = p.missing.includes(epMonth);
-      const basis = p.hasHour
-        ? (k === "risk"
-            ? `流年 ${p.yearNum} 疊加 ${month} 月（節奏數 ${epMonth}），與「${jiName}」摩擦感較高`
-            : k === "ok"
-              ? `流年 ${p.yearNum} 疊加 ${month} 月（節奏數 ${epMonth}），順著「${luName}」能量走`
-              : `流年 ${p.yearNum} 疊加 ${month} 月（節奏數 ${epMonth}），適合收斂與校準`)
-        : `流年 ${p.yearNum} 疊加 ${month} 月（節奏數 ${epMonth}）`;
-      const missNote = missHit ? `；剛好碰上你的缺數 ${epMonth}，練起來更有感。` : "。";
-      if (!zh) return { key: k, label: meta.labelEn, reason: `${basis} (${meta.labelEn}).`, action: meta.actionZh };
-      return { key: k, label: meta.labelZh, reason: `${meta.reasonZh}（原因：${basis}${missNote}）`, action: meta.actionZh };
+      const zwInfo = getMonthlyZiweiInfo(p, month);
+
+      if (!zh) {
+        const zwEn = zwInfo ? ` · Zi Wei ${zwInfo.palaceName}` : "";
+        return {
+          key: k,
+          label: meta.labelEn,
+          reason: `Flow Month ${epMonth} (${meta.labelEn})${zwEn}.`,
+          action: k === "ok" ? theme.actOk : (k === "risk" ? theme.actRisk : theme.actWarn)
+        };
+      }
+
+      const mainDesc = k === "ok" ? theme.ok : (k === "risk" ? theme.risk : theme.warn);
+      const actionText = k === "ok" ? theme.actOk : (k === "risk" ? theme.actRisk : theme.actWarn);
+      const q4Prefix = month >= 10 ? "接近年底收官階段，" : "";
+
+      let zwPart = "";
+      if (zwInfo) {
+        const flags = [];
+        if (zwInfo.hasLu) flags.push("逢化祿助力");
+        if (zwInfo.hasQuanKe) flags.push("帶權科加分");
+        if (zwInfo.hasJi) flags.push("逢化忌需留緩衝");
+        if (zwInfo.hasSha) flags.push("遇流年煞氣防摩擦");
+        const flagStr = flags.length ? `（${flags.join("、")}）` : "";
+        const palTip = ZW_MONTH_PALACE_TIP[zwInfo.palaceName] || "";
+        zwPart = `；紫微流月輪轉至「${zwInfo.palaceName}・${zwInfo.starName}」${flagStr}${palTip ? `，${palTip}` : ""}`;
+      }
+
+      const missNote = missHit ? `；剛好碰上你的空缺數 ${epMonth}，刻意練習會特別有感` : "";
+      const basis = `流年 ${p.yearNum} 疊加 ${month} 月 → 流月數 ${epMonth}「${theme.name}」${zwPart}${missNote}。`;
+
+      return {
+        key: k,
+        label: `${meta.labelZh}・${theme.name}`,
+        reason: `${q4Prefix}${mainDesc}（依據：${basis}）`,
+        action: actionText
+      };
     }
 
     window.unlockAllMonthsWithAd = () => {
@@ -2302,12 +2538,46 @@
 
       try {
         if (activeSub === "overview") {
-          panel.innerHTML = `<div class="card">
+          const df = computeDailyFortune(p);
+          const dailyBannerHtml = `<div class="daily-hero-banner" onclick="openDailyModal('9:16')">
+            <div style="width:100%;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                  <span class="badge" style="background:rgba(237,208,149,0.22);border-color:var(--gold);font-weight:800;">${zh ? `✨ 今日運勢 · ${df.today.dotDate} ${df.today.weekdayZh}` : `✨ Today · ${df.today.dotDate} ${df.today.weekdayEn}`}</span>
+                  <span class="badge">${df.cardName}</span>
+                </div>
+                <button class="ad-unlock-cta" onclick="event.stopPropagation();openDailyModal('9:16')">${zh ? "匯出今日運勢圖卡 ▸" : "Daily Card ▸"}</button>
+              </div>
+              <div class="daily-meters-grid">
+                <div class="daily-meter-item">
+                  <div class="daily-meter-top"><span>${zh ? "整體運勢" : "Overall"}</span><strong class="tabular">${df.overall}%</strong></div>
+                  <div class="bar" style="margin:0;"><i style="width:${df.overall}%;background:linear-gradient(90deg,#9b8aff,#edd095);"></i></div>
+                </div>
+                <div class="daily-meter-item">
+                  <div class="daily-meter-top"><span>${zh ? "人際桃花" : "Social & Love"}</span><strong class="tabular">${df.love}%</strong></div>
+                  <div class="bar" style="margin:0;"><i style="width:${df.love}%;background:linear-gradient(90deg,#e69ca8,#f3d9a1);"></i></div>
+                </div>
+                <div class="daily-meter-item">
+                  <div class="daily-meter-top"><span>${zh ? "財運決策" : "Wealth & Focus"}</span><strong class="tabular">${df.wealth}%</strong></div>
+                  <div class="bar" style="margin:0;"><i style="width:${df.wealth}%;background:linear-gradient(90deg,#6be6ff,#65dfb0);"></i></div>
+                </div>
+              </div>
+              <div class="daily-do-avoid">
+                <div class="daily-tip-box"><strong style="color:var(--ok);">${zh ? "✓ 今日宜：" : "✓ Do: "}</strong>${df.doTip}</div>
+                <div class="daily-tip-box avoid"><strong style="color:var(--risk);">${zh ? "✕ 今日忌：" : "✕ Avoid: "}</strong>${df.avoidTip}</div>
+              </div>
+              <div style="font-size:12px;color:var(--muted);margin-top:8px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+                <span>${zh ? "今日幸運色：" : "Lucky Color: "}<span class="daily-color-dot" style="background:${df.luckyColor.hex};"></span><strong style="color:var(--text);">${df.luckyColor.name}</strong></span>
+                <span>${zh ? "幸運數字：" : "Lucky #: "}<strong style="color:var(--gold);">${df.luckyNum}</strong></span>
+              </div>
+            </div>
+          </div>`;
+          panel.innerHTML = dailyBannerHtml + `<div class="card">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
               <span class="badge">${zh?(p.hasHour?"星軌命盤 · 完整版":"星軌命盤 · 基礎版"):(p.hasHour?"ArcanaPulse · Full":"ArcanaPulse · Core")}</span>
               <div style="display:flex;gap:6px;flex-wrap:wrap;">
                 <button class="btn-ghost" onclick="openBreakdownModal()">${t.breakdown}</button>
-                <button class="btn-ghost" onclick="openDailyModal()">${t.daily}</button>
+                <button class="btn-ghost" onclick="exportShareCard()">${zh?"命盤分享卡":"Chart Card"}</button>
                 <button class="btn-ghost" onclick="openCoupleModal()">${t.couple}</button>
               </div>
             </div>
@@ -2317,7 +2587,7 @@
             <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted);"><span>${t.lblFriction}</span><span class="tabular">${p.friction}%</span></div>
             <div class="bar"><i style="width:${p.friction}%"></i></div>
             <div style="font-size:12px;color:var(--gold);margin-bottom:12px;">${p.friction>=65?(zh?"先寫下來對齊想法，再決定要不要推進。":"Align in writing first."):(zh?"內外步調還算合拍，挑一件順手的事往前走。":"Pace aligns; move ahead.")}</div>
-            <button class="btn" onclick="exportShareCard()">${t.share}</button>
+            <button class="btn" onclick="openDailyModal('9:16')">${t.share}</button>
             <div class="overview-radar-box">
               <div style="display:flex;justify-content:space-between;align-items:center;"><h3 style="margin:0;">${t.radarTitle}</h3><button class="btn-ghost" onclick="openExplain('radar')">?</button></div>
               <canvas id="radarInlineCanvas" class="radar"></canvas>
@@ -2630,7 +2900,7 @@
 
       const W = 720;
       const cardH = 142;
-      const H = Math.max(960, 440 + items.length * (cardH + 14) + 210);
+      const H = Math.max(1000, 440 + items.length * (cardH + 14) + 250);
       const c = document.createElement("canvas");
       c.width = W;
       c.height = H;
@@ -2767,10 +3037,8 @@
         : "目前不建議更換，建議保留原名或再微調筆畫組合。";
       ctx.fillText(verdictLine2, 82, y + 106);
 
-      // Footer
-      ctx.fillStyle = "#98a3be";
-      ctx.font = '500 18px "Noto Sans TC", sans-serif';
-      ctx.fillText("imimdesignstudio.com · ArcanaPulse 星軌命盤", 60, H - 52);
+      // Unified Brand Footer
+      drawBrandFooter(ctx, W, H, zh);
 
       const dataUrl = c.toDataURL("image/png");
       window._lastShareDataUrl = dataUrl;
@@ -2852,10 +3120,446 @@
       const bd = buildPlainBreakdown(currentProfile, I18N[lang], lang==="zh");
       openModal(`<div class="eyebrow">${lang==="zh"?"命盤白話拆解":"Plain Reading"}</div><h3>${lang==="zh"?"白話拆解":"Breakdown"}</h3><div class="fortune-list"><div class="fortune-row"><small>${lang==="zh"?"內在渴望":"SOUL"}</small><span>${bd.soulText}</span></div><div class="fortune-row"><small>${lang==="zh"?"現實聚焦":"FOCUS"}</small><span>${bd.luText}</span></div><div class="fortune-row"><small>${lang==="zh"?"留意緩衝":"WATCH"}</small><span>${bd.jiText}</span></div></div>`);
     };
-    window.openDailyModal = () => {
+    const DAILY_LUCKY_COLORS = [
+      { name: "琥珀金", hex: "#e8b95b" },
+      { name: "星夜紫", hex: "#9b8aff" },
+      { name: "霧霾藍", hex: "#68a8d8" },
+      { name: "翡翠綠", hex: "#52c99b" },
+      { name: "珊瑚橘", hex: "#f28d77" },
+      { name: "玫瑰金", hex: "#e69ca8" },
+      { name: "象牙白", hex: "#f3ead8" },
+      { name: "靛青藍", hex: "#5c7be6" },
+      { name: "暖茶棕", hex: "#c58f63" },
+      { name: "銀月灰", hex: "#b7c4db" }
+    ];
+    const DAILY_DO_POOL = [
+      "把拖延最久的一件小事收尾",
+      "主動傳訊關心一位許久未聊的朋友",
+      "整理桌面與手機相簿，替思緒騰出空間",
+      "把腦中靈感寫成三條待辦清單",
+      "挑一杯喜歡的熱飲，給自己留 15 分鐘獨處",
+      "主動提案或把想法說清楚，容易獲回應",
+      "核對本月帳目與固定開銷，守住現金流",
+      "早點關掉螢幕休息，讓直覺與體力回血",
+      "換一條沒走過的路散步，幫大腦開機",
+      "把合作條件白紙黑字確認清楚再啟動",
+      "大方分享近期成果，別把好作品藏起來",
+      "先完成 60 分再慢慢修，別被完美卡住"
+    ];
+    const DAILY_AVOID_POOL = [
+      "在情緒高點急著回覆長訊息或做重大決定",
+      "因為不好意思拒絕而接下超負荷人情債",
+      "盲目跟風消費或衝動放大投資槓桿",
+      "同時開太多戰線，結果每件事都沒收尾",
+      "過度腦補對方語氣，沒求證就先走心",
+      "熬夜硬撐進度，把明天的專注力提前透支",
+      "口頭答應模糊承諾，事後容易產生落差",
+      "拿別人的高光時刻來否定自己的節奏",
+      "卡關時硬碰硬，不肯先退一步換個角度",
+      "為了討好所有人而一直委屈退讓底線",
+      "資訊還沒看全就倉促簽約或拍板定案",
+      "把別人的焦慮全扛到自己肩上消化"
+    ];
+
+    function computeDailyFortune(p) {
+      const today = getTodayInfo();
+      const t = I18N[lang];
+      const seedBase = sumDigits(`${today.key}${p.dateStr}${p.hour || ""}`);
+      const dayDigits = sumDigits(today.key);
+      const cardIdx = mod22(seedBase);
+      const overall = 68 + ((seedBase * 7 + dayDigits * 3) % 28);
+      const love = 64 + ((seedBase * 11 + p.life * 5) % 32);
+      const wealth = 65 + ((seedBase * 13 + p.yearNum * 7) % 31);
+      const doTip = DAILY_DO_POOL[(seedBase + dayDigits) % DAILY_DO_POOL.length];
+      const avoidTip = DAILY_AVOID_POOL[(seedBase * 3 + p.life) % DAILY_AVOID_POOL.length];
+      const luckyColor = DAILY_LUCKY_COLORS[(seedBase + p.life) % DAILY_LUCKY_COLORS.length];
+      const luckyNum = (p.missing && p.missing.length)
+        ? p.missing[(dayDigits + p.life) % p.missing.length]
+        : reduce1to9(dayDigits + p.life);
+      const quote = pickTarotPhrase(cardIdx, 5) + (lang === "zh" ? "。" : ".");
+      return {
+        today, cardIdx, cardName: t.tarot[cardIdx],
+        overall, love, wealth, doTip, avoidTip, luckyColor, luckyNum, quote
+      };
+    }
+
+    async function loadImageSafe(url) {
+      if (location.protocol !== "file:") {
+        try {
+          const resp = await fetch(url, { cache: "force-cache" });
+          if (resp.ok) {
+            const blob = await resp.blob();
+            const objUrl = URL.createObjectURL(blob);
+            const img = await new Promise((res, rej) => {
+              const im = new Image();
+              const timer = setTimeout(() => rej(new Error("timeout")), 8000);
+              im.onload = () => { clearTimeout(timer); res(im); };
+              im.onerror = (e) => { clearTimeout(timer); rej(e); };
+              im.src = objUrl;
+            });
+            return { img, cleanup: () => URL.revokeObjectURL(objUrl) };
+          }
+        } catch {}
+      }
+      try {
+        const img = await new Promise((res, rej) => {
+          const im = new Image();
+          const timer = setTimeout(() => rej(new Error("timeout")), 8000);
+          im.onload = () => { clearTimeout(timer); res(im); };
+          im.onerror = (e) => { clearTimeout(timer); rej(e); };
+          im.src = url;
+        });
+        return { img, cleanup: () => {} };
+      } catch {}
+      return null;
+    }
+
+    function drawImageCover(ctx, img, x, y, w, h) {
+      const iw = img.naturalWidth || img.width || w;
+      const ih = img.naturalHeight || img.height || h;
+      const ir = iw / ih;
+      const tr = w / h;
+      let sx = 0, sy = 0, sw = iw, sh = ih;
+      if (ir > tr) {
+        sw = ih * tr;
+        sx = (iw - sw) / 2;
+      } else {
+        sh = iw / tr;
+        sy = (ih - sh) / 2;
+      }
+      ctx.drawImage(img, sx, sy, sw, sh, x, y, w, h);
+    }
+
+    function wrapCanvasText(ctx, txt, maxW) {
+      const lines = [];
+      let line = "";
+      for (const ch of String(txt || "")) {
+        if (ctx.measureText(line + ch).width > maxW) { lines.push(line); line = ch; }
+        else line += ch;
+      }
+      if (line) lines.push(line);
+      return lines;
+    }
+
+    function drawBrandFooter(ctx, W, H, zh) {
+      const barH = 82;
+      const barY = H - barH - 36;
+      const padX = 56;
+      ctx.fillStyle = "rgba(237,208,149,0.1)";
+      ctx.fillRect(padX, barY, W - padX * 2, barH);
+      ctx.strokeStyle = "rgba(237,208,149,0.42)";
+      ctx.lineWidth = 1.5;
+      ctx.strokeRect(padX, barY, W - padX * 2, barH);
+
+      ctx.fillStyle = "#edd095";
+      ctx.font = '800 24px "Noto Sans TC", "PingFang TC", sans-serif';
+      ctx.textAlign = "center";
+      ctx.fillText("星軌命盤 · ArcanaPulse", W / 2, barY + 34);
+
+      ctx.fillStyle = "#cbd5e1";
+      ctx.font = '500 17px "Noto Sans TC", "PingFang TC", sans-serif';
+      ctx.fillText(zh ? "免費測你的星軌命盤 · imimdesignstudio.com" : "Free Astral Chart · imimdesignstudio.com", W / 2, barY + 64);
+      ctx.textAlign = "left";
+    }
+
+    let dailyCardRatio = "9:16";
+
+    async function renderDailyFortuneCanvas(p, ratio) {
+      const zh = lang === "zh";
+      const df = computeDailyFortune(p);
+      const isTall = ratio === "9:16";
+      const W = 720;
+      const H = isTall ? 1280 : 900;
+      const c = document.createElement("canvas");
+      c.width = W;
+      c.height = H;
+      const ctx = c.getContext("2d");
+
+      // Background
+      const bgGrad = ctx.createLinearGradient(0, 0, W, H);
+      bgGrad.addColorStop(0, "#0c1226");
+      bgGrad.addColorStop(0.5, "#070a12");
+      bgGrad.addColorStop(1, "#141931");
+      ctx.fillStyle = bgGrad;
+      ctx.fillRect(0, 0, W, H);
+
+      // Subtle nebula glow
+      const glow1 = ctx.createRadialGradient(140, 140, 10, 140, 140, 260);
+      glow1.addColorStop(0, "rgba(155,138,255,0.22)");
+      glow1.addColorStop(1, "rgba(155,138,255,0)");
+      ctx.fillStyle = glow1;
+      ctx.fillRect(0, 0, W, H);
+
+      const glow2 = ctx.createRadialGradient(W - 120, H - 180, 10, W - 120, H - 180, 260);
+      glow2.addColorStop(0, "rgba(237,208,149,0.16)");
+      glow2.addColorStop(1, "rgba(237,208,149,0)");
+      ctx.fillStyle = glow2;
+      ctx.fillRect(0, 0, W, H);
+
+      // Outer gold frame
+      ctx.strokeStyle = "rgba(237,208,149,0.55)";
+      ctx.lineWidth = 3;
+      ctx.strokeRect(28, 28, W - 56, H - 56);
+
+      // Header
+      const headerY = isTall ? 88 : 78;
+      ctx.fillStyle = "#edd095";
+      ctx.font = '800 30px "Noto Sans TC", "PingFang TC", sans-serif';
+      ctx.fillText(zh ? "今日星軌運勢" : "Daily Astral Fortune", 56, headerY);
+
+      ctx.fillStyle = "#d8e0f2";
+      ctx.font = '600 22px "Noto Sans TC", "PingFang TC", sans-serif';
+      ctx.textAlign = "right";
+      ctx.fillText(`${df.today.dotDate} · ${zh ? df.today.weekdayZh : df.today.weekdayEn}`, W - 56, headerY - 2);
+      ctx.textAlign = "left";
+
+      ctx.fillStyle = "#98a3be";
+      ctx.font = '500 18px "Noto Sans TC", sans-serif';
+      ctx.fillText(`${zh ? "專屬守護牌" : "Guardian Card"}：${df.cardName}  ｜  ${zh ? "主命數" : "LP"} ${p.life}`, 56, headerY + 32);
+
+      // Main Section: Left Tarot Photo + Right Energy Meters & Lucky Elements
+      const secY = isTall ? 156 : 132;
+      const cardW = isTall ? 216 : 176;
+      const cardH = isTall ? 384 : 312;
+      const cardX = 56;
+
+      ctx.fillStyle = "#11172a";
+      ctx.fillRect(cardX, secY, cardW, cardH);
+
+      let imgDrawn = false;
+      const loaded = await loadImageSafe(tarotImgPath(df.cardIdx));
+      if (loaded && loaded.img) {
+        try {
+          drawImageCover(ctx, loaded.img, cardX, secY, cardW, cardH);
+          imgDrawn = true;
+        } catch {}
+        loaded.cleanup();
+      }
+      if (!imgDrawn) {
+        ctx.fillStyle = "#edd095";
+        ctx.font = '700 24px "Noto Sans TC", sans-serif';
+        ctx.textAlign = "center";
+        ctx.fillText(df.cardName, cardX + cardW / 2, secY + cardH / 2);
+        ctx.textAlign = "left";
+      }
+
+      // Scrim on tarot card
+      const scrim = ctx.createLinearGradient(0, secY + cardH - 84, 0, secY + cardH);
+      scrim.addColorStop(0, "rgba(7,10,18,0)");
+      scrim.addColorStop(0.5, "rgba(7,10,18,0.8)");
+      scrim.addColorStop(1, "rgba(7,10,18,0.96)");
+      ctx.fillStyle = scrim;
+      ctx.fillRect(cardX, secY + cardH - 84, cardW, 84);
+      ctx.strokeStyle = "rgba(237,208,149,0.65)";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(cardX, secY, cardW, cardH);
+
+      ctx.fillStyle = "#edd095";
+      ctx.font = '700 16px "Noto Sans TC", sans-serif';
+      ctx.textAlign = "center";
+      ctx.fillText(zh ? "今日守護牌" : "GUARDIAN", cardX + cardW / 2, secY + cardH - 36);
+      ctx.fillStyle = "#f6f8fc";
+      ctx.font = '800 19px "Noto Sans TC", sans-serif';
+      ctx.fillText(df.cardName, cardX + cardW / 2, secY + cardH - 12);
+      ctx.textAlign = "left";
+
+      // Right Panel: 3 Energy Bars + Lucky Color & Number
+      const rx = cardX + cardW + 24;
+      const rw = W - 56 - rx;
+      const meters = [
+        { label: zh ? "整體運勢" : "Overall", val: df.overall, c1: "#9b8aff", c2: "#edd095" },
+        { label: zh ? "人際桃花" : "Social & Love", val: df.love, c1: "#e69ca8", c2: "#f3d9a1" },
+        { label: zh ? "財運決策" : "Wealth & Focus", val: df.wealth, c1: "#6be6ff", c2: "#65dfb0" }
+      ];
+
+      let my = secY + (isTall ? 18 : 8);
+      const meterGap = isTall ? 74 : 58;
+      meters.forEach(m => {
+        ctx.fillStyle = "#d8e0f2";
+        ctx.font = '600 19px "Noto Sans TC", sans-serif';
+        ctx.fillText(m.label, rx, my + 16);
+
+        ctx.fillStyle = "#edd095";
+        ctx.font = '800 20px "Noto Sans TC", sans-serif';
+        ctx.textAlign = "right";
+        ctx.fillText(`${m.val}%`, rx + rw, my + 16);
+        ctx.textAlign = "left";
+
+        ctx.fillStyle = "rgba(255,255,255,0.1)";
+        ctx.fillRect(rx, my + 28, rw, 13);
+        const mg = ctx.createLinearGradient(rx, 0, rx + rw, 0);
+        mg.addColorStop(0, m.c1);
+        mg.addColorStop(1, m.c2);
+        ctx.fillStyle = mg;
+        ctx.fillRect(rx, my + 28, Math.round(rw * (m.val / 100)), 13);
+        my += meterGap;
+      });
+
+      // Lucky Color & Lucky Number Box on right panel
+      const luckyY = secY + cardH - (isTall ? 124 : 108);
+      const luckyH = isTall ? 124 : 108;
+      ctx.fillStyle = "rgba(255,255,255,0.045)";
+      ctx.fillRect(rx, luckyY, rw, luckyH);
+      ctx.strokeStyle = "rgba(237,208,149,0.28)";
+      ctx.lineWidth = 1.5;
+      ctx.strokeRect(rx, luckyY, rw, luckyH);
+
+      // Lucky Color
+      ctx.fillStyle = "#98a3be";
+      ctx.font = '600 16px "Noto Sans TC", sans-serif';
+      ctx.fillText(zh ? "今日幸運色" : "Lucky Color", rx + 18, luckyY + 30);
+
+      ctx.beginPath();
+      ctx.arc(rx + 28, luckyY + 62, 11, 0, Math.PI * 2);
+      ctx.fillStyle = df.luckyColor.hex;
+      ctx.fill();
+      ctx.strokeStyle = "rgba(255,255,255,0.7)";
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      ctx.fillStyle = "#f6f8fc";
+      ctx.font = '800 22px "Noto Sans TC", sans-serif';
+      ctx.fillText(df.luckyColor.name, rx + 48, luckyY + 70);
+
+      // Divider
+      const midX = rx + Math.round(rw * 0.58);
+      ctx.strokeStyle = "rgba(255,255,255,0.1)";
+      ctx.beginPath();
+      ctx.moveTo(midX, luckyY + 16);
+      ctx.lineTo(midX, luckyY + luckyH - 16);
+      ctx.stroke();
+
+      // Lucky Number
+      ctx.fillStyle = "#98a3be";
+      ctx.font = '600 16px "Noto Sans TC", sans-serif';
+      ctx.fillText(zh ? "幸運數字" : "Lucky #", midX + 18, luckyY + 30);
+      ctx.fillStyle = "#edd095";
+      ctx.font = '800 34px "Noto Sans TC", sans-serif';
+      ctx.fillText(String(df.luckyNum), midX + 22, luckyY + 76);
+
+      // Do / Avoid Section
+      const doY = secY + cardH + (isTall ? 36 : 22);
+      const boxGap = 16;
+      const halfW = (W - 112 - boxGap) / 2;
+      const doH = isTall ? 182 : 144;
+
+      // 今日宜
+      ctx.fillStyle = "rgba(101,223,176,0.08)";
+      ctx.fillRect(56, doY, halfW, doH);
+      ctx.fillStyle = "#65dfb0";
+      ctx.fillRect(56, doY, 5, doH);
+      ctx.font = '800 20px "Noto Sans TC", sans-serif';
+      ctx.fillText(zh ? "✓ 今日宜" : "✓ DO TODAY", 74, doY + 34);
+      ctx.fillStyle = "#f6f8fc";
+      ctx.font = '500 19px "Noto Sans TC", sans-serif';
+      wrapCanvasText(ctx, df.doTip, halfW - 32).slice(0, 3).forEach((ln, idx) => {
+        ctx.fillText(ln, 74, doY + 68 + idx * 30);
+      });
+
+      // 今日忌
+      const avX = 56 + halfW + boxGap;
+      ctx.fillStyle = "rgba(242,125,141,0.08)";
+      ctx.fillRect(avX, doY, halfW, doH);
+      ctx.fillStyle = "#f27d8d";
+      ctx.fillRect(avX, doY, 5, doH);
+      ctx.font = '800 20px "Noto Sans TC", sans-serif';
+      ctx.fillText(zh ? "✕ 今日忌" : "✕ AVOID", avX + 18, doY + 34);
+      ctx.fillStyle = "#f6f8fc";
+      ctx.font = '500 19px "Noto Sans TC", sans-serif';
+      wrapCanvasText(ctx, df.avoidTip, halfW - 32).slice(0, 3).forEach((ln, idx) => {
+        ctx.fillText(ln, avX + 18, doY + 68 + idx * 30);
+      });
+
+      // Daily Soul Quote Box
+      const qY = doY + doH + (isTall ? 32 : 20);
+      const qH = isTall ? 230 : 146;
+      ctx.fillStyle = "rgba(255,255,255,0.045)";
+      ctx.fillRect(56, qY, W - 112, qH);
+      ctx.fillStyle = "#edd095";
+      ctx.fillRect(56, qY, 6, qH);
+      ctx.font = '700 21px "Noto Sans TC", sans-serif';
+      ctx.fillText(zh ? "今日靈魂金句" : "Today's Soul Quote", 82, qY + (isTall ? 44 : 36));
+
+      ctx.fillStyle = "#f6f8fc";
+      ctx.font = isTall ? '600 28px "Noto Sans TC", sans-serif' : '600 23px "Noto Sans TC", sans-serif';
+      const qLines = wrapCanvasText(ctx, df.quote, W - 168).slice(0, isTall ? 4 : 3);
+      qLines.forEach((ln, idx) => {
+        ctx.fillText(ln, 82, qY + (isTall ? 94 : 76) + idx * (isTall ? 42 : 34));
+      });
+
+      // Extra breathing hint on 9:16
+      if (isTall) {
+        ctx.fillStyle = "#98a3be";
+        ctx.font = '500 18px "Noto Sans TC", sans-serif';
+        ctx.textAlign = "center";
+        ctx.fillText(zh ? "✦ 每日 00:00 自動更新專屬運勢 · 適合設為鎖定桌布或分享限動 ✦" : "✦ Auto-updates daily at midnight ✦", W / 2, H - 148);
+        ctx.textAlign = "left";
+      }
+
+      // Unified Brand Footer
+      drawBrandFooter(ctx, W, H, zh);
+      return c;
+    }
+
+    window.switchDailyCardRatio = async (ratio) => {
+      dailyCardRatio = ratio;
+      await window.openDailyModal(ratio);
+    };
+
+    window.openDailyModal = async (ratio) => {
       if (!currentProfile) return;
-      const today = todayKey(), idx = mod22(sumDigits(today+currentProfile.dateStr));
-      openModal(`<div class="eyebrow">${lang==="zh"?"今日指引":"Daily Tip"}</div><h3>${today}</h3><span class="badge">${I18N[lang].tarot[idx]}</span><div class="fortune-row" style="margin-top:12px;"><small>${lang==="zh"?"今日建議":"TIP"}</small><span>${pickTarotPhrase(idx, 5)}。</span></div>`);
+      if (ratio) dailyCardRatio = ratio;
+      const zh = lang === "zh";
+      const df = computeDailyFortune(currentProfile);
+      const canvas = await renderDailyFortuneCanvas(currentProfile, dailyCardRatio);
+      let dataUrl = "";
+      let isTainted = false;
+      try {
+        dataUrl = canvas.toDataURL("image/png");
+      } catch (e) {
+        isTainted = true;
+      }
+
+      window._lastShareDataUrl = dataUrl;
+      window._lastShareFilename = `arcanapulse-daily-${df.today.key}-${dailyCardRatio.replace(":", "x")}.png`;
+
+      const ratioTabsHtml = `<div class="tabs two" style="margin-bottom:10px;">
+        <button class="${dailyCardRatio === "4:5" ? "active" : ""}" onclick="switchDailyCardRatio('4:5')">${zh ? "4:5 貼文／LINE 群組" : "4:5 Post / Chat"}</button>
+        <button class="${dailyCardRatio === "9:16" ? "active" : ""}" onclick="switchDailyCardRatio('9:16')">${zh ? "9:16 限動／手機桌布" : "9:16 Story / Wallpaper"}</button>
+      </div>`;
+
+      if (!isTainted && dataUrl) {
+        openModal(`
+          <div class="eyebrow">${zh ? `今日星軌運勢圖卡 · ${df.today.dotDate} ${df.today.weekdayZh}` : `Daily Fortune Card · ${df.today.dotDate}`}</div>
+          <h3>${zh ? "今日運勢與轉發圖卡" : "Today's Fortune Card"}</h3>
+          ${ratioTabsHtml}
+          <p style="font-size:12.5px;margin-bottom:10px;">${zh ? "每日 00:00 自動更新；手機／LINE 內建瀏覽器可直接<strong>長按圖片儲存或轉傳</strong>，也可點下方按鈕下載／傳 LINE。" : "Auto-updates daily at midnight; long-press to save or tap buttons below."}</p>
+          <div style="text-align:center;margin-bottom:12px;">
+            <img src="${dataUrl}" alt="Daily Fortune Card" style="width:100%;max-width:${dailyCardRatio === "9:16" ? "310px" : "360px"};border-radius:16px;border:1px solid var(--border);display:inline-block;" />
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+            <button class="btn" onclick="downloadLastShareCard()">${zh ? "下載 PNG" : "Download PNG"}</button>
+            <button class="btn-ghost" style="width:100%;padding:12px;border-radius:16px;border-color:var(--border);color:var(--gold);font-weight:700;" onclick="nativeShareLastCard()">${zh ? "傳 LINE／系統分享" : "Share"}</button>
+          </div>
+        `);
+      } else {
+        openModal(`
+          <div class="eyebrow">${zh ? `今日星軌運勢圖卡 · ${df.today.dotDate} ${df.today.weekdayZh}` : `Daily Fortune Card · ${df.today.dotDate}`}</div>
+          <h3>${zh ? "今日運勢與轉發圖卡" : "Today's Fortune Card"}</h3>
+          ${ratioTabsHtml}
+          <p style="font-size:12.5px;margin-bottom:10px;">${zh ? "目前為本機離線開啟（file://），已顯示含照片預覽；部署至網址後即可直接下載含照片的 PNG。" : "Opened via file://; deploy to HTTPS for direct PNG download."}</p>
+          <div id="dailyTaintedHost" style="text-align:center;margin-bottom:12px;"></div>
+        `);
+        const host = document.getElementById("dailyTaintedHost");
+        if (host) {
+          canvas.style.width = "100%";
+          canvas.style.maxWidth = dailyCardRatio === "9:16" ? "310px" : "360px";
+          canvas.style.height = "auto";
+          canvas.style.borderRadius = "16px";
+          canvas.style.border = "1px solid var(--border)";
+          host.appendChild(canvas);
+        }
+      }
     };
     window.openCoupleModal = () => {
       openModal(`<div class="eyebrow">${lang==="zh"?"雙人關係合盤":"Synastry"}</div><h3>${lang==="zh"?"雙人合盤":"Compatibility"}</h3>
@@ -3228,9 +3932,8 @@
         ctx.fillStyle = barGrad;
         ctx.fillRect(72, 996, Math.round(576 * (p.friction / 100)), 16);
 
-        ctx.fillStyle = "#98a3be";
-        ctx.font = '500 20px "Noto Sans TC", sans-serif';
-        ctx.fillText("imimdesignstudio.com · ArcanaPulse", 72, 1188);
+        // Unified Brand Footer
+        drawBrandFooter(ctx, 720, 1280, zh);
 
         return c;
       };
