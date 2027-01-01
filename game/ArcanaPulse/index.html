@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
@@ -143,14 +144,17 @@
     .bar > i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--purple), var(--gold)); transition: width 0.65s ease; }
 
     .subnav {
-      display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
-      padding: 4px; margin-bottom: 12px; border-radius: 18px;
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px;
+      padding: 6px; margin-bottom: 12px; border-radius: 18px;
       background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);
     }
-    .subnav::-webkit-scrollbar { display: none; }
+    @media (min-width: 768px) {
+      .subnav { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    }
     .subnav button {
-      flex: 0 0 auto; border: 0; background: transparent; color: var(--muted);
-      padding: 9px 13px; border-radius: 14px; font-size: 12.5px; cursor: pointer; white-space: nowrap;
+      width: 100%; border: 0; background: rgba(255,255,255,0.025); color: var(--muted);
+      padding: 9px 6px; border-radius: 13px; font-size: 12.5px; cursor: pointer;
+      white-space: nowrap; text-align: center;
     }
     .subnav button.active {
       color: var(--gold); background: var(--gold-soft);
@@ -216,7 +220,13 @@
     .minor-actions.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     @media (max-width: 640px) { .minor-actions.three { grid-template-columns: 1fr; } }
     .minor-spread-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-    @media (max-width: 560px) { .minor-spread-3 { grid-template-columns: 1fr; } }
+    @media (max-width: 560px) {
+      .minor-spread-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+      .minor-spread-3 .minor-slot { padding: 6px; gap: 5px; border-radius: 12px; }
+      .minor-spread-3 .minor-slot .badge { font-size: 10px; padding: 2px 6px; }
+      .minor-spread-3 .minor-slot strong { font-size: 11.5px !important; line-height: 1.3; }
+      .minor-spread-3 .minor-slot small { font-size: 10.5px !important; line-height: 1.35 !important; }
+    }
     .minor-spread-5 { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
     @media (max-width: 900px) { .minor-spread-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 520px) { .minor-spread-5 { grid-template-columns: 1fr; } }
@@ -323,7 +333,7 @@
         <div class="subbrand" id="subbrand">星軌命盤</div>
       </div>
       <div class="controls">
-        <button class="lang-btn" id="btnLang">EN</button>
+        <button class="lang-btn" id="btnLang" style="display:none;" aria-hidden="true">EN</button>
         <div class="nav-pills">
           <button data-page="p1" class="active" id="nav1">1 入口</button>
           <button data-page="p2" id="nav2">2 報告</button>
@@ -2482,6 +2492,7 @@
         .slice(0, 6);
 
       if (!rawCands.length) {
+        window._lastNameCompData = null;
         return `<div class="fortune-row"><small>${zh?"候選名對比":"Candidates"}</small><span>${zh?"尚未輸入候選名（可用逗號或頓號分隔，例如：端木明、歐陽清）。":"Enter candidate names first."}</span></div>`;
       }
 
@@ -2508,6 +2519,8 @@
       const deltaBestText = deltaBest > 0 ? `+${deltaBest}%` : `${deltaBest}%`;
       const hasRecommended = deltaBest >= 0;
 
+      window._lastNameCompData = { orig, items, best, deltaBest, deltaBestText, hasRecommended, profile: currentProfile };
+
       const overviewTopBadge = hasRecommended
         ? `<span class="badge">${zh?`最佳推薦：${best.raw}（較原名 ${deltaBestText}）`:`Top Pick: ${best.raw} (${deltaBestText})`}</span>`
         : `<span class="badge" style="color:var(--risk);border-color:rgba(242,125,141,0.45);background:rgba(242,125,141,0.14);">${zh?`均低於原名（最高 ${best.raw} ${deltaBestText}）・不推薦`:`All below original (${deltaBestText}) · Not Recommended`}</span>`;
@@ -2533,7 +2546,7 @@
             const rowStyle = isTopRecommended
               ? "border-color:var(--gold);background:rgba(237,208,149,0.08);"
               : (isNotRecommended ? "border-color:rgba(242,125,141,0.35);" : "");
-            return `<div class="cand-item" style="cursor:pointer;${rowStyle}" onclick="document.getElementById('candFull_${idx}')?.scrollIntoView({behavior:'smooth',block:'start'})">
+            return `<div class="cand-item" style="cursor:pointer;${rowStyle}" onclick="openCandDetailAndScroll(${idx})">
               <div>
                 <strong style="color:var(--gold);">${raw}</strong>
                 ${statusTag}
@@ -2542,6 +2555,10 @@
               <span class="badge">${r.hitMissing ? (zh?"補缺數":"Hits") : (zh?"未補缺":"Miss")}・${r.score}% ▾</span>
             </div>`;
           }).join("")}
+        </div>
+        <div style="display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:12px;">
+          <button class="btn" onclick="exportNameComparisonCard()">${zh?"匯出名字比對分享卡（傳 LINE／下載圖）":"Export Comparison Card"}</button>
+          <button class="btn-ghost" id="btnToggleAllCands" style="padding:10px 14px;border-radius:16px;white-space:nowrap;" onclick="toggleAllCandDetails()">${zh?"全部展開 ▾":"Expand All ▾"}</button>
         </div>
       </div>`;
 
@@ -2559,21 +2576,219 @@
         const recBadge = isNotRecommended
           ? `<span class="badge" style="color:var(--risk);border-color:rgba(242,125,141,0.45);background:rgba(242,125,141,0.14);">${zh?"不推薦":"Not Recommended"}</span>`
           : (isTopRecommended ? `<span class="badge">${zh?"最佳推薦":"Top Pick"}</span>` : "");
-        return `<div id="candFull_${idx}" style="margin-top:14px;padding:16px;border-radius:20px;background:rgba(255,255,255,0.025);border:1px solid ${cardBorder};">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+        return `<div id="candFull_${idx}" style="margin-top:10px;padding:14px 16px;border-radius:20px;background:rgba(255,255,255,0.025);border:1px solid ${cardBorder};">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;cursor:pointer;" onclick="toggleCandDetail(${idx})">
             <strong style="font-size:15px;color:var(--gold);">${zh?`候選名 ${idx + 1}：${raw}`:`Candidate ${idx + 1}: ${raw}`}</strong>
-            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
               ${recBadge}
               <span class="badge">${diffLabel}</span>
               <span class="badge">${missDiff}</span>
+              <span class="badge" id="candArrow_${idx}" style="background:rgba(255,255,255,0.06);color:var(--text);">${zh?"展開詳情 ▾":"Expand ▾"}</span>
             </div>
           </div>
-          ${renderNameAnalysisHtml(r)}
+          <div id="candBody_${idx}" style="display:none;margin-top:8px;">
+            ${renderNameAnalysisHtml(r)}
+          </div>
         </div>`;
       }).join("");
 
       return overviewHtml + fullCardsHtml;
     }
+
+    window.toggleCandDetail = (idx, forceOpen) => {
+      const body = document.getElementById(`candBody_${idx}`);
+      const arrow = document.getElementById(`candArrow_${idx}`);
+      if (!body) return;
+      const zh = lang === "zh";
+      const willOpen = typeof forceOpen === "boolean" ? forceOpen : (body.style.display === "none");
+      body.style.display = willOpen ? "block" : "none";
+      if (arrow) arrow.textContent = willOpen ? (zh ? "收合 ▴" : "Collapse ▴") : (zh ? "展開詳情 ▾" : "Expand ▾");
+    };
+
+    window.openCandDetailAndScroll = (idx) => {
+      window.toggleCandDetail(idx, true);
+      document.getElementById(`candFull_${idx}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+
+    window.toggleAllCandDetails = () => {
+      const bodies = [...document.querySelectorAll('[id^="candBody_"]')];
+      if (!bodies.length) return;
+      const anyClosed = bodies.some(b => b.style.display === "none");
+      bodies.forEach(b => {
+        const idx = b.id.replace("candBody_", "");
+        window.toggleCandDetail(idx, anyClosed);
+      });
+      const btn = document.getElementById("btnToggleAllCands");
+      if (btn) btn.textContent = anyClosed ? (lang === "zh" ? "全部收合 ▴" : "Collapse All ▴") : (lang === "zh" ? "全部展開 ▾" : "Expand All ▾");
+    };
+
+    window.exportNameComparisonCard = () => {
+      const data = window._lastNameCompData;
+      if (!data) return;
+      const zh = lang === "zh";
+      const { orig, items, best, deltaBest, deltaBestText, hasRecommended, profile } = data;
+
+      const W = 720;
+      const cardH = 142;
+      const H = Math.max(960, 440 + items.length * (cardH + 14) + 210);
+      const c = document.createElement("canvas");
+      c.width = W;
+      c.height = H;
+      const ctx = c.getContext("2d");
+
+      // Background
+      const bgGrad = ctx.createLinearGradient(0, 0, W, H);
+      bgGrad.addColorStop(0, "#0b1020");
+      bgGrad.addColorStop(0.5, "#070a12");
+      bgGrad.addColorStop(1, "#12172a");
+      ctx.fillStyle = bgGrad;
+      ctx.fillRect(0, 0, W, H);
+
+      // Outer border
+      ctx.strokeStyle = "rgba(237,208,149,0.5)";
+      ctx.lineWidth = 3;
+      ctx.strokeRect(28, 28, W - 56, H - 56);
+
+      // Header
+      ctx.fillStyle = "#edd095";
+      ctx.font = '800 30px "Noto Sans TC", "PingFang TC", sans-serif';
+      ctx.fillText(zh ? "ArcanaPulse · 姓名補運比對卡" : "ArcanaPulse · Name Comparison", 60, 88);
+
+      const missStr = (profile?.missing || []).join("、") || "無";
+      ctx.fillStyle = "#98a3be";
+      ctx.font = '500 20px "Noto Sans TC", "PingFang TC", sans-serif';
+      ctx.fillText(`生日：${profile?.dateStr || "-"}  ｜  缺數：[${missStr}]  ｜  ${orig.bureau}`, 60, 124);
+
+      // Baseline Original Card
+      let y = 152;
+      ctx.fillStyle = "rgba(255,255,255,0.05)";
+      ctx.fillRect(60, y, W - 120, 134);
+      ctx.fillStyle = "#9b8aff";
+      ctx.fillRect(60, y, 6, 134);
+
+      ctx.fillStyle = "#9b8aff";
+      ctx.font = '700 18px "Noto Sans TC", sans-serif';
+      ctx.fillText(zh ? "基準原名" : "BASELINE ORIGINAL", 82, y + 32);
+
+      ctx.fillStyle = "#f6f8fc";
+      ctx.font = '800 28px "Noto Sans TC", sans-serif';
+      ctx.fillText(`${orig.full}`, 82, y + 70);
+
+      ctx.fillStyle = "#edd095";
+      ctx.font = '700 24px "Noto Sans TC", sans-serif';
+      ctx.textAlign = "right";
+      ctx.fillText(`契合度 ${orig.score}%`, W - 82, y + 70);
+      ctx.textAlign = "left";
+
+      ctx.fillStyle = "#d8e0f2";
+      ctx.font = '500 18px "Noto Sans TC", sans-serif';
+      ctx.fillText(`靈數 ${orig.num} · 總筆畫 ${orig.total} · ${orig.hitMissing ? "有補缺數" : "未補缺數"}`, 82, y + 100);
+      ctx.fillStyle = "#98a3be";
+      ctx.fillText(`五格：天${orig.tianGe}(${orig.eTian})  人${orig.renGe}(${orig.eRen})  地${orig.diGe}(${orig.eDi})  外${orig.waiGe}  總${orig.zongGe}(${orig.eZong})`, 82, y + 124);
+
+      y += 156;
+      ctx.fillStyle = "#edd095";
+      ctx.font = '700 20px "Noto Sans TC", sans-serif';
+      ctx.fillText(`候選名分析清單（共 ${items.length} 組）`, 60, y + 18);
+      y += 34;
+
+      // Candidate Cards
+      items.forEach(({ idx, raw, r }) => {
+        const diff = r.score - orig.score;
+        const diffText = diff > 0 ? `較原名 ▲ +${diff}%` : (diff < 0 ? `較原名 ▼ ${diff}%` : "與原名持平");
+        const isTop = hasRecommended && raw === best.raw;
+        const isBad = diff < 0;
+
+        ctx.fillStyle = isTop ? "rgba(237,208,149,0.09)" : "rgba(255,255,255,0.035)";
+        ctx.fillRect(60, y, W - 120, cardH);
+        ctx.strokeStyle = isTop ? "#edd095" : (isBad ? "rgba(242,125,141,0.55)" : "rgba(255,255,255,0.14)");
+        ctx.lineWidth = isTop ? 2 : 1.5;
+        ctx.strokeRect(60, y, W - 120, cardH);
+
+        // Name
+        ctx.fillStyle = "#edd095";
+        ctx.font = '800 26px "Noto Sans TC", sans-serif';
+        ctx.fillText(`${idx + 1}. ${raw}`, 82, y + 40);
+
+        // Status tag on right
+        ctx.textAlign = "right";
+        ctx.font = '700 20px "Noto Sans TC", sans-serif';
+        if (isBad) {
+          ctx.fillStyle = "#f27d8d";
+          ctx.fillText(`不推薦 · ${r.score}%`, W - 82, y + 38);
+        } else if (isTop) {
+          ctx.fillStyle = "#65dfb0";
+          ctx.fillText(`★ 最佳推薦 · ${r.score}%`, W - 82, y + 38);
+        } else {
+          ctx.fillStyle = "#f6f8fc";
+          ctx.fillText(`契合度 ${r.score}%`, W - 82, y + 38);
+        }
+        ctx.textAlign = "left";
+
+        // Line 2: diff + numerology + strokes + missing
+        ctx.fillStyle = isBad ? "#f27d8d" : (diff > 0 ? "#65dfb0" : "#d8e0f2");
+        ctx.font = '600 18px "Noto Sans TC", sans-serif';
+        ctx.fillText(`${diffText}  ｜  靈數 ${r.num}  ｜  總筆畫 ${r.total}  ｜  ${r.hitMissing ? "有補缺數" : "未補缺數"}`, 82, y + 76);
+
+        // Line 3: 五格
+        ctx.fillStyle = "#98a3be";
+        ctx.font = '500 18px "Noto Sans TC", sans-serif';
+        ctx.fillText(`五格：天${r.tianGe}(${r.eTian})  人${r.renGe}(${r.eRen})  地${r.diGe}(${r.eDi})  外${r.waiGe}  總${r.zongGe}(${r.eZong})`, 82, y + 106);
+
+        // Line 4: 三才
+        ctx.fillStyle = "#cbd5e1";
+        ctx.font = '500 16px "Noto Sans TC", sans-serif';
+        ctx.fillText(`三才：${r.eTian}－${r.eRen}－${r.eDi}（${r.sancaiRel}）`, 82, y + 130);
+
+        y += cardH + 14;
+      });
+
+      // Final Comparison Verdict Box
+      y += 8;
+      ctx.fillStyle = hasRecommended ? "rgba(101,223,176,0.1)" : "rgba(242,125,141,0.12)";
+      ctx.fillRect(60, y, W - 120, 126);
+      ctx.fillStyle = hasRecommended ? "#65dfb0" : "#f27d8d";
+      ctx.fillRect(60, y, 6, 126);
+
+      ctx.font = '800 22px "Noto Sans TC", sans-serif';
+      ctx.fillText(zh ? "最終比對結果" : "Final Verdict", 82, y + 36);
+
+      ctx.fillStyle = "#f6f8fc";
+      ctx.font = '700 22px "Noto Sans TC", sans-serif';
+      const verdictLine1 = hasRecommended
+        ? `最佳推薦：${best.raw}（契合度 ${best.r.score}%，較原名 ${deltaBestText}）`
+        : `本次 ${items.length} 組候選名均低於原名（最高 ${best.raw} ${deltaBestText}）`;
+      ctx.fillText(verdictLine1, 82, y + 74);
+
+      ctx.fillStyle = "#d8e0f2";
+      ctx.font = '500 18px "Noto Sans TC", sans-serif';
+      const verdictLine2 = hasRecommended
+        ? (best.r.hitMissing ? "此候選名能直接補足命盤缺數，整體表現優於原名。" : "此候選名三才配置較順，可作為優先參考。")
+        : "目前不建議更換，建議保留原名或再微調筆畫組合。";
+      ctx.fillText(verdictLine2, 82, y + 106);
+
+      // Footer
+      ctx.fillStyle = "#98a3be";
+      ctx.font = '500 18px "Noto Sans TC", sans-serif';
+      ctx.fillText("imimdesignstudio.com · ArcanaPulse 星軌命盤", 60, H - 52);
+
+      const dataUrl = c.toDataURL("image/png");
+      window._lastShareDataUrl = dataUrl;
+      window._lastShareFilename = `arcanapulse-name-compare-${profile?.dateStr || "card"}.png`;
+
+      openModal(`
+        <div class="eyebrow">${zh ? "名字比對分享卡" : "Name Comparison Card"}</div>
+        <h3>${zh ? "姓名補運比對結果卡" : "Name Comparison Result"}</h3>
+        <p style="font-size:12.5px;margin-bottom:10px;">${zh ? "手機／LINE 內建瀏覽器可直接<strong>長按下方圖片儲存或轉傳</strong>，或點下方按鈕下載／傳 LINE。" : "Long-press to save on mobile, or tap Download / Share below."}</p>
+        <div style="text-align:center;margin-bottom:12px;">
+          <img src="${dataUrl}" alt="Name Comparison Share Card" style="width:100%;max-width:340px;border-radius:16px;border:1px solid var(--border);display:inline-block;" />
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+          <button class="btn" onclick="downloadLastShareCard()">${zh ? "下載 PNG" : "Download PNG"}</button>
+          <button class="btn-ghost" style="width:100%;padding:12px;border-radius:16px;border-color:var(--border);color:var(--gold);font-weight:700;" onclick="nativeShareLastCard()">${zh ? "傳 LINE／系統分享" : "Share"}</button>
+        </div>
+      `);
+    };
 
     window.scoreOrigNameFromSub = () => {
       syncSubNameInputs();
@@ -2838,13 +3053,254 @@
 
     window.exportShareCard = async () => {
       if (!currentProfile) return;
-      const t = I18N[lang], p = currentProfile, c = document.createElement("canvas"); c.width=720; c.height=1280; const ctx=c.getContext("2d");
-      ctx.fillStyle="#070a12"; ctx.fillRect(0,0,720,1280); ctx.strokeStyle="#edd095"; ctx.lineWidth=3; ctx.strokeRect(40,40,640,1200);
-      ctx.fillStyle="#edd095"; ctx.font="bold 32px sans-serif"; ctx.fillText(lang==="zh"?"星軌命盤 · 專屬檔案":"ARCANAPULSE · Astral Chart",76,120);
-      ctx.fillStyle="#f6f8fc"; ctx.font="bold 42px sans-serif"; ctx.fillText(`${lang==="zh"?"主命數":"LP"} ${p.life} · ${t.tarot[mod22(p.tarotIdx.p)]}`,76,220);
-      const slots = [{label:"PERSONA",idx:p.tarotIdx.p},{label:"SOUL",idx:p.tarotIdx.s},{label:"YEAR",idx:p.tarotIdx.y}];
-      for (let i=0;i<3;i++){ const x=76+i*207, yTop=360, w=186, h=330; ctx.strokeRect(x,yTop,w,h); try{const img=new Image();img.src=tarotImgPath(slots[i].idx);await new Promise((res,rej)=>{img.onload=res;img.onerror=rej;});ctx.drawImage(img,x,yTop,w,h);}catch{} }
-      const a = document.createElement("a"); a.download=`arcanapulse-${p.dateStr}.png`; a.href=c.toDataURL("image/png"); a.click();
+      const zh = lang === "zh", t = I18N[lang], p = currentProfile;
+      const bd = buildPlainBreakdown(p, t, zh);
+      const elName = p.hasHour ? t.elements[p.ziweiIdx.el] : (zh ? "未填時辰" : "No Hour");
+      const starName = p.hasHour ? t.stars[p.ziweiIdx.star] : "";
+
+      const loadImageSafe = async (url) => {
+        // 1. Try fetch -> Blob -> ObjectURL (same-origin & CORS safe, never taints canvas on HTTP/HTTPS)
+        if (location.protocol !== "file:") {
+          try {
+            const resp = await fetch(url, { cache: "force-cache" });
+            if (resp.ok) {
+              const blob = await resp.blob();
+              const objUrl = URL.createObjectURL(blob);
+              const img = await new Promise((res, rej) => {
+                const im = new Image();
+                const timer = setTimeout(() => rej(new Error("timeout")), 8000);
+                im.onload = () => { clearTimeout(timer); res(im); };
+                im.onerror = (e) => { clearTimeout(timer); rej(e); };
+                im.src = objUrl;
+              });
+              return { img, cleanup: () => URL.revokeObjectURL(objUrl) };
+            }
+          } catch {}
+        }
+        // 2. Fallback: direct Image load WITHOUT crossOrigin (works for same-origin & file://)
+        try {
+          const img = await new Promise((res, rej) => {
+            const im = new Image();
+            const timer = setTimeout(() => rej(new Error("timeout")), 8000);
+            im.onload = () => { clearTimeout(timer); res(im); };
+            im.onerror = (e) => { clearTimeout(timer); rej(e); };
+            im.src = url;
+          });
+          return { img, cleanup: () => {} };
+        } catch {}
+        return null;
+      };
+
+      const drawImageCover = (ctx, img, x, y, w, h) => {
+        const iw = img.naturalWidth || img.width || w;
+        const ih = img.naturalHeight || img.height || h;
+        const ir = iw / ih;
+        const tr = w / h;
+        let sx = 0, sy = 0, sw = iw, sh = ih;
+        if (ir > tr) {
+          sw = ih * tr;
+          sx = (iw - sw) / 2;
+        } else {
+          sh = iw / tr;
+          sy = (ih - sh) / 2;
+        }
+        ctx.drawImage(img, sx, sy, sw, sh, x, y, w, h);
+      };
+
+      const renderCard = async (withImages) => {
+        const c = document.createElement("canvas");
+        c.width = 720; c.height = 1280;
+        const ctx = c.getContext("2d");
+
+        const bgGrad = ctx.createLinearGradient(0, 0, 720, 1280);
+        bgGrad.addColorStop(0, "#0b1020");
+        bgGrad.addColorStop(0.5, "#070a12");
+        bgGrad.addColorStop(1, "#12172a");
+        ctx.fillStyle = bgGrad;
+        ctx.fillRect(0, 0, 720, 1280);
+
+        ctx.strokeStyle = "rgba(237,208,149,0.55)";
+        ctx.lineWidth = 3;
+        ctx.strokeRect(36, 36, 648, 1208);
+
+        ctx.fillStyle = "#edd095";
+        ctx.font = '700 28px "Noto Sans TC", "PingFang TC", sans-serif';
+        ctx.fillText(zh ? "ArcanaPulse · 星軌命盤" : "ArcanaPulse · Astral Chart", 72, 108);
+
+        ctx.fillStyle = "#98a3be";
+        ctx.font = '500 22px "Noto Sans TC", "PingFang TC", sans-serif';
+        ctx.fillText(`${p.dateStr}${p.hour ? ` · ${p.hour}時` : ""}`, 72, 148);
+
+        ctx.fillStyle = "#f6f8fc";
+        ctx.font = '800 40px "Noto Sans TC", "PingFang TC", sans-serif';
+        const mainTitle = zh
+          ? `主命數 ${p.life} × ${t.tarot[mod22(p.tarotIdx.p)]}`
+          : `LP ${p.life} × ${t.tarot[mod22(p.tarotIdx.p)]}`;
+        ctx.fillText(mainTitle, 72, 224);
+
+        ctx.fillStyle = "#edd095";
+        ctx.font = '600 24px "Noto Sans TC", "PingFang TC", sans-serif';
+        ctx.fillText(`${zh ? "流年" : "Year"} ${p.yearNum}  ·  ${elName}${starName ? `  ·  ${starName}` : ""}  ·  ${zh ? "缺數" : "Miss"} ${p.missing.join(",") || "-"}`, 72, 272);
+
+        const slots = [
+          { label: zh ? "人格牌" : "PERSONA", idx: p.tarotIdx.p },
+          { label: zh ? "靈魂牌" : "SOUL", idx: p.tarotIdx.s },
+          { label: zh ? "年度牌" : "YEAR", idx: p.tarotIdx.y }
+        ];
+        for (let i = 0; i < 3; i++) {
+          const x = 72 + i * 198, yTop = 326, w = 180, h = 320;
+          ctx.fillStyle = "#11172a";
+          ctx.fillRect(x, yTop, w, h);
+
+          let imgDrawn = false;
+          if (withImages) {
+            const loaded = await loadImageSafe(tarotImgPath(slots[i].idx));
+            if (loaded && loaded.img) {
+              try {
+                drawImageCover(ctx, loaded.img, x, yTop, w, h);
+                imgDrawn = true;
+              } catch {}
+              loaded.cleanup();
+            }
+          }
+          if (!imgDrawn) {
+            ctx.fillStyle = "#edd095";
+            ctx.font = '700 22px "Noto Sans TC", sans-serif';
+            ctx.textAlign = "center";
+            ctx.fillText(t.tarot[mod22(slots[i].idx)], x + w / 2, yTop + h / 2);
+            ctx.textAlign = "left";
+          }
+
+          // Bottom scrim for readable label over photo
+          const scrim = ctx.createLinearGradient(0, yTop + h - 86, 0, yTop + h);
+          scrim.addColorStop(0, "rgba(7,10,18,0)");
+          scrim.addColorStop(0.45, "rgba(7,10,18,0.78)");
+          scrim.addColorStop(1, "rgba(7,10,18,0.95)");
+          ctx.fillStyle = scrim;
+          ctx.fillRect(x, yTop + h - 86, w, 86);
+
+          ctx.strokeStyle = "rgba(237,208,149,0.55)";
+          ctx.lineWidth = 2;
+          ctx.strokeRect(x, yTop, w, h);
+
+          ctx.fillStyle = "#edd095";
+          ctx.font = '700 18px "Noto Sans TC", sans-serif';
+          ctx.textAlign = "center";
+          ctx.fillText(slots[i].label, x + w / 2, yTop + h - 34);
+          ctx.fillStyle = "#f6f8fc";
+          ctx.font = '600 16px "Noto Sans TC", sans-serif';
+          ctx.fillText(t.tarot[mod22(slots[i].idx)], x + w / 2, yTop + h - 12);
+          ctx.textAlign = "left";
+        }
+
+        // Plain summary box
+        ctx.fillStyle = "rgba(255,255,255,0.05)";
+        ctx.fillRect(72, 690, 576, 220);
+        ctx.fillStyle = "#edd095";
+        ctx.fillRect(72, 690, 6, 220);
+        ctx.font = '700 24px "Noto Sans TC", sans-serif';
+        ctx.fillText(zh ? "核心白話拆解" : "Core Reading", 98, 736);
+
+        ctx.fillStyle = "#f6f8fc";
+        ctx.font = '500 24px "Noto Sans TC", sans-serif';
+        const wrapText = (txt, maxW) => {
+          const lines = [];
+          let line = "";
+          for (const ch of String(txt || "")) {
+            if (ctx.measureText(line + ch).width > maxW) { lines.push(line); line = ch; }
+            else line += ch;
+          }
+          if (line) lines.push(line);
+          return lines;
+        };
+        const sumLines = wrapText(bd.summary, 520).slice(0, 4);
+        sumLines.forEach((ln, idx) => ctx.fillText(ln, 98, 780 + idx * 36));
+
+        // Friction bar
+        ctx.fillStyle = "#98a3be";
+        ctx.font = '600 22px "Noto Sans TC", sans-serif';
+        ctx.fillText(`${t.lblFriction}：${p.friction}%`, 72, 976);
+        ctx.fillStyle = "rgba(255,255,255,0.1)";
+        ctx.fillRect(72, 996, 576, 16);
+        const barGrad = ctx.createLinearGradient(72, 0, 648, 0);
+        barGrad.addColorStop(0, "#9b8aff");
+        barGrad.addColorStop(1, "#edd095");
+        ctx.fillStyle = barGrad;
+        ctx.fillRect(72, 996, Math.round(576 * (p.friction / 100)), 16);
+
+        ctx.fillStyle = "#98a3be";
+        ctx.font = '500 20px "Noto Sans TC", sans-serif';
+        ctx.fillText("imimdesignstudio.com · ArcanaPulse", 72, 1188);
+
+        return c;
+      };
+
+      const canvasWithImgs = await renderCard(true);
+      let dataUrl = "";
+      let isTainted = false;
+      try {
+        dataUrl = canvasWithImgs.toDataURL("image/png");
+      } catch (e) {
+        isTainted = true;
+      }
+
+      window._lastShareDataUrl = dataUrl;
+      window._lastShareFilename = `arcanapulse-${p.dateStr}.png`;
+
+      if (!isTainted && dataUrl) {
+        openModal(`
+          <div class="eyebrow">${zh ? "9:16 分享卡預覽" : "9:16 Share Card"}</div>
+          <h3>${zh ? "你的星軌命盤分享卡" : "Your Share Card"}</h3>
+          <p style="font-size:12.5px;margin-bottom:10px;">${zh ? "手機／LINE 內建瀏覽器可直接<strong>長按下方圖片儲存</strong>，或點下方按鈕下載／分享。" : "Long-press the image to save on mobile, or tap Download / Share below."}</p>
+          <div style="text-align:center;margin-bottom:12px;">
+            <img src="${dataUrl}" alt="ArcanaPulse Share Card" style="width:100%;max-width:360px;border-radius:16px;border:1px solid var(--border);display:inline-block;" />
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+            <button class="btn" onclick="downloadLastShareCard()">${zh ? "下載 PNG" : "Download PNG"}</button>
+            <button class="btn-ghost" style="width:100%;padding:12px;border-radius:16px;border-color:var(--border);color:var(--gold);font-weight:700;" onclick="nativeShareLastCard()">${zh ? "系統分享" : "Share"}</button>
+          </div>
+        `);
+      } else {
+        openModal(`
+          <div class="eyebrow">${zh ? "9:16 分享卡預覽" : "9:16 Share Card"}</div>
+          <h3>${zh ? "你的星軌命盤分享卡" : "Your Share Card"}</h3>
+          <p style="font-size:12.5px;margin-bottom:10px;">${zh ? "目前為本機離線開啟（file://），已完整顯示含照片的預覽；部署至網址後即可直接下載含照片的 PNG。" : "Opened locally via file://; deploy to HTTPS to enable direct PNG download with photos."}</p>
+          <div id="taintedCanvasHost" style="text-align:center;margin-bottom:12px;"></div>
+        `);
+        const host = document.getElementById("taintedCanvasHost");
+        if (host) {
+          canvasWithImgs.style.width = "100%";
+          canvasWithImgs.style.maxWidth = "360px";
+          canvasWithImgs.style.height = "auto";
+          canvasWithImgs.style.borderRadius = "16px";
+          canvasWithImgs.style.border = "1px solid var(--border)";
+          host.appendChild(canvasWithImgs);
+        }
+      }
+    };
+
+    window.downloadLastShareCard = () => {
+      if (!window._lastShareDataUrl) return;
+      const a = document.createElement("a");
+      a.download = window._lastShareFilename || "arcanapulse-card.png";
+      a.href = window._lastShareDataUrl;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    };
+
+    window.nativeShareLastCard = async () => {
+      if (!window._lastShareDataUrl) return;
+      try {
+        const res = await fetch(window._lastShareDataUrl);
+        const blob = await res.blob();
+        const file = new File([blob], window._lastShareFilename || "arcanapulse-card.png", { type: "image/png" });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          await navigator.share({ files: [file], title: "ArcanaPulse 星軌命盤" });
+          return;
+        }
+      } catch {}
+      window.downloadLastShareCard();
     };
 
     window.addEventListener("resize", () => { if (currentProfile && activeSub === "overview") drawRadar(document.getElementById("radarInlineCanvas"), currentProfile.radarSoul, currentProfile.radarReality); });
