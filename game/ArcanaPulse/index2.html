@@ -260,13 +260,17 @@
     .flip-card { perspective: 1000px; aspect-ratio: 9 / 16; cursor: pointer; }
     .flip-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.65s cubic-bezier(.22, 1, .36, 1); }
     .flip-card.flipped .flip-inner { transform: rotateY(180deg); }
-    .face {
-      position: absolute; inset: 0; backface-visibility: hidden; border-radius: 14px; overflow: hidden;
+        .face {
+      position: absolute; inset: 0;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      border-radius: 14px; overflow: hidden;
       border: 1px solid rgba(237, 208, 149, 0.45); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
       background: #070a12;
     }
-    .face.front { background: radial-gradient(circle at 50% 42%, rgba(237,208,149,0.22), transparent 58%), linear-gradient(160deg, #1b2238, #0c101d); }
-    .face.back { transform: rotateY(180deg); background: #070a12; }
+
+    .face.front { transform: rotateY(0deg); background: radial-gradient(circle at 50% 42%, rgba(237,208,149,0.22), transparent 58%), linear-gradient(160deg, #1b2238, #0c101d); }
+.face.back { transform: rotateY(180deg); background: #070a12; }
     .face img.tarot-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; background: #070a12; }
     .face.front .scrim, .face.back .scrim {
       position: relative; z-index: 1; height: 100%; padding: 10px 8px;
@@ -2184,11 +2188,12 @@
         `<span class="line-tag ${selectedTarotCat==="all"?"active":""}" onclick="selectTarotCat('all')">${zh?"全部":"All"}</span>` +
         TAROT_CATEGORIES.map(c => `<span class="line-tag ${selectedTarotCat===c.id?"active":""}" onclick="selectTarotCat('${c.id}')">${zh?c.label:c.labelEn}</span>`).join("") +
         `</div>`;
-      const presetHtml = `<div class="chips" style="margin:0 0 10px;">` +
-        filteredPresets.map(q => {
-          const qt = getQText(q);
-          return `<span class="chip" style="${selectedTarotQuestion===qt?"border-color:var(--gold);color:var(--gold);":""}" onclick="pickPresetQuestion('${qt.replace(/'/g, "\\'")}')">${qt}</span>`;
-        }).join("") + `</div>`;
+      const presetHtml = `<div class="chips" id="presetQuestionChips" style="margin:0 0 10px;">` +
+  filteredPresets.map(q => {
+    const qt = getQText(q);
+    const safeAttr = qt.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+    return `<span class="chip" data-q="${safeAttr}" style="${selectedTarotQuestion===qt?"border-color:var(--gold);color:var(--gold);":""}">${qt}</span>`;
+  }).join("") + `</div>`;
       const customInputHtml = `<div style="margin-bottom:10px;"><label>${zh?"自訂問題":"Custom Question"}</label><input id="customTarotQ" value="${customTarotInput.replace(/"/g, "&quot;")}" oninput="onCustomTarotInput(this.value)" placeholder="${zh?"輸入你想問的事，例如：這筆報價該接嗎？":"Type your question"}" /></div>`;
       const spreadGridClass = minorSlots.length === 5 ? "minor-spread-5" : "minor-spread-3";
       const cardsHtml = minorSlots.length
@@ -2203,6 +2208,10 @@
         : `<p style="font-size:13px;margin:0;">${zh ? "先選分類與問題（或直接盲抽），再點「抽 1 張」或「現況／阻礙／建議」三牌陣。" : "Pick a category & question, then tap Draw 1 or 3-Card Spread."}</p>`;
 
       wrap.innerHTML = `<div class="minor-header"><h3 style="margin:0;">${zh?"56 張小牌問事與數字階段分析":"56 Minor Arcana · Q&A & Number Stages"}</h3></div>${catPillsHtml}${presetHtml}${customInputHtml}<div class="minor-actions three"><button class="btn-ghost" style="width:100%;padding:12px;border-radius:16px;" onclick="drawSingleMinor()">${zh?"抽 1 張":"Draw 1"}</button><button class="btn" onclick="drawThreeSpread()">${(currentProfile && adviceUnlockedKey === currentYearUnlockKey(currentProfile)) ? (zh?"現況/阻礙/建議":"3-Card Spread") : (zh?"▶ 現況/阻礙/建議":"▶ 3-Card Spread")}</button><button class="btn-ghost" style="width:100%;padding:12px;border-radius:16px;border-color:var(--border);color:var(--gold);" onclick="drawFiveChoiceSpread()">${(currentProfile && fiveChoiceUnlockedKey === currentDayUnlockKey(currentProfile)) ? (zh?"二選一 5 張":"5-Card Choice") : (zh?"▶ 二選一 5 張":"▶ 5-Card Choice")}</button></div><div class="minor-status">${minorStatusMsg}</div>${cardsHtml}`;
+      wrap.querySelectorAll("#presetQuestionChips .chip[data-q]").forEach(el => {
+  el.addEventListener("click", () => pickPresetQuestion(el.dataset.q || ""));
+});
+
     }
 
     function computeZiwei(y, m, d, hour, gender) {
