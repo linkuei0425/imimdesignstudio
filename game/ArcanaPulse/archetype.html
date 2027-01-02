@@ -1,0 +1,1821 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>星軌靈魂原型測驗 | 星軌命盤</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #060813;
+      --bg-mid: #10152a;
+      --glass: rgba(18, 23, 44, 0.72);
+      --glass-strong: rgba(22, 28, 54, 0.88);
+      --border-gold: rgba(232, 201, 122, 0.32);
+      --border-soft: rgba(255, 255, 255, 0.1);
+      --gold: #e8c97a;
+      --gold-bright: #fff0c2;
+      --violet: #8b74ff;
+      --cyan: #5ce1e6;
+      --text: #f3f5ff;
+      --muted: #9aa5c4;
+      /* 預留底部 AdMob 原生 Banner 高度，避免底部按鈕與免責聲明被遮擋 */
+      --ad-bottom-space: 64px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(ellipse at 50% 0%, #1c2246 0%, var(--bg-deep) 70%);
+      color: var(--text);
+      min-height: 100vh;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      /* 四邊安全區 + 基礎留白，確保瀏海、挖孔、手勢條與橫向模式都不會吃字 */
+      padding-top: calc(12px + env(safe-area-inset-top, 0px));
+      padding-right: calc(16px + env(safe-area-inset-right, 0px));
+      padding-bottom: calc(36px + var(--ad-bottom-space) + env(safe-area-inset-bottom, 0px));
+      padding-left: calc(16px + env(safe-area-inset-left, 0px));
+      line-height: 1.65;
+    }
+
+    /* 背景動態星塵 */
+    #starfield {
+      position: fixed; inset: 0; width: 100%; height: 100%;
+      z-index: -2; pointer-events: none;
+    }
+
+    /* 背景旋轉星盤裝飾 */
+    .astrolabe-bg {
+      position: fixed; top: -120px; left: 50%; transform: translateX(-50%);
+      width: min(560px, 120vw); height: min(560px, 120vw); opacity: 0.14; z-index: -1; pointer-events: none;
+      animation: slowSpin 90s linear infinite;
+    }
+    @keyframes slowSpin { from { transform: translateX(-50%) rotate(0deg); } to { transform: translateX(-50%) rotate(360deg); } }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes pulseGlow { 0%, 100% { filter: drop-shadow(0 0 12px rgba(232,201,122,0.35)); } 50% { filter: drop-shadow(0 0 24px rgba(232,201,122,0.7)); } }
+
+    .container { width: 100%; max-width: 540px; margin: 0 auto; position: relative; z-index: 1; }
+
+    /* 頂部導覽 */
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 8px 0 18px;
+    }
+    .topbar-right {
+      display: flex; align-items: center; gap: 8px; flex-shrink: 0;
+    }
+    .btn-back {
+      display: inline-flex; align-items: center; gap: 6px;
+      color: var(--gold); text-decoration: none; font-size: 13px; font-weight: 500;
+      padding: 7px 14px; border: 1px solid var(--border-gold); border-radius: 999px;
+      background: rgba(15, 20, 40, 0.65); backdrop-filter: blur(8px);
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+    .btn-back:active { transform: scale(0.96); background: rgba(232, 201, 122, 0.15); }
+    .btn-lang {
+      display: inline-flex; align-items: center; justify-content: center;
+      border: 1px solid var(--border-gold);
+      background: rgba(232, 201, 122, 0.14);
+      color: var(--gold-bright);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      white-space: nowrap;
+      backdrop-filter: blur(8px);
+      transition: all 0.2s ease;
+    }
+    .btn-lang:hover { background: rgba(232, 201, 122, 0.22); }
+    .btn-lang:active { transform: scale(0.95); background: rgba(232, 201, 122, 0.3); }
+    .brand-tag {
+      font-family: "Noto Serif TC", Georgia, serif; font-size: 12px; letter-spacing: 2px;
+      color: var(--muted); text-transform: uppercase; white-space: nowrap;
+    }
+
+    /* 玻璃擬態卡片 */
+    .card {
+      background: var(--glass);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border-gold);
+      border-radius: 24px; padding: 26px 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      animation: fadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .serif { font-family: "Noto Serif TC", Georgia, "Times New Roman", serif; }
+    html[lang="en"] .serif { font-family: Georgia, "Times New Roman", "Noto Serif TC", serif; }
+
+    /* 起始頁 */
+    .hero-emblem {
+      width: 96px; height: 96px; margin: 4px auto 18px;
+      display: flex; align-items: center; justify-content: center;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(232,201,122,0.18) 0%, rgba(139,116,255,0.06) 65%, transparent 72%);
+      border: 1px solid rgba(232,201,122,0.35);
+      animation: pulseGlow 4s ease-in-out infinite;
+    }
+    .hero-title {
+      font-size: 26px; font-weight: 900; text-align: center; letter-spacing: 1.5px;
+      background: linear-gradient(135deg, #fff4d2 0%, #e8c97a 55%, #b99342 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+      overflow-wrap: break-word; word-break: break-word;
+    }
+    html[lang="en"] .hero-title { letter-spacing: 0.4px; line-height: 1.25; }
+    .hero-sub {
+      font-size: 14px; color: var(--muted); text-align: center; margin-bottom: 22px;
+    }
+    .feature-pills {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 24px;
+    }
+    .pill {
+      background: rgba(255,255,255,0.03); border: 1px solid var(--border-soft);
+      border-radius: 14px; padding: 10px 6px; text-align: center; min-width: 0;
+    }
+    .pill-num { font-family: "Noto Serif TC", Georgia, serif; font-size: 17px; font-weight: 700; color: var(--gold); }
+    html[lang="en"] .pill-num { font-family: Georgia, "Times New Roman", serif; }
+    .pill-lbl { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+    /* 按鈕群 */
+    .btn-primary {
+      width: 100%; padding: 15px 18px; border: none; border-radius: 14px;
+      background: linear-gradient(135deg, #c9a24b 0%, #f1d98c 50%, #d4af37 100%);
+      color: #121524; font-weight: 700; font-size: 16px; letter-spacing: 1px;
+      cursor: pointer; box-shadow: 0 8px 24px rgba(212, 175, 55, 0.3);
+      transition: transform 0.15s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+    }
+    html[lang="en"] .btn-primary { letter-spacing: 0.3px; }
+    .btn-primary:active { transform: scale(0.98); }
+    .btn-primary:disabled { opacity: 0.65; cursor: not-allowed; }
+
+    .btn-secondary {
+      width: 100%; padding: 13px 16px; border-radius: 14px; margin-top: 10px;
+      background: rgba(139, 116, 255, 0.14); border: 1px solid rgba(139, 116, 255, 0.45);
+      color: #e0d9ff; font-weight: 600; font-size: 15px; cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .btn-secondary:active { transform: scale(0.98); background: rgba(139, 116, 255, 0.25); }
+
+    .btn-outline {
+      width: 100%; padding: 12px 16px; border-radius: 14px; margin-top: 10px;
+      background: transparent; border: 1px solid var(--border-gold);
+      color: var(--gold); font-size: 14px; font-weight: 500; cursor: pointer;
+    }
+    .btn-outline:active { background: rgba(232, 201, 122, 0.1); }
+
+    /* 作答頁 */
+    .progress-header {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      margin-bottom: 10px; font-size: 12px;
+    }
+    .cat-badge {
+      padding: 4px 10px; border-radius: 999px; font-weight: 600;
+      background: rgba(139, 116, 255, 0.18); border: 1px solid rgba(139, 116, 255, 0.4);
+      color: #d6ceff;
+    }
+    .q-count { color: var(--gold); font-family: "Noto Serif TC", Georgia, serif; font-weight: 700; letter-spacing: 1px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .progress-track {
+      height: 5px; background: rgba(255,255,255,0.08); border-radius: 999px;
+      overflow: hidden; margin-bottom: 22px;
+    }
+    .progress-fill {
+      height: 100%; width: 0%;
+      background: linear-gradient(90deg, var(--violet), var(--gold));
+      box-shadow: 0 0 10px rgba(232, 201, 122, 0.6);
+      transition: width 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .q-stage { transition: opacity 0.2s ease, transform 0.2s ease; }
+    .q-stage.fading { opacity: 0; transform: translateX(-10px); }
+    .scenario-text {
+      font-family: "Noto Serif TC", Georgia, serif; font-size: 19px; font-weight: 700;
+      color: var(--gold-bright); line-height: 1.55; margin-bottom: 20px; min-height: 62px;
+      overflow-wrap: break-word; word-break: break-word;
+    }
+    html[lang="en"] .scenario-text { font-family: Georgia, "Times New Roman", serif; line-height: 1.45; }
+    .option-btn {
+      width: 100%; text-align: left; padding: 15px 16px; margin-bottom: 11px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px; color: var(--text); font-size: 14.5px; line-height: 1.5;
+      cursor: pointer; display: flex; align-items: flex-start; gap: 12px;
+      overflow-wrap: break-word; word-break: break-word;
+      transition: all 0.18s ease;
+    }
+    .option-key {
+      flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%;
+      border: 1px solid var(--border-gold); color: var(--gold);
+      font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+      margin-top: 1px;
+    }
+    .option-btn:hover { border-color: rgba(232, 201, 122, 0.55); background: rgba(232, 201, 122, 0.08); }
+    .option-btn.selected {
+      border-color: var(--gold); background: rgba(232, 201, 122, 0.18);
+      box-shadow: 0 0 18px rgba(232, 201, 122, 0.2);
+    }
+    .option-btn.selected .option-key { background: var(--gold); color: #121524; }
+    .quiz-lang-notice {
+      background: rgba(92, 225, 230, 0.1);
+      border: 1px solid rgba(92, 225, 230, 0.35);
+      color: var(--cyan);
+      font-size: 12px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+    .quiz-footer {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border-soft);
+    }
+    .btn-text {
+      background: none; border: none; color: var(--muted); font-size: 13px; cursor: pointer;
+      padding: 6px 8px; white-space: nowrap;
+    }
+    .btn-text:disabled { opacity: 0.3; cursor: not-allowed; }
+
+    /* 結果頁 */
+    .result-hero { text-align: center; padding-bottom: 18px; border-bottom: 1px solid var(--border-soft); }
+    .sigil-wrap {
+      width: 112px; height: 112px; margin: 0 auto 14px; position: relative;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .sigil-ring {
+      position: absolute; inset: 0; border-radius: 50%;
+      border: 1px dashed rgba(232, 201, 122, 0.5);
+      animation: spinCenter 35s linear infinite;
+    }
+    @keyframes spinCenter { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .result-label { font-size: 12px; letter-spacing: 2px; color: var(--muted); margin-bottom: 4px; }
+    .result-title {
+      font-size: 28px; font-weight: 900; letter-spacing: 1.5px;
+      background: linear-gradient(135deg, #fff6d6 0%, #e8c97a 60%, #c69a3f 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      overflow-wrap: break-word; word-break: break-word;
+    }
+    html[lang="en"] .result-title { font-size: 25px; letter-spacing: 0.4px; line-height: 1.25; }
+    .result-sub {
+      font-size: 13.5px; color: var(--gold); margin-top: 6px;
+      overflow-wrap: break-word; word-break: break-word;
+    }
+    .kw-list { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .kw-chip {
+      padding: 4px 12px; border-radius: 999px; font-size: 12px;
+      background: rgba(232, 201, 122, 0.12); border: 1px solid var(--border-gold); color: var(--gold-bright);
+    }
+
+    .section-block { margin-top: 20px; min-width: 0; }
+    .section-title {
+      font-family: "Noto Serif TC", Georgia, serif; font-size: 15px; font-weight: 700;
+      color: var(--gold); margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    }
+    html[lang="en"] .section-title { font-family: Georgia, "Times New Roman", serif; font-size: 15.5px; }
+    .angle-pill {
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11.5px; font-weight: 600;
+      padding: 3px 10px; border-radius: 999px;
+      background: rgba(92, 225, 230, 0.14); border: 1px solid rgba(92, 225, 230, 0.4);
+      color: var(--cyan);
+    }
+    .summary-text {
+      font-size: 14.5px; color: #e4e8f7; text-align: justify;
+      overflow-wrap: break-word; word-break: break-word;
+    }
+
+    /* 交叉解讀卡片 */
+    .cross-card {
+      background: rgba(139, 116, 255, 0.08);
+      border: 1px solid rgba(139, 116, 255, 0.32);
+      border-radius: 16px; padding: 15px; font-size: 14px; line-height: 1.7;
+    }
+    .cross-insight {
+      color: #e4e8f7; text-align: justify;
+      overflow-wrap: break-word; word-break: break-word;
+    }
+
+    /* 英文改靠左對齊，避免窄螢幕出現不自然的字距拉寬 */
+    html[lang="en"] .summary-text,
+    html[lang="en"] .unlock-item,
+    html[lang="en"] .cross-insight {
+      text-align: left;
+    }
+
+    /* 雷達圖容器：等比例自適應，小螢幕絕不爆版 */
+    .radar-wrap {
+      flex: 1;
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      background: rgba(8, 11, 24, 0.55); border: 1px solid var(--border-soft);
+      border-radius: 18px; padding: 12px 10px 10px;
+    }
+    #radarCanvas {
+      width: 100%; max-width: 268px; height: auto;
+      aspect-ratio: 1 / 1; display: block;
+    }
+    .radar-note {
+      font-size: 11px; color: var(--muted); text-align: center;
+      margin-top: 4px; opacity: 0.85; line-height: 1.4;
+    }
+
+    /* 能量條容器：與左側星盤卡片視覺對齊 */
+    .bars-wrap {
+      flex: 1;
+      display: flex; flex-direction: column; justify-content: center;
+      background: rgba(8, 11, 24, 0.55); border: 1px solid var(--border-soft);
+      border-radius: 18px; padding: 18px 16px;
+    }
+    .bar-row { margin-bottom: 14px; }
+    .bar-row:last-child { margin-bottom: 0; }
+    .bar-head {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      font-size: 13px; margin-bottom: 6px;
+    }
+    .bar-name {
+      display: inline-flex; align-items: center; gap: 7px;
+      min-width: 0; overflow-wrap: break-word; word-break: break-word;
+    }
+    .bar-rank {
+      flex-shrink: 0;
+      width: 20px; height: 20px; border-radius: 50%;
+      font-size: 11px; font-weight: 700;
+      display: inline-flex; align-items: center; justify-content: center;
+      background: rgba(232, 201, 122, 0.14);
+      border: 1px solid rgba(232, 201, 122, 0.35);
+      color: var(--gold);
+    }
+    .bar-row:first-child .bar-rank {
+      background: linear-gradient(135deg, #d4af37, #f3d98b);
+      color: #121524;
+      border-color: transparent;
+    }
+    .bar-pct {
+      color: var(--gold); font-weight: 700; white-space: nowrap; flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+    .bar-track { height: 8px; background: rgba(255,255,255,0.08); border-radius: 999px; overflow: hidden; }
+    .bar-fill {
+      height: 100%; width: 0%; border-radius: 999px;
+      background: linear-gradient(90deg, var(--violet), var(--gold));
+      box-shadow: 0 0 10px rgba(232, 201, 122, 0.25);
+      transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .bar-row:first-child .bar-fill {
+      background: linear-gradient(90deg, #9d87ff, #f6dc8d);
+    }
+
+    /* 激勵廣告解鎖區 */
+    .locked-card {
+      margin-top: 22px; padding: 18px; border-radius: 18px;
+      background: linear-gradient(145deg, rgba(232, 201, 122, 0.08), rgba(139, 116, 255, 0.08));
+      border: 1px dashed var(--gold); position: relative; overflow: hidden;
+    }
+    .blur-preview {
+      filter: blur(4px); user-select: none; opacity: 0.55; font-size: 13.5px; margin-bottom: 14px;
+    }
+    .unlock-item { margin-bottom: 16px; font-size: 14.5px; line-height: 1.75; text-align: justify; overflow-wrap: break-word; word-break: break-word; }
+    .unlock-item strong { color: var(--gold); display: block; margin-bottom: 6px; font-size: 15px; }
+
+    .disclaimer {
+      font-size: 11.5px; color: var(--muted); text-align: center;
+      margin-top: 20px; opacity: 0.8;
+    }
+    .demo-banner {
+      background: rgba(92, 225, 230, 0.12); border: 1px solid rgba(92, 225, 230, 0.35);
+      color: var(--cyan); font-size: 12px; padding: 8px 12px; border-radius: 10px;
+      margin-bottom: 14px; text-align: center; line-height: 1.5;
+    }
+    .hidden { display: none !important; }
+
+    /* 四大象限 + 能量分佈：寬螢幕左右並排且高度對齊，窄手機維持上下堆疊 */
+    .stats-split {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      margin-top: 20px;
+    }
+    .stats-split .section-block {
+      margin-top: 0;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    /* ================= 響應式斷點優化 ================= */
+    @media (max-width: 410px) {
+      .brand-tag { display: none; }
+    }
+
+    /* 小螢幕手機（iPhone SE / 窄版 Android 375px 以下） */
+    @media (max-width: 375px) {
+      body {
+        padding-right: calc(12px + env(safe-area-inset-right, 0px));
+        padding-left: calc(12px + env(safe-area-inset-left, 0px));
+      }
+      .btn-back { padding: 6px 11px; font-size: 12.5px; }
+      .btn-lang { padding: 5px 10px; font-size: 11.5px; }
+      .card { padding: 20px 16px; border-radius: 20px; }
+      .hero-emblem { width: 82px; height: 82px; margin-bottom: 14px; }
+      .hero-title { font-size: 22px; letter-spacing: 1px; }
+      html[lang="en"] .hero-title { font-size: 21px; }
+      .result-title { font-size: 23px; letter-spacing: 1px; }
+      html[lang="en"] .result-title { font-size: 21px; }
+      .scenario-text { font-size: 17px; min-height: 52px; }
+      .option-btn { padding: 13px 12px; font-size: 14px; gap: 10px; }
+      .feature-pills { gap: 6px; }
+      .pill { padding: 8px 4px; }
+      .pill-num { font-size: 15px; }
+      .pill-lbl { font-size: 10px; }
+      .btn-primary, .btn-secondary { font-size: 15px; padding: 14px 14px; }
+      .bars-wrap { padding: 15px 13px; }
+      .bar-head { font-size: 12.5px; }
+    }
+
+    /* 中等寬度以上（大手機橫向 / 小平板 600px 以上）：左右並排 */
+    @media (min-width: 600px) {
+      .container { max-width: 660px; }
+      .stats-split {
+        grid-template-columns: 1fr 1.12fr;
+        gap: 16px;
+        align-items: stretch;
+      }
+      .stats-split #radarCanvas { max-width: 260px; }
+    }
+
+    /* 平板與大螢幕（iPad / Android 平板 / 電腦 768px 以上） */
+    @media (min-width: 768px) {
+      .container { max-width: 740px; }
+      .topbar { padding: 14px 0 24px; }
+      .card { padding: 34px 32px; border-radius: 28px; }
+      .hero-title { font-size: 30px; }
+      .hero-sub { font-size: 15.5px; }
+      .pill { padding: 14px 10px; }
+      .pill-num { font-size: 20px; }
+      .pill-lbl { font-size: 12.5px; }
+      .scenario-text { font-size: 21px; }
+      .option-btn { font-size: 16px; padding: 16px 18px; }
+      .result-title { font-size: 32px; }
+      html[lang="en"] .result-title { font-size: 29px; }
+      .summary-text { font-size: 15.5px; }
+      .stats-split { gap: 20px; }
+      .stats-split #radarCanvas { max-width: 280px; }
+      .bars-wrap { padding: 20px 20px; }
+      .bar-head { font-size: 13.5px; }
+    }
+
+    /* 手機橫向模式（高度較矮時縮減垂直留白） */
+    @media (max-height: 500px) and (orientation: landscape) {
+      .topbar { padding: 4px 0 12px; }
+      .hero-emblem { width: 72px; height: 72px; margin-bottom: 10px; }
+      .card { padding: 18px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="starfield"></canvas>
+
+  <!-- 背景旋轉星盤 SVG -->
+  <svg class="astrolabe-bg" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="200" cy="200" r="190" stroke="#e8c97a" stroke-width="0.8" stroke-dasharray="4 6"/>
+    <circle cx="200" cy="200" r="150" stroke="#e8c97a" stroke-width="0.6"/>
+    <circle cx="200" cy="200" r="105" stroke="#8b74ff" stroke-width="0.6" stroke-dasharray="2 4"/>
+    <polygon points="200,15 360,292 40,292" stroke="#e8c97a" stroke-width="0.6"/>
+    <polygon points="200,385 40,108 360,108" stroke="#e8c97a" stroke-width="0.6"/>
+    <line x1="200" y1="0" x2="200" y2="400" stroke="#e8c97a" stroke-width="0.4"/>
+    <line x1="0" y1="200" x2="400" y2="200" stroke="#e8c97a" stroke-width="0.4"/>
+  </svg>
+
+  <div class="container">
+    <div class="topbar">
+      <a id="btn-back" class="btn-back" href="index.html">← 返回星軌命盤</a>
+      <div class="topbar-right">
+        <span class="brand-tag">ArcanaPulse</span>
+        <button type="button" id="btn-lang" class="btn-lang" aria-label="Switch language">EN</button>
+      </div>
+    </div>
+
+    <div id="demo-banner" class="demo-banner hidden"></div>
+
+    <!-- 1. 起始頁 -->
+    <section id="view-intro" class="card">
+      <div class="hero-emblem">
+        <svg width="48" height="48" viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="32" r="26" stroke="#e8c97a" stroke-width="1.5"/>
+          <path d="M32 6L37 27L58 32L37 37L32 58L27 37L6 32L27 27L32 6Z" fill="rgba(232,201,122,0.22)" stroke="#e8c97a" stroke-width="1.5"/>
+          <circle cx="32" cy="32" r="4" fill="#fff0c2"/>
+        </svg>
+      </div>
+      <h1 id="intro-title" class="hero-title serif">星軌靈魂原型測驗</h1>
+      <p id="intro-sub" class="hero-sub">結合榮格心理學十二原型與星軌意象，剖析你潛意識的核心驅動力、能量象限與塔羅共振。</p>
+
+      <div class="feature-pills">
+        <div class="pill"><div class="pill-num" id="stat-total">480</div><div id="pill-lbl-bank" class="pill-lbl">動態總題庫</div></div>
+        <div class="pill"><div id="pill-num-draw" class="pill-num">24 題</div><div id="pill-lbl-draw" class="pill-lbl">不重複精準抽題</div></div>
+        <div class="pill"><div id="pill-num-combo" class="pill-num">132 種</div><div id="pill-lbl-combo" class="pill-lbl">主副原型組合</div></div>
+      </div>
+
+      <button id="btn-start" class="btn-primary">展開靈魂星軌測驗</button>
+      <button id="btn-last-result" class="btn-outline hidden">查看上次測驗星盤</button>
+      <p id="disclaimer-intro" class="disclaimer">本測驗結果僅供自我探索與娛樂參考，不具備專業心理諮商或醫療診斷效力。</p>
+    </section>
+
+    <!-- 2. 作答頁 -->
+    <section id="view-quiz" class="card hidden">
+      <div id="quiz-lang-notice" class="quiz-lang-notice hidden"></div>
+      <div class="progress-header">
+        <span id="q-category" class="cat-badge">職場與野心</span>
+        <span id="q-counter" class="q-count">01 / 24</span>
+      </div>
+      <div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div>
+
+      <div id="q-stage" class="q-stage">
+        <div id="q-scenario" class="scenario-text"></div>
+        <div id="q-options"></div>
+      </div>
+
+      <div class="quiz-footer">
+        <button id="btn-prev" class="btn-text">← 上一題</button>
+        <span id="quiz-hint" style="font-size:11.5px;color:var(--muted);">憑第一直覺作答最準確</span>
+      </div>
+    </section>
+
+    <!-- 3. 結果頁 -->
+    <section id="view-result" class="card hidden">
+      <div class="result-hero">
+        <div class="sigil-wrap">
+          <div class="sigil-ring"></div>
+          <div id="res-sigil"></div>
+        </div>
+        <div id="res-label" class="result-label">PRIMARY SOUL ARCHETYPE</div>
+        <h2 id="res-title" class="result-title serif"></h2>
+        <div id="res-sub" class="result-sub"></div>
+        <div id="res-keywords" class="kw-list"></div>
+      </div>
+
+      <div class="section-block">
+        <div class="section-title">
+          <span id="title-core">✦ 靈魂核心解讀</span>
+          <span id="res-angle-badge" class="angle-pill hidden"></span>
+        </div>
+        <p id="res-summary" class="summary-text"></p>
+      </div>
+
+      <!-- 榮格原型 × 生命靈數 交叉解讀 -->
+      <div class="section-block" id="res-cross-block">
+        <div class="section-title"><span id="title-cross">✦ 先天靈數 × 榮格原型 交叉解讀</span></div>
+        <div id="res-cross-content" class="cross-card"></div>
+      </div>
+
+      <!-- 四大象限星盤 + 前四大原型能量分佈（寬螢幕左右並排，窄手機自動上下） -->
+      <div class="stats-split">
+        <div class="section-block">
+          <div class="section-title"><span id="title-radar">✦ 四大靈魂象限星盤</span></div>
+          <div class="radar-wrap">
+            <canvas id="radarCanvas" width="520" height="520"></canvas>
+            <div id="radar-note" class="radar-note">※ 圖形依最高象限等比放大顯示</div>
+          </div>
+        </div>
+
+        <div class="section-block">
+          <div class="section-title"><span id="title-bars">✦ 前四大原型能量分佈</span></div>
+          <div class="bars-wrap">
+            <div id="res-bars"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 激勵廣告解鎖區 -->
+      <div class="locked-card">
+        <div class="section-title" style="margin-bottom:8px;"><span id="title-locked">🔒 陰影面剖析與星軌行動建議</span></div>
+        <div id="ad-locked-view">
+          <div id="blur-preview" class="blur-preview">在高壓狀態下，你的潛意識容易啟動過度防禦機制，導致在關鍵時刻錯失與盟友合作的契機，同時在內心反覆累積難以言說的消耗與拉扯……</div>
+          <button id="btn-unlock-ad" class="btn-primary">觀看廣告解鎖深度剖析</button>
+        </div>
+        <div id="ad-unlocked-view" class="hidden">
+          <div class="unlock-item"><strong id="res-shadow-title">【潛意識陰影】</strong><span id="res-shadow"></span></div>
+          <div class="unlock-item" style="margin-bottom:0;"><strong id="res-advice-title">【星軌破局建議】</strong><span id="res-advice"></span></div>
+        </div>
+      </div>
+
+      <div style="margin-top:20px;">
+        <button id="btn-share-card" class="btn-secondary">✨ 生成 9:16 專屬靈魂星卡（分享／下載）</button>
+        <button id="btn-retry" class="btn-outline">抽取全新題目重新測驗</button>
+      </div>
+
+      <p id="disclaimer-result" class="disclaimer">本測驗結果僅供自我探索與娛樂參考，不具備專業心理諮商或醫療診斷效力。</p>
+    </section>
+  </div>
+
+  <!-- 隱藏的 9:16 高畫質分享星卡繪製畫布 -->
+  <canvas id="shareCanvas" width="1080" height="1920" class="hidden"></canvas>
+
+  <!-- 同時載入繁中與英文題庫 JS（若尚未產生英文檔，將自動切換至英文預覽備援） -->
+  <script src="./jung_archetypes_480.js"></script>
+  <script src="./jung_archetypes_480_en.js"></script>
+
+  <script>
+    // ================= 0. 雙語系統設定（與 index.html 共用 localStorage key: ap_lang） =================
+    const LANG_KEY = 'ap_lang';
+
+    function detectInitialLang() {
+      try {
+        const saved = localStorage.getItem(LANG_KEY);
+        if (saved === 'zh' || saved === 'en') return saved;
+      } catch (e) {}
+      return (navigator.language || 'zh').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+    }
+
+    let currentLang = detectInitialLang();
+
+    const UI_TEXT = {
+      zh: {
+        htmlLang: 'zh-Hant',
+        pageTitle: '星軌靈魂原型測驗 | 星軌命盤',
+        langBtn: 'EN',
+        backBtn: '← 返回星軌命盤',
+        demoBanner: '目前為內建預覽模式（尚未偵測到 jung_archetypes_480.js），可先體驗完整介面與星卡生成。',
+        demoSuffix: '4 (預覽)',
+        introTitle: '星軌靈魂原型測驗',
+        introSub: '結合榮格心理學十二原型與星軌意象，剖析你潛意識的核心驅動力、能量象限與塔羅共振。',
+        pillLblBank: '動態總題庫',
+        pillNumDraw: '24 題',
+        pillLblDraw: '不重複精準抽題',
+        pillNumCombo: '132 種',
+        pillLblCombo: '主副原型組合',
+        btnStart: '展開靈魂星軌測驗',
+        btnLastResult: '查看上次測驗星盤',
+        disclaimer: '本測驗結果僅供自我探索與娛樂參考，不具備專業心理諮商或醫療診斷效力。',
+        btnPrev: '← 上一題',
+        quizHint: '憑第一直覺作答最準確',
+        quizLangMismatch: '尚未偵測到對應題號的中文題庫，目前暫以英文顯示本題以保留作答進度。',
+        resLabel: '主靈魂原型 · PRIMARY ARCHETYPE',
+        titleCore: '✦ 靈魂核心解讀',
+        titleCross: '✦ 先天靈數 × 榮格原型 交叉解讀',
+        titleRadar: '✦ 四大靈魂象限星盤',
+        radarNote: '※ 圖形依最高象限等比放大顯示',
+        titleBars: '✦ 前四大原型能量分佈',
+        titleLocked: '🔒 陰影面剖析與星軌行動建議',
+        blurPreview: '在高壓狀態下，你的潛意識容易啟動過度防禦機制，導致在關鍵時刻錯失與盟友合作的契機，同時在內心反覆累積難以言說的消耗與拉扯……',
+        btnUnlockAd: '觀看廣告解鎖深度剖析',
+        adLoading: '載入廣告中，請稍候...',
+        shadowPrefix: '潛意識陰影',
+        adviceTitle: '【星軌破局建議】',
+        btnShareCard: '✨ 生成 9:16 專屬靈魂星卡（分享／下載）',
+        btnRetry: '抽取全新題目重新測驗',
+        subFormat: (secTitle, secName, tarot) => `副原型：${secTitle}（${secName}）｜塔羅共振：${tarot}`,
+        barLabel: (cosmic, name) => `${cosmic}（${name}）`,
+        crossNoProfile: '尚未偵測到你的星軌命盤資料。回到主頁輸入國曆生日後，這裡會自動比對你的「先天生命靈數」與「後天榮格原型」。',
+        crossGoHome: '前往輸入生日解鎖交叉解讀 →',
+        crossHeader: (lp, title) => `主命數 ${lp} × ${title}`,
+        crossSyncBadge: '表裡同頻 · 能量倍增',
+        crossCompBadge: '雙軌互補 · 外圓內方',
+        crossSyncInsight: (lp, lpName, title) =>
+          `你的先天主命數 <strong>${lp}（${lpName}）</strong> 與現階段測出的榮格原型 <strong>「${title}」</strong> 落在同一個能量象限。代表你現在活出的姿態與天生底色高度一致，順著這股天賦推進特別省力，唯一要留意的是避免過度放大同一種慣性而失去彈性。`,
+        crossCompInsight: (lp, lpName, trait, title, name, kw0) =>
+          `你的先天底色是主命數 <strong>${lp}（${lpName}）</strong>，${trait}；但你目前在現實中啟動的心理策略卻偏向 <strong>「${title}（${name}）」</strong>。這種反差代表你正在用後天修練出的「${kw0}」來平衡或保護原本的自己，雖然內心偶爾會有拉扯感，但也讓你比單一性格的人更具跨界適應力。`,
+        crossMissingTip: (missingList, secTitle) =>
+          `💡 命盤空缺數 [${missingList}] 提醒：善用你副原型「${secTitle}」的特質，正是補足這些後天功課最自然的切入點。`,
+        shareHeader: '星軌命盤  ARCANA PULSE  ｜  靈魂原型星卡',
+        shareEyebrowDefault: 'PRIMARY SOUL ARCHETYPE',
+        shareEyebrowAngle: (angle) => `PRIMARY ARCHETYPE · ${angle}`,
+        shareSub: (pName, sTitle) => `榮格原型：${pName}  ×  副原型：${sTitle}`,
+        shareTarot: (tarot) => `✦ 塔羅共振：${tarot}`,
+        shareFooter: '探索你的先天命格與潛意識星軌  ·  星軌命盤 App',
+        shareTitle: (pTitle) => `我的星軌靈魂原型是「${pTitle}」`,
+        shareText: (pName, sTitle) => `榮格原型：${pName} × 副原型：${sTitle}`,
+        shareDialog: '分享靈魂星卡',
+        shareFile: (pTitle) => `星軌靈魂星卡_${pTitle.replace(/[\\/:*?"<>|]/g, '_')}.png`
+      },
+      en: {
+        htmlLang: 'en',
+        pageTitle: 'Soul Archetype Quiz | ArcanaPulse',
+        langBtn: '繁中',
+        backBtn: '← Back to Chart',
+        demoBanner: 'Preview mode active (jung_archetypes_480_en.js not detected yet). Explore the full UI and Soul Card generator with 4 sample questions.',
+        demoSuffix: '4 (Demo)',
+        introTitle: 'Soul Archetype Quiz',
+        introSub: 'Blending Jungian 12-archetype psychology with astral symbolism to reveal your core drive, energy quadrant, and tarot resonance.',
+        pillLblBank: 'Question Bank',
+        pillNumDraw: '24 Qs',
+        pillLblDraw: 'Non-Repeating Draw',
+        pillNumCombo: '132',
+        pillLblCombo: 'Primary × Secondary',
+        btnStart: 'Begin Soul Archetype Quiz',
+        btnLastResult: 'View Last Result',
+        disclaimer: 'This quiz is for self-exploration and entertainment only. It is not a professional psychological assessment or medical diagnosis.',
+        btnPrev: '← Previous',
+        quizHint: 'Go with your first instinct',
+        quizLangMismatch: 'The full English question bank is not loaded yet, so this question stays in Chinese to keep your progress intact.',
+        resLabel: 'PRIMARY SOUL ARCHETYPE',
+        titleCore: '✦ Core Soul Reading',
+        titleCross: '✦ Life Path × Archetype Synergy',
+        titleRadar: '✦ Four Energy Quadrants',
+        radarNote: '* Scaled proportionally to your peak quadrant',
+        titleBars: '✦ Top 4 Archetype Energies',
+        titleLocked: '🔒 Shadow Insight & Action Guide',
+        blurPreview: 'Under high pressure, your subconscious may activate over-protective patterns that keep allies at a distance while quietly draining your energy from within...',
+        btnUnlockAd: 'Watch Ad to Unlock Deep Insight',
+        adLoading: 'Loading ad, please wait...',
+        shadowPrefix: 'Subconscious Shadow',
+        adviceTitle: 'Astral Action Guide',
+        btnShareCard: '✨ Generate 9:16 Soul Card (Share / Save)',
+        btnRetry: 'Draw 24 Fresh Questions',
+        subFormat: (secTitle, secName, tarot) => `Secondary: ${secTitle} (${secName}) | Tarot: ${tarot}`,
+        barLabel: (cosmic, name) => `${cosmic} (${name})`,
+        crossNoProfile: 'No birth chart profile detected yet. Return to the main chart and enter your birth date to compare your Life Path number with your Jungian archetype.',
+        crossGoHome: 'Enter Birth Date to Unlock Synergy →',
+        crossHeader: (lp, title) => `Life Path ${lp} × ${title}`,
+        crossSyncBadge: 'Aligned · Amplified',
+        crossCompBadge: 'Complementary · Balanced',
+        crossSyncInsight: (lp, lpName, title) =>
+          `Your innate <strong>Life Path ${lp} (${lpName})</strong> and current archetype <strong>${title}</strong> share the same energy quadrant. The stance you live out today mirrors your natural baseline, making progress feel remarkably fluid. Just watch for over-relying on one familiar pattern at the cost of flexibility.`,
+        crossCompInsight: (lp, lpName, trait, title, name, kw0) =>
+          `At your core, <strong>Life Path ${lp} (${lpName})</strong> ${trait}; yet the psychological strategy you currently lead with leans toward <strong>${title} (${name})</strong>. This contrast shows you using cultivated <em>${kw0.toLowerCase()}</em> to balance or shield your baseline nature—creating occasional inner tension, but also uncommon cross-domain adaptability.`,
+        crossMissingTip: (missingList, secTitle) =>
+          `💡 Missing Chart Numbers [${missingList}]: Leaning into your secondary archetype, ${secTitle}, offers the most natural path to developing these growth edges.`,
+        shareHeader: 'ARCANA PULSE  ｜  SOUL ARCHETYPE CARD',
+        shareEyebrowDefault: 'PRIMARY SOUL ARCHETYPE',
+        shareEyebrowAngle: (angle) => `PRIMARY ARCHETYPE · ${angle.toUpperCase()}`,
+        shareSub: (pName, sTitle) => `Archetype: ${pName}  ×  Secondary: ${sTitle}`,
+        shareTarot: (tarot) => `✦ Tarot Resonance: ${tarot}`,
+        shareFooter: 'Explore your natal chart & inner archetypes  ·  ArcanaPulse App',
+        shareTitle: (pTitle) => `My ArcanaPulse Soul Archetype is "${pTitle}"`,
+        shareText: (pName, sTitle) => `Archetype: ${pName} × Secondary: ${sTitle}`,
+        shareDialog: 'Share Soul Card',
+        shareFile: (pTitle) => `ArcanaPulse_Soul_Card_${pTitle.replace(/[^A-Za-z0-9]+/g, '_').replace(/^_|_$/g, '') || 'Result'}.png`
+      }
+    };
+
+    const CAT_LABELS = {
+      zh: { career: '職場與野心', relationship: '關係與社交', stress_money: '壓力與金錢', inner_self: '內在與靈魂' },
+      en: { career: 'Career & Drive', relationship: 'Love & Social', stress_money: 'Stress & Money', inner_self: 'Inner Self' }
+    };
+
+    const RADAR_LABELS = {
+      zh: ['秩序掌控', '自由探索', '連結共感', '突破轉化'],
+      en: ['Order', 'Freedom', 'Connection', 'Change']
+    };
+
+    const QUADRANTS = {
+      order: { ids: ['ruler', 'caregiver', 'creator'] },
+      freedom: { ids: ['explorer', 'innocent', 'sage'] },
+      social: { ids: ['lover', 'jester', 'everyman'] },
+      change: { ids: ['hero', 'rebel', 'magician'] }
+    };
+
+    const LIFE_PATH_CROSS = {
+      zh: {
+        1: { name: '開創領袖', quad: 'change', trait: '天生帶著獨立開創與主導全局的企圖心' },
+        2: { name: '共感協調', quad: 'social', trait: '天生擅長傾聽細節、接住情緒並促成合作' },
+        3: { name: '創意表達', quad: 'freedom', trait: '天生充滿靈感與感染力，渴望透過表達被看見' },
+        4: { name: '秩序落地', quad: 'order', trait: '天生重視步驟、安全感與把事情穩健落地' },
+        5: { name: '自由探索', quad: 'freedom', trait: '天生渴望變動、體驗世界與不被框架綁死' },
+        6: { name: '照顧責任', quad: 'order', trait: '天生帶有溫度、美感與守護身邊人的責任感' },
+        7: { name: '洞察真理', quad: 'freedom', trait: '天生喜歡獨立思考、抽離觀察並看穿事物本質' },
+        8: { name: '資源掌控', quad: 'order', trait: '天生對價值、資源調度與實質成果高度敏銳' },
+        9: { name: '大局圓滿', quad: 'social', trait: '天生具備宏觀視野、同理心與整合收尾的能力' }
+      },
+      en: {
+        1: { name: 'Pioneer Leader', quad: 'change', trait: 'carries a natural drive to initiate and steer the big picture' },
+        2: { name: 'Empathic Mediator', quad: 'social', trait: 'naturally attunes to subtle emotions and builds bridges' },
+        3: { name: 'Creative Voice', quad: 'freedom', trait: 'radiates inspiration and thrives when ideas are expressed aloud' },
+        4: { name: 'Grounded Builder', quad: 'order', trait: 'values clear structure, reliability, and steady execution' },
+        5: { name: 'Free Explorer', quad: 'freedom', trait: 'craves variety, lived experience, and room to move beyond rigid frames' },
+        6: { name: 'Devoted Steward', quad: 'order', trait: 'brings warmth, aesthetic care, and quiet responsibility for loved ones' },
+        7: { name: 'Truth Seeker', quad: 'freedom', trait: 'prefers reflective distance, independent inquiry, and looking beneath the surface' },
+        8: { name: 'Resource Architect', quad: 'order', trait: 'reads value, leverage, and tangible outcomes with sharp instinct' },
+        9: { name: 'Integrative Sage', quad: 'social', trait: 'sees the broad horizon with deep empathy and a gift for closure' }
+      }
+    };
+
+    // ================= 1. Capacitor AdMob 激勵廣告整合（與 index.html 同步） =================
+    const ADMOB_CONFIG = {
+      appId: "ca-app-pub-8671014625554883~4593605567",
+      rewardedId: "ca-app-pub-8671014625554883/8909565571",
+      isTesting: false
+    };
+    let _admobReady = false;
+    let _admobBusy = false;
+
+    function getCapacitorAdMob() {
+      try {
+        if (window.Capacitor && typeof window.Capacitor.isNativePlatform === "function" && window.Capacitor.isNativePlatform()) {
+          return window.Capacitor.Plugins && window.Capacitor.Plugins.AdMob ? window.Capacitor.Plugins.AdMob : null;
+        }
+      } catch (e) {}
+      return null;
+    }
+
+    async function showRewardedAdAndUnlock(btnEl, onUnlock) {
+      if (_admobBusy) return;
+      const AdMob = getCapacitorAdMob();
+
+      // 電腦瀏覽器或無原生外掛時，直接解鎖方便測試
+      if (!AdMob) {
+        onUnlock();
+        return;
+      }
+
+      _admobBusy = true;
+      if (btnEl) {
+        btnEl.disabled = true;
+        btnEl.textContent = UI_TEXT[currentLang].adLoading;
+      }
+
+      let rewarded = false;
+      let rewardListener = null;
+      try {
+        if (!_admobReady) {
+          await AdMob.initialize({ initializeForTesting: ADMOB_CONFIG.isTesting });
+          _admobReady = true;
+        }
+        if (typeof AdMob.addListener === "function") {
+          rewardListener = await AdMob.addListener("onRewardedVideoAdReward", () => { rewarded = true; });
+        }
+        await AdMob.prepareRewardVideoAd({
+          adId: ADMOB_CONFIG.rewardedId,
+          isTesting: ADMOB_CONFIG.isTesting
+        });
+        const rewardRes = await AdMob.showRewardVideoAd();
+        if (rewardRes && (rewardRes.amount > 0 || rewardRes.type)) rewarded = true;
+      } catch (err) {
+        console.warn("Rewarded ad failed, fallback unlock:", err);
+        rewarded = true;
+      } finally {
+        try { if (rewardListener && typeof rewardListener.remove === "function") await rewardListener.remove(); } catch (e) {}
+        _admobBusy = false;
+        if (btnEl) {
+          btnEl.disabled = false;
+          btnEl.textContent = UI_TEXT[currentLang].btnUnlockAd;
+        }
+      }
+
+      if (rewarded) onUnlock();
+    }
+
+    // ================= 2. 動態星塵背景 =================
+    (function initStarfield() {
+      const canvas = document.getElementById('starfield');
+      const ctx = canvas.getContext('2d');
+      let w, h, stars = [];
+      function resize() {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+        stars = Array.from({ length: 85 }, () => ({
+          x: Math.random() * w, y: Math.random() * h,
+          r: Math.random() * 1.4 + 0.3,
+          a: Math.random(), da: (Math.random() - 0.5) * 0.015,
+          vy: Math.random() * 0.15 + 0.04
+        }));
+      }
+      function draw() {
+        ctx.clearRect(0, 0, w, h);
+        stars.forEach(s => {
+          s.a += s.da;
+          if (s.a <= 0.15 || s.a >= 1) s.da *= -1;
+          s.y -= s.vy;
+          if (s.y < 0) { s.y = h; s.x = Math.random() * w; }
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(245, 230, 185, ${s.a})`;
+          ctx.fill();
+        });
+        requestAnimationFrame(draw);
+      }
+      window.addEventListener('resize', resize);
+      resize(); draw();
+    })();
+
+    // ================= 3. 12 原型專屬黃金幾何圖騰 =================
+    const SIGILS = {
+      innocent: `<svg width="60" height="60" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="14" stroke="#e8c97a" stroke-width="1.8"/><path d="M32 6V14M32 50V58M6 32H14M50 32H58M13 13L19 19M45 45L51 51M51 13L45 19M19 45L13 51" stroke="#e8c97a" stroke-width="1.6" stroke-linecap="round"/></svg>`,
+      everyman: `<svg width="60" height="60" viewBox="0 0 64 64" fill="none"><circle cx="24" cy="32" r="15" stroke="#e8c97a" stroke-width="1.6"/><circle cx="40" cy="32" r="15" stroke="#e8c97a" stroke-width="1.6"/><circle cx="32" cy="32" r="3.5" fill="#fff0c2"/></svg>`,
+      hero: `<svg width="60" height="60" viewBox="0 0 64 64" fill="none"><path d="M32 8L52 20V36C52 47 43 54 32 58C21 54 12 47 12 36V20L32 8Z" stroke="#e8c97a" stroke-width="1.8"/><path d="M32 16V48M22 28H42" stroke="#fff0c2" stroke-width="1.8" stroke-linecap="round"/></svg>`,
+      caregiver: `<svg width="60" height="60" viewBox="0 0 64 64" fill="none"><path d="M38 14C27 14 18 23 18 34C18 45 27 54 38 54C43 54 47 52 50 49C42 49 35 42 35 34C35 26 42 19 50 19C47 16 43 14 38 14Z" stroke="#e8c97a" stroke-width="1.8"/><circle cx="46" cy="34" r="3.5" fill="#fff0c2"/></svg>`,
+      explorer: `<svg width="60" height="60" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="22" stroke="#e8c97a" stroke-width="1.5"/><polygon points="32,12 38,32 32,52 26,32" stroke="#fff0c2" stroke-width="1.6" fill="rgba(232,201,122,0.18)"/><line x1="10" y1="32" x2="54" y2="32" stroke="#e8c97a" stroke-width="1.2"/></svg>`,
+      rebel: `<svg width="60" height="60" viewBox="0 0 64 64" fill="none"><path d="M36 8L16 34H30L26 56L48 28H34L36 8Z" stroke="#e8c97a" stroke-width="1.8" fill="rgba(139,116,255,0.2)"/></svg>`,
+      lover: `<svg width="60" height="60" viewBox="0 0 64 64" fill="none"><polygon points="32,10 52,32 32,54 12,32" stroke="#e8c97a" stroke-width="1.6"/><circle cx="32" cy="32" r="9" stroke="#fff0c2" stroke-width="1.6"/><circle cx="32" cy="32" r="3" fill="#e8c97a"/></svg>`,
+      creator: `<svg width="60" height="60" viewBox="0 0 64 64" fill="none"><polygon points="32,10 54,48 10,48" stroke="#e8c97a" stroke-width="1.6"/><polygon points="32,54 10,16 54,16" stroke="#8b74ff" stroke-width="1.4"/><circle cx="32" cy="32" r="4" fill="#fff0c2"/></svg>`,
+      jester: `<svg width="60" height="60" viewBox="0 0 64 64" fill="none"><path d="M12 32C12 20 22 14 32 32C42 50 52 44 52 32C52 20 42 14 32 32C22 50 12 44 12 32Z" stroke="#e8c97a" stroke-width="1.8"/></svg>`,
+      sage: `<svg width="60" height="60" viewBox="0 0 64 64" fill="none"><path d="M8 32C15 19 24 15 32 15C40 15 49 19 56 32C49 45 40 49 32 49C24 49 15 45 8 32Z" stroke="#e8c97a" stroke-width="1.8"/><circle cx="32" cy="32" r="8" stroke="#fff0c2" stroke-width="1.6"/><circle cx="32" cy="32" r="3" fill="#e8c97a"/></svg>`,
+      magician: `<svg width="60" height="60" viewBox="0 0 64 64" fill="none"><path d="M32 8L37 27L56 32L37 37L32 56L27 37L8 32L27 27L32 8Z" stroke="#e8c97a" stroke-width="1.6" fill="rgba(232,201,122,0.16)"/><circle cx="32" cy="32" r="20" stroke="#8b74ff" stroke-width="1.2" stroke-dasharray="3 4"/></svg>`,
+      ruler: `<svg width="60" height="60" viewBox="0 0 64 64" fill="none"><path d="M12 44L16 20L26 30L32 14L38 30L48 20L52 44H12Z" stroke="#e8c97a" stroke-width="1.8" fill="rgba(232,201,122,0.15)"/><line x1="12" y1="50" x2="52" y2="50" stroke="#fff0c2" stroke-width="1.8" stroke-linecap="round"/></svg>`
+    };
+
+    // ================= 4. 核心狀態與雙語資料快取 =================
+    const DATA_URLS = {
+      zh: './jung_archetypes_480.json',
+      en: './jung_archetypes_480_en.json'
+    };
+    const USED_IDS_KEY = 'arcanapulse_used_archetype_qids';
+    const RESULT_KEY = 'arcanapulse_archetype_result';
+
+    const dataCache = { zh: null, en: null };
+    const dataIsDemo = { zh: false, en: false };
+
+    let quizData = null;
+    let sessionLang = currentLang; // 本次抽題所依據的語系（若另一語系僅為預覽檔則用來保底）
+    let sessionPlan = [];          // [{ id, optionOrder: [0..3] }]，切換語言可保留進度與選項順序
+    let selectedIndices = [];      // 儲存「畫面顯示順序」的選項索引 (0~3)
+    let currentIndex = 0;
+    let currentResult = null;
+    let activeView = 'view-intro';
+    let isAdUnlocked = false;
+    let isTransitioning = false;
+
+    // 內建 4 題中文預覽備用資料（當 jung_archetypes_480.js/json 尚未載入時啟用）
+    const FALLBACK_DATA_ZH = {
+      archetypes: {
+        sage: { id: "sage", name: "智者", cosmic_title: "星象觀測者", tarot_resonance: "隱者 / 正義", keywords: ["洞察", "邏輯", "追求真相"], free_summary: "你習慣退後一步觀察全局，不被表面的情緒與雜訊干擾。對你而言，理解事物的底層規律就是最大的安全感來源。", ad_unlock_shadow: "容易陷入「分析癱瘓」，想得太多、做得太少，有時會因為過度理性而顯得抽離或高冷。", ad_unlock_advice: "知識只有在行動中才能轉化為智慧。給自己設下思考期限，時間一到就先踏出第一步。" },
+        ruler: { id: "ruler", name: "統治者", cosmic_title: "星域掌舵者", tarot_resonance: "皇帝 / 世界", keywords: ["秩序", "擔當", "掌舵全局"], free_summary: "在混亂失序的場面中，你天生就會站出來建立規則與方向。你不畏懼承擔責任，擅長調度資源，帶領身邊的人走向穩定與繁榮。", ad_unlock_shadow: "害怕失控與權威受挑戰，容易事必躬親、難以授權，在壓力大時顯得強勢或缺乏彈性。", ad_unlock_advice: "真正的掌舵者懂得信任船員。適度放手，你的格局才會從「個人強大」升級為「系統強大」。" },
+        explorer: { id: "explorer", name: "探索者", cosmic_title: "星海漫遊者", tarot_resonance: "隱者 / 權杖騎士", keywords: ["自由", "未知", "自我追尋"], free_summary: "一成不變的軌道會讓你窒息，你的靈魂渴望新鮮的空氣與未曾踏足的風景。你透過不斷體驗世界來拼湊真正的自己。", ad_unlock_shadow: "害怕被承諾與框架束縛，在關係或事業即將深耕時，容易因為焦慮而選擇逃離或半途而廢。", ad_unlock_advice: "真正的自由不是沒有邊界，而是你在選定一條路之後，依然保有探索深度的能力。" },
+        magician: { id: "magician", name: "魔法師", cosmic_title: "鍊金轉化師", tarot_resonance: "魔術師 / 星星", keywords: ["轉化", "願景", "資源整合"], free_summary: "你擅長看見別人看不見的隱藏連結，能將手邊有限的資源重組出驚人的結果。你相信意念與策略的結合，能讓不可能化為現實。", ad_unlock_shadow: "若失去初心，容易走向過度算計或操弄局勢，甚至因為追求捷徑而忽略了基本功。", ad_unlock_advice: "真正的魔法來自「利他與共贏」。當你的願景能幫助更多人時，宇宙的資源會自動向你靠攏。" },
+        hero: { id: "hero", name: "英雄", cosmic_title: "破曉騎士", tarot_resonance: "戰車 / 力量", keywords: ["突破", "意志", "迎難而上"], free_summary: "面對阻礙時，你的第一反應不是退縮，而是尋找突破口。", ad_unlock_shadow: "把人生當成永無止境的戰場，不允許自己示弱。", ad_unlock_advice: "卸下盔甲不是失敗，學會接受幫助。" },
+        caregiver: { id: "caregiver", name: "照顧者", cosmic_title: "月光療癒師", tarot_resonance: "皇后 / 聖杯皇后", keywords: ["守護", "滋養", "無私奉獻"], free_summary: "你對他人的情緒與需求有著天生的雷達，總能在別人開口前就先遞上溫暖。", ad_unlock_shadow: "容易陷入拯救者情結，把別人的情緒責任攬在自己身上。", ad_unlock_advice: "先把自己這盞燈點亮，再照亮別人。" },
+        rebel: { id: "rebel", name: "叛逆者", cosmic_title: "裂空行者", tarot_resonance: "高塔 / 死神", keywords: ["顛覆", "革新", "打破框架"], free_summary: "你對僵化的規則極度敏銳，是推動改變的催化劑。", ad_unlock_shadow: "為了反對而反對，容易推開盟友。", ad_unlock_advice: "把鋒芒對準值得解決的問題。" },
+        lover: { id: "lover", name: "情人", cosmic_title: "玫瑰共鳴者", tarot_resonance: "戀人 / 聖杯二", keywords: ["美感", "深層連結", "全情投入"], free_summary: "你用感官與心靈深刻體驗世界，重視靈魂契合與儀式感。", ad_unlock_shadow: "過度害怕孤單而在關係中失去界線。", ad_unlock_advice: "把深情留一半給自己。" },
+        creator: { id: "creator", name: "創造者", cosmic_title: "織夢建築師", tarot_resonance: "女祭司 / 錢幣三", keywords: ["靈感", "獨創", "化虛為實"], free_summary: "你擅長把抽象的靈感化為具象的作品，渴望留下屬於自己的印記。", ad_unlock_shadow: "完美主義發作時容易陷入拖延。", ad_unlock_advice: "先完成，再完美。" },
+        jester: { id: "jester", name: "弄臣", cosmic_title: "幻光戲法師", tarot_resonance: "命運之輪 / 聖杯三", keywords: ["幽默", "當下", "輕盈破局"], free_summary: "你擁有用幽默化解尷尬的超能力，總能跳脫常規看見真相。", ad_unlock_shadow: "習慣用開玩笑來掩飾內心的脆弱。", ad_unlock_advice: "偶爾卸下搞笑面具、認真表達需求。" },
+        innocent: { id: "innocent", name: "純真者", cosmic_title: "星光旅人", tarot_resonance: "愚者 / 太陽", keywords: ["信念", "純粹", "直覺希望"], free_summary: "你內在保有不被世俗磨滅的微光，帶給身邊的人安心與勇氣。", ad_unlock_shadow: "過度逃避衝突與陰暗面。", ad_unlock_advice: "你的善良需要搭配界線感。" },
+        everyman: { id: "everyman", name: "凡夫", cosmic_title: "大地守望者", tarot_resonance: "節制 / 錢幣十", keywords: ["共感", "踏實", "歸屬感"], free_summary: "你擁有極強的同理心與接地氣的智慧，是團隊中最穩定的定海神針。", ad_unlock_shadow: "為了融入群體而壓抑真實想法。", ad_unlock_advice: "偶爾展現你的稜角，反而會吸引真正懂你的人。" }
+      },
+      questions: [
+        { id: 1, category: "career", scenario: "當你接手一個混亂無章的新專案，你的第一個直覺動作是？", options: [{ label: "先盤點所有資訊與邏輯漏洞，理出底層因果。", scores: { sage: 2, magician: 1 } }, { label: "立刻劃分權責與時間表，把秩序先建立起來。", scores: { ruler: 2, hero: 1 } }, { label: "找大家聊聊，先安撫焦慮的情緒再一起想辦法。", scores: { caregiver: 2, everyman: 1 } }, { label: "覺得這正好是打破舊習慣、大改一番的好機會。", scores: { rebel: 2, creator: 1 } }] },
+        { id: 2, category: "inner_self", scenario: "週末突然多出整整兩天空白時間，你最想做什麼？", options: [{ label: "不查攻略，搭車去一個從沒去過的陌生小鎮晃晃。", scores: { explorer: 2, innocent: 1 } }, { label: "窩在自己的空間裡，動手做點創作或整理靈感。", scores: { creator: 2, sage: 1 } }, { label: "約最懂自己的人，吃頓講究氣氛的慢節奏晚餐。", scores: { lover: 2, caregiver: 1 } }, { label: "找部輕鬆喜劇或揪團玩桌遊，只想單純大笑放鬆。", scores: { jester: 2, everyman: 1 } }] },
+        { id: 3, category: "stress_money", scenario: "意外獲得一筆三個月薪水的獎金，你第一個念頭是？", options: [{ label: "投入高潛力的新領域或副業，把籌碼放大。", scores: { magician: 2, ruler: 1 } }, { label: "立刻規劃一趟說走就走的長途旅行。", scores: { explorer: 2, jester: 1 } }, { label: "先存下一大半當安全備用金，剩下的買小確幸。", scores: { everyman: 2, innocent: 1 } }, { label: "買一直捨不得入手的頂級創作設備或藝術品。", scores: { creator: 2, lover: 1 } }] },
+        { id: 4, category: "relationship", scenario: "聚會中有人突然提出尷尬的尖銳話題，你會？", options: [{ label: "用一句神來一筆的幽默自嘲，瞬間化解氣氛。", scores: { jester: 2, magician: 1 } }, { label: "順著話題講出大家不敢講的真心話。", scores: { rebel: 2, hero: 1 } }, { label: "溫和轉移焦點，照顧現場最尷尬的人。", scores: { caregiver: 2, lover: 1 } }, { label: "保持微笑傾聽，默默觀察每個人的立場。", scores: { sage: 2, explorer: 1 } }] }
+      ]
+    };
+
+    // 內建 4 題英文預覽備用資料（當 jung_archetypes_480_en.js/json 尚未產生時啟用）
+    const FALLBACK_DATA_EN = {
+      archetypes: {
+        sage: { id: "sage", name: "Sage", cosmic_title: "Starlight Observer", tarot_resonance: "The Hermit / Justice", keywords: ["Insight", "Logic", "Truth"], free_summary: "You naturally step back to read the whole board, unswayed by surface noise or passing emotion. Understanding the hidden structure beneath events is where you find your calm.", ad_unlock_shadow: "Under pressure, you may fall into analysis paralysis—overthinking instead of acting—and come across as distant or overly detached to those seeking warmth.", ad_unlock_advice: "Knowledge turns into wisdom only through contact with reality. Set a clear decision deadline, act once you hold ~70% of the picture, and acknowledge feelings before offering logic." },
+        ruler: { id: "ruler", name: "Ruler", cosmic_title: "Astral Helmsman", tarot_resonance: "The Emperor / The World", keywords: ["Order", "Ownership", "Direction"], free_summary: "When situations drift into chaos, you instinctively step forward to establish order and direction. You welcome responsibility and excel at organizing resources for lasting stability.", ad_unlock_shadow: "Fear of losing control can pull you into micromanaging everything yourself, leaving little room to delegate and making stress feel like a solo burden.", ad_unlock_advice: "True leadership means trusting the crew. Practice handing off one clearly scoped task with defined goals while letting go of how it gets done." },
+        explorer: { id: "explorer", name: "Explorer", cosmic_title: "Cosmic Wayfarer", tarot_resonance: "The Hermit / Knight of Wands", keywords: ["Freedom", "Discovery", "Authenticity"], free_summary: "Rigid routines feel suffocating; your spirit craves open horizons and uncharted roads. You discover who you really are through direct experience and movement.", ad_unlock_shadow: "Fear of being boxed in can trigger restlessness right as a project or bond asks for deeper commitment, tempting you to chase novelty instead of depth.", ad_unlock_advice: "Real freedom includes the capacity to stay. Choose one path worth deepening and treat its quieter stretches as new terrain to study." },
+        magician: { id: "magician", name: "Magician", cosmic_title: "Astral Alchemist", tarot_resonance: "The Magician / The Star", keywords: ["Transformation", "Vision", "Synthesis"], free_summary: "You notice subtle connections others overlook and turn limited resources into striking outcomes. You trust that focused intent paired with strategy can reshape what seems fixed.", ad_unlock_shadow: "When disconnected from purpose, insight can tilt toward over-calculating, chasing shortcuts, or treating every relationship like a strategic board.", ad_unlock_advice: "The highest craft rests on transparent, win-win value. Ground bold vision in steady fundamentals and let shared trust attract the right allies." },
+        hero: { id: "hero", name: "Hero", cosmic_title: "Dawn Knight", tarot_resonance: "The Chariot / Strength", keywords: ["Breakthrough", "Willpower", "Courage"], free_summary: "When obstacles appear, your first instinct is to find a way through rather than retreat. You build self-trust by meeting hard challenges head-on.", ad_unlock_shadow: "Treating every season like a battlefield leaves little permission to rest or show vulnerability, edging you toward quiet burnout.", ad_unlock_advice: "Setting down your armor is not defeat. Practice asking a trusted ally for support before you hit empty." },
+        caregiver: { id: "caregiver", name: "Caregiver", cosmic_title: "Lunar Healer", tarot_resonance: "The Empress / Queen of Cups", keywords: ["Nurture", "Protection", "Warmth"], free_summary: "You carry a keen radar for what others feel and need, often offering comfort before anyone asks. People experience your presence as a steady harbor.", ad_unlock_shadow: "Over-identifying as the rescuer can leave you carrying emotions that belong to others, slowly breeding exhaustion or quiet resentment.", ad_unlock_advice: "Refill your own lantern first. Pause before stepping in and remember that supportive empathy works best beside clear boundaries." },
+        rebel: { id: "rebel", name: "Rebel", cosmic_title: "Rift Walker", tarot_resonance: "The Tower / Death", keywords: ["Disruption", "Renewal", "Candor"], free_summary: "You spot hollow politeness and outdated rules almost instantly. Your willingness to name the unspoken makes you a powerful catalyst for change.", ad_unlock_shadow: "Rebelling out of frustration alone can turn sharp candor into self-sabotage or push away allies who genuinely want to help.", ad_unlock_advice: "Breaking old structures clears space, yet building matters most. Aim your sharpest edge at problems worth solving rather than raw friction." },
+        lover: { id: "lover", name: "Lover", cosmic_title: "Rose Resonator", tarot_resonance: "The Lovers / Two of Cups", keywords: ["Beauty", "Devotion", "Connection"], free_summary: "You experience life deeply through presence, aesthetics, and heartfelt connection. When something or someone moves you, you show up completely.", ad_unlock_shadow: "Fear of disconnection or rejection can blur personal boundaries, pulling you into over-pleasing or heavy emotional rumination.", ad_unlock_advice: "Save half of that devotion and ritual for yourself. Solitude spent tending your own garden makes every partnership steadier and freer." },
+        creator: { id: "creator", name: "Creator", cosmic_title: "Dream Architect", tarot_resonance: "The High Priestess / Three of Pentacles", keywords: ["Imagination", "Craft", "Originality"], free_summary: "Your mind holds a workshop that never quite closes, shaping abstract sparks into tangible work. You long to leave something unmistakably your own.", ad_unlock_shadow: "Perfectionism paired with an inner critic can stall promising ideas indefinitely, delaying release out of fear the draft falls short.", ad_unlock_advice: "Separate finishing from perfecting. Ship a rough first version and let real-world feedback refine the craft." },
+        jester: { id: "jester", name: "Jester", cosmic_title: "Prism Trickster", tarot_resonance: "Wheel of Fortune / Three of Cups", keywords: ["Wit", "Presence", "Levity"], free_summary: "You lighten heavy rooms with effortless humor and spot the absurd truth hiding behind stiff facades. You remind others that life does not always require solemnity.", ad_unlock_shadow: "Using jokes as emotional armor can hide real hurt or postpone serious talks, making it hard for close friends to know what matters to you.", ad_unlock_advice: "Keep the laughter, and let yourself be seen without the mask occasionally. Calmly naming a genuine need invites deeper trust." },
+        innocent: { id: "innocent", name: "Innocent", cosmic_title: "Starlight Traveler", tarot_resonance: "The Fool / The Sun", keywords: ["Faith", "Clarity", "Hope"], free_summary: "You hold onto a quiet belief in goodness even after rough weather. In tense moments, you tend to notice the simple core that helps people begin again.", ad_unlock_shadow: "Avoiding conflict and gray areas can leave you unprepared for manipulation or deeply hurt when reality breaks a hopeful expectation.", ad_unlock_advice: "Kindness lasts longer paired with discernment. Practice pausing three seconds before saying yes when something feels slightly off." },
+        everyman: { id: "everyman", name: "Everyman", cosmic_title: "Earth Warden", tarot_resonance: "Temperance / Ten of Pentacles", keywords: ["Empathy", "Steadiness", "Belonging"], free_summary: "Grounded, relatable, and deeply empathetic, you skip flashy pretension and build trust through everyday care. You are the steady anchor in any circle.", ad_unlock_shadow: "Smoothing yourself out to keep the peace can quietly mute your own stance until you feel unseen or resentful of bolder voices.", ad_unlock_advice: "Belonging never requires erasing your edges. Share an honest dissenting thought in a safe circle—the right people respect the real you." }
+      },
+      questions: [
+        { id: 1, category: "career", scenario: "You inherit a messy, unorganized project. What is your very first instinct?", options: [{ label: "Audit every detail and flaw to uncover the root cause first.", scores: { sage: 2, magician: 1 } }, { label: "Assign clear roles and deadlines right away to restore order.", scores: { ruler: 2, hero: 1 } }, { label: "Check in with the team to ease stress before planning together.", scores: { caregiver: 2, everyman: 1 } }, { label: "See it as a prime chance to scrap old habits and redesign boldly.", scores: { rebel: 2, creator: 1 } }] },
+        { id: 2, category: "inner_self", scenario: "A weekend unexpectedly opens up with zero plans. What sounds best?", options: [{ label: "Catch a train to an unfamiliar town with no itinerary.", scores: { explorer: 2, innocent: 1 } }, { label: "Stay in and build something creative or organize fresh ideas.", scores: { creator: 2, sage: 1 } }, { label: "Share a slow, atmospheric dinner with someone who truly gets you.", scores: { lover: 2, caregiver: 1 } }, { label: "Queue up a light comedy or game night just to laugh freely.", scores: { jester: 2, everyman: 1 } }] },
+        { id: 3, category: "stress_money", scenario: "An unexpected bonus equal to three months of pay lands in your account. First thought?", options: [{ label: "Invest it into a promising side venture to multiply your leverage.", scores: { magician: 2, ruler: 1 } }, { label: "Book a spontaneous trip to somewhere you have never been.", scores: { explorer: 2, jester: 1 } }, { label: "Save most as a safety cushion and enjoy a small treat.", scores: { everyman: 2, innocent: 1 } }, { label: "Upgrade a creative tool or piece of art you have long admired.", scores: { creator: 2, lover: 1 } }] },
+        { id: 4, category: "relationship", scenario: "Someone brings up an awkward, sharp topic at a gathering. How do you respond?", options: [{ label: "Drop a witty, self-deprecating line that resets the mood instantly.", scores: { jester: 2, magician: 1 } }, { label: "Say the honest truth everyone else is quietly avoiding.", scores: { rebel: 2, hero: 1 } }, { label: "Gently steer the chat to protect whoever looks most uneasy.", scores: { caregiver: 2, lover: 1 } }, { label: "Keep a calm smile and quietly read where everyone stands.", scores: { sage: 2, explorer: 1 } }] }
+      ]
+    };
+
+    // ================= 5. 工具與資料載入函式 =================
+    function shuffle(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function showView(id) {
+      activeView = id;
+      ['view-intro', 'view-quiz', 'view-result'].forEach(v => {
+        document.getElementById(v).classList.toggle('hidden', v !== id);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function isValidDataset(d) {
+      return d && typeof d === 'object' && d.archetypes && typeof d.archetypes === 'object' && Array.isArray(d.questions) && d.questions.length > 0;
+    }
+
+    async function loadDataset(langCode) {
+      if (dataCache[langCode]) return dataCache[langCode];
+
+      const globalVar = langCode === 'en' ? window.JUNG_ARCHETYPES_DATA_EN : window.JUNG_ARCHETYPES_DATA;
+      if (isValidDataset(globalVar)) {
+        dataCache[langCode] = globalVar;
+        dataIsDemo[langCode] = false;
+        return globalVar;
+      }
+
+      try {
+        const res = await fetch(DATA_URLS[langCode]);
+        if (!res.ok) throw new Error('not found');
+        const json = await res.json();
+        if (!isValidDataset(json)) throw new Error('invalid schema');
+        dataCache[langCode] = json;
+        dataIsDemo[langCode] = false;
+        return json;
+      } catch (e) {
+        const fb = langCode === 'en' ? FALLBACK_DATA_EN : FALLBACK_DATA_ZH;
+        dataCache[langCode] = fb;
+        dataIsDemo[langCode] = true;
+        return fb;
+      }
+    }
+
+    function getQuestionById(dataset, qid) {
+      if (!dataset || !Array.isArray(dataset.questions)) return null;
+      return dataset.questions.find(item => String(item.id) === String(qid)) || null;
+    }
+
+    function getArch(id, fallbackObj) {
+      const fromActive = quizData && quizData.archetypes && quizData.archetypes[id];
+      if (fromActive) return fromActive;
+      const fromOther = (currentLang === 'en' ? dataCache.zh : dataCache.en)?.archetypes?.[id];
+      return fromOther || fallbackObj || { id, name: id, cosmic_title: id, tarot_resonance: '', keywords: [], free_summary: '', ad_unlock_shadow: '', ad_unlock_advice: '' };
+    }
+
+    function getActiveCopy(res) {
+      const fresh = getArch(res.primary.id, res.primary.data);
+      if (Array.isArray(fresh.variants) && fresh.variants.length > 0) {
+        const idx = typeof res.variantIdx === 'number'
+          ? Math.abs(res.variantIdx) % fresh.variants.length
+          : 0;
+        return fresh.variants[idx];
+      }
+      return {
+        angle: '',
+        free_summary: fresh.free_summary || '',
+        ad_unlock_shadow: fresh.ad_unlock_shadow || '',
+        ad_unlock_advice: fresh.ad_unlock_advice || ''
+      };
+    }
+
+    function applyStaticUI() {
+      const t = UI_TEXT[currentLang];
+      document.documentElement.lang = t.htmlLang;
+      document.title = t.pageTitle;
+
+      document.getElementById('btn-lang').textContent = t.langBtn;
+      document.getElementById('btn-back').textContent = t.backBtn;
+
+      const banner = document.getElementById('demo-banner');
+      if (dataIsDemo[currentLang]) {
+        banner.textContent = t.demoBanner;
+        banner.classList.remove('hidden');
+        document.getElementById('stat-total').textContent = t.demoSuffix;
+      } else {
+        banner.classList.add('hidden');
+        document.getElementById('stat-total').textContent = quizData ? quizData.questions.length : '480';
+      }
+
+      document.getElementById('intro-title').textContent = t.introTitle;
+      document.getElementById('intro-sub').textContent = t.introSub;
+      document.getElementById('pill-lbl-bank').textContent = t.pillLblBank;
+      document.getElementById('pill-num-draw').textContent = t.pillNumDraw;
+      document.getElementById('pill-lbl-draw').textContent = t.pillLblDraw;
+      document.getElementById('pill-num-combo').textContent = t.pillNumCombo;
+      document.getElementById('pill-lbl-combo').textContent = t.pillLblCombo;
+      document.getElementById('btn-start').textContent = t.btnStart;
+      document.getElementById('btn-last-result').textContent = t.btnLastResult;
+      document.getElementById('disclaimer-intro').textContent = t.disclaimer;
+
+      document.getElementById('btn-prev').textContent = t.btnPrev;
+      document.getElementById('quiz-hint').textContent = t.quizHint;
+
+      document.getElementById('res-label').textContent = t.resLabel;
+      document.getElementById('title-core').textContent = t.titleCore;
+      document.getElementById('title-cross').textContent = t.titleCross;
+      document.getElementById('title-radar').textContent = t.titleRadar;
+      document.getElementById('radar-note').textContent = t.radarNote;
+      document.getElementById('title-bars').textContent = t.titleBars;
+      document.getElementById('title-locked').textContent = t.titleLocked;
+      document.getElementById('blur-preview').textContent = t.blurPreview;
+      if (!_admobBusy) {
+        document.getElementById('btn-unlock-ad').textContent = t.btnUnlockAd;
+      } else {
+        document.getElementById('btn-unlock-ad').textContent = t.adLoading;
+      }
+      document.getElementById('res-advice-title').textContent = t.adviceTitle;
+      document.getElementById('btn-share-card').textContent = t.btnShareCard;
+      document.getElementById('btn-retry').textContent = t.btnRetry;
+      document.getElementById('disclaimer-result').textContent = t.disclaimer;
+    }
+
+    async function switchLanguage(nextLang, persist = true) {
+      if (nextLang !== 'zh' && nextLang !== 'en') return;
+      currentLang = nextLang;
+      if (persist) {
+        try { localStorage.setItem(LANG_KEY, currentLang); } catch (e) {}
+      }
+
+      quizData = await loadDataset(currentLang);
+      applyStaticUI();
+
+      if (activeView === 'view-quiz' && sessionPlan.length > 0) {
+        renderQuestion();
+      } else if (activeView === 'view-result' && currentResult) {
+        renderResult(currentResult, true);
+      }
+    }
+
+    function drawNonRepeating(allQuestions) {
+      const categories = ['career', 'relationship', 'stress_money', 'inner_self'];
+      const perCat = allQuestions.length >= 24 ? 6 : 1;
+      let usedIds = new Set();
+      try {
+        const parsed = JSON.parse(localStorage.getItem(USED_IDS_KEY) || '[]');
+        if (Array.isArray(parsed)) usedIds = new Set(parsed);
+      } catch (e) {}
+      let drawn = [];
+
+      categories.forEach(cat => {
+        const catAll = allQuestions.filter(q => q.category === cat);
+        let unused = catAll.filter(q => !usedIds.has(q.id));
+        if (unused.length < perCat) {
+          catAll.forEach(q => usedIds.delete(q.id));
+          unused = catAll;
+        }
+        const picked = shuffle(unused).slice(0, perCat);
+        picked.forEach(q => usedIds.add(q.id));
+        drawn = drawn.concat(picked);
+      });
+
+      localStorage.setItem(USED_IDS_KEY, JSON.stringify([...usedIds]));
+      return shuffle(drawn).map(q => ({
+        id: q.id,
+        optionOrder: shuffle(q.options.map((_, idx) => idx))
+      }));
+    }
+
+    function calculateResult() {
+      const ids = Object.keys(quizData.archetypes);
+      const raw = {}, maxPossible = {};
+      ids.forEach(id => { raw[id] = 0; maxPossible[id] = 0; });
+
+      // 計分優先取自目前題庫，若遇中英題數不一致則退回抽題時的原始語系題庫
+      const scoringSource = (sessionPlan.every(p => getQuestionById(quizData, p.id)) ? quizData : dataCache[sessionLang]) || quizData;
+
+      sessionPlan.forEach((planItem, idx) => {
+        const q = getQuestionById(scoringSource, planItem.id);
+        if (!q) return;
+
+        const qMax = {};
+        q.options.forEach(opt => {
+          Object.entries(opt.scores).forEach(([k, v]) => {
+            if (!qMax[k] || v > qMax[k]) qMax[k] = v;
+          });
+        });
+        Object.entries(qMax).forEach(([k, v]) => {
+          if (maxPossible[k] !== undefined) maxPossible[k] += v;
+        });
+
+        const chosenPos = selectedIndices[idx];
+        const origOptIdx = planItem.optionOrder[chosenPos];
+        const chosen = q.options[origOptIdx];
+        if (chosen && chosen.scores) {
+          Object.entries(chosen.scores).forEach(([k, v]) => {
+            if (raw[k] !== undefined) raw[k] += v;
+          });
+        }
+      });
+
+      const scoreMap = {};
+      const zhRef = (dataCache.zh && !dataIsDemo.zh) ? dataCache.zh.archetypes : null;
+
+      const ranked = ids.map(id => {
+        const pct = maxPossible[id] ? Math.round((raw[id] / maxPossible[id]) * 100) : 0;
+        scoreMap[id] = pct;
+        // 寫入 localStorage 的 data 欄位優先保存中文物件，確保 index.html 每日運勢卡片向下相容
+        return { id, rawScore: raw[id], percentage: pct, data: (zhRef && zhRef[id]) ? zhRef[id] : quizData.archetypes[id] };
+      }).sort((a, b) => b.percentage - a.percentage || b.rawScore - a.rawScore);
+
+      // 計算四大象限平均能量百分比（保留真實分佈，繪圖時再等比放大呈現）
+      const quadScores = {};
+      Object.entries(QUADRANTS).forEach(([qKey, qObj]) => {
+        const avg = Math.round(qObj.ids.reduce((acc, id) => acc + (scoreMap[id] || 0), 0) / qObj.ids.length);
+        quadScores[qKey] = Math.max(0, Math.min(100, avg));
+      });
+
+      // 避開與上次重複的切角索引（若該原型有多組文案）
+      const primaryFresh = quizData.archetypes[ranked[0].id];
+      const variantCount = (primaryFresh && Array.isArray(primaryFresh.variants) && primaryFresh.variants.length) ? primaryFresh.variants.length : 5;
+      let prevIdx = -1;
+      try {
+        const prev = JSON.parse(localStorage.getItem(RESULT_KEY) || 'null');
+        if (prev && prev.primary && prev.primary.id === ranked[0].id && typeof prev.variantIdx === 'number') {
+          prevIdx = prev.variantIdx;
+        }
+      } catch (e) {}
+
+      let variantIdx = Math.floor(Math.random() * variantCount);
+      if (variantCount > 1 && variantIdx === prevIdx) {
+        variantIdx = (variantIdx + 1) % variantCount;
+      }
+
+      const result = {
+        primary: ranked[0],
+        secondary: ranked[1],
+        topFour: ranked.slice(0, 4),
+        quadScores,
+        variantIdx,
+        timestamp: Date.now()
+      };
+
+      try { localStorage.setItem(RESULT_KEY, JSON.stringify(result)); } catch (e) {}
+      isAdUnlocked = false;
+      return result;
+    }
+
+    // ================= 6. 繪製四大象限星盤雷達圖（雙語標籤 + 防切邊 + 等比飽滿） =================
+    function drawRadarChart(canvas, quadScores) {
+      const ctx = canvas.getContext('2d');
+      const w = canvas.width, h = canvas.height;
+      const cx = w / 2, cy = h / 2;
+      const maxR = w * 0.255;
+      ctx.clearRect(0, 0, w, h);
+
+      const keys = ['order', 'freedom', 'social', 'change'];
+      const labels = RADAR_LABELS[currentLang];
+      const angles = [-Math.PI / 2, 0, Math.PI / 2, Math.PI];
+
+      const rawVals = keys.map(k => Math.max(0, Number(quadScores[k]) || 0));
+      const maxVal = Math.max(...rawVals, 1);
+
+      // 外圈星軌裝飾虛線圓環與 16 分刻度
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(cx, cy, maxR + 10, 0, Math.PI * 2);
+      ctx.setLineDash([4, 8]);
+      ctx.strokeStyle = 'rgba(232, 201, 122, 0.18)';
+      ctx.lineWidth = 1.4;
+      ctx.stroke();
+      ctx.restore();
+
+      for (let t = 0; t < 16; t++) {
+        const a = (t * Math.PI * 2) / 16;
+        const r1 = maxR + (t % 4 === 0 ? 6 : 8);
+        const r2 = maxR + 13;
+        ctx.beginPath();
+        ctx.moveTo(cx + Math.cos(a) * r1, cy + Math.sin(a) * r1);
+        ctx.lineTo(cx + Math.cos(a) * r2, cy + Math.sin(a) * r2);
+        ctx.strokeStyle = t % 4 === 0 ? 'rgba(232, 201, 122, 0.45)' : 'rgba(232, 201, 122, 0.16)';
+        ctx.lineWidth = t % 4 === 0 ? 2 : 1;
+        ctx.stroke();
+      }
+
+      // 4 層同心星軌菱形網格
+      [0.25, 0.5, 0.75, 1].forEach((ratio, idx) => {
+        ctx.beginPath();
+        angles.forEach((ang, i) => {
+          const x = cx + Math.cos(ang) * maxR * ratio;
+          const y = cy + Math.sin(ang) * maxR * ratio;
+          i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+        });
+        ctx.closePath();
+        ctx.strokeStyle = idx === 3 ? 'rgba(232, 201, 122, 0.36)' : 'rgba(232, 201, 122, 0.16)';
+        ctx.lineWidth = idx === 3 ? 1.8 : 1.2;
+        ctx.stroke();
+      });
+
+      // 十字軸線與中心星核
+      angles.forEach(ang => {
+        ctx.beginPath();
+        ctx.moveTo(cx, cy);
+        ctx.lineTo(cx + Math.cos(ang) * maxR, cy + Math.sin(ang) * maxR);
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.14)';
+        ctx.lineWidth = 1.4;
+        ctx.stroke();
+      });
+      ctx.beginPath();
+      ctx.arc(cx, cy, 4, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(232, 201, 122, 0.45)';
+      ctx.fill();
+
+      // 依最高象限等比放大
+      const plotRatios = rawVals.map(v => Math.min(0.92, Math.max(0.28, (v / maxVal) * 0.86)));
+
+      // 發光能量多邊形
+      ctx.save();
+      ctx.beginPath();
+      plotRatios.forEach((ratio, i) => {
+        const x = cx + Math.cos(angles[i]) * maxR * ratio;
+        const y = cy + Math.sin(angles[i]) * maxR * ratio;
+        i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+      });
+      ctx.closePath();
+      const grad = ctx.createRadialGradient(cx, cy, 8, cx, cy, maxR * 0.92);
+      grad.addColorStop(0, 'rgba(139, 116, 255, 0.65)');
+      grad.addColorStop(0.6, 'rgba(139, 116, 255, 0.35)');
+      grad.addColorStop(1, 'rgba(232, 201, 122, 0.42)');
+      ctx.fillStyle = grad;
+      ctx.shadowColor = 'rgba(232, 201, 122, 0.35)';
+      ctx.shadowBlur = 16;
+      ctx.fill();
+      ctx.strokeStyle = '#f1d483';
+      ctx.lineWidth = 3;
+      ctx.lineJoin = 'round';
+      ctx.stroke();
+      ctx.restore();
+
+      // 頂點發光星點與雙語 2 行標籤
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      const labelFont = currentLang === 'en'
+        ? 'bold 20px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'
+        : 'bold 21px "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif';
+      const valFont = '600 17px -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif';
+
+      keys.forEach((k, i) => {
+        const val = rawVals[i];
+        const ratio = plotRatios[i];
+        const isTop = val === maxVal && val > 0;
+        const px = cx + Math.cos(angles[i]) * maxR * ratio;
+        const py = cy + Math.sin(angles[i]) * maxR * ratio;
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(px, py, isTop ? 8 : 6, 0, Math.PI * 2);
+        ctx.fillStyle = isTop ? '#fff6d6' : '#f1d483';
+        ctx.shadowColor = isTop ? 'rgba(255, 240, 194, 0.95)' : 'rgba(232, 201, 122, 0.7)';
+        ctx.shadowBlur = isTop ? 16 : 10;
+        ctx.fill();
+        ctx.restore();
+
+        let lx = cx, ly = cy;
+        if (i === 0) { ly = cy - maxR - 54; }
+        else if (i === 1) { lx = cx + maxR + 67; }
+        else if (i === 2) { ly = cy + maxR + 48; }
+        else { lx = cx - maxR - 67; }
+
+        ctx.font = labelFont;
+        ctx.fillStyle = isTop ? '#fff3c4' : '#e8c97a';
+        ctx.fillText(labels[i], lx, ly - 10);
+
+        ctx.font = valFont;
+        ctx.fillStyle = isTop ? '#5ce1e6' : '#9aa5c4';
+        ctx.fillText(`${val}%`, lx, ly + 17);
+      });
+    }
+
+    // ================= 7. Canvas 文字換行與自動縮字工具 =================
+    function wrapCanvasText(ctx, text, maxWidth, langCode) {
+      const str = String(text || '');
+      const lines = [];
+      if (langCode === 'en') {
+        const words = str.split(/\s+/).filter(Boolean);
+        let line = '';
+        for (const word of words) {
+          const test = line ? `${line} ${word}` : word;
+          if (ctx.measureText(test).width > maxWidth && line) {
+            lines.push(line);
+            line = word;
+          } else {
+            line = test;
+          }
+        }
+        if (line) lines.push(line);
+      } else {
+        let line = '';
+        for (let i = 0; i < str.length; i++) {
+          const test = line + str[i];
+          if (ctx.measureText(test).width > maxWidth && line) {
+            lines.push(line);
+            line = str[i];
+          } else {
+            line = test;
+          }
+        }
+        if (line) lines.push(line);
+      }
+      return lines;
+    }
+
+    function fitFontSize(ctx, text, maxWidth, startSize, minSize, fontTemplate) {
+      let size = startSize;
+      while (size > minSize) {
+        ctx.font = fontTemplate(size);
+        if (ctx.measureText(text).width <= maxWidth) break;
+        size -= 2;
+      }
+      ctx.font = fontTemplate(size);
+      return size;
+    }
+
+    // ================= 8. 生成 9:16 專屬靈魂星卡 (1080x1920，雙語＋Capacitor 原生分享) =================
+    async function generateShareCard(res) {
+      const canvas = document.getElementById('shareCanvas');
+      const ctx = canvas.getContext('2d');
+      const t = UI_TEXT[currentLang];
+      const W = 1080, H = 1920;
+
+      // 背景漸層
+      const bg = ctx.createRadialGradient(W/2, 420, 40, W/2, H/2, 1300);
+      bg.addColorStop(0, '#1e2652');
+      bg.addColorStop(0.55, '#0c1024');
+      bg.addColorStop(1, '#050711');
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, W, H);
+
+      // 星點
+      for (let i = 0; i < 120; i++) {
+        ctx.beginPath();
+        ctx.arc(Math.random() * W, Math.random() * H, Math.random() * 2.5 + 0.5, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 240, 194, ${Math.random() * 0.65 + 0.15})`;
+        ctx.fill();
+      }
+
+      // 雙層黃金外框
+      ctx.strokeStyle = 'rgba(232, 201, 122, 0.55)';
+      ctx.lineWidth = 3;
+      ctx.strokeRect(48, 48, W - 96, H - 96);
+      ctx.strokeStyle = 'rgba(232, 201, 122, 0.22)';
+      ctx.lineWidth = 1.5;
+      ctx.strokeRect(64, 64, W - 128, H - 128);
+
+      // 頂部標題
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#9aa5c4';
+      ctx.font = '600 28px "Noto Sans TC", -apple-system, sans-serif';
+      ctx.fillText(t.shareHeader, W / 2, 145);
+
+      const p = getArch(res.primary.id, res.primary.data);
+      const s = getArch(res.secondary.id, res.secondary.data);
+      const copy = getActiveCopy(res);
+
+      ctx.fillStyle = '#e8c97a';
+      const eyebrowText = copy.angle ? t.shareEyebrowAngle(copy.angle) : t.shareEyebrowDefault;
+      fitFontSize(
+        ctx,
+        eyebrowText,
+        880,
+        30,
+        22,
+        sz => `700 ${sz}px ${currentLang === 'en' ? 'Georgia, serif' : '"Noto Serif TC", serif'}`
+      );
+      ctx.fillText(eyebrowText, W / 2, 255);
+
+      // 主原型稱號（英文長名稱自動縮字防爆框）
+      ctx.fillStyle = '#fff3cf';
+      fitFontSize(
+        ctx,
+        p.cosmic_title,
+        900,
+        84,
+        52,
+        sz => `900 ${sz}px ${currentLang === 'en' ? 'Georgia, serif' : '"Noto Serif TC", serif'}`
+      );
+      ctx.fillText(p.cosmic_title, W / 2, 360);
+
+      // 副標題
+      ctx.fillStyle = '#e8c97a';
+      const subText = t.shareSub(p.name, s.cosmic_title);
+      fitFontSize(ctx, subText, 900, 36, 26, sz => `600 ${sz}px "Noto Sans TC", -apple-system, sans-serif`);
+      ctx.fillText(subText, W / 2, 435);
+
+      // 塔羅共振標籤（動態寬度防英文過長超出框線）
+      const tarotText = t.shareTarot(p.tarot_resonance);
+      fitFontSize(ctx, tarotText, 820, 30, 22, sz => `600 ${sz}px "Noto Sans TC", -apple-system, sans-serif`);
+      const pillW = Math.min(900, Math.max(540, ctx.measureText(tarotText).width + 80));
+      ctx.fillStyle = 'rgba(139, 116, 255, 0.22)';
+      ctx.fillRect(W/2 - pillW/2, 480, pillW, 64);
+      ctx.strokeStyle = 'rgba(139, 116, 255, 0.6)';
+      ctx.strokeRect(W/2 - pillW/2, 480, pillW, 64);
+      ctx.fillStyle = '#e0d9ff';
+      ctx.fillText(tarotText, W / 2, 523);
+
+      // 貼上雷達圖（確保以當前語言重繪最新畫面）
+      const radarCanvas = document.getElementById('radarCanvas');
+      drawRadarChart(radarCanvas, res.quadScores);
+      ctx.drawImage(radarCanvas, W/2 - 285, 575, 570, 570);
+
+      // 核心文案自動換行（中文逐字、英文逐詞）
+      const text = copy.free_summary || p.free_summary;
+      const maxWidth = 840;
+      let summaryFontSize = currentLang === 'en' ? 31 : 33;
+      ctx.font = `400 ${summaryFontSize}px "Noto Sans TC", -apple-system, sans-serif`;
+      let lines = wrapCanvasText(ctx, text, maxWidth, currentLang);
+      if (lines.length > 6) {
+        summaryFontSize = currentLang === 'en' ? 27 : 29;
+        ctx.font = `400 ${summaryFontSize}px "Noto Sans TC", -apple-system, sans-serif`;
+        lines = wrapCanvasText(ctx, text, maxWidth, currentLang);
+      }
+
+      ctx.fillStyle = '#eef2ff';
+      const lineHeight = Math.round(summaryFontSize * 1.56);
+      const startY = 1225;
+      lines.slice(0, 7).forEach((ln, idx) => {
+        ctx.fillText(ln, W / 2, startY + idx * lineHeight);
+      });
+
+      // 關鍵字（自動縮字防溢出）
+      ctx.fillStyle = '#e8c97a';
+      const kwText = (p.keywords || []).map(k => `#${k}`).join('    ');
+      fitFontSize(ctx, kwText, 900, 34, 24, sz => `700 ${sz}px "Noto Sans TC", -apple-system, sans-serif`);
+      ctx.fillText(kwText, W / 2, 1625);
+
+      // 底部導流浮水印
+      ctx.fillStyle = 'rgba(232, 201, 122, 0.35)';
+      ctx.fillRect(140, 1710, W - 280, 2);
+      ctx.fillStyle = '#9aa5c4';
+      fitFontSize(ctx, t.shareFooter, 880, 28, 22, sz => `500 ${sz}px "Noto Sans TC", -apple-system, sans-serif`);
+      ctx.fillText(t.shareFooter, W / 2, 1790);
+
+      const filename = t.shareFile(p.cosmic_title);
+      const dataUrl = canvas.toDataURL('image/png');
+      const cap = window.Capacitor;
+      const isNative = cap && typeof cap.isNativePlatform === 'function' && cap.isNativePlatform();
+
+      // Capacitor 原生 Android / iOS 分享
+      if (isNative && cap.Plugins && cap.Plugins.Filesystem && cap.Plugins.Share) {
+        try {
+          const base64Data = dataUrl.split(',')[1];
+          const saved = await cap.Plugins.Filesystem.writeFile({
+            path: filename,
+            data: base64Data,
+            directory: 'CACHE'
+          });
+          await cap.Plugins.Share.share({
+            title: t.shareTitle(p.cosmic_title),
+            text: t.shareText(p.name, s.cosmic_title),
+            files: [saved.uri],
+            dialogTitle: t.shareDialog
+          });
+          return;
+        } catch (err) {
+          console.warn('Capacitor Share error:', err);
+        }
+      }
+
+      // 網頁版分享／下載備援
+      canvas.toBlob(async blob => {
+        const file = new File([blob], filename, { type: 'image/png' });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          try {
+            await navigator.share({ title: t.shareTitle(p.cosmic_title), files: [file] });
+            return;
+          } catch (e) {}
+        }
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url; a.download = filename;
+        a.click();
+        URL.revokeObjectURL(url);
+      }, 'image/png');
+    }
+
+    // ================= 9. 榮格原型 × 生命靈數 交叉解讀引擎（雙語） =================
+    function getArchetypeQuad(archId) {
+      for (const [qKey, qObj] of Object.entries(QUADRANTS)) {
+        if (qObj.ids.includes(archId)) return qKey;
+      }
+      return 'order';
+    }
+
+    function renderCrossAnalysis(res) {
+      const box = document.getElementById('res-cross-content');
+      if (!box) return;
+      const t = UI_TEXT[currentLang];
+
+      let profile = null;
+      try {
+        const list = JSON.parse(localStorage.getItem('ap_profiles') || '[]');
+        if (Array.isArray(list) && list.length > 0) profile = list[0];
+      } catch (e) {}
+
+      if (!profile || !profile.life) {
+        box.innerHTML = `
+          <div style="color:var(--muted);margin-bottom:10px;">${t.crossNoProfile}</div>
+          <a href="index.html" class="btn-outline" style="display:block;text-align:center;text-decoration:none;margin-top:0;">${t.crossGoHome}</a>
+        `;
+        return;
+      }
+
+      const lp = Number(profile.life);
+      const crossMap = LIFE_PATH_CROSS[currentLang];
+      const lpInfo = crossMap[lp] || crossMap[1];
+      const p = getArch(res.primary.id, res.primary.data);
+      const s = getArch(res.secondary.id, res.secondary.data);
+      const archQuad = getArchetypeQuad(p.id);
+      const isSync = lpInfo.quad === archQuad;
+
+      const modeBadge = isSync
+        ? `<span class="kw-chip" style="background:rgba(101,223,176,0.16);border-color:rgba(101,223,176,0.45);color:#65dfb0;">${t.crossSyncBadge}</span>`
+        : `<span class="kw-chip" style="background:rgba(139,116,255,0.2);border-color:rgba(139,116,255,0.5);color:#d6ceff;">${t.crossCompBadge}</span>`;
+
+      const kw0 = (p.keywords && p.keywords[0]) ? p.keywords[0] : (currentLang === 'en' ? 'Balance' : '平衡');
+      const insight = isSync
+        ? t.crossSyncInsight(lp, lpInfo.name, p.cosmic_title)
+        : t.crossCompInsight(lp, lpInfo.name, lpInfo.trait, p.cosmic_title, p.name, kw0);
+
+      const sep = currentLang === 'en' ? ', ' : '、';
+      const missingTip = (profile.missing && profile.missing.length)
+        ? `<div style="margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,0.08);font-size:12.5px;color:var(--muted);">${t.crossMissingTip(profile.missing.join(sep), s.cosmic_title)}</div>`
+        : '';
+
+      box.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:10px;">
+          <strong style="color:var(--gold);font-size:14.5px;">${t.crossHeader(lp, p.cosmic_title)}</strong>
+          ${modeBadge}
+        </div>
+        <div class="cross-insight">${insight}</div>
+        ${missingTip}
+      `;
+    }
+
+    // ================= 10. 介面渲染邏輯 =================
+    function renderQuestion() {
+      const planItem = sessionPlan[currentIndex];
+      if (!planItem) return;
+
+      const stage = document.getElementById('q-stage');
+      const notice = document.getElementById('quiz-lang-notice');
+      const total = sessionPlan.length;
+
+      let q = getQuestionById(quizData, planItem.id);
+      let translated = Boolean(q);
+      if (!q && dataCache[sessionLang]) {
+        q = getQuestionById(dataCache[sessionLang], planItem.id);
+      }
+      if (!q) return;
+
+      if (!translated && currentLang !== sessionLang) {
+        notice.textContent = UI_TEXT[currentLang].quizLangMismatch;
+        notice.classList.remove('hidden');
+      } else {
+        notice.classList.add('hidden');
+      }
+
+      const displayCatMap = translated ? CAT_LABELS[currentLang] : CAT_LABELS[sessionLang];
+      document.getElementById('q-counter').textContent = `${String(currentIndex + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+      document.getElementById('q-category').textContent = displayCatMap[q.category] || (currentLang === 'en' ? 'Soul Discovery' : '靈魂探索');
+      document.getElementById('progress-fill').style.width = `${((currentIndex + 1) / total) * 100}%`;
+      document.getElementById('btn-prev').disabled = currentIndex === 0;
+
+      document.getElementById('q-scenario').textContent = q.scenario;
+      const box = document.getElementById('q-options');
+      box.innerHTML = '';
+
+      const keys = ['A', 'B', 'C', 'D'];
+      planItem.optionOrder.forEach((origIdx, displayIdx) => {
+        const opt = q.options[origIdx];
+        if (!opt) return;
+        const btn = document.createElement('button');
+        btn.className = 'option-btn' + (selectedIndices[currentIndex] === displayIdx ? ' selected' : '');
+        btn.innerHTML = `<span class="option-key">${keys[displayIdx]}</span><span>${opt.label}</span>`;
+        btn.onclick = () => {
+          if (isTransitioning) return;
+          isTransitioning = true;
+          selectedIndices[currentIndex] = displayIdx;
+          btn.classList.add('selected');
+          stage.classList.add('fading');
+          setTimeout(() => {
+            currentIndex++;
+            isTransitioning = false;
+            if (currentIndex < total) {
+              renderQuestion();
+              stage.classList.remove('fading');
+            } else {
+              stage.classList.remove('fading');
+              renderResult(calculateResult(), false);
+            }
+          }, 220);
+        };
+        box.appendChild(btn);
+      });
+    }
+
+    function renderResult(res, keepAdState = false) {
+      currentResult = res;
+      if (!keepAdState) isAdUnlocked = false;
+
+      const t = UI_TEXT[currentLang];
+      const p = getArch(res.primary.id, res.primary.data);
+      const s = getArch(res.secondary.id, res.secondary.data);
+      const copy = getActiveCopy(res);
+
+      document.getElementById('res-sigil').innerHTML = SIGILS[p.id] || SIGILS.magician;
+      document.getElementById('res-title').textContent = `${p.cosmic_title} · ${p.name}`;
+      document.getElementById('res-sub').textContent = t.subFormat(s.cosmic_title, s.name, p.tarot_resonance);
+      document.getElementById('res-keywords').innerHTML = (p.keywords || []).map(k => `<span class="kw-chip">#${k}</span>`).join('');
+
+      const angleBadge = document.getElementById('res-angle-badge');
+      if (copy.angle) {
+        angleBadge.textContent = copy.angle;
+        angleBadge.classList.remove('hidden');
+      } else {
+        angleBadge.classList.add('hidden');
+      }
+
+      document.getElementById('res-summary').textContent = copy.free_summary;
+      document.getElementById('res-shadow-title').textContent = currentLang === 'en'
+        ? (copy.angle ? `${t.shadowPrefix} · ${copy.angle}` : t.shadowPrefix)
+        : (copy.angle ? `【${t.shadowPrefix} · ${copy.angle}】` : `【${t.shadowPrefix}】`);
+      document.getElementById('res-shadow').textContent = copy.ad_unlock_shadow;
+      document.getElementById('res-advice').textContent = copy.ad_unlock_advice;
+
+      const barsBox = document.getElementById('res-bars');
+      barsBox.innerHTML = res.topFour.map((item, idx) => {
+        const arch = getArch(item.id, item.data);
+        return `
+          <div class="bar-row">
+            <div class="bar-head">
+              <span class="bar-name">
+                <span class="bar-rank">${idx + 1}</span>
+                <span>${t.barLabel(arch.cosmic_title, arch.name)}</span>
+              </span>
+              <span class="bar-pct">${item.percentage}%</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill" data-target="${item.percentage}" style="width:${keepAdState ? item.percentage : 0}%"></div></div>
+          </div>
+        `;
+      }).join('');
+
+      drawRadarChart(document.getElementById('radarCanvas'), res.quadScores);
+      renderCrossAnalysis(res);
+
+      document.getElementById('ad-locked-view').classList.toggle('hidden', isAdUnlocked);
+      document.getElementById('ad-unlocked-view').classList.toggle('hidden', !isAdUnlocked);
+
+      if (!keepAdState) {
+        showView('view-result');
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            barsBox.querySelectorAll('.bar-fill').forEach(el => {
+              el.style.width = `${el.dataset.target}%`;
+            });
+          });
+        });
+      }
+    }
+
+    // ================= 11. 初始化 =================
+    async function init() {
+      // 同步預載雙語資料，確保切換語言與保存向下相容資料皆能即時回應
+      await Promise.all([loadDataset('zh'), loadDataset('en')]);
+      quizData = dataCache[currentLang];
+      applyStaticUI();
+
+      const saved = localStorage.getItem(RESULT_KEY);
+      if (saved) {
+        try {
+          const parsedSaved = JSON.parse(saved);
+          if (parsedSaved && parsedSaved.primary && parsedSaved.primary.id) {
+            const btnLast = document.getElementById('btn-last-result');
+            btnLast.classList.remove('hidden');
+            btnLast.onclick = () => renderResult(parsedSaved, false);
+          }
+        } catch (e) {}
+      }
+
+      const startQuiz = () => {
+        sessionLang = currentLang;
+        sessionPlan = drawNonRepeating(quizData.questions);
+        selectedIndices = [];
+        currentIndex = 0;
+        isTransitioning = false;
+        isAdUnlocked = false;
+        showView('view-quiz');
+        renderQuestion();
+      };
+
+      document.getElementById('btn-start').onclick = startQuiz;
+      document.getElementById('btn-retry').onclick = startQuiz;
+      document.getElementById('btn-prev').onclick = () => {
+        if (currentIndex > 0 && !isTransitioning) { currentIndex--; renderQuestion(); }
+      };
+      document.getElementById('btn-share-card').onclick = () => {
+        if (currentResult) generateShareCard(currentResult);
+      };
+
+      // 語言切換按鈕（寫入 localStorage.ap_lang，方便與 index.html 同步）
+      document.getElementById('btn-lang').onclick = () => {
+        switchLanguage(currentLang === 'zh' ? 'en' : 'zh', true);
+      };
+
+      // 若其他分頁改變了 ap_lang，同步更新本頁
+      window.addEventListener('storage', (e) => {
+        if (e.key === LANG_KEY && (e.newValue === 'zh' || e.newValue === 'en') && e.newValue !== currentLang) {
+          switchLanguage(e.newValue, false);
+        }
+      });
+
+      // 激勵廣告解鎖（App 走 AdMob Rewarded Ad，電腦瀏覽器直接解鎖）
+      const unlockBtn = document.getElementById('btn-unlock-ad');
+      unlockBtn.onclick = () => {
+        showRewardedAdAndUnlock(unlockBtn, () => {
+          isAdUnlocked = true;
+          document.getElementById('ad-locked-view').classList.add('hidden');
+          document.getElementById('ad-unlocked-view').classList.remove('hidden');
+        });
+      };
+    }
+
+    init();
+  </script>
+</body>
+</html>
